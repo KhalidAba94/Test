@@ -25,7 +25,7 @@ core definitions in sections 1–5 without logging the change in `Template_Chang
 * USD figures are converted at the SAR/USD peg of **3.75**. The conversion is flagged, and the peg's existence means it is not treated as an FX effect.
 * Order of preference for a figure: (1) audited annual financial statements; (2) reviewed interim financial statements; (3) the company's own results announcement or investor presentation (used for operating KPIs and management-defined measures only); (4) anything else, which is used only for context and is labelled.
 * Files marked stale or "do not use", or superseded drafts, are excluded and listed in the Source Register with the reason.
-* A figure is accepted only after checking **inside the file**: the company name, the period end date, the period length, the currency, the unit and the line-item label. The filename is never relied on.
+* A figure is accepted only after checking **inside the file**: the company name, the period end date, the period length, the currency, the unit and the line-item label. The filename is never relied on. In particular, the reporting period of every XBRL file is read from its filing-information block (period start and end), because the exchange mislabels some files (Zain KSA's are labelled one year ahead of their content); a mismatch between name and content is flagged on the Sources sheet.
 
 ## 3. Provenance and confidence labels
 
