@@ -34,3 +34,10 @@ Fiscal years are kept as filed. Each fiscal year is labelled by the calendar yea
 1. **Read the reporting period from inside every XBRL file, never from its file name.** The exchange mislabels some files: Zain KSA's XBRL files are labelled one year ahead of their content (`2026_Q2_filed2025-08-31.xls` holds the quarter to 30 June 2025). `parse_xbrl_xls.py` reads the period start and end from the filing-information block, facts are filed under that period, and `source_register.py` flags any file whose name disagrees (PERIOD YEAR MISMATCH / PERIOD END MISMATCH on the Sources sheet). A period with no XBRL file is read from the PDF, and the figure's source note says that no XBRL file holds that date.
 2. **Keep disclosing fiscal-year differences** as for GO Telecom (see the section above): label, sector treatment and the five places where it is stated.
 3. **Cite every source that holds a figure.** Where a figure is read from a statement line and confirmed in a note (for example cash from the note's breakdown, borrowings from the borrowings note), the source gives both pages; where an XBRL file for the same date exists, it is cited as well.
+
+## Decisions taken in the Utilities workbook (Dec 2026)
+
+1. **Opening balance sheet restated, year not restated.** When a later filing restates only the opening balance sheet of its comparative year (Marafiq's FY2024 annual restated 1 Jan 2023), the earlier year (FY2022) is kept as originally reported, so its net debt ÷ EBITDA and return on equity use one basis. The break is disclosed with the restated opening figures.
+2. **IFRIC 12 construction spend is capex.** Additions to concession receivables under the financial-asset model are added to capex where they sit in investing cash flows, so free cash flow is after construction spend whatever the accounting model. Where the build-up sits in operating cash flow, it is left there and disclosed.
+3. **Equity-like government instruments are kept as printed** (e.g. Saudi Electricity's Mudaraba in equity, with profit before its return). The company page gives the amounts and the alternative view (net debt including the instrument; profit after its return).
+
