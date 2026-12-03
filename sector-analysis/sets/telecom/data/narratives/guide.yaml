@@ -6,7 +6,9 @@ intro: 'Financial analysis of the four Saudi Main Market companies in the Teleco
 coverage_note: 'File-level checks (company name, period, units, assurance) were done inside every file - see Sources. Every core figure was compared with the PDF statements by an analyst, and every disclosed
   figure was then searched for on its PDF page (Data sheet: PDF match status and manual check).'
 group_word: sector
-overview_note: ''
+overview_note: 'Notes: (1) GO Telecom''s year ends on 31 March; its FY2025 is April 2025 to March 2026, and its ''9M'' columns hold the six months to 30 September, which are left out of the sector''s 9M
+  totals. (2) stc''s FY2022 still includes TAWAL (sold in December 2024); FY2023 onwards are re-presented without it, so FY2023 growth and margins mix two bases. (3) Net debt includes lease liabilities
+  and deducts short-term Murabaha deposits; spectrum payables are outside it. (4) EBITDA margins: stc''s FY2023-FY2024 and Zain KSA''s FY2023 include large one-off gains; see ''EBITDA excl. identified one-offs''.'
 sections:
 - heading: 'Start here: the five rules behind every number'
   lines:
@@ -72,7 +74,11 @@ sections:
     before lease payments. The company's data notes state the basis where the filing makes it clear.
   - Telecom operators lease towers, sites and capacity under IFRS 16, so EBITDA is before those lease costs and net debt includes lease liabilities; net debt ÷ EBITDA is on that basis for every company.
     Borrowings and lease liabilities are shown on separate lines, so a borrowings-only view can be read from each company page.
-  - Operating measures (subscribers, segment revenue, fibre or tower counts) are quoted only where they appear in the filings in the archive.
+  - 'Gross margin: stc, Mobily and Zain KSA show depreciation and amortisation outside cost of revenue; GO Telecom includes it in cost of revenue, so its gross margin is lower on that account and is not
+    comparable. Debt-like items the companies show outside borrowings (spectrum licence payables, STC Bank customer deposits, deferred payment agreements) are kept outside net debt as printed; each company''s
+    data notes give the amounts.'
+  - Operating measures (subscribers, ARPU, data traffic, site or fibre counts) are quoted only where they appear in the filings in the archive. None of the four companies gives subscribers or ARPU in its
+    statements, so revenue growth is split by segment and service line only, and price and volume cannot be separated.
 - heading: How the figures were checked
   lines:
   - 'Stage 1, by analysts: every core figure of every company and period was compared with the audited or reviewed PDF statements, page by page (556 checks, about 140 per company). Scanned pages were read
@@ -80,7 +86,7 @@ sections:
     or ''not printed'' for that company (e.g. no gross profit line). Each correction cites its file and page (Data sheet).'
   - 'Stage 2, automatic: every disclosed figure (516) was searched for on its PDF page, including the OCR text of scanned pages, and the line it was found on was compared with the figure''s label. Of the
     155 calculated figures, 148 were recomputed from their inputs and all reproduce; the other 7 are sums of printed lines checked against the PDF page.'
-  - 'Stage 3, manual: the 192 figures the search could not place, or found on a line with a different label, were matched to the stage 1 page checks: 192 confirmed.'
+  - 'Stage 3, manual: the 87 figures the search could not place, or found on a line with a different label, were matched to the stage 1 page checks: 87 confirmed.'
   - Calculated figures (operating income, EBITDA, free cash flow, net debt, ratios) are recomputed from their inputs; sector totals and ratios on the sector sheet are live Excel formulas over the company
     figures and were checked against an independent calculation.
 - heading: Confidence

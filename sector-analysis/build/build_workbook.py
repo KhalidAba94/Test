@@ -265,18 +265,22 @@ def client_text(x):
     return re.sub(r"\s{2,}", " ", x).strip()
 UNIT = ["sector"]   # "group" for sets whose groups are not exchange sectors (guide: group_word)
 OVERVIEW_NOTE = [""]   # guide: overview_note
+HAS_REIT = [False]   # any REIT template in the set (REIT wording in client text)
 
 
 def build_overview(wb, ds, comp_sheets):
     """One row per company: size, growth, margins, returns and leverage side by side (values from the dataset that
     the company sheets reproduce with formulas)."""
     ws = wb.create_sheet("Overview", 2)
+    any_reit = any(S["config"].get("template") == "reit" for S in ds.values())
     title(ws, "Overview: all companies side by side (FY2025 and 9M 2026)",
-          "Values as on each company sheet (click a name to open it). Operating companies show EBITDA margin and net debt / EBITDA; REITs show FFO margin "
-          "and loan to value instead. n.m. = not meaningful (see How_to_read); blank = not available. 9M 2026 is compared only with 9M 2025.")
-    cols = ["Group", "Company", "Ticker", "Revenue FY2025 (SAR m)", "Revenue growth FY2025", "Revenue CAGR 2022–25", "EBITDA margin FY2025 (REIT: FFO margin)",
-            "Net margin FY2025", "ROE FY2025", "Net debt / EBITDA FY2025 (REIT: LTV)", "Net profit FY2025 (SAR m)",
-            "Free cash flow FY2025 (SAR m; REIT: FFO)", "Revenue growth 9M 2026", "Net profit 9M 2026 (SAR m)", "Net profit growth 9M 2026"]
+          "Values as on each company sheet (click a name to open it). "
+          + ("Operating companies show EBITDA margin and net debt / EBITDA; REITs show FFO margin and loan to value instead. " if any_reit else "")
+          + "n.m. = not meaningful (see How_to_read); blank = not available. 9M 2026 is compared only with 9M 2025.")
+    rt = (lambda s: s) if any_reit else (lambda s: s.split(" (REIT")[0].replace("; REIT: FFO", ""))
+    cols = [UNIT[0].capitalize(), "Company", "Ticker", "Revenue FY2025 (SAR m)", "Revenue growth FY2025", "Revenue CAGR 2022–25", rt("EBITDA margin FY2025 (REIT: FFO margin)"),
+            "Net margin FY2025", "ROE FY2025", rt("Net debt / EBITDA FY2025 (REIT: LTV)"), "Net profit FY2025 (SAR m)",
+            rt("Free cash flow FY2025 (SAR m; REIT: FFO)"), "Revenue growth 9M 2026", "Net profit 9M 2026 (SAR m)", "Net profit growth 9M 2026"]
     header_row(ws, 5, cols)
     r = 6
     for sector, S in ds.items():
@@ -1030,6 +1034,7 @@ def main(root, out):
     guide0 = load_yaml(os.path.join(root, "data", "narratives", "guide.yaml"))
     UNIT[0] = guide0.get("group_word", "sector")
     OVERVIEW_NOTE[0] = guide0.get("overview_note", "")
+    HAS_REIT[0] = any(S["config"].get("template") == "reit" for S in ds.values())
     KEEP = {"ROE", "LTV", "FFO", "FCF", "EBITDA", "HHI", "CAGR", "GROWTH", "ORGANIC", "CONTRIB", "SHARE", "NAV", "TOI"}
     METRIC_NAMES.update({m["metric_code"]: m["name"] for m in load_csv(os.path.join(root, "config", "metrics.csv"))
                          if m["metric_code"] not in KEEP and m.get("category") != "Analysis"})
@@ -1080,8 +1085,8 @@ def main(root, out):
         ("policy/impacts.csv", "Budget_Policy_Impact", "Budget and policy: impact assessment by sector and company (interpretation)",
          "Direction, timing, significance and confidence are our interpretation and do not feed historical or like-for-like figures."),
         ("one_offs.csv", "One_offs", "One-offs register: items removed in EBITDA excluding one-offs",
-         "Material items the filing calls non-recurring, or clearly outside normal operations, that sit inside our operating income (in_metric OPINC; for REITs, items inside FFO, listed only). "
-         "Impairments and fair-value gains on investment property are already outside EBITDA and are not listed. Net profit is never adjusted unless the filing gives both the tax/zakat effect and the minority share; "
+         "Material items the filing calls non-recurring, or clearly outside normal operations, that sit inside our operating income (in_metric OPINC" + ("; for REITs, items inside FFO, listed only" if HAS_REIT[0] else "") + "). "
+         "Impairments" + (" and fair-value gains on investment property" if HAS_REIT[0] else "") + " are already outside EBITDA and are not listed. Net profit is never adjusted unless the filing gives both the tax/zakat effect and the minority share; "
          "each company page states that status."),
         ("cross_holdings.csv", "Cross_holdings", "Cross-holdings: where one listed company owns another on the list",
          "Group totals are simple sums of listed companies, not consolidated. These holdings mean some revenue or profit appears twice (or in another group). Amounts from the holder's notes; derived figures are marked in the note."),
