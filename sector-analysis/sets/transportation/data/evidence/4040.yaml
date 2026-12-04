@@ -573,6 +573,42 @@ one_offs:
   source: 4040_SAPTCO/2026_Q3_filed2026-11-03.pdf
   page: 8
   quote: Gain on termination of leases - (231)
+- period: FY2024
+  item: Gain on sale of property and equipment (mainly buildings, furniture and machinery)
+  amount: 3.9
+  unit: SAR m
+  pnl_line: Other income (note 36)
+  recurring: false
+  source: 4040_SAPTCO/2025_Annual_filed2026-03-31.pdf
+  page: 14
+  quote: Loss/ (gain) from sale of property and equipment 36 (77) (3,897)
+- period: FY2025
+  item: Gain on sale of property and equipment (mainly buildings and equipment)
+  amount: 0.08
+  unit: SAR m
+  pnl_line: Other income (note 36)
+  recurring: false
+  source: 4040_SAPTCO/2025_Annual_filed2026-03-31.pdf
+  page: 14
+  quote: Loss/ (gain) from sale of property and equipment 36 (77) (3,897)
+- period: 9M2025
+  item: Gain on sale of property and equipment
+  amount: 1.07
+  unit: SAR m
+  pnl_line: Other income (note 15)
+  recurring: false
+  source: 4040_SAPTCO/2026_Q3_filed2026-11-03.pdf
+  page: 8
+  quote: Gain from sale of property and equipment (2,015) (1,071)
+- period: 9M2026
+  item: Gain on sale of property and equipment (asset class not disclosed)
+  amount: 2.02
+  unit: SAR m
+  pnl_line: Other income (note 15)
+  recurring: false
+  source: 4040_SAPTCO/2026_Q3_filed2026-11-03.pdf
+  page: 8
+  quote: Gain from sale of property and equipment (2,015) (1,071)
 restatements:
 - period_restated: FY2023
   item: Cost of revenues / gross profit
@@ -714,8 +750,9 @@ open_questions:
 - FY2025 other income includes 12.3 of unexplained "other income" (FY2024 1.3); kept in EBITDA.
 - Where the FVTPL fair-value results (FY2022 -1.3, FY2023 +1.0, FY2024 +2.3) sit in the P&L is not stated; finance income notes do not include
   them, so they are treated as inside our operating income.
-- Gains on sale of buses and other PPE (FY2022 3.8, FY2023 0.3, FY2024 3.9, FY2025 0.1, 9M2025 1.1, 9M2026 2.0) are treated as routine fleet disposals
-  and kept in EBITDA; the FY2022 sale of buses to SEITCO (gain 3.8) could be seen as a one-off disposal.
+- The other-income line combines buses and other assets. Bus sales are kept in EBITDA (FY2022 SEITCO 3.8; FY2023 disposals were buses and motor
+  vehicles). FY2024 (3.9) and FY2025 (0.08) gains are registered as non-fleet one-offs because the PP&E note shows mainly buildings, furniture
+  and machinery disposed; 9M2025 (1.1) and 9M2026 (2.0) because the line reads property and equipment, though the 9M2026 asset class is not disclosed.
 - The FY2025 PPE write-off (4.7, in other income) is not explained; treated as a one-off loss (derecognition), unlike the project and software
   write-offs already in IMPAIR_CF.
 - The FY2025 annual's employee-benefit note mentions curtailment gains from redundancies at the 'end of concession during last quarter of 2025',

@@ -153,16 +153,18 @@ one_offs:
 - {period: FY2025, item: Net loss on derivatives at fair value through profit or loss, amount: -1.656, unit: SAR m, pnl_line: Separate line above operating profit, recurring: false, source: 4260_BUDGET_SAUDI/2025_Annual_filed2026-03-26.pdf, page: 7, quote: Net loss on derivatives at fair value through profit or loss 17.2 (1,656) (140)}
 - {period: 9M2025, item: Loss on financial derivatives at FVTPL, amount: -1.073, unit: SAR m, pnl_line: Separate line above operating profit, recurring: false, source: 4260_BUDGET_SAUDI/2026_Q3_filed2026-11-12.pdf, page: 22, quote: 'Gain / (loss) on financial derivatives at 2,565 926 5,298 (1,073)'}
 - {period: 9M2026, item: Gain on financial derivatives at FVTPL (profit-rate swaps not hedge accounted), amount: 5.298, unit: SAR m, pnl_line: Separate line above operating profit, recurring: false, source: 4260_BUDGET_SAUDI/2026_Q3_filed2026-11-12.pdf, page: 19, quote: The Group is not applying hedge accounting.}
-- period: FY2024-9M2026
-  item: 'Not one-offs (kept in EBITDA): routine gains and losses on disposal of property and equipment (FY2024 +0.019, FY2025 +0.372,
-    9M2026 -0.776, no asset named) and insurance claims on accident vehicles (see revenue_drivers)'
+- {period: FY2024, item: Gain on disposal of property and equipment (non-fleet), amount: 0.019, unit: SAR m, pnl_line: Other operating income, recurring: false, source: 4260_BUDGET_SAUDI/2024_Annual_filed2025-03-25.pdf, page: 10, quote: Gain on disposal of property and equipment (19) -}
+- {period: FY2025, item: Gain on disposal of property and equipment (non-fleet), amount: 0.372, unit: SAR m, pnl_line: Other operating income (note 27), recurring: false, source: 4260_BUDGET_SAUDI/2025_Annual_filed2026-03-26.pdf, page: 46, quote: Gain On disposal of fixed assets 372 19}
+- {period: 9M2026, item: Loss on disposal of property and equipment (non-fleet; cost 7.6, net book value 0.9), amount: -0.776, unit: SAR m, pnl_line: Other operating income, recurring: false, source: 4260_BUDGET_SAUDI/2026_Q3_filed2026-11-12.pdf, page: 7, quote: Loss on disposal of property and equipment 776 -}
+- period: FY2023-FY2025
+  item: 'Not one-offs (kept in EBITDA): insurance claims on accident vehicles (see revenue_drivers)'
   amount: null
   unit: SAR m
   pnl_line: Other operating income
   recurring: true
-  source: 4260_BUDGET_SAUDI/2026_Q3_filed2026-11-12.pdf
-  page: 7
-  quote: Loss on disposal of property and equipment 776 -
+  source: 4260_BUDGET_SAUDI/2025_Annual_filed2026-03-26.pdf
+  page: 46
+  quote: Insurance claims 56,117 40,774
 restatements:
 - period_restated: FY2024
   item: Cost of revenue / finance costs

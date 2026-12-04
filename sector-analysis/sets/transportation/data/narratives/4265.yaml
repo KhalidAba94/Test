@@ -90,8 +90,8 @@ profit_and_margin:
       to SAR 91.0m (SAR 102.8m) although vehicle purchases rose to SAR 570.7m: the note 34 restatement cut FY2023 vehicle depreciation by
       SAR 19.9m and raised the cost of cars sold by SAR 14.1m. G&A rose to SAR 25.3m (SAR 20.8m); impairment of trade receivables fell to
       SAR 5.8m (SAR 9.8m, of which SAR 9.2m was added in the restatement for a key customer in restructuring). One-offs were a SAR 0.6m
-      swap loss and a SAR 0.1m loss on ending a lease, against SAR 1.6m of gains in FY2022. Our operating income rose 9.9% to SAR 80m;
-      operating margin 18.6% (22.1%). EBITDA fell 2.6% to SAR 172m (excluding one-offs, we calculate -1.2%); EBITDA margin 39.7% (53.0%),
+      swap loss, a SAR 0.1m loss on ending a lease and a SAR 0.06m gain on disposing of equipment, against SAR 1.6m of gains in FY2022. Our operating income rose 9.9% to SAR 80m;
+      operating margin 18.6% (22.1%). EBITDA fell 2.6% to SAR 172m (excluding one-offs, we calculate -1.3%); EBITDA margin 39.7% (53.0%),
       as the extra revenue came mainly from low-margin car sales and less depreciation is added back. Finance costs more than doubled to
       SAR 21.4m (SAR 9.5m) as borrowings rose to SAR 504m. Profit -5.2% to SAR 57m; net margin 13.2%; ROE 13.3%; net debt to EBITDA 3.0x.
     source: 4265_CHERRY/2024_Annual_filed2025-11-30.pdf p.8 (P&L, restated), p.10 (cash flow), p.30 (revenue, cost of revenue), p.33
@@ -113,7 +113,7 @@ profit_and_margin:
       profit 31.3% to SAR 146m; gross margin 32.1% (25.7%); long-term lease segment profit was SAR 223.1m (SAR 166.7m). Cars sold for SAR
       109.1m cost SAR 96.6m (segment profit SAR 12.5m). The company also revised residual values, which it reports lowered depreciation and
       raised the cost of cars sold by a net SAR 12.9m. Impairment of trade receivables rose to SAR 10.6m (SAR 5.8m). One-offs were small (a
-      SAR 0.04m swap loss and a SAR 0.02m lease gain). Our operating income rose 39.8% to SAR 113m; operating margin 24.8% (18.6%). EBITDA
+      SAR 0.04m swap loss, a SAR 0.02m lease gain and a SAR 0.02m gain on disposing of equipment). Our operating income rose 39.8% to SAR 113m; operating margin 24.8% (18.6%). EBITDA
       rose 31.3% to SAR 225m; EBITDA margin 49.6% (39.7%). Finance costs more than doubled to SAR 47.3m as borrowings rose to SAR 812m.
       Profit +10.8% to SAR 63m; net margin 13.9%; ROE 13.0%; net debt to EBITDA 3.5x.
     source: 4265_CHERRY/2024_Annual_filed2025-11-30.pdf p.8 (P&L), p.13 (residual values), p.30 (cost of revenue); 4265_CHERRY/2025_Annual_filed2026-03-19.pdf
@@ -196,6 +196,13 @@ profit_and_margin:
     source: 4265_CHERRY/2024_Annual_filed2025-11-30.pdf p.31
     tax_nci: Lease-termination result listed whatever its size; no minority interests; zakat effect not disclosed, not determinable,
       profit kept as reported
+  - item: Gain on disposal of property and equipment
+    period: FY2023
+    amount_sar_m: 0.058
+    line: Other income
+    source: 4265_CHERRY/2024_Annual_filed2025-11-30.pdf p.10, p.31
+    tax_nci: Disposal result listed whatever its size; no minority interests; zakat effect not disclosed, not determinable, profit
+      kept as reported
   - item: Loss on derivative instruments at FVPL (interest rate swap, matured 25 March 2024)
     period: FY2024
     amount_sar_m: 0.040
@@ -209,6 +216,13 @@ profit_and_margin:
     source: 4265_CHERRY/2025_Annual_filed2026-03-19.pdf p.27
     tax_nci: Lease-termination result listed whatever its size; no minority interests; zakat effect not disclosed, not determinable,
       profit kept as reported
+  - item: Gain on disposal of property and equipment
+    period: FY2024
+    amount_sar_m: 0.017
+    line: Other income
+    source: 4265_CHERRY/2024_Annual_filed2025-11-30.pdf p.10, p.31; 4265_CHERRY/2025_Annual_filed2026-03-19.pdf p.27
+    tax_nci: Disposal result listed whatever its size; no minority interests; zakat effect not disclosed, not determinable, profit
+      kept as reported
   - item: Gain on derecognition of lease
     period: FY2025
     amount_sar_m: 1.002
@@ -301,11 +315,11 @@ data_notes:
   FY2023 162.7 / 143.2; FY2024 109.1 / 96.6; FY2025 114.1 / 109.9; 9M 2025 60.0 / 58.2; 9M 2026 157.3 / 151.9.
 - >-
   Not one-offs, kept in EBITDA: bad debts recovered of SAR 4.3m in FY2025 (6.1% of profit, but not called non-recurring); FY2022 dividend
-  income of SAR 1.9m from the FVOCI investment; routine gains on equipment disposals (FY2023 0.06, FY2024 0.02); HRDF support and repair
+  income of SAR 1.9m from the FVOCI investment; HRDF support and repair
   income; impairment of trade receivables. The FY2022 cash-flow statement also deducts a SAR 0.3m gain on transferring the FVOCI
   investment that the other-income note does not show.
 - >-
-  One-offs and EBITDA excluding one-offs (we calculate): FY2022 SAR 174.4m (one-offs +1.6), FY2023 172.3m (-0.7), FY2024 225.3m (-0.02),
+  One-offs and EBITDA excluding one-offs (we calculate): FY2022 SAR 174.4m (one-offs +1.6), FY2023 172.2m (-0.7), FY2024 225.3m (net -0.001),
   FY2025 272.3m (+1.0), 9M 2025 200.6m (+0.9), 9M 2026 224.0m (+0.05). There are no minority interests, so attributable profit equals
   profit; impairment of assets added back in EBITDA is nil.
 - >-

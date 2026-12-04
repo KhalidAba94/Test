@@ -114,7 +114,7 @@ profit_and_margin:
       SAR 3.9m of finance-related cost moved out of cost of revenue); gross margin 28.4%. Insurance collections on accident vehicles
       were SAR 40.8m and ECL SAR 11.2m. Our operating income rose 23.8% to SAR 398m and EBITDA 28.5% to SAR 826m; EBITDA margin 41.9%.
       One-offs were small: a SAR 1.4m bargain purchase gain on the UAE company, SAR 0.8m of gains on ending leases and a SAR 0.1m swap
-      loss. Borrowings rose to SAR 1,425m, including SAR 729m taken over with Auto World, and finance costs doubled to SAR 75.6m.
+      loss and a SAR 0.02m gain on disposing of property and equipment. Borrowings rose to SAR 1,425m, including SAR 729m taken over with Auto World, and finance costs doubled to SAR 75.6m.
       Attributable profit +13.5% to SAR 315m; net margin 16.0%; ROE 13.8%; net debt to EBITDA 1.9x (0.9x).
     source: 4260_BUDGET_SAUDI/2024_Annual_filed2025-03-25.pdf p.7 (P&L), p.10 (cash flow), p.39 (other operating income), p.53-54
       (acquisitions); 4260_BUDGET_SAUDI/2025_Annual_filed2026-03-26.pdf p.45-46, p.49 (segments), p.57 (note 38)
@@ -133,7 +133,7 @@ profit_and_margin:
       so the used-car segment profit fell to SAR 18.7m (SAR 42.5m). Gross profit rose 22.6% to SAR 686m; gross margin 28.4%, flat.
       Expected credit losses tripled to SAR 33.4m (SAR 11.2m), while other operating income rose to SAR 87.5m (SAR 57.4m), of which
       insurance claims SAR 56.1m. Our operating income rose 14.9% to SAR 458m and EBITDA 23.1% to SAR 1,016m (including a SAR 6.0m
-      intangible impairment added back); EBITDA margin 42.0%. The only one-off was a SAR 1.7m swap loss. Finance costs rose to SAR
+      intangible impairment added back); EBITDA margin 42.0%. One-offs were a SAR 1.7m swap loss and a SAR 0.4m gain on disposing of property and equipment. Finance costs rose to SAR
       107.6m (SAR 75.6m). Attributable profit +9.9% to SAR 346m; net margin 14.3%; ROE 12.3%; net debt to EBITDA 1.6x.
     source: 4260_BUDGET_SAUDI/2025_Annual_filed2026-03-26.pdf p.7 (P&L), p.9 (cash flow), p.45-47 (revenue, cost, other income, finance
       costs), p.49 (segments)
@@ -153,8 +153,8 @@ profit_and_margin:
       2026 lease vehicles are depreciated over 4.8 years instead of 4.2 (rental 2.4 instead of 2.5); the company reports this cut cost
       of revenue by SAR 32.7m. Gross profit fell 12.8% to SAR 453m; gross margin 23.8% (30.3%). Other operating income rose to SAR
       83.7m (SAR 49.3m, not itemised), G&A to SAR 156.0m and ECL to SAR 22.1m; the logistics segment lost SAR 7.9m (SAR 14.7m). A
-      SAR 5.3m swap gain (loss SAR 1.1m) is a one-off. Our operating income fell 14.7% to SAR 276m; operating margin 14.5% (18.9%).
-      EBITDA fell 11.8% to SAR 654m (excluding one-offs, we calculate -12.6%); EBITDA margin 34.3% (43.1%). Attributable profit fell
+      SAR 5.3m swap gain (loss SAR 1.1m) and a SAR 0.8m loss on disposing of property and equipment are one-offs. Our operating income fell 14.7% to SAR 276m; operating margin 14.5% (18.9%).
+      EBITDA fell 11.8% to SAR 654m (excluding one-offs, we calculate -12.5%); EBITDA margin 34.3% (43.1%). Attributable profit fell
       19.7% to SAR 200m; net margin 10.5%; ROE 8.9% annualised.
     source: 4260_BUDGET_SAUDI/2026_Q3_filed2026-11-12.pdf p.4 (P&L), p.7 (cash flow), p.11 (useful lives), p.19 (derivatives), p.21-22
       (segments)
@@ -202,12 +202,24 @@ profit_and_margin:
     line: Separate line above operating profit
     source: 4260_BUDGET_SAUDI/2024_Annual_filed2025-03-25.pdf p.7
     tax_nci: Zakat effect and minority share not disclosed; not determinable, profit kept as reported
+  - item: Gain on disposal of property and equipment
+    period: FY2024
+    amount_sar_m: 0.019
+    line: Other operating income
+    source: 4260_BUDGET_SAUDI/2024_Annual_filed2025-03-25.pdf p.10; 4260_BUDGET_SAUDI/2025_Annual_filed2026-03-26.pdf p.46
+    tax_nci: Disposal result listed whatever its size; Zakat effect and minority share not disclosed; not determinable, profit kept as reported
   - item: Net loss on derivatives at fair value through profit or loss (profit-rate swaps)
     period: FY2025
     amount_sar_m: 1.656
     line: Separate line above operating profit
     source: 4260_BUDGET_SAUDI/2025_Annual_filed2026-03-26.pdf p.7
     tax_nci: Zakat effect and minority share not disclosed; not determinable, profit kept as reported
+  - item: Gain on disposal of property and equipment
+    period: FY2025
+    amount_sar_m: 0.372
+    line: Other operating income
+    source: 4260_BUDGET_SAUDI/2025_Annual_filed2026-03-26.pdf p.9, p.46
+    tax_nci: Disposal result listed whatever its size; Zakat effect and minority share not disclosed; not determinable, profit kept as reported
   - item: Loss on financial derivatives at FVTPL (profit-rate swaps)
     period: 9M2025
     amount_sar_m: 1.073
@@ -220,6 +232,12 @@ profit_and_margin:
     line: Separate line above operating profit
     source: 4260_BUDGET_SAUDI/2026_Q3_filed2026-11-12.pdf p.4, p.19
     tax_nci: Zakat effect and minority share not disclosed; not determinable, profit kept as reported
+  - item: Loss on disposal of property and equipment
+    period: 9M2026
+    amount_sar_m: 0.776
+    line: Other operating income
+    source: 4260_BUDGET_SAUDI/2026_Q3_filed2026-11-12.pdf p.7, p.15
+    tax_nci: Disposal result listed whatever its size; Zakat effect and minority share not disclosed; not determinable, profit kept as reported
 developments:
 - date: '2023-11-30'
   category: M&A
@@ -298,9 +316,8 @@ data_notes:
   2025: lower depreciation raises operating income, while higher book values of cars sold reduce EBITDA when they are sold.
 - >-
   Not one-offs, kept in EBITDA: insurance claims on accident vehicles (FY2023 SAR 27.4m, FY2024 40.8m, FY2025 56.1m), matched by accident
-  costs in cost of revenue; routine gains and losses on disposals of property and equipment with no asset named (FY2024 +0.02, FY2025
-  +0.37, 9M 2026 -0.78), as in the Utilities workbook; expected credit losses.
+  costs in cost of revenue; expected credit losses.
 - >-
   One-offs and EBITDA excluding one-offs (we calculate): FY2022 SAR 531.8m (one-offs +0.003), FY2023 641.9m (+0.4), FY2024 823.4m (+2.1
-  net gains), FY2025 1,017.9m (-1.7), 9M 2025 742.2m (-1.1), 9M 2026 648.7m (+5.3). Net margins use attributable profit; minorities
+  net gains), FY2025 1,017.6m (-1.3), 9M 2025 742.2m (-1.1), 9M 2026 649.5m (+4.5). Net margins use attributable profit; minorities
   (30% of the two Overseas Development companies) took a small loss (FY2025 -SAR 3.8m).
