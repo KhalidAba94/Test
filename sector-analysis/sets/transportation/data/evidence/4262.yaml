@@ -43,8 +43,8 @@ segments:
 - {period: FY2024, segment: Used car sale (including other revenue 30.0), basis: operating, revenue: 517.189, profit: 26.812, unit: SAR m, source: 4262_LUMI/2024_Annual_filed2025-02-27.pdf, page: 39}
 - {period: FY2025, segment: Leasing, basis: operating, revenue: 653.485, profit: 430.102, unit: SAR m, source: 4262_LUMI/2025_Annual_filed2026-03-04.pdf, page: 42}
 - {period: FY2025, segment: Rental, basis: operating, revenue: 516.89, profit: 347.068, unit: SAR m, source: 4262_LUMI/2025_Annual_filed2026-03-04.pdf, page: 42}
-- {period: FY2025, segment: Used car sale, basis: operating, revenue: 449.62, profit: 4.496, unit: SAR m, source: 4262_LUMI/2025_Annual_filed2026-03-04.pdf, page: 42}
-- {period: FY2025, segment: Others (insurance claims on total-loss vehicles and other services), basis: operating, revenue: 48.766, profit: 16.066, unit: SAR m, source: 4262_LUMI/2025_Annual_filed2026-03-04.pdf, page: 42}
+- {period: FY2025, segment: Used car sale (including insurance-claim revenue on total-loss vehicles), basis: operating, revenue: 482.321, profit: 4.496, unit: SAR m, source: 4262_LUMI/2025_Annual_filed2026-03-04.pdf, page: 42, note: 'Vehicle sales 449.6 (revenue note p.33) plus 32.7 of other revenue (we calculate 482.3 - 449.6); cost of vehicles sold 477.8'}
+- {period: FY2025, segment: Others, basis: operating, revenue: 16.066, profit: 16.066, unit: SAR m, source: 4262_LUMI/2025_Annual_filed2026-03-04.pdf, page: 42, note: 'Other revenue in the revenue note is 48.8 (p.33): 32.7 sits in the used-car segment and 16.1 here'}
 - {period: 9M2025, segment: Leasing, basis: operating, revenue: 492.147, profit: 326.808, unit: SAR m, source: 4262_LUMI/2026_Q3_filed2026-11-04.pdf, page: 21}
 - {period: 9M2025, segment: Rental, basis: operating, revenue: 388.2, profit: 261.408, unit: SAR m, source: 4262_LUMI/2026_Q3_filed2026-11-04.pdf, page: 21}
 - {period: 9M2025, segment: Used car sale, basis: operating, revenue: 353.969, profit: 3.761, unit: SAR m, source: 4262_LUMI/2026_Q3_filed2026-11-04.pdf, page: 21}
@@ -187,6 +187,12 @@ special_extractions:
   source: 4262_LUMI/2025_Annual_filed2026-03-04.pdf p.7; 4262_LUMI/2026_Q3_filed2026-11-04.pdf p.4
   note: FY2021 0; FY2022 492.9; FY2023 1,346.0; FY2024 1,609.5; FY2025 1,511.5; 9M2025 1,715.1; 9M2026 1,333.2. FIN_COST includes 'other
     finance expenses' (FY2025 116.5 = 1.6 + 111.0 + 3.8 lease; FY2024 132.9; FY2023 67.7).
+- item: Change in estimate - higher residual values of vehicles (FY2022 and Q4 2023)
+  source: 4262_LUMI/2022_Annual_filed2024-10-08.pdf p.28; 4262_LUMI/2023_Annual_filed2024-03-27.pdf p.20
+  note: 'The company reports that raising residual values cut vehicle depreciation by 30.8 in FY2022 (expected further cuts of 72.2 in
+    2023, 41.8 in 2024, 18.9 in 2025, 7.2 later) and, after a second review, by 25.6 in Q4 2023 (expected 51.3 in 2024, 27.6 in 2025,
+    10.2 in 2026, 2.0 later). Applied prospectively, not a restatement. Lower depreciation raises operating income; the higher book
+    value of cars at sale lowers the margin on used-car sales. Not a one-off.'
 - item: Other income (not itemised)
   source: 4262_LUMI/2025_Annual_filed2026-03-04.pdf p.8
   note: FY2022 7.1; FY2023 10.5; FY2024 34.1; FY2025 21.1; 9M2025 12.1; 9M2026 14.8. No note analyses it and it is not called non-recurring.
@@ -194,4 +200,4 @@ open_questions:
 - Other income of 34.1 in FY2024 (21.1 in FY2025) is not analysed in the notes; any disposal gain or one-off inside it cannot be seen.
 - Lease cancellations in FY2022 and FY2023 reduced lease liabilities (0.15 and 0.90) but no gain or loss line is shown; presumably small
   and netted elsewhere.
-- The FY2025 segment note measures segment profit 'excluding non-recurring losses' without naming any.
+- The FY2025 segment note measures segment profit 'excluding non-recurring losses' (p.41) without naming any; the segment totals reconcile to profit before zakat, so no loss appears to be left out.
