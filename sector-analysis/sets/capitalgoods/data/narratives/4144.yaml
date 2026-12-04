@@ -1,0 +1,363 @@
+ticker: '4144'
+headline: >-
+  Revenue fell from SAR 135m (FY2022) to SAR 104m (FY2025), 8.5% a year, and by 3.5% in 9M 2026 (SAR 75.4m), as plastic sales
+  almost halved and glass sales shrank. Reported results swing with a portfolio of listed Saudi shares held at fair value through
+  profit or loss (FVTPL): gains of SAR 18.4m (FY2023) and SAR 23.8m (FY2024) lifted profit, while losses of SAR 14.9m in FY2025 and
+  SAR 20.2m in 9M 2026 turned both periods into net losses (SAR 4.6m and SAR 10.8m). Excluding the FVTPL results and other one-offs we
+  calculate EBITDA fell from SAR 39.6m (FY2022) to SAR 21.5m (FY2025) and by 2.7% to SAR 17.9m in 9M 2026. The company took its first
+  bank loan in 2025 (SAR 30m) and in 2026 began buying glass-processing plants (Alma Glass Jeddah, then Riyadh, Dammam and Hail).
+lfl_basis:
+  definition_used: >-
+    Standard bridge on IFRS revenue. Raoom is a single company with no subsidiaries; it bought no business until the operating assets of
+    Alma Glass's Jeddah branch (SAR 5.2m, completed 22 April 2026, with a purchase price allocation). The perimeter step is none
+    identified for FY2023, FY2024 and FY2025, and not determinable for 9M 2026 because the branch's revenue since April is not
+    disclosed. Revenue is in riyals (97.6% from Saudi customers in FY2025), so FX is none identified; there is no hyperinflation, and the
+    cost reallocations of FY2023, FY2024 and 9M 2025 left revenue unchanged. New capacity is not determinable: production lines,
+    warehouses and new branches in Jeddah and Hail are under construction but no capacity or revenue is given.
+  perimeter_changes:
+  - event: Operating assets of the Jeddah branch of Alma Glass and Aluminium Industry Company (property, plant and equipment SAR 3.27m, factory lease SAR 1.93m)
+    date: '2026-04-22'
+    effect: 9M 2026 perimeter step not determinable (revenue since acquisition not disclosed)
+    source: 4144_RAOOM/2026_Q3_filed2026-11-09.pdf p.8
+  capacity_changes:
+  - event: Warehouse construction, production lines and equipping of new branches in Jeddah and Hail (projects under construction, completion expected in 2026)
+    date: FY2025-9M2026
+    effect: not determinable
+    source: 4144_RAOOM/2025_Annual_filed2026-03-19.pdf p.13
+  - event: Advances for the operating assets of Alma Glass Riyadh (SAR 11.1m) and Dammam (SAR 3.5m) and the Hail glass factory (SAR 15.0m; completed 6 October 2026)
+    date: '2026-09-30'
+    effect: not yet consolidated at 30 September 2026; not determinable
+    source: 4144_RAOOM/2026_Q3_filed2026-11-09.pdf p.12, p.21
+  fx_exposure: >-
+    Negligible: revenue is in riyals and 97.6% came from Saudi customers in FY2025 (SAR 101m of SAR 104m); exchange differences were
+    SAR 0.04m in FY2025.
+  price_volume_support: >-
+    Not determinable. No tonnes, square metres, prices or capacity are printed; the filings give revenue and gross profit for glass and
+    plastic products, the Saudi share of revenue and energy costs.
+  confidence: >-
+    Medium for the none-identified steps; the 9M 2026 perimeter step and new capacity are not determinable.
+  uncertain: >-
+    Revenue of the Alma Glass Jeddah branch since 22 April 2026, and the effect of the Riyadh, Dammam and Hail purchases from the fourth
+    quarter of 2026.
+price_volume:
+- period: FY2023 vs FY2022
+  text: >-
+    Revenue was flat (-0.1%) at SAR 135m: glass products rose 2.8% to SAR 107m and plastic products fell 9.8% to SAR 28.2m. No volumes
+    or prices are given.
+  basis: disclosed (segments); price/volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 4144_RAOOM/2024_Annual_filed2025-02-16.pdf p.26; 4144_RAOOM/2023_Annual_filed2024-02-11.pdf p.23
+  refs:
+  - 4144-FY2023-REV
+  - 4144-FY2022-REV
+- period: FY2024 vs FY2023
+  text: >-
+    Revenue fell SAR 19.0m (-14.1%): glass products fell 13.3% to SAR 92.6m and plastic products 16.9% to SAR 23.4m. Glass earned SAR
+    32.1m of gross profit and plastic SAR 4.9m.
+  basis: disclosed (segments); split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 4144_RAOOM/2025_Annual_filed2026-03-19.pdf p.24; 4144_RAOOM/2024_Annual_filed2025-02-16.pdf p.26
+  refs:
+  - 4144-FY2024-REV
+  - 4144-FY2023-REV
+- period: FY2025 vs FY2024
+  text: >-
+    Revenue fell SAR 12.4m (-10.7%): glass products fell 7.2% to SAR 86.0m and plastic products 24.7% to SAR 17.6m. Segment gross profit
+    fell to SAR 23.4m for glass (SAR 32.1m) and SAR 3.2m for plastic (SAR 4.9m); glass gross profit fell from 34.7% of its revenue to
+    27.2% (we calculate). Electricity, water and fuel costs rose to SAR 3.7m (SAR 3.1m).
+  basis: disclosed (segments); split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 4144_RAOOM/2025_Annual_filed2026-03-19.pdf p.19, p.24
+  refs:
+  - 4144-FY2025-REV
+  - 4144-FY2024-REV
+- period: 9M 2026 vs 9M 2025
+  text: >-
+    Revenue fell SAR 2.7m (-3.5%): glass products rose 2.3% to SAR 66.4m, while plastic products fell 31.6% to SAR 9.0m. Glass gross
+    profit rose to SAR 20.1m (SAR 19.4m) and plastic fell to SAR 1.3m (SAR 2.5m). Q3 2026 revenue rose 1.6% to SAR 27.0m (we calculate
+    from the quarterly columns).
+  basis: disclosed (segments); split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 4144_RAOOM/2026_Q3_filed2026-11-09.pdf p.5, p.20
+  refs:
+  - 4144-9M2026-REV
+  - 4144-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: >-
+      Revenue -0.1% to SAR 135m. Gross profit fell 2.6% to SAR 42.6m; gross margin 31.5% (32.3%), on the restated cost basis. The
+      company reports operating profit (before investment results) of SAR 30.9m. The share portfolio added a fair-value gain of SAR 18.4m
+      (a SAR 0.5m loss in FY2022) and dividends of SAR 1.1m, so our operating income rose 49.9% to SAR 50.6m and EBITDA 43.3% to SAR
+      56.1m; EBITDA margin 41.5%. Excluding the FVTPL result and a SAR 0.1m equipment gain we calculate EBITDA fell 5.0% to SAR 37.6m.
+      Net profit rose 51.5% to SAR 46.6m; net margin 34.5%; ROE 38.3%. Operating cash flow fell 20.1% to SAR 39.4m. There was no bank
+      debt; net debt of SAR 13.6m is lease liabilities less cash, and net debt to EBITDA was 0.2x.
+    source: 4144_RAOOM/2024_Annual_filed2025-02-16.pdf p.8 (P&L), p.10 (cash flow), p.34 (restatement); 4144_RAOOM/2023_Annual_filed2024-02-11.pdf
+      p.7
+    refs:
+    - 4144-FY2023-REV
+    - 4144-FY2023-GP
+    - 4144-FY2022-GP
+    - 4144-FY2023-OPINC
+    - 4144-FY2023-EBITDA_C
+    - 4144-FY2023-NI
+    - 4144-FY2023-CFO
+    - 4144-FY2023-NET_DEBT
+  - period: FY2024
+    driver: >-
+      Revenue -14.1% to SAR 116m, down in both glass and plastic. Gross profit fell 12.9% to SAR 37.1m; gross margin 31.9%. General
+      and administrative costs rose to SAR 10.2m (SAR 8.8m), and the company reports operating profit of SAR 23.7m (SAR 30.9m). The
+      portfolio gained SAR 23.8m at fair value and paid SAR 1.1m of dividends, against SAR 1.2m of portfolio commissions. Our operating
+      income fell 5.9% to SAR 47.6m and EBITDA 4.9% to SAR 53.4m; EBITDA margin 46.0%. Excluding one-offs we calculate EBITDA fell 18.5%
+      to SAR 30.7m. Net profit fell 8.0% to SAR 42.9m; net margin 36.9%; ROE 28.8%. Operating cash flow fell 32.2% to SAR 26.7m and
+      dividends paid were SAR 18.8m. Still no bank debt; net debt SAR 11.2m (leases less cash); net debt to EBITDA 0.2x.
+    source: 4144_RAOOM/2025_Annual_filed2026-03-19.pdf p.7 (P&L), p.9 (cash flow), p.20 (other income), p.32 (reclassification); 4144_RAOOM/2024_Annual_filed2025-02-16.pdf
+      p.8
+    refs:
+    - 4144-FY2024-REV
+    - 4144-FY2024-GP
+    - 4144-FY2024-OPINC
+    - 4144-FY2024-EBITDA_C
+    - 4144-FY2024-NI
+    - 4144-FY2024-CFO
+    - 4144-FY2024-NET_DEBT
+  - period: FY2025
+    driver: >-
+      Revenue -10.7% to SAR 104m. Cost of revenue fell only 2.6%, with energy costs up, so gross profit fell 28.0% to SAR 26.7m; gross
+      margin 25.7% (31.9%). The company reports operating profit of SAR 13.5m (SAR 23.7m). The portfolio lost SAR 14.9m at fair value
+      (a SAR 23.8m gain in FY2024) and paid SAR 1.5m of dividends. Other income holds SAR 3.6m of lease gains, mainly from ending the
+      Jeddah warehouse lease with the main shareholder, a SAR 2.1m loss on equipment left in that warehouse and SAR 0.7m of portfolio
+      commissions. Our operating income fell 97.8% to SAR 1.0m and EBITDA 86.1% to SAR 7.4m; EBITDA margin 7.2%. Excluding one-offs we
+      calculate EBITDA fell 29.9% to SAR 21.5m. Finance costs doubled to SAR 2.7m with the new bank loan. The FVTPL loss turned the
+      year into a net loss of SAR 4.6m; net margin -4.5%; ROE -3.1%. Operating cash flow fell 37.4% to SAR 16.7m. The company put a net
+      SAR 34.8m into shares, spent SAR 11.9m on capex and paid SAR 18.6m of dividends, funded by a SAR 30m loan and its cash (SAR 5.1m
+      left); net debt rose to SAR 40.8m. Net debt to EBITDA is n.m. because EBITDA is below SAR 10m.
+    source: 4144_RAOOM/2025_Annual_filed2026-03-19.pdf p.7 (P&L), p.9 (cash flow), p.15, p.17 (facility), p.19 (energy), p.20 (other income)
+    refs:
+    - 4144-FY2025-REV
+    - 4144-FY2025-GP
+    - 4144-FY2025-COGS
+    - 4144-FY2025-OPINC
+    - 4144-FY2025-EBITDA_C
+    - 4144-FY2025-FIN_COST
+    - 4144-FY2025-NI
+    - 4144-FY2025-CFO
+    - 4144-FY2025-CAPEX
+    - 4144-FY2025-DEBT
+    - 4144-FY2025-CASH
+    - 4144-FY2025-NET_DEBT
+  - period: 9M2026
+    driver: >-
+      Revenue -3.5% to SAR 75.4m: glass rose 2.3% and plastic fell 31.6%. Gross profit fell 2.5% to SAR 21.4m; gross margin 28.4%
+      (28.1%). Lower administrative and selling costs lifted the company's reported operating profit to SAR 12.8m (SAR 12.3m). The
+      portfolio lost SAR 20.2m at fair value (SAR 2.2m) and paid SAR 0.7m of dividends (SAR 1.3m). Our operating income was -SAR 6.4m
+      (SAR 11.1m) and EBITDA -SAR 2.3m (SAR 15.8m); EBITDA margin -3.1%. Excluding one-offs we calculate EBITDA fell 2.7% to SAR 17.9m.
+      Finance costs rose to SAR 2.9m (SAR 1.5m). The FVTPL loss turned the period into a net loss of SAR 10.8m (a SAR 7.0m profit); net
+      margin -14.4%; ROE -11.0% (annualised). Operating cash flow fell 13.8% to SAR 9.7m. The company sold a net SAR 21.5m of shares and
+      paid SAR 25.4m of advances for the Alma Glass and Hail plants; no dividend was paid (SAR 13.9m). Cash fell to SAR 0.4m and debt
+      was SAR 32.4m, for net debt of SAR 46.8m; net debt to EBITDA is n.m. because EBITDA is negative.
+    source: 4144_RAOOM/2026_Q3_filed2026-11-09.pdf p.4-5 (balance sheet, P&L), p.7 (cash flow), p.12 (advances), p.17, p.20
+    refs:
+    - 4144-9M2026-REV
+    - 4144-9M2025-REV
+    - 4144-9M2026-GP
+    - 4144-9M2026-OPINC
+    - 4144-9M2025-OPINC
+    - 4144-9M2026-EBITDA_C
+    - 4144-9M2025-EBITDA_C
+    - 4144-9M2026-FIN_COST
+    - 4144-9M2026-NI
+    - 4144-9M2025-NI
+    - 4144-9M2026-CFO
+    - 4144-9M2026-CASH
+    - 4144-9M2026-DEBT
+    - 4144-9M2026-NET_DEBT
+  one_offs:
+  - item: Loss on revaluation of financial assets at FVTPL (loss)
+    period: FY2022
+    amount_sar_m: 0.471
+    line: Separate line after operating profit, above profit before zakat
+    source: 4144_RAOOM/2023_Annual_filed2024-02-11.pdf p.7
+    tax_nci: 'No minority interests (single company); zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Gain on derecognition of lease contracts
+    period: FY2022
+    amount_sar_m: 0.068
+    line: Other income (cash-flow adjustment)
+    source: 4144_RAOOM/2022_Annual_filed2023-03-29.pdf p.9
+    tax_nci: 'No minority interests; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Gain on revaluation of financial assets at FVTPL
+    period: FY2023
+    amount_sar_m: 18.369
+    line: Separate line above profit before zakat
+    source: 4144_RAOOM/2024_Annual_filed2025-02-16.pdf p.8
+    tax_nci: 'No minority interests; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of property and equipment
+    period: FY2023
+    amount_sar_m: 0.142
+    line: Other income (note 23)
+    source: 4144_RAOOM/2024_Annual_filed2025-02-16.pdf p.10, p.21
+    tax_nci: 'No minority interests; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Gain on revaluation of financial assets at FVTPL
+    period: FY2024
+    amount_sar_m: 23.808
+    line: Separate line above profit before zakat
+    source: 4144_RAOOM/2025_Annual_filed2026-03-19.pdf p.7
+    tax_nci: 'No minority interests; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Portfolio management fees and commissions on FVTPL investments (loss)
+    period: FY2024
+    amount_sar_m: 1.227
+    line: Other income, net (in finance cost in the FY2024 annual; moved in the FY2025 annual)
+    source: 4144_RAOOM/2025_Annual_filed2026-03-19.pdf p.20
+    tax_nci: 'No minority interests; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of property and equipment
+    period: FY2024
+    amount_sar_m: 0.136
+    line: Other income, net (note 24)
+    source: 4144_RAOOM/2025_Annual_filed2026-03-19.pdf p.20
+    tax_nci: 'No minority interests; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Loss on revaluation of financial assets at FVTPL (loss)
+    period: FY2025
+    amount_sar_m: 14.911
+    line: Separate line above profit before zakat
+    source: 4144_RAOOM/2025_Annual_filed2026-03-19.pdf p.7, p.15
+    tax_nci: 'No minority interests; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Portfolio management fees on FVTPL investments (loss)
+    period: FY2025
+    amount_sar_m: 0.651
+    line: Other income, net (note 24)
+    source: 4144_RAOOM/2025_Annual_filed2026-03-19.pdf p.15, p.20
+    tax_nci: 'No minority interests; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Gain on lease adjustments (Jeddah lease termination SAR 3.135m; Riyadh rent-freeze remeasurement SAR 0.511m)
+    period: FY2025
+    amount_sar_m: 3.646
+    line: Other income, net (note 24)
+    source: 4144_RAOOM/2025_Annual_filed2026-03-19.pdf p.14, p.20
+    tax_nci: 'No minority interests; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Loss on disposal of property and equipment in the terminated Jeddah warehouse (loss)
+    period: FY2025
+    amount_sar_m: 2.132
+    line: Other income, net (note 24)
+    source: 4144_RAOOM/2025_Annual_filed2026-03-19.pdf p.20
+    tax_nci: 'No minority interests; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Loss on revaluation of financial assets at FVTPL (loss)
+    period: 9M2025
+    amount_sar_m: 2.244
+    line: Separate line above profit before zakat
+    source: 4144_RAOOM/2026_Q3_filed2026-11-09.pdf p.5
+    tax_nci: 'No minority interests; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Portfolio management commissions on FVTPL investments (loss)
+    period: 9M2025
+    amount_sar_m: 0.651
+    line: Other income (expenses) (note 18)
+    source: 4144_RAOOM/2026_Q3_filed2026-11-09.pdf p.17
+    tax_nci: 'No minority interests; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Gain on adjustments to right-of-use assets
+    period: 9M2025
+    amount_sar_m: 0.358
+    line: Other income (expenses) (cash-flow adjustment)
+    source: 4144_RAOOM/2026_Q3_filed2026-11-09.pdf p.7
+    tax_nci: 'No minority interests; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Loss on revaluation of financial assets at FVTPL (loss)
+    period: 9M2026
+    amount_sar_m: 20.231
+    line: Separate line above profit before zakat
+    source: 4144_RAOOM/2026_Q3_filed2026-11-09.pdf p.5
+    tax_nci: 'No minority interests; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of property and equipment
+    period: 9M2026
+    amount_sar_m: 0.054
+    line: Other income (expenses) (note 18)
+    source: 4144_RAOOM/2026_Q3_filed2026-11-09.pdf p.7, p.17
+    tax_nci: 'No minority interests; zakat effect not disclosed: not determinable, profit kept as reported'
+developments:
+- date: '2022-02-21'
+  category: financing
+  text: >-
+    Listed on Nomu, the parallel market. A bonus issue in 2022 raised capital from SAR 50m to SAR 62.5m.
+  source: 4144_RAOOM/2022_Annual_filed2023-03-29.pdf p.10
+- date: '2025-01-06'
+  category: financing
+  text: >-
+    The transfer from Nomu to the Main Market was approved; the shares have traded there as 4144 since 27 January 2025. A bonus issue of
+    one share for each share held raised capital from SAR 62.5m to SAR 125m in April 2025.
+  source: 4144_RAOOM/2026_Q3_filed2026-11-09.pdf p.7-8
+- date: '2025-09-16'
+  category: financing
+  text: >-
+    First borrowing: SAR 30m drawn under a SAR 100m Tawarruq facility secured by a pledge of the share portfolio (SAR 88.9m pledged at
+    end-2025).
+  source: 4144_RAOOM/2025_Annual_filed2026-03-19.pdf p.15, p.17
+- date: '2025-12-31'
+  category: operations
+  text: >-
+    Ended the lease of the Jeddah warehouse rented from the main shareholder: a SAR 3.1m lease gain and a SAR 2.1m loss on equipment left
+    in the warehouse; lease liabilities fell to SAR 15.5m (SAR 36.7m).
+  source: 4144_RAOOM/2025_Annual_filed2026-03-19.pdf p.20
+- date: '2026-04-22'
+  category: M&A
+  text: >-
+    Completed the purchase of the operating assets of Alma Glass and Aluminium Industry Company's Jeddah branch for SAR 5.2m (agreement
+    of 23 November 2025), accounted for with a purchase price allocation.
+  source: 4144_RAOOM/2026_Q3_filed2026-11-09.pdf p.8
+- date: '2026-10-06'
+  category: M&A
+  text: >-
+    By 30 September 2026 the company had paid SAR 29.6m of advances for the operating assets of Alma Glass's Riyadh (SAR 11.1m) and
+    Dammam (SAR 3.5m) branches and a glass factory in Hail (SAR 15.0m); the Hail purchase was completed on 6 October 2026.
+  source: 4144_RAOOM/2026_Q3_filed2026-11-09.pdf p.12, p.21
+what_it_means:
+  improved: >-
+    Little in the core business: the gross margin recovered slightly to 28.4% in 9M 2026 (28.1%), glass revenue rose 2.3%, and the
+    company's reported operating profit rose to SAR 12.8m (SAR 12.3m).
+  weakened: >-
+    Revenue fell three years in a row and EBITDA excluding one-offs fell from SAR 39.6m (FY2022) to SAR 21.5m (FY2025), as we calculate;
+    plastic revenue fell from SAR 31.2m to SAR 17.6m. The FVTPL share losses (SAR 14.9m in FY2025, SAR 20.2m in 9M 2026) turned both
+    periods into net losses, and cash fell to SAR 0.4m with SAR 32.4m of bank debt at 30 September 2026.
+  why: >-
+    The share portfolio (SAR 95.8m at end-2025, close to the year's revenue of SAR 104m) drives reported profit: FVTPL gains were SAR
+    18.4m of SAR 49.2m profit before zakat in FY2023 and SAR 23.8m of SAR 46.3m in FY2024, and FVTPL losses were larger than the
+    company's operating profit in FY2025 and 9M 2026. Excluding the FVTPL results we calculate
+    EBITDA of SAR 21.5m in FY2025 and SAR 17.9m in 9M 2026, both still positive.
+  uncertain: >-
+    The revenue the Alma Glass and Hail plants will add, which is not yet disclosed, and the value of the share portfolio (SAR 54.1m at
+    30 September 2026), which is pledged against the bank facility.
+confidence_overall: Medium
+data_notes:
+- >-
+  EBITDA excluding one-offs (we calculate): FY2022 SAR 39.6m (29.3% of revenue), FY2023 SAR 37.6m (27.8%), FY2024 SAR 30.7m (26.4%),
+  FY2025 SAR 21.5m (20.7%), 9M 2025 SAR 18.4m (23.5%), 9M 2026 SAR 17.9m (23.7%). Removed: FVTPL fair-value results, portfolio
+  commissions, lease gains and equipment disposal results. Excluding the FVTPL dividends as well (not one-offs: SAR 1.08m FY2023, SAR
+  1.10m FY2024, SAR 1.52m FY2025, SAR 1.28m 9M 2025, SAR 0.73m 9M 2026), EBITDA would be SAR 36.5m, SAR 29.6m, SAR 20.0m, SAR 17.1m and
+  SAR 17.1m. Net profit is not adjusted because the zakat effect is not disclosed.
+- >-
+  The company's own operating profit excludes the portfolio results, other income and finance costs: SAR 30.9m (FY2023), SAR 23.7m
+  (FY2024), SAR 13.5m (FY2025), SAR 12.3m (9M 2025) and SAR 12.8m (9M 2026). Our operating income (profit before zakat plus finance
+  cost) includes them. FIN_INC is not printed: the only investment income is the FVTPL dividend line.
+- >-
+  The stage B brief lists the FVTPL results "with their commissions" at their fair-value amounts. The commissions (SAR 1.23m FY2024,
+  SAR 0.65m FY2025, SAR 0.65m 9M 2025) are registered as separate one-offs.
+- >-
+  PDF only (no XBRL). Raoom listed on Nomu on 21 February 2022 and moved to the Main Market on 27 January 2025 (approved 6 January
+  2025). The FY2022 and FY2023 annuals are Nomu filings, Arabic-only scans; FY2024 and FY2025 are English scans. All figures were read by
+  OCR or by eye and checked against the printed totals. The FY2022 and FY2023 audit opinions (Baker Tilly) could not be read; FY2024 and
+  FY2025 are unmodified.
+- >-
+  FIN_COST basis: the brief says the interims exclude interest on the end-of-service obligation, but the 2026 Q3 interim (note 17,
+  p.17) includes it for both nine-month periods (SAR 0.13m in 9M 2025 of SAR 1.49m; SAR 0.16m in 9M 2026 of SAR 2.93m), as the annuals
+  do (SAR 0.14m FY2023, SAR 0.17m FY2024, SAR 0.22m FY2025). All periods are on the same basis. FY2024 finance cost was restated from
+  SAR 2.56m to SAR 1.33m in the FY2025 annual (note 32) when portfolio commissions moved to other income.
+- >-
+  Restatements: FY2023 costs reallocated in the FY2024 annual (note 32, p.34: cost of revenue +SAR 0.73m, so gross profit SAR 42.6m
+  instead of SAR 43.3m; profit unchanged); 9M 2025 cost of revenue +SAR 0.53m from administrative costs in the 2026 Q3 interim (note
+  25-2); SAR 4.22m moved from property, plant and equipment to advance payments at end-2025 (note 25-1), total assets unchanged, so FY2025
+  is kept as published.
+- >-
+  9M 2026 CAPEX (SAR 7.77m: equipment SAR 7.57m and intangibles SAR 0.19m) excludes the SAR 25.4m of advance payments for the Alma Glass
+  and Hail purchases (SAR 29.6m in total with the SAR 4.22m reclassified) and SAR 1.93m of right-of-use additions for the Jeddah branch.
+- >-
+  Operating cash flow is before finance costs paid (in financing activities) and excludes FVTPL purchases and sales, which are investing
+  flows (net purchases SAR 34.8m in FY2025; net sales SAR 21.5m in 9M 2026). Net debt includes lease liabilities; DEBT was nil until
+  September 2025. Expected credit losses are small (SAR 0.11m FY2025, SAR 0.13m 9M 2026).
+- >-
+  Net debt to EBITDA is n.m. for FY2025 (EBITDA SAR 7.4m, below SAR 10m) and 9M 2026 (negative EBITDA). 9M ROE and 9M 2025 net debt to
+  EBITDA are annualised.
