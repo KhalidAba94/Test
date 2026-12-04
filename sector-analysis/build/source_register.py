@@ -32,6 +32,7 @@ NAME_KEYS = {  # distinctive words expected on the cover / statements
     "1180": ["Saudi National Bank", "SAUDI NATIONAL BANK", "SNB"],
 }
 PERIOD_END = {"Annual": (12, 31), "Q1": (3, 31), "Q2": (6, 30), "Q3": (9, 30), "Q4": (12, 31)}
+FORMER_SYMBOLS = {}
 
 
 def date_patterns(year, month, day):
@@ -40,7 +41,7 @@ def date_patterns(year, month, day):
             f"{day}{m} {year}", f"{year}-{month:02d}-{day:02d}"]
 
 
-def pdf_check(path, ticker, year, label):
+def pdf_check(path, ticker, year, label, end=None):
     full = subprocess.run(["pdftotext", "-layout", path, "-"], capture_output=True, text=True).stdout.split("\f")
     txt = "\n".join(full[:4])
     flat = re.sub(r"\s+", " ", txt)
@@ -56,13 +57,15 @@ def pdf_check(path, ticker, year, label):
     stmt_text = any(is_statement_page(pg) for pg in full[:20])
     early = [i for i in img if i <= 15] if not stmt_text else []
     scan_note = (f"{len(img)} of {n_pages} pages have no text layer" + (f" (incl. pages {','.join(map(str, early[:8]))} where the primary statements usually sit)" if early else "")
-                 + "; figures on those pages were taken from the XBRL file and checked visually where audited") if img else ""
+                 + "; figures on those pages were read from the page images (OCR, checked against the printed totals) and compared with the XBRL file where one exists") if img else ""
     if len(flat.strip()) < 200 and not stmt_text:
         return n_pages, "", "", "scanned: " + scan_note
     if len(flat.strip()) < 200:   # cover/auditor pages are images but the statements have text: search further
         flat = re.sub(r"\s+", " ", "\n".join(full[:14]))
     name_ok = any(k.lower() in flat.lower() for k in NAME_KEYS.get(ticker, []))
     mo, dd = PERIOD_END[label]
+    if end:   # non-December year-ends: the archive name carries the true period end
+        year, mo, dd = end[:4], int(end[5:7]), int(end[8:10])
     date_ok = any(p.lower() in flat.lower() for p in date_patterns(int(year), mo, dd))
     notes = [("scanned pages: " + scan_note)] if scan_note else []
     if not name_ok:
@@ -89,6 +92,8 @@ def _name_keys(out_sources):
                     if len(w) >= 4 and w.lower() not in STOPW:
                         words.add(w)
             NAME_KEYS[t] = sorted(words)
+            if cc.get("former_symbols"):   # e.g. the Nomu symbol of a company that moved to the Main Market
+                FORMER_SYMBOLS[t] = list(cc["former_symbols"])
 
 
 def main(src_dir, sector, meta_csv, out_sources, out_cov):
@@ -109,12 +114,13 @@ def main(src_dir, sector, meta_csv, out_sources, out_cov):
                 continue
             # archive names may carry a suffix: a time stamp (_t16-46-18), the XBRL period and year-end
             # (_XBRLperiod..._FYE-Mar2023) or a note that the exchange mislabelled the filing
-            m = re.match(r"(\d{4})_(Annual|Q1|Q2|Q3|Q4)_filed(\d{4}-\d{2}-\d{2})(?:_[A-Za-z0-9_.-]*?)?\.(pdf|xls)$", f)
+            # non-December year-ends: <year>_<label>_periodEnd<date>_FYE<dd-mm>_filed<date> (e.g. GO Telecom, CGS)
+            m = re.match(r"(\d{4})_(Annual|Q1|Q2|Q3|Q4)(?:_periodEnd(\d{4}-\d{2}-\d{2})_FYE\d{2}-\d{2})?_filed(\d{4}-\d{2}-\d{2})(?:_[A-Za-z0-9_.-]*?)?\.(pdf|xls)$", f)
             if not m:
                 rows.append({"source_id": f"{comp}/{f}", "sector": sector, "ticker": ticker, "file": f,
                              "status": "excluded", "status_reason": "unrecognised filename pattern"})
                 continue
-            year, label, filed, ext = m.groups()
+            year, label, pend, filed, ext = m.groups()
             r = {"source_id": f"{comp}/{f}", "sector": sector, "ticker": ticker, "file": f,
                  "period_label_in_name": f"{year} {label}", "filed": filed, "file_type": ext,
                  "exchange_url": ("https://www.saudiexchange.sa" + man[f]["url"]) if f in man else "",
@@ -130,18 +136,26 @@ def main(src_dir, sector, meta_csv, out_sources, out_cov):
                 if mm.get("parse_error") or not mm.get("entity_name"):
                     r["status"], r["status_reason"] = "unreadable", "XBRL file could not be read (also after LibreOffice re-save); PDF used instead"
                 else:
-                    if not mm.get("symbol", "").startswith(ticker):
+                    sym = mm.get("symbol", "")
+                    old = [s for s in FORMER_SYMBOLS.get(ticker, []) if sym.startswith(s)]
+                    if old:
+                        r["read_note"] = (r.get("read_note", "") + f" Filed under the former symbol {old[0]} (Nomu), before the transfer to the Main Market; same ISIN.").strip()
+                    elif not sym.startswith(ticker):
                         checks.append("SYMBOL MISMATCH")
-                    if not mm.get("end", "").startswith(year):
-                        checks.append("PERIOD YEAR MISMATCH")
-                    exp = PERIOD_END[label]
-                    if mm.get("end", "")[5:] != f"{exp[0]:02d}-{exp[1]:02d}":
-                        checks.append("PERIOD END MISMATCH")
+                    if pend:   # non-December year-end: compare with the period end in the archive name
+                        if mm.get("end", "") != pend:
+                            checks.append("PERIOD END MISMATCH")
+                    else:
+                        if not mm.get("end", "").startswith(year):
+                            checks.append("PERIOD YEAR MISMATCH")
+                        exp = PERIOD_END[label]
+                        if mm.get("end", "")[5:] != f"{exp[0]:02d}-{exp[1]:02d}":
+                            checks.append("PERIOD END MISMATCH")
                     r["status"] = "used" if not checks else "flagged"
                     r["status_reason"] = "; ".join(checks)
                 r["checks_done"] = "entity name, symbol, period start/end, assurance, currency, rounding read from XBRL filing-information block"
             else:
-                n_pages, name_ok, date_ok, note = pdf_check(os.path.join(comp_dir, f), ticker, year, label)
+                n_pages, name_ok, date_ok, note = pdf_check(os.path.join(comp_dir, f), ticker, year, label, pend)
                 r.update({"doc_type": "Financial statements PDF (" + ("annual, audited" if label == "Annual" else "interim, reviewed") + ")",
                           "pages": n_pages, "name_found_in_text": name_ok, "period_end_found_in_text": date_ok,
                           "status": "used" if not note else "used-with-flag", "status_reason": note,

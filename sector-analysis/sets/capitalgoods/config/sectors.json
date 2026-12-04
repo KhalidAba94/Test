@@ -1,0 +1,186 @@
+{
+ "CapitalGoods": {
+  "name": "Capital Goods",
+  "slug": "capitalgoods",
+  "template": "corporate",
+  "archive": "CapitalGoods",
+  "top_line": "REV",
+  "top_line_name": "Revenue",
+  "profit": "NI_ATTR",
+  "constituents": {
+   "1212": {
+    "name": "Astra Industrial Group",
+    "sub_industry": "Industrial holding (pharmaceuticals, specialty chemicals, steel, power)",
+    "short": "Astra"
+   },
+   "1214": {
+    "name": "Al Hassan Ghazi Ibrahim Shaker (Shaker)",
+    "sub_industry": "Air-conditioning and home appliances",
+    "short": "Shaker"
+   },
+   "1302": {
+    "name": "Bawan Co.",
+    "sub_industry": "Building, electrical and energy-sector products",
+    "short": "Bawan"
+   },
+   "1303": {
+    "name": "Electrical Industries Co. (EIC)",
+    "sub_industry": "Electrical equipment (transformers, switchgear)",
+    "short": "EIC"
+   },
+   "2040": {
+    "name": "Saudi Ceramic Co.",
+    "sub_industry": "Ceramic tiles, sanitary ware and water heaters",
+    "short": "Saudi Ceramic"
+   },
+   "2110": {
+    "name": "Saudi Cable Co.",
+    "sub_industry": "Power and telecom cables",
+    "short": "Saudi Cable"
+   },
+   "2160": {
+    "name": "Saudi Arabian Amiantit Co.",
+    "sub_industry": "Pipe systems",
+    "short": "Amiantit"
+   },
+   "2320": {
+    "name": "Al-Babtain Power and Telecommunications",
+    "sub_industry": "Transmission towers, poles and steel structures",
+    "short": "Al-Babtain"
+   },
+   "2370": {
+    "name": "Middle East Specialized Cables (MESC)",
+    "sub_industry": "Power and specialised cables",
+    "short": "MESC"
+   },
+   "4110": {
+    "name": "BATIC Investments and Logistics",
+    "sub_industry": "Security, cash logistics and transport services",
+    "short": "BATIC"
+   },
+   "4140": {
+    "name": "Saudi Industrial Export Co. (SIECO)",
+    "sub_industry": "Vehicle spare parts trading",
+    "short": "SIECO"
+   },
+   "4141": {
+    "name": "Al Omran Industrial Trading",
+    "sub_industry": "Plastic products and household goods",
+    "short": "Alomran"
+   },
+   "4142": {
+    "name": "Riyadh Cables Group",
+    "sub_industry": "Power and telecom cables",
+    "short": "Riyadh Cables"
+   },
+   "4144": {
+    "name": "Raoom Trading Co.",
+    "sub_industry": "Trading and manufacturing",
+    "short": "Raoom"
+   },
+   "4145": {
+    "name": "Al Obeikan Glass Co. (OGC)",
+    "sub_industry": "Float glass",
+    "short": "Obeikan Glass",
+    "former_symbols": [
+     "9531"
+    ]
+   },
+   "4146": {
+    "name": "Gas Arabian Services Co. (GAS)",
+    "sub_industry": "Gas equipment, technical and industrial services",
+    "short": "GAS",
+    "former_symbols": [
+     "9528"
+    ]
+   },
+   "4147": {
+    "name": "Consolidated Gruenenfelder Saady Holding (CGS)",
+    "sub_industry": "Refrigerated vehicle bodies and cold stores",
+    "short": "CGS",
+    "period_note": "Financial year ends on 31 March. Each fiscal year is shown under the calendar year holding most of its months: FY2023 = April 2023 to March 2024, FY2025 = April 2025 to March 2026. Its year-to-date to 30 September is six months (April to September), so it is left out of the sector's 9M totals.",
+    "period_labels": {
+     "FY2021": "31 Mar 2022",
+     "FY2022": "FY2022 (Apr 22–Mar 23)",
+     "FY2023": "FY2023 (Apr 23–Mar 24)",
+     "FY2024": "FY2024 (Apr 24–Mar 25)",
+     "FY2025": "FY2025 (Apr 25–Mar 26)",
+     "9M2025": "6M to Sep 2025",
+     "9M2026": "6M to Sep 2026"
+    },
+    "short_periods": {
+     "9M2025": 6,
+     "9M2026": 6
+    },
+    "fy_end": "03"
+   },
+   "4148": {
+    "name": "Alwasail Industrial Co.",
+    "sub_industry": "Plastic pipes and fittings",
+    "short": "Alwasail"
+   }
+  },
+  "table_metrics": [
+   "REV",
+   "GP",
+   "OPINC",
+   "EBITDA_C",
+   "EBITDA_U",
+   "NI_ATTR",
+   "CFO",
+   "CAPEX",
+   "FCF",
+   "DEBT",
+   "LEASE_LIAB",
+   "CASH",
+   "NET_DEBT",
+   "TA",
+   "EQ_ATTR"
+  ],
+  "ratios": {
+   "GP_M": [
+    "GP",
+    "REV_M",
+    "Gross margin"
+   ],
+   "EBITDA_M": [
+    "EBITDA_C",
+    "REV_M",
+    "EBITDA margin (calculated)"
+   ],
+   "EBITDA_M_U": [
+    "EBITDA_U",
+    "REV_M",
+    "EBITDA margin excl. identified one-offs"
+   ],
+   "OP_M": [
+    "OPINC",
+    "REV_M",
+    "Operating margin"
+   ],
+   "NET_M": [
+    "NI_ATTR",
+    "REV_M",
+    "Net margin (attributable)"
+   ],
+   "ROE": [
+    "NI_ATTR",
+    "avg:EQ_ATTR",
+    "Return on equity (attributable; YTD annualised)"
+   ],
+   "CAPEX_INT": [
+    "CAPEX",
+    "REV_M",
+    "Capex / revenue"
+   ],
+   "ND_EBITDA": [
+    "NET_DEBT",
+    "ann:EBITDA_C",
+    "Net debt / EBITDA (x; 9M EBITDA annualised)"
+   ]
+  },
+  "classification_note": "Constituents = the 18 companies the Saudi Exchange classifies in Capital Goods at the analysis date, which matches the archive's folder and coverage index. Obeikan Glass moved from Nomu to the Main Market in July 2025; its earlier Nomu filings are used. CGS's year ends on 31 March: its fiscal year is shown under the calendar year that holds most of its months (e.g. April 2025 to March 2026 = FY2025), and its year-to-date to 30 September is six months, so it is left out of the sector's 9M totals.",
+  "code": "CAP",
+  "fy2021_balance_only": true
+ }
+}

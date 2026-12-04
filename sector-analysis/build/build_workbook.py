@@ -324,7 +324,9 @@ def build_company(wb, sector, t, cfg, ds, narr, adj_rows, facts_idx, sheetname, 
     cinfo = ds["companies"][t]
     top = cfg["top_line"]
     yl = cfg.get("ytd_label", "9M")   # REIT group: H1 (half-yearly fund reports)
-    fy_end = (facts_idx.get((t, "FY2025", top)) or {}).get("period_end", "") or "2025-12-31"
+    # year-end month: from the FY2025 top-line fact; a company read only from PDFs has no period_end, so config "fy_end" (month) is used
+    fy_end = ((facts_idx.get((t, "FY2025", top)) or {}).get("period_end", "")
+              or ("2025-%s-31" % cfg["constituents"].get(t, {}).get("fy_end", "12")))
     ytd_m = {p: int(float((facts_idx.get((t, p, top)) or {}).get("period_months") or 9)) for p in ("9M2025", "9M2026")}
     # true length of every period column: 9M slots as above; a short financial year (e.g. a 9-month transition year) is annualised too
     pmon = dict(ytd_m, **{p: int(float((facts_idx.get((t, p, top)) or {}).get("period_months") or 12)) for p in ("FY2022", "FY2023", "FY2024", "FY2025")})
