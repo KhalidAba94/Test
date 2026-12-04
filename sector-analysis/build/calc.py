@@ -12,6 +12,7 @@ from typing import Iterable
 
 NM = "n.m."   # not meaningful (non-positive or immaterial base, or sign change)
 MIN_BASE = 10.0   # SAR m: growth, CAGR and revenue-based ratios on a smaller base are not meaningful
+MIN_EBITDA_MARGIN = 0.01   # net debt / EBITDA is not meaningful when EBITDA is below 1% of revenue (close to zero for the company's size)
 NA = None     # missing input
 
 

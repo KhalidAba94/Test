@@ -87,10 +87,13 @@ def main(sectors_json, out_json, *facts_csvs):
                     return calc.NM   # a return on zero or negative average equity (or assets) is not meaningful
             elif d_m.startswith("ann:"):
                 # stock over flow (e.g. net debt / EBITDA): the YTD flow is annualised
-                d = v(t, p, d_m[4:])
-                d = calc.annualise(d, ytd_true.get((t, p)) or short_fy.get((t, p)) or MONTHS[p]) if d is not None else None
+                d0 = v(t, p, d_m[4:])
+                d = calc.annualise(d0, ytd_true.get((t, p)) or short_fy.get((t, p)) or MONTHS[p]) if d0 is not None else None
                 if n is not None and d is not None and d < calc.MIN_BASE:
                     return calc.NM   # a multiple of negative, zero or immaterial (< SAR 10m a year) EBITDA is not meaningful
+                base = v(t, p, "REV_M") if v(t, p, "REV_M") is not None else v(t, p, "REV")
+                if n is not None and d0 is not None and base and base > 0 and d0 < calc.MIN_EBITDA_MARGIN * base:
+                    return calc.NM   # EBITDA below 1% of revenue: close to zero for the company's size
             else:
                 d = v(t, p, d_m)
             if n is None or d is None or d == 0:
@@ -181,7 +184,7 @@ def main(sectors_json, out_json, *facts_csvs):
             for rk, spec in sc["ratios"].items():
                 res[rk] = {}
                 for p in ALLP:
-                    nsum = dsum = 0.0
+                    nsum = dsum = 0.0; bsum, esum = [0.0], [0.0]   # margin base and raw EBITDA of the companies used (net debt / EBITDA floor)
                     used = []
                     for t in tk:
                         n_m, d_m = spec[0], spec[1]
@@ -200,11 +203,15 @@ def main(sectors_json, out_json, *facts_csvs):
                         if n is None or d is None:
                             continue
                         nsum += n; dsum += d; used.append(t)
+                        if spec[1].startswith("ann:"):
+                            b0 = v(t, p, "REV_M") if v(t, p, "REV_M") is not None else v(t, p, "REV")
+                            e0 = v(t, p, spec[1][4:])
+                            bsum[0] += b0 or 0.0; esum[0] += e0 or 0.0
                     val = (nsum / dsum) if used and dsum else None
                     if val is not None and spec[1] in REVENUE_BASES and dsum < calc.MIN_BASE:
                         val = calc.NM
-                    if val is not None and spec[1].startswith("ann:") and dsum < calc.MIN_BASE:
-                        val = calc.NM   # multiple of negative or immaterial group EBITDA
+                    if val is not None and spec[1].startswith("ann:") and (dsum < calc.MIN_BASE or (bsum[0] > 0 and esum[0] < calc.MIN_EBITDA_MARGIN * bsum[0])):
+                        val = calc.NM   # multiple of negative or immaterial group EBITDA (or below 1% of group revenue)
                     if val is not None and spec[1].startswith("avg:") and dsum <= 0:
                         val = calc.NM   # return on zero or negative group equity
                     if used and cover(tk, used) < COVER:

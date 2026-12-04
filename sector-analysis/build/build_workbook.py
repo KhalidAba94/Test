@@ -285,7 +285,7 @@ OVERVIEW_NOTE = [""]   # guide: overview_note
 HAS_REIT = [False]   # any REIT template in the set (REIT wording in client text)
 
 
-def build_overview_banks(wb, ws, ds, comp_sheets):
+def build_overview_banks(wb, ws, ds, comp_sheets, cfg_all=None):
     """Bank variant of the Overview: income, efficiency, returns, credit cost and funding, linked to the bank pages."""
     cols = [UNIT[0].capitalize(), "Bank", "Ticker", "Total operating income FY2025 (SAR m)", "TOI growth FY2025", "TOI CAGR 2022–25",
             "Cost-to-income FY2025", "ROE on ordinary equity FY2025", "Cost of risk FY2025 (bp)", "Loans / deposits FY2025",
@@ -295,6 +295,8 @@ def build_overview_banks(wb, ws, ds, comp_sheets):
            10: ("x", "LDR", "F"), 11: ("v", "NI_ATTR", "F"), 12: ("g", "NI_ATTR", "F"), 13: ("v", "TOI", "K"), 14: ("v", "NI_ATTR", "J"),
            15: ("v", "NI_ATTR", "K")}
     fmts = [None, None, None, NUM, PCT, PCT, PCT, PCT, BP, PCT, NUM, PCT, PCT, NUM, PCT]
+    BANK_GKEY = {5: "TOI|FY2025", 12: "NI_ATTR|FY2025", 13: "TOI|9M2026", 15: "NI_ATTR|9M2026"}
+    tagw = {}   # columns widened to fit a tag
     r = 6
     for sector, S in ds.items():
         for t in S["tickers"]:
@@ -306,6 +308,9 @@ def build_overview_banks(wb, ws, ds, comp_sheets):
                     ra.get("COR", {}).get("FY2025"), ra.get("LDR", {}).get("FY2025"), sv("NI_ATTR", "FY2025"),
                     g.get("NI_ATTR", {}).get("FY2025/FY2024"), g.get("TOI", {}).get("9M2026/9M2025"), sv("NI_ATTR", "9M2026"),
                     g.get("NI_ATTR", {}).get("9M2026/9M2025")]
+            ccfg = ((cfg_all or {}).get(sector, {}).get("constituents") or {}).get(t, {})
+            gn = ccfg.get("growth_notes", {})   # a visible tag and a comment on a growth figure (e.g. a base effect)
+            flag = ccfg.get("overview_flag")    # a known distortion of the 9M comparison: " *" on the 9M columns
             for i, (v, fm) in enumerate(zip(vals, fmts), start=1):
                 lk = None
                 if t in CROW and i in src:
@@ -316,13 +321,21 @@ def build_overview_banks(wb, ws, ds, comp_sheets):
                         lk = f"=IF('{sh}'!{col}{row}=\"\",\"\",'{sh}'!{col}{row})"
                 cell = ws.cell(row=r, column=i, value=lk if lk else v)
                 cell.font = f(size=9)
+                tg = " *" if flag and i >= 13 else ""
+                g = gn.get(BANK_GKEY.get(i, "-"))
+                if g and g.get("tag"):
+                    tg += f' ({g["tag"]})'
+                    tagw[i] = max(tagw.get(i, 0), 7 + len(tg))
                 if fm:
-                    cell.number_format = fm
+                    cell.number_format = fm if not tg else ";".join(f'{x}"{tg}"' for x in fm.split(";")) + f';@"{tg}"'
+                tips = ([flag] if flag and i >= 13 else []) + ([g["text"]] if g else [])
+                if tips and v is not None:
+                    cell.comment = Comment(" ".join(tips), "analysis")
             ws.cell(row=r, column=2).hyperlink = f"#'{comp_sheets[t]}'!A1"
             ws.cell(row=r, column=2).font = f(color="0563C1", underline="single", size=9)
             r += 1
     for i, w in enumerate([12, 30, 8, 15, 11, 11, 12, 13, 12, 12, 13, 12, 12, 13, 12], start=1):
-        ws.column_dimensions[get_column_letter(i)].width = w
+        ws.column_dimensions[get_column_letter(i)].width = max(w, tagw.get(i, 0))
     ws.freeze_panes = "D6"
     ws.auto_filter.ref = f"A5:{get_column_letter(len(cols))}{r - 1}"
     if OVERVIEW_NOTE[0]:
@@ -346,11 +359,12 @@ def build_overview(wb, ds, comp_sheets, cfg_all=None):
           + "n.m. = not meaningful (see How_to_read); blank = not available. 9M 2026 is compared only with 9M 2025.")
     rt = (lambda s: s) if any_reit else (lambda s: s.split(" (REIT")[0].replace("; REIT: FFO", ""))
     if ds and all(S["config"].get("template") == "bank" for S in ds.values()):
-        return build_overview_banks(wb, ws, ds, comp_sheets)
+        return build_overview_banks(wb, ws, ds, comp_sheets, cfg_all)
     cols = [UNIT[0].capitalize(), "Company", "Ticker", "Revenue FY2025 (SAR m)", "Revenue growth FY2025", "Revenue CAGR 2022–25", rt("EBITDA margin FY2025 (REIT: FFO margin)"),
             "Net margin FY2025", "ROE FY2025", rt("Net debt / EBITDA FY2025 (REIT: LTV)"), "Net profit FY2025 (SAR m)",
             rt("Free cash flow FY2025 (SAR m; REIT: FFO)"), "Revenue growth 9M 2026", "Net profit 9M 2026 (SAR m)", "Net profit growth 9M 2026"]
     header_row(ws, 5, cols)
+    tagw = {}   # columns widened to fit a tag
     r = 6
     for sector, S in ds.items():
         reit = S["config"].get("template") == "reit"
@@ -411,6 +425,7 @@ def build_overview(wb, ds, comp_sheets, cfg_all=None):
                 g = gn.get({5: "REV|FY2025", 13: "REV|9M2026", 15: "NI_ATTR|9M2026"}.get(i, "-"))
                 if g and g.get("tag"):
                     tg += f' ({g["tag"]})'
+                    tagw[i] = max(tagw.get(i, 0), 7 + len(tg))
                 if fm and (lk or isinstance(v, (int, float))):
                     cell.number_format = fm if not tg else ";".join(f'{x}"{tg}"' for x in fm.split(";")) + f';@"{tg}"'
                 tips = (tip if i >= 13 else []) + ([g["text"]] if g else [])
@@ -421,7 +436,7 @@ def build_overview(wb, ds, comp_sheets, cfg_all=None):
             r += 1
     wide = any(g.get("tag") for c0 in (cfg_all or {}).values() if isinstance(c0, dict) for x in (c0.get("constituents") or {}).values() for g in (x.get("growth_notes") or {}).values())
     for i, w in enumerate([22, 30, 8, 14, 12, 12, 14, 11, 11, 14, 13, 14, 12, 13, 18 if wide else 12], start=1):
-        ws.column_dimensions[get_column_letter(i)].width = w
+        ws.column_dimensions[get_column_letter(i)].width = max(w, tagw.get(i, 0))   # a tagged column is widened to fit its tag
     ws.freeze_panes = "D6"
     ws.auto_filter.ref = f"A5:{get_column_letter(len(cols))}{r - 1}"
     if OVERVIEW_NOTE[0]:   # a note under the table (e.g. treatments that affect comparability), one merged row
@@ -608,7 +623,10 @@ def build_company(wb, sector, t, cfg, ds, narr, adj_rows, facts_idx, sheetname, 
             if avg == "ann":
                 d = f"({col}{rowmap[den]}" + (f"*12/{pmon[p]})" if pmon[p] != 12 else ")")
                 cond = f"AND(ISNUMBER({col}{rowmap[den]}),ISNUMBER({col}{rowmap[num]}))"
-                ws[f"{col}{r}"] = f'=IF({cond},IF({d}>=10,{n}/{d},"n.m."),"")'
+                bk = "REV_M" if "REV_M" in rowmap else ("REV" if "REV" in rowmap else None)
+                # n.m. when (annualised) EBITDA is below SAR 10m, or below 1% of revenue (close to zero for the company's size)
+                small = f"OR({d}<10,AND(N({col}{rowmap[bk]})>0,{col}{rowmap[den]}<0.01*N({col}{rowmap[bk]})))" if bk else f"{d}<10"   # N(): AND/OR evaluate every argument, so a blank base must not raise #VALUE!
+                ws[f"{col}{r}"] = f'=IF({cond},IF({small},"n.m.",{n}/{d}),"")'
                 ws[f"{col}{r}"].number_format = XF
                 ws[f"{col}{r}"].font = f(size=9)
                 if p.startswith("9M"):
@@ -1054,7 +1072,10 @@ def build_sector(wb, sector, cfg, ds, narr, comp_sheets):
                     ws[f"{col}{r}"] = f'=IFERROR(({num}){ann}/({den})*10000,"")'
                     ws[f"{col}{r}"].number_format = BP
                 elif annd:
-                    ws[f"{col}{r}"] = f'=IFERROR(IF({used_n}=0,"",IF({cov(mk, excl)}<0.75,"n.a.",IF(({den})<10,"n.m.",({num})/({den})))),"")'
+                    bk = "REV_M" if "REV_M" in mat else ("REV" if "REV" in mat else None)
+                    # n.m. when group EBITDA (annualised) is below SAR 10m, or below 1% of the same companies' revenue
+                    small = (f"OR(({den})<10,SUMPRODUCT({mk},{rng(dm, p)})<0.01*SUMPRODUCT({mk},{rng(bk, p)}))" if bk else f"({den})<10")
+                    ws[f"{col}{r}"] = f'=IFERROR(IF({used_n}=0,"",IF({cov(mk, excl)}<0.75,"n.a.",IF({small},"n.m.",({num})/({den})))),"")'
                     ws[f"{col}{r}"].number_format = XF
                 elif avg:
                     ws[f"{col}{r}"] = f'=IFERROR(IF({used_n}=0,"",IF({cov(mk, excl)}<0.75,"n.a.",IF(({den})<=0,"n.m.",({num}){ann}/({den})))),"")'

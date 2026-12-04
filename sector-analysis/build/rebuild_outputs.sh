@@ -15,6 +15,7 @@ done < <(python3 "$HERE/sectors.py" "$ROOT" slug)
 python3 "$HERE/coverage.py" "$ROOT"
 (cd "$HERE" && python3 build_workbook.py "$ROOT" "$ROOT/output/$WB")
 python3 "$RECALC" "$ROOT/output/$WB" 300 | head -5
+python3 "$HERE/clean_props.py" "$ROOT/output/$WB"
 python3 "$HERE/check_workbook.py" "$ROOT" "$ROOT/output/$WB" | tail -3
 python3 "$HERE/review_log.py" "$ROOT" | tail -1
 if [ -z "${SA_SKIP_WEB:-}" ]; then python3 "$HERE/build_web.py" "$ROOT" "$ROOT/output/index.html" ${ARTIFACT_OUT:-}; fi
