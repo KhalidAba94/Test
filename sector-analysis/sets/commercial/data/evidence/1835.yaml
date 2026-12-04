@@ -221,6 +221,33 @@ one_offs:
   source: 1835_TAMKEEN/2026_Q3_filed2026-11-04.pdf
   page: 8
   quote: Lease contracts adjustments (23,848) -
+- period: FY2025
+  item: Gain from sales of property and equipment
+  amount: 0.002
+  unit: SAR m
+  pnl_line: Other non-operating income, net
+  recurring: false
+  source: 1835_TAMKEEN/2025_Annual_filed2026-02-18.pdf
+  page: 30
+  quote: Gain from sales of property and equipment 2,130 9,559,257
+- period: 9M2025
+  item: Loss from sale of property and equipment
+  amount: -0.097
+  unit: SAR m
+  pnl_line: Other non-operating income, net (cash-flow adjustment)
+  recurring: false
+  source: 1835_TAMKEEN/2026_Q3_filed2026-11-04.pdf
+  page: 8
+  quote: (Gain) Loss from sale of property and equipment (1,178) 97,174
+- period: 9M2026
+  item: Gain from sale of property and equipment
+  amount: 0.001
+  unit: SAR m
+  pnl_line: Other non-operating income, net ('Others'; cash-flow adjustment)
+  recurring: false
+  source: 1835_TAMKEEN/2026_Q3_filed2026-11-04.pdf
+  page: 8
+  quote: (Gain) Loss from sale of property and equipment (1,178) 97,174
 restatements:
 - period_restated: FY2022
   item: Operating cash flow 54.22 (FY2022 annual p.8) to 53.62; lease payments in financing 3.70 to 3.09
@@ -396,15 +423,16 @@ special_extractions:
   quote: Gain from Murabaha term deposits 10,240,163 11,504,753
   note: The annual finance income line includes realised FVTPL gains (company's own definition, kept); the interim finance income line
     is Murabaha profit only, and interim FVTPL results sit in other non-operating income (registered as one-offs).
-- table: Items reviewed and kept in EBITDA (not one-offs)
+- table: Small equipment disposal results (registered as one-offs)
   values:
     small_gain_loss_on_disposal_of_equipment: {FY2025: 0.002, 9M2025: -0.097, 9M2026: 0.001}
   unit: SAR m
   source: 1835_TAMKEEN/2025_Annual_filed2026-02-18.pdf p.30; 1835_TAMKEEN/2025_Q3_filed2025-11-06.pdf p.20; 1835_TAMKEEN/2026_Q3_filed2026-11-04.pdf
     p.8
   quote: (Gain) Loss from sale of property and equipment (1,178) 97,174
-  note: Small equipment and vehicle disposals in the ordinary course (carrying amount 0.40 disposed in 9M 2025), treated as routine;
-    the FY2024 land sale is the only disposal registered as a one-off.
+  note: Small equipment and vehicle disposals (carrying amount 0.40 disposed in 9M 2025). All gains and losses on disposals of property
+    and equipment are registered as one-offs (coordinator decision), with the FY2024 land sale. FY2022 shows proceeds of 0.002 but no
+    gain or loss line; FY2023 had no disposals.
 open_questions:
 - The 9M 2024 error correction is given twice with different amounts (FY2024 annual note 35, net profit 62.31; 2025 Q3 interim note
   26, 62.70 with an added DBO remeasurement); neither filing reconciles the two.

@@ -287,6 +287,60 @@ one_offs:
   source: 1834_SMASCO/2026_Q3_filed2026-11-12.pdf
   page: 8
   quote: (Gain) / loss on the derecognition of right of use assets and lease liabilities (27,084) 791,461
+- period: FY2022
+  item: Gain on disposals of property and equipment
+  amount: 5.378
+  unit: SAR m
+  pnl_line: Other income, net
+  recurring: false
+  source: 1834_SMASCO/2023_Annual_filed2024-06-11.pdf
+  page: 39
+  quote: Gains on disposals of property and equipment 2,853,486 5,378,218
+- period: FY2023
+  item: Gain on disposals of property and equipment
+  amount: 2.853
+  unit: SAR m
+  pnl_line: Other income, net
+  recurring: false
+  source: 1834_SMASCO/2023_Annual_filed2024-06-11.pdf
+  page: 39
+  quote: Gains on disposals of property and equipment 2,853,486 5,378,218
+- period: FY2024
+  item: Gain on disposals of property and equipment and assets classified as held for sale
+  amount: 0.977
+  unit: SAR m
+  pnl_line: Other income, net
+  recurring: false
+  source: 1834_SMASCO/2025_Annual_filed2026-04-09.pdf
+  page: 42
+  quote: '(Loss) / gain on disposals of property and equipment and assets classified as held for sale (68,041) 976,702'
+- period: FY2025
+  item: Loss on disposals of property and equipment and assets classified as held for sale
+  amount: -0.068
+  unit: SAR m
+  pnl_line: Other income, net
+  recurring: false
+  source: 1834_SMASCO/2025_Annual_filed2026-04-09.pdf
+  page: 42
+  quote: '(Loss) / gain on disposals of property and equipment and assets classified as held for sale (68,041) 976,702'
+- period: 9M2025
+  item: Loss on sale of property and equipment
+  amount: -0.122
+  unit: SAR m
+  pnl_line: Other income, net (cash-flow adjustment)
+  recurring: false
+  source: 1834_SMASCO/2026_Q3_filed2026-11-12.pdf
+  page: 8
+  quote: (Gain) / loss on sale of property and equipment (1,593,152) 122,089
+- period: 9M2026
+  item: Gain on sale of property and equipment
+  amount: 1.593
+  unit: SAR m
+  pnl_line: Other income, net (cash-flow adjustment)
+  recurring: false
+  source: 1834_SMASCO/2026_Q3_filed2026-11-12.pdf
+  page: 8
+  quote: (Gain) / loss on sale of property and equipment (1,593,152) 122,089
 restatements:
 - period_restated: FY2022
   item: Revenue, cost of revenue, selling and marketing, G&A and other income reclassified (revenue 1,839.89 to 1,839.45; cost of
@@ -478,15 +532,14 @@ special_extractions:
   quote: Residence fees and government work permits 245,941,699 215,029,163
 - table: Items reviewed and kept in EBITDA (not one-offs)
   values:
-    gain_loss_on_disposal_of_property_and_equipment: {FY2022: 5.38, FY2023: 2.85, FY2024: 0.98, FY2025: -0.07, 9M2025: -0.12, 9M2026: 1.59}
     hrdf_support_in_other_income: {FY2022: 2.13}
     ifrs16_contracts_adjustments_effect_gain: {FY2022: 1.95}
   unit: SAR m
   source: 1834_SMASCO/2022_Annual_filed2024-06-11.pdf p.31; 1834_SMASCO/2025_Annual_filed2026-04-09.pdf p.30, p.42; 1834_SMASCO/2026_Q3_filed2026-11-12.pdf
     p.8
   quote: IFRS 16 contracts adjustments effect 1,953,377 -
-  note: Disposals are mainly vehicles (FY2024 vehicle disposals 7.27 of 7.64 at cost, FY2025 annual p.30) and recur every year, so
-    they are treated as routine. HRDF support is recurring government support. The FY2022 IFRS 16 item is unexplained (open question).
+  note: Gains and losses on disposals of property and equipment (mainly vehicles; FY2024 vehicle disposals 7.27 of 7.64 at cost,
+    FY2025 annual p.30) are registered as one-offs in every period (coordinator decision, consistent with Utilities). HRDF support is recurring government support. The FY2022 IFRS 16 item is unexplained (open question).
 - table: Murabaha deposit income (FIN_INC, inside 'Other income, net' on the face)
   values: {FY2022: 1.39, FY2023: 14.93, FY2024: 11.87, FY2025: 12.81, 9M2025: 9.52, 9M2026: 10.17}
   unit: SAR m
@@ -499,4 +552,5 @@ open_questions:
   filings do not say whether the 1.95 is a lease-modification gain, so it is kept in EBITDA (FY2022 annual p.31).
 - The individuals segment's gross profit fell from 108.8 (FY2023 as re-presented) to 38.1 in FY2024 and recovered to 101.4 in FY2025;
   the filings do not explain the swing (FY2024 annual p.44; FY2025 annual p.44).
-- The 9M 2026 gain on disposal of property and equipment (1.59) is larger than in earlier periods; the interim does not name the assets.
+- The 9M 2026 gain on disposal of property and equipment (1.59, registered as a one-off) is larger than in earlier periods; the interim
+  does not name the assets.

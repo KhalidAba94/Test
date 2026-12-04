@@ -134,7 +134,8 @@ profit_and_margin:
     driver: >-
       Revenue fell 20.6% to SAR 573.0m and gross profit to SAR 20.7m; gross margin 3.6%. Selling and administrative costs stayed at SAR
       104.3m (SAR 101.4m) as revenue fell, and expected credit losses were SAR 11.8m. EBITDA was a loss of SAR 43.8m; EBITDA margin -7.6%.
-      It includes SAR 2.7m of one-offs (insurance proceeds and a lease gain). Goodwill impairment of SAR 110.0m and plant impairment of
+      It includes one-offs netting to a SAR 1.3m charge: SAR 2.7m of gains (insurance proceeds, a lease gain) and a SAR 4.0m loss on
+      selling plant. Goodwill impairment of SAR 110.0m and plant impairment of
       SAR 10.1m (outside EBITDA) took our operating loss to SAR 214.8m; operating margin -37.5%. Finance costs fell to SAR 47.1m; SAR 110m of
       bank debt had been settled with land in December 2024. Zakat and tax were SAR 5.5m, mostly the reversal of the FY2024 deferred tax asset.
       The net loss was SAR 267.3m; net margin -46.7%. The company reports a segment loss of SAR 134.2m in packaging and SAR 4.5m in
@@ -154,7 +155,7 @@ profit_and_margin:
       Revenue from continuing operations fell 26.4% to SAR 307.0m and gross profit to SAR 7.7m (SAR 18.1m); gross margin 2.5% (4.3%).
       The third quarter alone had a gross loss of SAR 1.6m. Selling and administrative costs were cut to SAR 50.7m (SAR 69.4m). Plant
       impairment was SAR 12.6m (SAR 5.0m), about SAR 5m of it on the CUPCO lines sold in October. EBITDA was SAR 23.3m only because it
-      includes the SAR 31.35m gain on converting the Alinma loan into shares; without the gain we calculate EBITDA of SAR -8.1m. Our
+      includes the SAR 31.35m gain on converting the Alinma loan into shares; excluding it and a SAR 1.0m loss on selling plant, we calculate EBITDA of SAR -7.1m. Our
       operating loss was SAR 22.9m; operating margin -7.5%. Finance costs fell to SAR 26.1m (SAR 34.6m) and no zakat was charged. City
       Pack lost SAR 0.3m after a SAR 0.6m gain on its sale. The net loss was SAR 49.4m (SAR 96.1m); net margin -16.1%.
     source: 4270_SPPC/2026_Q3_filed2026-11-15.pdf p.5 (P&L), p.16-17 (segments, City Pack), p.21 (conversion), p.26 (CUPCO)
@@ -188,6 +189,42 @@ profit_and_margin:
     source: 4270_SPPC/2026_Q3_filed2026-11-15.pdf p.5, p.21
     tax_nci: 'No zakat or tax charged in 9M 2026 and the effect is not disclosed; no minority interests: not determinable, profit kept as
       reported'
+  - item: Gain on disposal of property and equipment
+    period: FY2022
+    amount_sar_m: 0.236
+    line: Other income (note 24)
+    source: 4270_SPPC/2022_Annual_filed2023-03-29.pdf p.12
+    tax_nci: 'Zakat and tax effect not disclosed; subsidiaries wholly owned, no minority interests: not determinable, profit kept as reported'
+  - item: Loss on disposal of property and equipment
+    period: FY2023
+    amount_sar_m: 0.245
+    line: Other income (note 24)
+    source: 4270_SPPC/2023_Annual_filed2024-03-27.pdf p.51
+    tax_nci: 'Zakat and tax effect not disclosed; subsidiaries wholly owned, no minority interests: not determinable, profit kept as reported'
+  - item: Loss on disposal of property and equipment
+    period: FY2024
+    amount_sar_m: 0.097
+    line: Other income
+    source: 4270_SPPC/2024_Annual_filed2025-03-27.pdf p.51
+    tax_nci: 'Zakat and tax effect not disclosed; subsidiaries wholly owned, no minority interests: not determinable, profit kept as reported'
+  - item: Loss on disposal of property and equipment
+    period: FY2025
+    amount_sar_m: 3.969
+    line: Other income (note 25)
+    source: 4270_SPPC/2025_Annual_filed2026-03-30.pdf p.54
+    tax_nci: 'Zakat and tax effect not disclosed; subsidiaries wholly owned, no minority interests: not determinable, profit kept as reported'
+  - item: Loss on disposal of property and equipment
+    period: 9M2025
+    amount_sar_m: 3.736
+    line: Not named on the face (cash-flow adjustment)
+    source: 4270_SPPC/2026_Q3_filed2026-11-15.pdf p.6
+    tax_nci: 'Zakat and tax effect not disclosed; subsidiaries wholly owned, no minority interests: not determinable, profit kept as reported'
+  - item: Loss on disposal of property and equipment
+    period: 9M2026
+    amount_sar_m: 0.98
+    line: Not named on the face (cash-flow adjustment)
+    source: 4270_SPPC/2026_Q3_filed2026-11-15.pdf p.6
+    tax_nci: 'Zakat and tax effect not disclosed; subsidiaries wholly owned, no minority interests: not determinable, profit kept as reported'
 developments:
 - date: '2023'
   category: financing
@@ -300,10 +337,12 @@ data_notes:
   84.9m). The shareholder's non-interest advance against future printing services is outside DEBT: the amount due to it was SAR 45.06m
   at 30 Sep 2026 (SAR 31.34m at end-2025), note 14, p.24.
 - >-
-  One-offs and EBITDA excluding one-offs (we calculate): FY2025 SAR -46.5m (one-offs SAR 2.7m: insurance proceeds SAR 2.65m, lease gain
-  SAR 0.05m), margin -8.1%; 9M 2026 SAR -8.1m (conversion gain SAR 31.35m), margin -2.6%. No one-offs are registered for FY2023, FY2024
-  or 9M 2025. Losses on selling plant and equipment (FY2025 SAR 3.97m, 9M 2025 SAR 3.74m, 9M 2026 SAR 0.98m on proceeds of SAR 16.2m)
-  recur every year, the assets are not named, and they are kept in EBITDA.
+  One-offs and EBITDA excluding one-offs (we calculate): FY2022 SAR 82.4m (gain on selling plant SAR 0.24m), FY2023 SAR 25.4m (loss
+  SAR 0.25m), FY2024 SAR -15.1m (loss SAR 0.10m), FY2025 SAR -42.5m (net charge SAR 1.27m: insurance proceeds SAR 2.65m and lease gain
+  SAR 0.05m, less a SAR 3.97m loss on selling plant), 9M 2025 SAR -11.8m (loss on selling plant SAR 3.74m), 9M 2026 SAR -7.1m (net gain
+  SAR 30.37m: conversion gain SAR 31.35m less a SAR 0.98m loss on selling plant); margins 8.2%, 3.3%, -2.1%, -7.4%, -2.8% and -2.3%.
+  Gains and losses on disposing of plant and equipment are one-offs whatever their size; the 9M figures come from a cash-flow statement
+  that combines continuing and discontinued operations.
 - >-
   Impairments of goodwill, plant and other non-financial assets are outside EBITDA: FY2023 SAR 35.0m, FY2024 SAR 75.9m, FY2025 SAR
   120.1m, 9M 2025 SAR 5.0m, 9M 2026 SAR 12.6m. Goodwill left at end-2025 was SAR 174.9m. Expected credit losses on receivables stay in
