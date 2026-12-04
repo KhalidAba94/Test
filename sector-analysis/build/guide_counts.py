@@ -13,6 +13,7 @@ chk = collections.Counter(r["status"] for f in glob.glob(f"{W}/stageA/checks_*.c
 tot = sum(chk.values())
 ncomp = len(glob.glob(f"{W}/stageA/checks_*.csv"))
 facts = [r for s in sectors.load(root) for r in csv.DictReader(open(os.path.join(root, "data", s["slug"], "facts.csv")))]
+facts = [r for r in facts if r.get("value_sar_m") not in ("", None)]   # as the Data sheet: a fact without a value is not a figure
 disc = sum(1 for r in facts if r["provenance"] in ("D", "R"))
 calc = sum(1 for r in facts if r["provenance"] == "C")
 tr = list(csv.DictReader(open(f"{root}/data/trace/full_trace.csv")))
