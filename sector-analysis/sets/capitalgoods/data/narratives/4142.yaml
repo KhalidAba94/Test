@@ -1,0 +1,323 @@
+ticker: '4142'
+headline: 'Riyadh Cables grew revenue 15.9% a year from SAR 6,852m (FY2022) to SAR 10,674m (FY2025) and by 12.5% in 9M 2026 (SAR 8,926m), and its EBITDA
+  margin rose from 7.6% to 12.7% (12.9% in 9M 2026); attributable profit tripled to SAR 1,080m in FY2025. Metal prices move results both ways: futures outside
+  hedge accounting (a SAR 82.6m loss in FY2024, a SAR 56.1m gain in FY2025, a SAR 94.7m loss in 9M 2026) are treated as one-offs, while onerous-contract
+  provisions (SAR 465m charged in FY2025, SAR 127m reversed in 9M 2026) stay in EBITDA.'
+lfl_basis:
+  definition_used: 'Standard bridge on IFRS revenue as reported. Perimeter: Artikul Aziya Kabel (Uzbekistan, 51% from 28 Nov 2025) added a disclosed SAR
+    80.9m in FY2025, so organic growth was 17.6% against 18.5% reported (we calculate); its 9M 2026 revenue is not disclosed, so 9M 2026 organic growth
+    is not determinable. No other business was bought or sold (Qatar Cables went from 50% to 100% without a change of control and is not operating). FX
+    is not determinable: most foreign revenue is in the UAE (dirham pegged to the dollar), but the Egyptian, Iraqi, Kuwaiti and Uzbek units'' revenue by
+    currency is not given; translation differences in OCI were small (SAR 0.05m-1.0m a year). No hyperinflation accounting; no accounting change affecting
+    revenue. New capacity is not determinable: no plant, line or contract revenue is printed. Copper and aluminium prices pass through to selling prices
+    and are part of like-for-like growth, but no volumes are printed, so price and volume cannot be separated. For FY2023 and FY2024, organic growth equals
+    reported growth (14.2% and 15.1%).'
+  perimeter_changes:
+  - event: Artikul Aziya Kabel LLC (Uzbekistan), 51%, for SAR 147.7m
+    date: '2025-11-28'
+    effect: FY2025 revenue +SAR 80.89m (disclosed); 9M 2026 not disclosed (full-year pro forma about SAR 543m)
+    source: 4142_RIYADH_CABLES/2025_Annual_filed2026-03-29.pdf p.40-42
+  - event: 'Qatar Cables: remaining 50% bought; not operating'
+    date: '2025-04-17'
+    effect: no revenue; none identified
+    source: 4142_RIYADH_CABLES/2025_Annual_filed2026-03-29.pdf p.14
+  capacity_changes:
+  - event: High-voltage turnkey projects (revenue over time) rose from SAR 69.9m (FY2022) to SAR 318m (FY2024) and SAR 502m in 9M 2026
+    date: FY2022-9M2026
+    effect: project revenue is part of existing business; new capacity not determinable
+    source: 4142_RIYADH_CABLES/2023_Annual_filed2024-03-18.pdf p.50-51; 4142_RIYADH_CABLES/2025_Annual_filed2026-03-29.pdf p.52; 4142_RIYADH_CABLES/2026_Q3_filed2026-11-05.pdf
+      p.16
+  - event: Agreement with the Syrian Sovereign Fund to run Syrian Modern Cables (SAR 60m over 18 years)
+    date: '2026-01-14'
+    effect: no revenue by 30 Sep 2026
+    source: 4142_RIYADH_CABLES/2025_Annual_filed2026-03-29.pdf p.67; 4142_RIYADH_CABLES/2026_Q3_filed2026-11-05.pdf p.20
+  fx_exposure: Revenue outside Saudi Arabia was SAR 1,714m in FY2022 and FY2023, SAR 2,110m in FY2024, SAR 2,862m in FY2025 and SAR 3,472m in 9M 2026, mostly
+    in the UAE (SAR 2.2bn in FY2025; SAR 1,506m in 9M 2026), whose dirham is pegged to the dollar. Subsidiaries in Egypt, Iraq, Kuwait, Oman and, from November
+    2025, Uzbekistan use other currencies; their revenue is not disclosed, so the FX step is not determinable.
+  price_volume_support: Not determinable. No tonnes, kilometres or order backlog are printed. The filings give segment revenue (cables and wires, high voltage,
+    other), revenue inside and outside Saudi Arabia, over-time project revenue and a metal-price sensitivity (a 1% rise in copper and aluminium prices cuts
+    profit by SAR 11.2m, plus SAR 45.5m through the onerous-contract provision).
+  confidence: High for FY2025 perimeter (disclosed); Low for FX; not determinable for new capacity and for the 9M 2026 perimeter.
+  uncertain: How much of growth is metal prices rather than volumes; Artikul's 9M 2026 revenue.
+price_volume:
+- period: FY2023 vs FY2022
+  text: Revenue rose SAR 973m (+14.2%). Cables and wires rose 12.0% to SAR 7,582m and high-voltage project revenue to SAR 218m (SAR 69.9m). Revenue inside
+    Saudi Arabia rose 18.9% to SAR 6,112m; revenue outside was flat at SAR 1,714m. No volumes or prices are given.
+  basis: disclosed (segments, geography); split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 4142_RIYADH_CABLES/2023_Annual_filed2024-03-18.pdf p.50-51
+  refs:
+  - 4142-FY2023-REV
+  - 4142-FY2022-REV
+- period: FY2024 vs FY2023
+  text: Revenue rose SAR 1,182m (+15.1%). Cables and wires rose 14.0% to SAR 8,646m and high voltage 55.7% to SAR 339m. Inside Saudi Arabia +12.9% to SAR
+    6,897m; outside +23.1% to SAR 2,110m, mostly the UAE (about SAR 1.7bn).
+  basis: disclosed; split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 4142_RIYADH_CABLES/2025_Annual_filed2026-03-29.pdf p.55
+  refs:
+  - 4142-FY2024-REV
+  - 4142-FY2023-REV
+- period: FY2025 vs FY2024
+  text: Revenue rose SAR 1,666m (+18.5%), of which Artikul SAR 80.9m for one month. Cables and wires rose 20.5% to SAR 10,414m while high voltage fell to
+    SAR 231m (SAR 339m). Inside Saudi Arabia +13.3% to SAR 7,812m; outside +35.6% to SAR 2,862m, with the UAE at about SAR 2.2bn (SAR 1.7bn). One cables
+    customer was 19% of revenue.
+  basis: disclosed; split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 4142_RIYADH_CABLES/2025_Annual_filed2026-03-29.pdf p.42, p.52-55
+  refs:
+  - 4142-FY2025-REV
+  - 4142-FY2024-REV
+- period: 9M 2026 vs 9M 2025
+  text: Revenue rose SAR 991m (+12.5%). High-voltage revenue rose to SAR 583m (SAR 122m), mostly project revenue recognised over time (SAR 502m against
+    SAR 118m); cables and wires rose 6.8% to SAR 8,318m. Revenue inside Saudi Arabia fell 7.3% to SAR 5,454m while revenue outside rose 69.1% to SAR 3,472m;
+    UAE revenue was flat (SAR 1,506m), so the increase came from other markets, including Artikul (not separately disclosed). No customer exceeded 10% of
+    revenue.
+  basis: disclosed; split not determinable
+  confidence: High for the amounts; Artikul's share and the price/volume split are not determinable
+  source: 4142_RIYADH_CABLES/2026_Q3_filed2026-11-05.pdf p.16-18
+  refs:
+  - 4142-9M2026-REV
+  - 4142-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: Revenue +14.2% to SAR 7,825m. Gross profit rose 50.3% to SAR 973m and the gross margin to 12.4% (9.4%), although the onerous-contract provision
+      for metal prices was charged SAR 136m (a SAR 20.9m release in FY2022). Derivative gains of SAR 13.4m were under fair-value hedges and are kept. A
+      SAR 25.6m impairment of investment property is outside EBITDA, and the SAR 7.6m loss on disposing of equipment is a one-off. Our operating income
+      rose 41.5% to SAR 648m and EBITDA 41.8% to SAR 740m; EBITDA margin 9.5%. Excluding one-offs we calculate EBITDA rose 48.6% to SAR 747m (FY2022 SAR
+      503m, without SAR 20.6m of gains on selling investment property and investments). Finance costs were SAR 89.6m (re-presented without bank charges).
+      Attributable profit +47.2% to SAR 519m; net margin 6.6%; ROE 23.8%. Operating cash flow jumped to SAR 1,342m as supplier finance in payables rose
+      to SAR 1,010m (SAR 322m), and net debt fell to SAR 581m.
+    source: 4142_RIYADH_CABLES/2023_Annual_filed2024-03-18.pdf p.9, p.12, p.45-46, p.50; 4142_RIYADH_CABLES/2024_Annual_filed2025-03-17.pdf p.9, p.50
+    refs:
+    - 4142-FY2023-REV
+    - 4142-FY2023-GP
+    - 4142-FY2022-GP
+    - 4142-FY2023-OPINC
+    - 4142-FY2023-EBITDA_C
+    - 4142-FY2022-EBITDA_C
+    - 4142-FY2023-IMPAIR_CF
+    - 4142-FY2023-FIN_COST
+    - 4142-FY2023-NI_ATTR
+    - 4142-FY2023-CFO
+    - 4142-FY2023-NET_DEBT
+  - period: FY2024
+    driver: 'Revenue +15.1% to SAR 9,007m. Gross profit +32.3% to SAR 1,287m; gross margin 14.3%. Metal-price items: the onerous-contract provision charge
+      rose to SAR 226m (SAR 136m), inventory was written down by SAR 69.8m, and futures outside hedge accounting lost SAR 82.6m (a one-off). Credit losses
+      on receivables were SAR 23.4m and FX losses SAR 16.8m (kept). Our operating income rose 49.4% to SAR 968m and EBITDA 40.3% to SAR 1,038m; EBITDA margin
+      11.5%. Excluding one-offs (SAR 82.9m of losses) we calculate EBITDA rose 50.0% to SAR 1,121m. Attributable profit +57.4% to SAR 817m; net margin 9.1%;
+      ROE 33.5%. Operating cash flow was SAR 872m; net debt fell to SAR 350m (0.3x EBITDA), while supplier finance reached SAR 1,434m.'
+    source: 4142_RIYADH_CABLES/2025_Annual_filed2026-03-29.pdf p.9, p.12, p.54 (FY2024 columns); 4142_RIYADH_CABLES/2024_Annual_filed2025-03-17.pdf p.9,
+      p.46, p.50
+    refs:
+    - 4142-FY2024-REV
+    - 4142-FY2024-GP
+    - 4142-FY2024-OPINC
+    - 4142-FY2024-EBITDA_C
+    - 4142-FY2024-FIN_COST
+    - 4142-FY2024-NI_ATTR
+    - 4142-FY2024-CFO
+    - 4142-FY2024-NET_DEBT
+  - period: FY2025
+    driver: Revenue +18.5% to SAR 10,674m, including SAR 80.9m from Artikul for one month. Gross profit +34.7% to SAR 1,733m; gross margin 16.2%. The onerous-contract
+      provision charge doubled to SAR 465m and credit losses on receivables rose to SAR 151m (SAR 23.4m); against these, inventory write-downs of SAR 71.3m
+      were reversed and futures outside hedge accounting gained SAR 56.1m (a one-off). Other expenses of SAR 10.3m include a SAR 7.4m loss on equipment
+      disposals (a one-off) and SAR 2.9m of FX losses. Our operating income rose 30.9% to SAR 1,266m and EBITDA 30.2% to SAR 1,352m; EBITDA margin 12.7%.
+      Excluding one-offs we calculate EBITDA rose 16.3% to SAR 1,303m. Finance costs fell to SAR 75.4m (SAR 90.0m). Attributable profit +32.3% to SAR 1,080m;
+      net margin 10.1%; ROE 36.8%. Operating cash flow was SAR 969m; the group paid SAR 109m (net of cash acquired) for Artikul and SAR 60.1m to take over
+      a land lease, and net debt was SAR 385m (0.3x EBITDA).
+    source: 4142_RIYADH_CABLES/2025_Annual_filed2026-03-29.pdf p.9, p.12, p.40-44, p.50, p.54
+    refs:
+    - 4142-FY2025-REV
+    - 4142-FY2025-GP
+    - 4142-FY2025-OPINC
+    - 4142-FY2025-EBITDA_C
+    - 4142-FY2025-FIN_COST
+    - 4142-FY2025-NI_ATTR
+    - 4142-FY2025-CFO
+    - 4142-FY2025-NET_DEBT
+    - 4142-FY2025-SHARE_JV
+  - period: 9M2026
+    driver: 'Revenue +12.5% to SAR 8,926m. Gross profit rose only 4.7% to SAR 1,378m and the gross margin fell to 15.4% (16.6%). Metal-price items reversed:
+      futures at fair value lost SAR 94.7m (a SAR 63.5m gain in 9M 2025; both one-offs), while the onerous-contract provision was released by SAR 127m (a
+      SAR 310m charge in 9M 2025) and inventory write-downs of SAR 32.5m were reversed (SAR 9.2m). Credit losses fell to SAR 66.9m (SAR 129m). Our operating
+      income rose 12.8% to SAR 1,072m and EBITDA 14.3% to SAR 1,151m; EBITDA margin 12.9% (12.7%). Excluding one-offs we calculate EBITDA rose 31.9% to
+      SAR 1,246m (SAR 945m). Finance costs were SAR 63.0m (SAR 55.7m). Attributable profit +11.9% to SAR 914m; net margin 10.2%; ROE 36.3% (annualised).
+      Operating cash flow was SAR 356m (SAR 388m): inventories rose SAR 759m and receivables SAR 698m, against SAR 1,066m more payables (supplier finance
+      SAR 2,127m). Borrowings rose to SAR 1,179m and net debt to SAR 550m (0.4x annualised EBITDA).'
+    source: 4142_RIYADH_CABLES/2026_Q3_filed2026-11-05.pdf p.5, p.8, p.14-17
+    refs:
+    - 4142-9M2026-REV
+    - 4142-9M2025-REV
+    - 4142-9M2026-GP
+    - 4142-9M2026-OPINC
+    - 4142-9M2026-EBITDA_C
+    - 4142-9M2025-EBITDA_C
+    - 4142-9M2026-FIN_COST
+    - 4142-9M2025-FIN_COST
+    - 4142-9M2026-NI_ATTR
+    - 4142-9M2026-CFO
+    - 4142-9M2026-DEBT
+    - 4142-9M2026-NET_DEBT
+  one_offs:
+  - item: Gain on sale of investment properties (gain)
+    period: FY2022
+    amount_sar_m: 17.331
+    line: Other income (note 37)
+    source: 4142_RIYADH_CABLES/2023_Annual_filed2024-03-18.pdf p.50
+    tax_nci: 'Neither the zakat and income-tax effect nor the minority share is disclosed (minority interests took SAR -0.46m of FY2022 profit): not determinable,
+      profit kept as reported'
+  - item: Gain on sale of financial investments at FVOCI (gain)
+    period: FY2022
+    amount_sar_m: 3.274
+    line: Other income (note 37)
+    source: 4142_RIYADH_CABLES/2023_Annual_filed2024-03-18.pdf p.50
+    tax_nci: 'Neither the zakat and income-tax effect nor the minority share is disclosed (minority interests took SAR -0.46m of FY2022 profit): not determinable,
+      profit kept as reported'
+  - item: Losses on sale and disposal of property and equipment (loss)
+    period: FY2022
+    amount_sar_m: 1.977
+    line: Other expenses (note 38)
+    source: 4142_RIYADH_CABLES/2023_Annual_filed2024-03-18.pdf p.50
+    tax_nci: 'Neither the zakat and income-tax effect nor the minority share is disclosed (minority interests took SAR -0.46m of FY2022 profit): not determinable,
+      profit kept as reported'
+  - item: Losses on sale and disposal of property and equipment (loss)
+    period: FY2023
+    amount_sar_m: 7.633
+    line: Other expenses (note 38)
+    source: 4142_RIYADH_CABLES/2023_Annual_filed2024-03-18.pdf p.50
+    tax_nci: 'Neither the zakat and income-tax effect nor the minority share is disclosed (minority interests took SAR -0.28m of FY2023 profit): not determinable,
+      profit kept as reported'
+  - item: Losses on disposal of property and equipment (loss)
+    period: FY2024
+    amount_sar_m: 0.325
+    line: Other expenses (note 38)
+    source: 4142_RIYADH_CABLES/2025_Annual_filed2026-03-29.pdf p.54
+    tax_nci: 'Neither the zakat and income-tax effect nor the minority share is disclosed (minority interests took SAR 0.19m of FY2024 profit): not determinable,
+      profit kept as reported'
+  - item: Revaluation of financial derivatives (loss on metal futures outside hedge accounting) (loss)
+    period: FY2024
+    amount_sar_m: 82.589
+    line: Cost of revenue (futures outside hedge accounting; cash-flow adjustment)
+    source: 4142_RIYADH_CABLES/2025_Annual_filed2026-03-29.pdf p.12
+    tax_nci: 'Neither the zakat and income-tax effect nor the minority share is disclosed (minority interests took SAR 0.19m of FY2024 profit): not determinable,
+      profit kept as reported'
+  - item: Losses on disposal of property and equipment (loss)
+    period: FY2025
+    amount_sar_m: 7.356
+    line: Other expenses (note 38)
+    source: 4142_RIYADH_CABLES/2025_Annual_filed2026-03-29.pdf p.54
+    tax_nci: 'Neither the zakat and income-tax effect nor the minority share is disclosed (minority interests took SAR 4.41m of FY2025 profit): not determinable,
+      profit kept as reported'
+  - item: Revaluation of financial derivatives (gain on metal futures outside hedge accounting) (gain)
+    period: FY2025
+    amount_sar_m: 56.057
+    line: Cost of revenue (futures outside hedge accounting; cash-flow adjustment)
+    source: 4142_RIYADH_CABLES/2025_Annual_filed2026-03-29.pdf p.12
+    tax_nci: 'Neither the zakat and income-tax effect nor the minority share is disclosed (minority interests took SAR 4.41m of FY2025 profit): not determinable,
+      profit kept as reported'
+  - item: Loss on disposal of property and equipment (loss)
+    period: 9M2025
+    amount_sar_m: 0.735
+    line: Other income (expense) - net (note 16)
+    source: 4142_RIYADH_CABLES/2026_Q3_filed2026-11-05.pdf p.16
+    tax_nci: 'Neither the zakat and income-tax effect nor the minority share is disclosed (minority interests took SAR 0.22m of 9M2025 profit): not determinable,
+      profit kept as reported'
+  - item: Net gain on derivative instruments at fair value through profit or loss (gain)
+    period: 9M2025
+    amount_sar_m: 63.502
+    line: Cost of revenue (derivatives at fair value through profit or loss; cash-flow adjustment)
+    source: 4142_RIYADH_CABLES/2026_Q3_filed2026-11-05.pdf p.8
+    tax_nci: 'Neither the zakat and income-tax effect nor the minority share is disclosed (minority interests took SAR 0.22m of 9M2025 profit): not determinable,
+      profit kept as reported'
+  - item: Loss on disposal of property and equipment (loss)
+    period: 9M2026
+    amount_sar_m: 0.026
+    line: Other income (expense) - net (note 16)
+    source: 4142_RIYADH_CABLES/2026_Q3_filed2026-11-05.pdf p.16
+    tax_nci: 'Neither the zakat and income-tax effect nor the minority share is disclosed (minority interests took SAR 6.51m of 9M2026 profit): not determinable,
+      profit kept as reported'
+  - item: Net loss on derivative instruments at fair value through profit or loss (loss)
+    period: 9M2026
+    amount_sar_m: 94.67
+    line: Cost of revenue (derivatives at fair value through profit or loss; cash-flow adjustment)
+    source: 4142_RIYADH_CABLES/2026_Q3_filed2026-11-05.pdf p.8
+    tax_nci: 'Neither the zakat and income-tax effect nor the minority share is disclosed (minority interests took SAR 6.51m of 9M2026 profit): not determinable,
+      profit kept as reported'
+developments:
+- date: '2022-12-19'
+  category: financing
+  text: 'Listed on the Saudi Exchange main market: shareholders sold 33m existing shares (22% of 150m); no new shares were issued. IPO costs of SAR 14.3m
+    were deducted from dividends payable to the selling shareholders.'
+  source: 4142_RIYADH_CABLES/2022_Annual_filed2023-03-19.pdf p.13, p.43
+- date: '2023'
+  category: financing
+  text: Supplier finance through banks (in trade payables, outside borrowings) grew from SAR 322m at end-2022 to SAR 1,010m at end-2023 and SAR 1,434m at
+    end-2024.
+  source: 4142_RIYADH_CABLES/2023_Annual_filed2024-03-18.pdf p.46; 4142_RIYADH_CABLES/2024_Annual_filed2025-03-17.pdf p.46
+- date: '2025-01-26'
+  category: capacity
+  text: Agreed with Crown Paper Industries to take over a MODON land lease and buy the building on it for SAR 74.8m, of which SAR 60m was charged to the
+    right-of-use asset.
+  source: 4142_RIYADH_CABLES/2025_Annual_filed2026-03-29.pdf p.43
+- date: '2025-11-28'
+  category: M&A
+  text: Took control of Artikul Aziya Kabel in Uzbekistan (51%) for SAR 147.7m; it added SAR 80.9m of revenue and SAR 4.1m of profit in FY2025 (about SAR
+    543m of revenue on a full-year basis, per management).
+  source: 4142_RIYADH_CABLES/2025_Annual_filed2026-03-29.pdf p.40-42
+- date: '2026-01-14'
+  category: strategy
+  text: Signed with the Syrian Sovereign Fund to rehabilitate and run Syrian Modern Cables for 18 years, investing SAR 60m; the fund takes 40% of profits.
+    SAR 58.3m of the commitment remained at 30 Sep 2026.
+  source: 4142_RIYADH_CABLES/2025_Annual_filed2026-03-29.pdf p.67; 4142_RIYADH_CABLES/2026_Q3_filed2026-11-05.pdf p.20
+- date: 2026-03
+  category: financing
+  text: The board recommended a SAR 336.8m dividend (SAR 2.25 a share) for the second half of 2025; SAR 338m of dividends were paid in 9M 2026.
+  source: 4142_RIYADH_CABLES/2025_Annual_filed2026-03-29.pdf p.68; 4142_RIYADH_CABLES/2026_Q3_filed2026-11-05.pdf p.8
+- date: '2026-09-30'
+  category: financing
+  text: Ernst & Young replaced KPMG as auditor (2026 Q3 review). Borrowings rose to SAR 1,179m, including a EUR 20m facility (EUR 18m drawn), and supplier
+    finance to SAR 2,127m.
+  source: 4142_RIYADH_CABLES/2026_Q3_filed2026-11-05.pdf p.3, p.14
+what_it_means:
+  improved: 'Margins and returns rose every year: gross margin 9.4% in FY2022 to 16.2% in FY2025, ROE 17.0% to 36.8%. Net debt to EBITDA fell from 2.6x
+    in FY2022 to 0.3x in FY2025, and revenue outside Saudi Arabia grew from SAR 1,714m to SAR 2,862m.'
+  weakened: In 9M 2026 gross margin slipped to 15.4% (16.6%) and Saudi revenue fell 7.3%. Operating cash flow (SAR 356m) was well below profit as inventories
+    and receivables grew, borrowings rose to SAR 1,179m and supplier finance to SAR 2,127m. Credit losses on receivables were large (SAR 151m in FY2025,
+    SAR 66.9m in 9M 2026).
+  why: 'Revenue followed cable demand in Saudi Arabia and the UAE, high-voltage projects and metal prices, which the company passes on to customers. Profit
+    swings with metal prices through the onerous-contract provision and derivatives, which move in opposite directions (FY2025: provision charge SAR 465m,
+    derivative gain SAR 56.1m; 9M 2026: provision release SAR 127m, derivative loss SAR 94.7m).'
+  uncertain: Volumes are not disclosed, so how much growth came from metal prices is unknown; Artikul's 9M 2026 contribution is not disclosed; and the metal-price
+    items make quarterly profit hard to compare.
+confidence_overall: Medium
+data_notes:
+- 'Listing: IPO on 19 December 2022 (CMA approval 17 Oct 2022) by sale of existing shares; capital unchanged at SAR 1.5bn. There are no 2022 interims. Auditor
+  KPMG to FY2025 (all opinions unmodified); Ernst & Young from the 2026 Q3 review (unmodified).'
+- 'Finance costs basis: FY2022 finance costs (SAR 72.8m) include bank commissions of SAR 12.9m; from the FY2024 annual these sit in general and administrative
+  expenses and FY2023 was re-presented from SAR 103.3m to SAR 89.6m. FY2022 was not re-presented, so our FY2022 operating income and EBITDA are about SAR
+  12.9m higher than on the later basis (EBITDA SAR 509m, we calculate). FY2023 finance income (SAR 0.61m) was inside other income in the FY2023 annual.
+  9M 2025 finance costs were first printed net of finance income (SAR 54.7m) and are now gross (SAR 55.7m).'
+- 'Supplier finance (''suppliers'' facilities - banks'', in trade payables) is outside DEBT: SAR 321.6m (FY2022), 1,009.5m (FY2023), 1,434.0m (FY2024),
+  1,096.7m (FY2025) and 2,127.0m (9M 2026). Including it, we calculate net debt of SAR 1,692m, 1,590m, 1,784m, 1,482m and 2,677m.'
+- 'Metal-price accounting: futures to buy or sell metal that are not hedging instruments are recorded in cost of production (FY2025 annual p.44); open contracts
+  were USD 266m (SAR 996m) at end-2025. Their fair-value results are one-offs where the amount is disclosed: FY2024 loss SAR 82.6m, FY2025 gain SAR 56.1m,
+  9M 2025 gain SAR 63.5m, 9M 2026 loss SAR 94.7m. FY2022 (gain SAR 8.1m) and FY2023 (gain SAR 13.4m) derivatives were accounted for as fair-value hedges
+  and are kept; treating them as one-offs too would give EBITDA excluding one-offs of SAR 495m (FY2022) and SAR 734m (FY2023), we calculate. Cash-flow hedges
+  on extra-high-voltage and overhead-conductor inputs go through OCI (hedging reserve SAR 137.7m at end-2025).'
+- 'Onerous-contract provisions for metal prices are kept in EBITDA: a SAR 20.9m release in FY2022, charges of SAR 135.6m (FY2023), 226.1m (FY2024), 465.5m
+  (FY2025) and 310.2m (9M 2025), and a SAR 127.2m release in 9M 2026; balance SAR 888.8m at end-2025 and 761.6m at 30 Sep 2026. Removing the derivative
+  results but keeping the provision makes EBITDA excluding one-offs move more than reported EBITDA in years when metal prices move sharply.'
+- 'EBITDA excluding one-offs (we calculate): SAR 503.0m (7.3% of revenue) in FY2022, 747.3m (9.5%) FY2023, 1,120.7m (12.4%) FY2024, 1,302.9m (12.2%) FY2025,
+  944.5m (11.9%) 9M 2025 and 1,245.8m (14.0%) 9M 2026. Net profit is not adjusted: the zakat and tax effect is not disclosed.'
+- 'Credit losses on trade receivables stay in EBITDA: SAR 23.4m (FY2024), 150.8m (FY2025), 129.0m (9M 2025), 66.9m (9M 2026). Without them we calculate
+  EBITDA of SAR 1,061m (FY2024), 1,502m (FY2025), 1,136m (9M 2025) and 1,218m (9M 2026). Inventory net-realisable-value movements (FY2024 charge 69.8; FY2025
+  reversal 71.3; 9M reversals 9.2 and 32.5) also stay in EBITDA.'
+- 'FX differences are kept in operating income because the filings do not split them by balance (the 2026 Q3 IFRS 18 note says they all arise from operating
+  activities): FY2022 loss SAR 15.8m, FY2023 gain 4.1m, FY2024 loss 16.8m, FY2025 loss 2.9m, 9M 2025 loss 4.9m, 9M 2026 gain 1.6m.'
+- IMPAIR_CF holds investment-property impairments only (FY2023 SAR 25.6m; FY2024 SAR 1.5m, Egypt land); credit losses were removed from it in stage A. Share
+  of the equity-accounted investee (SAR 0.81m FY2024, 0.44m FY2025, 0.05m 9M 2025) is outside our operating income.
+- 'Operating cash flow is after finance costs and zakat paid (both in operating). Scanned pages: the whole FY2022 annual, the FY2023 annual statements,
+  FY2025 annual pages 8-12 and the 2026 Q3 statements were read by OCR and checked against subtotals. Minority interests are small (SAR 4.4m of FY2025 profit;
+  Artikul 49%, Kuwait and Egypt units 51%).'

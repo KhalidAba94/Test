@@ -2,8 +2,8 @@ ticker: '4110'
 headline: >-
   Revenue grew from SAR 427m (FY2022) to SAR 544m (FY2025), 8.4% a year, but fell 4.2% in 9M 2026 (SAR 388m) as the smart-parking
   concessions, ended by the municipalities in February 2025, disappeared and cash services shrank. FY2025 returned to profit (SAR 26.1m
-  attributable after a SAR 57.5m loss in FY2024) only with a SAR 20.8m net gain on the concession termination and SAR 119m of land sales
-  booked as revenue; excluding one-offs we calculate EBITDA fell 7.7% in FY2025 and 18.3% in 9M 2026. Debt has been cut to SAR 73.4m, but
+  attributable after a SAR 57.5m loss in FY2024) only with a SAR 20.8m net gain on the concession termination and SAR 119m of investment-property
+  revenue, mostly land sales (SAR 3.3m in FY2024); excluding one-offs we calculate EBITDA fell 7.7% in FY2025 and 18.3% in 9M 2026. Debt has been cut to SAR 73.4m, but
   the auditor draws attention to unprovided municipality claims of SAR 95.2m and Smart City Solutions is heading for liquidation.
 lfl_basis:
   definition_used: >-
@@ -117,7 +117,7 @@ profit_and_margin:
       16.6m). EBITDA rose 52.2% to SAR 107m; EBITDA margin 22.3%. Depreciation and amortisation rose to SAR 77.0m (SAR 61.5m), mainly concession
       and right-of-use assets, which EBITDA adds back. EBITDA includes SAR 15.4m of one-offs, mostly a SAR 14.7m unrealised gain on fund
       investments; excluding them we calculate EBITDA rose 60.2% to SAR 92.0m. Our operating income was -SAR 26.0m because the parking
-      concession assets were impaired by SAR 56.7m (outside EBITDA). Finance cost rose to SAR 28.0m (concession interest SAR 16.5m). Net loss
+      concession assets were impaired by SAR 56.7m (SAR 56.4m of it outside EBITDA). Finance cost rose to SAR 28.0m (concession interest SAR 16.5m). Net loss
       attributable SAR 57.5m; net margin -11.9%; ROE -13.6%. Operating cash flow rose to SAR 102m; net debt to EBITDA 2.2x.
     source: 4110_BATIC/2025_Annual_filed2026-03-30.pdf p.9 (P&L, restated), p.11 (cash flow), p.45-46 (other income, finance cost), p.47
       (segments), p.48 (impairment), p.49-50 (note 30)
@@ -133,8 +133,8 @@ profit_and_margin:
     - 4110-FY2024-CFO
   - period: FY2025
     driver: >-
-      Revenue +12.9% to SAR 544m, all from land sales: investment-property revenue was SAR 119.3m (SAR 3.3m), with SAR 70.9m cost of land sold,
-      while smart parking fell to SAR 19.2m (SAR 80.0m). Gross profit rose 7.1% to SAR 64.9m and the gross margin fell to 11.9%; the investment
+      Revenue +12.9% to SAR 544m. The growth came from land sales: investment-property revenue was SAR 119.3m (SAR 3.3m), with SAR 70.9m
+      cost of land sold, while smart parking fell to SAR 19.2m (SAR 80.0m). Gross profit rose 7.1% to SAR 64.9m and the gross margin fell to 11.9%; the investment
       segment earned SAR 47.8m of gross profit while transportation (-SAR 3.6m) and ATM feeding (-SAR 1.7m) made gross losses and parking fell
       to SAR 1.8m (SAR 29.2m). EBITDA fell 4.1% to SAR 103m; EBITDA margin 18.9%. It includes SAR 18.0m of net one-offs: the SAR 20.8m net gain on
       the concession termination (SAR 643.5m of concession liabilities derecognised, less a SAR 604.4m impairment and SAR 18.3m of costs) and
@@ -174,7 +174,203 @@ profit_and_margin:
     - 4110-9M2026-NI_ATTR
     - 4110-9M2026-CAPEX
     - 4110-9M2026-DEBT
-  one_offs: []
+  one_offs:
+    - item: Unrealized gain on investments at FVTPL
+      period: FY2022
+      amount_sar_m: 1.553
+      line: Separate line above finance charge (inside our operating income)
+      source: 4110_BATIC/2022_Annual_filed2023-03-11.pdf p.8
+      tax_nci: 'Minority interests exist, but neither the zakat effect nor the minority share of the item is disclosed: not
+        determinable, profit kept as reported'
+    - item: Realized gain from investment fund
+      period: FY2022
+      amount_sar_m: 0.126
+      line: Other income
+      source: 4110_BATIC/2022_Annual_filed2023-03-11.pdf p.45
+      tax_nci: 'Minority interests exist, but neither the zakat effect nor the minority share of the item is disclosed: not
+        determinable, profit kept as reported'
+    - item: Gain from sale of investment in a subsidiary (Medical Bridges, 75%)
+      period: FY2022
+      amount_sar_m: 2.96
+      line: Other income
+      source: 4110_BATIC/2022_Annual_filed2023-03-11.pdf p.45
+      tax_nci: 'Minority interests exist, but neither the zakat effect nor the minority share of the item is disclosed: not
+        determinable, profit kept as reported'
+    - item: Loss from sale of property and equipment (loss)
+      period: FY2022
+      amount_sar_m: 0.883
+      line: Other income
+      source: 4110_BATIC/2022_Annual_filed2023-03-11.pdf p.45
+      tax_nci: 'Minority interests exist, but neither the zakat effect nor the minority share of the item is disclosed: not
+        determinable, profit kept as reported'
+    - item: Unrealized profits on investments at FVTPL
+      period: FY2023
+      amount_sar_m: 10.116
+      line: Separate line above finance charge (inside our operating income)
+      source: 4110_BATIC/2023_Annual_filed2024-03-21.pdf p.8
+      tax_nci: 'Minority interests exist, but neither the zakat effect nor the minority share of the item is disclosed: not
+        determinable, profit kept as reported'
+    - item: Gain from investment fund
+      period: FY2023
+      amount_sar_m: 0.336
+      line: Other income
+      source: 4110_BATIC/2023_Annual_filed2024-03-21.pdf p.44
+      tax_nci: 'Minority interests exist, but neither the zakat effect nor the minority share of the item is disclosed: not
+        determinable, profit kept as reported'
+    - item: Gains from sale of property and equipment
+      period: FY2023
+      amount_sar_m: 0.843
+      line: Other income
+      source: 4110_BATIC/2023_Annual_filed2024-03-21.pdf p.44
+      tax_nci: 'Minority interests exist, but neither the zakat effect nor the minority share of the item is disclosed: not
+        determinable, profit kept as reported'
+    - item: Gain on sale of an investment in a subsidiary (Moashrat Al-Estijabah, 90.14%)
+      period: FY2023
+      amount_sar_m: 1.793
+      line: Other income
+      source: 4110_BATIC/2023_Annual_filed2024-03-21.pdf p.44
+      tax_nci: 'Minority interests exist, but neither the zakat effect nor the minority share of the item is disclosed: not
+        determinable, profit kept as reported'
+    - item: Profit from derecognition of lease liabilities
+      period: FY2023
+      amount_sar_m: 0.059
+      line: Other income (cash-flow adjustment)
+      source: 4110_BATIC/2023_Annual_filed2024-03-21.pdf p.10
+      tax_nci: 'Minority interests exist, but neither the zakat effect nor the minority share of the item is disclosed: not
+        determinable, profit kept as reported'
+    - item: Unrealized gains on investments at FVTPL
+      period: FY2024
+      amount_sar_m: 14.655
+      line: Separate line above finance charge (inside our operating income)
+      source: 4110_BATIC/2025_Annual_filed2026-03-30.pdf p.9
+      tax_nci: 'Minority interests exist, but neither the zakat effect nor the minority share of the item is disclosed: not
+        determinable, profit kept as reported'
+    - item: Investment profits from an investment fund
+      period: FY2024
+      amount_sar_m: 0.008
+      line: Other income
+      source: 4110_BATIC/2025_Annual_filed2026-03-30.pdf p.45
+      tax_nci: 'Minority interests exist, but neither the zakat effect nor the minority share of the item is disclosed: not
+        determinable, profit kept as reported'
+    - item: Gains from sale of property and equipment
+      period: FY2024
+      amount_sar_m: 0.856
+      line: Other income
+      source: 4110_BATIC/2025_Annual_filed2026-03-30.pdf p.45
+      tax_nci: 'Minority interests exist, but neither the zakat effect nor the minority share of the item is disclosed: not
+        determinable, profit kept as reported'
+    - item: Gains from sale of intangible assets
+      period: FY2024
+      amount_sar_m: 0.017
+      line: Other income
+      source: 4110_BATIC/2025_Annual_filed2026-03-30.pdf p.45
+      tax_nci: 'Minority interests exist, but neither the zakat effect nor the minority share of the item is disclosed: not
+        determinable, profit kept as reported'
+    - item: Losses from sale of investment properties (loss)
+      period: FY2024
+      amount_sar_m: 0.223
+      line: Other income
+      source: 4110_BATIC/2025_Annual_filed2026-03-30.pdf p.45
+      tax_nci: 'Minority interests exist, but neither the zakat effect nor the minority share of the item is disclosed: not
+        determinable, profit kept as reported'
+    - item: Gains on disposal of right-of-use assets
+      period: FY2024
+      amount_sar_m: 0.085
+      line: Other income (cash-flow adjustment)
+      source: 4110_BATIC/2025_Annual_filed2026-03-30.pdf p.11
+      tax_nci: 'Minority interests exist, but neither the zakat effect nor the minority share of the item is disclosed: not
+        determinable, profit kept as reported'
+    - item: Net gains from contract cancellations (smart parking concessions taken back by municipalities)
+      period: FY2025
+      amount_sar_m: 20.818
+      line: Separate line inside profit from operations (inside our operating income)
+      source: 4110_BATIC/2025_Annual_filed2026-03-30.pdf p.9
+      tax_nci: 'Minority interests exist, but neither the zakat effect nor the minority share of the item is disclosed: not
+        determinable, profit kept as reported'
+    - item: Unrealized losses on investments at FVTPL (loss)
+      period: FY2025
+      amount_sar_m: 3.225
+      line: Separate line above finance charge (inside our operating income)
+      source: 4110_BATIC/2025_Annual_filed2026-03-30.pdf p.9
+      tax_nci: 'Minority interests exist, but neither the zakat effect nor the minority share of the item is disclosed: not
+        determinable, profit kept as reported'
+    - item: Gains from sale of property and equipment
+      period: FY2025
+      amount_sar_m: 0.233
+      line: Other income
+      source: 4110_BATIC/2025_Annual_filed2026-03-30.pdf p.45
+      tax_nci: 'Minority interests exist, but neither the zakat effect nor the minority share of the item is disclosed: not
+        determinable, profit kept as reported'
+    - item: Gains from sale of intangible assets
+      period: FY2025
+      amount_sar_m: 0.047
+      line: Other income
+      source: 4110_BATIC/2025_Annual_filed2026-03-30.pdf p.45
+      tax_nci: 'Minority interests exist, but neither the zakat effect nor the minority share of the item is disclosed: not
+        determinable, profit kept as reported'
+    - item: Gains on disposal of right-of-use assets
+      period: FY2025
+      amount_sar_m: 0.15
+      line: Other income (cash-flow adjustment)
+      source: 4110_BATIC/2025_Annual_filed2026-03-30.pdf p.11
+      tax_nci: 'Minority interests exist, but neither the zakat effect nor the minority share of the item is disclosed: not
+        determinable, profit kept as reported'
+    - item: Net gains from contract terminations (smart parking concessions)
+      period: 9M2025
+      amount_sar_m: 20.788
+      line: Separate line inside profit from operations (inside our operating income)
+      source: 4110_BATIC/2026_Q3_filed2026-11-12.pdf p.5
+      tax_nci: 'Minority interests exist, but neither the zakat effect nor the minority share of the item is disclosed: not
+        determinable, profit kept as reported'
+    - item: Unrealized gains on investments at FVTPL
+      period: 9M2025
+      amount_sar_m: 0.589
+      line: Separate line above finance charge (inside our operating income)
+      source: 4110_BATIC/2026_Q3_filed2026-11-12.pdf p.7
+      tax_nci: 'Minority interests exist, but neither the zakat effect nor the minority share of the item is disclosed: not
+        determinable, profit kept as reported'
+    - item: Gain on sale of property and equipment, investment properties and intangible assets
+      period: 9M2025
+      amount_sar_m: 0.282
+      line: Separate line above finance charge (inside our operating income)
+      source: 4110_BATIC/2026_Q3_filed2026-11-12.pdf p.5
+      tax_nci: 'Minority interests exist, but neither the zakat effect nor the minority share of the item is disclosed: not
+        determinable, profit kept as reported'
+    - item: Gain on derecognition of right-of-use assets
+      period: 9M2025
+      amount_sar_m: 0.349
+      line: Other income (cash-flow adjustment)
+      source: 4110_BATIC/2026_Q3_filed2026-11-12.pdf p.7
+      tax_nci: 'Minority interests exist, but neither the zakat effect nor the minority share of the item is disclosed: not
+        determinable, profit kept as reported'
+    - item: Unrealized gains on investments at FVTPL
+      period: 9M2026
+      amount_sar_m: 1.587
+      line: Separate line above finance charge (inside our operating income)
+      source: 4110_BATIC/2026_Q3_filed2026-11-12.pdf p.7
+      tax_nci: 'Minority interests exist, but neither the zakat effect nor the minority share of the item is disclosed: not
+        determinable, profit kept as reported'
+    - item: Gain on sale of property and equipment, investment properties and intangible assets
+      period: 9M2026
+      amount_sar_m: 0.448
+      line: Separate line above finance charge (inside our operating income)
+      source: 4110_BATIC/2026_Q3_filed2026-11-12.pdf p.7
+      tax_nci: 'Minority interests exist, but neither the zakat effect nor the minority share of the item is disclosed: not
+        determinable, profit kept as reported'
+    - item: Gain on sale of assets held for sale
+      period: 9M2026
+      amount_sar_m: 0.717
+      line: Separate line above finance charge (inside our operating income)
+      source: 4110_BATIC/2026_Q3_filed2026-11-12.pdf p.7
+      tax_nci: 'Minority interests exist, but neither the zakat effect nor the minority share of the item is disclosed: not
+        determinable, profit kept as reported'
+    - item: Gain on derecognition of right-of-use assets
+      period: 9M2026
+      amount_sar_m: 0.539
+      line: Other income (cash-flow adjustment)
+      source: 4110_BATIC/2026_Q3_filed2026-11-12.pdf p.7
+      tax_nci: 'Minority interests exist, but neither the zakat effect nor the minority share of the item is disclosed: not
+        determinable, profit kept as reported'
 developments:
 - date: '2022'
   category: financing
@@ -204,8 +400,8 @@ developments:
 - date: '2026-03-30'
   category: event
   text: >-
-    The FY2025 annual restated FY2024 for two errors (non-refundable iqama fees; parking revenue not backed by cash), cutting FY2024 net loss
-    by a further SAR 0.9m and equity by SAR 5.9m. EY's unmodified opinion carries an emphasis of matter on the municipalities' payment notices
+    The FY2025 annual restated FY2024 for two errors (non-refundable iqama fees; parking revenue not backed by cash), adding SAR 0.9m to the
+    FY2024 net loss and cutting equity at 31 December 2024 by SAR 5.9m. EY's unmodified opinion carries an emphasis of matter on the municipalities' payment notices
     and invoices to Smart Cities Solutions, which are in court.
   source: 4110_BATIC/2025_Annual_filed2026-03-30.pdf p.3, p.49-50
 - date: '2026-09-30'
