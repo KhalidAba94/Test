@@ -540,7 +540,8 @@ def build_company(wb, sector, t, cfg, ds, narr, adj_rows, facts_idx, sheetname, 
             numexpr = lambda col, num=num: f"{col}{rowmap[num]}"
         if den not in rowmap:
             continue
-        ws.cell(row=r, column=1, value=label).font = f(size=9)
+        # a short year-to-date is annualised from its own months: say so in the label (e.g. "6M EBITDA annualised")
+        ws.cell(row=r, column=1, value=label.replace("9M", f"{SHORT_YTD[t]}M") if t in SHORT_YTD else label).font = f(size=9)
         ratmap[RK_OF.get(label, label)] = r
         for p in ["FY2022", "FY2023", "FY2024", "FY2025", "9M2025", "9M2026"]:
             col = PCOL[p]
