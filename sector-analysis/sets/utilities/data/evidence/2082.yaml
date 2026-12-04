@@ -484,14 +484,16 @@ one_offs:
   page: 66
   quote: 'recoveries amounting to SR 21.2 million (2022: SR 177.8 million) and SR 82.1 million (2022: SR 43.9 million)'
 - period: FY2022
-  item: Gain on change in fair value of a derivative
+  item: Gain on change in fair value of a coal supply derivative (not in a hedge relationship)
   amount: 104.6
   unit: SAR m
-  pnl_line: Other income (inside our operating income)
+  pnl_line: Other income (a separate P&L line above finance income and financial charges, p.10; inside our operating income)
   recurring: false
   source: 2082_ACWA/2023_Annual_filed2024-02-29.pdf
   page: 66
   quote: Gain on change in fair value of the derivative 24.4 54,412 104,571
+  note: 'Note 24.4 (p.64): coal price-difference agreement for an equity-accounted IPP; the gain is recognised ''within other income''.
+    Not in financial charges (note 32, p.67).'
 - period: FY2022
   item: Income on early settlement of the APMI One bonds
   amount: 74.8
@@ -500,16 +502,37 @@ one_offs:
   recurring: false
   source: 2082_ACWA/2023_Annual_filed2024-02-29.pdf
   page: 66
-  quote: 'early settlement of APMI One bonds amounting to nil (2022: SR 74.8 million, refer to note 16.2) and recycling of the hedge reserves'
+  quote: 'early settlement of APMI One bonds amounting to nil (2022: SR 74.8 million, refer to note 16.2) and recycling of the hedge
+    reserves'
 - period: FY2022
   item: Hedge reserve recycled on termination of hedging contracts
   amount: 38.4
   unit: SAR m
-  pnl_line: Other income
+  pnl_line: Other income, note 29.1 (inside our operating income; not in financial charges, note 32 p.67)
   recurring: false
   source: 2082_ACWA/2023_Annual_filed2024-02-29.pdf
   page: 66
   quote: 'amounting to SR 6.8 million (2022: SR 38.4 million).'
+- period: FY2022
+  item: Gain on remeasurement of options (put options written over minority and associate interests, measured at fair value)
+  amount: 2.4
+  unit: SAR m
+  pnl_line: Other income (note 28 of the FY2022 annual; within Others in note 29 of the FY2023 annual)
+  recurring: null
+  source: 2082_ACWA/2022_Annual_filed2023-09-07.pdf
+  page: 70
+  quote: Gain on remeasurement of options 2,415 6,075
+  note: Registered under the rule for fair-value results on derivatives not in hedge relationships, whatever their size (6.1 in 2021).
+- period: FY2022
+  item: Insurance recoveries (SR 23 thousand)
+  amount: 0.02
+  unit: SAR m
+  pnl_line: Other income (note 28 of the FY2022 annual; within Others in the FY2023 annual)
+  recurring: null
+  source: 2082_ACWA/2022_Annual_filed2023-09-07.pdf
+  page: 70
+  quote: Insurance recoveries 23 21,969
+  note: Insurance receipt, registered whatever its size.
 - period: FY2022
   item: Arbitration, legal claim and supplier settlement expense
   amount: -111.5
@@ -538,23 +561,27 @@ one_offs:
   page: 68
   quote: 'recoveries amounting to SR 60.5 (2023: SR 21.2 million) and SR Nil (2023: SR 82.1 million) respectively'
 - period: FY2023
-  item: Gain on change in fair value of a derivative
+  item: 'Coal supply derivative: fair-value gain (25.6) and net gain on cancelling the agreement (28.8)'
   amount: 54.4
   unit: SAR m
-  pnl_line: Other income
+  pnl_line: Other income (above finance income and financial charges, FY2024 annual p.10; inside our operating income)
   recurring: false
   source: 2082_ACWA/2024_Annual_filed2025-02-25.pdf
   page: 68
   quote: Gain on change in fair value of the derivative - 54,412
+  note: 'FY2023 annual note 24.4 (p.64): the Group ''recognised a net gain of SR 28.8 million in other income'' on the 11 Oct 2023 settlement,
+    plus a 25.6 fair-value gain ''within other income''.'
 - period: FY2023
   item: Hedge reserve recycled on termination of hedging instruments
   amount: 6.8
   unit: SAR m
-  pnl_line: Other income
+  pnl_line: Other income, note 29.1 (inside our operating income; not in financial charges)
   recurring: false
   source: 2082_ACWA/2023_Annual_filed2024-02-29.pdf
   page: 66
   quote: 'amounting to SR 6.8 million (2022: SR 38.4 million).'
+  note: 'Still in other income in the FY2024 annual (p.68, note 29.1: the reserve ''is recycled to the consolidated statement of income
+    within Other Income, net''); FY2023 financial charges unchanged at 1,474.9.'
 - period: FY2023
   item: Reversal of arbitration, legal claim and supplier settlement provisions
   amount: 10.2
@@ -619,17 +646,42 @@ one_offs:
   page: 67
   quote: 'the subsidiary has also finalised an insurance claim of ⃁ 246 million (31 December 2024: Nil) covering historical losses'
 - period: FY2025
-  item: Remainder of the performance liquidated damages and insurance recovery line (661.8 less 318 and 246), not explained
+  item: 'Remainder of the performance liquidated damages and insurance recovery line (661.8 less 318 and 246): not explained in the
+    note; kept in EBITDA, not registered'
   amount: 97.8
   unit: SAR m
   pnl_line: Other operating income
-  recurring: false
+  recurring: null
   source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf
   page: 67
   quote: Performance liquidated damages and insurance recovery 28.2, 30.1.1 661,839 60,505
+  note: Only items the filing explains as non-recurring or clearly outside normal operations are registered; an unexplained remainder
+    is neither.
+- period: FY2025
+  item: Gain on sale of a plant and building after its power purchase agreement expired on 17 Oct 2025
+  amount: 28.1
+  unit: SAR m
+  pnl_line: Other income, 'Gain on disposal of PPE' (42.2, note 29 p.67); inside our operating income
+  recurring: false
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf
+  page: 47
+  quote: The PPA expired on 17 October 2025, and the Plant and building along with the strategic inventory were subsequently sold
+  note: Disposal of property, registered whatever its size. The other 1.6 of the 42.2 line is not explained and is kept.
+- period: FY2025
+  item: Gain on sale of the same plant's strategic fuel inventories
+  amount: 12.5
+  unit: SAR m
+  pnl_line: Recorded in profit or loss with the gain on disposal of PPE (note 29 refers to note 9.3)
+  recurring: false
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf
+  page: 47
+  quote: resulting in a gain of ⃁ 28.1 million and ⃁ 12.5 million respectively which was recorded in the consolidated statement of profit
+    or loss
+  note: Sold together with the plant.
 - period: 9M2025
-  item: Performance liquidated damages and insurance recovery (the same 318 settlement and 246 insurance claim, plus 97.8)
-  amount: 661.8
+  item: 'Performance liquidated damages and insurance recovery: the 318 EPC settlement and 246 insurance claim are registered (564.0);
+    the other 97.8 is not explained and is kept in EBITDA'
+  amount: 564.0
   unit: SAR m
   pnl_line: Other operating income
   recurring: false
@@ -848,15 +900,25 @@ special_extractions:
   note: 'Hedge reserve releases on discontinued hedges: FY2024 15.5 (net of 343.4 gain and 327.9 loss), FY2025 284.0, 9M 2025 177.5, 9M
     2026 56.7; 9M 2026 remeasurement gain on the PIF loan 118.6. Financial charges paid (financing, so CFO is before interest): FY2022
     1,281.4; FY2023 1,575.3; FY2024 1,294.4; FY2025 1,690.4; 9M 2025 1,239.8; 9M 2026 1,136.2.'
-- item: Exchange gain or loss, net (inside our operating income; not registered as one-offs, below 5% of attributable profit)
+- item: Exchange gain or loss, net (inside our operating income; kept in EBITDA because note 31 splits it only into realised and unrealised
+    and does not tie it to borrowings or other financing balances)
   source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf p.68; 2082_ACWA/2026_Q3_filed2026-11-05.pdf p.6
   note: FY2022 -36.9; FY2023 +2.8; FY2024 -0.6; FY2025 +82.7 (4.5% of attributable profit); 9M 2025 +58.4; 9M 2026 -45.0.
+- item: Gains on disposal of property, plant and equipment (other income; inside our operating income)
+  source: 2082_ACWA/2023_Annual_filed2024-02-29.pdf p.12; 2082_ACWA/2025_Annual_filed2026-03-04.pdf p.11, p.47, p.67; 2082_ACWA/2026_Q3_filed2026-11-05.pdf
+    p.8; 2082_ACWA/2022_Annual_filed2023-09-07.pdf p.70
+  note: FY2021 -7.7; FY2022 +23.3; FY2023 +5.8; FY2024 +10.2; FY2025 +42.2 (of which 28.1 on a plant and building and 12.5 on its strategic
+    fuel inventories after its PPA expired, note 9.3, registered as one-offs); 9M 2025 +4.6; 9M 2026 +1.5. The others appear in every
+    period with no asset named and are treated as routine disposals, kept in EBITDA. Gains and losses on selling investments in FY2022-FY2023
+    (Sirdarya, Shuqaiq, Vinh Hao, Noor Al Shuaibah, OHC and LRHC) are in discontinued operations, FY2023 annual note 34.9 p.72.
 open_questions:
 - 'The FY2022 gain of 235.7 on the loss of control of Sirdarya is inside discontinued operations (FY2023 annual notes 34.2 and 34.9),
   not in profit before zakat, so it is not in our operating income and is not registered as a one-off, although the stage A decision
   listed it.'
 - The FY2025 and 9M 2025 line 'performance liquidated damages and insurance recovery' (661.8) is explained only for 318 and 246; the
-  remaining 97.8 is not described. We treat all of it as a one-off.
+  remaining 97.8 is not described, so it is kept in EBITDA.
+- The FY2022 gain on disposal of plant and equipment (23.3, proceeds 27.0) came with a 32.9 'sale of inventory' line in other income;
+  the filing does not say whether a plant was sold (as in FY2025), so it is treated as a routine disposal and kept.
 - 9M 2026 revenue includes 151.1 from 'sale of shared facilities' (first seen in Q1 2026) with no explanation; it is about 17.5% of the
   revenue increase.
 - Wind revenue rose from 42.6 (FY2024) to 562.1 (FY2025) and from 310.9 to 816.2 in 9M 2026; the filings do not say which plants or

@@ -75,8 +75,9 @@ perimeter_changes:
   source: 2081_AWPT/2026_Q3_filed2026-11-10.pdf
   page: 10
   quote: 'The Company has the following wholly owned subsidiaries:'
-  note: Project companies set up by AWPT (start-ups, no acquired revenue). The Seventh Package holds an interest rate swap (SAR 492m notional
-    at end-2025, FY2025 annual p.51) and in 2026 SAR 210.5m of subsidiary senior debt (2026 Q3 interim p.23).
+  note: Project companies set up by AWPT (start-ups, no acquired revenue). The FY2025 annual (p.51) says the Seventh Package held interest
+    rate swaps of SAR 492m notional at end-2025, but the 2026 Q3 interim (p.19) shows nil at that date and SAR 447.4m at 30 September 2026;
+    subsidiary senior debt SAR 210.5m at 30 September 2026, nil at end-2025 (2026 Q3 interim p.23).
 - event: Masar Logistics Company (20 May 2026) and AWPT Development Holding Company (28 July 2026) established (100%)
   type: new_subsidiary
   date: '2026'
@@ -95,27 +96,28 @@ segments:
   segment: Water
   basis: operating
   revenue: 353.8
-  profit: null
+  profit: 97.1
   unit: SAR m
   source: 2081_AWPT/2022_Annual_filed2023-03-22.pdf
-  page: 46
-  note: Standalone company; profit by segment not given. Water networks SAR 148.8m.
+  page: 53
+  note: Standalone company; profit = gross profit (revenue less cost of revenue). Water networks SAR 148.8m (p.46).
 - period: FY2022
   segment: Wastewater
   basis: operating
   revenue: 192.9
-  profit: null
+  profit: 31.0
   unit: SAR m
   source: 2081_AWPT/2022_Annual_filed2023-03-22.pdf
-  page: 46
+  page: 53
 - period: FY2022
   segment: Integrated Water Solutions
   basis: operating
   revenue: 275.4
-  profit: null
+  profit: 56.9
   unit: SAR m
   source: 2081_AWPT/2022_Annual_filed2023-03-22.pdf
-  page: 46
+  page: 53
+  note: Profit is after the SAR 2.1m share of the EWC associate loss; gross profit SAR 59.0m (FY2023 annual p.53).
 - period: FY2023
   segment: Water
   basis: operating
@@ -125,7 +127,8 @@ segments:
   source: 2081_AWPT/2024_Annual_filed2025-03-24.pdf
   page: 46
   note: Restated (expected penalties of SAR 29.5m deducted from revenue, note 36); profit = gross profit. First reported SAR 1,135.1m (FY2023
-    annual p.46).
+    annual p.46); the FY2023 annual segment note (p.53) swaps the Water and Integrated Water Solutions headings for 2023, while its revenue
+    note (p.47) shows Water as the larger.
 - period: FY2023
   segment: Wastewater
   basis: operating
@@ -361,6 +364,45 @@ revenue_drivers:
   page: 48
   quote: Materials consumed 1,133,607,777 760,665,912
 one_offs:
+- period: FY2023
+  item: Provision for Ejada municipal penalties (construction work in public areas), disputed by the company
+  amount: -12.0
+  unit: SAR m
+  pnl_line: General and administrative expenses
+  recurring: false
+  source: 2081_AWPT/2023_Annual_filed2024-03-25.pdf
+  page: 49
+  quote: Penalty provision * 12,028,200 -
+  note: 'Penalty provisions are tested against 5% of attributable profit (FY2023: SAR 7.0m); registered. OCR of the FY2023 annual.'
+- period: FY2024
+  item: 'Provision for Ejada municipal penalties (not registered: below 5% of attributable profit, SAR 11.5m)'
+  amount: -6.7
+  unit: SAR m
+  pnl_line: General and administrative expenses
+  recurring: false
+  source: 2081_AWPT/2025_Annual_filed2026-04-06.pdf
+  page: 48
+  quote: Penalty provision * 39,082,291 6,697,400
+- period: FY2025
+  item: Provision for Ejada municipal penalties, disputed by the company
+  amount: -39.1
+  unit: SAR m
+  pnl_line: General and administrative expenses
+  recurring: false
+  source: 2081_AWPT/2025_Annual_filed2026-04-06.pdf
+  page: 48
+  quote: Penalty provision * 39,082,291 6,697,400
+  note: 15.3% of attributable profit (5% = SAR 12.8m); registered. Penalty notices received SAR 101.9m (FY2024 SAR 72.6m), all disputed (p.49).
+- period: 9M2025
+  item: Additional provision for penalties (provision movement; income statement line not stated)
+  amount: -36.5
+  unit: SAR m
+  pnl_line: Not stated (general and administrative expenses in the annual)
+  recurring: false
+  source: 2081_AWPT/2025_Q3_filed2025-11-11.pdf
+  page: 19
+  quote: Additional provision 36,524,900 17,337,000 13,337,000
+  note: 19.3% of 9M 2025 attributable profit (5% = SAR 9.5m); registered. SAR 6.0m was reversed or paid in the same period, with no split.
 - period: 9M2026
   item: Release of the provision for Ejada municipal penalties after favourable outcomes
   amount: 18.5
@@ -370,8 +412,8 @@ one_offs:
   source: 2081_AWPT/2026_Q3_filed2026-11-10.pdf
   page: 25
   quote: the Company has released a provision amounting to ⃁ 18,541,396 during the period.
-  note: Prior-year provisions released; 9.6% of 9M 2026 net profit (SAR 193.4m). The cash-flow provisions add-back is a net SAR 1.9m (2026
-    Q3 interim p.8).
+  note: Prior-year provisions released; 9.6% of 9M 2026 attributable profit (SAR 193.4m). The cash-flow provisions add-back is a net SAR
+    1.9m (2026 Q3 interim p.8).
 - period: 9M2026
   item: Risk provision for potential future losses on Erwaa Water Company's (EWC) contract with NWC
   amount: -17.2
@@ -382,7 +424,7 @@ one_offs:
   page: 25
   quote: Management has recognized a risk provision of ⃁ 17,200,000 in respect of potential future losses associated with Erwaa Water Company
     (EWC) contract with NWC
-  note: 8.9% of 9M 2026 net profit. EWC is a 49% associate; its losses are also equity-accounted below operating profit.
+  note: 8.9% of 9M 2026 attributable profit. EWC is a 49% associate; its losses are also equity-accounted below operating profit.
 - period: FY2025
   item: Reversal of zakat provision no longer required (below profit before zakat; not in the one-offs register)
   amount: 6.0
@@ -392,17 +434,6 @@ one_offs:
   source: 2081_AWPT/2025_Annual_filed2026-04-06.pdf
   page: 50
   quote: Provision no longer required * (5,981,599) -
-- period: FY2025
-  item: 'Penalty provision for Ejada municipal penalties (charged every year: SAR 12.0m in FY2023, SAR 6.7m in FY2024, SAR 39.1m in FY2025);
-    treated as recurring, not a one-off'
-  amount: -39.1
-  unit: SAR m
-  pnl_line: General and administrative expenses
-  recurring: true
-  source: 2081_AWPT/2025_Annual_filed2026-04-06.pdf
-  page: 48
-  quote: Penalty provision * 39,082,291 6,697,400
-  note: Penalty notices received SAR 101.9m (FY2024 SAR 72.6m), all disputed (p.49).
 restatements:
 - period_restated: FY2023
   item: Revenue
@@ -648,3 +679,5 @@ open_questions:
   cash flow have no note.
 - The FY2025 capital-management note uses equity of SAR 977.0m, SAR 61.25m above the balance sheet (the December 2025 dividend).
 - Revenue from the Hadda and Arana O&M joint operation, handed over in 2025, is not disclosed.
+- 'Interest rate swaps at 31 December 2025: the FY2025 annual (p.51) says the Seventh Package subsidiary held swaps of SAR 492m notional,
+  while the 2026 Q3 interim (p.19) shows a nil notional and nil fair value at that date (SAR 447.4m at 30 September 2026).'

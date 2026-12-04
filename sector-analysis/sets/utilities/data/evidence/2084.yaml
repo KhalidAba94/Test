@@ -277,6 +277,42 @@ one_offs:
   source: 2084_MIAHONA/2024_Annual_filed2025-03-25.pdf
   page: 11
   quote: Initial public offering expenses 3,152,957 -
+- period: FY2024
+  item: Loss on disposal of intangible assets arising from service concession arrangements
+  amount: -0.08
+  unit: SAR m
+  pnl_line: Line not stated (non-cash add-back in the cash-flow statement); inside our operating income
+  recurring: false
+  source: 2084_MIAHONA/2025_Annual_filed2026-03-16.pdf
+  page: 12
+  quote: Loss on disposal of intangible assets arising from service concession arrangements - 78,073
+  note: Cost 749,417 less amortisation 671,344 (FY2024 annual note 7). Disposal of concession assets, registered whatever its size.
+- period: FY2025
+  item: Project development fee on the financial close of a project (42.5 at a point in time) and development income from the same project
+    recognised over time (19.1)
+  amount: 61.5
+  unit: SAR m
+  pnl_line: Revenue, 'management and engineering services' (61,513,718, p.52); services at a point in time 42,455,331 (p.54)
+  recurring: false
+  source: 2084_MIAHONA/2025_Annual_filed2026-03-16.pdf
+  page: 32
+  quote: Revenue earned by the Group for project development and advisory services provided in relation to the development of projects
+    is typically recognized upon financial close
+  note: 'Registered as a one-off: the interims say this income ''is usually recognised one-time when the project achieved financial
+    close'' (9M 2026 interim p.25). The over-time part (note 12(c), development income from an associate recognised with construction)
+    is not itself called one-time; 2.8 of it in 9M 2026 is kept.'
+- period: 9M2025
+  item: Project development fee on the financial close of a project (42.5 at a point in time) and development income recognised over
+    time (17.2)
+  amount: 59.6
+  unit: SAR m
+  pnl_line: Revenue, 'project development and advisory services' 59,626,625; at a point in time 42,455,331 (p.24)
+  recurring: false
+  source: 2084_MIAHONA/2026_Q3_filed2026-11-04.pdf
+  page: 25
+  quote: This project development income is usually recognised one-time when the project achieved financial close which is in line with
+    the accounting policy.
+  note: Same wording in the 9M 2025 interim (2084_MIAHONA/2025_Q3_filed2025-10-27.pdf p.23). Scanned page checked on the image.
 - period: FY2025
   item: Management services income from a support contract (SR 12.7m) awarded to a subsidiary; not described as non-recurring
   amount: 12.9
@@ -285,9 +321,10 @@ one_offs:
   recurring: null
   source: 2084_MIAHONA/2025_Annual_filed2026-03-16.pdf
   page: 55
-  quote: This primarily relates to the other income from a contract amounting SR 12.7 million awarded to a subsidiary for providing support
-    in training
-  note: Not registered as a one-off (the filing does not call it non-recurring); other income was 0.25 in 9M 2026 (12.7 in 9M 2025).
+  quote: This primarily relates to the other income from a contract amounting SR 12.7 million awarded to a subsidiary for providing
+    support in training
+  note: 'Not registered: the filing does not call it non-recurring, and it is not in a rule category (disposal, remeasurement, fair
+    value, FX on financing, insurance or compensation, settlement); other income was 0.25 in 9M 2026 (12.7 in 9M 2025).'
 - period: FY2022
   item: Loss on modification of the concession contract receivable
   amount: -2.0
@@ -297,7 +334,7 @@ one_offs:
   source: 2084_MIAHONA/2023_Annual_filed2024-10-10.pdf
   page: 12
   quote: Modification of the concession contract receivable - 1,982,788
-  note: 4.0% of attributable profit; not registered.
+  note: 4.0% of attributable profit; not registered (not in a rule category and not called non-recurring).
 restatements:
 - period_restated: FY2022
   item: Cash and cash equivalents
@@ -459,9 +496,9 @@ special_extractions:
     or capital-creditor payables FY2023 +19.8, FY2024 +38.3, FY2025 +173.9, 9M 2025 +157.7, 9M 2026 -95.8; investing prepayments and advances
     FY2024 -38.7, FY2025 -42.3, 9M 2025 -25.4, 9M 2026 +31.4.'
 open_questions:
-- 'The FY2025 and 9M 2025 project development fee (61.5 and 59.6; 42.5 recognised at a point in time on financial close) is presented
-  as revenue that is "usually recognised one-time"; we keep it in EBITDA as part of the development business, but it explains most of the
-  9M 2026 fall in non-construction revenue.'
+- 'The FY2025 and 9M 2025 project development fee (61.5 and 59.6) is registered as a one-off in full because the filing says it is
+  "usually recognised one-time" at financial close; only 42.5 is recognised at a point in time, and the rest (19.1 and 17.2) is development
+  income recognised over time with construction, which continued at 2.8 in 9M 2026 (kept in EBITDA).'
 - The FY2024 IPO expense (3.15) is a non-cash add-back in the cash-flow statement; the profit-or-loss line that carries it is not stated.
 - The revenue of each concession (KKIA, Dammam and Jeddah industrial cities, Hadda and Arana, Ras Tanura) and the volumes treated are not
   disclosed, so new capacity cannot be measured.
