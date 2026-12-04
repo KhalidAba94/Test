@@ -1,0 +1,222 @@
+# Evidence from Cherry Trading Company filings. Facts only; page = physical PDF page; amounts in SAR m (the filings print SAR).
+# The FY2024 annual (filed 30 Nov 2025 for the listing) is the only source for FY2022, FY2023 and the 1 Jan 2022 balance sheet; it
+# restates both years (note 34). The interims are scanned; figures were read from the OCR text and checked against totals.
+ticker: '4265'
+company: Cherry Trading Company
+perimeter_changes:
+- event: Aoun Equipment Rental Company Limited (100%, heavy vehicle and equipment leasing) liquidated by the ultimate shareholder
+  type: disposal
+  date: '2023-10-19'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2023
+  unit: SAR m
+  source: 4265_CHERRY/2024_Annual_filed2025-11-30.pdf
+  page: 11
+  quote: The liquidation process was successfully completed on 19 October 2023.
+  note: Resolution dated 2 Oct 2023. Ownership 100% at 31 Dec 2022, nil at 31 Dec 2023. Revenue not disclosed.
+- event: H-10 Logistics Services and Elegant Vehicle Carwash Services (both 100%) transferred to the parent Saudi Edarah Holding at net
+    book value
+  type: deconsolidation
+  date: '2024-01-01'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2024
+  unit: SAR m
+  source: 4265_CHERRY/2024_Annual_filed2025-11-30.pdf
+  page: 44
+  quote: The transfer was done at net book value as at 1 January 2024.
+  note: Resolution dated 17 Sep 2024. Net liabilities transferred 1.315 (total assets 8.914, of which cash 0.099); due to the parent
+    9.689 included. Revenue not disclosed; related-party note (p.26) shows services between them and Cherry (H-10 services received by
+    Cherry 5.3 in FY2024).
+segments:
+- {period: FY2022, segment: Long-term lease, basis: operating, revenue: 239.426, profit: 150.367, unit: SAR m, source: 4265_CHERRY/2024_Annual_filed2025-11-30.pdf, page: 33}
+- {period: FY2022, segment: Short-term lease, basis: operating, revenue: 9.032, profit: 1.095, unit: SAR m, source: 4265_CHERRY/2024_Annual_filed2025-11-30.pdf, page: 33}
+- {period: FY2022, segment: Sales of motor vehicles, basis: operating, revenue: 83.475, profit: 18.946, unit: SAR m, source: 4265_CHERRY/2024_Annual_filed2025-11-30.pdf, page: 33}
+- {period: FY2023, segment: Long-term lease, basis: operating, revenue: 243.401, profit: 166.729, unit: SAR m, source: 4265_CHERRY/2024_Annual_filed2025-11-30.pdf, page: 33}
+- {period: FY2023, segment: Short-term lease, basis: operating, revenue: 25.785, profit: 18.063, unit: SAR m, source: 4265_CHERRY/2024_Annual_filed2025-11-30.pdf, page: 33}
+- {period: FY2023, segment: Sales of motor vehicles, basis: operating, revenue: 162.654, profit: 19.415, unit: SAR m, source: 4265_CHERRY/2024_Annual_filed2025-11-30.pdf, page: 33}
+- {period: FY2024, segment: Long-term lease, basis: operating, revenue: 324.342, profit: 223.149, unit: SAR m, source: 4265_CHERRY/2025_Annual_filed2026-03-19.pdf, page: 29}
+- {period: FY2024, segment: Short-term lease, basis: operating, revenue: 21.203, profit: 16.702, unit: SAR m, source: 4265_CHERRY/2025_Annual_filed2026-03-19.pdf, page: 29}
+- {period: FY2024, segment: Sales of motor vehicles, basis: operating, revenue: 109.111, profit: 12.495, unit: SAR m, source: 4265_CHERRY/2025_Annual_filed2026-03-19.pdf, page: 29}
+- {period: FY2025, segment: Long-term lease, basis: operating, revenue: 378.387, profit: 252.979, unit: SAR m, source: 4265_CHERRY/2025_Annual_filed2026-03-19.pdf, page: 29}
+- {period: FY2025, segment: Short-term lease, basis: operating, revenue: 25.421, profit: 18.845, unit: SAR m, source: 4265_CHERRY/2025_Annual_filed2026-03-19.pdf, page: 29}
+- {period: FY2025, segment: Sales of motor vehicles, basis: operating, revenue: 114.082, profit: 4.168, unit: SAR m, source: 4265_CHERRY/2025_Annual_filed2026-03-19.pdf, page: 29}
+- {period: 9M2025, segment: Long-term leases, basis: operating, revenue: 276.029, profit: 184.92, unit: SAR m, source: 4265_CHERRY/2026_Q3_filed2026-11-09.pdf, page: 10}
+- {period: 9M2025, segment: Short-term leases, basis: operating, revenue: 19.807, profit: 14.889, unit: SAR m, source: 4265_CHERRY/2026_Q3_filed2026-11-09.pdf, page: 10}
+- {period: 9M2025, segment: Used car sale, basis: operating, revenue: 60.043, profit: 1.873, unit: SAR m, source: 4265_CHERRY/2026_Q3_filed2026-11-09.pdf, page: 10}
+- {period: 9M2026, segment: Long-term leases, basis: operating, revenue: 311.601, profit: 198.963, unit: SAR m, source: 4265_CHERRY/2026_Q3_filed2026-11-09.pdf, page: 10}
+- {period: 9M2026, segment: Short-term leases, basis: operating, revenue: 25.708, profit: 16.999, unit: SAR m, source: 4265_CHERRY/2026_Q3_filed2026-11-09.pdf, page: 10}
+- {period: 9M2026, segment: Used car sale, basis: operating, revenue: 157.346, profit: 5.424, unit: SAR m, source: 4265_CHERRY/2026_Q3_filed2026-11-09.pdf, page: 10}
+revenue_drivers:
+- period: FY2022-9M2026
+  driver: 'Sales of motor vehicles in revenue and cost of sale of vehicles in cost of revenue (proceeds / cost): FY2022 83.5 / 64.5;
+    FY2023 162.7 / 143.2; FY2024 109.1 / 96.6; FY2025 114.1 / 109.9; 9M2025 60.0 / 58.2; 9M2026 157.3 / 151.9'
+  value: 114.082
+  unit: SAR m
+  source: 4265_CHERRY/2025_Annual_filed2026-03-19.pdf
+  page: 26
+  quote: Sales of motor vehicles 114,082,070 109,110,992
+  note: Cost of sale of vehicles 109,913,947 (p.26); FY2024 annual p.30; 9M2026 interim p.10.
+- period: FY2022-9M2026
+  driver: 'Purchase of motor vehicles (inside operating cash flow): FY2022 151.1; FY2023 570.7; FY2024 398.5; FY2025 464.1; 9M2025 329.7;
+    9M2026 301.8'
+  value: 464.11
+  unit: SAR m
+  source: 4265_CHERRY/2025_Annual_filed2026-03-19.pdf
+  page: 10
+  quote: Purchase of motor vehicles 6 (464,110,357) (398,540,933)
+  note: Finance costs and lease interest paid are inside operating cash flow. No fleet size or utilisation is given.
+- period: FY2024-FY2025
+  driver: 'Future minimum lease rentals receivable under non-cancellable operating leases: FY2023 1,123.7; FY2024 1,212.8; FY2025 1,204.6'
+  value: 1204.578
+  unit: SAR m
+  source: 4265_CHERRY/2025_Annual_filed2026-03-19.pdf
+  page: 26
+  quote: Future minimum rentals receivable under non-cancellable operating leases as at the reporting date is as follows
+- period: FY2022-FY2025
+  driver: 'Other income: repairs and maintenance income FY2022 0.6, FY2023 1.2, FY2024 2.1, FY2025 3.9; HRDF support 1.9, 2.1, 1.5,
+    0.5; bad debt recovered FY2025 4.3; FY2022 dividends from FVOCI equity investment 1.9'
+  value: 13.987
+  unit: SAR m
+  source: 4265_CHERRY/2025_Annual_filed2026-03-19.pdf
+  page: 27
+  quote: Bad debt recovered 4,343,937 --
+  note: The FY2025 bad debt recovered (6.1% of net profit) is not called non-recurring, so it is not a one-off; FY2024 annual p.31 for
+    FY2022-FY2023.
+one_offs:
+- {period: FY2022, item: Revaluation gain on investments in equity instruments designated at FVPL, amount: 0.415, unit: SAR m, pnl_line: Other income, recurring: false, source: 4265_CHERRY/2024_Annual_filed2025-11-30.pdf, page: 44, quote: The Group recorded a revaluation gain of SR 415,439 during the year ended 31 December 2022 (note 24).}
+- {period: FY2022, item: Gain on derivative instruments at FVPL (interest rate swap not designated as a hedge), amount: 1.21, unit: SAR m, pnl_line: Below finance costs, above profit before zakat, recurring: false, source: 4265_CHERRY/2024_Annual_filed2025-11-30.pdf, page: 8, quote: (Loss)/gain on derivative instruments at FVPL 33 (40,194) (605,432) 1,210,233}
+- {period: FY2023, item: Loss on derivative instruments at FVPL, amount: -0.605, unit: SAR m, pnl_line: Below finance costs, above profit before zakat, recurring: false, source: 4265_CHERRY/2024_Annual_filed2025-11-30.pdf, page: 8, quote: (Loss)/gain on derivative instruments at FVPL 33 (40,194) (605,432) 1,210,233}
+- {period: FY2023, item: Loss on derecognition of lease, amount: -0.125, unit: SAR m, pnl_line: Other income, recurring: false, source: 4265_CHERRY/2024_Annual_filed2025-11-30.pdf, page: 31, quote: Gain/(loss) on derecognition of lease (note 7) 22,243 (125,324) -}
+- {period: FY2024, item: Loss on derivative instruments at FVPL (swap matured 25 March 2024), amount: -0.04, unit: SAR m, pnl_line: Below finance costs, above profit before zakat, recurring: false, source: 4265_CHERRY/2024_Annual_filed2025-11-30.pdf, page: 41, quote: The derivative instrument matured on 25 March 2024 and was not designed as hedging instruments.}
+- {period: FY2024, item: Gain on derecognition of lease, amount: 0.022, unit: SAR m, pnl_line: Other income, recurring: false, source: 4265_CHERRY/2025_Annual_filed2026-03-19.pdf, page: 27, quote: Gain on derecognition of lease (note 7) 1,002,156 22,243}
+- {period: FY2025, item: Gain on derecognition of lease, amount: 1.002, unit: SAR m, pnl_line: Other income, recurring: false, source: 4265_CHERRY/2025_Annual_filed2026-03-19.pdf, page: 27, quote: Gain on derecognition of lease (note 7) 1,002,156 22,243}
+- {period: FY2025, item: IPO expenses, amount: -0.397, unit: SAR m, pnl_line: General and administrative expenses, recurring: false, source: 4265_CHERRY/2025_Annual_filed2026-03-19.pdf, page: 27, quote: IPO expenses 397,193 -}
+- {period: 9M2025, item: Gain on derecognition of lease, amount: 0.926, unit: SAR m, pnl_line: Other operating income, recurring: false, source: 4265_CHERRY/2026_Q3_filed2026-11-09.pdf, page: 7, quote: Gain on derecognition of lease 8g (49,929) (925,618)}
+- {period: 9M2026, item: Gain on derecognition of lease, amount: 0.05, unit: SAR m, pnl_line: Other operating income, recurring: false, source: 4265_CHERRY/2026_Q3_filed2026-11-09.pdf, page: 7, quote: Gain on derecognition of lease 8g (49,929) (925,618)}
+- period: FY2022
+  item: 'Not one-offs: FY2022 dividends from the FVOCI equity investment (1.9, investment transferred to the parent in 2022) and routine
+    gains on disposal of equipment (FY2023 0.058, FY2024 0.017); the cash-flow statement also lists a 0.328 gain on transferring the
+    FVOCI investment that does not appear in the other income note'
+  amount: 1.892
+  unit: SAR m
+  pnl_line: Other income
+  recurring: true
+  source: 4265_CHERRY/2024_Annual_filed2025-11-30.pdf
+  page: 44
+  quote: During the year ended 31 December 2022, the dividends received from the investment amounted to SR 1,891,500
+restatements:
+- period_restated: FY2022
+  item: Profit for the year
+  from: 64.731
+  to: 60.03
+  unit: SAR m
+  reason: 'Note 34: vehicle useful lives and residual values corrected (cost of revenue -4.441) and ECL understated (impairment of trade
+    receivables +9.172, a key customer in restructuring)'
+  source: 4265_CHERRY/2024_Annual_filed2025-11-30.pdf
+  page: 42
+  quote: Profit for the year 64,730,799 (4,700,501) 60,030,298
+- period_restated: FY2023
+  item: Profit for the year
+  from: 51.291
+  to: 56.907
+  unit: SAR m
+  reason: 'Note 34: depreciation on vehicles -19.885 and cost of sale of vehicles +14.074 (cost of revenue -5.811); impairment of trade
+    receivables +0.297 (walk-in customer defaults)'
+  source: 4265_CHERRY/2024_Annual_filed2025-11-30.pdf
+  page: 43
+  quote: Profit for the year 51,290,972 5,615,854 56,906,826
+- period_restated: FY2021
+  item: Total equity at 1 January 2022
+  from: 390.405
+  to: 394.41
+  unit: SAR m
+  reason: 'Note 34: accumulated depreciation on vehicles reduced by 4.006'
+  source: 4265_CHERRY/2024_Annual_filed2025-11-30.pdf
+  page: 41
+  quote: Total equity 390,404,515 4,005,883 - 394,410,398
+- period_restated: FY2024
+  item: Current portion of term loans; cost of revenue
+  from: 269.91
+  to: 279.734
+  unit: SAR m
+  reason: 'Note 35 of the FY2025 annual: accrued interest of 9.824 moved from accrued expenses into the current portion of term loans;
+    0.250 moved from cost of revenue (308.948 to 308.698) to G&A'
+  source: 4265_CHERRY/2025_Annual_filed2026-03-19.pdf
+  page: 35
+  quote: Current portion of term loans 269,910,283 9,824,163 279,734,446
+- period_restated: 9M2025
+  item: Net cash used in operating activities
+  from: -21.353
+  to: -22.907
+  unit: SAR m
+  reason: Re-presented in the 9M2026 interim without a note; lease interest paid (1.554) moved from financing to operating (lease payments
+    5.738 became principal 4.184)
+  source: 4265_CHERRY/2026_Q3_filed2026-11-09.pdf
+  page: 7
+  quote: Lease interest paid 8 (1,733,827) (1,554,161)
+significant_events:
+- date: '2022'
+  event: Share capital doubled from 150 to 300 by capitalising retained earnings; dividends of 55 paid
+  financial_effect: null
+  source: 4265_CHERRY/2024_Annual_filed2025-11-30.pdf
+  page: 9
+  quote: Increase in share capital 150,000,000 - (150,000,000) -
+- date: '2025-12-01'
+  event: Listing of 9.0m existing shares (30%) on Tadawul; the parent remains the majority holder
+  financial_effect: IPO expenses of 26.2 paid by the Company were reimbursed by the parent; 0.4 expensed in G&A
+  source: 4265_CHERRY/2025_Annual_filed2026-03-19.pdf
+  page: 11
+  quote: The Company has been Listed on Tadawwal on 1 December 2025.
+- date: '2025'
+  event: Parent reimbursed IPO expenses
+  financial_effect: 26.159 reimbursed
+  source: 4265_CHERRY/2025_Annual_filed2026-03-19.pdf
+  page: 23
+  quote: IPO expenses 26,159,372 -
+- date: '2026'
+  event: Cash dividend of 15.0 for FY2025 paid; 9M2026 statements signed by an acting chief executive officer
+  financial_effect: Financing outflow 15.0
+  source: 4265_CHERRY/2026_Q3_filed2026-11-09.pdf
+  page: 7
+  quote: Dividends paid to the shareholders 17 (15,000,000) -
+- date: '2026-09-30'
+  event: Current liabilities exceeded current assets, owing to loans used to buy vehicles held as non-current assets
+  financial_effect: null
+  source: 4265_CHERRY/2026_Q3_filed2026-11-09.pdf
+  page: 14
+  quote: The Company’s current liabilities exceeded its current assets as of 30 September 2026 and 31 December
+audit_opinion:
+- {period: FY2024, opinion: Unmodified (KPMG); FY2022 and FY2023 restated comparatives presented, emphasis_of_matter: null, source: 4265_CHERRY/2024_Annual_filed2025-11-30.pdf, page: 3}
+- {period: FY2025, opinion: Unmodified (KPMG), emphasis_of_matter: null, source: 4265_CHERRY/2025_Annual_filed2026-03-19.pdf, page: 3}
+- {period: 9M2026, opinion: Review conclusion unmodified (BDO Dr. Mohamed Al-Amri & Co.), emphasis_of_matter: null, source: 4265_CHERRY/2026_Q3_filed2026-11-09.pdf, page: 3}
+kpis_in_filings:
+- period: FY2022-9M2026
+  kpi: Fleet size, utilisation, rental days, number of vehicles sold
+  value: null
+  unit: count
+  source: 4265_CHERRY/2025_Annual_filed2026-03-19.pdf
+  page: null
+  status: not found
+  note: Only segment revenue, vehicle purchases and future minimum lease rentals are given.
+special_extractions:
+- item: Restated FY2022-FY2023 figures (all from the FY2024 annual)
+  source: 4265_CHERRY/2024_Annual_filed2025-11-30.pdf p.7, p.8, p.10, p.41-43
+  note: 'Gross profit FY2022 94.6 to 99.1, FY2023 105.3 to 111.1; profit before zakat FY2022 68.5 to 63.8, FY2023 53.5 to 59.1; total
+    assets FY2022 820.4 to 819.8, FY2023 1,214.5 to 1,219.4; depreciation on property and equipment in cost of revenue FY2022 104.0 to
+    98.0, FY2023 106.2 to 86.4.'
+- item: Borrowings (DEBT = term loans, current and non-current, as printed)
+  source: 4265_CHERRY/2024_Annual_filed2025-11-30.pdf p.7; 4265_CHERRY/2025_Annual_filed2026-03-19.pdf p.35
+  note: FY2021 305.9; FY2022 278.1; FY2023 504.3; FY2024 812.4 (802.6 before the note 35 reclassification of accrued interest); FY2025
+    843.4; 9M2025 809.7; 9M2026 975.0.
+open_questions:
+- Revenue of Aoun (liquidated October 2023) and of H-10 and Elegant (transferred as at 1 Jan 2024) is not disclosed, so the FY2023 and
+  FY2024 perimeter steps are not determinable.
+- The 9M2025 other operating income (9.0) is not itemised in the interim; it includes the 0.9 lease derecognition gain and may include
+  part of the FY2025 bad debt recovery.
+- The FY2022 cash-flow statement deducts a 0.328 gain on transferring the FVOCI investment that the other income note does not show.

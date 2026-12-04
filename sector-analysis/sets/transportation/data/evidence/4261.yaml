@@ -1,0 +1,187 @@
+# Evidence from Theeb Rent a Car Company filings. Facts only; page = physical PDF page; amounts in SAR m (the filings print SAR).
+# Theeb is a single Saudi company with branches (no subsidiaries); its statements are not consolidated.
+ticker: '4261'
+company: Theeb Rent a Car Company
+perimeter_changes:
+- event: No acquisitions, disposals or subsidiaries in FY2022-9M2026; the statements cover the Company and its branches
+  type: acquisition
+  date: null
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2022-9M2026
+  unit: SAR m
+  source: 4261_THEEB/2025_Annual_filed2026-04-06.pdf
+  page: 47
+  quote: 'These financial statements cover the activities of the Company and the following branches:'
+  status: not found
+segments:
+- {period: FY2022, segment: Short-term rental, basis: operating, revenue: 478.262, profit: 372.205, unit: SAR m, source: 4261_THEEB/2023_Annual_filed2024-03-21.pdf, page: 44}
+- {period: FY2022, segment: Long-term lease, basis: operating, revenue: 314.695, profit: 174.267, unit: SAR m, source: 4261_THEEB/2023_Annual_filed2024-03-21.pdf, page: 44}
+- {period: FY2022, segment: Car sales, basis: operating, revenue: 175.01, profit: null, unit: SAR m, source: 4261_THEEB/2023_Annual_filed2024-03-21.pdf, page: 44, note: 'Segment table shows revenue as profit (cost of vehicles sold not allocated); we calculate 175.0 - 134.1 = 40.9 (cost p.39)'}
+- {period: FY2023, segment: Short-term rental, basis: operating, revenue: 509.721, profit: 362.475, unit: SAR m, source: 4261_THEEB/2023_Annual_filed2024-03-21.pdf, page: 44}
+- {period: FY2023, segment: Long-term lease, basis: operating, revenue: 354.1, profit: 219.282, unit: SAR m, source: 4261_THEEB/2023_Annual_filed2024-03-21.pdf, page: 44}
+- {period: FY2023, segment: Car sales, basis: operating, revenue: 271.574, profit: null, unit: SAR m, source: 4261_THEEB/2023_Annual_filed2024-03-21.pdf, page: 44, note: 'We calculate 271.6 - 200.8 = 70.8 (cost of vehicles sold p.39)'}
+- {period: FY2024, segment: Short-term rental, basis: operating, revenue: 487.469, profit: 365.723, unit: SAR m, source: 4261_THEEB/2025_Annual_filed2026-04-06.pdf, page: 44}
+- {period: FY2024, segment: Long-term lease, basis: operating, revenue: 501.33, profit: 336.055, unit: SAR m, source: 4261_THEEB/2025_Annual_filed2026-04-06.pdf, page: 44}
+- {period: FY2024, segment: Car sales, basis: operating, revenue: 313.873, profit: 52.473, unit: SAR m, source: 4261_THEEB/2025_Annual_filed2026-04-06.pdf, page: 44}
+- {period: FY2025, segment: Short-term rental, basis: operating, revenue: 515.151, profit: 387.59, unit: SAR m, source: 4261_THEEB/2025_Annual_filed2026-04-06.pdf, page: 44}
+- {period: FY2025, segment: Long-term lease, basis: operating, revenue: 656.555, profit: 430.138, unit: SAR m, source: 4261_THEEB/2025_Annual_filed2026-04-06.pdf, page: 44}
+- {period: FY2025, segment: Car sales, basis: operating, revenue: 325.36, profit: 9.535, unit: SAR m, source: 4261_THEEB/2025_Annual_filed2026-04-06.pdf, page: 44}
+- {period: 9M2025, segment: Short-term rental, basis: operating, revenue: 380.193, profit: 286.769, unit: SAR m, source: 4261_THEEB/2026_Q3_filed2026-11-10.pdf, page: 20}
+- {period: 9M2025, segment: Long-term lease, basis: operating, revenue: 477.158, profit: 313.946, unit: SAR m, source: 4261_THEEB/2026_Q3_filed2026-11-10.pdf, page: 20}
+- {period: 9M2025, segment: Car sales, basis: operating, revenue: 247.811, profit: 13.147, unit: SAR m, source: 4261_THEEB/2026_Q3_filed2026-11-10.pdf, page: 20}
+- {period: 9M2026, segment: Short-term rental, basis: operating, revenue: 381.965, profit: 276.91, unit: SAR m, source: 4261_THEEB/2026_Q3_filed2026-11-10.pdf, page: 20}
+- {period: 9M2026, segment: Long-term lease, basis: operating, revenue: 584.66, profit: 375.391, unit: SAR m, source: 4261_THEEB/2026_Q3_filed2026-11-10.pdf, page: 20}
+- {period: 9M2026, segment: Car sales, basis: operating, revenue: 309.873, profit: -32.995, unit: SAR m, source: 4261_THEEB/2026_Q3_filed2026-11-10.pdf, page: 20}
+revenue_drivers:
+- period: FY2022-9M2026
+  driver: 'Sales of vehicles in revenue and cost of vehicles sold in cost of revenue (proceeds / cost): FY2022 175.0 / 134.1; FY2023
+    271.6 / 200.8; FY2024 313.9 / 261.4; FY2025 325.4 / 315.8; 9M2025 247.8 / 234.7; 9M2026 309.9 / 342.9'
+  value: 325.36
+  unit: SAR m
+  source: 4261_THEEB/2025_Annual_filed2026-04-06.pdf
+  page: 39
+  quote: Cost of vehicles sold 315,824,937 261,400,027
+  note: Revenue note 21 p.37; FY2023 annual p.39 and p.44; 9M2026 interim p.20.
+- period: FY2022-9M2026
+  driver: 'Additions of motor vehicles (inside operating cash flow): FY2022 548.5; FY2023 842.2; FY2024 923.3; FY2025 1,168.8; 9M2025
+    858.4; 9M2026 795.0'
+  value: 1168.797
+  unit: SAR m
+  source: 4261_THEEB/2025_Annual_filed2026-04-06.pdf
+  page: 12
+  quote: Additions of motor vehicles 6 (1,168,796,935) (923,327,377)
+  note: Finance costs paid are in financing cash flow (FY2025 99.7), so Theeb's operating cash flow is before interest. No fleet size
+    or utilisation is given.
+- period: FY2025
+  driver: Commitments to purchase vehicles at 31 Dec 2025
+  value: 444.0
+  unit: SAR m
+  source: 4261_THEEB/2025_Annual_filed2026-04-06.pdf
+  page: 40
+  quote: As at 31 December 2025 commitments in relation to the purchase of vehicles are 444 million.
+- period: FY2022-FY2025
+  driver: 'Other income: rebate income FY2022 2.75, FY2023 4.99, FY2024 7.03, FY2025 12.18; reversal of expired loyalty points FY2022
+    4.06, FY2023 0.85 (moved to selling expenses in the FY2025 annual)'
+  value: 12.18
+  unit: SAR m
+  source: 4261_THEEB/2025_Annual_filed2026-04-06.pdf
+  page: 40
+  quote: Rebate income 12,179,734 7,031,238
+  note: The filings do not call the rebate income non-recurring, so it is not a one-off (it grows each year with purchases). FY2023
+    annual p.40.
+- period: FY2023-9M2026
+  driver: 'Write-downs of total-loss vehicles in inventory (operating costs, presented net of insurance reimbursements): FY2022 6.5;
+    FY2023 11.7; FY2024 5.8; FY2025 8.5 plus impairment of inventories 3.7; 9M2026 9.8'
+  value: 8.526
+  unit: SAR m
+  source: 4261_THEEB/2025_Annual_filed2026-04-06.pdf
+  page: 12
+  quote: Write down of inventories 8 8,525,746 5,792,885
+  note: FY2023 annual p.12 and p.30; 9M2026 interim p.7.
+- period: 9M2026
+  driver: Expected credit losses on receivables 72.8 (9M2025 29.6); allowance 205.4 at end-2025 to 279.2 at 30 Sep 2026
+  value: 72.814
+  unit: SAR m
+  source: 4261_THEEB/2026_Q3_filed2026-11-10.pdf
+  page: 17
+  quote: The increase in the expected credit loss allowance during the period primarily reflects changes in the risk profile of
+  note: FY2025 ECL 48.3 (FY2024 24.3), 2025 annual p.9. The quote continues 'certain customer receivables'.
+one_offs:
+- {period: FY2022, item: Gain on derivative instrument at FVPL, amount: 0.48, unit: SAR m, pnl_line: Below finance costs, above income before zakat, recurring: false, source: 4261_THEEB/2023_Annual_filed2024-03-21.pdf, page: 9, quote: Gain on derivative instrument at FVPL 35 - 480,196}
+- {period: FY2022, item: 'Covid-19 rent concessions (GACA credit notes, Jeddah 3.6 and Dammam 1.17 airports)', amount: 4.767, unit: SAR m, pnl_line: Not stated (non-cash credit added back in the cash-flow statement), recurring: false, source: 4261_THEEB/2022_Annual_filed2023-03-14.pdf, page: 30, quote: Rent concession includes credit note received from General Authority of Civil Aviation (GACA) for Jeddah}
+- {period: FY2024, item: Loss on derecognition of right-of-use assets (1.274) and lease liabilities (1.050), amount: -0.224, unit: SAR m, pnl_line: Not stated (non-cash add-back in the cash-flow statement), recurring: false, source: 4261_THEEB/2024_Annual_filed2025-03-19.pdf, page: 12, quote: Derecognition of ROU and Lease liability 223,561 -}
+- {period: FY2025, item: Gain on derecognition of lease liability (no right-of-use asset derecognised), amount: 4.382, unit: SAR m, pnl_line: Not stated (non-cash item deducted in the cash-flow statement), recurring: false, source: 4261_THEEB/2025_Annual_filed2026-04-06.pdf, page: 12, quote: Derecognition of right of use assets and lease liability (4,381,701) 223,561}
+restatements:
+- period_restated: FY2022
+  item: Cost of revenue
+  from: 612.848
+  to: 616.106
+  unit: SAR m
+  reason: Note 38 of the FY2023 annual moved 3.258 from general and administrative expenses (46.811 to 43.553) to cost of revenue;
+    gross profit 355.120 to 351.862
+  source: 4261_THEEB/2023_Annual_filed2024-03-21.pdf
+  page: 48
+  quote: Cost of revenue 612,847,715 3,257,908 616,105,623
+- period_restated: FY2023
+  item: Bank balances and cash; total assets
+  from: 52.012
+  to: 52.774
+  unit: SAR m
+  reason: Note 37 of the FY2024 annual moved 0.762 from prepayments to bank balances and grossed up receivables and accruals by 2.505
+    (total assets 2,238.827 to 2,241.332); operating cash flow (89.024) to (88.262)
+  source: 4261_THEEB/2024_Annual_filed2025-03-19.pdf
+  page: 47
+  quote: Bank balances and cash 52,011,938 761,586 52,773,524
+- period_restated: FY2024
+  item: Other income / selling and marketing expenses
+  from: 9.235
+  to: 8.269
+  unit: SAR m
+  reason: Note 37 of the FY2025 annual moved 0.967 (loyalty points) from other income to selling and marketing expenses (68.042 to
+    67.075); called not material
+  source: 4261_THEEB/2025_Annual_filed2026-04-06.pdf
+  page: 49
+  quote: Certain of the prior year amounts have been reclassified to conform with the presentation in the current year which
+significant_events:
+- date: '2025'
+  event: Share capital raised from 430.0 to 659.7 (1-for-2 bonus issue of 21.5m shares plus 1.47m shares set aside for employees)
+  financial_effect: Capitalisation of reserves
+  source: 4261_THEEB/2025_Annual_filed2026-04-06.pdf
+  page: 33
+  quote: to increase the Company’s issued share capital by 53.4 % (from 430,000,000 to 659,715,040)
+- date: '2025-12-31'
+  event: ZATCA income-tax exposure for 2013-2018 linked to the former shareholder Growth Opportunities Company (income tax 29.76 plus
+    withholding tax 3.94), indemnified by that shareholder; accrual 33.7 matched by a receivable from it
+  financial_effect: No net effect on profit
+  source: 4261_THEEB/2025_Annual_filed2026-04-06.pdf
+  page: 37
+  quote: the total amount of income tax exposure as stated by ZATCA is 29.76 million for income tax and
+- date: '2024-05'
+  event: Zakat settlement plan for 2012-2018 claims, SR 11m in instalments, fully provided
+  financial_effect: null
+  source: 4261_THEEB/2025_Annual_filed2026-04-06.pdf
+  page: 36
+  quote: instalments starting from May 2024, the Company already kept the provision of 11 million for the claim
+- date: '2026-06-23'
+  event: Equity-settled share-based payment plan for employees (four years); 9M2026 charge 1.69
+  financial_effect: Expense 1.69 in 9M2026
+  source: 4261_THEEB/2026_Q3_filed2026-11-10.pdf
+  page: 19
+  quote: Equity-settled share-based payment is employees’ incentive programs which aims to attract, motivate and retain the
+- date: FY2024-FY2025
+  event: Dividends paid
+  financial_effect: FY2024 83.0; FY2025 96.3
+  source: 4261_THEEB/2025_Annual_filed2026-04-06.pdf
+  page: 12
+  quote: Dividends paid 33 (96,320,000) (82,990,000)
+audit_opinion:
+- {period: FY2022, opinion: Unmodified (Ernst & Young), emphasis_of_matter: null, source: 4261_THEEB/2022_Annual_filed2023-03-14.pdf, page: 3}
+- {period: FY2023, opinion: Unmodified (Ernst & Young), emphasis_of_matter: null, source: 4261_THEEB/2023_Annual_filed2024-03-21.pdf, page: 3}
+- {period: FY2024, opinion: Unmodified (Ernst & Young), emphasis_of_matter: null, source: 4261_THEEB/2024_Annual_filed2025-03-19.pdf, page: 3}
+- {period: FY2025, opinion: Unmodified (Ernst & Young), emphasis_of_matter: null, source: 4261_THEEB/2025_Annual_filed2026-04-06.pdf, page: 3}
+- {period: 9M2026, opinion: Review conclusion unmodified (Ernst & Young), emphasis_of_matter: null, source: 4261_THEEB/2026_Q3_filed2026-11-10.pdf, page: 3}
+kpis_in_filings:
+- period: FY2022-9M2026
+  kpi: Fleet size, utilisation, rental days, number of vehicles sold
+  value: null
+  unit: count
+  source: 4261_THEEB/2025_Annual_filed2026-04-06.pdf
+  page: null
+  status: not found
+  note: The statements give revenue by segment and vehicle additions only.
+special_extractions:
+- item: Revenue (corrected in stage A; the old data held gross profit as revenue)
+  source: 4261_THEEB/2023_Annual_filed2024-03-21.pdf p.9; 4261_THEEB/2025_Annual_filed2026-04-06.pdf p.9; 4261_THEEB/2026_Q3_filed2026-11-10.pdf
+    p.4
+  note: 'Revenue FY2022 968.0; FY2023 1,135.4; FY2024 1,302.7; FY2025 1,497.1; 9M2025 1,105.2; 9M2026 1,276.5. Gross profit FY2022
+    351.9 (after the note 38 reclassification); FY2023 358.9; FY2024 417.8; FY2025 469.9; 9M2025 351.6; 9M2026 338.3.'
+- item: Finance costs (FY2025, note 26)
+  source: 4261_THEEB/2025_Annual_filed2026-04-06.pdf p.40
+  note: Borrowings 103.5; lease liabilities 3.6; employee benefits 2.3; total 109.4.
+open_questions:
+- The P&L line that holds the FY2022 rent concession (4.8) and the FY2024 and FY2025 lease derecognition results is not stated; they
+  are known only from the cash-flow statement and note 7, but all sit above profit before zakat.
+- The FY2023 annual segment table does not allocate the cost of vehicles sold to the car-sales segment.
