@@ -1,0 +1,413 @@
+# Evidence from Tamkeen Human Resources Company filings. Facts only; page = physical PDF page; amounts in SAR m (the filings
+# print SAR). The primary statements of every filing are scanned and were read from OCR text checked to the printed subtotals;
+# notes were read from the PDF text layer where there is one (FY2025 annual, 2025 Q3 and 2026 Q3 interims) and from OCR otherwise.
+ticker: '1835'
+company: Tamkeen Human Resources Company
+perimeter_changes:
+- event: Eraf Medical Company set up as a 60% healthcare subsidiary (start-up, not an acquisition); the source of the non-controlling
+    interest
+  type: new_subsidiary
+  date: '2023'
+  consideration: null
+  revenue_contribution: 0.0
+  profit_contribution: -0.61
+  pro_forma_revenue: null
+  period: FY2023
+  unit: SAR m
+  source: 1835_TAMKEEN/2023_Annual_filed2024-11-26.pdf
+  page: 30
+  quote: The following is a summary of the total financial information related to the group's subsidiary (Eraf Medical
+  note: 'Note 31 shows no FY2022 balances and nil FY2023 revenue (expenses 0.61). Eraf revenue before intra-group eliminations: FY2024
+    6.39, FY2025 11.95, 9M 2026 6.72 (FY2024 annual p.34; FY2025 annual p.31; 2026 Q3 p.19). Non-controlling interests: FY2023 -0.24,
+    FY2024 0.52, FY2025 1.33, 9M 2025 0.96, 9M 2026 0.28.'
+- event: Seha Medical Services Company renamed Elaf Specialized Contracting Company (100% in both years)
+  type: new_subsidiary
+  date: '2024'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2024
+  unit: SAR m
+  source: 1835_TAMKEEN/2024_Annual_filed2025-03-27.pdf
+  page: 13
+  quote: Elaf Specialized Contracting Company (formerly Seha Medical Services Company) Kingdom of Saudi Arabia 100% 100%
+  note: Rename only; no change in the group's perimeter. No business has been bought or sold in FY2022-9M 2026.
+segments:
+- {period: FY2022, segment: Corporate sector, basis: operating, revenue: 231.31, profit: 57.70, unit: SAR m, source: 1835_TAMKEEN/2023_Annual_filed2024-11-26.pdf, page: 29}
+- {period: FY2022, segment: Individuals sector, basis: operating, revenue: 195.17, profit: 46.27, unit: SAR m, source: 1835_TAMKEEN/2023_Annual_filed2024-11-26.pdf, page: 29}
+- {period: FY2023, segment: Corporate sector, basis: operating, revenue: 277.26, profit: 70.14, unit: SAR m, source: 1835_TAMKEEN/2024_Annual_filed2025-03-27.pdf, page: 33}
+- {period: FY2023, segment: Individuals sector, basis: operating, revenue: 218.57, profit: 34.43, unit: SAR m, source: 1835_TAMKEEN/2024_Annual_filed2025-03-27.pdf, page: 33}
+- {period: FY2024, segment: Corporate sector, basis: operating, revenue: 529.61, profit: 112.35, unit: SAR m, source: 1835_TAMKEEN/2025_Annual_filed2026-02-18.pdf, page: 31}
+- {period: FY2024, segment: Individuals sector, basis: operating, revenue: 192.02, profit: 22.21, unit: SAR m, source: 1835_TAMKEEN/2025_Annual_filed2026-02-18.pdf, page: 31}
+- {period: FY2025, segment: Corporate sector, basis: operating, revenue: 794.95, profit: 151.23, unit: SAR m, source: 1835_TAMKEEN/2025_Annual_filed2026-02-18.pdf, page: 30}
+- {period: FY2025, segment: Individuals sector, basis: operating, revenue: 219.17, profit: 28.87, unit: SAR m, source: 1835_TAMKEEN/2025_Annual_filed2026-02-18.pdf, page: 30}
+- {period: 9M2025, segment: Corporate sector, basis: operating, revenue: 602.49, profit: 119.08, unit: SAR m, source: 1835_TAMKEEN/2026_Q3_filed2026-11-04.pdf, page: 22}
+- {period: 9M2025, segment: Individuals sector, basis: operating, revenue: 159.68, profit: 20.52, unit: SAR m, source: 1835_TAMKEEN/2026_Q3_filed2026-11-04.pdf, page: 22}
+- {period: 9M2026, segment: Corporate sector, basis: operating, revenue: 637.07, profit: 97.02, unit: SAR m, source: 1835_TAMKEEN/2026_Q3_filed2026-11-04.pdf, page: 21}
+- {period: 9M2026, segment: Individuals sector, basis: operating, revenue: 198.22, profit: 29.15, unit: SAR m, source: 1835_TAMKEEN/2026_Q3_filed2026-11-04.pdf, page: 21}
+revenue_drivers:
+- period: FY2022-FY2023
+  driver: Contracting, operation and maintenance revenue (customer sector) 55.25 to 121.03
+  value: 121.03
+  unit: SAR m
+  source: 1835_TAMKEEN/2023_Annual_filed2024-11-26.pdf
+  page: 26
+  quote: Contracting, operation and maintenance 121,034,007 55,247,304
+- period: FY2022-FY2023
+  driver: Restaurants and food revenue 111.31 to 72.60
+  value: 72.60
+  unit: SAR m
+  source: 1835_TAMKEEN/2023_Annual_filed2024-11-26.pdf
+  page: 26
+  quote: Restaurants and food 72,604,876 111,309,428
+- period: FY2024
+  driver: Contracting, operation and maintenance revenue 121.03 to 377.42
+  value: 377.42
+  unit: SAR m
+  source: 1835_TAMKEEN/2024_Annual_filed2025-03-27.pdf
+  page: 30
+  quote: Contracting, operation and maintenance 377,420,923 121,034,007
+- period: FY2024
+  driver: Five largest customers' share of revenue (SAR 356.15m; FY2023 SAR 116.19m)
+  value: 49.4
+  unit: '%'
+  source: 1835_TAMKEEN/2024_Annual_filed2025-03-27.pdf
+  page: 31
+  quote: 'The Group''s revenue includes five key customers, accounting for 49.4% of total revenue for the year ended December 31, 2024
+    (December 31, 2023: 23.4%).'
+- period: FY2025
+  driver: Contracting, operation and maintenance revenue 377.42 to 614.97; new 'Others' sector line 21.76
+  value: 614.97
+  unit: SAR m
+  source: 1835_TAMKEEN/2025_Annual_filed2026-02-18.pdf
+  page: 28
+  quote: Contracting, operation and maintenance 614,966,896 377,420,923
+- period: FY2025
+  driver: Five largest customers' share of revenue (SAR 568.77m)
+  value: 56.1
+  unit: '%'
+  source: 1835_TAMKEEN/2025_Annual_filed2026-02-18.pdf
+  page: 28
+  quote: 'The Group''s revenue includes five key customers, accounting for 56.1% of total revenue for the year ended December 31, 2025
+    (December 31, 2024: 49.4%).'
+- period: FY2025
+  driver: Visa and work permit fees in cost of revenue (government levies) 97.26 to 160.16
+  value: 160.16
+  unit: SAR m
+  source: 1835_TAMKEEN/2025_Annual_filed2026-02-18.pdf
+  page: 29
+  quote: Visa and work permit fees 160,162,529 97,255,160
+- period: 9M2026
+  driver: Contracting, operation and maintenance revenue fell 471.29 to 419.97
+  value: 419.97
+  unit: SAR m
+  source: 1835_TAMKEEN/2026_Q3_filed2026-11-04.pdf
+  page: 19
+  quote: Contracting, operation and maintenance 145,881,711 154,280,554 419,971,824 471,292,582
+- period: 9M2026
+  driver: Medical and home health care revenue 54.27 to 87.88; 'Others' 14.32 to 60.61
+  value: 87.88
+  unit: SAR m
+  source: 1835_TAMKEEN/2026_Q3_filed2026-11-04.pdf
+  page: 19
+  quote: Medical and home health care 34,639,321 18,380,940 87,880,656 54,266,905
+- period: 9M2026
+  driver: Eastern region revenue fell 272.09 to 157.99 while the Western region rose 55.84 to 155.98
+  value: 157.99
+  unit: SAR m
+  source: 1835_TAMKEEN/2026_Q3_filed2026-11-04.pdf
+  page: 20
+  quote: Eastern region 54,414,953 69,639,488 157,993,746 272,086,179
+- period: 9M2026
+  driver: Five largest customers' share of revenue (9M 2025 69.3%)
+  value: 48.5
+  unit: '%'
+  source: 1835_TAMKEEN/2026_Q3_filed2026-11-04.pdf
+  page: 20
+  quote: The Group's revenue includes five key customers, accounting for 48.5% of total revenue for the period ended September 30, 2026
+- period: FY2022-9M2026
+  driver: Workers supplied (by segment or in total)
+  value: null
+  unit: count
+  source: 1835_TAMKEEN/2025_Annual_filed2026-02-18.pdf
+  page: 30
+  quote: null
+  status: not found
+  note: No headcount of workers supplied or average rates is printed in any filing in the archive; the FY2025 auditor's key audit
+    matter mentions headcount only as an audit procedure (p.4).
+one_offs:
+- period: FY2023
+  item: Gain on adjustments to lease contracts
+  amount: 0.352
+  unit: SAR m
+  pnl_line: Not named (cash-flow adjustment); inside our operating income
+  recurring: false
+  source: 1835_TAMKEEN/2023_Annual_filed2024-11-26.pdf
+  page: 8
+  quote: Adjustments on lease contracts (352,178) -
+- period: FY2024
+  item: Gain on sale of property and equipment (land)
+  amount: 9.559
+  unit: SAR m
+  pnl_line: Other non-operating income, net
+  recurring: false
+  source: 1835_TAMKEEN/2025_Annual_filed2026-02-18.pdf
+  page: 30
+  quote: Gain from sales of property and equipment 2,130 9,559,257
+  note: FY2024 disposals were land at cost 3,500,000 and vehicles 237,500 (FY2024 annual note 6, p.21, rotated scan).
+- period: FY2025
+  item: Reversal of zakat provision
+  amount: 2.746
+  unit: SAR m
+  pnl_line: Other non-operating income, net ('Reversal of other provisions')
+  recurring: false
+  source: 1835_TAMKEEN/2025_Annual_filed2026-02-18.pdf
+  page: 27
+  quote: Reversal of provision during the year (2,746,494) -
+  note: Same amount as 'Reversal of other provisions 2,746,494' in note 27 (p.30); the zakat expense charged (9,128,721) is shown
+    separately.
+- period: FY2025
+  item: Unrealised loss on investments at FVTPL
+  amount: -0.799
+  unit: SAR m
+  pnl_line: Other non-operating income, net
+  recurring: false
+  source: 1835_TAMKEEN/2025_Annual_filed2026-02-18.pdf
+  page: 30
+  quote: Unrealized loss from investments at fair value through profit or loss (798,842) -
+- period: 9M2025
+  item: Realised gain on sale of investments at FVTPL
+  amount: 0.370
+  unit: SAR m
+  pnl_line: Other non-operating income, net (interim finance income is Murabaha profit only)
+  recurring: false
+  source: 1835_TAMKEEN/2026_Q3_filed2026-11-04.pdf
+  page: 20
+  quote: Realized gain from sales of investments at fair value through profit or loss - 1,931 - 369,607
+- period: 9M2025
+  item: Unrealised loss on investments at FVTPL
+  amount: -0.503
+  unit: SAR m
+  pnl_line: Other non-operating income, net
+  recurring: false
+  source: 1835_TAMKEEN/2026_Q3_filed2026-11-04.pdf
+  page: 20
+  quote: through profit or loss (233,600) (400,110) (574,544) (502,543)
+- period: 9M2026
+  item: Unrealised loss on investments at FVTPL
+  amount: -0.575
+  unit: SAR m
+  pnl_line: Other non-operating income, net
+  recurring: false
+  source: 1835_TAMKEEN/2026_Q3_filed2026-11-04.pdf
+  page: 20
+  quote: through profit or loss (233,600) (400,110) (574,544) (502,543)
+- period: 9M2026
+  item: Gain from investments at FVTPL
+  amount: 0.062
+  unit: SAR m
+  pnl_line: Not named (cash-flow adjustment); finance income equals Murabaha profit, so inside our operating income
+  recurring: false
+  source: 1835_TAMKEEN/2026_Q3_filed2026-11-04.pdf
+  page: 8
+  quote: Gain from investments at fair value through profit or loss (61,895) (369,607)
+- period: 9M2026
+  item: Gain on lease contracts adjustments
+  amount: 0.024
+  unit: SAR m
+  pnl_line: Not named (cash-flow adjustment); inside our operating income
+  recurring: false
+  source: 1835_TAMKEEN/2026_Q3_filed2026-11-04.pdf
+  page: 8
+  quote: Lease contracts adjustments (23,848) -
+restatements:
+- period_restated: FY2022
+  item: Operating cash flow 54.22 (FY2022 annual p.8) to 53.62; lease payments in financing 3.70 to 3.09
+  from: 54.22
+  to: 53.62
+  unit: SAR m
+  reason: Lease interest (0.61) moved into operating activities; no note explains the change
+  source: 1835_TAMKEEN/2023_Annual_filed2024-11-26.pdf
+  page: 8
+  quote: Net cash generated from operating activities 51,820,462 53,618,619
+- period_restated: FY2023
+  item: Operating cash flow 51.82 (FY2023 annual p.8) to 41.73
+  from: 51.82
+  to: 41.73
+  unit: SAR m
+  reason: Murabaha income received (10.29) and FVTPL gains (0.38) moved to investing; lease interest (0.58) moved to financing (lease
+    payments 4.67 to 5.25); note 34 says comparative figures were reclassified
+  source: 1835_TAMKEEN/2024_Annual_filed2025-03-27.pdf
+  page: 10
+  quote: Net cash generated from operating activities 25,747,150 41,734,743
+- period_restated: FY2024
+  item: Other non-operating income 25.61 split into other non-operating income 13.30 and a new finance income line 12.31 (Murabaha
+    11.50 plus realised FVTPL gains 0.81)
+  from: 25.61
+  to: 13.30
+  unit: SAR m
+  reason: Presentation; profit before zakat unchanged (FY2025 annual notes 27-28)
+  source: 1835_TAMKEEN/2025_Annual_filed2026-02-18.pdf
+  page: 30
+  quote: Gain from sales of investments at fair value through profit or loss 384,405 807,308
+- period_restated: 9M2024
+  item: 'Errors in the H1 and 9M 2024 interims corrected in the FY2024 annual (note 35): 9M 2024 revenue 507.90 to 508.94 and net
+    profit 69.11 to 62.31. The 2025 Q3 interim (note 26) restated the 9M 2024 comparatives to revenue 508.55 and net profit 62.70,
+    adding a remeasurement of defined benefit obligations'
+  from: 69.11
+  to: 62.70
+  unit: SAR m
+  reason: Errors in employees' government prepaid expenses and ticket-allowance provision (A), in contract revenue recognition (B),
+    and remeasurement of defined benefit obligations (C)
+  source: 1835_TAMKEEN/2025_Q3_filed2025-11-06.pdf
+  page: 23
+  quote: the Group's management identified accounting errors related to the period ended September 30, 2024, and accordingly the Group's
+    management corrected those errors
+- period_restated: 9M2024
+  item: FY2024 annual note 35 version of the 9M 2024 correction (net profit 69,113,427 to 62,310,107; revenue 507,902,299 to 508,937,169)
+  from: 69.11
+  to: 62.31
+  unit: SAR m
+  reason: Same errors; a different amount from the 2025 Q3 interim (62.70)
+  source: 1835_TAMKEEN/2024_Annual_filed2025-03-27.pdf
+  page: 39
+  quote: Net profit for the period AB 29,717,795 (4,292,616) 25,425,179 69,113,427 (6,803,320) 62,310,107
+significant_events:
+- date: '2023-06-21'
+  event: Capital raised from SAR 100m to SAR 200m by capitalising retained earnings
+  financial_effect: none on equity (transfer within equity)
+  source: 1835_TAMKEEN/2023_Annual_filed2024-11-26.pdf
+  page: 9
+  quote: approved an increase in capital by capitalizing 100,000,000 Saudi riyals from retained earnings, bringing the total capital
+    to 200,000,000 Saudi riyals.
+- date: '2024-03-06'
+  event: Capital raised from SAR 200m to SAR 265m (26.5m shares) by capitalising retained earnings (51.02) and the statutory reserve
+    (13.98)
+  financial_effect: none on equity (transfer within equity)
+  source: 1835_TAMKEEN/2024_Annual_filed2025-03-27.pdf
+  page: 12
+  quote: by capitalizing SAR 51,023,689 from the retained earnings balance, in addition to capitalizing SAR 13,976,311 from the statutory
+    reserve balance
+- date: '2024-11-27'
+  event: Initial public offering of 7.96m shares (30%); trading on Tadawul from 27 Nov 2024
+  financial_effect: No new shares; share count 26.5m before and after (EPS on 26.5m shares in FY2024 and FY2025)
+  source: 1835_TAMKEEN/2024_Annual_filed2025-03-27.pdf
+  page: 12
+  quote: approved the Company's initial public offering (IPO) by offering 7,960,000 shares, representing 30% of the Company's share
+    capital for public subscription.
+- date: '2025'
+  event: ZATCA final assessment for 2024 (additional zakat 40,403, paid); provision of 2.75 for earlier years reversed
+  financial_effect: Reversal of 2.75 credited to other non-operating income (one-off)
+  source: 1835_TAMKEEN/2025_Annual_filed2026-02-18.pdf
+  page: 27
+  quote: ZATCA issued the final Zakat assessment for the year ended December 31, 2024, with additional Zakat liability amounting to
+    SAR 40,403
+- date: '2025'
+  event: Withholding-tax provision booked in general and administrative expenses
+  financial_effect: Charge of 2.53 in FY2025
+  source: 1835_TAMKEEN/2025_Annual_filed2026-02-18.pdf
+  page: 29
+  quote: Withholding Tax provision 2,530,358 -
+- date: '2025-2026'
+  event: 'Dividends paid: 92.22 in FY2025; 68.37 in 9M 2026 (30.475 for H2 2025 and 37.895 for H1 2026)'
+  financial_effect: Cash dividends
+  source: 1835_TAMKEEN/2026_Q3_filed2026-11-04.pdf
+  page: 18
+  quote: decided to distribute cash dividends to the shareholders for the first half of the fiscal year 2026 in the amount of SR 37,895,000
+- date: '2026'
+  event: Auditor changed from Baker Tilly (FY2022-FY2024) to PKF Al-Bassam (FY2025 audit and 2025-2026 interim reviews)
+  financial_effect: none
+  source: 1835_TAMKEEN/2025_Annual_filed2026-02-18.pdf
+  page: 5
+  quote: The Group's consolidated financial statements for the year ended 31 December 2024 AD, were audited by another auditor who issued
+    an unqualified audit report
+audit_opinion:
+- period: FY2022
+  opinion: Unmodified (Baker Tilly MKM & Co.)
+  emphasis_of_matter: none
+  source: 1835_TAMKEEN/2022_Annual_filed2024-11-27.pdf
+  page: 3
+  quote: In our opinion, the accompanying consolidated financial statements present fairly, in all material respects
+- period: FY2023
+  opinion: Unmodified (Baker Tilly MKM & Co.)
+  emphasis_of_matter: none
+  source: 1835_TAMKEEN/2023_Annual_filed2024-11-26.pdf
+  page: 3
+  quote: In our opinion, the accompanying consolidated financial statements present fairly, in all material respects
+- period: FY2024
+  opinion: Unmodified (Baker Tilly); key audit matters revenue recognition and employees' costs recognition
+  emphasis_of_matter: none
+  source: 1835_TAMKEEN/2024_Annual_filed2025-03-27.pdf
+  page: 3
+  quote: In our opinion, the accompanying consolidated financial statements present fairly, in all material respects
+- period: FY2025
+  opinion: Unmodified (PKF Al-Bassam); key audit matters revenue recognition (SAR 1,014m) and employees-related costs; other matter on
+    the prior-year auditor
+  emphasis_of_matter: none
+  source: 1835_TAMKEEN/2025_Annual_filed2026-02-18.pdf
+  page: 3
+  quote: In our opinion, the accompanying consolidated financial statements present fairly, in all material respects
+- period: 9M2025
+  opinion: Unmodified review conclusion (PKF Al-Bassam); other matter on the prior auditor of the FY2024 accounts and 2024 interims
+  emphasis_of_matter: none
+  source: 1835_TAMKEEN/2025_Q3_filed2025-11-06.pdf
+  page: 3
+  quote: Based on our review, nothing has come to our attention that causes us to believe that the accompanying interim
+- period: 9M2026
+  opinion: Unmodified review conclusion (PKF Al-Bassam, 4 Nov 2026)
+  emphasis_of_matter: none
+  source: 1835_TAMKEEN/2026_Q3_filed2026-11-04.pdf
+  page: 3
+  quote: Based on our review, nothing has come to our attention that causes us to believe that the accompanying interim condensed
+kpis_in_filings:
+- {period: FY2023, kpi: Five largest customers' share of revenue, value: 23.4, unit: '%', source: 1835_TAMKEEN/2024_Annual_filed2025-03-27.pdf, page: 31}
+- {period: FY2024, kpi: Five largest customers' share of revenue, value: 49.4, unit: '%', source: 1835_TAMKEEN/2024_Annual_filed2025-03-27.pdf, page: 31}
+- {period: FY2025, kpi: Five largest customers' share of revenue, value: 56.1, unit: '%', source: 1835_TAMKEEN/2025_Annual_filed2026-02-18.pdf, page: 28}
+- {period: 9M2025, kpi: Five largest customers' share of revenue, value: 69.3, unit: '%', source: 1835_TAMKEEN/2025_Q3_filed2025-11-06.pdf, page: 20}
+- {period: 9M2026, kpi: Five largest customers' share of revenue, value: 48.5, unit: '%', source: 1835_TAMKEEN/2026_Q3_filed2026-11-04.pdf, page: 20}
+special_extractions:
+- table: Visa and recruitment-expense amortisation in cost of revenue (not in DA_CF; bought through operating cash flow)
+  values:
+    used_visas: {FY2022: 9.76, FY2023: 11.91, FY2024: 15.01, FY2025: 25.06, 9M2025: 18.74, 9M2026: 17.54}
+    recruitment_expenses: {FY2023: 38.82, FY2024: 24.32, FY2025: 32.76, 9M2025: 23.11, 9M2026: 39.45}
+  unit: SAR m
+  source: 1835_TAMKEEN/2023_Annual_filed2024-11-26.pdf p.8; 1835_TAMKEEN/2025_Annual_filed2026-02-18.pdf p.11; 1835_TAMKEEN/2026_Q3_filed2026-11-04.pdf
+    p.8
+  quote: Amortization of recruitment expenses 39,446,088 23,113,020
+- table: Expected credit losses on trade receivables (inside operating income) and other provisions
+  values:
+    ecl: {FY2022: 1.74, FY2023: 0.63, FY2024: 5.18, FY2025: 13.07, 9M2025: 11.89, 9M2026: -0.16}
+    advances_to_suppliers: {FY2023: 1.26, FY2024: 1.46, FY2025: 1.84, 9M2025: 1.78, 9M2026: -0.05}
+    reversal_of_employee_benefits_provision: {FY2024: 2.51}
+    reversal_of_legal_provision: {FY2022: 0.42, FY2023: 0.26}
+  unit: SAR m
+  source: 1835_TAMKEEN/2025_Annual_filed2026-02-18.pdf p.11, p.29-30; 1835_TAMKEEN/2024_Annual_filed2025-03-27.pdf p.32; 1835_TAMKEEN/2026_Q3_filed2026-11-04.pdf
+    p.8
+  quote: Expected credit losses provision 13,072,972 5,177,706
+  note: The provision reversals are below 5% of attributable profit and not described as non-recurring, so they are not one-offs.
+- table: Finance income (FIN_INC) as used, and the company's own line
+  values:
+    murabaha: {FY2022: 2.43, FY2023: 10.97, FY2024: 11.50, FY2025: 10.24, 9M2025: 7.68, 9M2026: 9.36}
+    realised_fvtpl_gains_in_fin_inc: {FY2022: 0.48, FY2023: 0.38, FY2024: 0.81, FY2025: 0.38}
+  unit: SAR m
+  source: 1835_TAMKEEN/2024_Annual_filed2025-03-27.pdf p.32; 1835_TAMKEEN/2025_Annual_filed2026-02-18.pdf p.30; 1835_TAMKEEN/2026_Q3_filed2026-11-04.pdf
+    p.5
+  quote: Gain from Murabaha term deposits 10,240,163 11,504,753
+  note: The annual finance income line includes realised FVTPL gains (company's own definition, kept); the interim finance income line
+    is Murabaha profit only, and interim FVTPL results sit in other non-operating income (registered as one-offs).
+- table: Items reviewed and kept in EBITDA (not one-offs)
+  values:
+    small_gain_loss_on_disposal_of_equipment: {FY2025: 0.002, 9M2025: -0.097, 9M2026: 0.001}
+  unit: SAR m
+  source: 1835_TAMKEEN/2025_Annual_filed2026-02-18.pdf p.30; 1835_TAMKEEN/2025_Q3_filed2025-11-06.pdf p.20; 1835_TAMKEEN/2026_Q3_filed2026-11-04.pdf
+    p.8
+  quote: (Gain) Loss from sale of property and equipment (1,178) 97,174
+  note: Small equipment and vehicle disposals in the ordinary course (carrying amount 0.40 disposed in 9M 2025), treated as routine;
+    the FY2024 land sale is the only disposal registered as a one-off.
+open_questions:
+- The 9M 2024 error correction is given twice with different amounts (FY2024 annual note 35, net profit 62.31; 2025 Q3 interim note
+  26, 62.70 with an added DBO remeasurement); neither filing reconciles the two.
+- The 9M 2026 gain from FVTPL investments (0.06, cash-flow statement) does not appear in note 22 or in finance income; its P&L line is
+  not stated.
+- The lease-contract adjustment gains (FY2023 0.35, 9M 2026 0.02) are shown only in the cash flow; their P&L line is not named.

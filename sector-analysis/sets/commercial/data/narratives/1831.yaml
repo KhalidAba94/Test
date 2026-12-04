@@ -1,0 +1,392 @@
+ticker: '1831'
+headline: >-
+  Revenue rose every year, from SAR 1,684m (FY2022) to SAR 3,112m (FY2025), 22.7% a year, and by 24.3% in 9M 2026 (SAR 2,803m),
+  driven by corporate manpower contracts, while the gross margin fell from 13.6% to 10.5% as lower-margin corporate business grew.
+  FY2025 EBITDA (SAR 338m, +79.3%) and attributable profit (SAR 273m, +55.6%) include a SAR 105m gain on selling the Care Shield
+  stake; excluding one-offs we calculate EBITDA rose 22.2% in FY2025 and 25.8% in 9M 2026. The FY2024 and FY2025 audit opinions and
+  the 2025 and 2026 interim review conclusions are qualified because the 40% associate Saudi Medical Systems was not properly
+  equity-accounted; FY2023, FY2024 and 9M 2025 profits were later restated for it.
+lfl_basis:
+  definition_used: >-
+    Standard bridge on IFRS revenue as reported. Every step except new capacity is none identified: Maharah bought and sold no
+    consolidated business with material revenue (Arabian Shifa Medical cost SAR 85,000 in January 2022; the healthcare associates
+    bought in 2022 and Care Shield, sold in December 2025, were equity-accounted, so they never added revenue); NABD for Logistics
+    Services is being liquidated but is still consolidated, so its decline is organic. FX is none identified because the only foreign
+    revenue is in the UAE (1.3%-3.0% of revenue), whose dirham is pegged to the US dollar like the riyal; there is no hyperinflation,
+    and the restatements did not change revenue. New capacity is not determinable: the filings give revenue by segment, contract type,
+    customer sector and geography, but not by contract and not the number of workers supplied, which none of the four manpower
+    companies prints. Organic growth therefore equals reported growth (12.3%, 18.3%, 39.2% and 24.3%); like-for-like growth of the
+    existing business is not determinable.
+  perimeter_changes:
+  - event: Arabian Shifa Medical Company (85%) bought for SAR 85,000; minority 15% bought in February 2024 (SAR 1.6m)
+    date: '2022-01-13'
+    effect: immaterial; consolidated in both years of every comparison
+    source: 1831_MAHARAH/2023_Annual_filed2024-04-05.pdf p.77, p.79
+  - event: Healthcare associates bought (Saudi Medical Systems 40%, Care Shield 41.36%, Silias 20%; SAR 737.5m paid)
+    date: '2022'
+    effect: equity-accounted; no revenue, only share of results below our operating income
+    source: 1831_MAHARAH/2023_Annual_filed2024-04-05.pdf p.5, p.14
+  - event: Silias given to a partner for no consideration; Care Shield sold to Dallah Healthcare for SAR 434.3m
+    date: 2025-05 / 2025-12-21
+    effect: equity-accounted, so no revenue left the group; gain SAR 105.0m (one-off)
+    source: 1831_MAHARAH/2025_Annual_filed2026-04-05.pdf p.39
+  - event: NABD for Logistics Services (100%) stopped expanding and is being liquidated
+    date: '2025-05-08'
+    effect: still consolidated; logistics service revenue fell from SAR 18.0m (FY2024) to SAR 4.3m (FY2025), treated as organic
+    source: 1831_MAHARAH/2025_Annual_filed2026-04-05.pdf p.13, p.53
+  capacity_changes:
+  - event: Corporate segment revenue rose from SAR 1,096m (FY2022) to SAR 2,683m (FY2025) and from SAR 1,935m to SAR 2,395m in 9M 2026
+    date: FY2023-9M2026
+    effect: new contracts and workers not quantified (not determinable)
+    source: 1831_MAHARAH/2025_Annual_filed2026-04-05.pdf p.57; 1831_MAHARAH/2026_Q3_filed2026-11-14.pdf p.18
+  fx_exposure: >-
+    The UAE subsidiaries (domestic workers, cleaning, maintenance) earned SAR 55.9m in FY2023, SAR 44.4m in FY2024, SAR 39.7m in FY2025
+    and SAR 40.8m in 9M 2026 (1.5% of revenue). The dirham is pegged to the US dollar, as is the riyal, and the company states that it
+    is not exposed to significant currency risks, so the FX step is none identified.
+  price_volume_support: >-
+    Not determinable. Workers supplied, average monthly rates and customer numbers are not printed. The statements give revenue and gross
+    profit by segment (corporate, individuals, facility management, other), revenue by contract type (corporate, household, hourly
+    'Khidma'), by customer sector and by geography.
+  confidence: >-
+    Medium for perimeter, FX, hyperinflation and accounting steps (none identified); new capacity and the price/volume split are not
+    determinable in every period.
+  uncertain: >-
+    How much of corporate growth came from more workers rather than higher rates; NABD's revenue and losses during its liquidation.
+price_volume:
+- period: FY2023 vs FY2022
+  text: >-
+    Revenue rose SAR 206m (+12.3%). The corporate segment rose 22.1% (SAR 1,096m to SAR 1,338m) while the individual segment fell 9.6%
+    (SAR 498m to SAR 450m) and facility management 18.3% (SAR 156m to SAR 128m). No volumes or rates are given.
+  basis: disclosed (segments); price/volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 1831_MAHARAH/2023_Annual_filed2024-04-05.pdf p.70
+  refs:
+  - 1831-FY2023-REV
+  - 1831-FY2022-REV
+- period: FY2024 vs FY2023
+  text: >-
+    Revenue rose SAR 345m (+18.3%). Corporate rose 34.1% to SAR 1,794m; individuals fell 5.1% to SAR 427m and facility management
+    8.7% to SAR 117m. By contract type, corporate contracts rose to SAR 1,811m (SAR 1,443m) and hourly 'Khidma' to SAR 112.6m (SAR
+    102.4m), while household fell to SAR 312m (SAR 345m).
+  basis: disclosed (segments and contract types); split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 1831_MAHARAH/2024_Annual_filed2025-04-14.pdf p.55, p.59
+  refs:
+  - 1831-FY2024-REV
+  - 1831-FY2023-REV
+- period: FY2025 vs FY2024
+  text: >-
+    Revenue rose SAR 877m (+39.2%). Corporate rose 49.5% to SAR 2,683m; by customer sector, industrial and operational customers almost
+    doubled (SAR 702m to SAR 1,371m) and Esnad and government services rose to SAR 258m (SAR 160m). Individuals rose 15.5% to SAR 493m;
+    facility management fell 19.3% to SAR 94.1m and logistics service revenue to SAR 4.3m (SAR 18.0m) as NABD was wound down.
+  basis: disclosed (segments, customer sectors and service types); split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 1831_MAHARAH/2025_Annual_filed2026-04-05.pdf p.53, p.57
+  refs:
+  - 1831-FY2025-REV
+  - 1831-FY2024-REV
+- period: 9M 2026 vs 9M 2025
+  text: >-
+    Revenue rose SAR 547m (+24.3%). Corporate rose 23.7% to SAR 2,395m, individuals 16.4% to SAR 423m and facility management 25.8% to
+    SAR 98.1m. UAE revenue rose to SAR 40.8m (SAR 28.4m). No volumes or rates are given.
+  basis: disclosed (segments and geography); split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 1831_MAHARAH/2026_Q3_filed2026-11-14.pdf p.18-19
+  refs:
+  - 1831-9M2026-REV
+  - 1831-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: >-
+      Revenue +12.3% to SAR 1,890m, driven by the corporate segment (+22.1%). Gross profit rose only 6.6% to SAR 244m and the gross margin fell to
+      12.9% (13.6%): corporate gross profit rose to SAR 202m (SAR 166m), but individual-segment gross profit fell to SAR 53.1m (SAR
+      78.6m). Visa and recruitment amortisation in cost of revenue fell to SAR 125m (SAR 139m). Expected credit losses on receivables
+      rose to SAR 24.3m (SAR 8.4m). Our operating income fell 8.0% to SAR 110m and EBITDA 3.2% to SAR 144m; EBITDA margin 7.6%. One-offs
+      were small (a SAR 0.8m fair-value gain on money-market funds and a SAR 0.5m loss on lease terminations, against a net SAR 2.5m gain
+      in FY2022); excluding them we calculate EBITDA fell 1.8%. Finance costs rose to SAR 44.2m (SAR 10.6m) on the SAR 563m of loans
+      drawn in 2022 to buy the healthcare associates, whose share of results rose to SAR 40.5m (SAR 15.9m). Attributable profit fell
+      11.7% to SAR 100m; net margin 5.3%; ROE 17.8%. FY2023 profit was restated up by SAR 3.2m in the FY2024 annual.
+    source: 1831_MAHARAH/2024_Annual_filed2025-04-14.pdf p.10 (P&L), p.45 (visas), p.67-69 (restatement); 1831_MAHARAH/2023_Annual_filed2024-04-05.pdf
+      p.11 (P&L), p.14 (lease terminations), p.48-49, p.62 (loans), p.70 (segments)
+    refs:
+    - 1831-FY2023-REV
+    - 1831-FY2022-REV
+    - 1831-FY2023-GP
+    - 1831-FY2023-OPINC
+    - 1831-FY2023-EBITDA_C
+    - 1831-FY2023-FIN_COST
+    - 1831-FY2023-SHARE_JV
+    - 1831-FY2023-NI_ATTR
+    - 1831-FY2023-DEBT
+  - period: FY2024
+    driver: >-
+      Revenue +18.3% to SAR 2,235m: corporate +34.1%, individuals -5.1%. Gross profit rose 5.9% to SAR 259m and the gross margin fell to
+      11.6%: corporate gross profit rose to SAR 233m, but it was 13.0% of segment revenue (15.1% in FY2023), and individual-segment gross
+      profit fell to SAR 31.6m. Visa and recruitment amortisation fell to SAR 95.7m. Credit losses on receivables dropped to SAR 4.3m
+      (SAR 24.3m) and other income rose to SAR 27.2m (SAR 16.3m), including an employment subsidy of SAR 17.1m (SAR 7.6m), which recurs
+      and is kept. Our operating income rose 41.2% to SAR 155m and EBITDA 30.5% to SAR 188m; EBITDA margin 8.4%. Excluding one-offs (a
+      SAR 1.4m fund gain and a SAR 1.6m gain on lease terminations) we calculate EBITDA rose 28.6% to SAR 185m. Share of associates rose
+      to SAR 76.1m, of which SAR 47.8m is the Saudi Medical Systems share added only in the FY2025 annual. Attributable profit +74.9% to
+      SAR 175m (SAR 127m as first published); net margin 7.8%; ROE 28.2%.
+    source: 1831_MAHARAH/2025_Annual_filed2026-04-05.pdf p.9 (P&L), p.11 (cash flow), p.54 (subsidy), p.57 (segments), p.64-65 (restatement);
+      1831_MAHARAH/2024_Annual_filed2025-04-14.pdf p.10, p.59
+    refs:
+    - 1831-FY2024-REV
+    - 1831-FY2024-GP
+    - 1831-FY2024-OPINC
+    - 1831-FY2024-EBITDA_C
+    - 1831-FY2024-SHARE_JV
+    - 1831-FY2024-FIN_COST
+    - 1831-FY2024-NI_ATTR
+  - period: FY2025
+    driver: >-
+      Revenue +39.2% to SAR 3,112m, with corporate +49.5% (industrial and operational customers almost doubled). Gross profit +26.6% to
+      SAR 327m; the gross margin fell to 10.5%: corporate gross profit rose 17.2% to SAR 273m but fell to 10.2% of segment revenue, while
+      individual-segment gross profit almost doubled to SAR 60.0m. G&A rose to SAR 114m (SAR 99.3m) and provisions on advances to suppliers
+      and other balances to SAR 12.1m (SAR 2.5m). EBITDA rose 79.3% to SAR 338m (EBITDA margin 10.9%) and our operating income 96.6% to SAR
+      306m, but both include SAR 111m of one-offs: the SAR 105.0m gain on selling the 41.36% Care Shield stake (a separate line below the
+      company's own operating profit), a SAR 4.6m gain on selling property including land and buildings, a SAR 1.3m fund gain and a SAR
+      0.5m lease-termination gain. Excluding them we calculate EBITDA rose 22.2% to SAR 226m. Share of associates fell to SAR 25.2m because
+      Saudi Medical Systems was equity-accounted for the first half only (the auditor qualified the opinion). Finance costs were SAR 44.6m
+      and loans fell to SAR 308m after SAR 447m of repayments. Attributable profit +55.6% to SAR 273m; net margin 8.8%; ROE 35.2%.
+    source: 1831_MAHARAH/2025_Annual_filed2026-04-05.pdf p.3 (opinion), p.9 (P&L), p.11-12 (cash flow), p.34 (land and buildings sold),
+      p.38-40 (associates), p.53-54 (revenue, other income), p.57 (segments)
+    refs:
+    - 1831-FY2025-REV
+    - 1831-FY2025-GP
+    - 1831-FY2025-OPINC
+    - 1831-FY2025-EBITDA_C
+    - 1831-FY2025-SHARE_JV
+    - 1831-FY2025-FIN_COST
+    - 1831-FY2025-NI_ATTR
+    - 1831-FY2025-DEBT
+    - 1831-FY2025-IMPAIR_CF
+  - period: 9M2026
+    driver: >-
+      Revenue +24.3% to SAR 2,803m. Gross profit +26.9% to SAR 290m and the gross margin rose to 10.3% (10.1%): individual-segment gross
+      profit almost doubled to SAR 75.0m (SAR 37.7m), while corporate gross profit rose only 5.7% to SAR 207m (8.7% of segment revenue,
+      against 10.1%). Credit losses on receivables were SAR 8.0m against a SAR 1.7m reversal, and other income fell to SAR 13.5m (SAR
+      23.6m, which held a SAR 4.3m gain on the property sale). Our operating income rose 31.1% to SAR 191m and EBITDA 25.1% to SAR 212m;
+      EBITDA margin 7.6% (7.5%). Excluding one-offs (fund gains SAR 5.6m against SAR 0.8m, and the 9M 2025 property gain) we calculate
+      EBITDA rose 25.8% to SAR 206m. Finance costs fell to SAR 18.4m (SAR 34.6m) as loans fell to SAR 234m (SAR 611m). Share of associates
+      fell to SAR 17.5m (SAR 47.8m, restated), with Care Shield sold. Attributable profit +18.3% to SAR 178m; net margin 6.3%; ROE 25.4%
+      (annualised).
+    source: 1831_MAHARAH/2026_Q3_filed2026-11-14.pdf p.6 (P&L), p.8 (cash flow), p.18 (segments), p.20-21 (restatement)
+    refs:
+    - 1831-9M2026-REV
+    - 1831-9M2026-GP
+    - 1831-9M2026-OPINC
+    - 1831-9M2026-EBITDA_C
+    - 1831-9M2025-EBITDA_C
+    - 1831-9M2026-FIN_COST
+    - 1831-9M2026-SHARE_JV
+    - 1831-9M2026-NI_ATTR
+    - 1831-9M2026-DEBT
+  one_offs:
+  - item: Net gain on financial assets at FVTPL (money-market funds)
+    period: FY2022
+    amount_sar_m: 3.161
+    line: Separate line above profit before zakat (inside our operating income)
+    source: 1831_MAHARAH/2023_Annual_filed2024-04-05.pdf p.11
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Loss on disposal of lease contracts (loss)
+    period: FY2022
+    amount_sar_m: 0.659
+    line: Other income and expenses (cash-flow adjustment)
+    source: 1831_MAHARAH/2023_Annual_filed2024-04-05.pdf p.14
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Change in fair value of investments at FVTPL (money-market funds)
+    period: FY2023
+    amount_sar_m: 0.841
+    line: Separate line above profit before zakat
+    source: 1831_MAHARAH/2024_Annual_filed2025-04-14.pdf p.10
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Loss on disposal of lease contracts (loss)
+    period: FY2023
+    amount_sar_m: 0.524
+    line: Other income and expenses (cash-flow adjustment)
+    source: 1831_MAHARAH/2023_Annual_filed2024-04-05.pdf p.14
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Change in fair value of investments at FVTPL (money-market funds)
+    period: FY2024
+    amount_sar_m: 1.437
+    line: Separate line above profit before zakat
+    source: 1831_MAHARAH/2025_Annual_filed2026-04-05.pdf p.9
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of lease liabilities (lease terminations)
+    period: FY2024
+    amount_sar_m: 1.645
+    line: Other income (cash-flow adjustment)
+    source: 1831_MAHARAH/2025_Annual_filed2026-04-05.pdf p.11
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of the 41.36% Care Shield Holding stake (sold to Dallah Healthcare for SAR 434.3m)
+    period: FY2025
+    amount_sar_m: 105.003
+    line: Gain on disposal of equity accounted investees (separate face line above profit before zakat)
+    source: 1831_MAHARAH/2025_Annual_filed2026-04-05.pdf p.9, p.39
+    tax_nci: 'No minority interests in FY2025, but the zakat effect is not disclosed: not determinable, profit kept as reported'
+  - item: Change in fair value of investments at FVTPL (money-market funds)
+    period: FY2025
+    amount_sar_m: 1.282
+    line: Separate line above profit before zakat
+    source: 1831_MAHARAH/2025_Annual_filed2026-04-05.pdf p.9
+    tax_nci: 'No minority interests in FY2025, but the zakat effect is not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of lease liabilities (lease terminations)
+    period: FY2025
+    amount_sar_m: 0.543
+    line: Other income (cash-flow adjustment)
+    source: 1831_MAHARAH/2025_Annual_filed2026-04-05.pdf p.11
+    tax_nci: 'No minority interests in FY2025, but the zakat effect is not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of property and equipment, including land and buildings
+    period: FY2025
+    amount_sar_m: 4.633
+    line: Other income (note 36)
+    source: 1831_MAHARAH/2025_Annual_filed2026-04-05.pdf p.11, p.34, p.54
+    tax_nci: 'No minority interests in FY2025, but the zakat effect is not disclosed: not determinable, profit kept as reported'
+  - item: Change in fair value of investments at FVTPL (money-market funds)
+    period: 9M2025
+    amount_sar_m: 0.847
+    line: Separate line above profit before zakat
+    source: 1831_MAHARAH/2026_Q3_filed2026-11-14.pdf p.6
+    tax_nci: 'No minority interests, but the zakat effect is not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of lease liabilities (lease terminations)
+    period: 9M2025
+    amount_sar_m: 0.257
+    line: Other income (cash-flow adjustment)
+    source: 1831_MAHARAH/2026_Q3_filed2026-11-14.pdf p.8
+    tax_nci: 'No minority interests, but the zakat effect is not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of property and equipment (the land and buildings sale also in FY2025)
+    period: 9M2025
+    amount_sar_m: 4.35
+    line: Other income
+    source: 1831_MAHARAH/2026_Q3_filed2026-11-14.pdf p.8
+    tax_nci: 'No minority interests, but the zakat effect is not disclosed: not determinable, profit kept as reported'
+  - item: Change in fair value of investments at FVTPL (money-market funds)
+    period: 9M2026
+    amount_sar_m: 5.621
+    line: Separate line above profit before zakat
+    source: 1831_MAHARAH/2026_Q3_filed2026-11-14.pdf p.6
+    tax_nci: 'No minority interests, but the zakat effect is not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of lease liabilities (lease terminations)
+    period: 9M2026
+    amount_sar_m: 0.024
+    line: Other income (cash-flow adjustment)
+    source: 1831_MAHARAH/2026_Q3_filed2026-11-14.pdf p.8
+    tax_nci: 'No minority interests, but the zakat effect is not disclosed: not determinable, profit kept as reported'
+developments:
+- date: '2022'
+  category: M&A
+  text: >-
+    Bought minority stakes in three healthcare companies for SAR 737.5m (Saudi Medical Systems 40%, about SAR 427m; Care Shield Holding
+    41.36%, about SAR 307m; Silias 20%, SAR 3.75m), funded by Islamic bank facilities of SAR 562.6m. All are equity-accounted.
+  source: 1831_MAHARAH/2023_Annual_filed2024-04-05.pdf p.5, p.14, p.62
+- date: '2023-06-08'
+  category: financing
+  text: Bonus issue raised capital from SAR 375m to SAR 475m out of retained earnings; SAR 25m of the new shares are held as treasury
+    shares for an employee share plan. The shares were split from SAR 10 to SAR 1 nominal in February 2024.
+  source: 1831_MAHARAH/2023_Annual_filed2024-04-05.pdf p.64, p.79
+- date: '2025-04'
+  category: event
+  text: >-
+    The FY2024 audit opinion (KPMG) was qualified because Saudi Medical Systems was not equity-accounted in FY2024. The FY2025 annual then
+    restated FY2024 profit up by SAR 47.8m, but the FY2025 opinion is qualified again: the group used only the associate's first-half 2025
+    results and the auditor could not check the FY2024 restatement.
+  source: 1831_MAHARAH/2024_Annual_filed2025-04-14.pdf p.3; 1831_MAHARAH/2025_Annual_filed2026-04-05.pdf p.3, p.40, p.64-65
+- date: '2025-05-08'
+  category: operations
+  text: The board halted the expansion of NABD for Logistics Services and began its liquidation; logistics service revenue fell to SAR
+    4.3m in FY2025 (SAR 18.0m).
+  source: 1831_MAHARAH/2025_Annual_filed2026-04-05.pdf p.13, p.53
+- date: '2025-12-21'
+  category: M&A
+  text: Sold the 41.36% Care Shield Holding stake to Dallah Healthcare for SAR 434.3m in cash (gain SAR 105.0m); Silias had been given
+    to a partner for nothing earlier in 2025. Loans were cut to SAR 308m at end-2025 and SAR 234m at 30 Sep 2026.
+  source: 1831_MAHARAH/2025_Annual_filed2026-04-05.pdf p.12, p.39; 1831_MAHARAH/2026_Q3_filed2026-11-14.pdf p.8
+- date: '2026-06-29'
+  category: financing
+  text: The EGM approved a bonus issue raising capital from SAR 475m to SAR 600m (5 shares for every 19), from retained earnings (SAR 21.9m)
+    and the statutory reserve (SAR 103.1m). Dividends paid were SAR 104.2m in 9M 2026.
+  source: 1831_MAHARAH/2026_Q3_filed2026-11-14.pdf p.8, p.15
+- date: '2026-11-12'
+  category: event
+  text: >-
+    The 2026 Q3 review conclusion is qualified: the interim restated 31 Dec 2025 equity (+SAR 33.7m) and 9M 2025 profit (+SAR 16.9m) for
+    Saudi Medical Systems, but the auditor had no access to that company and could not review the restatements or the 9M 2026 share.
+  source: 1831_MAHARAH/2026_Q3_filed2026-11-14.pdf p.3-4, p.20-21
+what_it_means:
+  improved: >-
+    Revenue grew 22.7% a year from FY2022 to FY2025 and 24.3% in 9M 2026, and EBITDA excluding one-offs rose 28.6% in FY2024, 22.2% in
+    FY2025 and 25.8% in 9M 2026 (we calculate). The Care Shield sale (SAR 434.3m) paid down debt: net debt to EBITDA fell from 3.1x in
+    FY2024 to 0.7x in FY2025 and 0.3x in 9M 2026 (annualised), and finance costs halved in 9M 2026.
+  weakened: >-
+    Margins: the gross margin fell from 13.6% in FY2022 to 10.5% in FY2025 as corporate contracts, which earn less per riyal of revenue,
+    grew fastest. Operating cash flow fell from SAR 194m (FY2022) to SAR 71.1m (FY2024) and -SAR 19.7m (FY2025), partly because SAR 123m
+    went into money-market funds in FY2025 and receivables grew with revenue.
+  why: >-
+    Growth came from corporate manpower contracts, especially for industrial and government customers. Reported profit has been lifted by
+    associates and one-off gains: the SAR 105m Care Shield gain in FY2025 and SAR 15.9m-76.1m a year of associate results, which our
+    EBITDA excludes.
+  uncertain: >-
+    The Saudi Medical Systems share in FY2024, FY2025 and 9M 2026 profit could not be audited or reviewed (qualified FY2024 and FY2025
+    opinions and qualified 2025 and 2026 interim reviews), and FY2025 profit is understated by about SAR 33.7m on the restated basis;
+    workers supplied and rates are not disclosed, so price and volume cannot be separated.
+confidence_overall: Medium
+data_notes:
+- >-
+  Audit qualifications: the FY2024 and FY2025 opinions (KPMG) are qualified because the 40% associate Saudi Medical Systems was not
+  equity-accounted (FY2024: carried at SAR 415.5m with no share of results; FY2025: carried at SAR 406.6m with only the first-half 2025
+  results, and the auditor could not audit the FY2024 restatement). The 9M 2025 review conclusion (10 Nov 2025) and the 9M 2026 review
+  conclusion (12 Nov 2026) are also qualified. Sources: 1831_MAHARAH/2024_Annual_filed2025-04-14.pdf p.3; 1831_MAHARAH/2025_Annual_filed2026-04-05.pdf
+  p.3; 1831_MAHARAH/2025_Q3_filed2025-11-11.pdf p.3; 1831_MAHARAH/2026_Q3_filed2026-11-14.pdf p.3-4. FY2022 (RSM) and FY2023 (BDO)
+  opinions were unmodified.
+- >-
+  FY2025 figures are kept as in the FY2025 annual (total assets SAR 1,953.4m, equity SAR 876.0m). The 2026 Q3 interim (note 14) restates
+  only the 31 Dec 2025 balance sheet for the Saudi Medical Systems share of FY2025: total assets SAR 1,987.1m and equity SAR 909.7m
+  (investment +SAR 33.7m, retained earnings +SAR 33.2m, other reserves +SAR 0.5m). On that restated basis FY2025 profit is understated
+  by about SAR 33.7m; the FY2025 income statement was not restated, so, as in the Utilities workbook (Marafiq), FY2025 stays as reported.
+- >-
+  Restatements: FY2022 profit was cut by SAR 40.6m (associates' purchase price allocation, FY2023 annual note 42); FY2023 profit was
+  raised by SAR 3.2m and operating cash flow cut from SAR 201.2m to SAR 148.8m (FY2024 annual note 45, which also restated the 1 Jan 2023
+  balance sheet: total assets SAR 1,705.1m against SAR 1,708.6m; FY2022 is kept as reported); FY2024 profit was raised by SAR 47.8m (FY2025
+  annual note 46); 9M 2025 profit by SAR 16.9m (2026 Q3 note 14). Restatements sheet gives each figure.
+- >-
+  Operating income and EBITDA: our operating income is profit before zakat plus finance costs, less Murabaha deposit income (SAR 0.71m,
+  1.78m, 0.89m, 1.05m, 0.75m, 1.24m) and the share of associates. It therefore includes items Maharah shows below its own operating profit:
+  the fair-value result on money-market funds and the FY2025 gain on the Care Shield sale. Its own operating profit was SAR 200.7m in FY2025
+  against our SAR 305.6m. Goodwill impairment (SAR 2.0m FY2023, SAR 0.3m FY2025) is outside EBITDA.
+- >-
+  EBITDA excluding one-offs (we calculate): FY2022 SAR 146.8m (8.7% of revenue), FY2023 SAR 144.1m (7.6%), FY2024 SAR 185.4m (8.3%),
+  FY2025 SAR 226.4m (7.3%), 9M 2025 SAR 164.1m (7.3%), 9M 2026 SAR 206.5m (7.4%). Removed: fair-value gains on money-market funds every
+  period, lease-termination results every period, the Care Shield gain (SAR 105.0m) and the FY2025 sale of property including land and
+  buildings (SAR 4.6m, SAR 4.3m of it in 9M 2025). Kept: small routine equipment disposal gains (SAR 0.03m FY2022, SAR 1.15m FY2023,
+  SAR 1.10m FY2024; a SAR 0.03m loss in 9M 2026), the employment subsidy (SAR 3.8m, 7.6m, 17.1m, 20.3m in FY2022-FY2025, recurring government
+  support) and credit losses. Net profit is not adjusted because the zakat effect of the one-offs is not disclosed.
+- >-
+  Visa and recruitment costs are bought through working capital (available visas, prepayments) and amortised in cost of revenue; they are
+  not in depreciation (DA_CF) and the purchases are not in capex. EBITDA is after these costs, the main non-cash cost besides depreciation:
+  recruitment costs / used visas / total SAR 112.0m / 27.2m / 139.2m (FY2022), 93.9m / 31.1m / 124.9m (FY2023), 62.8m / 32.9m / 95.7m
+  (FY2024), 62.0m / 42.4m / 104.5m (FY2025), against depreciation of SAR 29.6m-33.0m a year. The interims do not give them.
+- >-
+  Cash flow: operating cash flow is before finance costs paid (in financing: SAR 44.1m FY2024, SAR 40.3m FY2025) and, from FY2023, includes
+  purchases and sales of money-market funds (FY2023 -SAR 44.3m, FY2024 +SAR 35.3m, FY2025 -SAR 123.0m, 9M 2025 -SAR 3.0m, 9M 2026 +SAR
+  78.3m; FY2022 fund flows were in investing). Without them we calculate operating cash flow of SAR 193.1m (FY2023), SAR 35.9m (FY2024),
+  SAR 103.3m (FY2025), SAR 92.8m (9M 2025) and SAR 100.6m (9M 2026). Dividends from associates are in investing (SAR 37.6m FY2025; SAR 100.7m
+  9M 2026, mostly the SAR 80.7m Saudi Medical Systems dividend declared in August 2025).
+- >-
+  Net debt: the interim balance sheets show only the non-current lease liabilities (SAR 8.7m at 30 Sep 2025, SAR 9.5m at 30 Sep 2026); the
+  current part sits in payables and is not disclosed (SAR 11.4m of the SAR 20.6m at end-2025), so 9M net debt is slightly understated.
+  Money-market funds (SAR 70.3m FY2023, SAR 160.8m FY2025, SAR 88.1m at 30 Sep 2026) are outside cash and net debt; including them we
+  calculate net debt of SAR 78.7m at end-2025 and net cash of SAR 0.3m at 30 Sep 2026. DEBT is the 2022 Islamic facilities (SAR 562.6m) plus
+  short-term loans.
+- >-
+  Credit losses stay in operating income: on receivables and contract assets SAR 8.4m (FY2022), 24.3m (FY2023), 4.3m (FY2024), 3.0m
+  (FY2025), a reversal of 1.7m (9M 2025) and 8.0m (9M 2026); on advances to suppliers and other balances SAR 3.4m (FY2023), 2.5m (FY2024),
+  12.1m (FY2025) and 5.2m (9M 2025).
+- >-
+  Share of associates (outside our operating income) is after amortisation of the intangible assets identified when the associates were
+  bought (SAR 16.8m FY2024, SAR 16.7m FY2025) and, in FY2024, a SAR 3.0m impairment. Saudi Medical Systems is not consolidated; its revenue
+  was SAR 1,070m in FY2024 and SAR 501m in the first half of 2025.
+- >-
+  Gross profit is as printed; cost of revenue holds worker salaries, government fees, visa and recruitment amortisation and the related
+  depreciation. Minority interests (Arabian Shifa Medical) were small losses until the February 2024 buyout and nil from FY2025.
