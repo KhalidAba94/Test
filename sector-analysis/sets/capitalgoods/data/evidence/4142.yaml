@@ -353,6 +353,35 @@ revenue_drivers:
   source: 4142_RIYADH_CABLES/2025_Annual_filed2026-03-29.pdf
   page: 53
   quote: Utilities expenses 68,201,400 57,355,534
+- period: FY2024
+  driver: 'Metal futures outside hedge accounting, result in cost of production: loss 82.59 (kept in EBITDA, not a one-off: offsets metal-price effects
+    inside EBITDA)'
+  value: -82.589
+  unit: SAR m
+  source: 4142_RIYADH_CABLES/2025_Annual_filed2026-03-29.pdf
+  page: 12
+  quote: Revaluation of financial derivatives (56,057,351) 82,588,925
+- period: FY2025
+  driver: 'Metal futures outside hedge accounting, result in cost of production: gain 56.06 (kept in EBITDA, not a one-off)'
+  value: 56.057
+  unit: SAR m
+  source: 4142_RIYADH_CABLES/2025_Annual_filed2026-03-29.pdf
+  page: 12
+  quote: Revaluation of financial derivatives (56,057,351) 82,588,925
+- period: 9M2025
+  driver: 'Derivative instruments at fair value through profit or loss (metal futures), in cost of production: gain 63.50 (kept in EBITDA, not a one-off)'
+  value: 63.502
+  unit: SAR m
+  source: 4142_RIYADH_CABLES/2026_Q3_filed2026-11-05.pdf
+  page: 8
+  quote: Net loss (gain) on derivative instruments at fair value through profit or loss 94,670,353 (63,501,937)
+- period: 9M2026
+  driver: 'Derivative instruments at fair value through profit or loss (metal futures), in cost of production: loss 94.67 (kept in EBITDA, not a one-off)'
+  value: -94.67
+  unit: SAR m
+  source: 4142_RIYADH_CABLES/2026_Q3_filed2026-11-05.pdf
+  page: 8
+  quote: Net loss (gain) on derivative instruments at fair value through profit or loss 94,670,353 (63,501,937)
 one_offs:
 - period: FY2022
   item: Gain on sale of investment properties
@@ -399,15 +428,6 @@ one_offs:
   source: 4142_RIYADH_CABLES/2025_Annual_filed2026-03-29.pdf
   page: 54
   quote: Losses on disposal of property, plant and equipment 7,356,001 324,919
-- period: FY2024
-  item: Revaluation of financial derivatives (metal futures outside hedge accounting, in cost of production)
-  amount: -82.589
-  unit: SAR m
-  pnl_line: Cost of revenue (cash-flow adjustment)
-  recurring: false
-  source: 4142_RIYADH_CABLES/2025_Annual_filed2026-03-29.pdf
-  page: 12
-  quote: Revaluation of financial derivatives (56,057,351) 82,588,925
 - period: FY2025
   item: Losses on disposal of property and equipment
   amount: -7.356
@@ -417,15 +437,6 @@ one_offs:
   source: 4142_RIYADH_CABLES/2025_Annual_filed2026-03-29.pdf
   page: 54
   quote: Losses on disposal of property, plant and equipment 7,356,001 324,919
-- period: FY2025
-  item: Revaluation of financial derivatives (gain; metal futures outside hedge accounting)
-  amount: 56.057
-  unit: SAR m
-  pnl_line: Cost of revenue (cash-flow adjustment)
-  recurring: false
-  source: 4142_RIYADH_CABLES/2025_Annual_filed2026-03-29.pdf
-  page: 12
-  quote: Revaluation of financial derivatives (56,057,351) 82,588,925
 - period: 9M2025
   item: Loss on disposal of property and equipment
   amount: -0.735
@@ -435,15 +446,6 @@ one_offs:
   source: 4142_RIYADH_CABLES/2026_Q3_filed2026-11-05.pdf
   page: 16
   quote: Loss on disposal of property, plant and equipment (26,096) (622,005) (26,096) (734,817)
-- period: 9M2025
-  item: Net gain on derivative instruments at fair value through profit or loss
-  amount: 63.502
-  unit: SAR m
-  pnl_line: Cost of revenue (cash-flow adjustment)
-  recurring: false
-  source: 4142_RIYADH_CABLES/2026_Q3_filed2026-11-05.pdf
-  page: 8
-  quote: Net loss (gain) on derivative instruments at fair value through profit or loss 94,670,353 (63,501,937)
 - period: 9M2026
   item: Loss on disposal of property and equipment
   amount: -0.026
@@ -453,15 +455,6 @@ one_offs:
   source: 4142_RIYADH_CABLES/2026_Q3_filed2026-11-05.pdf
   page: 16
   quote: Loss on disposal of property, plant and equipment (26,096) (622,005) (26,096) (734,817)
-- period: 9M2026
-  item: Net loss on derivative instruments at fair value through profit or loss
-  amount: -94.67
-  unit: SAR m
-  pnl_line: Cost of revenue (cash-flow adjustment)
-  recurring: false
-  source: 4142_RIYADH_CABLES/2026_Q3_filed2026-11-05.pdf
-  page: 8
-  quote: Net loss (gain) on derivative instruments at fair value through profit or loss 94,670,353 (63,501,937)
 restatements:
 - period_restated: FY2023
   item: Finance costs (FIN_COST)
@@ -627,8 +620,10 @@ special_extractions:
   source: 4142_RIYADH_CABLES/2023_Annual_filed2024-03-18.pdf p.12, p.45; 4142_RIYADH_CABLES/2025_Annual_filed2026-03-29.pdf p.12, p.44, p.48-49; 4142_RIYADH_CABLES/2026_Q3_filed2026-11-05.pdf
     p.8
   note: 'Cash-flow adjustment for derivatives: FY2022 gain 8.09 and FY2023 gain 13.43 (filings: ''accounted for as a fair value hedge''; not one-offs);
-    FY2024 loss 82.59, FY2025 gain 56.06, 9M2025 gain 63.50, 9M2026 loss 94.67 (futures not classified as hedging instruments, in cost of production; one-offs).
-    Cash-flow hedges on extra-high-voltage and overhead-conductor inputs go through OCI.'
+    FY2024 loss 82.59, FY2025 gain 56.06, 9M2025 gain 63.50, 9M2026 loss 94.67 (futures not classified as hedging instruments, in cost of production). None
+    is a one-off: they fix the copper and aluminium cost of production and offset metal-price effects that stay in EBITDA (onerous-contract provisions,
+    inventory and selling prices); the filings do not give the net metal-price effect. Cash-flow hedges on extra-high-voltage and overhead-conductor inputs
+    go through OCI.'
 - item: Expected credit losses (kept in EBITDA)
   source: 4142_RIYADH_CABLES/2025_Annual_filed2026-03-29.pdf p.9, p.12; 4142_RIYADH_CABLES/2026_Q3_filed2026-11-05.pdf p.5, p.8
   note: 'Allowance for impairment on trade receivables: FY2024 23.43, FY2025 150.81, 9M2025 128.98, 9M2026 66.89. FY2022-FY2023 smaller.'
@@ -645,6 +640,6 @@ special_extractions:
   note: FY2023 25.64 and FY2024 1.48 (Egypt land) are in IMPAIR_CF, as stage A set; nothing to correct.
 open_questions:
 - Artikul's 9M 2026 revenue is not disclosed, so the 9M 2026 perimeter step and like-for-like growth are not determinable.
-- The derivative results outside hedge accounting move opposite to the onerous-contract provision (both driven by metal prices). Removing only the derivatives
-  as one-offs, as the rule requires, leaves the provision in EBITDA; the net metal-price effect is not separated in the filings.
+- The derivative results outside hedge accounting move opposite to the onerous-contract provision (both driven by metal prices). They are kept in EBITDA
+  with the provision; the filings do not separate the net metal-price effect, so EBITDA excluding both cannot be calculated.
 - Bank charges are in finance costs in FY2022 (12.87) but in G&A from FY2023 (re-presented); FY2022 operating income is therefore not on the same basis.
