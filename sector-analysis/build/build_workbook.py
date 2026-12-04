@@ -196,15 +196,16 @@ def company_rows(sector):
                   ("Net margin", "NI_ATTR", "REV_M", False), ("ROE (YTD annualised)", "NI_ATTR", "EQ_ATTR", True),
                   ("Capex / revenue", "CAPEX", "REV_M", False)]
         if sector != "Energy":
-            # other corporate sectors: no Aramco-style other income related to sales; add the balance-sheet funding lines
+            # other corporate sectors: no Aramco-style other income related to sales
             rows = [x for x in rows if x[0] not in ("OIRS", "REV_M")]
-            i = rows.index(("TA", "Total assets (period-end)", "val"))
-            rows[i:i] = [("DEBT", "Borrowings (period-end)", "val"), ("LEASE_LIAB", "Lease liabilities (period-end)", "val"),
-                         ("CASH", "Cash and cash equivalents (period-end)", "val"),
-                         ("ST_DEP", "Short-term bank deposits (period-end; blank = none held)", "val"), ("NET_DEBT", "Net debt (C; negative = net cash)", "val")]
-            j = rows.index(("CAPEX", "Capex", "val"))
-            rows[j + 1:j + 1] = [("IP_CAPEX", "Investment-property spend", "val"), ("CAPEX_TOT", "Capex incl. investment property (C)", "val")]
-            ratios = ratios + [("Net debt / EBITDA (x; 9M EBITDA annualised)", "NET_DEBT", "EBITDA_C", "ann")]
+        # balance-sheet funding lines (all corporate sectors)
+        i = rows.index(("TA", "Total assets (period-end)", "val"))
+        rows[i:i] = [("DEBT", "Borrowings (period-end)", "val"), ("LEASE_LIAB", "Lease liabilities (period-end)", "val"),
+                     ("CASH", "Cash and cash equivalents (period-end)", "val"),
+                     ("ST_DEP", "Short-term bank deposits (period-end; blank = none held)", "val"), ("NET_DEBT", "Net debt (C; negative = net cash)", "val")]
+        j = rows.index(("CAPEX", "Capex", "val"))
+        rows[j + 1:j + 1] = [("IP_CAPEX", "Investment-property spend", "val"), ("CAPEX_TOT", "Capex incl. investment property (C)", "val")]
+        ratios = ratios + [("Net debt / EBITDA (x; 9M EBITDA annualised)", "NET_DEBT", "EBITDA_C", "ann")]
     else:
         rows = [("TOI", "Total operating income (TOI)", "val"), ("TOI", "  growth YoY", "growth"),
                 ("NSCI", "Net special commission / financing income", "val"), ("FEES_NET", "Net fee & commission income", "val"),
@@ -284,6 +285,56 @@ OVERVIEW_NOTE = [""]   # guide: overview_note
 HAS_REIT = [False]   # any REIT template in the set (REIT wording in client text)
 
 
+def build_overview_banks(wb, ws, ds, comp_sheets):
+    """Bank variant of the Overview: income, efficiency, returns, credit cost and funding, linked to the bank pages."""
+    cols = [UNIT[0].capitalize(), "Bank", "Ticker", "Total operating income FY2025 (SAR m)", "TOI growth FY2025", "TOI CAGR 2022–25",
+            "Cost-to-income FY2025", "ROE on ordinary equity FY2025", "Cost of risk FY2025 (bp)", "Loans / deposits FY2025",
+            "Net profit FY2025 (SAR m)", "Net profit growth FY2025", "TOI growth 9M 2026", "Net profit 9M 2026 (SAR m)", "Net profit growth 9M 2026"]
+    header_row(ws, 5, cols)
+    src = {4: ("v", "TOI", "F"), 5: ("g", "TOI", "F"), 6: ("v", "TOI", "G"), 7: ("x", "CI", "F"), 8: ("x", "ROE", "F"), 9: ("x", "COR", "F"),
+           10: ("x", "LDR", "F"), 11: ("v", "NI_ATTR", "F"), 12: ("g", "NI_ATTR", "F"), 13: ("v", "TOI", "K"), 14: ("v", "NI_ATTR", "J"),
+           15: ("v", "NI_ATTR", "K")}
+    fmts = [None, None, None, NUM, PCT, PCT, PCT, PCT, BP, PCT, NUM, PCT, PCT, NUM, PCT]
+    r = 6
+    for sector, S in ds.items():
+        for t in S["tickers"]:
+            c = S["companies"][t]
+            ser, g, ra = c["series"], c["growth"], c["ratios"]
+            sv = lambda m, p: (ser.get(m, {}).get(p) or {}).get("v")
+            vals = [S["config"].get("name", sector), c["name"], t, sv("TOI", "FY2025"), g.get("TOI", {}).get("FY2025/FY2024"),
+                    g.get("TOI", {}).get("CAGR_2022_2025"), ra.get("CI", {}).get("FY2025"), ra.get("ROE", {}).get("FY2025"),
+                    ra.get("COR", {}).get("FY2025"), ra.get("LDR", {}).get("FY2025"), sv("NI_ATTR", "FY2025"),
+                    g.get("NI_ATTR", {}).get("FY2025/FY2024"), g.get("TOI", {}).get("9M2026/9M2025"), sv("NI_ATTR", "9M2026"),
+                    g.get("NI_ATTR", {}).get("9M2026/9M2025")]
+            for i, (v, fm) in enumerate(zip(vals, fmts), start=1):
+                lk = None
+                if t in CROW and i in src:
+                    sh, vrows, grows, xrows = CROW[t]
+                    kind, code, col = src[i]
+                    row = {"v": vrows, "g": grows, "x": xrows}[kind].get(code)
+                    if row:
+                        lk = f"=IF('{sh}'!{col}{row}=\"\",\"\",'{sh}'!{col}{row})"
+                cell = ws.cell(row=r, column=i, value=lk if lk else v)
+                cell.font = f(size=9)
+                if fm:
+                    cell.number_format = fm
+            ws.cell(row=r, column=2).hyperlink = f"#'{comp_sheets[t]}'!A1"
+            ws.cell(row=r, column=2).font = f(color="0563C1", underline="single", size=9)
+            r += 1
+    for i, w in enumerate([12, 30, 8, 15, 11, 11, 12, 13, 12, 12, 13, 12, 12, 13, 12], start=1):
+        ws.column_dimensions[get_column_letter(i)].width = w
+    ws.freeze_panes = "D6"
+    ws.auto_filter.ref = f"A5:{get_column_letter(len(cols))}{r - 1}"
+    if OVERVIEW_NOTE[0]:
+        ws.merge_cells(start_row=r + 1, start_column=1, end_row=r + 1, end_column=len(cols))
+        c = ws.cell(row=r + 1, column=1, value=OVERVIEW_NOTE[0])
+        c.alignment = Alignment(wrap_text=True, vertical="top")
+        c.font = f(size=9)
+        width = sum(ws.column_dimensions[get_column_letter(i)].width or 8.43 for i in range(1, len(cols) + 1))
+        ws.row_dimensions[r + 1].height = max(43, 12 * (-(-len(OVERVIEW_NOTE[0]) // int(width))) + 7)
+    return ws
+
+
 def build_overview(wb, ds, comp_sheets, cfg_all=None):
     """One row per company: size, growth, margins, returns and leverage side by side (values from the dataset that
     the company sheets reproduce with formulas)."""
@@ -294,6 +345,8 @@ def build_overview(wb, ds, comp_sheets, cfg_all=None):
           + ("Operating companies show EBITDA margin and net debt / EBITDA; REITs show FFO margin and loan to value instead. " if any_reit else "")
           + "n.m. = not meaningful (see How_to_read); blank = not available. 9M 2026 is compared only with 9M 2025.")
     rt = (lambda s: s) if any_reit else (lambda s: s.split(" (REIT")[0].replace("; REIT: FFO", ""))
+    if ds and all(S["config"].get("template") == "bank" for S in ds.values()):
+        return build_overview_banks(wb, ws, ds, comp_sheets)
     cols = [UNIT[0].capitalize(), "Company", "Ticker", "Revenue FY2025 (SAR m)", "Revenue growth FY2025", "Revenue CAGR 2022–25", rt("EBITDA margin FY2025 (REIT: FFO margin)"),
             "Net margin FY2025", "ROE FY2025", rt("Net debt / EBITDA FY2025 (REIT: LTV)"), "Net profit FY2025 (SAR m)",
             rt("Free cash flow FY2025 (SAR m; REIT: FFO)"), "Revenue growth 9M 2026", "Net profit 9M 2026 (SAR m)", "Net profit growth 9M 2026"]
@@ -427,11 +480,14 @@ def build_company(wb, sector, t, cfg, ds, narr, adj_rows, facts_idx, sheetname, 
     ws.cell(row=r, column=8).fill = PatternFill(None)
     r += 1
     rows, ratios = company_rows(sector)
-    if sector != "Energy" and TPL.get(sector) in ("corporate", "reit"):
-        # the company ratios mirror the group sheet's ratio list (config), on revenue (REV_M = REV outside Energy)
+    if TPL.get(sector) in ("corporate", "reit"):
+        # the company ratios mirror the group sheet's ratio list (config), on revenue (REV_M = REV outside Energy;
+        # in Energy the margin base keeps Aramco's other income related to sales)
         ratios = []
         for rk0, spec in cfg["ratios"].items():
-            den = spec[1].replace("avg:", "").replace("ann:", "").replace("REV_M", "REV")
+            den = spec[1].replace("avg:", "").replace("ann:", "")
+            if sector != "Energy":
+                den = den.replace("REV_M", "REV")
             ratios.append((spec[2], spec[0], den, True if spec[1].startswith("avg:") else ("ann" if spec[1].startswith("ann:") else False)))
             RK_OF[spec[2]] = rk0
     rowmap, growmap, ratmap = {}, {}, {}
@@ -542,7 +598,9 @@ def build_company(wb, sector, t, cfg, ds, narr, adj_rows, facts_idx, sheetname, 
             continue
         # a short year-to-date is annualised from its own months: say so in the label (e.g. "6M EBITDA annualised")
         ws.cell(row=r, column=1, value=label.replace("9M", f"{SHORT_YTD[t]}M") if t in SHORT_YTD else label).font = f(size=9)
-        ratmap[RK_OF.get(label, label)] = r
+        # ratio key for the Overview links: the config ratio with the same numerator and denominator (bank pages use their own labels)
+        pair = {(sp[0], sp[1].replace("avg:", "").replace("ann:", "")): k0 for k0, sp in (cfg.get("ratios") or {}).items()}
+        ratmap[RK_OF.get(label) or pair.get((num, den), label)] = r
         for p in ["FY2022", "FY2023", "FY2024", "FY2025", "9M2025", "9M2026"]:
             col = PCOL[p]
             n = numexpr(col)
@@ -1256,6 +1314,8 @@ def main(root, out):
         ("template_changes.csv", "Template_Changes", "Template improvements identified in the pilots", "Applied before roll-out to other sectors."),
     ):
         rows = load_csv(os.path.join(root, "data", fn))
+        if name in (guide0.get("hide_sheets") or []):   # e.g. a pilot's technical review log, summarised in How_to_read instead
+            continue
         if rows and "period" in rows[0] and "ticker" in rows[0]:
             rows = [dict(x, period=pdisp(x["ticker"], x["period"])) for x in rows]
         if rows:

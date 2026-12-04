@@ -1,0 +1,104 @@
+as_of: 4 December 2026 (filings to 30 September 2026)
+workbook_title: 'Banks: financial analysis 2022–2026 (10 Saudi Main Market banks)'
+intro: 'Financial analysis of the ten Saudi Main Market banks (Al Rajhi, SNB, Riyad Bank, SAB, Alinma, BSF, ANB, Bank Albilad, SAIB and Bank Aljazira), for FY2022–FY2025 and the first nine months
+  of 2026. Built from the ''Tadawul Financials'' archive of Saudi Exchange filings (audited annual and reviewed interim statements, and the exchange''s XBRL renderings): every figure traced to its archive
+  file and PDF page, like-for-like bridges, and a comparable cost of risk read from each bank''s credit-risk note. This workbook replaces the Banks part of the Energy and Banks pilot workbook.'
+coverage_note: 'File-level checks (company name, period, units, assurance) were done inside every file - see Sources. Core figures were compared with the PDF statements by analysts, and every disclosed
+  figure was then searched for on its PDF page (Data sheet: PDF match status and manual check).'
+group_word: sector
+overview_note: 'Notes: (1) ROE is on ordinary equity: attributable profit less Tier 1 sukuk distributions, divided by average equity excluding Tier 1 sukuk. (2) Cost of risk is the ECL charge on loans
+  and financing from each bank''s credit-risk note ÷ average net loans, in basis points; Riyad Bank''s includes commitments and Albilad''s is gross of recoveries (see the sector sheet''s data notes).
+  (3) Loans / deposits is the simple ratio of net loans to customer deposits, not SAMA''s regulatory ratio. (4) Al Rajhi''s customer deposits from 31 Dec 2024 include SAR 26.75bn moved from ''due to
+  banks''.'
+sections:
+- heading: 'Start here: the five rules behind every number'
+  lines:
+  - Full years (FY2022–FY2025) and the 2026 year-to-date (9M 2026 = 1 January to 30 September) are always shown apart. 9M 2026 is compared only with 9M 2025, never with a full year.
+  - 'Each year uses the latest restated figure: the comparative in the most recent filing that shows that year. Where this differs from what was first reported, the figure is marked R (restated) in the
+    Data sheet and in a cell comment, the originally reported value is shown where the archive holds it, and the Restatements sheet gives the reason.'
+  - 'Sector totals and ratios are built from summed bank figures: a sector cost-to-income ratio is total costs ÷ total income, not an average of bank ratios. Sector totals are simple sums of listed banks,
+    not consolidated accounts.'
+  - 'Sector growth uses a matched sample: only banks with figures in both periods. Each totals block shows how many banks the income total covers in each period; a comment names any left out.'
+  - Like-for-like growth separates the existing business from acquisitions, disposals, currency and new capacity. Where the filings do not allow this, it says 'not determinable' instead of guessing.
+- heading: Periods
+  lines:
+  - Compound annual growth (CAGR) 2022–25 = (FY2025 ÷ FY2022)^(1/3) − 1, i.e. three years of compounding. A 2022–26 CAGR needs full-year 2026 results (expected Feb–Apr 2027) and is not shown.
+  - Growth and CAGR are 'n.m.' (not meaningful) when the starting value is zero, negative or below SAR 10m, or when a profit turns into a loss.
+  - 9M ratios that divide by a balance-sheet amount (ROE, ROA, cost of risk, margin on assets) are annualised (× 12/9). Income figures in the tables are never annualised.
+  - All ten banks report to 31 December. FY2021 is shown for balance-sheet items only (the opening balances for FY2022 averages).
+- heading: Numbers and labels
+  lines:
+  - 'Units: SAR million unless stated. Filings in SAR ''000 were converted using the rounding level declared in each filing, then checked against the next year''s comparatives to catch unit errors.'
+  - Hover over a figure with a red corner (a cell comment) to see why it is restated, how it was calculated, or which banks a total leaves out. The Data sheet lists every figure with its source file, XBRL
+    row or PDF page, provenance and the checks made against the PDF.
+  - Sector totals and ratios carry a comment naming the banks left out; the 'companies in the total' row gives the counts.
+  - 'Provenance (Data sheet and comments): D = disclosed as printed; R = restated comparative from a later filing (the original value is shown); C = calculated by us (formula shown). Figures taken from
+    a PDF where the XBRL file was missing, unreadable or mis-tagged carry the PDF page.'
+  - A blank cell means the figure is not available; missing figures are never filled with zeros or estimates. 'n.m.' = not meaningful (see Periods); 'not determinable' = the filings do not allow a like-for-like
+    step to be measured; 'not assessed' = no bridge entry was made for that step.
+  - Cost of risk is shown in basis points (1 bp = 0.01%). Amounts are shown with one decimal (SAR m); the commentary rounds amounts above SAR 100m to whole numbers and quotes large amounts in SAR bn.
+  - Yellow cells are partial-year (9M) figures.
+- heading: Reading the sector sheet
+  lines:
+  - '1. Totals: summed bank figures for the sector, with growth on a matched sample and the 2022–25 CAGR; the ratios below are ratios of the totals.'
+  - '2. Excluding the largest bank: the same block without the largest bank by FY2025 total operating income (SNB, by a small margin over Al Rajhi), so a reader can see whether one bank drives the sector.'
+  - '3. Contribution: each bank''s share of the sector total, and its contribution to sector growth in percentage points (its change ÷ the sector''s prior-period total); contributions add up to sector
+    growth.'
+  - 'Concentration (HHI): the sum of squared income shares × 10,000; 1,500–2,500 is moderately concentrated, above 2,500 highly concentrated. The banking sector is about 1,600.'
+  - 'YTD change: 9M 2026 against 9M 2025 for the same banks.'
+- heading: Reported vs like-for-like growth
+  lines:
+  - Reported growth − perimeter (acquisitions/disposals) − FX translation − hyperinflation − accounting/presentation changes = organic growth.
+  - Organic growth − income from new capacity added in the period = like-for-like growth of the existing business. Banks do not report income from new branches separately, so this step is 'not determinable'
+    unless a filing quantifies it.
+  - Rate changes on loans and deposits in the existing business are part of like-for-like growth. They are not treated as non-organic.
+  - The Saudi riyal is pegged to the US dollar, so FX is nil for SAR and USD business; it matters only for operations in other currencies (SNB's subsidiaries in Turkey and Pakistan, whose local-currency income the filings do not disclose, so that step is 'not determinable').
+  - Each adjustment shows its basis (disclosed, calculated, estimated, none identified, not determinable, not adjusted – immaterial), its source page and a confidence level. Acquisitions below 0.5% of
+    prior-year income are noted but not adjusted.
+- heading: Measures
+  lines:
+  - 'All ten banks: total operating income (TOI); net special commission income (for the Islamic banks, net income from financing and investments, mapped to the same line); net fee and commission income;
+    other operating income = TOI − net special commission income − net fees (FX, investment gains, dividends and other); operating expenses before impairment; pre-provision operating profit = TOI − operating
+    expenses before impairment; impairment charges; net profit attributable to shareholders; total assets; net loans and financing; customer deposits; equity attributable (including Tier 1 sukuk); Tier
+    1 sukuk and their distributions; ordinary equity = equity attributable − Tier 1 sukuk.'
+  - 'Ratios: cost-to-income = operating expenses before impairment ÷ TOI; ROE on ordinary equity = (attributable profit − Tier 1 sukuk distributions) ÷ average ordinary equity; ROA = attributable profit ÷
+    average total assets; margin on assets = net special commission income ÷ average total assets (a proxy for the net interest margin, which the banks define differently); net fees ÷ TOI; loans ÷ customer
+    deposits (period-end).'
+  - 'Cost of risk = the ECL charge on loans and financing to customers, net of recoveries, read from each bank''s credit-risk note, ÷ average net loans and financing. The income-statement credit-loss
+    line is shown on each bank page but not used for the ratio, because it mixes loans with investments, interbank placements and commitments. The remaining differences in basis (Riyad, Albilad, SAB,
+    SNB 9M, SAIB 9M 2026) are listed in the sector sheet''s data notes.'
+  - 'Tier 1 sukuk are presented inside equity by some banks and below it by others; they are included consistently in equity attributable and then deducted, with their distributions, for ROE on ordinary
+    equity.'
+  - 'One-offs: bank income has no EBITDA line to adjust, so there is no one-offs register. Items that might be non-recurring (e.g. real-estate gains and impairments, a prior-year zakat charge, an IAS 8 equity
+    correction at BSF) were checked in the notes. They are small against sector profit and most are not disclosed with their tax and minority effects, so net profit is not adjusted.'
+  - Operating measures (branches, customers, market shares) are quoted only where they appear in the filings in the archive; sector data from SAMA is cited with its source in the commentary.
+- heading: How the figures were checked
+  lines:
+  - 'Stage 1, by analysts: an independent data audit compared 442 core figures across all ten banks and periods with the audited or reviewed PDF statements, page by page (432 matched; the other 10 were
+    extraction or definition differences). It raised 14 issues, which were all fixed and re-checked, and a second independent spot check of 25 figures found one more difference, also fixed. The ECL charge
+    on loans was read by hand from each bank''s credit-risk note for every period, with its page (SNB''s 9M figures are derived as set out in the data notes).'
+  - 'Stage 2, automatic: every disclosed figure (1,938) was searched for on its PDF page, including the OCR text of scanned pages, and the line it was found on was compared with the figure''s label. 60 of
+    them are internal reconciliation checks (the difference between the bank''s total operating expenses and the sum of its lines), not published figures. Of the 197 calculated figures, 188 were recomputed
+    from their inputs and all reproduce; the other 9 are sums of printed lines checked against the PDF page or follow a rule stated in the data notes.'
+  - 'Stage 3, manual: 352 figures were reviewed by hand against the PDFs: those the search could not place, those found on a line with a different label, every loan ECL charge from the credit-risk notes,
+    and a random sample of automatic matches. 349 were confirmed (51 of them through their components) and 3 differed; all 3 were corrected.'
+  - Calculated figures (other operating income, pre-provision profit, ordinary equity, ratios) are recomputed from their inputs; sector totals and ratios on the sector sheet are live Excel formulas over the
+    bank figures and were checked against an independent calculation.
+- heading: Confidence
+  lines:
+  - 'High: company-disclosed amount or simple arithmetic on audited/reviewed figures.'
+  - 'Medium: disclosed inputs combined with one stated assumption.'
+  - 'Low: proxies or management commentary without amounts.'
+  - 'Not determinable: disclosure is insufficient, so no number is shown.'
+- heading: Codes used in the Data, Sources and Coverage sheets
+  lines:
+  - 'Provenance: D = disclosed as printed in the filing used; R = restated comparative from a later filing; C = calculated by us (formula in ''location'').'
+  - 'PDF match status / how traced: text_statement or text_other = the value was found on a text page of the PDF (statement page or a note); ocr_statement or ocr_other = found on an image page by OCR; pdf_override_confirmed
+    = the value was taken from the PDF page and found there again; pdf_override_page = taken from the PDF page, not re-found by search (e.g. a sum of printed lines); components_found = a sum whose parts
+    were all found; reconciliation_check = an internal check value, not a published figure; calculated_ok = a calculated figure recomputed from its inputs; too_small or not_found = not placed by the search
+    (then confirmed by hand, see the next column).'
+  - 'Manual check: confirmed (p. X of file) = the value was compared with that page by an analyst; confirmed_components = the parts were compared.'
+  - 'Sources status: used = the file was read and used; used-with-flag = used, with a note (e.g. scanned pages or a name not found in the text layer); flagged = the exchange''s label or symbol differs from
+    the file''s own content, explained in read_note.'
+hide_sheets:
+- Review_Log

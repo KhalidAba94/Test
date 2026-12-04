@@ -1,0 +1,120 @@
+{
+ "Banks": {
+  "name": "Banks",
+  "slug": "banks",
+  "template": "bank",
+  "archive": "Banks",
+  "top_line": "TOI",
+  "top_line_name": "Total operating income",
+  "profit": "NI_ATTR",
+  "constituents": {
+   "1120": {
+    "name": "Al Rajhi Bank",
+    "sub_industry": "Islamic bank",
+    "short": "Al Rajhi"
+   },
+   "1180": {
+    "name": "Saudi National Bank (SNB)",
+    "sub_industry": "Conventional bank",
+    "short": "SNB"
+   },
+   "1010": {
+    "name": "Riyad Bank",
+    "sub_industry": "Conventional bank",
+    "short": "Riyad Bank"
+   },
+   "1060": {
+    "name": "Saudi Awwal Bank (SAB)",
+    "sub_industry": "Conventional bank",
+    "short": "SAB"
+   },
+   "1150": {
+    "name": "Alinma Bank",
+    "sub_industry": "Islamic bank",
+    "short": "Alinma"
+   },
+   "1050": {
+    "name": "Banque Saudi Fransi (BSF)",
+    "sub_industry": "Conventional bank",
+    "short": "BSF"
+   },
+   "1080": {
+    "name": "Arab National Bank (ANB)",
+    "sub_industry": "Conventional bank",
+    "short": "ANB"
+   },
+   "1140": {
+    "name": "Bank Albilad",
+    "sub_industry": "Islamic bank",
+    "short": "Albilad"
+   },
+   "1030": {
+    "name": "Saudi Investment Bank (SAIB)",
+    "sub_industry": "Conventional bank",
+    "short": "SAIB"
+   },
+   "1020": {
+    "name": "Bank Aljazira (BJAZ)",
+    "sub_industry": "Islamic bank",
+    "short": "Aljazira"
+   }
+  },
+  "table_metrics": [
+   "TOI",
+   "NSCI",
+   "FEES_NET",
+   "OTHER_OI",
+   "OPEX_PRE",
+   "PPOP",
+   "IMPAIR_TOTAL",
+   "IMPAIR_FIN",
+   "ECL_LOANS",
+   "NI_ATTR",
+   "TA",
+   "LOANS",
+   "DEPOSITS",
+   "EQ_ATTR",
+   "T1_SUKUK"
+  ],
+  "ratios": {
+   "CI": [
+    "OPEX_PRE",
+    "TOI",
+    "Cost-to-income (pre-impairment)"
+   ],
+   "ROE": [
+    "NI_ATTR-T1_COST",
+    "avg:EQ_ORD",
+    "ROE on ordinary equity (YTD annualised)"
+   ],
+   "ROA": [
+    "NI_ATTR",
+    "avg:TA",
+    "Return on average assets (YTD annualised)"
+   ],
+   "COR": [
+    "ECL_LOANS",
+    "avg:LOANS",
+    "Cost of risk, bp (ECL on loans; YTD annualised)"
+   ],
+   "NSCI_YLD": [
+    "NSCI",
+    "avg:TA",
+    "NSCI / average assets (margin proxy; YTD annualised)"
+   ],
+   "FEE_SHARE": [
+    "FEES_NET",
+    "TOI",
+    "Net fees / TOI"
+   ],
+   "LDR": [
+    "LOANS",
+    "DEPOSITS",
+    "Loans / customer deposits (period-end)"
+   ]
+  },
+  "classification_note": "All 10 Saudi-listed banks are in the archive's Banks folder.",
+  "code": "BNK",
+  "fy2021_balance_only": true
+ }
+}
