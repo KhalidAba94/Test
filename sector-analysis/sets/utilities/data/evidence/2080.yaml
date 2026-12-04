@@ -154,7 +154,17 @@ one_offs:
   source: 2080_GASCO_HOLDING/2023_Annual_filed2024-03-18.pdf
   page: 64
   quote: Change in fair value of financial assets held at FVTPL (note 11.1.b) 31,068,780 (3,935,885)
-  note: 13.7% of attributable profit. FY2022 loss 3.9 (1.8%) not registered.
+  note: 13.7% of attributable profit. Registered (fair-value results on financial investments are one-offs whatever their size).
+- period: FY2022
+  item: Change in fair value of financial assets at FVTPL (loss)
+  amount: -3.9
+  unit: SAR m
+  pnl_line: Investments income
+  recurring: false
+  source: 2080_GASCO_HOLDING/2023_Annual_filed2024-03-18.pdf
+  page: 64
+  quote: Change in fair value of financial assets held at FVTPL (note 11.1.b) 31,068,780 (3,935,885)
+  note: FY2022 comparative (3,935,885); 1.8% of attributable profit. Registered (category rule).
 - period: FY2024
   item: Change in fair value of financial assets at FVTPL (gain)
   amount: 8.5
@@ -164,7 +174,7 @@ one_offs:
   source: 2080_GASCO_HOLDING/2024_Annual_filed2025-03-09.pdf
   page: 69
   quote: Change in fair value of financial assets held at FVTPL (Note 11.1.B) 8,518,756 31,068,780
-  note: 3.4% of attributable profit; below the 5% threshold, not registered.
+  note: 3.4% of attributable profit. Registered (category rule, fair-value results on financial investments).
 - period: FY2025
   item: Change in fair value of financial assets at FVTPL (loss)
   amount: -11.5
@@ -174,7 +184,7 @@ one_offs:
   source: 2080_GASCO_HOLDING/2025_Annual_filed2026-03-01.pdf
   page: 72
   quote: (Note 11.1.b) (11,488,641) 8,518,756
-  note: 4.6% of attributable profit; below the 5% threshold, not registered.
+  note: 4.6% of attributable profit. Registered (category rule, fair-value results on financial investments).
 - period: FY2025
   item: Loss on disposal of financial assets held at amortised cost (sukuk sold)
   amount: -6.6
@@ -184,7 +194,38 @@ one_offs:
   source: 2080_GASCO_HOLDING/2025_Annual_filed2026-03-01.pdf
   page: 9
   quote: Loss on disposal of financial assets held at amortised cost (6,551,114) -
-  note: 2.6% of FY2025 attributable profit (3.5% of 9M 2025); below the 5% threshold, not registered. With the FVTPL loss, 18.0 (7.2%).
+  note: 2.6% of FY2025 attributable profit (3.5% of 9M 2025). Registered (category rule, disposal results on investments), in FY2025
+    and in 9M 2025, where the whole loss fell.
+- period: 9M2025
+  item: Loss on disposal of financial assets held at amortised cost (sukuk sold)
+  amount: -6.6
+  unit: SAR m
+  pnl_line: Separate line below operating profit (inside our operating income)
+  recurring: false
+  source: 2080_GASCO_HOLDING/2026_Q3_filed2026-11-12.pdf
+  page: 5
+  quote: Loss on disposal of financial asset held at amortised cost - - - (6,551,114)
+  note: 9M 2025 comparative; same loss as in FY2025. Registered.
+- period: 9M2025
+  item: Change in fair value of investments at FVTPL (loss)
+  amount: -0.3
+  unit: SAR m
+  pnl_line: Investments income
+  recurring: false
+  source: 2080_GASCO_HOLDING/2026_Q3_filed2026-11-12.pdf
+  page: 22
+  quote: investments in FVTPL 566,626 6,114,537 2,667,933 (255,272)
+  note: 'Columns: Q3 2026, Q3 2025, 9M 2026, 9M 2025. 9M 2025 loss 255,272. Registered (category rule).'
+- period: 9M2026
+  item: Change in fair value of investments at FVTPL (gain)
+  amount: 2.7
+  unit: SAR m
+  pnl_line: Investments income
+  recurring: false
+  source: 2080_GASCO_HOLDING/2026_Q3_filed2026-11-12.pdf
+  page: 22
+  quote: investments in FVTPL 566,626 6,114,537 2,667,933 (255,272)
+  note: 9M 2026 gain 2,667,933; cash-flow deduction p.7. Registered (category rule).
 - period: FY2025
   item: Reversal of zakat provisions for prior years' additional assessments settled and closed (below profit before zakat)
   amount: 12.3

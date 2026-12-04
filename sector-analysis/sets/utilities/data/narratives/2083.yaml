@@ -136,9 +136,10 @@ profit_and_margin:
       27.3% to SAR 2,406m and power and water purchases to SAR 1,024m (SAR 872m), partly offset by a SAR 70m Saudi Aramco settlement credited
       to cost of revenue. Gross profit fell 46.3% to SAR 818m and the gross margin to 11.8% (22.1%); excluding the reversal, gross profit
       fell 15.1% to SAR 1,293m (we calculate). The SAR 496.2m HIECT impairment was reversed and a SAR 47m grant gain was booked, so our operating
-      income rose 32.3% to SAR 1,254m and EBITDA 13.8% to SAR 2,786m; EBITDA margin 40.1% (35.6%). Excluding the four one-offs, EBITDA fell
-      8.5% to SAR 2,648m (we calculate). Finance cost fell to SAR 942m (SAR 1,043m). Attributable profit was SAR 449m (SAR 17m); net margin
-      6.5%; ROE 8.3%.'
+      income rose 32.3% to SAR 1,254m and EBITDA 13.8% to SAR 2,786m; EBITDA margin 40.1% (35.6%). Excluding the year''s one-offs (the reversal,
+      the impairment reversal, the Aramco settlement with a SAR 3.9m fee-accrual reversal, the grant gain and a SAR 0.1m insurance claim),
+      EBITDA fell 8.6% to SAR 2,644m (we calculate). Finance cost fell to SAR 942m (SAR 1,043m). Attributable profit was SAR 449m (SAR 17m);
+      net margin 6.5%; ROE 8.3%.'
     source: 2083_MARAFIQ/2025_Annual_filed2026-03-02.pdf p.10 (P&L), p.15 (HIECT), p.34 (segments), p.39 (impairment reversal), p.51-53 (revenue
       by product, cost of revenue, other operating income, finance cost), p.58 (grant); 2083_MARAFIQ/2026_Q3_filed2026-11-08.pdf p.18 (fuel
       pass-through)
@@ -209,6 +210,20 @@ profit_and_margin:
     - 2083-9M2026-LEASE_LIAB
     - 2083-9M2026-DEBT
   one_offs:
+  - item: 'Vendor penalties: contractors'' bank guarantees encashed for breach of contract'
+    period: FY2022
+    amount_sar_m: 22.1
+    line: Other operating income
+    source: 2083_MARAFIQ/2022_Annual_filed2023-03-09.pdf p.51
+    tax_nci: Zakat effect not disclosed (Marafiq pays zakat only, no income tax, since its 2022 listing); no minority interests, all profit
+      is attributable to shareholders; not determinable, profit kept as reported
+  - item: Insurance claim income
+    period: FY2023
+    amount_sar_m: 0.5
+    line: Other operating income
+    source: 2083_MARAFIQ/2024_Annual_filed2025-03-11.pdf p.55
+    tax_nci: Zakat effect not disclosed (Marafiq pays zakat only, no income tax, since its 2022 listing); no minority interests, all profit
+      is attributable to shareholders; not determinable, profit kept as reported
   - item: Impairment of receivables from customers eligible for the HIECT tariff
     period: FY2024
     amount_sar_m: -496.2
@@ -245,12 +260,26 @@ profit_and_margin:
     source: 2083_MARAFIQ/2025_Annual_filed2026-03-02.pdf p.52
     tax_nci: Zakat effect not disclosed (Marafiq pays zakat only, no income tax, since its 2022 listing); no minority interests, all profit
       is attributable to shareholders; not determinable, profit kept as reported
+  - item: Reversal of a prior-period O&M fee accrual covered by the Saudi Aramco settlement
+    period: FY2025
+    amount_sar_m: 3.9
+    line: Not stated (note 25.1, under cost of revenue)
+    source: 2083_MARAFIQ/2025_Annual_filed2026-03-02.pdf p.52
+    tax_nci: Zakat effect not disclosed (Marafiq pays zakat only, no income tax, since its 2022 listing); no minority interests, all profit
+      is attributable to shareholders; not determinable, profit kept as reported
   - item: Gain on the Royal Commission grant for replacing assets capitalised in prior periods (grant SAR 303.5m less net book value SAR
       256.4m)
     period: FY2025
     amount_sar_m: 47.1
     line: Other operating income
     source: 2083_MARAFIQ/2025_Annual_filed2026-03-02.pdf p.53, p.58
+    tax_nci: Zakat effect not disclosed (Marafiq pays zakat only, no income tax, since its 2022 listing); no minority interests, all profit
+      is attributable to shareholders; not determinable, profit kept as reported
+  - item: Insurance claim income
+    period: FY2025
+    amount_sar_m: 0.1
+    line: Other operating income
+    source: 2083_MARAFIQ/2025_Annual_filed2026-03-02.pdf p.53
     tax_nci: Zakat effect not disclosed (Marafiq pays zakat only, no income tax, since its 2022 listing); no minority interests, all profit
       is attributable to shareholders; not determinable, profit kept as reported
   - item: One-time HIECT power revenue reversal (as in FY2025)
@@ -267,13 +296,6 @@ profit_and_margin:
     source: 2083_MARAFIQ/2026_Q3_filed2026-11-08.pdf p.16, p.19
     tax_nci: Zakat effect not disclosed (Marafiq pays zakat only, no income tax, since its 2022 listing); no minority interests, all profit
       is attributable to shareholders; not determinable, profit kept as reported
-  - item: Release of deferred tax after the listing (Marafiq no longer pays income tax); below profit before zakat, outside our operating
-      income, not in the one-offs register
-    period: FY2022
-    amount_sar_m: 121.2
-    line: Zakat and income tax (net charge SAR 6.4m after prior-year zakat of SAR 64.2m)
-    source: 2083_MARAFIQ/2022_Annual_filed2023-03-09.pdf p.43
-    tax_nci: A tax item with no further tax effect; no minority interests; profit kept as reported
 developments:
 - date: '2022-11-24'
   category: financing
@@ -354,7 +376,7 @@ what_it_means:
     cash flow held at about SAR 1,220m in FY2024 and FY2025 and rose 8.7% in 9M 2026.'
   weakened: 'Profitability: fuel and chemicals cost rose from SAR 1,311m (FY2023) to SAR 2,406m (FY2025) while revenue excluding the reversal
     rose 16.3%, so gross profit excluding the reversal fell from SAR 1,712m to SAR 1,293m (we calculate). EBITDA excluding one-offs fell
-    6.2% in FY2024, 8.5% in FY2025 and 9.9% in 9M 2026 (we calculate), and attributable profit fell 40.9% in 9M 2026.'
+    6.2% in FY2024, 8.6% in FY2025 and 9.9% in 9M 2026 (we calculate), and attributable profit fell 40.9% in 9M 2026.'
   why: 'Saudi Aramco raised fuel prices in 2024 and 2026. IWP passes its fuel on to the buyers at cost (the company discloses); for the group
     as a whole, fuel costs rose faster than revenue. The FY2023 restatement turned the JWAP plant payments into lease costs, which raised
     reported gross profit, EBITDA and finance cost but did not change cash paid. The HIECT tariff moved profit between years: a SAR 496m
@@ -400,11 +422,16 @@ data_notes:
   1,298m at end-2023) left with the restatement (FY2024 annual p.63; FY2025 annual p.41-42, p.47).
 - 'Gross-profit basis: cost of revenue includes depreciation of property, plant and equipment and right-of-use assets (SAR 1,493.5m in FY2025,
   SAR 1,464.0m in FY2024), so the gross margin is after most D&A (FY2025 annual p.52).'
-- 'One-offs register (inside our operating income): FY2024 HIECT impairment -SAR 496.2m and insurance claim +SAR 50.0m; FY2025 HIECT revenue
-  reversal -SAR 475.5m, impairment reversal +SAR 496.2m, Aramco settlement +SAR 70.0m and grant gain +SAR 47.1m; 9M 2025 the HIECT reversal
-  and impairment reversal (net +SAR 20.7m). EBITDA excluding them (we calculate): SAR 3,084.6m (FY2023), 2,893.4m (FY2024), 2,648.2m (FY2025),
-  2,124.5m (9M 2025) and 1,914.2m (9M 2026). The power margin compensation in other operating income (SAR 157.4m, 147.4m, 148.6m, 147.7m,
-  114.5m and 96.8m from FY2022 to 9M 2026) recurs under a 2006 Supreme Economic Council resolution and is not a one-off.'
+- 'One-offs register (inside our operating income): FY2022 vendor penalties (contractors'' bank guarantees encashed) +SAR 22.1m; FY2023 insurance
+  claim +SAR 0.5m; FY2024 HIECT impairment -SAR 496.2m and insurance claim +SAR 50.0m; FY2025 HIECT revenue reversal -SAR 475.5m, impairment
+  reversal +SAR 496.2m, Aramco settlement +SAR 70.0m and the related reversal of a prior-period fee accrual +SAR 3.9m, grant gain +SAR 47.1m
+  and insurance claim +SAR 0.1m; 9M 2025 the HIECT reversal and impairment reversal (net +SAR 20.7m); none in 9M 2026. Insurance, compensation
+  and settlement items are registered whatever their size. EBITDA excluding them (we calculate): SAR 2,245.9m (FY2022), 3,084.1m (FY2023),
+  2,893.4m (FY2024), 2,644.2m (FY2025), 2,124.5m (9M 2025) and 1,914.2m (9M 2026). Items that recur in normal operations are not registered:
+  the power margin compensation in other operating income (SAR 157.4m, 147.4m, 148.6m, 147.7m, 114.5m and 96.8m from FY2022 to 9M 2026, paid
+  under a 2006 Supreme Economic Council resolution), income from services to an affiliate (SAR 51.2m in FY2025) and gains on sale of scrap
+  (SAR 41.3m in FY2022, 15.0m in FY2023, 0.4m in FY2024, 2.9m in FY2025). The FY2022 SAR 121.2m deferred-tax release is below profit before
+  zakat and outside the register.'
 - 'No minority interests: net profit equals profit attributable to shareholders in every period. Since the November 2022 listing Marafiq
   pays zakat only; FY2022 zakat and tax was a net SAR 6.4m after a SAR 121.2m deferred-tax release.'
 - Net debt = bank loans and borrowings + lease liabilities - cash and cash equivalents - short-term deposits (SAR 1,575.9m at end-2022, 104.0m

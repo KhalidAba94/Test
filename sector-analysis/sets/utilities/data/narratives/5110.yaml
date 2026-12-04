@@ -153,8 +153,10 @@ profit_and_margin:
       profit rose 18.9% to SAR 20,786m; gross margin 20.3%, with net purchased power up 23.3% to SAR 37,115m and depreciation in cost of
       revenue at SAR 21,829m (SAR 20,244m). Impairment of financial assets was a SAR 747m charge (FY2024: a SAR 235m reversal); the HR
       productivity provision gave a SAR 160m credit (FY2024: a SAR 158m charge); other income fell to SAR 794m (SAR 1,330m, which held the
-      supplier settlement) and includes a SAR 105m gain on remeasuring Global Data Hub. Our operating income rose 62.1% to SAR 19,081m,
-      mainly because FY2024 carried the fuel settlement and the 2022 true-up; EBITDA rose 27.6% to SAR 41,609m; EBITDA margin 40.7% (36.8%).
+      supplier settlement). Operating profit also includes a SAR 105m gain on remeasuring the 50% of Global Data Hub held before control
+      (a one-off; the note does not name the line). Our operating income rose 62.1% to SAR 19,081m, mainly because FY2024 carried the fuel
+      settlement and the 2022 true-up; EBITDA rose 27.6% to SAR 41,609m; EBITDA margin 40.7% (36.8%). Excluding one-offs in both years,
+      EBITDA rose 5.6% to SAR 41,504m (we calculate).
       Finance costs rose to SAR 5,951m although SAR 4,579m was capitalised (gross SAR 10,080m on loans and sukuk). Attributable profit rose
       88.9% to SAR 12,975m; net margin 12.7%; ROE 5.1%. After the SAR 8,958m Mudaraba return, profit to ordinary shareholders was SAR
       4,017m (we calculate; earnings per share after the Mudaraba SAR 0.96, the company reports).
@@ -244,13 +246,20 @@ profit_and_margin:
     line: Other income, net (others)
     source: 5110_SAUDI_ENERGY/2024_Annual_filed2025-03-12.pdf p.93-94
     tax_nci: 'Zakat effect not disclosed (no minority interests): not determinable, profit kept as reported'
+  - item: Gain on remeasuring the previously held 50% of Global Data Hub at the step acquisition
+    period: FY2025
+    amount_sar_m: 105.2
+    line: Other income (line not named in the note); inside operating profit
+    source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf p.108 (note 48), p.14 (cash-flow add-back)
+    tax_nci: 'Zakat effect not disclosed (no minority interests): not determinable, profit kept as reported. Registered whatever its
+      size (remeasurement gain on an acquisition)'
   - item: Foreign exchange loss on foreign-currency borrowings
     period: 9M2026
     amount_sar_m: -157.0
     line: Inside operating profit (not in finance costs)
     source: 5110_SAUDI_ENERGY/2026_Q3_filed2026-11-10.pdf p.9, p.27, p.32
-    tax_nci: 'Zakat effect not disclosed (no minority interests): not determinable, profit kept as reported. Registered although below
-      5% of attributable profit because it is an FX difference on financing balances, outside normal operations'
+    tax_nci: 'Zakat effect not disclosed (no minority interests): not determinable, profit kept as reported. Registered whatever its
+      size (FX difference on financing balances)'
 developments:
 - date: '2022-06-29'
   category: regulatory
@@ -383,11 +392,16 @@ data_notes:
   4,917.2m (9M 2026); gross bank, facility and sukuk cost SAR 6,934.1m, 8,143.4m, 10,080.2m and 9,212.8m. Borrowings are corporate (sukuk,
   Murabaha, syndicated and export-credit facilities) plus SAR 296.2m assumed with Global Data Hub; the IPPs are equity accounted, so their
   project debt is outside DEBT. 9M 2026 includes a SAR 157.0m FX loss on US dollar debt inside operating profit.'
-- 'One-offs register (inside our operating income): FY2023 -SAR 844.3m; FY2024 -SAR 6,684.7m net (-1,470.3, -5,687.3, +473.0); 9M 2026 -SAR
-  157.0m. EBITDA excluding them (we calculate): SAR 33,981m (FY2023, 45.1% of revenue), SAR 39,295m (FY2024, 44.3%) and SAR 34,859m (9M 2026,
-  40.0%); FY2022, FY2025 and 9M 2025 have none. Not registered: the FY2025 GDH remeasurement gain (SAR 105.2m), smaller ex-post true-ups,
-  provision reversals of SAR 287.5m (FY2023) and SAR 377.1m (FY2024) whose P&L line is not disclosed, and the SAR 337.1m FY2023 hedge-reserve
-  reclassification.'
+- 'One-offs register (inside our operating income): FY2023 -SAR 844.3m; FY2024 -SAR 6,684.7m net (-1,470.3, -5,687.3, +473.0); FY2025
+  +SAR 105.2m (GDH remeasurement gain, in other income, line not named in note 48, p.108); 9M 2026 -SAR 157.0m (FX on borrowings). Disposal
+  results, remeasurement gains on acquisitions, fair-value results on investments, FX on financing balances, insurance or compensation receipts
+  and settlements are registered whatever their size; other items only when the filing presents them as non-recurring and they exceed 5% of
+  attributable profit. EBITDA excluding one-offs (we calculate): SAR 36,709m (FY2022, none), SAR 33,981m (FY2023, 45.1% of revenue), SAR 39,295m
+  (FY2024, 44.3%), SAR 41,504m (FY2025, 40.6%), SAR 32,664m (9M 2025, none) and SAR 34,859m (9M 2026, 40.0%); on that basis EBITDA fell 7.4%
+  in FY2023 and rose 15.6% in FY2024, 5.6% in FY2025 and 6.7% in 9M 2026. Not registered: smaller ex-post true-ups (handled in the like-for-like
+  bridge), routine results on disposals of property, plant and equipment in other income (SAR -46.6m FY2022, +103.5m FY2023, +9.5m FY2024,
+  -27.2m FY2025), provision reversals of SAR 287.5m (FY2023) and SAR 377.1m (FY2024) that the filings do not call non-recurring and whose
+  P&L line is not disclosed, and the SAR 337.1m FY2023 hedge-reserve reclassification.'
 - 'Recurring items kept in the drivers: HR productivity improvement programme SAR 756.6m (FY2022), 830.2m (FY2023), 157.6m (FY2024), -159.5m
   (FY2025, reversal); impairment of receivables (inside EBITDA): SAR 1,378.5m charge (FY2022), 149.9m reversal (FY2023), 235.1m reversal (FY2024),
   746.7m charge (FY2025), 784.7m (9M 2025), 688.1m (9M 2026). The FY2022 PP&E impairment reversal of SAR 615.7m is outside EBITDA (IMPAIR_CF).'
