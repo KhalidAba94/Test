@@ -1,0 +1,534 @@
+ticker: '4140'
+company: Saudi Industrial Export Company (SIECO)
+perimeter_changes:
+- event: SARA medical-supplies factory branch sold (net assets and liabilities)
+  type: discontinued
+  date: '2022'
+  consideration: 6.0
+  revenue_contribution: null
+  profit_contribution: 3.54
+  pro_forma_revenue: null
+  period: FY2022
+  unit: SAR m
+  source: 4140_SIECO/2022_Annual_filed2023-02-27.pdf
+  page: 35
+  quote: the Company sold net assets and liabilities of Saudi Industrial Export Company – SARA factory branch for SR 6 Million
+  note: Board decision 11 Aug 2022. Gain on the sale 3.54; result from discontinued operations +3.21, below PBT (FY2022 annual p.9). Not a one-off in our
+    measures because it is below PBT.
+- event: Haddaj Investment Company (100%) established
+  type: new_subsidiary
+  date: '2023-10-18'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2023
+  unit: SAR m
+  source: 4140_SIECO/2023_Annual_filed2024-03-14.pdf
+  page: 12
+  quote: established Haddaj Investment Company, a single person “Limited Liability Company,” with an ownership percentage of 100% of the capital
+  note: Financial-services and real-estate activity; had not started its activity at 31 Dec 2023. Makes SIECO a group from FY2023; FY2022 comparatives are
+    the parent only (FY2023 annual note 28, p.35).
+- event: Saudi Industrial Export Company Africa (Morocco, 100%) set up, then closed without operating
+  type: discontinued
+  date: '2024-03-27'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: -0.05
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf
+  page: 12
+  quote: the company did not commence operations as of the date of the consolidated financial statements
+  note: 'Closure approved 17 Mar 2025; registration cancelled 6 Oct 2025. Re-presented as discontinued: losses 0.05 (FY2025) and 0.07 (FY2024), below PBT
+    (note 29.2, p.34).'
+- event: UAE branch (general trading) to be closed
+  type: deconsolidation
+  date: '2025-08-25'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf
+  page: 11
+  quote: the legal procedures related to the branch had not been completed as of the date of the consolidated financial statements as at 31 December 2025
+  note: 'Board resolution to close the branch; still open at 30 Sep 2026 (2026 Q3 p.8). No separate revenue: the group reports a single segment in Saudi
+    Arabia.'
+segments:
+- period: FY2022
+  segment: Local (customer location)
+  basis: geographic
+  revenue: 0.27
+  profit: null
+  unit: SAR m
+  source: 4140_SIECO/2022_Annual_filed2023-02-27.pdf
+  page: 41
+- period: FY2022
+  segment: Export (customer location)
+  basis: geographic
+  revenue: 0.0
+  profit: null
+  unit: SAR m
+  source: 4140_SIECO/2022_Annual_filed2023-02-27.pdf
+  page: 41
+- period: FY2023
+  segment: Single segment, Saudi Arabia only
+  basis: operating
+  revenue: 13.23
+  profit: null
+  unit: SAR m
+  source: 4140_SIECO/2023_Annual_filed2024-03-14.pdf
+  page: 34
+- period: FY2024
+  segment: Single segment, Saudi Arabia only
+  basis: operating
+  revenue: 22.98
+  profit: null
+  unit: SAR m
+  source: 4140_SIECO/2024_Annual_filed2025-04-06.pdf
+  page: 31
+- period: FY2025
+  segment: Single segment, Saudi Arabia only
+  basis: operating
+  revenue: 0.0
+  profit: null
+  unit: SAR m
+  source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf
+  page: 32
+revenue_drivers:
+- period: FY2022
+  driver: Export revenue fell to nil (FY2021 14.88); local revenue 0.27
+  value: 0.27
+  unit: SAR m
+  source: 4140_SIECO/2022_Annual_filed2023-02-27.pdf
+  page: 41
+  quote: Local 266,530 909,552 Export - 14,881,839
+- period: FY2023
+  driver: Selling of goods 9.26 (FY2022 0.02) and services rendered 3.97 (FY2022 0.24)
+  value: 13.23
+  unit: SAR m
+  source: 4140_SIECO/2023_Annual_filed2024-03-14.pdf
+  page: 31
+  quote: Selling of goods 9,261,425 22,920 Services rendered 3,972,080 243,610
+- period: FY2024
+  driver: All revenue from selling goods; gross loss 2.95 (cost of revenue 25.93)
+  value: 22.98
+  unit: SAR m
+  source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf
+  page: 8
+  quote: Revenues (21) _ 22,976,364 Cost of revenues {22) -- (25,930,593)
+- period: FY2025
+  driver: 'No revenue: trading activity stopped'
+  value: 0.0
+  unit: SAR m
+  source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf
+  page: 3
+  quote: 'the Group did not generate any revenues during the financial year ended December 31, 2025 (2024: SR. 22.98 million)'
+- period: 9M2026
+  driver: No revenue; activities changed to motor-vehicle trade and repair, transport, financial and real-estate activities
+  value: 0.0
+  unit: SAR m
+  source: 4140_SIECO/2026_Q3_filed2026-11-08.pdf
+  page: 8
+  quote: wholesale and retail trade and repair of motor vehicles and motorcycles, transportation and storage, financial and insurance activities, and real
+    estate activities
+- period: FY2025
+  driver: 'Activity before the 2026 change: wholesale of lubricating oils, cement and plastics'
+  value: null
+  unit: SAR m
+  source: 4140_SIECO/2022_Annual_filed2023-02-27.pdf
+  page: 13
+  quote: engaged in the wholesale of lubricating oils and refined petroleum products, the wholesale of cement, plaster and the like
+one_offs:
+- period: FY2022
+  item: VAT settlement expense for 2018-2019 (in G&A)
+  amount: -6.62
+  unit: SAR m
+  pnl_line: General and administrative expenses (note 25)
+  recurring: false
+  source: 4140_SIECO/2022_Annual_filed2023-02-27.pdf
+  page: 41
+  quote: VAT settlement expense (Note 22 d) 6,619,971
+- period: FY2022
+  item: Unrealised losses on investments carried at FVTPL
+  amount: -1.06
+  unit: SAR m
+  pnl_line: Separate line above operating loss
+  recurring: false
+  source: 4140_SIECO/2022_Annual_filed2023-02-27.pdf
+  page: 9
+  quote: Unrealized losses on investments carried at FVTPL 10 (1,059,633)
+- period: FY2022
+  item: Realised gains on disposal of investments carried at FVTPL
+  amount: 0.395
+  unit: SAR m
+  pnl_line: Separate line above operating loss
+  recurring: false
+  source: 4140_SIECO/2022_Annual_filed2023-02-27.pdf
+  page: 9
+  quote: Realized gains on disposal of investments carried at FVTPL 10 395,492 1,501,453
+- period: FY2022
+  item: Gain from disposal of property and equipment
+  amount: 0.093
+  unit: SAR m
+  pnl_line: Other income (note 26)
+  recurring: false
+  source: 4140_SIECO/2022_Annual_filed2023-02-27.pdf
+  page: 42
+  quote: Gain from disposal of property, plant and equipment 92,595
+- period: FY2022
+  item: Gain from derecognition of lease liabilities
+  amount: 0.017
+  unit: SAR m
+  pnl_line: Other income (cash-flow adjustment)
+  recurring: false
+  source: 4140_SIECO/2022_Annual_filed2023-02-27.pdf
+  page: 11
+  quote: Gain from derecognition of lease liabilities 8b (16,722)
+- period: FY2023
+  item: Realised gains on sale of investments carried at FVTPL
+  amount: 7.433
+  unit: SAR m
+  pnl_line: Separate line above operating loss
+  recurring: false
+  source: 4140_SIECO/2024_Annual_filed2025-04-06.pdf
+  page: 8
+  quote: realized gains on investments carried at FVTPL (8.c) 2,557,524 7,432,822
+- period: FY2023
+  item: Unrealised gains on investments carried at FVTPL
+  amount: 0.759
+  unit: SAR m
+  pnl_line: Separate line above operating loss
+  recurring: false
+  source: 4140_SIECO/2024_Annual_filed2025-04-06.pdf
+  page: 8
+  quote: Unrealized gains on disposal of investments carried at FVTPL (8.d) 2,569,086 758,996
+- period: FY2023
+  item: Loss on sale of property and equipment
+  amount: -0.091
+  unit: SAR m
+  pnl_line: Separate line above operating loss
+  recurring: false
+  source: 4140_SIECO/2024_Annual_filed2025-04-06.pdf
+  page: 8
+  quote: (Losses) on sale of property, plant and equipment (6) (8,906) (91,185)
+- period: FY2024
+  item: Gain on sale of investments carried at FVTPL
+  amount: 2.558
+  unit: SAR m
+  pnl_line: Separate line above operating loss
+  recurring: false
+  source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf
+  page: 8
+  quote: (Loss) / Gain on Sale of investments carried at FVTPL (8.c) (1,480,620) 2,557,524
+- period: FY2024
+  item: Change in fair value of investments carried at FVTPL (gain)
+  amount: 2.569
+  unit: SAR m
+  pnl_line: Separate line above operating loss
+  recurring: false
+  source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf
+  page: 8
+  quote: Change in Fair Value Measurement of investments carried at FVTPL (8.d) (756,830) 2,569,086
+- period: FY2024
+  item: Loss on sale of property and equipment
+  amount: -0.009
+  unit: SAR m
+  pnl_line: Separate line above operating loss
+  recurring: false
+  source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf
+  page: 8
+  quote: (Loss) on sale of property and equipment (6) _ (8,906)
+- period: FY2025
+  item: Loss on sale of investments carried at FVTPL
+  amount: -1.481
+  unit: SAR m
+  pnl_line: Separate line above operating loss
+  recurring: false
+  source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf
+  page: 8
+  quote: (Loss) / Gain on Sale of investments carried at FVTPL (8.c) (1,480,620) 2,557,524
+- period: FY2025
+  item: Change in fair value of investments carried at FVTPL (loss)
+  amount: -0.757
+  unit: SAR m
+  pnl_line: Separate line above operating loss
+  recurring: false
+  source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf
+  page: 8
+  quote: Change in Fair Value Measurement of investments carried at FVTPL (8.d) (756,830) 2,569,086
+- period: FY2025
+  item: Impairment of Murabaha sukuk (issuer missed the 18 March 2026 maturity)
+  amount: -3.779
+  unit: SAR m
+  pnl_line: Separate line above operating loss
+  recurring: false
+  source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf
+  page: 27
+  quote: failure of the beneficiary entity of the Sukuk to settle the amount due on the contractual maturity date of March 18, 2026
+- period: 9M2025
+  item: Realised losses on sale of investments carried at FVTPL
+  amount: -2.41
+  unit: SAR m
+  pnl_line: Separate line below the company's operating loss, above loss before zakat
+  recurring: false
+  source: 4140_SIECO/2026_Q3_filed2026-11-08.pdf
+  page: 5
+  quote: Realized (losses) / gains on the sale of investments carried at FVTPL 5,694 (2,496,530) (466,619) (2,409,888)
+- period: 9M2025
+  item: Change in measurement of investments carried at FVTPL (gain)
+  amount: 1.024
+  unit: SAR m
+  pnl_line: Separate line below the company's operating loss, above loss before zakat
+  recurring: false
+  source: 4140_SIECO/2026_Q3_filed2026-11-08.pdf
+  page: 5
+  quote: Change in the measurement of investments carried at FVTPL (126,068) 531,091 1,322,510 1,023,548
+- period: 9M2026
+  item: Realised losses on sale of investments carried at FVTPL
+  amount: -0.467
+  unit: SAR m
+  pnl_line: Separate line below the company's operating loss, above loss before zakat
+  recurring: false
+  source: 4140_SIECO/2026_Q3_filed2026-11-08.pdf
+  page: 5
+  quote: Realized (losses) / gains on the sale of investments carried at FVTPL 5,694 (2,496,530) (466,619) (2,409,888)
+- period: 9M2026
+  item: Change in measurement of investments carried at FVTPL (gain)
+  amount: 1.323
+  unit: SAR m
+  pnl_line: Separate line below the company's operating loss, above loss before zakat
+  recurring: false
+  source: 4140_SIECO/2026_Q3_filed2026-11-08.pdf
+  page: 5
+  quote: Change in the measurement of investments carried at FVTPL (126,068) 531,091 1,322,510 1,023,548
+- period: 9M2026
+  item: Loss on disposal of property and equipment
+  amount: -0.122
+  unit: SAR m
+  pnl_line: Inside the company's operating loss
+  recurring: false
+  source: 4140_SIECO/2026_Q3_filed2026-11-08.pdf
+  page: 5
+  quote: Gains / (losses) on disposal of property and equipment 40,891 - (121,696) -
+restatements:
+- period_restated: FY2022
+  item: Cash and cash equivalents (CASH)
+  from: 59.84
+  to: 90.42
+  unit: SAR m
+  reason: 'FY2023 annual note 12: the 30.58 short-term bank deposit is included in cash at 31 Dec 2022; the FY2022 annual showed it on a separate line (p.8).'
+  source: 4140_SIECO/2023_Annual_filed2024-03-14.pdf
+  page: 7
+  quote: Cash and cash equivalents (12) 77,094,917 90,421,143
+- period_restated: FY2022
+  item: Net cash used in operating activities (CFO)
+  from: -23.97
+  to: -25.22
+  unit: SAR m
+  reason: 'Re-presented without a note: deposit income (0.58) and FVTPL dividends (0.05) no longer deducted; shareholder balance movements (-2.82, +0.94)
+    moved from financing (FY2022 annual p.12) to working capital.'
+  source: 4140_SIECO/2023_Annual_filed2024-03-14.pdf
+  page: 10
+  quote: Net cash (used in) operating activities (17,679,586) (25,222,018)
+- period_restated: FY2023
+  item: Net cash used in operating activities (CFO)
+  from: -17.68
+  to: -19.25
+  unit: SAR m
+  reason: 'FY2024 annual: bank deposit income of 1.57 deducted from operating cash flow and shown in investing; no note.'
+  source: 4140_SIECO/2024_Annual_filed2025-04-06.pdf
+  page: 10
+  quote: Bank deposit returns (489,474) (1,566,191)
+- period_restated: FY2024
+  item: Profit before zakat (continuing operations)
+  from: -13.82
+  to: -13.76
+  unit: SAR m
+  reason: 'FY2025 annual note 29.2: the Morocco subsidiary re-presented as a discontinued operation (loss 0.07 moved below PBT).'
+  source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf
+  page: 8
+  quote: Net (loss) for the year from continuing operations before zakat (20,375,722) (13,756,985)
+- period_restated: 9M2025
+  item: Short-term bank deposits (ST_DEP)
+  from: 7.89
+  to: 3.83
+  unit: SAR m
+  reason: The 2025 Q3 interim counted the Alinma Murabaha sukuk (4.06) as a short-term deposit; the FY2025 annual reclassified the sukuk out of deposits
+    (note 29.1). Stage A kept the deposit only.
+  source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf
+  page: 34
+  quote: the Company reclassified them as a separate line item under Murabaha sukuk
+significant_events:
+- date: '2022-02-15'
+  event: Capital reduced from SR 64.8m to SR 21.6m to absorb accumulated losses of SR 43.2m
+  financial_effect: Share capital -43.2 against accumulated losses
+  source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf
+  page: 28
+  quote: reduce its share capital from SR 64.8 million to SR 21.6 million by reducing the number of shares from 6,480,000 to 2,160,000
+- date: '2022-05-11'
+  event: Rights issue of SR 172.8m (17.28m shares at SR 10) approved by the EGM; capital raised to SR 194.4m
+  financial_effect: Equity +172.8 less costs of 4.76; unsubscribed shares auctioned, compensation to rights holders 76.5
+  source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf
+  page: 28
+  quote: the Group obtained regulatory approval from the CMA to increase share capital through rights- issue amounting to SR 172.8 million
+- date: '2022-08-11'
+  event: Board resolved to sell the SARA medical-supplies factory; sold during 2022 for SR 6m
+  financial_effect: Gain 3.54 inside discontinued operations
+  source: 4140_SIECO/2022_Annual_filed2023-02-27.pdf
+  page: 35
+  quote: the board of directors resolved to dispose SARA medical supplies factory
+- date: '2022'
+  event: VAT differences for 2018-2019 settled with ZATCA in instalments under the penalty-exemption initiative
+  financial_effect: Expense 6.62 in G&A (one-off)
+  source: 4140_SIECO/2023_Annual_filed2024-03-14.pdf
+  page: 31
+  quote: for periods during the years 2018 and 2019, the tax differences amounted to SR. 6,619,971
+- date: '2024-09-04'
+  event: Share split from SR 10 to SR 1 nominal (194.4m shares), approved by the EGM
+  financial_effect: None on equity
+  source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf
+  page: 31
+  quote: splitting the nominal value of each share from 10 riyals to 1 riyal
+- date: '2025-08-14'
+  event: Board approved a SR 70m subscription to the FAD Industrial Fund through Haddaj; the fund was cancelled on 9 Dec 2025 for lack of subscriptions
+    and the money returned
+  financial_effect: 68.7 of cash held in the investment-portfolio account at 31 Dec 2025
+  source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf
+  page: 11
+  quote: the offering period had ended without achieving the minimum required subscription to launch the fund
+- date: '2025-11-16'
+  event: Several board members and the managing director resigned; the chairman and two more members resigned on 18 Nov 2025
+  financial_effect: null
+  source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf
+  page: 12
+  quote: the Board of Directors resolved to accept the resignation of the Managing Director, Mr. Ghassan Abdulrahman Al-Haidari, from his position
+- date: '2026-03-04'
+  event: Non-binding MoU to acquire Advanced Energy (Industrial Production Services) terminated
+  financial_effect: null
+  source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf
+  page: 11
+  quote: On March 04, 2026, the Group decided to terminate the non-binding MoU
+- date: '2026-03-09'
+  event: Non-binding MoU with Global Tronics to supply smart electricity meters in Syria
+  financial_effect: null
+  source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf
+  page: 34
+  quote: signed a non-binding Memorandum of Understanding with Global Tronics for cooperation and partnership regarding the supply and implementation of
+    single-phase and three-phase smart electricity meters
+- date: '2026-03-18'
+  event: Issuer of the Murabaha sukuk failed to repay at maturity; sukuk impaired in full in the FY2025 accounts
+  financial_effect: Impairment 3.78 in FY2025 (one-off)
+  source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf
+  page: 27
+  quote: failure of the beneficiary entity of the Sukuk to settle the amount due on the contractual maturity date of March 18, 2026
+- date: '2026-10-01'
+  event: Activities changed to trade and repair of motor vehicles, transport and storage, financial and real-estate activities; head office relocated
+  financial_effect: No revenue by 30 Sep 2026
+  source: 4140_SIECO/2026_Q3_filed2026-11-08.pdf
+  page: 8
+  quote: The Company’s activities comprise wholesale and retail trade and repair of motor vehicles and motorcycles
+- date: '2026-10-29'
+  event: Accumulated losses of SAR 98.5m reached 50.68% of capital; board recommendation due by 28 Dec 2026 and EGM by 27 Apr 2027 (continue or dissolve)
+  financial_effect: null
+  source: 4140_SIECO/2026_Q3_filed2026-11-08.pdf
+  page: 24
+  quote: the deadline for the Board of Directors to announce its recommendations regarding the accumulated losses is 28 December 2026
+audit_opinion:
+- period: FY2022
+  opinion: Unmodified (Al-Bassam & Co.)
+  emphasis_of_matter: null
+  source: 4140_SIECO/2022_Annual_filed2023-02-27.pdf
+  page: 7
+- period: FY2023
+  opinion: Unmodified (El Sayed El Ayouty & Co., Moore)
+  emphasis_of_matter: null
+  source: 4140_SIECO/2023_Annual_filed2024-03-14.pdf
+  page: 3
+- period: FY2024
+  opinion: 'Qualified (El Sayed El Ayouty & Co., Moore): the fair values of the Wathiq Supply Chain Technologies Fund (1.40) and Wathiq Smart Cities Fund
+    (11.75) could not be verified'
+  emphasis_of_matter: null
+  source: 4140_SIECO/2024_Annual_filed2025-04-06.pdf
+  page: 3
+- period: 9M2025
+  opinion: Review conclusion unmodified with a material uncertainty related to going concern (accumulated losses 79.6, 40.9% of capital)
+  emphasis_of_matter: Going concern
+  source: 4140_SIECO/2025_Q3_filed2025-11-16.pdf
+  page: 3
+- period: FY2025
+  opinion: 'Unmodified with a material uncertainty related to going concern (El Sayed El Ayouty & Co., Moore): no revenue in FY2025, accumulated losses
+    94.9 (48.8% of capital)'
+  emphasis_of_matter: Going concern (note 3/7)
+  source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf
+  page: 3
+- period: 9M2026
+  opinion: 'Review conclusion unmodified with a material uncertainty related to going concern (Sultan Ahmed Alshubaily): accumulated losses 98.5, 50.68%
+    of capital'
+  emphasis_of_matter: Going concern
+  source: 4140_SIECO/2026_Q3_filed2026-11-08.pdf
+  page: 3
+kpis_in_filings:
+- period: FY2024
+  kpi: Accumulated losses as % of share capital
+  value: 36.0
+  unit: '%'
+  source: 4140_SIECO/2024_Annual_filed2025-04-06.pdf
+  page: 13
+- period: FY2025
+  kpi: Accumulated losses as % of share capital
+  value: 48.8
+  unit: '%'
+  source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf
+  page: 3
+- period: 9M2026
+  kpi: Accumulated losses as % of share capital
+  value: 50.68
+  unit: '%'
+  source: 4140_SIECO/2026_Q3_filed2026-11-08.pdf
+  page: 9
+- period: FY2025
+  kpi: Cash held in the investment-portfolio account (returned FAD fund subscription), inside cash
+  value: 68.72
+  unit: SAR m
+  source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf
+  page: 28
+- period: 9M2026
+  kpi: Investments at FVTPL, current (mainly Al Rajhi Namaa fund 76.65); outside CASH and ST_DEP
+  value: 95.11
+  unit: SAR m
+  source: 4140_SIECO/2026_Q3_filed2026-11-08.pdf
+  page: 4
+special_extractions:
+- item: Items kept in operating income (not one-offs)
+  source: 4140_SIECO/2022_Annual_filed2023-02-27.pdf p.9, p.41; 4140_SIECO/2024_Annual_filed2025-04-06.pdf p.8, p.30; 4140_SIECO/2025_Annual_filed2026-04-30.pdf
+    p.8, p.26; 4140_SIECO/2026_Q3_filed2026-11-08.pdf p.5
+  note: 'Credit losses and provisions on other assets: FY2022 receivable impairment reversal +1.01 and impairment of other assets 2.92 (G&A); FY2023 impairment
+    of advances to suppliers 3.93 (G&A), ECL 0.38 and a 0.36 reversal of the provision on amounts due from shareholders; FY2024 ECL 0.52; FY2025 ECL 2.42
+    and impairment of advances 1.61; 9M2025 ECL reversal 0.20; 9M2026 ECL reversal 0.52. Dividends from FVTPL investments: FY2022 0.05; 9M2025 0.85; 9M2026
+    0.24 (FY2025 fund distributions of 1.01 reduced carrying value, note 8, p.24-25). FX differences (FY2023 0.01 loss, FY2024 0.003, FY2025 0.001) are
+    not on financing balances (no borrowings).'
+- item: Prior-year zakat items (below PBT, not one-offs)
+  source: 4140_SIECO/2024_Annual_filed2025-04-06.pdf p.29; 4140_SIECO/2025_Annual_filed2026-04-30.pdf p.29-30
+  note: ZATCA assessments for 2021 and 2022 of 0.26 and 2.22 (FY2024) and zakat differences of 1.68 (FY2025, for 2023) sit inside the zakat charge below
+    PBT. 9M2026 zakat 2.32 exceeds the 1.26 loss before zakat.
+- item: IMPAIR_CF and DA_CF
+  source: 4140_SIECO/2022_Annual_filed2023-02-27.pdf p.11, p.31; 4140_SIECO/2023_Annual_filed2024-03-14.pdf p.10
+  note: IMPAIR_CF FY2022 0.058 is the write-off of intangible assets (software licences); the FY2023 annual mislabels the FY2022 ROU lines. ECL, sukuk and
+    advances impairments are not in IMPAIR_CF.
+- item: Deposit income (FIN_INC) and finance cost
+  source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf p.8; 4140_SIECO/2026_Q3_filed2026-11-08.pdf p.5
+  note: 'FIN_INC = returns on bank deposits, Murabaha at amortised cost and sukuk: FY2022 0.58, FY2023 1.57, FY2024 1.43, FY2025 1.27, 9M2025 1.50, 9M2026
+    0.71. No borrowings or leases after FY2022 (FIN_COST FY2022 0.01 lease interest).'
+open_questions:
+- The FY2023 annual cash flow (p.10) shows 'provision for balances of current assets and liabilities' of (3,926,199) as a negative adjustment, while note
+  11 records a 3.93 impairment of advances charged in FY2023. The sign looks wrong in the OCR; it does not change CFO (only its split) and is not a one-off.
+- FY2025 cash includes 68.7 held in the investment-portfolio account; by 30 Sep 2026 it had been put into FVTPL fund units (95.1), so CASH fell to 0.03
+  and our net cash to 0.03 although liquid fund holdings remain. An alternative view would count the money-market fund as cash.
+- The FY2024 qualification on the two Wathiq funds was not repeated in FY2025 (funds carried at 1.36 and 13.67, note 8); the FY2025 report carries the going-concern
+  paragraph only.
+- 'No revenue since FY2025: the filings give no plan figures for the new motor-vehicle and transport activities; the board must announce its recommendation
+  on the accumulated losses by 28 Dec 2026.'

@@ -1,0 +1,285 @@
+ticker: '4110'
+headline: >-
+  Revenue grew from SAR 427m (FY2022) to SAR 544m (FY2025), 8.4% a year, but fell 4.2% in 9M 2026 (SAR 388m) as the smart-parking
+  concessions, ended by the municipalities in February 2025, disappeared and cash services shrank. FY2025 returned to profit (SAR 26.1m
+  attributable after a SAR 57.5m loss in FY2024) only with a SAR 20.8m net gain on the concession termination and SAR 119m of land sales
+  booked as revenue; excluding one-offs we calculate EBITDA fell 7.7% in FY2025 and 18.3% in 9M 2026. Debt has been cut to SAR 73.4m, but
+  the auditor draws attention to unprovided municipality claims of SAR 95.2m and Smart City Solutions is heading for liquidation.
+lfl_basis:
+  definition_used: >-
+    Standard bridge on IFRS revenue as reported (FY2024 and 9M 2025 restated). FX and hyperinflation are none identified (all revenue is
+    Saudi). Perimeter is not determinable for FY2023/FY2022: Medical Bridges (75%, sold October 2022, about SAR 5.5m consideration) and
+    Moashrat Al-Estijabah (90.14%, sold February 2023) left the group, but their revenue is not disclosed; the two small segments that stop
+    after FY2022 (SAR 2.1m together) hint at the size. Later comparisons have no acquisitions or disposals. The loss of the parking concessions
+    in February 2025 is treated as organic, because the subsidiary stays consolidated. The FY2024/FY2023 accounting step is not determinable
+    because FY2024 revenue was corrected for unsupported parking revenue and FY2023 was not. New capacity is not determinable; the FY2025 land
+    sales (investment-property revenue SAR 119m against SAR 3.3m) are a new activity whose revenue is not shown separately. Organic growth
+    therefore equals reported growth for FY2024/FY2023 (+0.3%), FY2025/FY2024 (+12.9%) and 9M 2026 (-4.2%); for FY2023/FY2022 (+12.4%) it is
+    not determinable.
+  perimeter_changes:
+  - event: Medical Bridges Company (75%) sold (consideration about SAR 5.5m; gain SAR 3.0m)
+    date: '2022-10-10'
+    effect: revenue not disclosed; not determinable
+    source: 4110_BATIC/2022_Annual_filed2023-03-11.pdf p.12, p.45
+  - event: Moashrat Al-Estijabah Company (90.14%) sold (gain SAR 1.8m)
+    date: '2023-02-09'
+    effect: revenue not disclosed; the communications and IT segment (SAR 1.2m in FY2022) shows nothing in FY2023
+    source: 4110_BATIC/2023_Annual_filed2024-03-21.pdf p.13, p.44, p.46
+  - event: Smart City Solutions (97.85%) shareholders resolved to seek liquidation
+    date: '2026-10-29'
+    effect: after the period end; still consolidated at 30 September 2026
+    source: 4110_BATIC/2026_Q3_filed2026-11-12.pdf p.27
+  capacity_changes:
+  - event: Smart-parking concessions in Dammam, Khobar, Dhahran and Buraydah taken back by the municipalities
+    date: 2025-02
+    effect: organic loss of revenue (smart parking SAR 80.0m in FY2024, SAR 19.2m in FY2025, SAR 6.0m in 9M 2026)
+    source: 4110_BATIC/2025_Annual_filed2026-03-30.pdf p.44; 4110_BATIC/2026_Q3_filed2026-11-12.pdf p.23
+  - event: Investment property of SAR 111.4m moved to land inventory and sold
+    date: '2025'
+    effect: investment-property revenue SAR 119.3m (SAR 3.3m), cost of land sold SAR 70.9m; land-sale revenue not shown separately (not determinable)
+    source: 4110_BATIC/2025_Annual_filed2026-03-30.pdf p.12, p.44-45
+  fx_exposure: >-
+    None. All revenue is earned in Saudi Arabia in riyals; there are no foreign subsidiaries.
+  price_volume_support: >-
+    Not determinable. The filings give revenue by sector and segment (transport, security guards, ATM feeding, cash transfer, maintenance,
+    smart parking, real estate) but no volumes, fleet size, staff numbers, contract counts or backlog.
+  confidence: >-
+    High for FX and hyperinflation; medium for perimeter after FY2023; the FY2023/FY2022 perimeter, the FY2024/FY2023 accounting step and new
+    capacity are not determinable.
+  uncertain: >-
+    The revenue of the two companies sold in 2022-2023; how much of FY2023 revenue was also unsupported parking revenue; how much of the
+    investment-property revenue is land sales rather than rent.
+price_volume:
+- period: FY2023 vs FY2022
+  text: >-
+    Revenue rose SAR 53.1m (+12.4%). Transportation rose 26.5% to SAR 112.9m, security guards 15.3% to SAR 128.0m, smart parking 11.8% to
+    SAR 63.1m and maintenance 15.9% to SAR 47.8m; ATM feeding fell 3.1%. No volumes or prices are given.
+  basis: disclosed (segments); price/volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 4110_BATIC/2023_Annual_filed2024-03-21.pdf p.46
+  refs:
+  - 4110-FY2023-REV
+  - 4110-FY2022-REV
+- period: FY2024 vs FY2023
+  text: >-
+    Revenue rose SAR 1.3m (+0.3%, restated). Transportation rose 34.6% to SAR 151.9m and smart parking 36.0% to SAR 85.8m, while security
+    guards fell 40.2% to SAR 76.5m and ATM feeding 12.4% to SAR 72.5m.
+  basis: disclosed (segments); split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 4110_BATIC/2025_Annual_filed2026-03-30.pdf p.47; 4110_BATIC/2023_Annual_filed2024-03-21.pdf p.46
+  refs:
+  - 4110-FY2024-REV
+  - 4110-FY2023-REV
+- period: FY2025 vs FY2024
+  text: >-
+    Revenue rose SAR 62.1m (+12.9%). Investment-property revenue rose to SAR 119.3m (SAR 3.3m) with land sales, and security guards rose
+    35.5% to SAR 102.6m, while smart parking fell 76.0% to SAR 19.2m after the concessions ended, transportation fell 5.0% and ATM feeding
+    8.3%. We calculate revenue excluding investment properties fell 11.3% (SAR 478.5m to SAR 424.6m).
+  basis: disclosed (revenue by sector); split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 4110_BATIC/2025_Annual_filed2026-03-30.pdf p.44
+  refs:
+  - 4110-FY2025-REV
+  - 4110-FY2024-REV
+- period: 9M 2026 vs 9M 2025
+  text: >-
+    Revenue fell SAR 17.0m (-4.2%). Smart parking fell 64.4% to SAR 6.0m, cash transfer 20.8% to SAR 27.8m, ATM feeding 16.3% to SAR 41.6m
+    and investment (land sales and rent) 12.8% to SAR 76.2m; security guards rose 23.5% to SAR 91.1m and transportation 2.5% to SAR 113.9m.
+  basis: disclosed (segments); split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 4110_BATIC/2026_Q3_filed2026-11-12.pdf p.23
+  refs:
+  - 4110-9M2026-REV
+  - 4110-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: >-
+      Revenue +12.4% to SAR 481m. Gross profit rose 33.1% to SAR 57.4m and the gross margin to 12.0% (10.1%). Expected credit losses stayed
+      high at SAR 16.6m (SAR 15.7m) and slow-moving inventory cost SAR 1.9m. EBITDA rose 91.1% to SAR 70.6m; EBITDA margin 14.7%. It includes
+      SAR 13.1m of one-offs (an unrealised fair-value gain of SAR 10.1m on fund investments, a SAR 1.8m gain on selling Moashrat, SAR 0.8m of
+      equipment gains, SAR 0.3m of fund gains and a small lease gain) against SAR 3.8m in FY2022; excluding them we calculate EBITDA rose 73.1%
+      to SAR 57.4m. Finance cost rose to SAR 18.2m (SAR 12.7m), of which SAR 10.6m was interest on the parking concession obligation. Net loss
+      attributable SAR 13.9m (SAR 30.8m); net margin -2.9%; ROE -3.0%. Net debt to EBITDA 2.9x.
+    source: 4110_BATIC/2023_Annual_filed2024-03-21.pdf p.8 (P&L, scanned), p.10 (cash flow), p.44 (other income, finance cost), p.46 (segments)
+    refs:
+    - 4110-FY2023-REV
+    - 4110-FY2022-REV
+    - 4110-FY2023-GP
+    - 4110-FY2023-EBITDA_C
+    - 4110-FY2022-EBITDA_C
+    - 4110-FY2023-FIN_COST
+    - 4110-FY2023-NI_ATTR
+    - 4110-FY2023-NET_DEBT
+  - period: FY2024
+    driver: >-
+      Revenue +0.3% to SAR 482m (restated). Gross profit rose 5.6% to SAR 60.6m; gross margin 12.6%. Credit losses fell to SAR 6.0m (SAR
+      16.6m). EBITDA rose 52.2% to SAR 107m; EBITDA margin 22.3%. Depreciation and amortisation rose to SAR 77.0m (SAR 61.5m), mainly concession
+      and right-of-use assets, which EBITDA adds back. EBITDA includes SAR 15.4m of one-offs, mostly a SAR 14.7m unrealised gain on fund
+      investments; excluding them we calculate EBITDA rose 60.2% to SAR 92.0m. Our operating income was -SAR 26.0m because the parking
+      concession assets were impaired by SAR 56.7m (outside EBITDA). Finance cost rose to SAR 28.0m (concession interest SAR 16.5m). Net loss
+      attributable SAR 57.5m; net margin -11.9%; ROE -13.6%. Operating cash flow rose to SAR 102m; net debt to EBITDA 2.2x.
+    source: 4110_BATIC/2025_Annual_filed2026-03-30.pdf p.9 (P&L, restated), p.11 (cash flow), p.45-46 (other income, finance cost), p.47
+      (segments), p.48 (impairment), p.49-50 (note 30)
+    refs:
+    - 4110-FY2024-REV
+    - 4110-FY2024-GP
+    - 4110-FY2024-EBITDA_C
+    - 4110-FY2024-DA_CF
+    - 4110-FY2024-IMPAIR_CF
+    - 4110-FY2024-OPINC
+    - 4110-FY2024-FIN_COST
+    - 4110-FY2024-NI_ATTR
+    - 4110-FY2024-CFO
+  - period: FY2025
+    driver: >-
+      Revenue +12.9% to SAR 544m, all from land sales: investment-property revenue was SAR 119.3m (SAR 3.3m), with SAR 70.9m cost of land sold,
+      while smart parking fell to SAR 19.2m (SAR 80.0m). Gross profit rose 7.1% to SAR 64.9m and the gross margin fell to 11.9%; the investment
+      segment earned SAR 47.8m of gross profit while transportation (-SAR 3.6m) and ATM feeding (-SAR 1.7m) made gross losses and parking fell
+      to SAR 1.8m (SAR 29.2m). EBITDA fell 4.1% to SAR 103m; EBITDA margin 18.9%. It includes SAR 18.0m of net one-offs: the SAR 20.8m net gain on
+      the concession termination (SAR 643.5m of concession liabilities derecognised, less a SAR 604.4m impairment and SAR 18.3m of costs) and
+      a SAR 3.2m fair-value loss on funds; excluding them we calculate EBITDA fell 7.7% to SAR 85.0m. Other income includes a SAR 1.5m reversal of
+      an accrual (kept). Finance cost fell to SAR 18.5m as concession interest stopped (SAR 3.7m) and loans were repaid. Attributable profit SAR
+      26.1m; net margin 4.8%; ROE 6.5%. Operating cash flow of SAR 125m includes SAR 71.5m released from land inventory; debt fell to SAR 111m
+      and net debt to EBITDA to 1.4x.
+    source: 4110_BATIC/2025_Annual_filed2026-03-30.pdf p.9 (P&L), p.11 (cash flow), p.44-45 (revenue, cost of revenue, other income), p.47
+      (segments), p.48 (note 29)
+    refs:
+    - 4110-FY2025-REV
+    - 4110-FY2025-GP
+    - 4110-FY2025-EBITDA_C
+    - 4110-FY2025-OPINC
+    - 4110-FY2025-FIN_COST
+    - 4110-FY2025-NI_ATTR
+    - 4110-FY2025-CFO
+    - 4110-FY2025-DEBT
+    - 4110-FY2025-NET_DEBT
+  - period: 9M2026
+    driver: >-
+      Revenue -4.2% to SAR 388m: smart parking, ATM feeding and cash transfer fell, and land sales were lower (investment segment SAR 76.2m
+      against SAR 87.4m), while security guards rose 23.5%. Gross profit was flat at SAR 47.4m (+0.5%) and the gross margin rose to 12.2%
+      (11.6%); G&A fell to SAR 24.7m (SAR 28.2m). EBITDA fell 35.3% to SAR 56.0m; EBITDA margin 14.4% (21.4%), mainly because 9M 2025 held the
+      SAR 20.8m concession gain; excluding one-offs we calculate EBITDA fell 18.3% to SAR 52.7m. Depreciation fell to SAR 28.5m (SAR 43.8m) after
+      leased trucks were returned (right-of-use assets SAR 61.5m to SAR 18.8m). Finance cost halved to SAR 7.2m. Attributable profit -31.3% to
+      SAR 17.2m; net margin 4.4%; ROE 5.4% (annualised). Capex rose to SAR 36.4m; debt fell to SAR 73.4m and net debt to EBITDA to 1.0x.
+    source: 4110_BATIC/2026_Q3_filed2026-11-12.pdf p.5 (P&L), p.7 (cash flow), p.13 (right-of-use), p.23 (segments)
+    refs:
+    - 4110-9M2026-REV
+    - 4110-9M2025-REV
+    - 4110-9M2026-GP
+    - 4110-9M2026-EBITDA_C
+    - 4110-9M2025-EBITDA_C
+    - 4110-9M2026-DA_CF
+    - 4110-9M2026-FIN_COST
+    - 4110-9M2026-NI_ATTR
+    - 4110-9M2026-CAPEX
+    - 4110-9M2026-DEBT
+  one_offs: []
+developments:
+- date: '2022'
+  category: financing
+  text: >-
+    Capital was doubled from SAR 300m to SAR 600m (costs SAR 5.2m). On 10 October 2022 the board approved the sale of Medical Bridges (75%),
+    for a SAR 3.0m gain.
+  source: 4110_BATIC/2022_Annual_filed2023-03-11.pdf p.10, p.12, p.45
+- date: '2023-02-09'
+  category: M&A
+  text: >-
+    Sold Moashrat Al-Estijabah (90.14%) for a SAR 1.8m gain, and during 2023 bought the remaining 30% of AMNCO Facility Management and more
+    Smart Cities shares from minorities (SAR 6.9m paid). Smart Cities ICT Solutions became 97.85% owned in 2024.
+  source: 4110_BATIC/2023_Annual_filed2024-03-21.pdf p.13, p.44; 4110_BATIC/2024_Annual_filed2025-03-30.pdf p.15
+- date: '2025-02'
+  category: operations
+  text: >-
+    The Qassim and Eastern Province municipalities took over the parking operations of Smart Cities Solutions, ending its long-term
+    concessions. The group derecognised SAR 643.5m of concession liabilities and SAR 604.4m of concession assets, booking a net gain of SAR
+    20.8m after SAR 18.3m of termination costs; the assets had already been impaired by SAR 56.7m in FY2024.
+  source: 4110_BATIC/2025_Annual_filed2026-03-30.pdf p.44, p.48
+- date: '2025'
+  category: operations
+  text: >-
+    SAR 111.4m of investment property was moved to land inventory and sold: investment-property revenue was SAR 119.3m in FY2025 and SAR 76.2m
+    in 9M 2026 (segment).
+  source: 4110_BATIC/2025_Annual_filed2026-03-30.pdf p.12, p.44-45; 4110_BATIC/2026_Q3_filed2026-11-12.pdf p.23
+- date: '2026-03-30'
+  category: event
+  text: >-
+    The FY2025 annual restated FY2024 for two errors (non-refundable iqama fees; parking revenue not backed by cash), cutting FY2024 net loss
+    by a further SAR 0.9m and equity by SAR 5.9m. EY's unmodified opinion carries an emphasis of matter on the municipalities' payment notices
+    and invoices to Smart Cities Solutions, which are in court.
+  source: 4110_BATIC/2025_Annual_filed2026-03-30.pdf p.3, p.49-50
+- date: '2026-09-30'
+  category: financing
+  text: >-
+    One loan breached its covenants at 31 December 2025 and 30 September 2026 and was reclassified as current. Debt was SAR 73.4m and
+    credit facilities SAR 177.8m (SAR 69.9m drawn).
+  source: 4110_BATIC/2026_Q3_filed2026-11-12.pdf p.19
+- date: '2026-10-12'
+  category: event
+  text: >-
+    On 5 and 12 October 2026 the Court of Appeal overturned two first-instance judgments in the subsidiary's favour; claims of SAR 36.7m
+    (Qassim) and SAR 58.5m (Eastern Province) remain unprovided and the subsidiary intends to go to the Supreme Court. The 9M 2026 review
+    conclusion is unmodified with an emphasis of matter on this.
+  source: 4110_BATIC/2026_Q3_filed2026-11-12.pdf p.3
+- date: '2026-10-29'
+  category: M&A
+  text: >-
+    The shareholders of Smart City Solutions (97.85%) decided to stop financial support and to apply for liquidation under the Bankruptcy Law
+    or an administrative liquidation; the company was still consolidated at 30 September 2026.
+  source: 4110_BATIC/2026_Q3_filed2026-11-12.pdf p.27
+what_it_means:
+  improved: >-
+    Leverage: debt fell from SAR 213m (FY2024) to SAR 73.4m at 30 September 2026, the SAR 640m parking concession obligation has gone, and
+    finance cost fell from SAR 28.0m (FY2024) to SAR 7.2m in 9M 2026. The group has been profitable since FY2025 (ROE 6.5% in FY2025) after
+    three years of losses, and operating cash flow stayed positive every year.
+  weakened: >-
+    The underlying business: we calculate EBITDA excluding one-offs fell 7.7% in FY2025 and 18.3% in 9M 2026, revenue fell 4.2% in 9M 2026,
+    and without land sales FY2025 revenue would have fallen 11.3% (we calculate). Transportation and ATM feeding made gross losses in FY2025.
+  why: >-
+    The parking concessions, which earned SAR 29.2m of segment gross profit in FY2024, were taken back by the municipalities; land sales and
+    the one-off termination gain filled the gap in FY2025 but not in 9M 2026, while cash-handling businesses shrank.
+  uncertain: >-
+    The outcome of the municipality claims (SAR 36.7m and SAR 58.5m, unprovided, now lost on appeal), the cost of liquidating Smart City
+    Solutions, how long land sales can continue, and the loan covenant breach.
+confidence_overall: Medium
+data_notes:
+- >-
+  Restatements: the FY2025 annual (note 30, p.49-50) restated FY2024 and the 1 January 2024 balance sheet for two errors (iqama fees treated
+  as refundable; smart-parking revenue not supported by cash collections). FY2024 revenue SAR 482.2m to SAR 481.9m, loss before zakat SAR 52.2m
+  to SAR 53.1m, net loss SAR 57.8m to SAR 58.7m, equity SAR 406.4m to SAR 400.5m (cash -SAR 1.3m, receivables -SAR 4.5m). Opening equity at
+  1 January 2024 fell by SAR 5.1m, so earlier years were also overstated, but FY2023 is kept as reported. The 2026 Q3 interim (note 20, p.26)
+  restated 9M 2025: revenue SAR 403.4m to SAR 404.7m, net profit SAR 23.5m to SAR 25.2m, equity SAR 429.9m to SAR 425.6m. Restatements sheet
+  gives each figure.
+- >-
+  Service concession obligation (outside DEBT, as in the Transportation workbook): SAR 329.7m (FY2021), SAR 487.2m (FY2022), SAR 593.0m (FY2023),
+  SAR 639.8m (FY2024), nil from February 2025. Including it we calculate net debt of SAR 576.2m (FY2021), SAR 666.6m (FY2022), SAR 801.2m (FY2023)
+  and SAR 879.0m (FY2024), or 18.1x, 11.4x and 8.2x EBITDA in FY2022-FY2024. The company's own net debt (capital management note, FY2025 annual
+  p.54) includes the obligation and deducts short-term FVTPL investments: SAR 793.8m (FY2024) and SAR 67.8m (FY2025). Concession interest inside
+  finance cost: SAR 8.30m, 10.60m, 16.50m, 3.73m (FY2022-FY2025).
+- >-
+  Short-term FVTPL fund investments (SAR 81.2m FY2022, SAR 69.3m FY2023, SAR 85.3m FY2024, SAR 73.2m FY2025) are outside CASH and NET_DEBT;
+  their fair-value results are one-offs.
+- >-
+  EBITDA excluding one-offs (we calculate): FY2022 SAR 33.2m (7.8% of revenue), FY2023 SAR 57.4m (11.9%), FY2024 SAR 92.0m (19.1%), FY2025
+  SAR 85.0m (15.6%), 9M 2025 SAR 64.5m (15.9%), 9M 2026 SAR 52.7m (13.6%). Removed: FVTPL fair-value and realised results, disposal results on
+  subsidiaries, property, equipment, intangibles, investment property and assets held for sale, right-of-use derecognition gains, and the
+  concession-termination gain (SAR 20.8m). Minority interests exist (Smart Cities, AMNCO), but neither the zakat effect nor the minority
+  share of these items is disclosed, so net profit is kept as reported.
+- >-
+  Land sales: from FY2025 land moved from investment property to inventory (SAR 111.4m) is sold through revenue (investment-property revenue
+  SAR 119.3m; cost of land sold SAR 70.9m; segment gross profit SAR 47.8m). We keep it in revenue and EBITDA because the filing presents it as
+  inventory sales and it continues in 2026; disposals of investment property booked as gains (FY2024 loss SAR 0.2m) are one-offs.
+- >-
+  Impairments: IMPAIR_CF FY2024 SAR 56.4m (concession intangible SAR 55.7m and equipment SAR 0.7m; the SAR 0.3m inventory part is excluded) is
+  outside EBITDA. The SAR 604.4m impairment of FY2025 is netted inside the concession-termination gain and is not in IMPAIR_CF. Credit losses
+  stay in operating income: SAR 15.66m, 16.61m, 6.00m, 0.64m (FY2022-FY2025), SAR 0.23m (9M 2025), reversal SAR 0.27m (9M 2026); slow-moving
+  inventory SAR 1.88m, 1.27m, 0.13m (FY2023-FY2025). Dividends on fund investments (SAR 0.08m-0.20m a year) and the FY2025 accrual reversal
+  (SAR 1.5m) are kept.
+- >-
+  Finance cost includes concession and lease interest and is net of capitalised borrowing costs (SAR 3.55m, 7.98m, 8.37m, 4.75m in
+  FY2022-FY2025); FIN_INC is deposit profit. DA_CF includes right-of-use and investment-property depreciation; CAPEX excludes investment-property
+  additions (SAR 156.6m, 16.4m, 57.2m, 10.9m in FY2022-FY2025; SAR 9.4m in 9M 2025, SAR 1.9m in 9M 2026).
+- >-
+  The FY2023 annual statements (pp.7-11) are scanned and were read by OCR. Audit opinions (EY) are unmodified for FY2022-FY2025; FY2025 and the
+  9M 2026 review carry an emphasis of matter on the municipality claims. Management states there is no material uncertainty on going concern.
+  9M ROE and net debt to EBITDA use annualised profit and EBITDA.
