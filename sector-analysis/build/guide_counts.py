@@ -29,7 +29,8 @@ sec["lines"][0] = (f"Stage 1, by analysts: every core figure of every company an
                    f"and {chk['not applicable'] + chk['not printed']:,} were 'not applicable' or 'not printed' for that company (e.g. no gross profit line). Each correction cites its file and page (Data sheet).")
 sec["lines"][1] = (f"Stage 2, automatic: every disclosed figure ({disc:,}) was searched for on its PDF page, including the OCR text of scanned pages, and the line it was found on was "
                    f"compared with the figure's label. Of the {calc:,} calculated figures, {cok:,} were recomputed from their inputs and all reproduce"
-                   + (f" ({cdiff} differ)" if cdiff else "") + f"; the other {calc - cok - cdiff:,} are sums of printed lines checked against the PDF page.")
+                   + (f" ({cdiff} differ)" if cdiff else "")
+                   + (f"; the other {calc - cok - cdiff:,} are sums of printed lines checked against the PDF page." if calc - cok - cdiff else "."))
 sec["lines"][2] = (f"Stage 3, manual: the {len(exc):,} figures the search could not place, or found on a line with a different label, were matched to the stage 1 page checks: "
                    f"{oc['confirmed'] + oc['confirmed_components'] + oc['confirmed_nil']:,} confirmed"
                    + (f" and {oc['accepted_limitation']} accepted limitations, listed below" if oc["accepted_limitation"] else "") + "." + (" " + sample if sample else ""))

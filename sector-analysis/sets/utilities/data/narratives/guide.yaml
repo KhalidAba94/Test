@@ -6,7 +6,10 @@ intro: 'Financial analysis of the six Saudi Main Market companies in the Utiliti
 coverage_note: 'File-level checks (company name, period, units, assurance) were done inside every file - see Sources. Every core figure was compared with the PDF statements by an analyst, and every disclosed
   figure was then searched for on its PDF page (Data sheet: PDF match status and manual check).'
 group_word: sector
-overview_note: ''
+overview_note: 'Notes: (1) Saudi Electricity is 83% of sector revenue and 87% of net debt, so the sector columns mostly show its figures; the ''excluding the largest company'' block shows the other five.
+  (2) Saudi Electricity''s SAR 173.6bn government Mudaraba is kept in equity, as printed, and its profit is before the Mudaraba''s return (SAR 9.0bn in FY2025); counting the Mudaraba as debt would raise
+  its net debt to SAR 424.4bn at 30 Sep 2026. (3) Marafiq''s FY2023 onwards are restated (note 34) and FY2022 is as originally reported, so Marafiq''s FY2023 growth mixes two bases. (4) FY2024 EBITDA carries
+  large one-off charges (Saudi Electricity''s SAR 5.7bn fuel settlement and SAR 1.5bn true-up of 2022 revenue); see ''EBITDA excl. identified one-offs''.'
 sections:
 - heading: 'Start here: the five rules behind every number'
   lines:
@@ -78,12 +81,12 @@ sections:
   - Operating measures (electricity sold, generation, power and water capacity, customers, segment revenue) are quoted only where they appear in the filings in the archive.
 - heading: How the figures were checked
   lines:
-  - 'Stage 1, by analysts: every core figure of every company and period was compared with the audited or reviewed PDF statements, page by page (556 checks, about 140 per company). Scanned pages were read
-    by OCR and checked against printed subtotals or by eye. 366 matched as they were, 54 were corrected and 103 added where the exchange''s XBRL file was wrong or missing, and 33 were ''not applicable''
+  - 'Stage 1, by analysts: every core figure of every company and period was compared with the audited or reviewed PDF statements, page by page (842 checks, about 140 per company). Scanned pages were read
+    by OCR and checked against printed subtotals or by eye. 666 matched as they were, 53 were corrected and 56 added where the exchange''s XBRL file was wrong or missing, and 67 were ''not applicable''
     or ''not printed'' for that company (e.g. no gross profit line). Each correction cites its file and page (Data sheet).'
-  - 'Stage 2, automatic: every disclosed figure (516) was searched for on its PDF page, including the OCR text of scanned pages, and the line it was found on was compared with the figure''s label. Of the
-    155 calculated figures, 148 were recomputed from their inputs and all reproduce; the other 7 are sums of printed lines checked against the PDF page.'
-  - 'Stage 3, manual: the 87 figures the search could not place, or found on a line with a different label, were matched to the stage 1 page checks: 87 confirmed.'
+  - 'Stage 2, automatic: every disclosed figure (767) was searched for on its PDF page, including the OCR text of scanned pages, and the line it was found on was compared with the figure''s label. Of the
+    222 calculated figures, 222 were recomputed from their inputs and all reproduce.'
+  - 'Stage 3, manual: the 308 figures the search could not place, or found on a line with a different label, were matched to the stage 1 page checks: 308 confirmed.'
   - Calculated figures (operating income, EBITDA, free cash flow, net debt, ratios) are recomputed from their inputs; sector totals and ratios on the sector sheet are live Excel formulas over the company
     figures and were checked against an independent calculation.
 - heading: Confidence
