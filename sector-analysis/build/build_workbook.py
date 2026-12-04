@@ -312,7 +312,10 @@ def build_overview(wb, ds, comp_sheets):
         c = ws.cell(row=r + 1, column=1, value=OVERVIEW_NOTE[0])
         c.alignment = Alignment(wrap_text=True, vertical="top")
         c.font = f(size=9)
-        ws.row_dimensions[r + 1].height = 43
+        # about one 9pt character per unit of merged column width; 12pt per wrapped line, at least the old 43pt
+        width = sum(ws.column_dimensions[get_column_letter(i)].width or 8.43 for i in range(1, len(cols) + 1))
+        lines = -(-len(OVERVIEW_NOTE[0]) // int(width))
+        ws.row_dimensions[r + 1].height = max(43, 12 * lines + 7)
     return ws
 
 

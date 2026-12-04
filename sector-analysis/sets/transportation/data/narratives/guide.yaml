@@ -7,7 +7,10 @@ intro: 'Financial analysis of the nine Saudi Main Market companies in the Transp
 coverage_note: 'File-level checks (company name, period, units, assurance) were done inside every file - see Sources. Every core figure was compared with the PDF statements by an analyst, and every disclosed
   figure was then searched for on its PDF page (Data sheet: PDF match status and manual check).'
 group_word: sector
-overview_note: ''
+overview_note: 'Notes: (1) flynas is 36% of sector revenue. Its FY2022 and FY2023 accounts were reissued during its 2025 IPO, and its FY2025 loss includes SAR 1.1bn of IPO charges (a SAR 982m share award
+  to management and SAR 101m of costs), added back in ''EBITDA excl. identified one-offs''. (2) SISCO''s port concession obligation (SAR 2.1bn) and flynas''s aircraft maintenance and return provisions (SAR
+  3.4bn) are outside net debt, as printed; including them, FY2025 net debt would be SAR 15.8bn instead of SAR 10.3bn. (3) The four car rental and leasing companies buy their vehicles inside operating cash
+  flow, so their capex excludes vehicles and their free cash flow is after fleet purchases. (4) Theeb''s revenue in the exchange''s XBRL was its gross profit; the PDF revenue is used.'
 sections:
 - heading: 'Start here: the five rules behind every number'
   lines:
@@ -63,11 +66,11 @@ sections:
     EBITDA calculated the same way for every company (operating income + depreciation and amortisation including right-of-use assets + impairments of non-financial assets, from the cash-flow statement);
     net profit attributable; operating cash flow; capex (property, plant, equipment and intangibles); free cash flow = operating cash flow − capex; borrowings, lease liabilities, cash, short-term bank deposits
     and net debt (borrowings + lease liabilities − cash − short-term bank deposits).'
-  - 'Operating income includes items some companies print below their own operating profit (FX differences, fair-value results on investments, disposal gains). One-offs are removed in ''EBITDA excl. identified one-offs''
-    and listed in the One_offs register. Whatever their size: disposal gains and losses on property, plant and equipment, investments or businesses (including sale-and-leaseback gains), lease terminations,
-    lease modifications and sub-lease derecognition, remeasurement gains on acquisitions, fair-value results on financial investments and on derivatives outside hedge relationships, FX differences on
-    financing balances, insurance and compensation receipts, settlements, and prior-year zakat reversals booked in operating income. Other items only when the filing calls them non-recurring and they exceed
-    5% of attributable profit (IPO and listing costs, for example). Sales of the operating fleet (used rental cars, buses) are normal operations, as are recurring government support and routine insurance
+  - 'Operating income includes items some companies print below their own operating profit (FX differences, fair-value results on investments, disposal gains). One-offs are removed in ''EBITDA excl. identified
+    one-offs'' and listed in the One_offs register. Whatever their size: disposal gains and losses on property, plant and equipment, investments or businesses (including sale-and-leaseback gains), lease
+    terminations, lease modifications and sub-lease derecognition, remeasurement gains on acquisitions, fair-value results on financial investments and on derivatives outside hedge relationships, FX differences
+    on financing balances, insurance and compensation receipts, settlements, and prior-year zakat reversals booked in operating income. Other items only when the filing calls them non-recurring and they
+    exceed 5% of attributable profit (IPO and listing costs, for example). Sales of the operating fleet (used rental cars, buses) are normal operations, as are recurring government support and routine insurance
     recoveries on accident vehicles. Impairments are already outside EBITDA.'
   - Operating cash flow is as reported; companies differ on whether interest paid sits in operating or financing cash flow, and lease payments are financing cash flows under IFRS 16, so free cash flow is
     before lease payments. The company's data notes state the basis where the filing makes it clear.
@@ -79,12 +82,12 @@ sections:
   - Operating measures (fleet size, passengers, flights, cargo tonnes, segment revenue) are quoted only where they appear in the filings in the archive.
 - heading: How the figures were checked
   lines:
-  - 'Stage 1, by analysts: every core figure of every company and period was compared with the audited or reviewed PDF statements, page by page (842 checks, about 140 per company). Scanned pages were read
-    by OCR and checked against printed subtotals or by eye. 666 matched as they were, 53 were corrected and 56 added where the exchange''s XBRL file was wrong or missing, and 67 were ''not applicable''
+  - 'Stage 1, by analysts: every core figure of every company and period was compared with the audited or reviewed PDF statements, page by page (1,251 checks, about 140 per company). Scanned pages were
+    read by OCR and checked against printed subtotals or by eye. 826 matched as they were, 98 were corrected and 163 added where the exchange''s XBRL file was wrong or missing, and 164 were ''not applicable''
     or ''not printed'' for that company (e.g. no gross profit line). Each correction cites its file and page (Data sheet).'
-  - 'Stage 2, automatic: every disclosed figure (767) was searched for on its PDF page, including the OCR text of scanned pages, and the line it was found on was compared with the figure''s label. Of the
-    222 calculated figures, 222 were recomputed from their inputs and all reproduce.'
-  - 'Stage 3, manual: the 308 figures the search could not place, or found on a line with a different label, were matched to the stage 1 page checks: 308 confirmed.'
+  - 'Stage 2, automatic: every disclosed figure (1,066) was searched for on its PDF page, including the OCR text of scanned pages, and the line it was found on was compared with the figure''s label. Of
+    the 356 calculated figures, 350 were recomputed from their inputs and all reproduce; the other 6 are sums of printed lines checked against the PDF page.'
+  - 'Stage 3, manual: the 349 figures the search could not place, or found on a line with a different label, were matched to the stage 1 page checks: 349 confirmed.'
   - Calculated figures (operating income, EBITDA, free cash flow, net debt, ratios) are recomputed from their inputs; sector totals and ratios on the sector sheet are live Excel formulas over the company
     figures and were checked against an independent calculation.
 - heading: Confidence

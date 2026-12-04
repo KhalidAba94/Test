@@ -7,7 +7,10 @@ intro: 'Financial analysis of the seven Saudi Main Market companies in the Comme
 coverage_note: 'File-level checks (company name, period, units, assurance) were done inside every file - see Sources. Every core figure was compared with the PDF statements by an analyst, and every disclosed
   figure was then searched for on its PDF page (Data sheet: PDF match status and manual check).'
 group_word: sector
-overview_note: ''
+overview_note: 'Notes: (1) The four manpower companies are 74% of sector revenue. Their revenue is mostly the cost of the workers they supply, so margins are thin, and visa, work-permit and recruitment
+  costs are operating costs inside EBITDA. (2) Maharah''s FY2024 and FY2025 audit opinions are qualified because its associate Saudi Medical Systems was not properly equity-accounted. (3) SPPC''s auditor
+  reports a material uncertainty about going concern; it lost SAR 628m in FY2022-FY2025. (4) Almawarid''s revenue includes reimbursed costs from FY2023 (a SAR 185m gross-up that year), so its FY2023 growth
+  mixes two bases.'
 sections:
 - heading: 'Start here: the five rules behind every number'
   lines:
@@ -64,11 +67,12 @@ sections:
     EBITDA calculated the same way for every company (operating income + depreciation and amortisation including right-of-use assets + impairments of non-financial assets, from the cash-flow statement);
     net profit attributable; operating cash flow; capex (property, plant, equipment and intangibles); free cash flow = operating cash flow − capex; borrowings, lease liabilities, cash, short-term bank deposits
     and net debt (borrowings + lease liabilities − cash − short-term bank deposits).'
-  - 'Operating income includes items some companies print below their own operating profit (FX differences, fair-value results on investments, disposal gains). One-offs are removed in ''EBITDA excl. identified one-offs''
-    and listed in the One_offs register. Whatever their size: disposal gains and losses on property, plant and equipment, investments or businesses, lease terminations, lease modifications and sub-lease
-    derecognition, remeasurement gains on acquisitions, fair-value results on financial investments (including money-market funds) and on derivatives outside hedge relationships, FX differences on financing
-    balances, insurance and compensation receipts, settlements and debt conversions, and prior-year zakat reversals booked in operating income. Other items only when the filing calls them non-recurring and
-    they exceed 5% of attributable profit (IPO and listing costs, for example). Recurring government support (employment subsidies, HRDF support) is normal operations. Impairments are already outside EBITDA.'
+  - 'Operating income includes items some companies print below their own operating profit (FX differences, fair-value results on investments, disposal gains). One-offs are removed in ''EBITDA excl. identified
+    one-offs'' and listed in the One_offs register. Whatever their size: disposal gains and losses on property, plant and equipment, investments or businesses, lease terminations, lease modifications and
+    sub-lease derecognition, remeasurement gains on acquisitions, fair-value results on financial investments (including money-market funds) and on derivatives outside hedge relationships, FX differences
+    on financing balances, insurance and compensation receipts, settlements and debt conversions, and prior-year zakat reversals booked in operating income. Other items only when the filing calls them non-recurring
+    and they exceed 5% of attributable profit (IPO and listing costs, for example). Recurring government support (employment subsidies, HRDF support) is normal operations. Impairments are already outside
+    EBITDA.'
   - Operating cash flow is as reported; companies differ on whether interest paid sits in operating or financing cash flow, and lease payments are financing cash flows under IFRS 16, so free cash flow is
     before lease payments. The company's data notes state the basis where the filing makes it clear.
   - Companies lease buildings, accommodation and vehicles under IFRS 16, so EBITDA is before those lease costs and net debt includes lease liabilities; net debt ÷ EBITDA is on that basis for every company.
@@ -78,12 +82,12 @@ sections:
   - Operating measures (workers supplied, customers, meals, segment revenue) are quoted only where they appear in the filings in the archive.
 - heading: How the figures were checked
   lines:
-  - 'Stage 1, by analysts: every core figure of every company and period was compared with the audited or reviewed PDF statements, page by page (842 checks, about 140 per company). Scanned pages were read
-    by OCR and checked against printed subtotals or by eye. 666 matched as they were, 53 were corrected and 56 added where the exchange''s XBRL file was wrong or missing, and 67 were ''not applicable''
+  - 'Stage 1, by analysts: every core figure of every company and period was compared with the audited or reviewed PDF statements, page by page (975 checks, about 140 per company). Scanned pages were read
+    by OCR and checked against printed subtotals or by eye. 503 matched as they were, 88 were corrected and 274 added where the exchange''s XBRL file was wrong or missing, and 110 were ''not applicable''
     or ''not printed'' for that company (e.g. no gross profit line). Each correction cites its file and page (Data sheet).'
-  - 'Stage 2, automatic: every disclosed figure (767) was searched for on its PDF page, including the OCR text of scanned pages, and the line it was found on was compared with the figure''s label. Of the
-    222 calculated figures, 222 were recomputed from their inputs and all reproduce.'
-  - 'Stage 3, manual: the 308 figures the search could not place, or found on a line with a different label, were matched to the stage 1 page checks: 308 confirmed.'
+  - 'Stage 2, automatic: every disclosed figure (867) was searched for on its PDF page, including the OCR text of scanned pages, and the line it was found on was compared with the figure''s label. Of the
+    260 calculated figures, 260 were recomputed from their inputs and all reproduce.'
+  - 'Stage 3, manual: the 260 figures the search could not place, or found on a line with a different label, were matched to the stage 1 page checks: 260 confirmed.'
   - Calculated figures (operating income, EBITDA, free cash flow, net debt, ratios) are recomputed from their inputs; sector totals and ratios on the sector sheet are live Excel formulas over the company
     figures and were checked against an independent calculation.
 - heading: Confidence
