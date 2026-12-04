@@ -1,0 +1,868 @@
+# Evidence from ACWA Power Company filings. Facts only; page = physical PDF page; amounts in SAR m (the filings print SAR thousands).
+ticker: '2082'
+company: ACWA Power Company
+perimeter_changes:
+- event: Sale of the entire 32% effective shareholding in Shuqaiq Water and Electricity Company and 32% of its O&M entity
+  type: disposal
+  date: '2022-03-17'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2022
+  unit: SAR m
+  source: 2082_ACWA/2023_Annual_filed2024-02-29.pdf
+  page: 68
+  quote: The Group sold its 32% effective shareholding (its entire shareholding) in Shuqaiq Water and Electricity Company
+  note: Presented as a discontinued operation (loss of 21.2 in FY2022, note 34.9); continuing revenue is not affected in either year.
+- event: Sale of 49% of ACWA Power Uzbekistan Project Holding Company (Sirdarya); loss of control, retained interest equity-accounted
+  type: deconsolidation
+  date: '2022-12-27'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: 235.7
+  pro_forma_revenue: null
+  period: FY2022
+  unit: SAR m
+  source: 2082_ACWA/2023_Annual_filed2024-02-29.pdf
+  page: 69
+  quote: Consequently, ACWA power lost control in the Sirdarya and recognised a gain of SR 235.7 million.
+  note: The gain is inside profit from discontinued operations (FY2022 discontinued profit 217.1, note 34.9 p.72), below profit before
+    zakat, so it is not in our operating income. Sirdarya was under construction (no revenue).
+- event: Complete stake in the equity-accounted investee Vinh Hao 6 Power Joint Stock Company sold
+  type: disposal
+  date: '2023'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: 0.5
+  pro_forma_revenue: null
+  period: FY2023
+  unit: SAR m
+  source: 2082_ACWA/2023_Annual_filed2024-02-29.pdf
+  page: 70
+  quote: Consequently, the Group derecognised its entire investment in Vinh Hao. The Group recognised a gain of SR 0.5 million
+  note: Equity-accounted, so no consolidated revenue in either year.
+- event: Sale of 35% of the Bash Wind and Dzhankeldy wind projects (Uzbekistan); loss of control, now joint ventures
+  type: deconsolidation
+  date: 2024-12
+  consideration: 26.4
+  revenue_contribution: null
+  profit_contribution: 401.7
+  pro_forma_revenue: null
+  period: FY2024
+  unit: SAR m
+  source: 2082_ACWA/2024_Annual_filed2025-02-25.pdf
+  page: 71
+  quote: ACWA Power lost control and recognised the resulting gain of SR 401.7 million in the consolidated statement of profit or loss
+    within gain from divestments
+  note: 'Gain = consideration 26.4 - net assets 275.1 - payables 1.1 + retained interest 49.8 + other reserves recycled 508.5 + receivables
+    93.2. The projects were held for sale at 31 Dec 2023 (loans 2,543.5 in liabilities held for sale, FY2023 annual p.71) and under construction,
+    so no revenue left the group.'
+- event: 30% of RAWEC sold while keeping control (99% to 69%); equity transaction under IFRS 10
+  type: stake_sale_without_loss_of_control
+  date: '2024'
+  consideration: 835.1
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2024
+  unit: SAR m
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf
+  page: 53
+  quote: During the year ended 31 December 2024, the Group divested 30% of its equity interest in RAWEC while retaining control over the
+    entity.
+  note: No gain in profit or loss; non-controlling interest rose 755. RAWEC stays fully consolidated, so revenue is unaffected.
+- event: Xinyang Mingxi New Energy Co. (China) acquired, 100%, asset acquisition
+  type: acquisition
+  date: '2024-12-27'
+  consideration: 80.9
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2024
+  unit: SAR m
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf
+  page: 70
+  quote: Xinyang Mingxi new energy Co. 27-December-2024 100% 400,700 319,800 80,900 80,900
+  note: Consolidated for four days of FY2024; its FY2025 revenue is not disclosed.
+- event: Three Chinese renewable companies (Yanghe, Yangbu, Yanggong), 85% each, asset acquisitions
+  type: acquisition
+  date: '2025-03-28'
+  consideration: 59.0
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf
+  page: 70
+  quote: the acquisitions have been accounted for in accordance with the IFRS requirements applicable to asset acquisitions
+  note: Prices 22.7, 16.4 and 19.9. Revenue contribution not disclosed.
+- event: Xinyang Mingshang New Energy Co. (China), 100%, asset acquisition
+  type: acquisition
+  date: '2025-09-30'
+  consideration: 72.6
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf
+  page: 70
+  quote: Xinyang Mingshang New Energy Co. Ltd 30-September-2025 100% 379,500 306,900 72,600 72,600
+  note: Revenue contribution not disclosed.
+- event: Boli County Runfeng New Energy Co. (China), 100%, asset acquisition
+  type: acquisition
+  date: '2025-12-29'
+  consideration: 192.4
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf
+  page: 70
+  quote: Boli County Runfeng New Energy Co., Ltd 29-December-2025 100% 605,302 421,199 184,103 192,445
+  note: Consolidated from the last days of FY2025; inside 9M 2026 but not 9M 2025. Revenue not disclosed.
+- event: Acquisition of interests in gas-fired power and desalination companies in Bahrain and Kuwait (business combination)
+  type: acquisition
+  date: 2025-11-30 (Bahrain); 2025-12-31 (Kuwait)
+  consideration: 1813.0
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf
+  page: 70
+  quote: The acquired entities own gas-fired power generation (4.6GW), water desalination (1,114k m3/day) and related Operations and Maintenance
+    companies.
+  note: 'Only Al Ezzel O&M Company WLL (100%, fair value 394.8, intangible for contractual rights 297.8) is a subsidiary; Hidd, Al Ezzel
+    Power, Al Dur, Az Zour North and AZN O&M are equity-accounted (p.71). No goodwill. Revenue contribution not disclosed.'
+- event: 60% of Hajar One Holding Company and Al Mourjan Two Holding Company sold; loss of control, now equity-accounted
+  type: deconsolidation
+  date: '2025'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf
+  page: 41
+  quote: following the divestment of 60% shareholding of Hajar One Holding Company and Al Mourjan Two Holding Company and subsequent loss
+    of control
+  note: No gain line or revenue effect is disclosed.
+- event: SPA with Badeel (PIF) to buy its 32% of Shuaibah Water and Electricity Company (SWEC), 900 MW and 880,000 m3/day, for 843.32
+  type: acquisition
+  date: '2025-12-24'
+  consideration: 843.3
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf
+  page: 71
+  quote: This transaction will result in an increase in the Group’s effective ownership in SWEC from 30% to 62%.
+  note: Completed in 2026 (777 net of consideration adjustments); joint control kept, so SWEC stays equity-accounted (9M 2026 interim
+    p.14).
+- event: Additional 32% of SWEC acquired; SWEC remains a joint venture
+  type: acquisition
+  date: '2026'
+  consideration: 777.0
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: 9M2026
+  unit: SAR m
+  source: 2082_ACWA/2026_Q3_filed2026-11-05.pdf
+  page: 14
+  quote: amounting to 777 million (net of consideration adjustments) arising from the acquisition of an additional 32% equity interest.
+  note: Equity-accounted, so only the share of JV results changes.
+- event: 55% of Hamriyah Developer Holding Company sold; loss of control, retained interest equity-accounted
+  type: deconsolidation
+  date: '2026'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: 9M2026
+  unit: SAR m
+  source: 2082_ACWA/2026_Q3_filed2026-11-05.pdf
+  page: 14
+  quote: following the divestment of 55% shareholding of Hamriyah Developer Holding Company, the Group lost control of the entity
+  note: Development-stage project; no gain or revenue disclosed.
+segments:
+- period: FY2022
+  segment: Thermal and water desalination
+  basis: operating
+  revenue: 4257.9
+  profit: null
+  unit: SAR m
+  source: 2082_ACWA/2023_Annual_filed2024-02-29.pdf
+  page: 74
+- period: FY2022
+  segment: Renewables
+  basis: operating
+  revenue: 1017.8
+  profit: null
+  unit: SAR m
+  source: 2082_ACWA/2023_Annual_filed2024-02-29.pdf
+  page: 74
+- period: FY2022
+  segment: Others (reinsurance)
+  basis: operating
+  revenue: 0.2
+  profit: null
+  unit: SAR m
+  source: 2082_ACWA/2023_Annual_filed2024-02-29.pdf
+  page: 74
+- period: FY2023
+  segment: Thermal and water desalination
+  basis: operating
+  revenue: 4518.6
+  profit: null
+  unit: SAR m
+  source: 2082_ACWA/2024_Annual_filed2025-02-25.pdf
+  page: 74
+- period: FY2023
+  segment: Renewables
+  basis: operating
+  revenue: 1571.3
+  profit: null
+  unit: SAR m
+  source: 2082_ACWA/2024_Annual_filed2025-02-25.pdf
+  page: 74
+- period: FY2023
+  segment: Others (reinsurance)
+  basis: operating
+  revenue: 5.1
+  profit: null
+  unit: SAR m
+  source: 2082_ACWA/2024_Annual_filed2025-02-25.pdf
+  page: 74
+- period: FY2024
+  segment: Thermal and water desalination
+  basis: operating (profit = segment operating income before impairment, includes share of JVs)
+  revenue: 4857.4
+  profit: 2924.8
+  unit: SAR m
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf
+  page: 73
+- period: FY2024
+  segment: Renewables
+  basis: operating (profit = segment operating income before impairment, includes share of JVs)
+  revenue: 1433.6
+  profit: 1166.6
+  unit: SAR m
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf
+  page: 73
+- period: FY2024
+  segment: Others (reinsurance)
+  basis: operating
+  revenue: 6.3
+  profit: null
+  unit: SAR m
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf
+  page: 73
+- period: FY2025
+  segment: Thermal and water desalination
+  basis: operating (profit = segment operating income before impairment, includes share of JVs)
+  revenue: 4960.1
+  profit: 2641.5
+  unit: SAR m
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf
+  page: 73
+- period: FY2025
+  segment: Renewables
+  basis: operating (profit = segment operating income before impairment, includes share of JVs)
+  revenue: 2427.7
+  profit: 1816.9
+  unit: SAR m
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf
+  page: 73
+- period: FY2025
+  segment: Others (reinsurance)
+  basis: operating
+  revenue: 25.8
+  profit: null
+  unit: SAR m
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf
+  page: 73
+- period: 9M2025
+  segment: Thermal and water desalination
+  basis: operating (profit = segment operating income before impairment, includes share of JVs)
+  revenue: 3889.2
+  profit: 2084.6
+  unit: SAR m
+  source: 2082_ACWA/2026_Q3_filed2026-11-05.pdf
+  page: 24
+- period: 9M2025
+  segment: Renewables
+  basis: operating (profit = segment operating income before impairment, includes share of JVs)
+  revenue: 1464.4
+  profit: 1467.8
+  unit: SAR m
+  source: 2082_ACWA/2026_Q3_filed2026-11-05.pdf
+  page: 24
+- period: 9M2026
+  segment: Thermal and water desalination
+  basis: operating (profit = segment operating income before impairment, includes share of JVs)
+  revenue: 4204.9
+  profit: 1789.9
+  unit: SAR m
+  source: 2082_ACWA/2026_Q3_filed2026-11-05.pdf
+  page: 24
+- period: 9M2026
+  segment: Renewables
+  basis: operating (profit = segment operating income before impairment, includes share of JVs)
+  revenue: 2007.8
+  profit: 1390.5
+  unit: SAR m
+  source: 2082_ACWA/2026_Q3_filed2026-11-05.pdf
+  page: 24
+- period: 9M2026
+  segment: Others (reinsurance)
+  basis: operating
+  revenue: 23.9
+  profit: null
+  unit: SAR m
+  source: 2082_ACWA/2026_Q3_filed2026-11-05.pdf
+  page: 24
+- period: FY2022
+  segment: 'Geography: Saudi Arabia / Middle East and Asia / Africa'
+  basis: geographic
+  revenue: '2,476.2 / 2,496.6 / 303.2'
+  profit: null
+  unit: SAR m
+  source: 2082_ACWA/2023_Annual_filed2024-02-29.pdf
+  page: 75
+- period: FY2023
+  segment: 'Geography: Saudi Arabia / Middle East and Asia / Africa'
+  basis: geographic
+  revenue: '3,086.6 / 2,358.1 / 650.4'
+  profit: null
+  unit: SAR m
+  source: 2082_ACWA/2024_Annual_filed2025-02-25.pdf
+  page: 75
+- period: FY2024
+  segment: 'Geography: Saudi Arabia / Middle East and Asia / Africa'
+  basis: geographic
+  revenue: '3,332.8 / 2,348.9 / 615.7'
+  profit: null
+  unit: SAR m
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf
+  page: 74
+- period: FY2025
+  segment: 'Geography: Saudi Arabia / Middle East and Asia / Africa'
+  basis: geographic
+  revenue: '4,127.0 / 2,654.3 / 632.2'
+  profit: null
+  unit: SAR m
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf
+  page: 74
+- period: 9M2025
+  segment: 'Geography: Saudi Arabia / Middle East and Asia / Africa'
+  basis: geographic
+  revenue: '2,857.0 / 2,045.4 / 471.8'
+  profit: null
+  unit: SAR m
+  source: 2082_ACWA/2026_Q3_filed2026-11-05.pdf
+  page: 25
+- period: 9M2026
+  segment: 'Geography: Saudi Arabia / Middle East and Asia / Africa'
+  basis: geographic
+  revenue: '2,950.6 / 2,694.3 / 591.6'
+  profit: null
+  unit: SAR m
+  source: 2082_ACWA/2026_Q3_filed2026-11-05.pdf
+  page: 25
+revenue_drivers:
+- period: FY2025
+  driver: 'Revenue by energy source, wind (FY2024: 42.6)'
+  value: 562.1
+  unit: SAR m
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf
+  page: 66
+  quote: Wind 562,084 42,648
+- period: FY2025
+  driver: 'Revenue by energy source, solar (FY2024: 1,486.8)'
+  value: 1865.6
+  unit: SAR m
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf
+  page: 66
+  quote: Solar 1,865,570 1,486,783
+- period: FY2025
+  driver: 'Revenue by energy source, natural gas (FY2024: 2,614.7); heavy fuel oil 1,333.8 (1,334.3); electricity 923.2 (811.9)'
+  value: 2702.3
+  unit: SAR m
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf
+  page: 66
+  quote: Natural Gas 2,702,311 2,614,650
+- period: FY2025
+  driver: 'Development and construction management services, electricity 1,315.9 + water 91.3 (FY2024: 683.4 + 52.2 = 735.6)'
+  value: 1407.2
+  unit: SAR m
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf
+  page: 66
+  quote: Development and construction management services 1,315,919 683,362
+- period: FY2025
+  driver: 'Operation and maintenance revenue, electricity 2,508.6 + water 414.1 (FY2024: 2,630.8)'
+  value: 2922.7
+  unit: SAR m
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf
+  page: 66
+  quote: Operation and maintenance 2,508,627 2,314,793
+- period: FY2025
+  driver: 'Sale of electricity (FY2024: 4,556.0); sale of water 1,776.9 (1,734.3)'
+  value: 5610.0
+  unit: SAR m
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf
+  page: 66
+  quote: 5,610,023 4,556,029
+- period: FY2025
+  driver: 'Revenue from sale of steam (FY2024: 398.6)'
+  value: 396.3
+  unit: SAR m
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf
+  page: 66
+  quote: 'Includes revenue from sale of steam of ⃁ 396.3 million during the year (2024: ⃁ 398.6 million).'
+- period: 9M2026
+  driver: 'Revenue by energy source, wind (9M 2025: 310.9)'
+  value: 816.2
+  unit: SAR m
+  source: 2082_ACWA/2026_Q3_filed2026-11-05.pdf
+  page: 21
+  quote: Wind 174,199 79,212 816,151 310,861
+- period: 9M2026
+  driver: 'Revenue by energy source, natural gas (9M 2025: 1,988.2); solar 1,397.5 (1,369.6); heavy fuel oil 980.7 (984.0); electricity
+    670.9 (700.8)'
+  value: 2347.5
+  unit: SAR m
+  source: 2082_ACWA/2026_Q3_filed2026-11-05.pdf
+  page: 21
+  quote: Natural gas 908,573 608,946 2,347,493 1,988,247
+- period: 9M2026
+  driver: 'Energy generation shortfall in finance-lease income (9M 2025: 73.4)'
+  value: 57.7
+  unit: SAR m
+  source: 2082_ACWA/2026_Q3_filed2026-11-05.pdf
+  page: 21
+  quote: 'shortfall of 57.7 million for the nine months period ended 30 September 2026 (30 September 2025: Shortfall of 9.4 million'
+- period: FY2025
+  driver: Gas-fired capacity and desalination capacity acquired in Bahrain and Kuwait (mostly equity-accounted)
+  value: 4.6
+  unit: GW (and 1,114k m3/day)
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf
+  page: 70
+  quote: The acquired entities own gas-fired power generation (4.6GW), water desalination (1,114k m3/day)
+- period: FY2025
+  driver: SWEC capacity covered by the 32% purchase (equity-accounted)
+  value: 900
+  unit: MW (and 880,000 m3/day)
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf
+  page: 71
+  quote: (900 MW of power generation capacity and 880,000m3/day of desalinated water capacity)
+one_offs:
+- period: FY2022
+  item: Performance liquidated damages recovered from EPC contractors (Morocco subsidiaries)
+  amount: 177.8
+  unit: SAR m
+  pnl_line: Other operating income (inside our operating income)
+  recurring: false
+  source: 2082_ACWA/2023_Annual_filed2024-02-29.pdf
+  page: 66
+  quote: 'recoveries amounting to SR 21.2 million (2022: SR 177.8 million) and SR 82.1 million (2022: SR 43.9 million)'
+- period: FY2022
+  item: Business interruption insurance recoveries (Morocco subsidiaries)
+  amount: 43.9
+  unit: SAR m
+  pnl_line: Other operating income
+  recurring: false
+  source: 2082_ACWA/2023_Annual_filed2024-02-29.pdf
+  page: 66
+  quote: 'recoveries amounting to SR 21.2 million (2022: SR 177.8 million) and SR 82.1 million (2022: SR 43.9 million)'
+- period: FY2022
+  item: Gain on change in fair value of a derivative
+  amount: 104.6
+  unit: SAR m
+  pnl_line: Other income (inside our operating income)
+  recurring: false
+  source: 2082_ACWA/2023_Annual_filed2024-02-29.pdf
+  page: 66
+  quote: Gain on change in fair value of the derivative 24.4 54,412 104,571
+- period: FY2022
+  item: Income on early settlement of the APMI One bonds
+  amount: 74.8
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 2082_ACWA/2023_Annual_filed2024-02-29.pdf
+  page: 66
+  quote: 'early settlement of APMI One bonds amounting to nil (2022: SR 74.8 million, refer to note 16.2) and recycling of the hedge reserves'
+- period: FY2022
+  item: Hedge reserve recycled on termination of hedging contracts
+  amount: 38.4
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 2082_ACWA/2023_Annual_filed2024-02-29.pdf
+  page: 66
+  quote: 'amounting to SR 6.8 million (2022: SR 38.4 million).'
+- period: FY2022
+  item: Arbitration, legal claim and supplier settlement expense
+  amount: -111.5
+  unit: SAR m
+  pnl_line: Impairment loss and other expenses, net
+  recurring: false
+  source: 2082_ACWA/2023_Annual_filed2024-02-29.pdf
+  page: 66
+  quote: Arbitration / legal claim and supplier settlement (reversal) / expense 30.2 (10,200) 111,532
+- period: FY2022
+  item: Gain on loss of control of Sirdarya (in discontinued operations, not in our operating income)
+  amount: 235.7
+  unit: SAR m
+  pnl_line: Profit from discontinued operations (below profit before zakat)
+  recurring: false
+  source: 2082_ACWA/2023_Annual_filed2024-02-29.pdf
+  page: 69
+  quote: ACWA power lost control in the Sirdarya and recognised a gain of SR 235.7 million.
+- period: FY2023
+  item: Performance liquidated damages (21.2) and business interruption insurance (82.1), Morocco subsidiaries
+  amount: 103.3
+  unit: SAR m
+  pnl_line: Other operating income
+  recurring: false
+  source: 2082_ACWA/2024_Annual_filed2025-02-25.pdf
+  page: 68
+  quote: 'recoveries amounting to SR 60.5 (2023: SR 21.2 million) and SR Nil (2023: SR 82.1 million) respectively'
+- period: FY2023
+  item: Gain on change in fair value of a derivative
+  amount: 54.4
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 2082_ACWA/2024_Annual_filed2025-02-25.pdf
+  page: 68
+  quote: Gain on change in fair value of the derivative - 54,412
+- period: FY2023
+  item: Hedge reserve recycled on termination of hedging instruments
+  amount: 6.8
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 2082_ACWA/2023_Annual_filed2024-02-29.pdf
+  page: 66
+  quote: 'amounting to SR 6.8 million (2022: SR 38.4 million).'
+- period: FY2023
+  item: Reversal of arbitration, legal claim and supplier settlement provisions
+  amount: 10.2
+  unit: SAR m
+  pnl_line: Other expenses, net
+  recurring: false
+  source: 2082_ACWA/2024_Annual_filed2025-02-25.pdf
+  page: 69
+  quote: Arbitration / legal claim and supplier settlement expense / (reversal) 30.2.1 15,998 (10,200)
+- period: FY2024
+  item: Gain from partial divestments (Bash Wind and Dzhankeldy, loss of control)
+  amount: 401.7
+  unit: SAR m
+  pnl_line: Gain from partial divestments (above profit before zakat, inside our operating income)
+  recurring: false
+  source: 2082_ACWA/2024_Annual_filed2025-02-25.pdf
+  page: 10
+  quote: Gain from partial divestments 34.2 401,701 -
+- period: FY2024
+  item: Performance liquidated damages recovered from EPC contractors (Morocco subsidiaries)
+  amount: 60.5
+  unit: SAR m
+  pnl_line: Other operating income
+  recurring: false
+  source: 2082_ACWA/2024_Annual_filed2025-02-25.pdf
+  page: 68
+  quote: 'recoveries amounting to SR 60.5 (2023: SR 21.2 million) and SR Nil (2023: SR 82.1 million) respectively'
+- period: FY2024
+  item: Delayed liquidated damages recovery, Zarqa
+  amount: 11.8
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 2082_ACWA/2024_Annual_filed2025-02-25.pdf
+  page: 68
+  quote: Delayed liquidity damages recovery - Zarqa 11,805 -
+- period: FY2024
+  item: Arbitration, legal claim and supplier settlement expense
+  amount: -16.0
+  unit: SAR m
+  pnl_line: Other expenses, net
+  recurring: false
+  source: 2082_ACWA/2024_Annual_filed2025-02-25.pdf
+  page: 69
+  quote: Arbitration / legal claim and supplier settlement expense / (reversal) 30.2.1 15,998 (10,200)
+- period: FY2025
+  item: Settlement of a claim with an EPC contractor for delays and performance issues
+  amount: 318.0
+  unit: SAR m
+  pnl_line: Other operating income
+  recurring: false
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf
+  page: 67
+  quote: 'one of the Group’s subsidiaries settled ⃁ 318 million (31 December 2024: ⃁ 60.5 million) claim with the EPC contractor'
+- period: FY2025
+  item: Insurance claim covering historical losses from plant performance issues
+  amount: 246.0
+  unit: SAR m
+  pnl_line: Other operating income
+  recurring: false
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf
+  page: 67
+  quote: 'the subsidiary has also finalised an insurance claim of ⃁ 246 million (31 December 2024: Nil) covering historical losses'
+- period: FY2025
+  item: Remainder of the performance liquidated damages and insurance recovery line (661.8 less 318 and 246), not explained
+  amount: 97.8
+  unit: SAR m
+  pnl_line: Other operating income
+  recurring: false
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf
+  page: 67
+  quote: Performance liquidated damages and insurance recovery 28.2, 30.1.1 661,839 60,505
+- period: 9M2025
+  item: Performance liquidated damages and insurance recovery (the same 318 settlement and 246 insurance claim, plus 97.8)
+  amount: 661.8
+  unit: SAR m
+  pnl_line: Other operating income
+  recurring: false
+  source: 2082_ACWA/2026_Q3_filed2026-11-05.pdf
+  page: 21
+  quote: Performance liquidated damages and insurance recovery 13.2 - - 18,516 661,839
+- period: 9M2026
+  item: Performance liquidated damages and insurance recovery (not explained)
+  amount: 18.5
+  unit: SAR m
+  pnl_line: Other operating income
+  recurring: false
+  source: 2082_ACWA/2026_Q3_filed2026-11-05.pdf
+  page: 21
+  quote: Performance liquidated damages and insurance recovery 13.2 - - 18,516 661,839
+- period: 9M2026
+  item: Remeasurement gain on a loan due to a related party (PIF loan, settlement date revised to 31 Dec 2030); in financial charges,
+    not in our operating income
+  amount: 118.6
+  unit: SAR m
+  pnl_line: Financial charges
+  recurring: false
+  source: 2082_ACWA/2026_Q3_filed2026-11-05.pdf
+  page: 22
+  quote: The resulting remeasurement gain of 118.6 million was recognised in profit or loss during the period.
+restatements:
+- period_restated: 9M2025
+  item: Financial charges
+  from: 1333.2
+  to: 1063.7
+  unit: SAR m
+  reason: Note 22 reclassified 269.5 of income (mainly hedge reserve releases) from other income to financial charges
+  source: 2082_ACWA/2026_Q3_filed2026-11-05.pdf
+  page: 27
+  quote: other income to financial charges of 269.5 million.
+- period_restated: 9M2025
+  item: Finance income
+  from: 242.5
+  to: 212.3
+  unit: SAR m
+  reason: Note 22 reclassified 30.19 from finance income to other operating income
+  source: 2082_ACWA/2026_Q3_filed2026-11-05.pdf
+  page: 27
+  quote: finance income to other operating income of 30.19 million.
+- period_restated: 9M2025
+  item: Net cash from operating activities
+  from: 1572.4
+  to: 1730.8
+  unit: SAR m
+  reason: Re-presented with note 22; by comparing the two cash-flow statements we deduce that the 128.3 payment against a project-company
+    debt buy-out moved to financing and 30.2 of finance income received moved into operating
+  source: 2082_ACWA/2026_Q3_filed2026-11-05.pdf
+  page: 9
+  quote: Payment against debt buyout for project company (128,256) (128,256)
+- period_restated: FY2024
+  item: Financial charges
+  from: 1345.1
+  to: 1329.6
+  unit: SAR m
+  reason: Income on termination of hedging instruments (15.5) moved from other income to financial charges (FY2025 annual note 40)
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf
+  page: 82
+  quote: Reclassification of Income in relation to termination of hedging instruments from other income to financial charges amounting to
+    ⃁ 15.5 million.
+- period_restated: FY2024
+  item: Net cash from operating activities
+  from: 3473.5
+  to: 3568.3
+  unit: SAR m
+  reason: Payments against a project-company debt buy-out (94.8) shown in financing in the FY2025 annual; not listed in note 40
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf
+  page: 12
+  quote: Payments against debt buyout for project company (128,256) (94,783)
+- period_restated: FY2023
+  item: Share in net results of equity accounted investees
+  from: 244.6
+  to: 241.7
+  unit: SAR m
+  reason: FY2024 annual note 40 reclassification between discontinued and continuing operations (2.9)
+  source: 2082_ACWA/2024_Annual_filed2025-02-25.pdf
+  page: 83
+  quote: Reclassification from discontinued operation to continuing operations of SR 2.9 million.
+- period_restated: FY2022
+  item: Total assets
+  from: 49301.4
+  to: 48845.9
+  unit: SAR m
+  reason: 'FY2023 annual note 40.2: CEGCO fuel payable and receivable (306.9) offset, and IFRS 17 adoption by ACWA-Re reduced reinsurance
+    assets and liabilities (148.6)'
+  source: 2082_ACWA/2023_Annual_filed2024-02-29.pdf
+  page: 84
+  quote: These reclassification adjustments resulted in a reduction of insurance/reinsurance assets and liabilities by SR 148.6 million each
+    as of 31 December 2022.
+significant_events:
+- date: '2025-07-31'
+  event: Rights issue of 33,928,570 shares at SAR 210 (EGM 30 June 2025); share capital 7,325.6 to 7,664.9
+  financial_effect: Gross proceeds 7,124.9, received 31 July 2025; equity attributable rose from 21,859 (FY2024) to 29,025 (FY2025)
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf
+  page: 49
+  quote: offering 33,928,570 ordinary Shares at an Offering Price of ⃁ 210 per share, with a total value of ⃁ 7,124.9 million.
+- date: '2020'
+  event: PIF dividend converted into a non-interest-bearing loan (nominal 901.0) through a PIF subsidiary, due by 31 December 2030; may
+    be offset against renewable investments
+  financial_effect: 'Carried at present value in due to related parties, outside DEBT: 738.8 (FY2022), 771.6 (FY2023), 805.9 (FY2024),
+    841.6 (FY2025), 746.9 (30 Sep 2026) after the 118.6 remeasurement gain'
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf
+  page: 64
+  quote: converted into a long-term non-interest-bearing loan amounting to ⃁ 901.0 million through a wholly owned subsidiary of the Shareholder.
+- date: 2024-08
+  event: ACWA GUC (950 MW gas plant, Türkiye, joint venture) debt restructuring; investment written down to about 0.9bn
+  financial_effect: Net effect inside the FY2024 share of results of equity-accounted investees (outside our operating income)
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf
+  page: 41
+  quote: an agreement was signed to settle the outstanding debt of approximately ⃁ 2,317.0 million for a purchase price of ⃁ 731.0 million
+- date: '2025'
+  event: Türkiye suspended hyperinflation accounting for 2025-2027; ACWA GUC's restatement effect taken to OCI
+  financial_effect: Equity-accounted investee only; no effect on consolidated revenue
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf
+  page: 41
+  quote: The hyperinflation restatement impact has been recognised in consolidated statement of other comprehensive income (OCI) as an accounting
+    policy choice
+- date: '2026'
+  event: Estimated settlement date of a related-party loan revised to 31 Dec 2030; remeasurement gain in financial charges
+  financial_effect: Gain 118.6 in 9M 2026 financial charges; hedge reserve release 56.7 (9M 2025 177.5) also in financial charges
+  source: 2082_ACWA/2026_Q3_filed2026-11-05.pdf
+  page: 22
+  quote: The resulting remeasurement gain of 118.6 million was recognised in profit or loss during the period.
+- date: '2026-07-07'
+  event: Dividend for FY2025 of SAR 0.46 per share (352.5)
+  financial_effect: Cash dividend 352.5
+  source: 2082_ACWA/2026_Q3_filed2026-11-05.pdf
+  page: 27
+  quote: the Board of Directors approved the distribution of a cash dividend of 352.5 million ( 0.46 per share)
+- date: '2026'
+  event: Additional investment of 534 in NEOM Green Hydrogen Company (equity-accounted)
+  financial_effect: Investment in equity-accounted investees
+  source: 2082_ACWA/2026_Q3_filed2026-11-05.pdf
+  page: 14
+  quote: Further, the Group made an additional investment in Neom Green Hydrogen Company amounting to 534 million.
+- date: 2026-09-30
+  event: Other reserves rose from 1,743.0 to 5,567.0, mainly fair-value gains on cash-flow hedges of equity-accounted investees (3,390.8)
+    and subsidiaries (498.9)
+  financial_effect: Equity attributable 33,648 at 30 Sep 2026 (29,025 at 31 Dec 2025); no profit effect
+  source: 2082_ACWA/2026_Q3_filed2026-11-05.pdf
+  page: 18
+  quote: Change in fair value of cash flow hedge reserve net of settlements 498,906 - 3,390,810
+audit_opinion:
+- period: FY2022
+  opinion: Unmodified (Ernst & Young)
+  emphasis_of_matter: null
+  source: 2082_ACWA/2022_Annual_filed2023-09-07.pdf
+  page: 2
+- period: FY2023
+  opinion: Unmodified (KPMG)
+  emphasis_of_matter: null
+  source: 2082_ACWA/2023_Annual_filed2024-02-29.pdf
+  page: 2
+- period: FY2024
+  opinion: Unmodified (KPMG)
+  emphasis_of_matter: null
+  source: 2082_ACWA/2024_Annual_filed2025-02-25.pdf
+  page: 2
+- period: FY2025
+  opinion: Unmodified (KPMG)
+  emphasis_of_matter: null
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf
+  page: 2
+- period: 9M2026
+  opinion: Review conclusion unmodified (KPMG)
+  emphasis_of_matter: null
+  source: 2082_ACWA/2026_Q3_filed2026-11-05.pdf
+  page: 3
+kpis_in_filings:
+- period: FY2022-9M2026
+  kpi: Electricity generated or sold (GWh), water produced (m3), availability, consolidated MW in operation
+  value: null
+  unit: GWh / m3 / MW
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf
+  page: null
+  status: not found
+  note: The financial statements give revenue by segment, energy source, product and geography only; capacities are given only for
+    acquired or purchased stakes (Bahrain and Kuwait 4.6 GW and 1,114k m3/day; SWEC 900 MW and 880,000 m3/day; ACWA GUC 950 MW).
+special_extractions:
+- item: Recourse and non-recourse borrowings (DEBT = recourse + non-recourse + short-term financing, as printed)
+  source: 2082_ACWA/2023_Annual_filed2024-02-29.pdf p.55; 2082_ACWA/2024_Annual_filed2025-02-25.pdf p.55; 2082_ACWA/2025_Annual_filed2026-03-04.pdf
+    p.54; 2082_ACWA/2025_Q3_filed2025-11-02.pdf p.13; 2082_ACWA/2026_Q3_filed2026-11-05.pdf p.15
+  note: 'Recourse / non-recourse / short-term: FY2022 5,733.5 / 17,639.1 / 275.1; FY2023 7,936.4 / 17,226.6 / 316.9; FY2024 8,636.3 /
+    17,321.6 / 317.1; FY2025 9,176.5 / 21,142.1 / 328.9 (non-recourse includes the new Rabigh Three Bonds 1,237.5); 30 Sep 2025 9,129.8
+    / 20,357.3 / 286.0; 30 Sep 2026 9,169.6 / 23,162.5 / 256.4. Non-recourse debt is secured on each project''s own assets and cash
+    flows with no recourse to the Company.'
+- item: Debt kept outside DEBT
+  source: 2082_ACWA/2023_Annual_filed2024-02-29.pdf p.71; 2082_ACWA/2025_Annual_filed2026-03-04.pdf p.64
+  note: 'Loans of Bash Wind and Dzhankeldy in liabilities held for sale at 31 Dec 2023: 2,543.5 (cash held for sale 100.3). PIF non-interest-bearing
+    loan (due to related parties) at carrying value: 707.4 (FY2021), 738.8, 771.6, 805.9, 841.6 (FY2025), 832.7 (30 Sep 2025), 746.9 (30
+    Sep 2026). Loans from minority shareholders at FY2025: 84.5 and 47.0.'
+- item: Other operating income (inside our operating income)
+  source: 2082_ACWA/2023_Annual_filed2024-02-29.pdf p.66; 2082_ACWA/2025_Annual_filed2026-03-04.pdf p.67; 2082_ACWA/2026_Q3_filed2026-11-05.pdf
+    p.21
+  note: 'Group services fees / finance income from shareholder loans to JVs / liquidated damages and insurance: FY2022 157.3 / 140.8
+    / 221.7; FY2023 237.0 / 210.0 / 103.3; FY2024 269.4 / 199.7 / 60.5; FY2025 377.1 / 262.9 / 661.8; 9M 2025 183.6 / 193.5 / 661.8;
+    9M 2026 229.5 / 221.0 / 18.5.'
+- item: Share in net results of equity-accounted investees (outside our operating income) and dividends received from them
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf p.9, p.11, p.40; 2082_ACWA/2026_Q3_filed2026-11-05.pdf p.6, p.8
+  note: 'Share of results: FY2022 294.4; FY2023 241.7; FY2024 694.2 (including about 456.0 from the ACWA GUC restructuring, FY2025 annual
+    note 7.1); FY2025 454.8; 9M 2025 325.9; 9M 2026 583.0. Dividends received: FY2022 198.7; FY2023 211.3; FY2024 171.2; FY2025 1,005.6;
+    9M 2025 117.2; 9M 2026 437.7. Revenue earned from equity-accounted investees (O&M and development services): FY2022 2,073.3; FY2023
+    2,483.1; FY2024 2,778.4; FY2025 3,134.0; 9M 2025 2,024.8; 9M 2026 2,653.0.'
+- item: Impairment add-back in the cash-flow statement (IMPAIR_CF)
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf p.67-68; 2082_ACWA/2026_Q3_filed2026-11-05.pdf p.21
+  note: 'FY2022: Barka PP&E 121.6 + development cost write-off 35.4; FY2023: development cost 69.6; FY2024: Morocco CSP 191.7 less Barka
+    reversal 282.7 plus development cost 222.8; FY2025: 404.4 (finance lease receivable 239.9, PP&E 127.0, other) + development cost 147.1;
+    9M 2025: 297.1 + 85.0; 9M 2026: 66.5 (finance lease 43.6, molten salt tank 22.9) + project development and acquisition cost 170.8
+    with no split.'
+- item: Items in financial charges (outside our operating income)
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf p.82; 2082_ACWA/2026_Q3_filed2026-11-05.pdf p.22
+  note: 'Hedge reserve releases on discontinued hedges: FY2024 15.5 (net of 343.4 gain and 327.9 loss), FY2025 284.0, 9M 2025 177.5, 9M
+    2026 56.7; 9M 2026 remeasurement gain on the PIF loan 118.6. Financial charges paid (financing, so CFO is before interest): FY2022
+    1,281.4; FY2023 1,575.3; FY2024 1,294.4; FY2025 1,690.4; 9M 2025 1,239.8; 9M 2026 1,136.2.'
+- item: Exchange gain or loss, net (inside our operating income; not registered as one-offs, below 5% of attributable profit)
+  source: 2082_ACWA/2025_Annual_filed2026-03-04.pdf p.68; 2082_ACWA/2026_Q3_filed2026-11-05.pdf p.6
+  note: FY2022 -36.9; FY2023 +2.8; FY2024 -0.6; FY2025 +82.7 (4.5% of attributable profit); 9M 2025 +58.4; 9M 2026 -45.0.
+open_questions:
+- 'The FY2022 gain of 235.7 on the loss of control of Sirdarya is inside discontinued operations (FY2023 annual notes 34.2 and 34.9),
+  not in profit before zakat, so it is not in our operating income and is not registered as a one-off, although the stage A decision
+  listed it.'
+- The FY2025 and 9M 2025 line 'performance liquidated damages and insurance recovery' (661.8) is explained only for 318 and 246; the
+  remaining 97.8 is not described. We treat all of it as a one-off.
+- 9M 2026 revenue includes 151.1 from 'sale of shared facilities' (first seen in Q1 2026) with no explanation; it is about 17.5% of the
+  revenue increase.
+- Wind revenue rose from 42.6 (FY2024) to 562.1 (FY2025) and from 310.9 to 816.2 in 9M 2026; the filings do not say which plants or
+  how much is development and construction management fees.
+- Revenue contributed by the Chinese assets bought in 2024-2025 (total consideration 404.9) and by Al Ezzel O&M Company is not disclosed.
+- The 9M 2025 operating cash-flow re-presentation (+158.4) is not itemised in note 22; our split (debt buy-out 128.3, finance income 30.2)
+  is deduced from the two cash-flow statements.
+- The 9M 2026 impairment line includes 'project development and acquisition cost' of 170.8 with no split between write-offs and acquisition
+  costs.
