@@ -1,0 +1,280 @@
+ticker: '4145'
+headline: Obeikan Glass's revenue fell from SAR 502m in FY2022 to SAR 327m in FY2024 and its EBITDA margin from 45.4% to 14.0%, before revenue recovered
+  to SAR 355m in FY2025 with EBITDA of SAR 116m, helped by reversing a SAR 29.5m credit-loss allowance on Al Obeikan AGC. Buying AGC (100% from 26 November
+  2025) lifted 9M 2026 revenue 17.5% to SAR 314m and EBITDA 58.9% to SAR 105m, but SAR 36.0m of that EBITDA is a one-off debt waiver by AGC France; excluding
+  one-offs we calculate EBITDA rose 4.4%. Borrowings for a second float-glass line took net debt to SAR 318m.
+lfl_basis:
+  definition_used: 'Standard bridge on IFRS revenue as reported. FY2023 and FY2024: one float-glass line and no change in perimeter (the 60% casting foundry
+    set up in October 2023 had no revenue until 2025), so like-for-like growth equals reported growth (-21.5% and -17.0%). FY2025: Al Obeikan AGC (insulated
+    and multi-layered glass, 100% from 26 Nov 2025) added a disclosed SAR 10.2m (perimeter) and the new aluminium casting plant SAR 1.5m (new capacity),
+    so organic growth was 5.3% and like-for-like growth of glass panels 4.9% against 8.4% reported (we calculate). 9M 2026: AGC added SAR 114.3m and casting
+    rose to SAR 9.6m (SAR 1.0m), so organic growth was -25.3% (we calculate) and glass-panel revenue fell 28.7%; part of that fall is OGC''s sales to AGC,
+    which were external revenue in 9M 2025 but are now eliminated (not disclosed for 9M 2025; SAR 66.4m in FY2025 to 26 November). FX, hyperinflation and
+    accounting steps are none identified (Saudi operations, dollar-pegged exports, unchanged revenue comparatives).'
+  perimeter_changes:
+  - event: 'Al Obeikan AGC Glass: 19% FVOCI holding raised to 100% (cash SAR 22.9m; goodwill SAR 81.3m)'
+    date: '2025-11-26'
+    effect: FY2025 revenue +SAR 10.19m and 9M 2026 +SAR 114.32m (disclosed segment revenue, gross of eliminated sales to AGC)
+    source: 4145_OGC/2025_Annual_filed2026-04-07.pdf p.14, p.36-37, p.60; 4145_OGC/2026_Q3_filed2026-11-11.pdf p.31
+  - event: Saudi Aluminium Casting Foundry (60%) set up with Al Esra (40%)
+    date: '2023-10-24'
+    effect: new subsidiary; no revenue until 2025 (shown as new capacity)
+    source: 4145_OGC/2023_Annual_filed2024-03-07.pdf p.12
+  capacity_changes:
+  - event: Aluminium casting plant (2,835 tonnes a year, SIDF loan) started selling
+    date: '2025'
+    effect: revenue SAR 1.47m in FY2025 and SAR 9.62m in 9M 2026 (SAR 1.01m in 9M 2025); disclosed
+    source: 4145_OGC/2024_Annual_filed2025-04-10.pdf p.37; 4145_OGC/2025_Annual_filed2026-04-07.pdf p.60; 4145_OGC/2026_Q3_filed2026-11-11.pdf p.31
+  - event: Second float-glass line at Yanbu (650 tonnes a day) approved; under construction
+    date: '2024-09-30'
+    effect: no revenue yet; completion expected 2027-2028
+    source: 4145_OGC/2024_Q3_filed2024-11-28.pdf p.13; 4145_OGC/2026_Q3_filed2026-11-11.pdf p.14
+  fx_exposure: All units operate in Saudi Arabia. Exports (SAR 124.0m in FY2024, SAR 128.8m in FY2025; revenue from other countries SAR 131.6m in 9M 2026)
+    are mainly in US dollars, to which the riyal is pegged; the company says its currency risk is not significant. FX step none identified.
+  price_volume_support: Not determinable. No tonnes, square metres, prices or utilisation are printed. The filings give revenue by segment (glass panels,
+    insulated glass, aluminium casting), local and export sales, sales to related parties and the main customers' share.
+  confidence: High for the disclosed AGC and casting amounts; Medium for the net AGC effect (eliminated sales not disclosed); not determinable for price
+    and volume.
+  uncertain: How much of the 9M 2026 fall in glass-panel revenue is sales to AGC now eliminated rather than lower external sales.
+price_volume:
+- period: FY2023 vs FY2022
+  text: Revenue fell SAR 108m (-21.5%), all glass sales. Sales to related parties fell to SAR 60.8m (SAR 77.9m) and to other customers to SAR 333m (SAR
+    424m). Cost of material rose to SAR 143m (SAR 140m) while revenue fell, but no volumes or prices are given, so the split is not determinable.
+  basis: disclosed; split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 4145_OGC/2023_Annual_filed2024-03-07.pdf p.43
+  refs:
+  - 4145-FY2023-REV
+  - 4145-FY2022-REV
+  - 4145-FY2023-COGS
+- period: FY2024 vs FY2023
+  text: Revenue fell SAR 67m (-17.0%), all glass panels. Sales to related parties were SAR 54.9m (SAR 60.8m) and to other customers SAR 272m (SAR 333m);
+    AGC alone was about 16% of revenue. Cost of material fell to SAR 109m.
+  basis: disclosed; split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 4145_OGC/2024_Annual_filed2025-04-10.pdf p.43, p.46
+  refs:
+  - 4145-FY2024-REV
+  - 4145-FY2023-REV
+- period: FY2025 vs FY2024
+  text: 'Revenue rose SAR 27.6m (+8.4%): glass panels +4.9% to SAR 343m, AGC SAR 10.2m after 26 November and casting SAR 1.5m. Local sales rose 11.2% to
+    SAR 226m and exports 3.9% to SAR 129m.'
+  basis: disclosed; split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 4145_OGC/2025_Annual_filed2026-04-07.pdf p.52, p.60
+  refs:
+  - 4145-FY2025-REV
+  - 4145-FY2024-REV
+- period: 9M 2026 vs 9M 2025
+  text: 'Revenue rose SAR 46.7m (+17.5%): AGC added SAR 114m and casting SAR 9.6m (SAR 1.0m), while glass panels fell 28.7% to SAR 190m (SAR 266m), partly
+    because sales to AGC are now inside the group. Revenue in Saudi Arabia rose 6.7% to SAR 182m and in other countries 36.8% to SAR 132m. Two main customers,
+    internal and external, made up 33% of revenue.'
+  basis: disclosed; split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 4145_OGC/2026_Q3_filed2026-11-11.pdf p.30-31
+  refs:
+  - 4145-9M2026-REV
+  - 4145-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: 'Revenue -21.5% to SAR 394m. Cost of revenue stayed at SAR 244m (SAR 246m): materials rose to SAR 143m while gas and electricity fell to SAR
+      23.9m (SAR 28.3m). Gross profit fell 41.6% to SAR 150m; gross margin 38.0% (51.0%). A SAR 7.0m payment to complete the 40% partner''s share in the
+      casting foundry, which the company shows as an other expense, stays in our operating income because the filing does not call it non-recurring. One-offs
+      were small (a SAR 0.15m equipment-sale gain and a SAR 0.70m waived accrual). Our operating income fell 60.3% to SAR 75.1m and EBITDA 49.6% to SAR
+      115m; EBITDA margin 29.2%. Excluding one-offs we calculate EBITDA of SAR 114m. Attributable profit fell 61.9% to SAR 67.7m; net margin 17.2%; ROE
+      11.9%. The group ended the year with net cash of SAR 42.5m.'
+    source: 4145_OGC/2023_Annual_filed2024-03-07.pdf p.8, p.43-44; 4145_OGC/2024_Annual_filed2025-04-10.pdf p.8
+    refs:
+    - 4145-FY2023-REV
+    - 4145-FY2023-COGS
+    - 4145-FY2023-GP
+    - 4145-FY2023-OPINC
+    - 4145-FY2023-EBITDA_C
+    - 4145-FY2023-NI_ATTR
+    - 4145-FY2023-NET_DEBT
+  - period: FY2024
+    driver: Revenue -17.0% to SAR 327m. Gross profit -29.8% to SAR 105m; gross margin 32.1%. The credit-loss charge was SAR 28.6m, mainly a SAR 29.5m allowance
+      on other receivables from Al Obeikan AGC, then a related party. The casting foundry booked SAR 12.2m of costs with no revenue. Our operating income
+      fell to SAR 5.4m and EBITDA 60.0% to SAR 45.9m; EBITDA margin 14.0%. One-offs were negligible (a SAR 348 equipment-sale gain). The group made a net
+      loss of SAR 3.6m, but attributable profit was SAR 1.3m because minorities took SAR 4.9m of the foundry's loss; net margin 0.4%; ROE 0.2%. Capex rose
+      to SAR 70.4m and net debt to SAR 49.6m (1.1x EBITDA).
+    source: 4145_OGC/2024_Annual_filed2025-04-10.pdf p.8, p.31, p.43, p.51; 4145_OGC/2025_Annual_filed2026-04-07.pdf p.60
+    refs:
+    - 4145-FY2024-REV
+    - 4145-FY2024-GP
+    - 4145-FY2024-OPINC
+    - 4145-FY2024-EBITDA_C
+    - 4145-FY2024-NI
+    - 4145-FY2024-NI_ATTR
+    - 4145-FY2024-NI_NCI
+    - 4145-FY2024-CAPEX
+    - 4145-FY2024-NET_DEBT
+  - period: FY2025
+    driver: 'Revenue +8.4% to SAR 355m: glass panels +4.9% to SAR 343m, plus SAR 10.2m from AGC after 26 November and SAR 1.5m from the new casting plant.
+      Gross profit +14.3% to SAR 120m; gross margin 33.8%, although gas and electricity rose to SAR 33.1m (SAR 26.3m). Credit losses turned into a SAR 30.0m
+      net reversal, mostly the release of the SAR 29.5m allowance on AGC, which became a subsidiary in November. Our operating income rose to SAR 66.2m
+      (SAR 5.4m) and EBITDA 153.2% to SAR 116m; EBITDA margin 32.8%. One-offs were negligible (a SAR 901 equipment-sale gain). Finance costs rose to SAR
+      7.7m (SAR 4.9m). Attributable profit SAR 63.2m (SAR 1.3m); net margin 17.8%; ROE 11.4%. Borrowings rose to SAR 188m and net debt to SAR 161m (1.4x
+      EBITDA).'
+    source: 4145_OGC/2025_Annual_filed2026-04-07.pdf p.10, p.12, p.45, p.52-53, p.60
+    refs:
+    - 4145-FY2025-REV
+    - 4145-FY2025-GP
+    - 4145-FY2025-OPINC
+    - 4145-FY2025-EBITDA_C
+    - 4145-FY2025-FIN_COST
+    - 4145-FY2025-NI_ATTR
+    - 4145-FY2025-DEBT
+    - 4145-FY2025-NET_DEBT
+    - 4145-FY2025-IMPAIR_CF
+  - period: 9M2026
+    driver: 'Revenue +17.5% to SAR 314m, with AGC adding SAR 114m while glass panels fell 28.7% to SAR 190m. Gross profit +22.2% to SAR 110m; gross margin
+      35.1% (33.7%). Other income rose to SAR 36.2m (SAR 2.9m), of which SAR 36.0m was income from settling obligations: AGC France releases its SAR 69.4m
+      conditional waiver in proportion to AGC''s instalment payments, and 51.9% had been paid (a one-off). Credit losses were SAR 3.5m (SAR 1.2m) and FX
+      losses in other income SAR 1.3m. Our operating income rose 71.3% to SAR 53.5m and EBITDA 58.9% to SAR 105m; EBITDA margin 33.4% (24.7%). Excluding
+      one-offs we calculate EBITDA rose 4.4% to SAR 68.9m (SAR 66.0m). Finance costs rose to SAR 10.2m (SAR 4.3m), after capitalising SAR 7.6m of borrowing
+      costs on the new line. Attributable profit +56.2% to SAR 45.5m; net margin 14.5%; ROE 10.2% (annualised). Capex was SAR 180m, mostly the second float
+      line, so free cash flow was an outflow of SAR 141m; borrowings rose to SAR 337m and net debt to SAR 318m (2.3x annualised EBITDA).'
+    source: 4145_OGC/2026_Q3_filed2026-11-11.pdf p.5, p.7, p.14, p.24, p.26, p.31
+    refs:
+    - 4145-9M2026-REV
+    - 4145-9M2025-REV
+    - 4145-9M2026-GP
+    - 4145-9M2026-OPINC
+    - 4145-9M2026-EBITDA_C
+    - 4145-9M2025-EBITDA_C
+    - 4145-9M2026-FIN_COST
+    - 4145-9M2025-FIN_COST
+    - 4145-9M2026-NI_ATTR
+    - 4145-9M2026-CAPEX
+    - 4145-9M2026-FCF
+    - 4145-9M2026-DEBT
+    - 4145-9M2026-NET_DEBT
+  one_offs:
+  - item: Gain on sale of property and equipment (gain)
+    period: FY2022
+    amount_sar_m: 0.018
+    line: Other operating income (note 20)
+    source: 4145_OGC/2022_Annual_filed2023-03-29.pdf p.44
+    tax_nci: 'Standalone accounts with no minority interests, but the zakat effect is not disclosed: not determinable, profit kept as reported'
+  - item: Gain on sale of property and equipment (gain)
+    period: FY2023
+    amount_sar_m: 0.151
+    line: Other operating income (note 21)
+    source: 4145_OGC/2023_Annual_filed2024-03-07.pdf p.44
+    tax_nci: 'Booked in the parent (the minorities hold 40% of the casting foundry only); the zakat effect is not disclosed: not determinable, profit kept
+      as reported'
+  - item: Waived accrual written back (gain)
+    period: FY2023
+    amount_sar_m: 0.7
+    line: Other operating income (note 21)
+    source: 4145_OGC/2023_Annual_filed2024-03-07.pdf p.44
+    tax_nci: 'Booked in the parent (the minorities hold 40% of the casting foundry only); the zakat effect is not disclosed: not determinable, profit kept
+      as reported'
+  - item: Gain on sale of property and equipment (gain)
+    period: FY2024
+    amount_sar_m: 0.0003
+    line: Other operating income (note 25)
+    source: 4145_OGC/2024_Annual_filed2025-04-10.pdf p.43
+    tax_nci: 'Booked in the parent (the minorities hold 40% of the casting foundry only); the zakat effect is not disclosed: not determinable, profit kept
+      as reported'
+  - item: Gain on sale of property and equipment (gain)
+    period: FY2025
+    amount_sar_m: 0.0009
+    line: Other operating income (note 28; cash-flow adjustment)
+    source: 4145_OGC/2025_Annual_filed2026-04-07.pdf p.12
+    tax_nci: 'Booked in the parent (the minorities hold 40% of the casting foundry only); the zakat effect is not disclosed: not determinable, profit kept
+      as reported'
+  - item: Income from settling obligations (conditional waiver by AGC France of amounts owed by Obeikan AGC) (gain)
+    period: 9M2026
+    amount_sar_m: 35.975
+    line: Other income (note 16; note 11/5)
+    source: 4145_OGC/2026_Q3_filed2026-11-11.pdf p.26
+    tax_nci: 'Booked in Al Obeikan AGC, which is 100% owned, so there is no minority share; the zakat effect is not disclosed: not determinable, profit
+      kept as reported'
+  - item: Loss on disposal of property and equipment (loss)
+    period: 9M2026
+    amount_sar_m: 0.01
+    line: Other income (note 16)
+    source: 4145_OGC/2026_Q3_filed2026-11-11.pdf p.26
+    tax_nci: 'Booked in Al Obeikan AGC, which is 100% owned, so there is no minority share; the zakat effect is not disclosed: not determinable, profit
+      kept as reported'
+developments:
+- date: '2022-02-07'
+  category: financing
+  text: Shares listed directly on Nomu, the parallel market (no offering).
+  source: 4145_OGC/2025_Annual_filed2026-04-07.pdf p.13
+- date: '2023-02-02'
+  category: financing
+  text: CMA approved a bonus issue of one share for every three, raising capital from SAR 240m to SAR 320m out of retained earnings.
+  source: 4145_OGC/2024_Annual_filed2025-04-10.pdf p.35
+- date: '2023-10-24'
+  category: capacity
+  text: Set up Saudi Aluminium Casting Foundry (60%) with Al Esra Aluminum (40%) to build a 2,835-tonne casting plant in Madinah; OGC paid SAR 7.0m in January
+    2024 to complete Al Esra's share (expensed in FY2023).
+  source: 4145_OGC/2023_Annual_filed2024-03-07.pdf p.12, p.44; 4145_OGC/2024_Annual_filed2025-04-10.pdf p.37
+- date: '2024-09-30'
+  category: capacity
+  text: The board approved a second float-glass line of 650 tonnes a day at the Yanbu plant. Capex rose to SAR 180m in 9M 2026; capital commitments were
+    SAR 490m at 30 Sep 2026 and completion is expected in 2027-2028.
+  source: 4145_OGC/2024_Q3_filed2024-11-28.pdf p.13; 4145_OGC/2026_Q3_filed2026-11-11.pdf p.14, p.30
+- date: '2025-07-21'
+  category: financing
+  text: Shares moved from Nomu to the Main Market (symbol 4145) after approval on 29 June 2025.
+  source: 4145_OGC/2025_Annual_filed2026-04-07.pdf p.13
+- date: '2025-10-06'
+  category: event
+  text: 'Settlement and waiver agreement between Al Obeikan AGC and AGC France: SAR 23.4m payable in instalments and SAR 69.4m conditionally waived, released
+    in proportion to payments from 13 May 2026; SAR 36.0m was recognised as income in 9M 2026.'
+  source: 4145_OGC/2026_Q3_filed2026-11-11.pdf p.24
+- date: '2025-11-26'
+  category: M&A
+  text: Took control of Al Obeikan AGC Glass (insulated and multi-layered glass), raising the stake from 19% to 100% and paying SAR 22.9m for the remaining
+    81%; AGC had net liabilities of SAR 55.0m and goodwill of SAR 81.3m was recognised.
+  source: 4145_OGC/2025_Annual_filed2026-04-07.pdf p.14, p.36-37
+- date: '2026-02-12'
+  category: financing
+  text: The casting foundry's capital was raised from SAR 73m to SAR 93m; OGC paid its 60% (SAR 12m) by settling balances, and Al Esra had not paid its
+    SAR 8m share.
+  source: 4145_OGC/2026_Q3_filed2026-11-11.pdf p.29
+- date: '2026'
+  category: financing
+  text: New bank facilities and sukuk to finance the Yanbu expansion; borrowings reached SAR 337m at 30 Sep 2026 (SAR 188m at end-2025).
+  source: 4145_OGC/2026_Q3_filed2026-11-11.pdf p.24-25
+what_it_means:
+  improved: After two years of decline, revenue and EBITDA recovered in FY2025 (EBITDA SAR 116m against SAR 45.9m) and rose again in 9M 2026, helped by
+    the AGC acquisition and the AGC France waiver.
+  weakened: 'Profitability is well below FY2022: EBITDA margin 32.8% in FY2025 against 45.4% in FY2022. The casting plant still loses money, glass-panel
+    revenue fell 28.7% in 9M 2026, and net debt rose from net cash in FY2023 to SAR 318m (2.3x annualised EBITDA) as the second line is built.'
+  why: The FY2023-FY2024 fall came from lower glass sales (no volumes or prices are printed). FY2024 EBITDA was also cut by the SAR 29.5m allowance on AGC
+    receivables, which was reversed in FY2025. The 9M 2026 increase rests on AGC's consolidation and SAR 36.0m of waiver income; excluding one-offs EBITDA
+    rose 4.4% (we calculate).
+  uncertain: The net effect of AGC on revenue (after eliminating OGC's sales to it), the timing and cost of the second line, and how much more of the AGC
+    France waiver will be recognised as AGC pays the remaining instalments.
+confidence_overall: Medium
+data_notes:
+- 'Nomu history: direct listing on Nomu on 7 Feb 2022 (ISIN 9531); moved to the Main Market on 21 Jul 2025 (approval 29 Jun 2025). The FY2022-FY2024 annuals
+  and the interims up to 2025 Q1 are Nomu-era filings; 2022 Q2 and 2023 Q2 are half-yearly reports and there is no 2024 Q1. The FY2024 annual is scanned
+  and was read by OCR and checked against subtotals. Auditor KPMG for FY2022-FY2024 and PKF Al Bassam from 2025; all opinions and review conclusions unmodified.'
+- 'Basis: FY2022 accounts are the company alone (no subsidiaries); consolidated from FY2023 (casting foundry 60%) and with AGC from 26 Nov 2025. The FY2023
+  annual re-presented FY2022 finance cost gross (SAR 5.32m cost and SAR 0.50m income instead of SAR 4.82m net). The company''s own operating profit excludes
+  the FY2023 SAR 7.0m other expense, which is inside our operating income.'
+- 'Alternative views (we calculate): without the SAR 29.5m credit-loss allowance on AGC receivables, FY2024 EBITDA would be SAR 75.4m (23.1% of revenue);
+  without the FY2025 net credit-loss credit of SAR 29.95m (mainly the release of that allowance), FY2025 EBITDA would be SAR 86.3m (24.3%), or SAR 86.7m
+  (24.4%) excluding only the SAR 29.5m release. The FY2025 net line equals the SAR 29.5m release plus SAR 0.45m, while the trade-receivable note shows a
+  SAR 0.45m net charge; we keep the line as printed. Without the FY2023 SAR 7.0m payment for the partner''s share, FY2023 EBITDA would be SAR 122m. Neither
+  item is called non-recurring, so both stay in EBITDA excluding one-offs.'
+- 'EBITDA excluding one-offs (we calculate): SAR 228.1m (45.4% of revenue) FY2022, 114.0m (28.9%) FY2023, 45.9m (14.0%) FY2024, 116.2m (32.8%) FY2025, 66.0m
+  (24.7%) 9M 2025 and 68.9m (22.0%) 9M 2026. Removed: equipment disposal results, the FY2023 waived accrual (SAR 0.70m) and the 9M 2026 AGC France waiver
+  income (SAR 36.0m). Kept: credit losses, support income (SAR 1.5m FY2024, 1.3m FY2025), HRDF grants and FX in other income. Net profit is not adjusted.'
+- 'Finance costs: FX charges inside finance costs (FY2022 SAR 0.22m, FY2023 SAR 1.40m, FY2024 SAR 0.70m) are outside our operating income; FX in other income
+  (FY2025 gain SAR 0.38m, 9M 2026 loss SAR 1.28m) is inside it, as the filings do not split it by balance. Borrowing costs capitalised on the second line
+  were SAR 0.71m in FY2025 and SAR 7.56m in 9M 2026. Finance income (deposits) is not printed in the 9M interims.'
+- 'Minority interests are the 40% of the casting foundry held by Al Esra, so attributable profit is above net profit (FY2024: net loss SAR 3.6m, attributable
+  profit SAR 1.3m). AGC is 100% owned.'
+- 'IMPAIR_CF holds asset write-offs: construction in progress SAR 0.88m in FY2025 and SAR 0.87m in 9M 2026 (the cash-flow line for disposals and write-offs,
+  SAR 0.88m, less the SAR 0.01m disposal loss counted as a one-off). Gross profit is after depreciation in cost of revenue (SAR 38.6m in FY2023). 9M 2026
+  DA_CF includes amortisation of intangibles (SAR 1.54m), added in stage A.'
+- 'Related-party sales: the revenue note gives sales to related parties of SAR 77.9m (FY2022), 60.8m (FY2023) and 54.9m (FY2024); the FY2025 related-party
+  note gives sales to AGC of SAR 63.1m (FY2024) and 66.4m (FY2025). After 26 Nov 2025 these sales are eliminated on consolidation.'

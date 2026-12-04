@@ -1,0 +1,287 @@
+ticker: '4141'
+headline: >-
+  Al Omran has made attributable losses in every period since FY2022. Revenue peaked at SAR 142.0m in FY2024, then fell 17.7% to SAR
+  116.8m in FY2025 and 9.0% to SAR 89.5m in 9M 2026, when industrial sales more than halved. EBITDA fell to SAR 0.8m in 9M 2026 (SAR
+  8.2m) after a SAR 4.4m credit-loss charge, and the attributable loss was SAR 9.8m (SAR 1.5m). The 2026 Q3 interim adds a going-concern
+  paragraph (lower volumes, negative operating cash flow, slow collections), without a material uncertainty. Debt rose to SAR 49.1m,
+  plus SAR 1.7m of interest-free funding from a related company. The SAR 60m rights issue of 2023 cut debt and paid for a new plant
+  in Sudair (SAR 26.6m), whose output is not disclosed.
+lfl_basis:
+  definition_used: >-
+    Standard bridge on IFRS revenue as reported. Al Omran (household and electrical products, metal kitchens) and its 70% plastics subsidiary
+    are both Saudi and were held throughout; there were no acquisitions, disposals or discontinued operations, no foreign operations
+    and no hyperinflation, so perimeter, FX and hyperinflation are none identified. The FY2022 restatement (note 28) did not change
+    revenue. New capacity is not determinable: the Sudair industrial complex (SAR 26.6m) went into property, plant and equipment in
+    2025, but its output is not given. Organic growth equals reported growth: +2.8% (FY2023), +8.8% (FY2024), -17.7% (FY2025) and -9.0%
+    (9M 2026).
+  perimeter_changes: []
+  capacity_changes:
+  - event: >-
+      Sudair industrial complex: SAR 16.5m spent in 2024 and SAR 10.1m in 2025, transferred to PP&E (SAR 26.6m) in 2025
+    date: 2024-2025
+    effect: revenue not disclosed (not determinable)
+    source: 4141_ALOMRAN/2025_Annual_filed2026-04-08.pdf p.30
+  fx_exposure: >-
+    None identified: the 2026 Q3 interim states all sales are in Saudi Arabia; the annuals say export sales are below the IFRS 8 thresholds
+    and give no split.
+  price_volume_support: >-
+    Partly: the 2026 Q3 interim says the 9M 2026 loss came mainly from lower sales volumes, partly offset by higher average selling
+    prices of some products. No volumes or prices are given.
+  confidence: >-
+    High for perimeter, FX, hyperinflation and accounting steps (none identified); new capacity not determinable.
+  uncertain: >-
+    How much of the 2025-2026 fall is volume and how much price; whether the Sudair plant has started to add revenue.
+price_volume:
+- period: FY2023 vs FY2022
+  text: >-
+    Revenue rose SAR 3.5m (+2.8%): commercial (trading) sales rose to SAR 82.4m (SAR 64.1m) while industrial sales fell to SAR 48.0m
+    (SAR 62.9m). No volumes or prices are given.
+  basis: disclosed (segments); split not determinable
+  confidence: Medium (scanned filings)
+  source: 4141_ALOMRAN/2024_Annual_filed2025-04-09.pdf p.36; 4141_ALOMRAN/2023_Annual_filed2024-04-14.pdf p.34
+  refs:
+  - 4141-FY2023-REV
+  - 4141-FY2022-REV
+- period: FY2024 vs FY2023
+  text: >-
+    Revenue rose SAR 11.5m (+8.8%). By the segment note, industrial rose to SAR 56.7m and commercial to SAR 85.2m; the revenue note
+    gives the opposite split.
+  basis: disclosed (segments, inconsistent notes); split not determinable
+  confidence: Low for the segment split
+  source: 4141_ALOMRAN/2025_Annual_filed2026-04-08.pdf p.37, p.39
+  refs:
+  - 4141-FY2024-REV
+  - 4141-FY2023-REV
+- period: FY2025 vs FY2024
+  text: >-
+    Revenue fell SAR 25.1m (-17.7%): commercial to SAR 65.7m (SAR 85.2m) and industrial to SAR 51.2m (SAR 56.7m).
+  basis: disclosed (segments); split not determinable
+  confidence: Medium (Arabic-numeral statements)
+  source: 4141_ALOMRAN/2025_Annual_filed2026-04-08.pdf p.39
+  refs:
+  - 4141-FY2025-REV
+  - 4141-FY2024-REV
+- period: 9M 2026 vs 9M 2025
+  text: >-
+    Revenue fell SAR 8.9m (-9.0%): industrial to SAR 18.8m (SAR 40.8m) while commercial rose to SAR 70.7m (SAR 57.7m). The company says
+    volumes fell and average selling prices of some products rose; Q3 2026 revenue was SAR 35.2m against SAR 23.9m.
+  basis: disclosed (segments; direction of volume and price stated); split not determinable
+  confidence: Medium
+  source: 4141_ALOMRAN/2026_Q3_filed2026-11-12.pdf p.5, p.8, p.17-18
+  refs:
+  - 4141-9M2026-REV
+  - 4141-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: >-
+      Revenue +2.8% to SAR 130.4m, but gross profit fell 43.7% to SAR 19.5m; gross margin 15.0% (27.3%), as low-margin trading grew
+      and industrial sales fell, and cost of sales carried a SAR 1.2m inventory provision. G&A rose to SAR 10.7m (SAR 7.4m), the end-of-service
+      charge to SAR 3.5m (SAR 0.7m) and a SAR 1.0m credit-loss charge was booked. Our operating income was -SAR 5.4m (SAR 12.0m) and
+      EBITDA -SAR 0.9m (SAR 15.2m); EBITDA margin -0.7%. One-offs: a SAR 0.24m lease-settlement gain (FY2022 had a SAR 0.3m zakat-assessment
+      provision); excluding them we calculate EBITDA of -SAR 1.2m (SAR 15.5m). Finance costs doubled to SAR 6.6m. Attributable loss
+      SAR 13.9m (profit SAR 5.8m); net margin -10.7%; ROE -10.1%. Operating cash flow -SAR 7.8m; the SAR 60m rights issue lifted cash
+      to SAR 42.9m.
+    source: >-
+      4141_ALOMRAN/2023_Annual_filed2024-04-14.pdf p.9, p.11, p.34; 4141_ALOMRAN/2024_Annual_filed2025-04-09.pdf p.9, p.36
+    refs:
+    - 4141-FY2023-REV
+    - 4141-FY2022-REV
+    - 4141-FY2023-GP
+    - 4141-FY2022-GP
+    - 4141-FY2023-OPINC
+    - 4141-FY2023-EBITDA_C
+    - 4141-FY2022-EBITDA_C
+    - 4141-FY2023-FIN_COST
+    - 4141-FY2023-NI_ATTR
+    - 4141-FY2023-CFO
+    - 4141-FY2023-CASH
+  - period: FY2024
+    driver: >-
+      Revenue +8.8% to SAR 142.0m. Gross profit +39.7% to SAR 27.3m; gross margin 19.2%, with no inventory provision or credit-loss
+      charge. Selling costs rose to SAR 15.8m (SAR 14.4m) and G&A fell to SAR 9.8m (SAR 10.7m). Our operating income was SAR 3.0m and
+      EBITDA SAR 8.6m; EBITDA margin 6.0%. One-offs: a SAR 0.47m asset-sale gain and a SAR 0.33m charge for the final 2014-2018 zakat
+      assessment above the provision held; excluding them we calculate EBITDA of SAR 8.4m. Other income (SAR 1.7m) also holds deposit
+      income, not printed separately. Finance costs fell to SAR 4.0m as debt was cut to SAR 17.8m (SAR 42.0m). Attributable loss SAR
+      3.5m; net margin -2.5%; ROE -2.2%. Operating cash flow SAR 20.0m as inventories fell by SAR 24.3m; capex SAR 20.0m, mostly the
+      Sudair complex.
+    source: >-
+      4141_ALOMRAN/2024_Annual_filed2025-04-09.pdf p.9, p.11, p.32; 4141_ALOMRAN/2025_Annual_filed2026-04-08.pdf p.9, p.30
+    refs:
+    - 4141-FY2024-REV
+    - 4141-FY2024-GP
+    - 4141-FY2024-OPINC
+    - 4141-FY2024-EBITDA_C
+    - 4141-FY2024-FIN_COST
+    - 4141-FY2024-NI_ATTR
+    - 4141-FY2024-CFO
+    - 4141-FY2024-CAPEX
+    - 4141-FY2024-DEBT
+  - period: FY2025
+    driver: >-
+      Revenue -17.7% to SAR 116.8m, with both segments lower. Gross profit -9.7% to SAR 24.6m; gross margin 21.1%, after a SAR 0.44m
+      inventory provision. Our operating income was -SAR 0.9m and EBITDA SAR 4.8m; EBITDA margin 4.1%. There were no one-offs. Finance
+      costs were SAR 4.2m. Zakat rose to SAR 3.4m, including SAR 0.76m of differences assessed for 2023-2024 (below profit before zakat).
+      Attributable loss SAR 8.3m; net margin -7.1%; ROE -5.4%. Operating cash flow was -SAR 11.1m, including SAR 1.75m of instalments
+      on the old zakat assessment, and debt rose to SAR 36.6m.
+    source: 4141_ALOMRAN/2025_Annual_filed2026-04-08.pdf p.9, p.11, p.30, p.36, p.39
+    refs:
+    - 4141-FY2025-REV
+    - 4141-FY2025-GP
+    - 4141-FY2025-OPINC
+    - 4141-FY2025-EBITDA_C
+    - 4141-FY2025-FIN_COST
+    - 4141-FY2025-ZAKAT_TAX
+    - 4141-FY2025-NI_ATTR
+    - 4141-FY2025-CFO
+    - 4141-FY2025-DEBT
+  - period: 9M2026
+    driver: >-
+      Revenue -9.0% to SAR 89.5m: industrial sales fell to SAR 18.8m (SAR 40.8m) while trading rose to SAR 70.7m. Gross profit -24.7%
+      to SAR 17.3m; gross margin 19.3% (23.3%), after a SAR 1.2m inventory provision. A SAR 4.4m credit-loss charge (nil in 9M 2025)
+      reflects slow customer payments, and PP&E depreciation rose to SAR 3.6m (SAR 2.2m) with the Sudair complex in use. Our operating
+      income was -SAR 4.7m (SAR 4.0m) and EBITDA SAR 0.8m (SAR 8.2m); EBITDA margin 0.9% (8.3%). One-offs: a SAR 0.21m lease-termination
+      gain and a SAR 0.01m asset-sale gain; excluding them we calculate EBITDA of SAR 0.6m. Finance costs rose to SAR 3.5m (SAR 2.9m).
+      Attributable loss SAR 9.8m (SAR 1.5m); net margin -11.0%; ROE -9.2% (annualised). Operating cash flow -SAR 4.6m; debt SAR 49.1m.
+    source: 4141_ALOMRAN/2026_Q3_filed2026-11-12.pdf p.5, p.7-8, p.12, p.16-18
+    refs:
+    - 4141-9M2026-REV
+    - 4141-9M2025-REV
+    - 4141-9M2026-GP
+    - 4141-9M2026-OPINC
+    - 4141-9M2026-EBITDA_C
+    - 4141-9M2025-EBITDA_C
+    - 4141-9M2026-FIN_COST
+    - 4141-9M2026-NI_ATTR
+    - 4141-9M2026-CFO
+    - 4141-9M2026-DEBT
+  one_offs:
+  - item: 'Provision expense for contingent liabilities: prior-year zakat assessments (loss)'
+    period: FY2022
+    amount_sar_m: 0.3
+    line: Separate line above profit before zakat
+    source: 4141_ALOMRAN/2022_Annual_filed2023-04-09.pdf p.9, p.11
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Gain on settlement of lease obligations
+    period: FY2023
+    amount_sar_m: 0.245
+    line: Not named; cash-flow adjustment
+    source: 4141_ALOMRAN/2023_Annual_filed2024-04-14.pdf p.11, p.26
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: >-
+      Provision expense for contingent liabilities: final 2014-2018 zakat assessment above the provision held (loss)
+    period: FY2024
+    amount_sar_m: 0.333
+    line: Separate line above profit before zakat (note 19)
+    source: 4141_ALOMRAN/2024_Annual_filed2025-04-09.pdf p.9, p.32
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Gain on sale of property, plant and equipment
+    period: FY2024
+    amount_sar_m: 0.47
+    line: Other income; cash-flow adjustment "Capital Gains"
+    source: 4141_ALOMRAN/2024_Annual_filed2025-04-09.pdf p.11
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Gain on termination of lease contracts
+    period: 9M2026
+    amount_sar_m: 0.208
+    line: Other income (note 16)
+    source: 4141_ALOMRAN/2026_Q3_filed2026-11-12.pdf p.7, p.12, p.16
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of property, plant and equipment
+    period: 9M2026
+    amount_sar_m: 0.009
+    line: Other income (note 16)
+    source: 4141_ALOMRAN/2026_Q3_filed2026-11-12.pdf p.7, p.16
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+developments:
+- date: '2023-11-08'
+  category: financing
+  text: >-
+    The EGM approved a SAR 60m rights issue, doubling capital to SAR 120m (costs SAR 2.9m in 2023 and SAR 0.6m in 2024). Debt fell from
+    SAR 42.0m to SAR 17.8m in 2024.
+  source: 4141_ALOMRAN/2024_Annual_filed2025-04-09.pdf p.30; 4141_ALOMRAN/2023_Annual_filed2024-04-14.pdf p.11
+- date: '2024'
+  category: event
+  text: >-
+    ZATCAs final zakat assessment for 2014-2018 was SAR 2.63m; SAR 0.33m above the provision was charged to profit and the rest paid
+    from the provision in instalments.
+  source: 4141_ALOMRAN/2024_Annual_filed2025-04-09.pdf p.32
+- date: 2024-2025
+  category: operations
+  text: >-
+    Built a new industrial complex in Sudair (production lines, ovens and workers housing), transferred to PP&E at SAR 26.6m in 2025.
+  source: 4141_ALOMRAN/2025_Annual_filed2026-04-08.pdf p.30
+- date: '2025-12-31'
+  category: event
+  text: >-
+    The 70% subsidiary Al-Omran Plastic Industries had accumulated losses of SAR 3.2m, more than half its capital; its partners resolved
+    to keep it going and fund it.
+  source: 4141_ALOMRAN/2025_Annual_filed2026-04-08.pdf p.12
+- date: '2026'
+  category: financing
+  text: >-
+    Abaad Real Estate Investment (under common control) provided SAR 2.9m of interest-free funding repayable on demand, of which SAR
+    1.25m was repaid by 30 September 2026.
+  source: 4141_ALOMRAN/2026_Q3_filed2026-11-12.pdf p.14
+- date: 2026-11
+  category: event
+  text: >-
+    The 2026 Q3 interim includes a going-concern note: 9M loss before zakat of SAR 8.2m, negative operating cash flow and slow collections;
+    management relies on a board-approved plan and states the group can meet its obligations. The new auditor (Sultan Ahmed Alshubaily)
+    gave an unmodified review conclusion.
+  source: 4141_ALOMRAN/2026_Q3_filed2026-11-12.pdf p.3, p.8
+what_it_means:
+  improved: >-
+    The 2023 rights issue strengthened the balance sheet (equity SAR 159.5m at end-2023) and paid for the Sudair plant; FY2024 gross
+    profit recovered 39.7% and debt fell to SAR 17.8m.
+  weakened: >-
+    Revenue fell 17.7% in FY2025 and 9.0% in 9M 2026, EBITDA fell to SAR 0.8m in 9M 2026, and losses have cut equity from SAR 159.5m
+    (FY2023) to SAR 138.0m. Receivables are collected slowly (a SAR 4.4m credit-loss charge in 9M 2026) and debt rose to SAR 49.1m,
+    plus related-company funding; the 2026 Q3 interim carries a going-concern paragraph.
+  why: >-
+    Volumes fell, especially in the industrial segment, while overheads, depreciation of the new plant and finance costs stayed; higher
+    prices on some products only partly offset this. One-offs are too small to change the picture.
+  uncertain: >-
+    Whether the Sudair plant will lift industrial sales; whether collections improve as the boards plan assumes; the segment split for
+    FY2024 (the notes disagree).
+confidence_overall: Medium
+data_notes:
+- >-
+  PDF only (no XBRL): every figure is read from the PDFs. The FY2022 and FY2023 annuals are fully scanned, the FY2025 statements are
+  printed in Arabic-Indic numerals (read from the rendered pages) and the interim statements are images; each value was checked against
+  printed subtotals and totals.
+- >-
+  FY2022 was restated in the FY2023 annual (note 28, p.36): cost of sales SAR 92.10m to SAR 92.25m (gross profit SAR 34.83m to SAR 34.68m),
+  finance costs SAR 3.26m to SAR 3.39m (end-of-service interest added), debt SAR 45.62m to SAR 44.35m and operating cash flow SAR 7.69m
+  to SAR 8.95m (accrued financing charges of SAR 1.26m moved to accruals). FY2021 debt still includes accrued charges.
+- >-
+  Finance costs in the annuals include end-of-service interest (SAR 0.12m, 0.35m, 0.42m, 0.47m in FY2022-FY2025); the interims leave
+  it out, so 9M finance costs are not on the same basis. FIN_INC is printed only for FY2025 and 9M 2025 (deposit income SAR 0.06m);
+  earlier deposit income sits in other income and so in our operating income (9M 2024 deposit income was SAR 1.0m).
+- >-
+  Debt is the Riyad Bank Tawarruq facility (SAIBOR + 3%, secured on land). The interest-free, on-demand funding from Abaad Real Estate
+  Investment (net SAR 1.67m at 30 September 2026, inside "due to related party" of SAR 3.74m) is outside DEBT; including it we calculate
+  9M 2026 DEBT of SAR 50.8m and net debt of SAR 55.1m. Net debt / EBITDA is n.m. in the loss-making periods.
+- >-
+  Going concern: the FY2025 annual (note 5-1, p.26) says continuing depends on extra cash flows and the success of the rights issue,
+  with no material doubt; the 2026 Q3 interim (note 1, p.8) adds a going-concern paragraph on the 9M 2026 loss, negative operating cash
+  flow and customers late payments, relying on a board-approved plan. Neither report has a material-uncertainty paragraph.
+- >-
+  EBITDA excluding one-offs (we calculate): FY2022 SAR 15.5m, FY2023 -SAR 1.2m, FY2024 SAR 8.4m, FY2025 SAR 4.8m, 9M 2025 SAR 8.2m,
+  9M 2026 SAR 0.6m. Before the SAR 4.4m credit-loss charge, we calculate 9M 2026 EBITDA of SAR 5.2m. Net profit is not adjusted because
+  the zakat effect is not disclosed.
+- >-
+  Zakat-assessment provisions charged above profit before zakat are one-offs (FY2022 SAR 0.3m; FY2024 SAR 0.33m, the part of the SAR
+  2.63m final 2014-2018 assessment not already provided). The FY2025 zakat differences of SAR 0.76m are inside the zakat charge (below
+  PBT) and are not one-offs.
+- >-
+  Kept in EBITDA: credit losses (SAR 1.0m FY2023, SAR 4.4m 9M 2026) and inventory provisions (SAR 0.15m FY2022, SAR 1.18m FY2023, nil
+  FY2024, SAR 0.44m FY2025, SAR 1.21m 9M 2026). IMPAIR_CF is not printed: there were no impairments of non-financial assets.
+- >-
+  The FY2024 revenue note (industrial SAR 85.2m, commercial SAR 56.7m) and segment note (the reverse) disagree; we use the segment note,
+  which the segment margins support. The plastics subsidiary (70%) has accumulated losses of SAR 3.2m, above half its capital (FY2025
+  note 1).
+- >-
+  Audit: Al Kharashi gave unmodified opinions for FY2022-FY2025 (key audit matters: revenue, inventory). The auditor changed in 2026;
+  the 2026 Q3 review conclusion is unmodified with an other-matter paragraph on the predecessor auditor. The filings make no reference
+  to Nomu.

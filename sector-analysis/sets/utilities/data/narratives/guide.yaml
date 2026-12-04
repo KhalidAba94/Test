@@ -1,0 +1,108 @@
+as_of: 3 December 2026 (filings to 30 September 2026)
+workbook_title: 'Utilities: financial analysis 2022–2026 (6 Saudi Main Market companies)'
+intro: 'Financial analysis of the six Saudi Main Market companies in the Utilities sector (Saudi Electricity, ACWA Power, Marafiq, GASCO, Alkhorayef Water & Power Technologies and Miahona), for FY2022–FY2025
+  and the first nine months of 2026. Built from the ''Tadawul Financials'' archive of Saudi Exchange filings (audited annual and reviewed interim statements, and the exchange''s XBRL renderings), with the
+  method used for the Energy, Banks, SEVEN and Telecom workbooks: every figure traced to its archive file and PDF page, like-for-like bridges, and one-offs with their tax status.'
+coverage_note: 'File-level checks (company name, period, units, assurance) were done inside every file - see Sources. Every core figure was compared with the PDF statements by an analyst, and every disclosed
+  figure was then searched for on its PDF page (Data sheet: PDF match status and manual check).'
+group_word: sector
+overview_note: 'Notes: (1) Saudi Electricity is 83% of sector revenue and 87% of net debt, so the sector columns mostly show its figures; the ''excluding the largest company'' block shows the other five.
+  (2) Saudi Electricity''s SAR 173.6bn government Mudaraba is kept in equity, as printed, and its profit is before the Mudaraba''s return (SAR 9.0bn in FY2025); counting the Mudaraba as debt would raise
+  its net debt to SAR 424.4bn at 30 Sep 2026. (3) Marafiq''s FY2023 onwards are restated (note 34) and FY2022 is as originally reported, so Marafiq''s FY2023 growth mixes two bases. (4) FY2024 EBITDA carries
+  large one-off charges (Saudi Electricity''s SAR 5.7bn fuel settlement and SAR 1.5bn true-up of 2022 revenue); see ''EBITDA excl. identified one-offs''.'
+sections:
+- heading: 'Start here: the five rules behind every number'
+  lines:
+  - Full years (FY2022–FY2025) and the 2026 year-to-date (9M 2026 = 1 January to 30 September) are always shown apart. 9M 2026 is compared only with 9M 2025, never with a full year.
+  - 'Each year uses the latest restated figure: the comparative in the most recent filing that shows that year. Where this differs from what was first reported, the figure is marked R (restated) in the
+    Data sheet and in a cell comment, the originally reported value is shown where the archive holds it, and the Restatements sheet gives the reason.'
+  - 'Sector totals and ratios are built from summed company figures: a sector EBITDA margin is total EBITDA ÷ total revenue, not an average of company margins. Sector totals are simple sums of listed companies,
+    not consolidated accounts.'
+  - 'Sector growth uses a matched sample: only companies with figures in both periods. Each totals block shows how many companies the revenue total covers in each period; a comment names any left out.'
+  - Like-for-like growth separates the existing business from acquisitions, disposals, currency and new capacity. Where the filings do not allow this, it says 'not determinable' instead of guessing.
+- heading: Periods
+  lines:
+  - Compound annual growth (CAGR) 2022–25 = (FY2025 ÷ FY2022)^(1/3) − 1, i.e. three years of compounding. The sector's CAGR uses the companies with figures in every year 2022–2025; a company whose span
+    includes a short year shows its CAGR as 'n.m.'. A 2022–26 CAGR needs full-year 2026 results (expected Feb–Apr 2027) and is not shown.
+  - Growth and CAGR are 'n.m.' (not meaningful) when the starting value is zero, negative or below SAR 10m, or when a profit turns into a loss. Margins are 'n.m.' when revenue is below SAR 10m (e.g. an
+    investment holding with almost no revenue). Return on equity is 'n.m.' when average equity is zero or negative, and net debt / EBITDA is 'n.m.' when (annualised) EBITDA is negative or below SAR 10m.
+  - 9M ratios that divide by a balance-sheet amount (ROE) and net debt ÷ EBITDA are annualised (× 12/9; a short financial year × 12 / its months). Income figures in the tables are never annualised.
+  - All six companies report to 31 December. The reporting period of every XBRL file was read from inside the file, not from its name; files whose name and content disagree are flagged on the Sources sheet.
+- heading: Numbers and labels
+  lines:
+  - 'Units: SAR million unless stated. Filings in SAR or SAR ''000 were converted using the rounding level declared in each filing, then checked against the next year''s comparatives to catch unit errors.'
+  - Hover over a figure with a red corner (a cell comment) to see why it is restated, how it was calculated, or which companies a total leaves out. The Data sheet lists every figure with its source file,
+    XBRL row or PDF page, provenance and the checks made against the PDF.
+  - Sector totals and ratios carry a comment naming the companies left out; the 'companies in the total' row and the 'Companies (FY2025)' column give the counts.
+  - 'Provenance (Data sheet and comments): D = disclosed as printed; R = restated comparative from a later filing (the original value is shown); C = calculated by us (formula shown). Figures taken from
+    a PDF where the XBRL file was missing, unreadable or mis-tagged carry the PDF page.'
+  - A blank cell means the figure is not available; missing figures are never filled with zeros or estimates. A true zero (e.g. no borrowings) shows as 0.0. 'n.m.' = not meaningful (see Periods); 'n.a.'
+    = a sector figure (total, growth, ratio, share or concentration) is not shown because the companies that report it make up less than 75% of the sector's FY2025 revenue; 'not determinable' = the filings
+    do not allow a like-for-like step to be measured; 'not assessed' = no bridge entry was made for that step.
+  - Amounts are shown with one decimal (SAR m); the commentary rounds amounts above SAR 100m to whole numbers.
+  - Yellow cells are partial-year (9M) figures.
+- heading: Reading the sector sheet
+  lines:
+  - '1. Totals: summed company figures for the sector, with growth on a matched sample and the 2022–25 CAGR; the ratios below are ratios of the totals.'
+  - '2. Excluding the largest company: the same block without the sector''s largest company by FY2025 revenue (named in the block''s title), so a reader can see whether one company drives the sector.'
+  - '3. Contribution: each company''s share of the sector total, and its contribution to sector growth in percentage points (its change ÷ the sector''s prior-period total); contributions add up to sector
+    growth.'
+  - 'Concentration (HHI): the sum of squared revenue shares × 10,000; above 2,500 is highly concentrated, 10,000 = one company.'
+  - 'YTD change: 9M 2026 against 9M 2025 for the same companies.'
+- heading: Reported vs like-for-like growth
+  lines:
+  - Reported growth − perimeter (acquisitions/disposals) − FX translation − hyperinflation − accounting/presentation changes = organic growth.
+  - Organic growth − revenue from new capacity added in the period = like-for-like growth of the existing business.
+  - Price, tariff and rate changes in the existing business are part of like-for-like growth. They are not treated as non-organic.
+  - The Saudi riyal is pegged to the US dollar, so FX is nil for SAR and USD business; it matters only for operations in other currencies (e.g. ACWA Power's projects outside Saudi Arabia).
+  - Each adjustment shows its basis (disclosed, calculated, estimated, none identified, not determinable), its source page and a confidence level. 'None identified' means the filings show there was nothing
+    (e.g. a single Saudi entity has no FX step); it is never assumed.
+  - 'New capacity: for utilities, revenue from plants, networks or concessions that started operating in the period is separated from the existing business only where the filings give it (e.g. a new plant''s
+    revenue or capacity). Otherwise the new-capacity step is ''not determinable''; capacity and volume figures are quoted where the filings give them.'
+- heading: Measures
+  lines:
+  - 'All six companies: IFRS revenue; gross profit where the income statement shows it; operating income on one definition (profit before zakat and tax + finance costs − finance income − share of associates);
+    EBITDA calculated the same way for every company (operating income + depreciation and amortisation including right-of-use assets + impairments of non-financial assets, from the cash-flow statement);
+    net profit attributable; operating cash flow; capex (property, plant, equipment and intangibles); free cash flow = operating cash flow − capex; borrowings, lease liabilities, cash, short-term bank deposits
+    and net debt (borrowings + lease liabilities − cash − short-term bank deposits).'
+  - 'Operating income includes items some companies print below their own operating profit (FX differences, fair-value results on investments, disposal gains). One-offs: items the filing calls non-recurring,
+    and items clearly outside normal operations (disposal gains and losses on property, investments or businesses; insurance and compensation receipts; IPO and listing costs; fair-value results on financial
+    investments; FX differences on financing balances), are listed in the One_offs register and removed in ''EBITDA excl. identified one-offs''. Small items that recur in normal operations (equipment disposals,
+    lease modifications, write-offs) are not one-offs.'
+  - Operating cash flow is as reported; companies differ on whether interest paid sits in operating or financing cash flow, and lease payments are financing cash flows under IFRS 16, so free cash flow is
+    before lease payments. The company's data notes state the basis where the filing makes it clear.
+  - Utilities lease land, buildings and equipment under IFRS 16, so EBITDA is before those lease costs and net debt includes lease liabilities; net debt ÷ EBITDA is on that basis for every company. Borrowings
+    include project-finance loans of consolidated projects, recourse or not; borrowings and lease liabilities are shown on separate lines, so a borrowings-only view can be read from each company page.
+  - 'Gross margin is shown where the income statement presents gross profit; companies differ on whether depreciation sits in cost of revenue, and each company''s data notes say which. Service concessions
+    (IFRIC 12): AWPT and Miahona book construction of concession plants inside revenue at a low margin, and finance income on concession receivables below operating income; construction spend counts as
+    capex, so free cash flow is after it (Miahona: additions to concession receivables added to capex; AWPT: the build-up already sits in operating cash flow). Equity-like instruments and government balances
+    are kept as printed: Saudi Electricity''s government Mudaraba instrument (SAR 173.6bn at 31 Dec 2025) is in equity, its profit is before the Mudaraba''s return, and its balances owed to the government
+    sit outside borrowings; the company page gives the amounts and the alternative views.'
+  - Operating measures (electricity sold, generation, power and water capacity, customers, segment revenue) are quoted only where they appear in the filings in the archive.
+- heading: How the figures were checked
+  lines:
+  - 'Stage 1, by analysts: every core figure of every company and period was compared with the audited or reviewed PDF statements, page by page (842 checks, about 140 per company). Scanned pages were read
+    by OCR and checked against printed subtotals or by eye. 666 matched as they were, 53 were corrected and 56 added where the exchange''s XBRL file was wrong or missing, and 67 were ''not applicable''
+    or ''not printed'' for that company (e.g. no gross profit line). Each correction cites its file and page (Data sheet).'
+  - 'Stage 2, automatic: every disclosed figure (767) was searched for on its PDF page, including the OCR text of scanned pages, and the line it was found on was compared with the figure''s label. Of the
+    222 calculated figures, 222 were recomputed from their inputs and all reproduce.'
+  - 'Stage 3, manual: the 296 figures the search could not place, or found on a line with a different label, were matched to the stage 1 page checks: 296 confirmed.'
+  - Calculated figures (operating income, EBITDA, free cash flow, net debt, ratios) are recomputed from their inputs; sector totals and ratios on the sector sheet are live Excel formulas over the company
+    figures and were checked against an independent calculation.
+- heading: Confidence
+  lines:
+  - 'High: company-disclosed amount or simple arithmetic on audited/reviewed figures.'
+  - 'Medium: disclosed inputs combined with one stated assumption.'
+  - 'Low: proxies or management commentary without amounts.'
+  - 'Not determinable: disclosure is insufficient, so no number is shown.'
+- heading: Codes used in the Data, Sources and Coverage sheets
+  lines:
+  - 'Provenance: D = disclosed as printed in the filing used; R = restated comparative from a later filing; C = calculated by us (formula in ''location'').'
+  - 'PDF match status / how traced: text_statement or text_other = the value was found on a text page of the PDF (statement page or a note); ocr_statement or ocr_other = found on an image page by OCR; pdf_override_confirmed
+    = the value was taken from the PDF page and found there again; pdf_override_page = taken from the PDF page, not re-found by search (e.g. a sum of printed lines); components_found = a sum whose parts
+    were all found; later_filing = printed as a comparative in a later filing; calculated_ok = a calculated figure recomputed from its inputs; too_small or not_found = not placed by the search (then confirmed
+    by hand, see the next column).'
+  - 'Manual check: confirmed (p. X of file) = the value was compared with that page by an analyst; confirmed_components = the parts were compared; confirmed_nil = the page shows no such item; accepted_limitation
+    = no PDF in the archive presents the figure (XBRL only).'
+  - 'Sources status: used = the file was read and used; used-with-flag = used, with a note (e.g. scanned pages or a name not found in the text layer); flagged = the exchange''s label or symbol differs from
+    the file''s own content, explained in read_note.'

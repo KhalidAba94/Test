@@ -1,0 +1,683 @@
+# Evidence from Alkhorayef Water and Power Technologies Company (AWPT) filings. Facts only; page = physical PDF page;
+# amounts in SAR m (filings are in SAR) unless the quote shows otherwise. The FY2023 annual's text layer is garbled and was read
+# by OCR; the primary statements of the FY2024 and FY2025 annuals and the 2025 Q3 interim are scanned (stage A OCR, checked against subtotals).
+ticker: '2081'
+company: Alkhorayef Water and Power Technologies Company (AWPT)
+perimeter_changes:
+- event: Erwaa Water Company (EWC) established; AWPT 49%, equity-accounted associate
+  type: new_subsidiary
+  date: '2022'
+  consideration: 0.2
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2022
+  unit: SAR m
+  source: 2081_AWPT/2022_Annual_filed2023-03-22.pdf
+  page: 31
+  quote: The Company has paid SR 245,000 representing 49% of share capital to EWC.
+  note: Associate, not consolidated; AWPT bills EWC for O&M work (revenue from EWC SAR 12.4m in FY2024, SAR 46.7m in FY2025, SAR 67.9m in
+    9M 2026; FY2025 annual p.44, 2026 Q3 interim p.27).
+- event: The Fifth Package Development Company for Environmental Services established (100%); first consolidated subsidiary, so FY2023 is
+    the first consolidated year
+  type: new_subsidiary
+  date: '2023-10-09'
+  consideration: 0.1
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2023
+  unit: SAR m
+  source: 2081_AWPT/2023_Annual_filed2024-03-25.pdf
+  page: 12
+  quote: '* The subsidiary has not yet commenced its operations.'
+  note: 'No revenue in FY2023 (not operating); the FY2022 statements are standalone (FY2022 annual p.1, p.3: "financial statements of Alkhorayef
+    Water and Power Technologies Company").'
+- event: Innovative Water Transport Development Company (IWTD) established with Cobra Group; AWPT 50%, joint venture (equity-accounted)
+  type: new_subsidiary
+  date: '2023-10-26'
+  consideration: 0.05
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2024
+  unit: SAR m
+  source: 2081_AWPT/2025_Annual_filed2026-04-06.pdf
+  page: 27
+  quote: IWTD is a joint venture in which the Company has a 50% ownership interest.
+  note: Not consolidated. AWPT executes IWTD's Rayis-Rabigh EPC works through a 50% joint operation with Tedagua and books its share as revenue
+    (from IWTD SAR 204.3m in FY2024, SAR 562.9m in FY2025).
+- event: Unincorporated joint operation with Tedagua (50%) for the engineering, procurement and construction of the Rayis-Rabigh project
+    for IWTD
+  type: new_subsidiary
+  date: '2024'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2024
+  unit: SAR m
+  source: 2081_AWPT/2025_Annual_filed2026-04-06.pdf
+  page: 14
+  quote: During 2024, the Company entered into an unincorporated joint operation with Branch of Tecnicas De Desalinizacion De Aguas S.A
+  note: Proportionately included (50%). Contract work won by the existing business, not an acquisition; treated as part of the existing business
+    in the bridge.
+- event: The Sixth Package (21 January 2024) and Seventh Package (3 July 2024) Development Companies for Environmental Services established
+    (100%)
+  type: new_subsidiary
+  date: '2024'
+  consideration: 0.2
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2024
+  unit: SAR m
+  source: 2081_AWPT/2026_Q3_filed2026-11-10.pdf
+  page: 10
+  quote: 'The Company has the following wholly owned subsidiaries:'
+  note: Project companies set up by AWPT (start-ups, no acquired revenue). The FY2025 annual (p.51) says the Seventh Package held interest
+    rate swaps of SAR 492m notional at end-2025, but the 2026 Q3 interim (p.19) shows nil at that date and SAR 447.4m at 30 September 2026;
+    subsidiary senior debt SAR 210.5m at 30 September 2026, nil at end-2025 (2026 Q3 interim p.23).
+- event: Masar Logistics Company (20 May 2026) and AWPT Development Holding Company (28 July 2026) established (100%)
+  type: new_subsidiary
+  date: '2026'
+  consideration: 1.0
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: 9M2026
+  unit: SAR m
+  source: 2081_AWPT/2026_Q3_filed2026-11-10.pdf
+  page: 10
+  quote: Masar Logistics Company 20 May 2026 Cargo road freight transportation 500,000
+  note: Start-ups; no acquired revenue. The Iraq branch (established 12 September 2022) is not operational (same page).
+segments:
+- period: FY2022
+  segment: Water
+  basis: operating
+  revenue: 353.8
+  profit: 97.1
+  unit: SAR m
+  source: 2081_AWPT/2022_Annual_filed2023-03-22.pdf
+  page: 53
+  note: Standalone company; profit = gross profit (revenue less cost of revenue). Water networks SAR 148.8m (p.46).
+- period: FY2022
+  segment: Wastewater
+  basis: operating
+  revenue: 192.9
+  profit: 31.0
+  unit: SAR m
+  source: 2081_AWPT/2022_Annual_filed2023-03-22.pdf
+  page: 53
+- period: FY2022
+  segment: Integrated Water Solutions
+  basis: operating
+  revenue: 275.4
+  profit: 56.9
+  unit: SAR m
+  source: 2081_AWPT/2022_Annual_filed2023-03-22.pdf
+  page: 53
+  note: Profit is after the SAR 2.1m share of the EWC associate loss; gross profit SAR 59.0m (FY2023 annual p.53).
+- period: FY2023
+  segment: Water
+  basis: operating
+  revenue: 1105.6
+  profit: 199.5
+  unit: SAR m
+  source: 2081_AWPT/2024_Annual_filed2025-03-24.pdf
+  page: 46
+  note: Restated (expected penalties of SAR 29.5m deducted from revenue, note 36); profit = gross profit. First reported SAR 1,135.1m (FY2023
+    annual p.46); the FY2023 annual segment note (p.53) swaps the Water and Integrated Water Solutions headings for 2023, while its revenue
+    note (p.47) shows Water as the larger.
+- period: FY2023
+  segment: Wastewater
+  basis: operating
+  revenue: 255.8
+  profit: 30.6
+  unit: SAR m
+  source: 2081_AWPT/2024_Annual_filed2025-03-24.pdf
+  page: 46
+- period: FY2023
+  segment: Integrated Water Solutions
+  basis: operating
+  revenue: 318.4
+  profit: 34.0
+  unit: SAR m
+  source: 2081_AWPT/2024_Annual_filed2025-03-24.pdf
+  page: 46
+- period: FY2024
+  segment: Water
+  basis: operating
+  revenue: 950.6
+  profit: 76.0
+  unit: SAR m
+  source: 2081_AWPT/2025_Annual_filed2026-04-06.pdf
+  page: 56
+  note: Net of expected penalties (SAR 89.1m in total in FY2024); profit = gross profit.
+- period: FY2024
+  segment: Wastewater
+  basis: operating
+  revenue: 693.0
+  profit: 312.0
+  unit: SAR m
+  source: 2081_AWPT/2025_Annual_filed2026-04-06.pdf
+  page: 56
+- period: FY2024
+  segment: Integrated Water Solutions
+  basis: operating
+  revenue: 308.5
+  profit: -3.7
+  unit: SAR m
+  source: 2081_AWPT/2025_Annual_filed2026-04-06.pdf
+  page: 56
+- period: FY2025
+  segment: Water
+  basis: operating
+  revenue: 1183.8
+  profit: 46.6
+  unit: SAR m
+  source: 2081_AWPT/2025_Annual_filed2026-04-06.pdf
+  page: 56
+- period: FY2025
+  segment: Wastewater
+  basis: operating
+  revenue: 964.9
+  profit: 403.5
+  unit: SAR m
+  source: 2081_AWPT/2025_Annual_filed2026-04-06.pdf
+  page: 56
+  note: Includes IFRIC 12 concession revenue (SAR 736.4m in total in FY2025); the note does not say which revenue line holds it.
+- period: FY2025
+  segment: Integrated Water Solutions
+  basis: operating
+  revenue: 325.2
+  profit: 10.8
+  unit: SAR m
+  source: 2081_AWPT/2025_Annual_filed2026-04-06.pdf
+  page: 56
+- period: 9M2025
+  segment: Water
+  basis: operating
+  revenue: 938.5
+  profit: 84.7
+  unit: SAR m
+  source: 2081_AWPT/2026_Q3_filed2026-11-10.pdf
+  page: 32
+- period: 9M2025
+  segment: Wastewater
+  basis: operating
+  revenue: 712.6
+  profit: 261.5
+  unit: SAR m
+  source: 2081_AWPT/2026_Q3_filed2026-11-10.pdf
+  page: 32
+- period: 9M2025
+  segment: Integrated Water Solutions
+  basis: operating
+  revenue: 227.6
+  profit: 3.2
+  unit: SAR m
+  source: 2081_AWPT/2026_Q3_filed2026-11-10.pdf
+  page: 32
+- period: 9M2026
+  segment: Water
+  basis: operating
+  revenue: 474.2
+  profit: 53.6
+  unit: SAR m
+  source: 2081_AWPT/2026_Q3_filed2026-11-10.pdf
+  page: 31
+- period: 9M2026
+  segment: Wastewater
+  basis: operating
+  revenue: 728.8
+  profit: 266.2
+  unit: SAR m
+  source: 2081_AWPT/2026_Q3_filed2026-11-10.pdf
+  page: 31
+- period: 9M2026
+  segment: Integrated Water Solutions
+  basis: operating
+  revenue: 356.0
+  profit: 32.0
+  unit: SAR m
+  source: 2081_AWPT/2026_Q3_filed2026-11-10.pdf
+  page: 31
+revenue_drivers:
+- period: FY2022
+  driver: 'Revenue by type: Water SAR 353.8m (of which water networks SAR 148.8m), Wastewater SAR 192.9m, Integrated Water Solutions SAR
+    275.4m'
+  value: 822.0
+  unit: SAR m
+  source: 2081_AWPT/2022_Annual_filed2023-03-22.pdf
+  page: 46
+  quote: Water Networks 148,815,989 82,616,054
+- period: FY2023
+  driver: Water networks revenue jumped to SAR 923.6m (SAR 148.8m); total revenue SAR 1,709.3m as first reported
+  value: 923.6
+  unit: SAR m
+  source: 2081_AWPT/2023_Annual_filed2024-03-25.pdf
+  page: 47
+  quote: Water Networks 923,584,496 148,815,989
+  note: OCR of the FY2023 annual (text layer garbled). Restated total SAR 1,679.8m after deducting SAR 29.5m of expected penalties (FY2024
+    annual p.38, p.47).
+- period: FY2024
+  driver: 'Expected penalties deducted from gross revenue: SAR 89.1m in FY2024 (FY2023 SAR 29.5m, reclassified)'
+  value: -89.1
+  unit: SAR m
+  source: 2081_AWPT/2024_Annual_filed2025-03-24.pdf
+  page: 38
+  quote: 'Less: provision for expected penalties (89,087,441) (29,459,190)'
+- period: FY2025
+  driver: Gross revenue SAR 2,489.9m (SAR 2,041.2m) less expected penalties SAR 15.9m (SAR 89.1m) = net revenue SAR 2,474.0m (SAR 1,952.1m);
+    water networks SAR 962.4m (SAR 838.5m)
+  value: 2474.0
+  unit: SAR m
+  source: 2081_AWPT/2025_Annual_filed2026-04-06.pdf
+  page: 46
+  quote: 'Less: provision for expected penalties (15,923,714) (89,087,441)'
+- period: FY2025
+  driver: Wastewater treatment revenue SAR 874.2m (SAR 591.2m)
+  value: 874.2
+  unit: SAR m
+  source: 2081_AWPT/2025_Annual_filed2026-04-06.pdf
+  page: 47
+  quote: Wastewater Treatment 874,195,800 591,200,545
+- period: FY2024
+  driver: 'Service concession arrangements (IFRIC 12) with the National Water Company: rehabilitate, operate and maintain the Manfouha, Heet
+    and Al-Ehsa sewage treatment plants for 15 years'
+  value: null
+  unit: SAR m
+  source: 2081_AWPT/2024_Annual_filed2025-03-24.pdf
+  page: 15
+  quote: the Group is obligated to rehabilitate, operate and maintain existing sewage treatment plants located in the Manfouha, Heet and
+    Al-Ehsa areas of Riyadh.
+  note: Rehabilitate-operate-transfer; the plants return to the grantor for nil consideration after 15 years. Revenue is recognised against
+    a financial asset (concession contract receivable).
+- period: FY2025
+  driver: 'IFRIC 12 concession revenue (added to concession contract receivables): SAR 736.4m in FY2025, SAR 358.6m in FY2024'
+  value: 736.4
+  unit: SAR m
+  source: 2081_AWPT/2025_Annual_filed2026-04-06.pdf
+  page: 34
+  quote: Revenue for the year 736,401,288 358,608,593
+  note: 'Same table: billing SAR 296.8m (FY2024 nil), finance income SAR 36.6m (SAR 8.7m); receivable SAR 843.4m at end-2025 (SAR 367.3m).'
+- period: 9M2025
+  driver: Concession additions SAR 521.4m in 9M 2025 (FY2024 additions SAR 358.3m in this interim)
+  value: 521.4
+  unit: SAR m
+  source: 2081_AWPT/2025_Q3_filed2025-11-11.pdf
+  page: 13
+  quote: Additions for the period / year 521,358,495 358,344,036
+  note: The 2025 Q3 interim labels the line "additions"; finance income SAR 23.7m and billing SAR 123.4m in 9M 2025. The FY2025 annual shows
+    FY2024 concession revenue of SAR 358.6m, so the two bases differ slightly.
+- period: 9M2026
+  driver: IFRIC 12 concession revenue SAR 384.9m in 9M 2026; billing SAR 71.4m; finance income SAR 39.4m; receivable SAR 1,196.3m at 30 Sep
+    2026
+  value: 384.9
+  unit: SAR m
+  source: 2081_AWPT/2026_Q3_filed2026-11-10.pdf
+  page: 16
+  quote: Revenue for the period/year 384,918,511 736,401,288
+- period: FY2025
+  driver: 'Revenue from the IWTD joint venture (Rayis-Rabigh EPC works): SAR 562.9m (SAR 204.3m)'
+  value: 562.9
+  unit: SAR m
+  source: 2081_AWPT/2025_Annual_filed2026-04-06.pdf
+  page: 44
+  quote: Joint Venture Revenue 562,933,816 204,323,761
+- period: 9M2026
+  driver: Revenue from IWTD SAR 397.8m (9M 2025 SAR 424.3m); from EWC SAR 67.9m (SAR 28.5m)
+  value: 397.8
+  unit: SAR m
+  source: 2081_AWPT/2026_Q3_filed2026-11-10.pdf
+  page: 27
+  quote: Revenue 397,763,075 424,319,554
+- period: 9M2026
+  driver: Water networks revenue SAR 314.3m (9M 2025 SAR 766.1m); wastewater treatment SAR 555.8m (SAR 648.1m); wastewater networks SAR 173.0m
+    (SAR 65.9m)
+  value: 314.3
+  unit: SAR m
+  source: 2081_AWPT/2026_Q3_filed2026-11-10.pdf
+  page: 28
+  quote: Water Networks 73,515,231 230,605,312 314,332,139 766,148,794
+- period: 9M2026
+  driver: Gross revenue SAR 1,567.7m (SAR 1,890.6m) less expected penalties SAR 8.6m (SAR 11.9m) = net revenue SAR 1,559.1m (SAR 1,878.7m)
+  value: 1559.1
+  unit: SAR m
+  source: 2081_AWPT/2026_Q3_filed2026-11-10.pdf
+  page: 28
+  quote: 'Less: provision for expected penalties'
+- period: FY2025
+  driver: Two major customers (government entities) gave SAR 2,150.4m of revenue, 86% (FY2024 89%)
+  value: 86
+  unit: '%'
+  source: 2081_AWPT/2025_Annual_filed2026-04-06.pdf
+  page: 47
+  quote: 'represents 86% of total revenue (2024: 89%).'
+  note: 'FY2023: 96% (FY2024 annual p.39). 9M 2026: more than 97% of revenue from government entities (2026 Q3 interim p.29).'
+- period: FY2025
+  driver: Materials consumed in cost of revenue SAR 1,133.6m (SAR 760.7m), reflecting construction work on the concessions and the IWTD EPC
+  value: 1133.6
+  unit: SAR m
+  source: 2081_AWPT/2025_Annual_filed2026-04-06.pdf
+  page: 48
+  quote: Materials consumed 1,133,607,777 760,665,912
+one_offs:
+- period: FY2023
+  item: Provision for Ejada municipal penalties (construction work in public areas), disputed by the company
+  amount: -12.0
+  unit: SAR m
+  pnl_line: General and administrative expenses
+  recurring: false
+  source: 2081_AWPT/2023_Annual_filed2024-03-25.pdf
+  page: 49
+  quote: Penalty provision * 12,028,200 -
+  note: 'Penalty provisions are tested against 5% of attributable profit (FY2023: SAR 7.0m); registered. OCR of the FY2023 annual.'
+- period: FY2024
+  item: 'Provision for Ejada municipal penalties (not registered: below 5% of attributable profit, SAR 11.5m)'
+  amount: -6.7
+  unit: SAR m
+  pnl_line: General and administrative expenses
+  recurring: false
+  source: 2081_AWPT/2025_Annual_filed2026-04-06.pdf
+  page: 48
+  quote: Penalty provision * 39,082,291 6,697,400
+- period: FY2025
+  item: Provision for Ejada municipal penalties, disputed by the company
+  amount: -39.1
+  unit: SAR m
+  pnl_line: General and administrative expenses
+  recurring: false
+  source: 2081_AWPT/2025_Annual_filed2026-04-06.pdf
+  page: 48
+  quote: Penalty provision * 39,082,291 6,697,400
+  note: 15.3% of attributable profit (5% = SAR 12.8m); registered. Penalty notices received SAR 101.9m (FY2024 SAR 72.6m), all disputed (p.49).
+- period: 9M2025
+  item: Additional provision for penalties (provision movement; income statement line not stated)
+  amount: -36.5
+  unit: SAR m
+  pnl_line: Not stated (general and administrative expenses in the annual)
+  recurring: false
+  source: 2081_AWPT/2025_Q3_filed2025-11-11.pdf
+  page: 19
+  quote: Additional provision 36,524,900 17,337,000 13,337,000
+  note: 19.3% of 9M 2025 attributable profit (5% = SAR 9.5m); registered. SAR 6.0m was reversed or paid in the same period, with no split.
+- period: 9M2026
+  item: Release of the provision for Ejada municipal penalties after favourable outcomes
+  amount: 18.5
+  unit: SAR m
+  pnl_line: Not stated (penalty provisions were charged to general and administrative expenses in FY2025); inside operating profit
+  recurring: false
+  source: 2081_AWPT/2026_Q3_filed2026-11-10.pdf
+  page: 25
+  quote: the Company has released a provision amounting to ⃁ 18,541,396 during the period.
+  note: Prior-year provisions released; 9.6% of 9M 2026 attributable profit (SAR 193.4m). The cash-flow provisions add-back is a net SAR
+    1.9m (2026 Q3 interim p.8).
+- period: 9M2026
+  item: Risk provision for potential future losses on Erwaa Water Company's (EWC) contract with NWC
+  amount: -17.2
+  unit: SAR m
+  pnl_line: Not stated; inside operating profit
+  recurring: false
+  source: 2081_AWPT/2026_Q3_filed2026-11-10.pdf
+  page: 25
+  quote: Management has recognized a risk provision of ⃁ 17,200,000 in respect of potential future losses associated with Erwaa Water Company
+    (EWC) contract with NWC
+  note: 8.9% of 9M 2026 attributable profit. EWC is a 49% associate; its losses are also equity-accounted below operating profit.
+- period: FY2025
+  item: Reversal of zakat provision no longer required (below profit before zakat; not in the one-offs register)
+  amount: 6.0
+  unit: SAR m
+  pnl_line: Zakat expense (SAR 11.4m net)
+  recurring: false
+  source: 2081_AWPT/2025_Annual_filed2026-04-06.pdf
+  page: 50
+  quote: Provision no longer required * (5,981,599) -
+restatements:
+- period_restated: FY2023
+  item: Revenue
+  from: 1709.3
+  to: 1679.8
+  unit: SAR m
+  reason: 'Note 36(d): provision expense for expected penalties of SAR 29,459,190 moved from cost of revenue to a deduction from revenue.
+    The first XBRL value (SAR 264.1m) was gross profit, not revenue.'
+  source: 2081_AWPT/2024_Annual_filed2025-03-24.pdf
+  page: 47
+  quote: Provision expense for penalties expected to be incurred amounting to SR 29,459,190 were classified under cost of revenue
+- period_restated: FY2023
+  item: Cost of revenue
+  from: 1446.8
+  to: 1415.7
+  unit: SAR m
+  reason: Note 36(d) +29.5 and (e) +1.6 (employee-benefit finance cost moved to finance cost)
+  source: 2081_AWPT/2024_Annual_filed2025-03-24.pdf
+  page: 47
+  quote: Cost of revenue d,e (1,446,817,518) 31,090,881 (1,415,726,637)
+- period_restated: FY2023
+  item: Gross profit
+  from: 262.5
+  to: 264.1
+  unit: SAR m
+  reason: 'Note 36(d),(e): revenue -29.5, cost of revenue +31.1'
+  source: 2081_AWPT/2024_Annual_filed2025-03-24.pdf
+  page: 47
+  quote: Revenue d 1,709,270,448 (29,459,190) 1,679,811,258
+- period_restated: FY2023
+  item: Finance cost
+  from: 39.6
+  to: 41.3
+  unit: SAR m
+  reason: 'Note 36(e): finance cost on employees'' defined benefit liabilities (SAR 1,754,506) moved from cost of revenue and G&A'
+  source: 2081_AWPT/2024_Annual_filed2025-03-24.pdf
+  page: 47
+  quote: Finance costs on employees’ defined benefit liabilities amounting to SR 1,754,506 were classified under cost of revenue
+- period_restated: FY2023
+  item: Total assets
+  from: 1702.0
+  to: 1592.1
+  unit: SAR m
+  reason: 'Note 36(c): advances from customers (SAR 109.9m, short and long term) netted against contract assets'
+  source: 2081_AWPT/2024_Annual_filed2025-03-24.pdf
+  page: 47
+  quote: Contract assets c 611,125,936 (109,911,281) 501,214,655
+- period_restated: 1 January 2023 (FY2022 closing balance sheet)
+  item: Contract assets and advances from customers
+  from: null
+  to: -30.5
+  unit: SAR m
+  reason: 'Note 36: the same reclassification lowered both balances by SAR 30.5m at 1 January 2023; FY2022 figures in the dataset are as
+    first reported (total assets SAR 1,186.6m)'
+  source: 2081_AWPT/2024_Annual_filed2025-03-24.pdf
+  page: 47
+  quote: resulting in a decrease of SR 30.5 million in both the balances.
+- period_restated: FY2023
+  item: Net cash from operating activities
+  from: 3.879
+  to: 3.711
+  unit: SAR m
+  reason: Lease interest paid (SAR 167,904) moved from financing into finance cost paid in operating activities (SAR 37,390,169 to 37,558,073);
+    no note
+  source: 2081_AWPT/2024_Annual_filed2025-03-24.pdf
+  page: 10
+  quote: Finance cost paid (45,664,511) (37,558,073)
+  note: 'First reported: FY2023 annual p.11, finance cost paid (37,390,169), CFO 3,878,898.'
+- period_restated: FY2023
+  item: Purchase of property and equipment (capex)
+  from: 56.8
+  to: 53.8
+  unit: SAR m
+  reason: The FY2023 movement in capital advances (SAR 2,941,050) netted into purchases; no note
+  source: 2081_AWPT/2024_Annual_filed2025-03-24.pdf
+  page: 10
+  quote: Purchase of property and equipment 7 (89,389,953) (53,827,708)
+  note: 'First reported: FY2023 annual p.11, purchase (56,768,758) and movement of capital advances 2,941,050.'
+significant_events:
+- date: '2021-03-01'
+  event: Shares started trading on the Saudi Exchange after a 30% IPO
+  financial_effect: None in the period; context for the FY2022 standalone accounts
+  source: 2081_AWPT/2022_Annual_filed2023-03-22.pdf
+  page: 12
+  quote: On 1 March 2021 the Company’s shares started the trading in Tadawul.
+- date: '2024'
+  event: Three 15-year long-term operation and maintenance (LTOM) concession agreements signed with a government-related entity (NWC)
+  financial_effect: Concession revenue SAR 358.6m (FY2024), SAR 736.4m (FY2025), SAR 384.9m (9M 2026); receivable SAR 1,196.3m at 30 Sep
+    2026
+  source: 2081_AWPT/2024_Annual_filed2025-03-24.pdf
+  page: 29
+  quote: the Group has entered into 3 long-term operation and maintenance agreements (“LTOM Agreement”) with a government related entity
+    for a period of 15 years.
+- date: '2024-05-23'
+  event: 'Bonus shares: SAR 100m capitalised from retained earnings, one share for every 2.5 held; capital SAR 250m to SAR 350m'
+  financial_effect: No cash effect
+  source: 2081_AWPT/2024_Annual_filed2025-03-24.pdf
+  page: 33
+  quote: the Company’s shareholders by capitalizing SR 100,000,000 from retained earnings and granting one share
+- date: '2025'
+  event: Hadda and Arana wastewater treatment plants (Mecca) O&M joint operation (49%) ended; project handed over
+  financial_effect: Revenue effect not disclosed
+  source: 2081_AWPT/2025_Annual_filed2026-04-06.pdf
+  page: 14
+  quote: The hand over of the project has been completed.
+- date: '2025-12-21'
+  event: Dividend of SAR 61.25m (SAR 1.75 per share) for 2025 declared, paid 22 January 2026; SAR 52.5m (SAR 1.5 per share) for 2024 paid
+    in 2025
+  financial_effect: Dividends paid SAR 52.5m (FY2025), SAR 60.5m (9M 2026)
+  source: 2081_AWPT/2025_Annual_filed2026-04-06.pdf
+  page: 40
+  quote: Dividends have been distributed on 22 January 2026.
+- date: '2025-12-31'
+  event: Financial guarantee of SAR 296.2m given for the IWTD joint venture
+  financial_effect: Contingent liability; expected credit loss of SAR 1.0m booked in 9M 2026
+  source: 2081_AWPT/2025_Annual_filed2026-04-06.pdf
+  page: 57
+  quote: The Group has provided a financial guarantee in Favor of Innovative Water Transport Development Company, a Joint Venture Company,
+    for an amount of ⃁ 296,232,611.
+- date: '2026'
+  event: Geopolitical developments in the Middle East after the year end, treated as non-adjusting events
+  financial_effect: No impact identified by management
+  source: 2081_AWPT/2025_Annual_filed2026-04-06.pdf
+  page: 57
+  quote: determined that they constitute non-adjusting events
+- date: '2026-09-30'
+  event: Term loans rose to SAR 1,345.6m (SAR 984.5m at end-2025), including SAR 210.5m of senior debt at subsidiary level; secured by assignment
+    of contract proceeds
+  financial_effect: Net debt SAR 1,083.5m at 30 Sep 2026
+  source: 2081_AWPT/2026_Q3_filed2026-11-10.pdf
+  page: 23
+  quote: 'of which ⃁ 210,500,000 (31 December 2025: nil) relates to senior debt at the subsidiary level.'
+- date: '2026-09-30'
+  event: Interest rate swap on a term Murabaha facility (notional SAR 447.4m), designated as a cash flow hedge; share of IWTD's other comprehensive
+    income SAR 101.9m
+  financial_effect: Equity rose to SAR 1,230.6m (SAR 915.7m), of which hedge reserve SAR 19.7m and IWTD reserves SAR 105.2m
+  source: 2081_AWPT/2026_Q3_filed2026-11-10.pdf
+  page: 19
+  quote: To hedge the variability in interest rate on Term Murabaha facility, the Group entered into an interest rate
+audit_opinion:
+- period: FY2022
+  opinion: Unmodified (KPMG Professional Services); standalone financial statements of the Company
+  emphasis_of_matter: null
+  other_matter: FY2021 statements audited by another auditor, unmodified opinion of 20 March 2022 (p.5)
+  source: 2081_AWPT/2022_Annual_filed2023-03-22.pdf
+  page: 3
+- period: FY2023
+  opinion: 'Unmodified (KPMG Professional Services); first consolidated statements (Company and its subsidiary); key audit matter: revenue
+    recognition (SR 1,709m)'
+  emphasis_of_matter: null
+  source: 2081_AWPT/2023_Annual_filed2024-03-25.pdf
+  page: 3
+  note: Signed 24 March 2024 (p.7).
+- period: FY2024
+  opinion: Unmodified (KPMG Professional Services)
+  emphasis_of_matter: null
+  source: 2081_AWPT/2024_Annual_filed2025-03-24.pdf
+  page: 3
+- period: FY2025
+  opinion: Unmodified (KPMG Professional Services Company)
+  emphasis_of_matter: null
+  source: 2081_AWPT/2025_Annual_filed2026-04-06.pdf
+  page: 3
+  note: Approved by the board on 29 March 2026 (p.57).
+- period: 9M2026
+  opinion: Review conclusion, unmodified (KPMG Professional Services Company)
+  emphasis_of_matter: null
+  source: 2081_AWPT/2026_Q3_filed2026-11-10.pdf
+  page: 4
+kpis_in_filings:
+- period: FY2022-9M2026
+  kpi: Water volumes, treatment capacity (m3/day), network length or customer numbers
+  value: null
+  unit: count
+  source: 2081_AWPT/2025_Annual_filed2026-04-06.pdf
+  page: null
+  status: not found
+  note: The filings give revenue by segment and service type, revenue from two major customers and remaining performance obligations, but
+    no volumes or capacity.
+- period: FY2025
+  kpi: Remaining performance obligations
+  value: 5491.7
+  unit: SAR m
+  source: 2081_AWPT/2025_Annual_filed2026-04-06.pdf
+  page: 48
+  note: FY2024 SAR 7,352.1m (same page); FY2023 SAR 5,951.6m (FY2024 annual p.40).
+- period: FY2025
+  kpi: Undrawn committed borrowing facilities
+  value: 2997
+  unit: SAR m
+  source: 2081_AWPT/2025_Annual_filed2026-04-06.pdf
+  page: 44
+  note: FY2024 SAR 2,791m; 30 Sep 2026 SAR 2,900m (2026 Q3 interim p.23).
+- period: FY2025
+  kpi: Government incentives for Saudization (other income, recurring)
+  value: 9.9
+  unit: SAR m
+  source: 2081_AWPT/2025_Annual_filed2026-04-06.pdf
+  page: 49
+  note: FY2024 SAR 10.3m.
+special_extractions:
+- item: Concession contract receivable (IFRIC 12) movement
+  source: 2081_AWPT/2025_Annual_filed2026-04-06.pdf p.34; 2081_AWPT/2026_Q3_filed2026-11-10.pdf p.16; 2081_AWPT/2025_Q3_filed2025-11-11.pdf
+    p.13
+  note: 'FY2024: opening nil, revenue 358.6, finance income 8.7, closing 367.3. FY2025: revenue 736.4, billing -296.8, finance income 36.6,
+    closing 843.4. 9M 2026: revenue 384.9, billing -71.4, finance income 39.4, closing 1,196.3. 9M 2025 (2025 Q3 interim): additions 521.4,
+    finance income 23.7, billed -123.4, closing 789.0.'
+- item: Operating cash flow and its working-capital lines
+  source: 2081_AWPT/2024_Annual_filed2025-03-24.pdf p.10; 2081_AWPT/2025_Annual_filed2026-04-06.pdf p.10; 2081_AWPT/2026_Q3_filed2026-11-10.pdf
+    p.8
+  note: 'CFO: FY2023 3.7 (restated), FY2024 195.4, FY2025 -240.4, 9M 2025 -119.6, 9M 2026 -194.7. Concession contract receivable: FY2024
+    -367.3, FY2025 -476.1, 9M 2025 -389.7, 9M 2026 -308.7. Trade and other receivables: FY2023 -221.2, FY2024 -30.2, FY2025 -378.8, 9M 2025
+    -165.0, 9M 2026 +289.9. Contract assets: FY2024 -80.4, FY2025 +84.3, 9M 2026 -224.7. Advance from customer: FY2024 +93.5, FY2025 -93.5.
+    Trade payables: FY2023 +271.8, FY2024 +282.2, FY2025 +239.3, 9M 2025 +207.4, 9M 2026 -164.8. Finance cost paid is inside CFO (FY2025
+    47.6). The FY2025 cash-flow statement starts from profit before zakat of 273.1, which adds the 6.0 zakat reversal to the income statement
+    figure of 267.1, then deducts it again as an adjustment.'
+- item: Penalties across the income statement
+  source: 2081_AWPT/2025_Annual_filed2026-04-06.pdf p.46, p.48; 2081_AWPT/2024_Annual_filed2025-03-24.pdf p.38; 2081_AWPT/2023_Annual_filed2024-03-25.pdf
+    p.49; 2081_AWPT/2026_Q3_filed2026-11-10.pdf p.25, p.28-29
+  note: 'Expected penalties deducted from revenue: FY2023 29.5 (reclassified), FY2024 89.1, FY2025 15.9, 9M 2025 11.9, 9M 2026 8.6. Project
+    penalties in cost of revenue: FY2024 21.6, FY2025 12.2, 9M 2025 7.7, 9M 2026 13.4. Ejada penalty provision in G&A: FY2023 12.0, FY2024
+    6.7, FY2025 39.1; 18.5 released in 9M 2026.'
+- item: General and administrative expenses FY2025 (FY2024)
+  source: 2081_AWPT/2025_Annual_filed2026-04-06.pdf p.48
+  note: 'Total 169.1 (76.3): salaries 74.8 (44.2), professional fees 26.7 (9.5), penalty provision 39.1 (6.7), subscription fees 4.6 (3.6),
+    board remuneration 3.7 (2.4), depreciation 4.6 (1.0), others 14.0 (7.3).'
+- item: Finance income and costs FY2025 (FY2024)
+  source: 2081_AWPT/2025_Annual_filed2026-04-06.pdf p.49
+  note: 'Finance income 45.4 (9.7): concession contracts 36.6 (8.7), loan to Erwaa 1.7 (1.1), term deposits 7.1 (nil). Finance costs 64.6
+    (48.1): bank borrowings 60.7 (45.9), upfront fees 0.9, employee benefits 2.9 (2.2), leases 0.03 (0.07).'
+- item: Capital management note FY2025
+  source: 2081_AWPT/2025_Annual_filed2026-04-06.pdf p.54
+  note: Shows equity of 976,959,500 against 915,709,500 on the balance sheet (p.7); the difference equals the SAR 61.25m dividend declared
+    in December 2025. The same note confirms FY2024 equity of 776,242,852 (the scanned balance sheet on p.7 reads 716,242,852 by OCR).
+open_questions:
+- Where the 9M 2026 release of the Ejada penalty provision (SAR 18.5m) and the EWC risk provision (SAR 17.2m) sit in the income statement
+  is not stated; general and administrative expenses fell to SAR 111.8m (SAR 129.8m).
+- The split of concession revenue between rehabilitation (construction) work and operation and maintenance, and the margin on it, is not
+  disclosed; which revenue line and segment hold it is not stated.
+- The 9M 2025 concession figure in the 2025 Q3 interim is called "additions" (SAR 521.4m) and its FY2024 additions (SAR 358.3m) differ slightly
+  from the FY2024 concession revenue in the FY2025 annual (SAR 358.6m); the 2026 Q3 interim gives no 9M 2025 concession revenue.
+- The FY2023 capex restatement (capital-advances movement of SAR 2.9m netted into purchases) and the move of lease interest into operating
+  cash flow have no note.
+- The FY2025 capital-management note uses equity of SAR 977.0m, SAR 61.25m above the balance sheet (the December 2025 dividend).
+- Revenue from the Hadda and Arana O&M joint operation, handed over in 2025, is not disclosed.
+- 'Interest rate swaps at 31 December 2025: the FY2025 annual (p.51) says the Seventh Package subsidiary held swaps of SAR 492m notional,
+  while the 2026 Q3 interim (p.19) shows a nil notional and nil fair value at that date (SAR 447.4m at 30 September 2026).'
