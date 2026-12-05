@@ -115,3 +115,58 @@ This section adds three sources: the SEVEN / Scene weekly social tracker (27 acc
 8. Link Scene's film posts to booking.
 
 Proposed targets and the open data asks are on the last three slides of the deck.
+
+---
+
+## 9. Update, 5 Dec 2026: two more weeks of tracking (to 3 Dec)
+
+New inputs:
+- The tracker's 3 Dec edition, with native follower reads on 27 Nov and 5 Dec and new TikTok play counts and Instagram post counts.
+- The 5 Dec screenshot evidence pack.
+- A fresh capture of SEVEN's new posts on 5 Dec: 13 TikToks, 16 Snapchat Spotlights (6 new, plus 10 older ones that loaded this time) and 5 YouTube uploads. The register now holds 105 posts.
+
+The analysis PDF supplied with this update is the same 6 Nov document used before.
+
+**What changed**
+- **TikTok passed its 10K target five weeks early.** Followers went 8,937 (19 Nov) → 11.5K (26 Nov) → 13.4K (3 Dec), and likes went from 94.8K to 136.5K. SEVEN gained 4,463 followers in two weeks, more than any of the 27 tracked accounts, including VOX (+2,600) and Muvi (+2,300).
+- **One clip drove it.** “حماسنا مليون والطاقة ما تخلص في سڤن! ⚡” (24 Nov) shows four staff in matching shirts with original sound and no venue pitch. It has 300K plays (5 Dec), 3,198 shares, 540 comments and 3,563 likes: one share per 94 plays, against one per 400 on SEVEN’s other recent videos.
+- **Reach is up, engagement per view is down.** The 13 videos since 21 Nov have a median of 4,487 plays and 1.8% engagement, against 1,762 and 3.4% for 7–19 Nov. Three venue promos (Kawaken, the festival and Cyber Bowling) kept gaining plays after 27 Nov, up 42–107%, with 0.5–1.1% engagement. That pattern fits paid promotion, which is unconfirmed.
+- **SEVEN now beats every attraction peer on TikTok plays per video.** Its weekly medians were 3,126–5,636, against Six Flags QC about 3,000, Aquarabia 1,300–1,550 and Sparky’s about 600.
+- **Instagram:** 84.3K → 84.9K → 85.5K, about 600 a week, still the largest Instagram gain tracked. SEVEN published 9 and then 5 posts, mostly Reels.
+- **X:** flat at 46.7K. The typical post reached 3.8% of followers over the two weeks (target 3%). Posts on 29–30 Nov drew 7.4K and 8.2K views.
+- **New content:**
+  - A dated event: the Kawaken festival, 25 Nov – 9 Dec, posted with no link or code.
+  - Holiday events and an upcoming-destinations teaser on Snapchat (26 Nov), the first pipeline post.
+  - A brand intro, “من هي سڤن؟”, with 4.6% engagement on TikTok.
+  - A cinema cross-promo on 3 Dec.
+- **Abha slipped back.** It's named in 2 of 13 TikToks and 1 of 6 Snaps, while 6 TikToks name Tabuk.
+- **Identity:** the X bio now says SEVEN is a Qiddiya company. YouTube’s About still says PIF (re-checked 5 Dec).
+- **Bios:** TikTok and Instagram bios lead with the App Store, not a booking page.
+- **Cadence:**
+  - YouTube got 5 uploads, all TikTok reposts with 128–312 views each.
+  - Snapchat had no Spotlight between 28 Nov and 5 Dec.
+- **Tracker data quality:**
+  - Third-party follower counts were off by up to 4,200, and one cited the wrong account. The tracker now uses native reads only, which is good.
+  - The 3 Dec workbook’s 19 Nov rows reverted to third-party or blank values (SEVEN X 46,800, with Instagram and TikTok blank); the 20 Nov native reads were 46,700, 84,300 and 8,937. Those rows should be restored.
+  - The tracker still has no caption, link or paid columns.
+
+**Revised targets (proposed):**
+
+| Measure | 31 Dec | 31 Mar |
+|---|---|---|
+| TikTok followers | 17K | 25K |
+| TikTok median plays per video | 5K | 8K |
+| TikTok engagement rate | 2.5% | 3% |
+| Instagram followers | 88K | 95K |
+
+All other targets are unchanged.
+
+**Priorities:**
+1. Put a booking page first in every bio, and a tracked link on every booking post.
+2. Get the ads data for August to November, including TikTok Ads.
+3. Post a weekly staff or character trend clip, with a question in the caption.
+4. Put a code and a link on every dated event.
+5. Post at least 2 Abha creatives a week.
+6. Fix YouTube’s About, settle on one Facebook page, and set a hashtag style sheet.
+7. Post TikTok cuts as YouTube Shorts.
+8. Link Scene’s film posts to booking.
