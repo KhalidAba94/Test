@@ -1,0 +1,398 @@
+{
+ "Materials": {
+  "name": "Materials",
+  "slug": "materials",
+  "template": "corporate",
+  "archive": "Materials",
+  "top_line": "REV",
+  "top_line_name": "Revenue",
+  "profit": "NI_ATTR",
+  "constituents": {
+   "1201": {
+    "name": "Takween Advanced Industries",
+    "sub_industry": "Plastic packaging and nonwovens",
+    "short": "Takween",
+    "legal_name": "Takween Advanced Industries Company"
+   },
+   "1202": {
+    "name": "Middle East Paper Co. (MEPCO)",
+    "sub_industry": "Paper and packaging (recycled containerboard)",
+    "short": "MEPCO",
+    "legal_name": "Middle East Company for Manufacturing and Producing Paper"
+   },
+   "1210": {
+    "name": "Basic Chemical Industries (BCI)",
+    "sub_industry": "Chemicals",
+    "short": "BCI",
+    "legal_name": "Basic Chemical Industries Company"
+   },
+   "1211": {
+    "name": "Saudi Arabian Mining Co. (Ma'aden)",
+    "sub_industry": "Mining and metals (phosphate, aluminium, gold)",
+    "short": "Ma'aden",
+    "legal_name": "Saudi Arabian Mining Company (Maaden)"
+   },
+   "1301": {
+    "name": "United Wire Factories (Aslak)",
+    "sub_industry": "Steel wire products",
+    "short": "Aslak",
+    "legal_name": "United Wire Factories Company"
+   },
+   "1304": {
+    "name": "Al Yamamah Steel Industries",
+    "sub_industry": "Steel pipes, towers and structures",
+    "short": "Al Yamamah Steel",
+    "legal_name": "Al Yamamah Steel Industries Company",
+    "fy_end": "09",
+    "period_labels": {
+     "FY2021": "30 Sep 2021",
+     "FY2022": "FY2022 (Oct 21–Sep 22)",
+     "FY2023": "FY2023 (Oct 22–Sep 23)",
+     "FY2024": "FY2024 (Oct 23–Sep 24)",
+     "FY2025": "FY2025 (Oct 24–Sep 25)"
+    }
+   },
+   "1320": {
+    "name": "Saudi Steel Pipe Co. (SSP)",
+    "sub_industry": "Steel pipes",
+    "short": "SSP",
+    "legal_name": "Saudi Steel Pipes Company"
+   },
+   "1321": {
+    "name": "East Pipes Integrated Co. for Industry",
+    "sub_industry": "Large-diameter steel pipes",
+    "short": "East Pipes",
+    "legal_name": "East Pipes Integrated Company for Industry",
+    "period_note": "Financial year ends on 31 March. Each fiscal year is shown under the calendar year holding most of its months: FY2023 = April 2023 to March 2024, FY2025 = April 2025 to March 2026. Its year-to-date to 30 September is six months (April to September), so it is left out of the sector's 9M totals.",
+    "period_labels": {
+     "FY2021": "31 Mar 2022",
+     "FY2022": "FY2022 (Apr 22–Mar 23)",
+     "FY2023": "FY2023 (Apr 23–Mar 24)",
+     "FY2024": "FY2024 (Apr 24–Mar 25)",
+     "FY2025": "FY2025 (Apr 25–Mar 26)",
+     "9M2025": "6M to Sep 2025",
+     "9M2026": "6M to Sep 2026"
+    },
+    "short_periods": {
+     "9M2025": 6,
+     "9M2026": 6
+    },
+    "fy_end": "03"
+   },
+   "1322": {
+    "name": "Al Masane Al Kobra Mining (AMAK)",
+    "sub_industry": "Mining (copper, zinc, gold)",
+    "short": "AMAK",
+    "legal_name": "Al Masane Al Kobra Mining Company"
+   },
+   "1323": {
+    "name": "United Carton Industries (UCIC)",
+    "sub_industry": "Paper and packaging (corrugated cartons)",
+    "short": "UCIC",
+    "legal_name": "United Carton Industries Company"
+   },
+   "1324": {
+    "name": "Saleh Abdulaziz Al Rashed and Sons",
+    "sub_industry": "Steel products",
+    "short": "Al Rashed",
+    "legal_name": "Saleh Abdulaziz Al Rashed and Sons Company"
+   },
+   "1325": {
+    "name": "Watani Iron Steel",
+    "sub_industry": "Steel (reinforcing bar)",
+    "short": "Watani Steel",
+    "legal_name": "Watani Iron Steel Company",
+    "former_symbols": [
+     "9513"
+    ]
+   },
+   "2001": {
+    "name": "Methanol Chemicals Co. (Chemanol)",
+    "sub_industry": "Chemicals (methanol and derivatives)",
+    "short": "Chemanol",
+    "legal_name": "Methanol Chemicals Company"
+   },
+   "2010": {
+    "name": "Saudi Basic Industries Corp. (SABIC)",
+    "sub_industry": "Petrochemicals",
+    "short": "SABIC",
+    "legal_name": "Saudi Basic Industries Corporation (SABIC)"
+   },
+   "2020": {
+    "name": "SABIC Agri-Nutrients",
+    "sub_industry": "Fertilisers",
+    "short": "SABIC AN",
+    "legal_name": "SABIC Agri-Nutrients Company"
+   },
+   "2060": {
+    "name": "National Industrialization Co. (Tasnee)",
+    "sub_industry": "Petrochemicals and titanium dioxide",
+    "short": "Tasnee",
+    "legal_name": "National Industrialization Company"
+   },
+   "2090": {
+    "name": "National Gypsum Co. (NGC)",
+    "sub_industry": "Building materials (gypsum)",
+    "short": "National Gypsum",
+    "legal_name": "National Gypsum Company"
+   },
+   "2150": {
+    "name": "National Co. for Glass Industries (Zoujaj)",
+    "sub_industry": "Glass containers",
+    "short": "Zoujaj",
+    "legal_name": "The National Company for Glass Industries"
+   },
+   "2170": {
+    "name": "Alujain Corporation",
+    "sub_industry": "Petrochemicals (polypropylene)",
+    "short": "Alujain",
+    "legal_name": "Alujain Corporation"
+   },
+   "2180": {
+    "name": "Filling and Packing Materials Manufacturing (FIPCO)",
+    "sub_industry": "Plastic packaging",
+    "short": "FIPCO",
+    "legal_name": "Filling and Packing Materials Manufacturing Company"
+   },
+   "2200": {
+    "name": "Arabian Pipes Co. (APC)",
+    "sub_industry": "Steel pipes",
+    "short": "Arabian Pipes",
+    "legal_name": "Arabian Pipes Company"
+   },
+   "2210": {
+    "name": "Nama Chemicals",
+    "sub_industry": "Chemicals (epoxy resins, caustic soda)",
+    "short": "Nama",
+    "legal_name": "Nama Chemicals Company"
+   },
+   "2220": {
+    "name": "National Metal Manufacturing and Casting (Maadaniyah)",
+    "sub_industry": "Metal products (castings, wire, springs)",
+    "short": "Maadaniyah",
+    "legal_name": "National Metal Manufacturing and Casting Company (Maadaniyah)"
+   },
+   "2223": {
+    "name": "Saudi Aramco Base Oil Co. (Luberef)",
+    "sub_industry": "Base oils",
+    "short": "Luberef",
+    "legal_name": "Saudi Aramco Base Oil Company - Luberef"
+   },
+   "2240": {
+    "name": "Advanced Building Industries (formerly Zamil Industrial)",
+    "sub_industry": "Steel buildings, air conditioning and building products",
+    "short": "ABI (Zamil)",
+    "legal_name": "Advanced Building Industries Company (formerly Zamil Industrial Investment Company)"
+   },
+   "2250": {
+    "name": "Saudi Industrial Investment Group (SIIG)",
+    "sub_industry": "Petrochemicals (holding)",
+    "short": "SIIG",
+    "legal_name": "Saudi Industrial Investment Group"
+   },
+   "2290": {
+    "name": "Yanbu National Petrochemical Co. (Yansab)",
+    "sub_industry": "Petrochemicals",
+    "short": "Yansab",
+    "legal_name": "Yanbu National Petrochemical Company (YANSAB)"
+   },
+   "2300": {
+    "name": "Saudi Paper Manufacturing (SPM)",
+    "sub_industry": "Paper and packaging (tissue paper)",
+    "short": "SPM",
+    "legal_name": "Saudi Paper Manufacturing Company"
+   },
+   "2310": {
+    "name": "Sahara International Petrochemical (Sipchem)",
+    "sub_industry": "Petrochemicals",
+    "short": "Sipchem",
+    "legal_name": "Sahara International Petrochemical Company"
+   },
+   "2330": {
+    "name": "Advanced Petrochemical Co.",
+    "sub_industry": "Petrochemicals (polypropylene)",
+    "short": "Advanced",
+    "legal_name": "Advanced Petrochemical Company"
+   },
+   "2350": {
+    "name": "Saudi Kayan Petrochemical",
+    "sub_industry": "Petrochemicals",
+    "short": "Saudi Kayan",
+    "legal_name": "Saudi Kayan Petrochemical Company (Saudi Kayan)"
+   },
+   "2360": {
+    "name": "Saudi Vitrified Clay Pipes (SVCP)",
+    "sub_industry": "Building materials (clay pipes)",
+    "short": "SVCP",
+    "legal_name": "Saudi Vitrified Clay Pipes Company"
+   },
+   "3002": {
+    "name": "Najran Cement",
+    "sub_industry": "Cement",
+    "short": "Najran Cement",
+    "legal_name": "Najran Cement Company"
+   },
+   "3003": {
+    "name": "City Cement",
+    "sub_industry": "Cement",
+    "short": "City Cement",
+    "legal_name": "City Cement Company"
+   },
+   "3004": {
+    "name": "Northern Region Cement",
+    "sub_industry": "Cement",
+    "short": "Northern Cement",
+    "legal_name": "Northern Region Cement Company"
+   },
+   "3005": {
+    "name": "Umm Al-Qura Cement (UACC)",
+    "sub_industry": "Cement",
+    "short": "Umm Al-Qura Cement",
+    "legal_name": "Umm Al-Qura Cement Company"
+   },
+   "3007": {
+    "name": "Zahrat Al Waha for Trading (Oasis)",
+    "sub_industry": "Plastic packaging",
+    "short": "Zahrat Al Waha",
+    "legal_name": "Zahrat Al Waha for Trading Company"
+   },
+   "3008": {
+    "name": "Al Kathiri Holding",
+    "sub_industry": "Building materials (ready-mix and trading)",
+    "short": "Al Kathiri",
+    "legal_name": "Al Kathiri Holding Company"
+   },
+   "3010": {
+    "name": "Arabian Cement",
+    "sub_industry": "Cement",
+    "short": "Arabian Cement",
+    "legal_name": "Arabian Cement Company"
+   },
+   "3020": {
+    "name": "Yamama Cement",
+    "sub_industry": "Cement",
+    "short": "Yamama Cement",
+    "legal_name": "Yamama Cement Company"
+   },
+   "3030": {
+    "name": "Saudi Cement",
+    "sub_industry": "Cement",
+    "short": "Saudi Cement",
+    "legal_name": "Saudi Cement Company"
+   },
+   "3040": {
+    "name": "Qassim Cement (QACCO)",
+    "sub_industry": "Cement",
+    "short": "Qassim Cement",
+    "legal_name": "Qassim Cement Company"
+   },
+   "3050": {
+    "name": "Southern Province Cement (SPCC)",
+    "sub_industry": "Cement",
+    "short": "Southern Cement",
+    "legal_name": "Southern Province Cement Company"
+   },
+   "3060": {
+    "name": "Yanbu Cement",
+    "sub_industry": "Cement",
+    "short": "Yanbu Cement",
+    "legal_name": "Yanbu Cement Company"
+   },
+   "3080": {
+    "name": "Eastern Province Cement (EPCCO)",
+    "sub_industry": "Cement",
+    "short": "Eastern Cement",
+    "legal_name": "Eastern Province Cement Company"
+   },
+   "3090": {
+    "name": "Tabuk Cement",
+    "sub_industry": "Cement",
+    "short": "Tabuk Cement",
+    "legal_name": "Tabuk Cement Company"
+   },
+   "3091": {
+    "name": "Al Jouf Cement",
+    "sub_industry": "Cement",
+    "short": "Al Jouf Cement",
+    "legal_name": "Al Jouf Cement Company"
+   },
+   "3092": {
+    "name": "Riyadh Cement",
+    "sub_industry": "Cement",
+    "short": "Riyadh Cement",
+    "legal_name": "Riyadh Cement Company",
+    "former_symbols": [
+     "9512"
+    ]
+   },
+   "4143": {
+    "name": "Al Taiseer Group Talco Industrial (Talco)",
+    "sub_industry": "Aluminium profiles",
+    "short": "Talco",
+    "legal_name": "Al Taiseer Group TALCO Industrial Company"
+   }
+  },
+  "table_metrics": [
+   "REV",
+   "GP",
+   "OPINC",
+   "EBITDA_C",
+   "EBITDA_U",
+   "NI_ATTR",
+   "CFO",
+   "CAPEX",
+   "FCF",
+   "DEBT",
+   "LEASE_LIAB",
+   "CASH",
+   "NET_DEBT",
+   "TA",
+   "EQ_ATTR"
+  ],
+  "ratios": {
+   "GP_M": [
+    "GP",
+    "REV_M",
+    "Gross margin"
+   ],
+   "EBITDA_M": [
+    "EBITDA_C",
+    "REV_M",
+    "EBITDA margin (calculated)"
+   ],
+   "EBITDA_M_U": [
+    "EBITDA_U",
+    "REV_M",
+    "EBITDA margin excl. identified one-offs"
+   ],
+   "OP_M": [
+    "OPINC",
+    "REV_M",
+    "Operating margin"
+   ],
+   "NET_M": [
+    "NI_ATTR",
+    "REV_M",
+    "Net margin (attributable)"
+   ],
+   "ROE": [
+    "NI_ATTR",
+    "avg:EQ_ATTR",
+    "Return on equity (attributable; YTD annualised)"
+   ],
+   "CAPEX_INT": [
+    "CAPEX",
+    "REV_M",
+    "Capex / revenue"
+   ],
+   "ND_EBITDA": [
+    "NET_DEBT",
+    "ann:EBITDA_C",
+    "Net debt / EBITDA (x; 9M EBITDA annualised)"
+   ]
+  },
+  "classification_note": "Constituents = the 49 companies the Saudi Exchange classifies in Materials at the analysis date, which matches the archive's folder and coverage index. Luberef is included here (the Exchange classifies it in Materials, not Energy). East Pipes' year ends on 31 March and Al Yamamah Steel's on 30 September: each fiscal year is shown under the calendar year that holds most of its months, and their year-to-date periods are left out of the sector's 9M totals.",
+  "code": "MAT",
+  "fy2021_balance_only": true
+ }
+}
