@@ -1,0 +1,228 @@
+ticker: '2250'
+headline: >-
+  SIIG is an investment holding company with no consolidated revenue: its income is its share of the results of five petrochemical joint
+  ventures (SCP, JCP, SPCo and the distributors ADCO and GPDC) and of the Unibio associate. That share fell from SAR 494m in FY2022
+  to SAR 188m in FY2023 and SAR 183m in FY2024 and turned to a SAR 84.4m loss in FY2025 on lower JV selling prices and higher feedstock
+  costs; attributable profit went from SAR 277m to a SAR 104m loss. In 9M 2026 the share rose to SAR 337m (SAR 87.4m) and attributable
+  profit to SAR 284m (SAR 46.2m), mainly because the JVs extended the useful lives of their plants from 25 to 40 years, cutting depreciation.
+  SIIG has no debt; cash fell to SAR 256m after a SAR 755m capital return in 2025.
+lfl_basis:
+  definition_used: >-
+    Not applicable: SIIG consolidates no revenue (investment holding), so every bridge step is not determinable with the reason 'no
+    consolidated revenue (investment holding)'. Its operating income is its share of joint-venture and associate results less head-office
+    costs. No consolidated business was bought or sold: the 2022 share exchange took Petrochem from 50% to 100% (already consolidated),
+    Unibio (24%, 2023) is an associate and Bioprotein (80% from July 2025) has no revenue yet.
+  perimeter_changes:
+  - event: Remaining 50% of Petrochem acquired through a share exchange
+    date: '2022-04-10'
+    effect: minority interest only (SAR 116m of FY2022 profit went to it up to 10 April 2022)
+    source: 2250_SIIG/2022_Annual_filed2023-03-13.pdf p.10; 2250_SIIG/2025_Annual_filed2026-03-15.pdf p.13
+  - event: 24% of Unibio International bought for SAR 281m
+    date: '2023'
+    effect: associate; share of results -SAR 9.2m to -SAR 22.5m a year
+    source: 2250_SIIG/2024_Annual_filed2025-03-20.pdf p.30
+  - event: Bioprotein Company incorporated, 80% owned
+    date: '2025-07-23'
+    effect: consolidated; plant under construction, no revenue
+    source: 2250_SIIG/2025_Annual_filed2026-03-15.pdf p.14
+  - event: Liquidation of ADCO (50% JV) approved
+    date: '2026'
+    effect: in progress at 30 September 2026
+    source: 2250_SIIG/2026_Q3_filed2026-10-29.pdf p.18
+  capacity_changes: []
+  fx_exposure: >-
+    Not applicable to revenue. ADCO and GPDC are Dubai-based distributors (dirham pegged to the dollar); all JVs are equity-accounted.
+  price_volume_support: >-
+    Not determinable. The notes give each JV's revenue and profit at 100% but no volumes or prices; the company attributes the FY2025
+    loss to lower JV selling prices and higher feedstock prices.
+  confidence: High that no revenue bridge applies.
+  uncertain: How much of the JVs' revenue changes came from prices rather than volumes.
+price_volume:
+- period: FY2023 vs FY2022
+  text: >-
+    No consolidated revenue. JV revenue at 100% fell at every JV: SCP SAR 6,152m to SAR 4,756m, JCP SAR 6,776m to SAR 6,039m, SPCo SAR
+    6,599m to SAR 5,476m, GPDC SAR 6,717m to SAR 5,007m, ADCO SAR 4,617m to SAR 3,372m.
+  basis: disclosed (JV revenue at 100%); price/volume split not determinable
+  confidence: High for the amounts
+  source: 2250_SIIG/2023_Annual_filed2024-03-20.pdf p.31; 2250_SIIG/2024_Annual_filed2025-03-20.pdf p.28
+  refs:
+  - 2250-FY2023-SHARE_JV
+  - 2250-FY2022-SHARE_JV
+- period: FY2024 vs FY2023
+  text: >-
+    No consolidated revenue. JV revenue at 100%: SCP SAR 4,729m, JCP SAR 5,544m, SPCo SAR 5,958m (+8.8%), GPDC SAR 5,101m, ADCO SAR
+    3,432m.
+  basis: disclosed (JV revenue at 100%); price/volume split not determinable
+  confidence: High for the amounts
+  source: 2250_SIIG/2025_Annual_filed2026-03-15.pdf p.33; 2250_SIIG/2024_Annual_filed2025-03-20.pdf p.28
+  refs:
+  - 2250-FY2024-SHARE_JV
+  - 2250-FY2023-SHARE_JV
+- period: FY2025 vs FY2024
+  text: >-
+    No consolidated revenue. JV revenue at 100%: SCP SAR 4,094m (-13.4%), JCP SAR 5,572m, SPCo SAR 6,255m (+5.0%), ADCO SAR 2,834m;
+    GPDC, the distributor for SPCo, fell to SAR 907m (SAR 5,101m), which the notes do not explain. The company cites lower selling prices
+    of JV products and higher feedstock prices.
+  basis: disclosed (JV revenue at 100%); price/volume split not determinable
+  confidence: High for the amounts
+  source: 2250_SIIG/2025_Annual_filed2026-03-15.pdf p.29, p.33
+  refs:
+  - 2250-FY2025-SHARE_JV
+  - 2250-FY2024-SHARE_JV
+- period: 9M2026 vs 9M2025
+  text: No consolidated revenue, and the interim gives no JV revenue.
+  basis: not determinable
+  confidence: High
+  source: 2250_SIIG/2026_Q3_filed2026-10-29.pdf p.16
+  refs:
+  - 2250-9M2026-SHARE_JV
+  - 2250-9M2025-SHARE_JV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: >-
+      Share of JV and associate results fell to SAR 188m (SAR 494m): SCP SAR 182m (SAR 409m), JCP -SAR 137m (-SAR 157m), ADCO SAR 24.1m
+      (SAR 44.3m), SPCo SAR 14.8m (SAR 59.5m), GPDC SAR 113m (SAR 139m) and the new Unibio associate -SAR 9.2m. SPCo shut its ethylene
+      refrigeration unit for unplanned repairs until March 2023. With head-office costs of SAR 63.0m, our operating income fell 70.4%
+      to SAR 125m. Finance income rose to SAR 56.6m. Attributable profit fell 59.6% to SAR 112m; FY2022 had SAR 277m after SAR 116m
+      went to Petrochem's minority shareholders before the share exchange of 10 April 2022. ROE 1.1%. Operating cash flow was SAR 43.6m,
+      as JV dividends fell to SAR 135m (SAR 669m).
+    source: >-
+      2250_SIIG/2023_Annual_filed2024-03-20.pdf p.10, p.12, p.27, p.28, p.31; 2250_SIIG/2024_Annual_filed2025-03-20.pdf p.24, p.30
+    refs:
+    - 2250-FY2023-SHARE_JV
+    - 2250-FY2022-SHARE_JV
+    - 2250-FY2023-OPINC
+    - 2250-FY2022-OPINC
+    - 2250-FY2023-FIN_INC
+    - 2250-FY2022-NI_NCI
+    - 2250-FY2023-NI_ATTR
+    - 2250-FY2022-NI_ATTR
+    - 2250-FY2023-CFO
+    - 2250-FY2022-CFO
+  - period: FY2024
+    driver: >-
+      Share of results was SAR 183m: SCP SAR 215m, JCP -SAR 122m, ADCO SAR 29.9m, SPCo SAR 16.5m, GPDC SAR 66.2m and Unibio -SAR 22.5m.
+      Saudi Aramco notified feedstock price increases for 2024 that the JVs estimated at 1.4% of their cost of sales. Our operating
+      income fell 8.1% to SAR 115m and finance income to SAR 28.6m. A zakat credit of SAR 57.6m, after a SAR 98.9m reversal of prior-year
+      provisions, lifted attributable profit 79.4% to SAR 201m; ROE 2.0%. Operating cash flow was SAR 780m, including SAR 878m of JV
+      dividends (SCP SAR 488m, GPDC SAR 390m).
+    source: >-
+      2250_SIIG/2024_Annual_filed2025-03-20.pdf p.9, p.11, p.34; 2250_SIIG/2023_Annual_filed2024-03-20.pdf p.44; 2250_SIIG/2025_Annual_filed2026-03-15.pdf
+      p.27, p.29
+    refs:
+    - 2250-FY2024-SHARE_JV
+    - 2250-FY2024-OPINC
+    - 2250-FY2023-OPINC
+    - 2250-FY2024-FIN_INC
+    - 2250-FY2024-ZAKAT_TAX
+    - 2250-FY2024-NI_ATTR
+    - 2250-FY2023-NI_ATTR
+    - 2250-FY2024-CFO
+  - period: FY2025
+    driver: >-
+      Share of results turned to a SAR 84.4m loss: SCP -SAR 51.3m, JCP -SAR 39.2m, SPCo -SAR 27.0m, ADCO SAR 24.8m, GPDC SAR 26.4m and
+      Unibio -SAR 18.1m. The company attributes the fall to lower selling prices of JV products and higher prices of certain feedstocks;
+      at 100%, SCP lost SAR 110m (a SAR 385m profit in FY2024) and SPCo SAR 47.9m. Our operating loss was SAR 156m. A zakat credit of
+      SAR 29.7m (a SAR 41.8m reversal after ZATCA queries) reduced the attributable loss to SAR 104m; ROE -1.1%. Operating cash flow
+      was SAR 276m, with JV dividends of SAR 406m (GPDC SAR 344m, ADCO SAR 61.9m).
+    source: 2250_SIIG/2025_Annual_filed2026-03-15.pdf p.9, p.12, p.27, p.29, p.33, p.39
+    refs:
+    - 2250-FY2025-SHARE_JV
+    - 2250-FY2025-OPINC
+    - 2250-FY2025-ZAKAT_TAX
+    - 2250-FY2025-NI_ATTR
+    - 2250-FY2024-NI_ATTR
+    - 2250-FY2025-CFO
+  - period: 9M2026
+    driver: >-
+      Share of results rose to SAR 337m (SAR 87.4m): SPCo SAR 194m (SAR 59.3m), SCP SAR 72.2m (-SAR 17.3m), JCP SAR 60.4m (SAR 20.2m),
+      GPDC SAR 16.8m, ADCO SAR 5.6m and Unibio -SAR 11.9m. The main driver is the JVs' extension of plant useful lives from 25 to 40
+      years from 1 January 2026: nine-month depreciation at 100% fell at SPCo to SAR 377m (SAR 698m), at JCP to SAR 86.6m (SAR 241m)
+      and at SCP to SAR 75.4m (SAR 150m), and the company estimated the change adds about SAR 375m a year to SIIG's share. Our operating
+      income rose to SAR 284m (SAR 39.9m). Finance income fell to SAR 6.2m (SAR 21.3m) as cash fell. Attributable profit rose to SAR
+      284m (SAR 46.2m); annualised ROE 4.3% (0.7%). Operating cash flow was an outflow because no JV dividend was received (SAR 268m
+      in 9M 2025).
+    source: 2250_SIIG/2026_Q3_filed2026-10-29.pdf p.5, p.8, p.16; 2250_SIIG/2025_Annual_filed2026-03-15.pdf p.29
+    refs:
+    - 2250-9M2026-SHARE_JV
+    - 2250-9M2025-SHARE_JV
+    - 2250-9M2026-OPINC
+    - 2250-9M2025-OPINC
+    - 2250-9M2026-FIN_INC
+    - 2250-9M2025-FIN_INC
+    - 2250-9M2026-NI_ATTR
+    - 2250-9M2025-NI_ATTR
+    - 2250-9M2026-CFO
+    - 2250-9M2025-CFO
+  one_offs: []
+developments:
+- date: '2022-04-10'
+  category: acquisition
+  text: >-
+    Share exchange for the remaining 50% of Petrochem (1.27 SIIG shares per Petrochem share); SIIG's capital rose from SAR 4.5bn to
+    SAR 7.5bn and Petrochem became wholly owned.
+  source: 2250_SIIG/2025_Annual_filed2026-03-15.pdf p.13
+- date: '2023'
+  category: acquisition
+  text: 24% of Unibio International bought for SAR 281m (associate).
+  source: 2250_SIIG/2024_Annual_filed2025-03-20.pdf p.30
+- date: '2025'
+  category: financing
+  text: >-
+    Capital reduction: 75.5m shares cancelled and SAR 754.8m (10% of capital) returned to shareholders; 11m treasury shares bought for
+    SAR 200.1m. A further 1.5m shares were bought for SAR 20.0m in 2026 (12.5m held).
+  source: 2250_SIIG/2025_Annual_filed2026-03-15.pdf p.37; 2250_SIIG/2026_Q3_filed2026-10-29.pdf p.26
+- date: '2025-07-23'
+  category: acquisition
+  text: >-
+    Bioprotein Company set up with Unibio (SIIG 80%; capital SAR 122.6m); the plant is not yet operating.
+  source: 2250_SIIG/2025_Annual_filed2026-03-15.pdf p.13, p.14
+- date: '2026-01-01'
+  category: operations
+  text: >-
+    The JVs extended the useful lives of their plants from 25 to 40 years, cutting their depreciation by about SAR 631.5m a year at
+    100% (about SAR 375m a year for SIIG's share).
+  source: 2250_SIIG/2025_Annual_filed2026-03-15.pdf p.29
+- date: '2026'
+  category: strategy
+  text: >-
+    The board approved the liquidation of ADCO, the 50% aromatics distributor in Dubai; still in progress at 30 September 2026.
+  source: 2250_SIIG/2026_Q3_filed2026-10-29.pdf p.18
+what_it_means:
+  improved: >-
+    9M 2026 profit rose to SAR 284m (SAR 46.2m), mainly because the JVs depreciate their plants over 40 instead of 25 years; this is
+    an accounting estimate change, not a cash gain.
+  weakened: >-
+    Before that change the JVs' results fell every year to a loss in FY2025 on lower selling prices and higher feedstock costs, and
+    cash fell from SAR 919m (end-2024) to SAR 256m (September 2026) after the SAR 755m capital return, treasury shares and Bioprotein
+    spending, with no JV dividend received in 9M 2026.
+  why: >-
+    SIIG has no revenue of its own: its operating income is its share of JV and associate results, so revenue-based ratios (margins)
+    are empty and profit moves with petrochemical prices and feedstock costs at the JVs.
+  uncertain: >-
+    Whether JV dividends resume, how much of the 9M 2026 recovery comes from prices rather than lower depreciation, and the cost of
+    starting Bioprotein.
+confidence_overall: High
+data_notes:
+- >-
+  Investment holding: SIIG's income statement starts with its share of the results of joint ventures (SCP 50%, JCP 50%, ADCO 50%, SPCo
+  65%, GPDC 65%) and the Unibio associate (24%). That share is kept inside our operating income and EBITDA, and revenue, cost of sales
+  and gross profit are blank, so revenue-based ratios (gross, EBITDA, operating and net margin) are empty.
+- >-
+  Operating cash flow includes dividends from JVs: SAR 669.4m (FY2022), SAR 135.0m (FY2023), SAR 877.5m (FY2024), SAR 405.6m (FY2025),
+  SAR 268.1m (9M2025) and nil (9M2026). Receipts from JV capital reductions are in investing cash flow; SAR 483.1m was still receivable.
+- >-
+  From 1 January 2026 the JVs depreciate their plants over 40 instead of 25 years (FY2025 annual p.29: about SAR 631.5m a year less
+  depreciation at 100%, about SAR 375m a year more share of results for SIIG). 9M2026 profit is therefore not comparable with 9M2025
+  or earlier years; the interim does not give the exact 9M effect on SIIG's share.
+- >-
+  FY2022 attributable profit (SAR 277.4m) is after SAR 116.2m of profit attributable to Petrochem's 50% minority shareholders up to
+  the share exchange of 10 April 2022.
+- >-
+  Zakat reversals of SAR 98.9m (FY2024) and SAR 41.8m (FY2025) are in the zakat line, below profit before zakat; they are not one-offs
+  in operating income but lift net profit.
+- >-
+  SIIG has no borrowings and no leases (DEBT nil). Finance cost was SAR 0.6m (FY2022) and SAR 0.9m (FY2023); from FY2024 interest on
+  end-of-service benefits (SAR 1.3m, SAR 1.6m) sits in G&A. Finance income is murabaha deposit income.
+- No one-offs were found inside operating income in any period.
