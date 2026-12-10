@@ -1,0 +1,303 @@
+ticker: '2350'
+headline: >-
+  Saudi Kayan made a loss in every period from FY2022 to 9M 2026 (SAR 2,294m in FY2025 alone) because it sold its output below cost (gross margin
+  -10.6% in FY2025) as product prices fell and feedstock costs rose. EBITDA fell from SAR 1,572m in FY2022 to SAR 753m in FY2025, and accumulated
+  losses reached 48.5% of capital at September 2026, just short of the 50% that requires an extraordinary general assembly. A SAR 8.1bn syndicated
+  refinancing in 2025 and the timing of payments due to SABIC kept liquidity going; 9M 2026 EBITDA rose 9.0% to SAR 761m.
+lfl_basis:
+  definition_used: >-
+    Standard bridge on IFRS revenue as reported. Saudi Kayan is a single Saudi company with no subsidiaries, acquisitions or disposals (its 33.33%
+    of SABUCO is a joint operation, included throughout), sells all its output to SABIC in Saudi Arabia, and added no plant in 2022-2026, so every
+    bridge step is none identified and like-for-like growth equals reported growth (-26.8%, +6.8%, -3.1% and -11.8% in 9M 2026). Revenue includes
+    the movement between provisional and final prices set by SABIC's resale prices, which is part of the price effect. The September 2023 Bisphenol
+    fire cut capacity; its lost output is not quantified as revenue.
+  perimeter_changes: []
+  capacity_changes:
+  - event: Fire damaged one of the two Bisphenol plant trains (plant at about 50% capacity)
+    date: '2023-09-13'
+    effect: business-interruption loss estimated at SAR 172m in total; lost revenue not disclosed
+    source: >-
+      2350_SAUDI_KAYAN/2023_Annual_filed2024-02-25.pdf p.31; 2350_SAUDI_KAYAN/2025_Annual_filed2026-03-03.pdf p.31
+  fx_exposure: >-
+    None: all product sales are made to SABIC, the marketer, in Saudi Arabia, and debt is in riyals or US dollars. The FX step is none identified.
+  price_volume_support: >-
+    Not determinable. No volumes, prices or utilisation are printed. The filings give sales to SABIC, the 4% marketing fee, the movement between
+    provisional and final prices, purchases from Saudi Aramco and, for 9M 2025 and 9M 2026, management's description of price and volume direction.
+  confidence: High for the bridge steps (none identified); the price/volume split is not determinable.
+  uncertain: >-
+    How much of each year's change came from prices rather than volumes; the output lost to the Bisphenol fire.
+price_volume:
+- period: FY2023 vs FY2022
+  text: >-
+    Revenue fell SAR 2,986m (-26.8%) to SAR 8,171m. The provisional-to-final price movement swung from SAR -362m to SAR +436m, so we calculate
+    sales before that adjustment fell 32.9% (SAR 11,519m to SAR 7,735m). Management attributes the fall to a significant decline in product prices
+    from the second half of 2022. No volumes are given.
+  basis: disclosed (revenue note); price/volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 2350_SAUDI_KAYAN/2023_Annual_filed2024-02-25.pdf p.13, p.47
+  refs:
+  - 2350-FY2023-REV
+  - 2350-FY2022-REV
+- period: FY2024 vs FY2023
+  text: >-
+    Revenue rose SAR 555m (+6.8%) to SAR 8,726m; the price movement was SAR +437m (SAR +436m), so sales before it rose 7.2%. Sales to SABIC were
+    SAR 8,380m. No volumes or prices are given.
+  basis: disclosed; price/volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 2350_SAUDI_KAYAN/2024_Annual_filed2025-02-25.pdf p.47, p.51
+  refs:
+  - 2350-FY2024-REV
+  - 2350-FY2023-REV
+- period: FY2025 vs FY2024
+  text: >-
+    Revenue fell SAR 267m (-3.1%) to SAR 8,459m: sales before the price movement rose 2.5% but the movement swung from SAR +437m to SAR -35.3m.
+    Management attributes the year's loss to higher feedstock prices and lower netback prices. No volumes are given.
+  basis: disclosed; price/volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 2350_SAUDI_KAYAN/2025_Annual_filed2026-03-03.pdf p.13, p.44
+  refs:
+  - 2350-FY2025-REV
+  - 2350-FY2024-REV
+- period: 9M2026 vs 9M2025
+  text: >-
+    Revenue fell SAR 761m (-11.8%) to SAR 5,685m. Management attributes the 9M result mainly to lower quantities sold, partly offset by higher
+    average prices for some products, and cites lower volumes and dearer liquid feedstock during the regional conflict. Third-quarter revenue
+    was SAR 2,188m (SAR 2,153m). No volumes or prices are given.
+  basis: management description; amounts not determinable
+  confidence: Low
+  source: 2350_SAUDI_KAYAN/2026_Q3_filed2026-10-27.pdf p.5, p.9-10
+  refs:
+  - 2350-9M2026-REV
+  - 2350-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: >-
+      Revenue fell 26.8% to SAR 8,171m while cost of sales fell less, so the gross loss widened to SAR 846m (gross margin -10.4% against -0.9%).
+      The marketing fee to SABIC fell to SAR 324m (SAR 442m). On 13 September 2023 a fire damaged one Bisphenol train: SAR 87.7m of assets were
+      written off (in IMPAIR_CF, outside EBITDA) and the plant ran at about half capacity. A SAR 17.0m gain on ending leases was a one-off. Our
+      operating loss was SAR 1,446m (operating margin -17.7%) and EBITDA fell 29.6% to SAR 1,107m (EBITDA margin 13.5%). Finance cost nearly doubled
+      to SAR 707m (SAR 383m). The net loss was SAR 2,136m; net margin -26.1%, ROE -14.9%. Operating cash flow fell 72.2% to SAR 885m and net debt
+      / EBITDA was 8.7x.
+    source: 2350_SAUDI_KAYAN/2023_Annual_filed2024-02-25.pdf p.9, p.11, p.31, p.47, p.50, p.51
+    refs:
+    - 2350-FY2023-REV
+    - 2350-FY2023-GP
+    - 2350-FY2023-OPINC
+    - 2350-FY2023-EBITDA_C
+    - 2350-FY2023-IMPAIR_CF
+    - 2350-FY2023-FIN_COST
+    - 2350-FY2023-NI_ATTR
+    - 2350-FY2023-CFO
+    - 2350-FY2023-NET_DEBT
+    - 2350-FY2022-REV
+    - 2350-FY2022-GP
+    - 2350-FY2022-EBITDA_C
+    - 2350-FY2022-FIN_COST
+    - 2350-FY2022-CFO
+  - period: FY2024
+    driver: >-
+      Revenue rose 6.8% to SAR 8,726m and the gross loss narrowed to SAR 642m (gross margin -7.4%). Other operating income held SAR 253m of insurance
+      for the Bisphenol fire (a one-off); write-offs of SAR 21.9m and a SAR 23.9m provision for idle assets are in IMPAIR_CF. Our operating loss
+      was SAR 1,134m (operating margin -13.0%); EBITDA rose 23.1% to SAR 1,363m (EBITDA margin 15.6%), but excluding one-offs we calculate it
+      rose only 1.8% to SAR 1,110m. The net loss was SAR 1,804m; net margin -20.7%, ROE -14.6%. Operating cash flow rose to SAR 2,111m as trade
+      payables grew SAR 1,480m, which paid down SAR 1,744m of debt; net debt / EBITDA 5.9x. Accumulated losses passed 20% of capital.
+    source: >-
+      2350_SAUDI_KAYAN/2024_Annual_filed2025-02-25.pdf p.13, p.31, p.50; 2350_SAUDI_KAYAN/2025_Annual_filed2026-03-03.pdf p.9, p.11-12
+    refs:
+    - 2350-FY2024-REV
+    - 2350-FY2024-GP
+    - 2350-FY2024-OPINC
+    - 2350-FY2024-EBITDA_C
+    - 2350-FY2024-IMPAIR_CF
+    - 2350-FY2024-NI_ATTR
+    - 2350-FY2024-CFO
+    - 2350-FY2024-DEBT
+    - 2350-FY2024-NET_DEBT
+    - 2350-FY2023-REV
+    - 2350-FY2023-GP
+    - 2350-FY2023-EBITDA_C
+    - 2350-FY2023-CFO
+    - 2350-FY2023-DEBT
+  - period: FY2025
+    driver: >-
+      Revenue fell 3.1% to SAR 8,459m and the gross loss widened to SAR 894m (gross margin -10.6%); management cites higher feedstock prices and
+      lower netback prices. Other operating income fell to SAR 51.6m (SAR 241m): insurance income was SAR 107m (one-off), against SAR 32.6m of
+      severance in a workforce optimisation and SAR 8.0m of FX losses. Our operating loss was SAR 1,643m (operating margin -19.4%) and EBITDA
+      fell 44.8% to SAR 753m (EBITDA margin 8.9%); excluding one-offs we calculate SAR 645m (-41.9%). Finance cost was SAR 650m (SAR 701m), including
+      SAR 13.0m of fees written off when the old loans were refinanced. The net loss was SAR 2,294m; net margin -27.1%, ROE -22.2%. Operating
+      cash flow was SAR -303m as trade payables fell SAR 715m; debt rose to SAR 8,940m and net debt / EBITDA to 11.9x.
+    source: 2350_SAUDI_KAYAN/2025_Annual_filed2026-03-03.pdf p.9, p.11-13, p.37-38, p.47
+    refs:
+    - 2350-FY2025-REV
+    - 2350-FY2025-GP
+    - 2350-FY2025-OPINC
+    - 2350-FY2025-EBITDA_C
+    - 2350-FY2025-FIN_COST
+    - 2350-FY2025-NI_ATTR
+    - 2350-FY2025-CFO
+    - 2350-FY2025-DEBT
+    - 2350-FY2025-NET_DEBT
+    - 2350-FY2024-REV
+    - 2350-FY2024-GP
+    - 2350-FY2024-EBITDA_C
+    - 2350-FY2024-FIN_COST
+  - period: 9M2026
+    driver: >-
+      Revenue fell 11.8% to SAR 5,685m and the gross loss narrowed to SAR 428m (gross margin -7.5% against -9.1%), helped by a SAR 129m cut in
+      the spare-parts provision after a change of estimate, booked in cost of revenue; the third quarter alone made a gross profit of SAR 195m.
+      G&A fell to SAR 255m (SAR 384m), including a SAR 75.0m reversal of technology and innovation charges agreed with SABIC for prior periods.
+      Our operating loss was SAR 932m (operating margin -16.4%) and EBITDA rose 9.0% to SAR 761m (EBITDA margin 13.4% against 10.8%); 9M 2025
+      held SAR 107m of insurance income, so excluding one-offs we calculate a 28.3% rise to SAR 759m. Finance cost was SAR 460m (SAR 487m). The
+      net loss was SAR 1,382m (SAR 1,608m); net margin -24.3%. Operating cash flow was SAR 1,718m (SAR -215m) because trade payables rose SAR
+      2,205m, mostly to SABIC; net debt / EBITDA 7.8x.
+    source: 2350_SAUDI_KAYAN/2026_Q3_filed2026-10-27.pdf p.5, p.7, p.13-14, p.16
+    refs:
+    - 2350-9M2026-REV
+    - 2350-9M2026-GP
+    - 2350-9M2026-OPINC
+    - 2350-9M2026-EBITDA_C
+    - 2350-9M2026-FIN_COST
+    - 2350-9M2026-NI_ATTR
+    - 2350-9M2026-CFO
+    - 2350-9M2026-NET_DEBT
+    - 2350-9M2025-REV
+    - 2350-9M2025-GP
+    - 2350-9M2025-OPINC
+    - 2350-9M2025-EBITDA_C
+    - 2350-9M2025-FIN_COST
+    - 2350-9M2025-NI_ATTR
+    - 2350-9M2025-CFO
+  one_offs:
+  - item: Gain from termination of lease contracts
+    period: FY2023
+    amount_sar_m: 16.967
+    line: Other operating income (note 27)
+    source: 2350_SAUDI_KAYAN/2023_Annual_filed2024-02-25.pdf p.50, 11
+    tax_nci: >-
+      Zakat effect not disclosed (the company has no minority interests): not determinable, profit kept as reported
+  - item: Insurance claim income for the September 2023 Bisphenol plant fire
+    period: FY2024
+    amount_sar_m: 252.686
+    line: Other operating income (note 27)
+    source: 2350_SAUDI_KAYAN/2025_Annual_filed2026-03-03.pdf p.47, 31
+    tax_nci: >-
+      Zakat effect not disclosed (the company has no minority interests): not determinable, profit kept as reported
+  - item: Gain from termination of lease contracts
+    period: FY2024
+    amount_sar_m: 0.083
+    line: Other operating income (note 27)
+    source: 2350_SAUDI_KAYAN/2025_Annual_filed2026-03-03.pdf p.47, 11
+    tax_nci: >-
+      Zakat effect not disclosed (the company has no minority interests): not determinable, profit kept as reported
+  - item: Insurance claim income for the September 2023 Bisphenol plant fire (claim fully settled in 2025)
+    period: FY2025
+    amount_sar_m: 107.38
+    line: Other operating income (note 27)
+    source: 2350_SAUDI_KAYAN/2025_Annual_filed2026-03-03.pdf p.47, 31
+    tax_nci: >-
+      Zakat effect not disclosed (the company has no minority interests): not determinable, profit kept as reported
+  - item: Insurance recovery for the September 2023 Bisphenol plant fire
+    period: 9M2025
+    amount_sar_m: 106.507
+    line: Other operating income, net
+    source: 2350_SAUDI_KAYAN/2026_Q3_filed2026-10-27.pdf p.7
+    tax_nci: >-
+      Zakat effect not disclosed (the company has no minority interests): not determinable, profit kept as reported
+  - item: Gain on termination of right-of-use assets
+    period: 9M2026
+    amount_sar_m: 1.849
+    line: Other operating (loss) income, net (cash-flow adjustment)
+    source: 2350_SAUDI_KAYAN/2026_Q3_filed2026-10-27.pdf p.7, 8
+    tax_nci: >-
+      Zakat effect not disclosed (the company has no minority interests): not determinable, profit kept as reported
+developments:
+- date: '2023-09-13'
+  category: event
+  text: >-
+    Fire damaged one of the two Bisphenol plant trains; the final loss was SAR 188m of assets and SAR 172m of business interruption, and insurers
+    paid SAR 253m (2024) and SAR 107m (2025).
+  source: >-
+    2350_SAUDI_KAYAN/2023_Annual_filed2024-02-25.pdf p.31; 2350_SAUDI_KAYAN/2025_Annual_filed2026-03-03.pdf p.31
+- date: '2024'
+  category: regulation
+  text: Accumulated losses passed 20% of capital (announced in Q1 2024) and 35% in 2025 (SAR 6,521m, 43%).
+  source: >-
+    2350_SAUDI_KAYAN/2024_Annual_filed2025-02-25.pdf p.13; 2350_SAUDI_KAYAN/2025_Annual_filed2026-03-03.pdf p.13
+- date: '2025'
+  category: financing
+  text: >-
+    SAR 8,100m syndicated murabaha (Saudi National Bank, Banque Saudi Fransi, Alinma) repaid the bilateral loans and part of the revolving facility,
+    which was cut from SAR 3,000m to SAR 1,000m (due November 2027); repayments run to 2034.
+  source: 2350_SAUDI_KAYAN/2025_Annual_filed2026-03-03.pdf p.38
+- date: '2025'
+  category: operations
+  text: Severance of SAR 32.6m under a workforce optimisation initiative.
+  source: 2350_SAUDI_KAYAN/2025_Annual_filed2026-03-03.pdf p.47
+- date: '2025-03-25'
+  category: regulation
+  text: >-
+    Statutory reserve of SAR 288m moved to retained earnings; on 30 March 2026 other equity reserves of SAR 621m were moved to accumulated losses.
+  source: >-
+    2350_SAUDI_KAYAN/2025_Annual_filed2026-03-03.pdf p.37; 2350_SAUDI_KAYAN/2026_Q3_filed2026-10-27.pdf p.10
+- date: '2026'
+  category: mix
+  text: >-
+    SABIC (35% shareholder, controlling and consolidating Saudi Kayan) markets all output for a 4% fee; amounts due to SABIC rose to SAR 2,924m
+    at September 2026 (SAR 1,732m at end-2025), which management uses to manage working capital.
+  source: >-
+    2350_SAUDI_KAYAN/2025_Annual_filed2026-03-03.pdf p.50; 2350_SAUDI_KAYAN/2026_Q3_filed2026-10-27.pdf p.9, p.14
+- date: '2026-09-30'
+  category: regulation
+  text: >-
+    Accumulated losses of SAR 7,282m are 48.5% of capital; at 50% the board must call an extraordinary general assembly. Net current liabilities
+    were SAR 928m. The impairment test still shows no loss but headroom has 'considerably reduced' (break-even discount rate 9.92% against 9.25%).
+  source: 2350_SAUDI_KAYAN/2026_Q3_filed2026-10-27.pdf p.9-10, p.15
+- date: 2026-H2
+  category: operations
+  text: >-
+    Additional feedstock allocation obtained from the Ministry of Energy, which management expects to cut costs from 2027.
+  source: 2350_SAUDI_KAYAN/2026_Q3_filed2026-10-27.pdf p.9
+what_it_means:
+  improved: >-
+    Liquidity: the 2025 refinancing replaced short-dated loans with debt due to 2034, net current liabilities fell from SAR 3,122m (2024) to SAR
+    714m (2025), and cash rose to SAR 1,298m at September 2026.
+  weakened: >-
+    Profitability: the company sold below cost in every period (gross margin -10.6% in FY2025), EBITDA halved between FY2022 and FY2025, and equity
+    fell from SAR 15,477m to SAR 7,857m at September 2026.
+  why: >-
+    Lower product prices from the second half of 2022, higher feedstock prices and the Bisphenol fire; insurance income flattered FY2024 and FY2025,
+    while 9M 2026 was helped by a spare-parts provision release and a fee reversal from SABIC.
+  uncertain: >-
+    Whether accumulated losses pass 50% of capital, triggering an extraordinary general assembly; the narrow impairment headroom; dependence on
+    SABIC's payment terms and the rollover of the revolving facility.
+confidence_overall: Medium
+data_notes:
+- >-
+  REV in the XBRL files was the gross loss; stage A replaced it with revenue from the PDFs for FY2022-9M2026. DEBT includes the finance cost payable
+  from the debt note (SAR 5.2m at end-2024, SAR 16.0m at end-2025, SAR 129m at September 2026).
+- >-
+  FY2021 restated in the FY2022 annual (note 35, p.62-63): cash previously netted against employee benefits as plan assets shown gross (cash SAR
+  919m to SAR 961m; total assets SAR 32,854m to SAR 32,897m); other operating items of SAR 35.9m moved into operating profit; finance cost paid
+  and income received moved into operating cash flow. Operating cash flow is after interest paid from FY2022.
+- >-
+  IMPAIR_CF holds write-offs: SAR 29.6m (FY2022), SAR 92.9m (FY2023, incl. SAR 87.7m for the fire), SAR 45.8m (FY2024, incl. SAR 23.9m for idle
+  assets), SAR 18.5m (FY2025) and SAR 7.0m (9M 2025; labelled a disposal loss in the cash flow but a write-off in the PP&E note).
+- >-
+  EBITDA excluding one-offs (all inside our operating income) we calculate at SAR 1,572m (FY2022), SAR 1,090m (FY2023), SAR 1,110m (FY2024), SAR
+  645m (FY2025), SAR 592m (9M 2025) and SAR 759m (9M 2026), margins of 14.1%, 13.3%, 12.7%, 7.6%, 9.2% and 13.4%. Excluding also the 9M 2026 technology-charge
+  reversal (SAR 75.0m) and spare-parts provision release (SAR 129m), and the 9M 2025 severance (SAR 32.6m), we calculate 9M EBITDA of SAR 555m
+  against SAR 624m. Net profit is kept as reported because the zakat effect of the one-offs is not disclosed (there are no minorities).
+- >-
+  Not one-offs: the 2025 workforce optimisation (SAR 32.6m) is not called non-recurring and is 1.4% of the SAR 2,294m loss, below the 5% test;
+  inventory write-downs to net realisable value (balance SAR 103m at end-2024, SAR 173m at end-2025, SAR 209m at September 2026); slow-moving
+  inventory provision SAR 28.3m (FY2025); FX losses SAR 8.0m (FY2025), not split between trade and financing balances; business-interruption losses
+  from the fire, recovered by the insurance income registered as one-offs.
+- >-
+  The 9M 2026 reversal of technology and innovation charges (SAR 75.0m) relates to fees on the joint operation's sales charged in prior periods;
+  the brief keeps it in the drivers. Prior-year zakat (SAR 7.7m for 2023, charged in FY2025) is in the zakat line.
+- >-
+  Finance cost includes interest on employee benefits (SAR 43.0m in FY2025), lease interest and transaction-cost amortisation (SAR 29.5m in FY2025,
+  including SAR 13.0m written off on the refinancing); FIN_INC is murabaha deposit income. The FY2025 audit opinion (PwC) is unmodified with no
+  material-uncertainty paragraph; management's going-concern assessment relies on the rollover of the SAR 1,000m revolving facility and on timing
+  payments to SABIC.
