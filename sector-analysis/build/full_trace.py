@@ -36,7 +36,7 @@ from functools import lru_cache
 STATEMENT_WORDS = re.compile(r"statement of (profit|income|financial position|cash flows|comprehensive)|balance sheet|income statement", re.I)
 import sectors as _sectors
 SECTOR_DIR = {}   # sector key -> archive folder, filled in main() from config/sectors.json
-HOLDING = {"2030"}   # investment holding: investment results kept in operating income (derive.py)
+HOLDING = {"2030", "2250"}   # investment holding: investment results kept in operating income (derive.py)
 
 
 @lru_cache(maxsize=None)

@@ -26,7 +26,7 @@ def load(path):
     return list(csv.DictReader(open(path, encoding="utf-8")))
 
 
-HOLDING = {"2030"}   # investment-holding companies (no operating revenue)
+HOLDING = {"2030", "2250"}   # investment-holding companies (no operating revenue): SARCO; SIIG (income is its share of joint-venture results)
 
 
 def main(sector, facts_csv, overrides_csv, out_csv):
@@ -165,8 +165,10 @@ def main(sector, facts_csv, overrides_csv, out_csv):
     for k, r in facts.items():
         if k[2] == "NSCI" and k[0] in ISLAMIC:
             r["note"] = (r.get("note", "") + " " if r.get("note") else "") + "Islamic bank: 'net income from financing and investments' mapped to net special commission income."
-        if k[2] == "SHARE_JV" and k[0] in HOLDING:
+        if k[2] == "SHARE_JV" and k[0] == "2030":
             r["note"] = (r.get("note", "") + " " if r.get("note") else "") + "XBRL subtotal of investment results (dividends, associates, fair-value changes), not share of associates alone; kept inside operating income for this investment holding."
+        elif k[2] == "SHARE_JV" and k[0] in HOLDING:
+            r["note"] = (r.get("note", "") + " " if r.get("note") else "") + "Share of results of joint ventures and associates: this holding company's only operating income, so it is kept inside operating income."
     for k, r in facts.items():
         # lines the bank parser computed (e.g. other operating income = TOI - NSCI - fees) are calculated, not disclosed
         if r.get("line_item_label", "").startswith("calc:") and r.get("provenance") in ("D", "R") and not r.get("note", "").startswith("OVERRIDE"):

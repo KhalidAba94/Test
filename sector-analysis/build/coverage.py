@@ -46,7 +46,7 @@ for sector in [k for k in _SLUG if k in ds]:
                 have.append("PDF" + (f"(statements scanned, read by OCR: p.{stm})" if stm else ""))
             if xls:
                 have.append({"used": "XBRL", "flagged": "XBRL (label or symbol flag explained in Sources)"}.get(xls.get("status"), "XBRL(unreadable)"))
-            metric = "NI_ATTR" if t in ("2030",) else top   # investment holding: no revenue line
+            metric = "NI_ATTR" if t in ("2030", "2250") else top   # investment holding: no revenue line
             fx = fidx.get((t, per, metric))
             anyfx = [x for k, x in fidx.items() if k[0] == t and k[1] == per and x.get("value_sar_m") not in ("", None)]
             first = min((k[1] for k, x in fidx.items() if k[0] == t and k[1].startswith("FY") and k[1] != "FY2021" and x.get("value_sar_m") not in ("", None)), default="FY2022")
@@ -86,7 +86,7 @@ for sector in [k for k in _SLUG if k in ds]:
         unread = [r["file"] for r in src if r["ticker"] == t and r["status"] == "unreadable"]
         if unread:
             flags.append("unreadable: " + ", ".join(unread))
-        if t == "2030":
+        if t in ("2030", "2250"):
             flags.append("investment holding with no operating revenue: coverage judged on profit")
         if t == "2382":
             flags.append("FY2022 = predecessor group (special-purpose FS / note 30 of FY2023 AFS); FY2023 statutory period 28 Dec 2022 - 31 Dec 2023")
