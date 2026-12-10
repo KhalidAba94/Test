@@ -46,6 +46,8 @@ PP = '+0.0" pp";-0.0" pp";"0.0 pp"'
 NAMES = {}
 CROW = {}   # ticker -> (company sheet, value rows, growth rows, ratio rows): the Overview links to these cells
 SHORT_YTD = {}   # ticker -> months in its year-to-date slots when shorter than the group's (e.g. a March year-end: 6)
+YTD_END = {}     # ticker -> (day and month, short month) when its year-to-date ends on another date than 30 Sep (config "ytd_end")
+END_TXT = {"03": ("31 March", "Mar"), "06": ("30 June", "Jun"), "09": ("30 September", "Sep"), "12": ("31 December", "Dec")}
 
 
 def pdisp(t, p):
@@ -410,7 +412,11 @@ def build_overview(wb, ds, comp_sheets, cfg_all=None):
                     vals[i] = "n.m."
             ccfg = ((cfg_all or {}).get(sector, {}).get("constituents") or {}).get(t, {})
             tag, tip = "", []
-            if t in SHORT_YTD:   # a short year-to-date (e.g. March year-end): labelled, never read as nine months
+            if t in SHORT_YTD and t in YTD_END:   # a year-to-date ending on another date (e.g. nine months to 30 June)
+                tag = f" ({SHORT_YTD[t]}M to {YTD_END[t][1]})"
+                tip.append(f"{SHORT_YTD[t]} months to {YTD_END[t][0]} 2026 against the same {SHORT_YTD[t]} months a year earlier (the fiscal year does not end in December), "
+                           f"not January to September; left out of the {UNIT[0]}'s 9M totals.")
+            elif t in SHORT_YTD:   # a short year-to-date (e.g. March year-end): labelled, never read as nine months
                 tag = f" ({SHORT_YTD[t]}M)"
                 tip.append(f"{SHORT_YTD[t]} months to 30 September 2026 against the same {SHORT_YTD[t]} months of 2025 (the fiscal year does not end in December), "
                            f"not nine months; left out of the {UNIT[0]}'s 9M totals.")
@@ -464,7 +470,8 @@ def build_company(wb, sector, t, cfg, ds, narr, adj_rows, facts_idx, sheetname, 
     pmon = dict(ytd_m, **{p: int(float((facts_idx.get((t, p, top)) or {}).get("period_months") or 12)) for p in ("FY2022", "FY2023", "FY2024", "FY2025")})
     MON = {"03": "31 Mar", "06": "30 Jun", "07": "31 Jul", "09": "30 Sep", "12": "31 Dec"}
     fye_txt = MON.get(fy_end[5:7], fy_end[5:])
-    ytd_txt = ("2026 YTD = 9M (1 Jan–30 Sep 2026) vs 9M 2025" if ytd_m["9M2026"] == 9 else
+    ytd_txt = (f"2026 YTD column = the {ytd_m['9M2026']} months to {YTD_END[t][0]} 2026 (fiscal year ends {fye_txt}; FY columns = fiscal years shown under the calendar year holding most of their months) vs the same months a year earlier; left out of sector 9M totals" if t in YTD_END else
+               "2026 YTD = 9M (1 Jan–30 Sep 2026) vs 9M 2025" if ytd_m["9M2026"] == 9 else
                "2026 YTD = H1 (1 Jan–30 Jun 2026) vs H1 2025 (half-yearly fund reports)" if ytd_m["9M2026"] == 6 and yl == "H1" else
                f"2026 YTD column = the {ytd_m['9M2026']} months to 30 Sep 2026 (fiscal year ends {fye_txt}; FY columns = fiscal years shown under the calendar year holding most of their months); left out of sector 9M totals")
     title(ws, f'{cinfo["name"]} ({t}) · {cfg.get("name", sector)} · {cinfo["sub_industry"]}',
@@ -483,7 +490,7 @@ def build_company(wb, sector, t, cfg, ds, narr, adj_rows, facts_idx, sheetname, 
     hdr = [pl.get("FY2021", "FY2021 (opening)")] + [pl.get(p, p if pmon.get(p, 12) == 12 else f"{p} ({pmon[p]}m)") for p in ("FY2022", "FY2023", "FY2024", "FY2025")]
     def plab(p):   # year-to-date column label: a short year-to-date (March year-end) is named by its months, e.g. "6M to Sep 2026"
         if p in YTD and t in SHORT_YTD:
-            return pl.get(p) or f"{SHORT_YTD[t]}M to Sep {p[2:]}"
+            return pl.get(p) or f"{SHORT_YTD[t]}M to {YTD_END.get(t, ('', 'Sep'))[1]} {p[2:]}"
         return f"{yl} {p[2:]}" if p in YTD else p
     def ptxt(x):   # period codes inside narrative and register text for this company
         x = str(x or "")
@@ -1267,10 +1274,14 @@ def main(root, out):
     adj = load_csv(os.path.join(root, "data", "adjustments.csv"))
     guide0 = load_yaml(os.path.join(root, "data", "narratives", "guide.yaml"))
     SHORT_YTD.clear()
+    YTD_END.clear()
     for sector, S in ds.items():
         ym0 = int(cfg_all.get(sector, {}).get("ytd_months", 9))
+        for t0, c0 in (cfg_all.get(sector, {}).get("constituents") or {}).items():
+            if str(c0.get("ytd_end") or "09") != "09":
+                YTD_END[t0] = END_TXT.get(str(c0["ytd_end"]), (str(c0["ytd_end"]), str(c0["ytd_end"])))
         for k, v in ((S.get("sector") or {}).get("ytd_not_9m") or {}).items():
-            if int(v) != ym0:
+            if int(v) != ym0 or k.split("|")[0] in YTD_END:
                 SHORT_YTD[k.split("|")[0]] = int(v)
     UNIT[0] = guide0.get("group_word", "sector")
     OVERVIEW_NOTE[0] = guide0.get("overview_note", "")

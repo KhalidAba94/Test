@@ -51,6 +51,13 @@ def main(sectors_json, out_json, *facts_csvs):
                 ytd_true[(r["ticker"], r["period"])] = mo
                 if mo != target:
                     ytd_months[(r["ticker"], r["period"])] = mo
+        # a year-to-date that ends on another date (config "ytd_end" = month, e.g. "06" for a September year-end whose
+        # latest interim is the nine months to 30 June): full length but a different window, so also left out of totals
+        for t0, c0 in sc["constituents"].items():
+            if str(c0.get("ytd_end") or "09") != "09":
+                for p0 in ("9M2025", "9M2026"):
+                    if (t0, p0) in ytd_true:
+                        ytd_months[(t0, p0)] = ytd_true[(t0, p0)]
         # short financial years after a year-end change (e.g. SADAFCO FY2023 = 9 months): kept on the company page,
         # left out of sector totals, and growth across them is not meaningful
         short_fy = {(r["ticker"], r["period"]): int(float(r["period_months"])) for r in srows
