@@ -4,6 +4,7 @@ Usage: python build/review_from_checks.py <stage_dir> <root>
 Writes <root>/data/trace/full_review.csv (stage A confirmations; reviewer rows appended later) and
 <stage_dir>/review/todo.csv (facts still needing a manual look).
 Generalised from the SEVEN run; company-specific accepted limitations go in <root>/data/trace/limitations.csv
+(fact_id, outcome, note, optional pdf = <company folder>/<file> and page)
 (columns fact_id,outcome,note)."""
 import csv, glob, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import sectors
@@ -69,8 +70,8 @@ for fid, t in trace.items():
             special = ("confirmed_nil", c, "nil: " + (c.get("note") or c["status"]))
             break
     lim = LIM.get(fid)
-    if lim:
-        special = (lim["outcome"], {}, lim["note"])
+    if lim:   # optional pdf (company folder/file) and page columns name the page the outcome rests on
+        special = (lim["outcome"], {"pdf": lim.get("pdf") or "", "page": lim.get("page") or ""}, lim["note"])
     if fr["metric_code"] == "ST_DEP" and not special and fr.get("source_id", "").endswith(".pdf"):
         # short-term deposits were read from each balance sheet (and its note) in a separate page check after stage A
         pg = re.sub(r"^PDF p\.?", "", fr.get("location", "")).strip()

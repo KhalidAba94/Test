@@ -365,6 +365,9 @@ def build_overview(wb, ds, comp_sheets, cfg_all=None):
     cols = [UNIT[0].capitalize(), "Company", "Ticker", "Revenue FY2025 (SAR m)", "Revenue growth FY2025", "Revenue CAGR 2022–25", rt("EBITDA margin FY2025 (REIT: FFO margin)"),
             "Net margin FY2025", "ROE FY2025", rt("Net debt / EBITDA FY2025 (REIT: LTV)"), "Net profit FY2025 (SAR m)",
             rt("Free cash flow FY2025 (SAR m; REIT: FFO)"), "Revenue growth 9M 2026", "Net profit 9M 2026 (SAR m)", "Net profit growth 9M 2026"]
+    ytd_col = any(t in SHORT_YTD for S in ds.values() for t in S["tickers"])   # some year-to-date is not January to September
+    if ytd_col:
+        cols = cols + ["YTD period of the 9M 2026 columns"]
     header_row(ws, 5, cols)
     tagw = {}   # columns widened to fit a tag
     r = 6
@@ -417,7 +420,7 @@ def build_overview(wb, ds, comp_sheets, cfg_all=None):
                 tip.append(f"{SHORT_YTD[t]} months to {YTD_END[t][0]} 2026 against the same {SHORT_YTD[t]} months a year earlier (the fiscal year does not end in December), "
                            f"not January to September; left out of the {UNIT[0]}'s 9M totals.")
             elif t in SHORT_YTD:   # a short year-to-date (e.g. March year-end): labelled, never read as nine months
-                tag = f" ({SHORT_YTD[t]}M)"
+                tag = f" ({SHORT_YTD[t]}M to Sep)"
                 tip.append(f"{SHORT_YTD[t]} months to 30 September 2026 against the same {SHORT_YTD[t]} months of 2025 (the fiscal year does not end in December), "
                            f"not nine months; left out of the {UNIT[0]}'s 9M totals.")
             if ccfg.get("overview_flag"):   # a known distortion of this company's 9M comparison (see the note under the table)
@@ -437,11 +440,19 @@ def build_overview(wb, ds, comp_sheets, cfg_all=None):
                 tips = (tip if i >= 13 else []) + ([g["text"]] if g else [])
                 if tips and v is not None:
                     cell.comment = Comment(" ".join(tips), "analysis")
+            if ytd_col:   # the period behind the 9M 2026 columns in words, so it reads without the number-format tag
+                if t in SHORT_YTD:
+                    per = f"{SHORT_YTD[t]}M to {YTD_END[t][1] if t in YTD_END else 'Sep'} (not in the {UNIT[0]}'s 9M totals)"
+                elif sv("REV", "9M2026") is None and sv("NI_ATTR", "9M2026") is None:
+                    per = "none (no 2026 filing)"
+                else:
+                    per = "9M to Sep"
+                ws.cell(row=r, column=len(cols), value=per).font = f(size=9)
             ws.cell(row=r, column=2).hyperlink = f"#'{comp_sheets[t]}'!A1"
             ws.cell(row=r, column=2).font = f(color="0563C1", underline="single", size=9)
             r += 1
     wide = any(g.get("tag") for c0 in (cfg_all or {}).values() if isinstance(c0, dict) for x in (c0.get("constituents") or {}).values() for g in (x.get("growth_notes") or {}).values())
-    for i, w in enumerate([22, 30, 8, 14, 12, 12, 14, 11, 11, 14, 13, 14, 12, 13, 18 if wide else 12], start=1):
+    for i, w in enumerate([22, 30, 8, 14, 12, 12, 14, 11, 11, 14, 13, 14, 12, 13, 18 if wide else 12] + ([30] if ytd_col else []), start=1):
         ws.column_dimensions[get_column_letter(i)].width = max(w, tagw.get(i, 0))   # a tagged column is widened to fit its tag
     ws.freeze_panes = "D6"
     ws.auto_filter.ref = f"A5:{get_column_letter(len(cols))}{r - 1}"
@@ -839,7 +850,8 @@ def build_sector(wb, sector, cfg, ds, narr, comp_sheets):
     largest = ds["sector"]["largest_by_top_line_FY2025"]
     yl, ym = cfg.get("ytd_label", "9M"), int(cfg.get("ytd_months", 9))
     title(ws, f"{cfg.get('name', sector)} summary, FY2022–FY2025 and {yl} 2026",
-          f"SAR million. {UNIT[0].capitalize()} ratios are calculated from summed numerators and denominators, never averaged. "
+          f"SAR million. {UNIT[0].capitalize()} totals are sums of the listed companies' reported results, not consolidated {UNIT[0]} figures. "
+          f"{UNIT[0].capitalize()} ratios are calculated from summed numerators and denominators, never averaged. "
           f"{UNIT[0].capitalize()} growth uses a matched sample (companies with data in both periods). 9M columns are partial-year and "
           f"compared only with {yl} 2025. Constituents: {len(tickers)} companies. {cfg.get('classification_note', '')}")
     ws.column_dimensions["A"].width = 42
@@ -1104,7 +1116,8 @@ def build_sector(wb, sector, cfg, ds, narr, comp_sheets):
             r += 1
         return r + 1, out
 
-    r, sec_rows = totals_block(r, f"1. {UNIT[0].capitalize()} totals: " + (f"all {len(tickers)} companies" if len(tickers) > 1 else "one company"))
+    r, sec_rows = totals_block(r, f"1. {UNIT[0].capitalize()} totals: " + (f"sum of the {len(tickers)} listed companies' reported results (not consolidated)"
+                                                                            if len(tickers) > 1 else "one company"))
     if cfg.get("totals_notes"):   # notes on what the totals above leave out (shown under the table)
         r -= 1
         for n in cfg["totals_notes"]:

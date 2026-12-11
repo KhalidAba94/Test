@@ -18,7 +18,8 @@ import csv, os, re, subprocess, sys
 from functools import lru_cache
 import openpyxl
 
-FILE = r"\d{4}_(?:Annual|Q[1-4])(?:_periodEnd\d{4}-\d{2}-\d{2}_FYE\d{2}-\d{2})?_filed\d{4}-\d{2}-\d{2}\.(?:pdf|xlsx?)"
+# archive names: <year>_<Annual|Qn>[_periodEnd<date>_FYE<dd-mm>]_filed<date>[_<suffix>, e.g. _XBRLperiodEnd2022-09-30_mislabelledByExchangeAs2025Q3].<ext>
+FILE = r"\d{4}_(?:Annual|Q[1-4])(?:_periodEnd\d{4}-\d{2}-\d{2}_FYE\d{2}-\d{2})?_filed\d{4}-\d{2}-\d{2}(?:_[A-Za-z0-9-]+)*\.(?:pdf|xlsx?)"
 PATH_RE = re.compile(r"(\d{4}_[A-Z0-9_]+)/(" + FILE + r")")
 BARE_RE = re.compile(r"(?<![/\w])(" + FILE + r")")
 PAGES_RE = re.compile(r"\d+(?:\s*-\s*\d+)?")

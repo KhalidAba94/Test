@@ -225,6 +225,13 @@ def main(sector, facts_csv, overrides_csv, out_csv):
                 r["pdf_pages"] = v["page"]
                 r["pdf_file"] = v["pdf_checked"].split("/", 1)[1] if v["pdf_checked"].count("/") >= 2 else v["pdf_checked"]
                 r["pdf_status"] = "manual_confirmed"
+    # explanations for single figures that need one but have no override or restatement (e.g. a nil the filing tags itself):
+    # data/fact_notes.csv (fact_id, note), appended to the Data note
+    fn = os.path.join(root, "data", "fact_notes.csv")
+    for n in (load(fn) if os.path.exists(fn) else []):
+        r = facts.get(tuple(n["fact_id"].split("-", 2)))
+        if r:
+            r["note"] = (r.get("note", "") + " " if r.get("note") else "") + n["note"]
     for k, r in facts.items():
         rr = reasons.get(k)
         if rr:

@@ -18,4 +18,8 @@ python3 "$RECALC" "$ROOT/output/$WB" 300 | head -5
 python3 "$HERE/clean_props.py" "$ROOT/output/$WB"
 python3 "$HERE/check_workbook.py" "$ROOT" "$ROOT/output/$WB" | tail -3
 python3 "$HERE/review_log.py" "$ROOT" | tail -1
+# every archive filename and page cited in the Data sheet must exist (and every cited file be registered in Sources)
+while read -r S A; do
+  if [ -d "$WORK/archive/$A" ]; then python3 "$HERE/validate_citations.py" "$ROOT/output/$WB" "$WORK/archive/$A" "$ROOT/output/citation_issues.csv"; fi
+done < <(python3 "$HERE/sectors.py" "$ROOT" archive)
 if [ -z "${SA_SKIP_WEB:-}" ]; then python3 "$HERE/build_web.py" "$ROOT" "$ROOT/output/index.html" ${ARTIFACT_OUT:-}; fi
