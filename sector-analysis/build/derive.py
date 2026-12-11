@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import csv
 import os
+import re
 
 import sectors
 import sys
@@ -27,6 +28,20 @@ def load(path):
 
 
 HOLDING = {"2030", "2250"}   # investment-holding companies (no operating revenue): SARCO; SIIG (income is its share of joint-venture results)
+
+
+def seen_equals(v, value_sar_m, scale=None):
+    """True when the reviewer's value_seen (e.g. "3,997,459", "(124,784)", "a + b = 141,681") equals value_sar_m.
+    The amount after "=" (or the only amount) is read in unit_seen (SAR, SAR'000 or SAR m)."""
+    txt = str(v.get("value_seen", "")).split("=")[-1].strip()
+    m = re.fullmatch(r"\(?-?[\d,]+(?:\.\d+)?\)?", txt)
+    if not m or value_sar_m in ("", None):
+        return False
+    x = float(txt.strip("()").replace(",", "")) * (-1 if txt.startswith("(") else 1)
+    if scale is None:
+        u = str(v.get("unit_seen", "")).lower()
+        scale = 1e6 if u in ("sar", "actuals") else 1e3 if "000" in u or "thousand" in u else 1
+    return abs(x / scale - float(value_sar_m)) <= 0.5 / scale + 1e-9
 
 
 def main(sector, facts_csv, overrides_csv, out_csv):
@@ -81,7 +96,8 @@ def main(sector, facts_csv, overrides_csv, out_csv):
     def add(t, p, m, v, formula, inputs):
         if v is None:
             return
-        srcs = sorted({facts[(t, p2, m2)]["source_id"] for (p2, m2) in inputs if (t, p2, m2) in facts})
+        # inputs that are themselves calculated carry "a | b" source lists: split them so no file is listed twice
+        srcs = sorted({s for (p2, m2) in inputs if (t, p2, m2) in facts for s in str(facts[(t, p2, m2)]["source_id"]).split(" | ") if s})
         facts[(t, p, m)] = {"fact_id": f"{t}-{p}-{m}", "sector": sector, "ticker": t, "company": companies.get(t, ""),
                             "period": p, "period_end": "", "period_months": MONTHS.get(p, ""), "metric_code": m,
                             "value_sar_m": round(v, 6), "value_original": "", "unit_original": "", "currency_original": "SAR",
@@ -198,6 +214,12 @@ def main(sector, facts_csv, overrides_csv, out_csv):
             if not r or str(r.get("value_sar_m")) != v["value_sar_m"]:
                 continue
             r["review"] = v["outcome"] + (f" (p.{v['page']} of {v['pdf_checked'].split('/')[-1]})" if v.get("page") else "")
+            # the reviewer judged an earlier value (value_reviewed) and the figure was then corrected to the exact PDF amount
+            # they read (value_seen): the check now confirms the value shown, so say so rather than repeat the old finding
+            if (v["outcome"] in ("different_value", "wrong_item_or_period") and v.get("page") and seen_equals(v, r["value_sar_m"])
+                    and v.get("value_reviewed", "") != "" and abs(float(v["value_reviewed"]) - float(r["value_sar_m"])) > 1e-6):
+                r["review"] = (f"confirmed (p.{v['page']} of {v['pdf_checked'].split('/')[-1]}); "
+                               f"earlier value {float(v['value_reviewed']):g} corrected to the PDF after review")
             # the reviewer's page is the one checked by eye (often the primary statement where the search found a note), so it is cited
             if v["outcome"] in ("confirmed", "confirmed_components") and v.get("page") and v.get("pdf_checked"):
                 r["pdf_pages"] = v["page"]
