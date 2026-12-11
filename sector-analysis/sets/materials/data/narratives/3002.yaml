@@ -1,0 +1,280 @@
+ticker: '3002'
+headline: >-
+  Revenue has stayed in a narrow band (SAR 536m in FY2022, SAR 516m in FY2025) while profit fell: fuel and power cost rose to SAR 116m in
+  FY2025 (SAR 80.3m in FY2024) and attributable profit dropped from SAR 113m in FY2022 to SAR 36.7m. 9M 2026 is a small net loss of SAR 2.4m
+  as revenue fell 6.6% and the gross margin fell to 13.9% (20.0%). The FY2025 audit opinion is qualified because the auditor could not assess
+  the impairment test on SAR 1,944m of property, plant and equipment.
+lfl_basis:
+  definition_used: >-
+    Standard bridge on IFRS revenue as reported. Perimeter, FX, hyperinflation and accounting steps are none identified in every comparison:
+    the group is one cement plant in Najran and a wholly owned transport subsidiary, it bought and sold no business, exports (to Yemen) are
+    sold from Saudi Arabia in riyals or dollars, and the two restatements (FY2023 annual note 32 for FY2022, FY2024 annual note 32 for FY2023)
+    did not change revenue. New capacity is not determinable for FY2023, FY2024 and 9M 2026 (the 2023 truck fleet and the 2026 subsidiary
+    expansion have no disclosed revenue) and none identified for FY2025. Organic growth therefore equals reported growth (-9.3%, +10.1%,
+    -3.4% and -6.6%); a price and volume split is not determinable.
+  perimeter_changes:
+  - event: No acquisition, disposal or discontinued operation; the only subsidiary is the wholly owned transport company Wasl Al Janub (set up in 2020)
+    date: FY2022-9M2026
+    effect: none
+    source: 3002_NAJRAN_CEMENT/2025_Annual_filed2026-04-06.pdf p.13, p.28
+  capacity_changes:
+  - event: Transport subsidiary licensed on 15 March 2023; vehicles of SAR 104m bought in 2023, financed by an SAR 80m Tawarruq facility
+    date: '2023'
+    effect: revenue not disclosed (not determinable)
+    source: 3002_NAJRAN_CEMENT/2023_Annual_filed2024-05-13.pdf p.28; 3002_NAJRAN_CEMENT/2025_Annual_filed2026-04-06.pdf p.13
+  - event: SAR 50m Tawarruq facility (January 2026) to finance the expansion of the subsidiary; SAR 36.6m drawn at 30 September 2026
+    date: '2026-01-15'
+    effect: what it adds is not disclosed (not determinable)
+    source: 3002_NAJRAN_CEMENT/2026_Q3_filed2026-11-19.pdf p.15
+  fx_exposure: >-
+    None identified. Exports were SAR 52.3m (FY2022), SAR 61.0m (FY2023), SAR 34.3m (FY2024), SAR 37.9m (FY2025) and SAR 28.6m (9M 2026),
+    all sold from Saudi Arabia. The company says its transactions are mainly in riyals and US dollars and that euro transactions are not
+    material.
+  price_volume_support: >-
+    Not determinable. No tonnes, prices, capacity or utilisation are printed. The filings give local and export sales, fuel and power cost
+    and inventory balances; the FY2025 audit report refers to underutilisation of the main production lines without a figure.
+  confidence: >-
+    High for perimeter, FX, hyperinflation and accounting (none identified); Not determinable for new capacity in FY2023, FY2024 and 9M 2026 and
+    for any price and volume split.
+  uncertain: >-
+    What the transport subsidiary earns from third parties, and what the 2026 subsidiary expansion adds.
+price_volume:
+- period: FY2023 vs FY2022
+  text: >-
+    Revenue fell SAR 50.0m (-9.3%) to SAR 486m. The company reports local sales of SAR 425m (SAR 483m) and exports to Yemen of SAR 61.0m
+    (SAR 52.3m). No volumes or prices are given.
+  basis: disclosed (local and export); price and volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 3002_NAJRAN_CEMENT/2023_Annual_filed2024-05-13.pdf p.37
+  refs:
+  - 3002-FY2023-REV
+  - 3002-FY2022-REV
+- period: FY2024 vs FY2023
+  text: >-
+    Revenue rose SAR 48.9m (+10.1%) to SAR 535m. Local sales rose to SAR 500m (SAR 425m) while exports fell to SAR 34.3m (SAR 61.0m).
+  basis: disclosed (local and export); price and volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 3002_NAJRAN_CEMENT/2024_Annual_filed2025-03-24.pdf p.44
+  refs:
+  - 3002-FY2024-REV
+  - 3002-FY2023-REV
+- period: FY2025 vs FY2024
+  text: >-
+    Revenue fell SAR 18.4m (-3.4%) to SAR 516m: local sales SAR 478m (SAR 500m), exports SAR 37.9m (SAR 34.3m).
+  basis: disclosed (local and export); price and volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 3002_NAJRAN_CEMENT/2025_Annual_filed2026-04-06.pdf p.35
+  refs:
+  - 3002-FY2025-REV
+  - 3002-FY2024-REV
+- period: 9M2026 vs 9M2025
+  text: >-
+    Revenue fell SAR 25.1m (-6.6%) to SAR 358m: local sales SAR 329m (SAR 357m), exports SAR 28.6m (SAR 25.6m). Q3 2026 revenue was SAR 111m
+    (SAR 123m).
+  basis: disclosed (local and export); price and volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 3002_NAJRAN_CEMENT/2026_Q3_filed2026-11-19.pdf p.5, p.16
+  refs:
+  - 3002-9M2026-REV
+  - 3002-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: >-
+      Revenue fell 9.3% to SAR 486m, with lower local sales and higher exports. Gross profit fell 25.0% to SAR 128m and the gross margin to
+      26.4% (31.9%). The figures are as restated in the FY2024 annual, which moved depreciation to the straight-line method and cut FY2023
+      profit by SAR 14.3m; D&A rose to SAR 91.6m (SAR 75.0m). Fuel and power cost was SAR 79.0m (SAR 74.5m). Our operating income fell 34.3% to
+      SAR 85.6m (operating margin 17.6%) and EBITDA fell 13.7% to SAR 177m, an EBITDA margin of 36.5%. Finance cost more than doubled to SAR
+      24.9m (SAR 11.4m) as borrowings rose to SAR 338m after capital spending of SAR 154m, mostly trucks for the transport subsidiary.
+      Saudization compensation of SAR 1.8m stays in operating income. The only one-off is a SAR 0.1m gain on selling equipment. Attributable
+      profit fell 51.1% to SAR 55.2m; net margin 11.4%; ROE 2.8%; net debt / EBITDA 1.8x.
+    source: >-
+      3002_NAJRAN_CEMENT/2024_Annual_filed2025-03-24.pdf p.12 (P&L), p.15 (cash flow), p.44 (revenue, fuel), p.47-48 (note 32);
+      3002_NAJRAN_CEMENT/2023_Annual_filed2024-05-13.pdf p.28 (PP&E), p.37 (revenue), p.39 (other income)
+    refs:
+    - 3002-FY2023-REV
+    - 3002-FY2022-REV
+    - 3002-FY2023-GP
+    - 3002-FY2023-DA_CF
+    - 3002-FY2023-OPINC
+    - 3002-FY2023-EBITDA_C
+    - 3002-FY2023-FIN_COST
+    - 3002-FY2023-DEBT
+    - 3002-FY2023-CAPEX
+    - 3002-FY2023-NI_ATTR
+  - period: FY2024
+    driver: >-
+      Revenue rose 10.1% to SAR 535m on higher local sales (SAR 500m against SAR 425m), while exports fell to SAR 34.3m. Fuel and power cost was
+      broadly flat at SAR 80.3m. Gross profit rose 13.3% to SAR 145m (gross margin 27.2%). Our operating income rose 17.1% to SAR 100m
+      (operating margin 18.7%) and EBITDA rose 11.0% to SAR 197m (EBITDA margin 36.8%). Finance cost was SAR 26.0m. The one-off is a SAR
+      0.03m loss on selling equipment. Attributable profit rose 24.1% to SAR 68.4m; net margin 12.8%; ROE 3.4%. Borrowings fell to SAR 297m
+      and net debt to SAR 283m; net debt / EBITDA 1.4x.
+    source: >-
+      3002_NAJRAN_CEMENT/2025_Annual_filed2026-04-06.pdf p.9 (P&L), p.12 (cash flow), p.35 (revenue), p.37 (cost of sales), p.38 (other income);
+      3002_NAJRAN_CEMENT/2024_Annual_filed2025-03-24.pdf p.44
+    refs:
+    - 3002-FY2024-REV
+    - 3002-FY2024-GP
+    - 3002-FY2024-OPINC
+    - 3002-FY2024-EBITDA_C
+    - 3002-FY2024-FIN_COST
+    - 3002-FY2024-NI_ATTR
+    - 3002-FY2024-DEBT
+    - 3002-FY2024-NET_DEBT
+  - period: FY2025
+    driver: >-
+      Revenue fell 3.4% to SAR 516m. The company reports fuel and power cost of SAR 116m against SAR 80.3m (we calculate +45.0%), which, with
+      lower prices or volumes that are not disclosed, cut gross profit 24.2% to SAR 110m and the gross margin to 21.3%; repairs fell to SAR 31.6m
+      (SAR 44.6m). Other income includes a SAR 1.5m provision on an advance to a supplier (not an impairment of assets). Our operating income fell
+      35.0% to SAR 65.2m (operating margin 12.6%) and EBITDA fell 16.9% to SAR 164m (EBITDA margin 31.7%). Finance cost fell to SAR 21.1m. The
+      one-off is a SAR 0.01m loss on selling equipment. Attributable profit fell 46.3% to SAR 36.7m; net margin 7.1%; ROE 1.8%; net debt / EBITDA
+      1.6x. The group spent SAR 43.8m on treasury shares, and capital spending fell to SAR 12.9m.
+    source: >-
+      3002_NAJRAN_CEMENT/2025_Annual_filed2026-04-06.pdf p.9 (P&L), p.12 (cash flow), p.34 (treasury shares), p.35 (revenue), p.37 (cost of
+      sales, finance cost), p.38 (other income)
+    refs:
+    - 3002-FY2025-REV
+    - 3002-FY2025-GP
+    - 3002-FY2025-OPINC
+    - 3002-FY2025-EBITDA_C
+    - 3002-FY2025-FIN_COST
+    - 3002-FY2025-NI_ATTR
+    - 3002-FY2025-CAPEX
+    - 3002-FY2025-NET_DEBT
+  - period: 9M2026
+    driver: >-
+      Revenue fell 6.6% to SAR 358m while cost of sales rose to SAR 308m (SAR 306m), so gross profit fell 35.3% to SAR 49.6m and the gross margin
+      to 13.9% (20.0%); in Q3 2026 alone gross profit was SAR 3.1m. Our operating income fell 62.0% to SAR 16.7m (operating margin 4.7%) and
+      EBITDA fell 21.5% to SAR 91.7m (EBITDA margin 25.7%, from 30.5%). Finance cost was SAR 13.8m. There are no one-offs (assets were sold at
+      book value). The group made a net loss of SAR 2.4m against a profit of SAR 24.8m; net margin -0.7%. Inventories absorbed SAR 101m of cash
+      (work in progress SAR 430m against SAR 345m at end-2025), so operating cash flow fell to SAR 5.3m (SAR 45.7m). Capital spending rose to
+      SAR 40.7m and borrowings to SAR 304m; net debt / EBITDA 2.4x.
+    source: >-
+      3002_NAJRAN_CEMENT/2026_Q3_filed2026-11-19.pdf p.5 (P&L), p.8 (cash flow), p.13 (PP&E), p.14 (inventories), p.15 (borrowings), p.16 (sales)
+    refs:
+    - 3002-9M2026-REV
+    - 3002-9M2025-REV
+    - 3002-9M2026-GP
+    - 3002-9M2026-OPINC
+    - 3002-9M2026-EBITDA_C
+    - 3002-9M2026-FIN_COST
+    - 3002-9M2026-NI_ATTR
+    - 3002-9M2026-CFO
+    - 3002-9M2026-CAPEX
+    - 3002-9M2026-DEBT
+  one_offs:
+  - item: Loss on sale of property, plant and equipment
+    period: FY2022
+    amount_sar_m: 0.443
+    line: Other income, net (note 25)
+    source: 3002_NAJRAN_CEMENT/2023_Annual_filed2024-05-13.pdf p.39
+    tax_nci: 'Zakat effect not disclosed (no minority interests): not determinable, profit kept as reported'
+  - item: Gain on sale of property, plant and equipment
+    period: FY2023
+    amount_sar_m: 0.098
+    line: Other income, net (note 25)
+    source: 3002_NAJRAN_CEMENT/2023_Annual_filed2024-05-13.pdf p.39
+    tax_nci: 'Zakat effect not disclosed (no minority interests): not determinable, profit kept as reported'
+  - item: Loss on sale of property, plant and equipment
+    period: FY2024
+    amount_sar_m: 0.032
+    line: Other income, net (note 27)
+    source: 3002_NAJRAN_CEMENT/2025_Annual_filed2026-04-06.pdf p.38
+    tax_nci: 'Zakat effect not disclosed (no minority interests): not determinable, profit kept as reported'
+  - item: Loss on sale of property, plant and equipment
+    period: FY2025
+    amount_sar_m: 0.014
+    line: Other income, net (note 27)
+    source: 3002_NAJRAN_CEMENT/2025_Annual_filed2026-04-06.pdf p.38
+    tax_nci: 'Zakat effect not disclosed (no minority interests): not determinable, profit kept as reported'
+developments:
+- date: '2022'
+  category: financing
+  text: >-
+    SAR 278.5m Tawarruq facility drawn, repayable in 13 semi-annual instalments from May 2023. In 2026 the bank extended the term by two and a
+    half years (SAR 192.8m outstanding at 30 September 2026).
+  source: 3002_NAJRAN_CEMENT/2026_Q3_filed2026-11-19.pdf p.15
+- date: '2023'
+  category: capacity
+  text: >-
+    The transport subsidiary Wasl Al Janub received its licence (15 March 2023) and bought trucks (vehicles of SAR 104m), financed by an SAR 80m
+    Tawarruq facility.
+  source: 3002_NAJRAN_CEMENT/2023_Annual_filed2024-05-13.pdf p.28; 3002_NAJRAN_CEMENT/2025_Annual_filed2026-04-06.pdf p.13
+- date: '2024'
+  category: event
+  text: >-
+    The FY2023 opinion was qualified over the depreciation method and spare parts; the FY2024 annual restated FY2023 to straight-line
+    depreciation (profit SAR 69.4m to SAR 55.2m).
+  source: 3002_NAJRAN_CEMENT/2023_Annual_filed2024-05-13.pdf p.3; 3002_NAJRAN_CEMENT/2024_Annual_filed2025-03-24.pdf p.47-48
+- date: '2024-09-25'
+  category: financing
+  text: >-
+    The board approved buying up to 17 million own shares because of the fall in the share price (extraordinary general assembly 22 December
+    2024); 5.24 million shares were bought in 2025 for SAR 43.8m.
+  source: 3002_NAJRAN_CEMENT/2025_Annual_filed2026-04-06.pdf p.34, p.12
+- date: '2025-06-25'
+  category: operations
+  text: >-
+    Agreement with the National Electricity Transmission Company for a substation to supply the plant with grid power under the Liquid Fuel
+    Displacement Program; an SAR 49m grid-connection contract with Sinoma followed in early 2026, financed by an SAR 49m Tawarruq facility
+    (26 March 2026; SAR 9.9m drawn at 30 September 2026).
+  source: 3002_NAJRAN_CEMENT/2025_Annual_filed2026-04-06.pdf p.43; 3002_NAJRAN_CEMENT/2026_Q3_filed2026-11-19.pdf p.15, p.17
+- date: '2026-01-15'
+  category: financing
+  text: >-
+    SAR 50m Tawarruq facility to finance the expansion of the transport subsidiary (SAR 36.6m drawn at 30 September 2026).
+  source: 3002_NAJRAN_CEMENT/2026_Q3_filed2026-11-19.pdf p.15
+- date: '2026-03-29'
+  category: event
+  text: >-
+    The FY2025 audit opinion is qualified: the auditor could not assess the assumptions of the impairment test on property, plant and equipment,
+    which management carried out because of lower profits and underused production lines. No impairment was booked, and the 2026 Q3 interim
+    again reports none.
+  source: 3002_NAJRAN_CEMENT/2025_Annual_filed2026-04-06.pdf p.3, p.31; 3002_NAJRAN_CEMENT/2026_Q3_filed2026-11-19.pdf p.13
+what_it_means:
+  improved: >-
+    Net debt fell from SAR 325m at end-2023 to SAR 256m at end-2025 as capital spending fell, even after SAR 43.8m of share buybacks.
+  weakened: >-
+    Margins fell each year after FY2024: the gross margin went from 27.2% in FY2024 to 21.3% in FY2025 and 13.9% in 9M 2026, and 9M 2026 ended in a
+    net loss of SAR 2.4m with operating cash flow of only SAR 5.3m. Net debt rose to SAR 293m at 30 September 2026.
+  why: >-
+    The company reports a 45.0% rise in fuel and power cost in FY2025 (we calculate) while revenue fell; in 9M 2026 revenue fell 6.6% and cost of
+    sales still rose. Inventories (mainly clinker in process) built up by SAR 101m in 9M 2026.
+  uncertain: >-
+    The outcome of the impairment question behind the qualified FY2025 opinion (PP&E SAR 1,944m), when the grid connection will lower energy cost,
+    and the split of revenue changes between price and volume, which the filings do not give.
+confidence_overall: Medium
+data_notes:
+- >-
+  No usable XBRL: every figure is read from the PDFs, in SR '000. The FY2022 and FY2023 annuals and the 2025 Q3 interim are scanned; OCR values
+  were checked against printed subtotals and totals.
+- >-
+  FY2022 is as restated in the FY2023 annual (note 32, p.45-46: software amortisation, mining licence taken out of IFRS 16 with a quarry
+  rehabilitation provision, spare parts moved to PP&E): net profit SAR 113.7m to SAR 112.8m, COGS SAR 364.0m to SAR 364.9m, operating cash flow
+  SAR 92.7m to SAR 96.6m. FY2021 is the restated 1 January 2022 balance sheet from the same annual (TA SAR 2,371m against SAR 2,390m first
+  published).
+- >-
+  FY2023 is as restated in the FY2024 annual (note 32, p.47-49): depreciation changed from declining balance to straight line retrospectively;
+  COGS SAR 343.2m to SAR 357.5m, D&A SAR 81.2m to SAR 91.6m, profit SAR 69.4m to SAR 55.2m, operating cash flow SAR 110.1m to SAR 115.4m, total
+  assets SAR 2,506m to SAR 2,478m. The same note re-restated the 1 January 2023 balance sheet only (TA SAR 2,392m, TE SAR 1,962m); FY2022 is
+  kept as in the FY2023 annual (TA SAR 2,406m, TE SAR 1,976m), so FY2022 and FY2023 depreciation are on different methods.
+- >-
+  Finance income is the Murabaha deposit income taken out of other income: SAR 0.47m (FY2022) and SAR 0.65m (FY2023); none is reported later.
+  Finance cost includes interest on employee benefits (SAR 2.3m in FY2025).
+- >-
+  Debt for FY2025 is from the face of the balance sheet because the borrowings note is missing from the FY2025 PDF (p.36 repeats p.35); it agrees
+  with the 2026 Q3 note 11 (long-term SAR 250.7m, short-term SAR 10.0m at end-2025).
+- >-
+  Operating cash flow is after finance costs paid (SAR 19.4m in FY2025) and zakat paid.
+- >-
+  One-offs are only equipment disposal results (all below SAR 0.5m); 9M 2025 and 9M 2026 have none because assets were sold at book value.
+  We calculate EBITDA excluding one-offs of SAR 206m (FY2022), SAR 177m (FY2023), SAR 197m (FY2024), SAR 164m (FY2025), SAR 117m (9M 2025) and
+  SAR 91.7m (9M 2026), the same as reported to the nearest million. Net profit is kept as reported because the zakat effect is not disclosed.
+- >-
+  Not one-offs: the SAR 1.5m provision on an advance to a supplier (FY2025; not in IMPAIR_CF), expected credit losses (SAR 0.09m in FY2025, a
+  reversal of SAR 0.07m in 9M 2026), slow-moving inventory provisions (SAR 0.2m a year) and Saudization compensation (SAR 1.5m in FY2022, SAR 1.8m
+  in FY2023). An unexplained non-cash "transfer of property, plant and equipment" of SAR 2.9m was added back in the FY2024 cash flow.
+- >-
+  Going concern: the FY2025 note relies on management's plan, positive operating cash flow, no covenant breaches and new financing after year
+  end; no material uncertainty is stated (p.13).
+- No volumes, prices, capacity or utilisation are printed in any filing.
