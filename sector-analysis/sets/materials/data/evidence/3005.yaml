@@ -1,0 +1,296 @@
+# Evidence from Umm Al-Qura Cement Company filings. Facts only; page = physical PDF page; amounts in SAR m (the filings print SAR).
+# The FY2022 and FY2023 annuals and the FY2025 note 22 are partly scanned: read by OCR or from the page image and checked against totals.
+ticker: '3005'
+company: Umm Al-Qura Cement Company
+perimeter_changes:
+- event: Proposed acquisition of all Umm Al-Qura shares by City Cement in exchange for new City shares (implementation agreement)
+  type: acquisition
+  date: '2024-10-24'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2024
+  unit: SAR m
+  source: 3005_UACC/2024_Annual_filed2025-03-18.pdf
+  page: 12
+  quote: On 27 October 2024, the Company announced that it had entered into an implementation agreement with City Cement Company
+  note: Lapsed on 24 October 2025 without fulfilling the conditions (City Cement 2025 Q3 interim note 18, p.18). No change to the company's own perimeter.
+segments:
+- period: FY2025
+  segment: Bulk and packaged cement, Saudi Arabia (single segment)
+  basis: operating
+  revenue: 279.057
+  profit: null
+  unit: SAR m
+  source: 3005_UACC/2025_Annual_filed2026-03-17.pdf
+  page: 34
+- period: 9M2026
+  segment: Bulk and bagged cement, Saudi Arabia (single segment)
+  basis: operating
+  revenue: 226.606
+  profit: null
+  unit: SAR m
+  source: 3005_UACC/2026_Q3_filed2026-11-11.pdf
+  page: 13
+revenue_drivers:
+- period: FY2022
+  driver: Cement mill No. 1 breakdown on 9 August 2022 cut sales by 1,161 tonnes a day; replacement unit expected end-October 2023
+  value: 1161
+  unit: count
+  source: 3005_UACC/2022_Annual_filed2023-03-26.pdf
+  page: 33
+  quote: led-to a decrease in the amount of sales at a rate of 1161 tons per day
+- period: FY2022
+  driver: Clinker inventory at 31 December 2022 (224.9 at end-2021)
+  value: 295.6
+  unit: SAR m
+  source: 3005_UACC/2022_Annual_filed2023-03-26.pdf
+  page: 23
+  quote: 'As at 31 December 2022, clinker inventory balance amounted to SAR 295, 6 million (31 December 2021: SAR 224,9 million).'
+- period: 9M2026
+  driver: Work in progress (mainly clinker) inventory at 30 September 2026 (411.1 at end-2025)
+  value: 414.221
+  unit: SAR m
+  source: 3005_UACC/2026_Q3_filed2026-11-11.pdf
+  page: 10
+  quote: Work in progress* 414,221,434 411,084,764
+- period: 9M2026
+  driver: Grid connection with the Saudi Electricity network (contract SAR 17.8m signed Q1 2026; SAR 30.7m committed at 30 June 2026) and liquid-fuel displacement
+    projects
+  value: 17.8
+  unit: SAR m
+  source: 3005_UACC/2026_Q1_filed2026-04-30.pdf
+  page: 16
+  quote: The Company has a construction contract amounting to SAR 17.8 million with a local contractor to carry out the connection works
+- period: FY2025
+  driver: No volumes, capacity, utilisation or prices are printed
+  value: null
+  unit: count
+  source: 3005_UACC/2025_Annual_filed2026-03-17.pdf
+  page: 34
+  quote: The Company's revenue consists of sales from bulk and packaged cement, and there are no other products
+one_offs:
+- period: FY2022
+  item: 'Fine imposed by a regulatory authority: provision against the paid amount (legal case)'
+  amount: -10.0
+  unit: SAR m
+  pnl_line: Separate line in the income statement (provision against legal case, note 12)
+  recurring: false
+  source: 3005_UACC/2022_Annual_filed2023-03-26.pdf
+  page: 7
+  quote: Provision against legal case 12 (10,000,000)
+- period: FY2022
+  item: Loss on disposal of the gearbox of cement mill No. 1
+  amount: -1.924992
+  unit: SAR m
+  pnl_line: Separate line in the income statement (note 5)
+  recurring: false
+  source: 3005_UACC/2022_Annual_filed2023-03-26.pdf
+  page: 7
+  quote: Losses on disposal of Property, plant and equipment 5 (1,924,992)
+- period: FY2022
+  item: Gains on highly liquid financial investments (Al Rajhi Commodities Mudaraba Fund units and bank treasury placements, not split)
+  amount: 0.699269
+  unit: SAR m
+  pnl_line: Other income (other revenue note)
+  recurring: false
+  source: 3005_UACC/2022_Annual_filed2023-03-26.pdf
+  page: 30
+  quote: Profits from highly liquid financial investments (note 13) 699,269
+- period: FY2023
+  item: Gain on modification of the SIDF loan (rescheduling not a significant modification under IFRS 9)
+  amount: 8.761365
+  unit: SAR m
+  pnl_line: Separate line in the income statement
+  recurring: false
+  source: 3005_UACC/2023_Annual_filed2024-03-07.pdf
+  page: 25
+  quote: Gains modifying of financial liabilities 8,761,365
+- period: FY2023
+  item: Loss on disposal of property, plant and equipment
+  amount: -0.005286
+  unit: SAR m
+  pnl_line: Separate line in the income statement
+  recurring: false
+  source: 3005_UACC/2023_Annual_filed2024-03-07.pdf
+  page: 8
+  quote: Losses on disposal of Property, plant and equipment (5,286) (1,924,992)
+- period: FY2023
+  item: Gains on highly liquid financial investments (Al Rajhi Commodities Mudaraba Fund units and bank treasury placements, not split)
+  amount: 0.857612
+  unit: SAR m
+  pnl_line: Other income (note 22)
+  recurring: false
+  source: 3005_UACC/2024_Annual_filed2025-03-18.pdf
+  page: 37
+  quote: Gains on highly liquid financial investments 1,608,631 857,612
+- period: FY2024
+  item: Loss on disposal of property, plant and equipment
+  amount: -0.001553
+  unit: SAR m
+  pnl_line: Separate line in the income statement
+  recurring: false
+  source: 3005_UACC/2024_Annual_filed2025-03-18.pdf
+  page: 9
+  quote: Losses on disposal of Property, plant and equipment (1,553)
+- period: FY2024
+  item: Gains on highly liquid financial investments (Al Rajhi Commodities Mudaraba Fund units and bank treasury placements, not split)
+  amount: 1.608631
+  unit: SAR m
+  pnl_line: Other income (note 22)
+  recurring: false
+  source: 3005_UACC/2024_Annual_filed2025-03-18.pdf
+  page: 37
+  quote: Gains on highly liquid financial investments 1,608,631
+- period: FY2025
+  item: Loss on disposal of property, plant and equipment
+  amount: -0.368215
+  unit: SAR m
+  pnl_line: Separate line in the income statement
+  recurring: false
+  source: 3005_UACC/2025_Annual_filed2026-03-17.pdf
+  page: 9
+  quote: Losses on disposal of Property, plant and equipment (368,215) (1,553)
+- period: FY2025
+  item: Gains on highly liquid financial investments (Al Rajhi Commodities Mudaraba Fund units and bank treasury placements, not split)
+  amount: 0.276112
+  unit: SAR m
+  pnl_line: Other income (note 22)
+  recurring: false
+  source: 3005_UACC/2025_Annual_filed2026-03-17.pdf
+  page: 35
+  quote: Gains on highly liquid financial investments 276,112
+- period: 9M2025
+  item: Loss on disposal of property, plant and equipment
+  amount: -0.000718
+  unit: SAR m
+  pnl_line: Separate line in the income statement
+  recurring: false
+  source: 3005_UACC/2026_Q3_filed2026-11-11.pdf
+  page: 5
+  quote: '(Gains): Losses on disposal of property, plant and equipment (3,699) 718'
+- period: 9M2026
+  item: Gain on disposal of property, plant and equipment
+  amount: 0.003699
+  unit: SAR m
+  pnl_line: Separate line in the income statement
+  recurring: false
+  source: 3005_UACC/2026_Q3_filed2026-11-11.pdf
+  page: 5
+  quote: '(Gains): Losses on disposal of property, plant and equipment (3,699) 718'
+restatements:
+- period_restated: FY2021
+  item: Total assets (inventory +8.854)
+  from: 1186.125
+  to: 1194.979
+  unit: SAR m
+  reason: Error in the accrual of limestone exploitation fees after the 24 December 2020 mining-regulation update (note 15)
+  source: 3005_UACC/2022_Annual_filed2023-03-26.pdf
+  page: 25
+  quote: Total assets 1,186,124,848 8,854,188 1,194,979,036
+- period_restated: 9M2025
+  item: Operating cash flow
+  from: 49.92
+  to: 44.918
+  unit: SAR m
+  reason: Advances for the purchase of assets (5.0m) moved from prepaid expenses to investing activities (note 12)
+  source: 3005_UACC/2026_Q3_filed2026-11-11.pdf
+  page: 7
+  quote: Change in advance payments for purchase of assets (1,906,452) 5,001,517
+significant_events:
+- date: '2021-10-11'
+  event: SAR 10m fine imposed by a regulatory authority, paid and contested; provision booked in FY2022 and the appeal rejected in 2023
+  financial_effect: SAR 10.0m charge in FY2022
+  source: 3005_UACC/2022_Annual_filed2023-03-26.pdf
+  page: 24
+  quote: of the decision to impose a fine of SAR 10 million on the company which was paid and intercepted later
+- date: '2022-08-09'
+  event: Major malfunction of cement mill No. 1
+  financial_effect: sales down 1,161 tonnes a day; gearbox disposed (loss SAR 1.9m)
+  source: 3005_UACC/2022_Annual_filed2023-03-26.pdf
+  page: 33
+  quote: On August 9, 2022 , a major technical malfunction occurred in one of the components of the cement mill number (1)
+- date: 2023-Q3
+  event: SIDF loan rescheduled into 8 semi-annual instalments (19 August 2024 to 12 January 2028)
+  financial_effect: modification gain SAR 8.76m
+  source: 3005_UACC/2025_Q3_filed2025-11-09.pdf
+  page: 11
+  quote: did not represent a significant modification of the loan terms. The Company recognized a gain of ⃀ 8,761,365
+- date: '2024-10-24'
+  event: Implementation agreement with City Cement for a share-exchange offer (lapsed 24 October 2025)
+  financial_effect: none
+  source: 3005_UACC/2024_Annual_filed2025-03-18.pdf
+  page: 12
+  quote: City Cement Company will make an offer to the shareholders of Umm Al-Qura Cement to acquire all its shares
+- date: '2025-09-14'
+  event: 'SIDF demand letter: whole loan due and payable after a missed instalment; loan reclassified to current'
+  financial_effect: SIDF loan SAR 200.1m wholly current at end-2025
+  source: 3005_UACC/2025_Annual_filed2026-03-17.pdf
+  page: 30
+  quote: the Company was notified by the Fund through a demand letter requiring full settlement of the loan amount
+- date: '2026-09-30'
+  event: Part of the instalments due by 30 September 2026 again not settled; SAR 128m outstanding (SAR 126.7m net)
+  financial_effect: loan stays wholly current
+  source: 3005_UACC/2026_Q3_filed2026-11-11.pdf
+  page: 11
+  quote: As at 30 September 2026, the Company had failed to settle part of the installments due in accordance with the terms of the agreement.
+- date: '2025-12-18'
+  event: Riyad Bank facilities renewed to 18 December 2028 (Tawarruq SAR 50m, direct financing SAR 50m, LG SAR 15m); SNB revolving facility SAR 60m from
+    15 February 2026, unused
+  financial_effect: liquidity lines; a SAR 30.5m Riyad Bank guarantee in favour of a major supplier at 30 September 2026
+  source: 3005_UACC/2026_Q3_filed2026-11-11.pdf
+  page: 12
+  quote: The Company entered into a Shariah-compliant credit facilities agreement with Riyad Bank on 23 April 2019, which was subsequently renewed on 18
+    December 2025.
+audit_opinion:
+- period: FY2022
+  opinion: Unmodified (RSM)
+  emphasis_of_matter: null
+  source: 3005_UACC/2022_Annual_filed2023-03-26.pdf
+  page: 3
+- period: FY2023
+  opinion: Unmodified (BDO Dr. Mohamed Al-Amri & Co.); other-matter paragraph on the predecessor auditor
+  emphasis_of_matter: null
+  source: 3005_UACC/2023_Annual_filed2024-03-07.pdf
+  page: 3
+- period: FY2024
+  opinion: Unmodified (BDO Dr. Mohamed Al-Amri & Co.)
+  emphasis_of_matter: null
+  source: 3005_UACC/2024_Annual_filed2025-03-18.pdf
+  page: 3
+- period: FY2025
+  opinion: Unmodified (BDO Dr. Mohamed Al-Amri & Co.); key audit matters revenue and clinker inventory. No going-concern paragraph or emphasis of matter
+    despite the SIDF demand letter.
+  emphasis_of_matter: null
+  source: 3005_UACC/2025_Annual_filed2026-03-17.pdf
+  page: 3
+kpis_in_filings:
+- period: FY2025
+  kpi: Sales volumes, capacity, utilisation, prices
+  value: not found
+  unit: count
+  source: 3005_UACC/2025_Annual_filed2026-03-17.pdf
+  page: 34
+- period: FY2025
+  kpi: Highly liquid financial investments (cash equivalents)
+  value: 10.0
+  unit: SAR m
+  source: 3005_UACC/2025_Annual_filed2026-03-17.pdf
+  page: 29
+special_extractions:
+- item: Other income breakdown used to split FIN_INC from fund returns
+  period: FY2022-FY2025
+  amount: null
+  unit: SAR m
+  source: 3005_UACC/2024_Annual_filed2025-03-18.pdf
+  page: 37
+  quote: Profit of LG cash cover deposits - 707,168
+  note: 'LG cash-cover deposit profit (FIN_INC): 1.034 (FY2022, U22 p.9/p.30), 0.707 (FY2023), nil (FY2024, FY2025). Gains on highly liquid investments
+    (one-offs): 0.699, 0.858, 1.609, 0.276 (FY2025 from the scanned note 22, p.35). Others: 0.168, 0.603, 0.749, 0.650.'
+open_questions:
+- '''Highly liquid financial investments'' mix Al Rajhi Commodities Mudaraba Fund units with the Riyad Bank Islamic return account and treasury placements,
+  and the returns are not split. Following the g8 decision we treat all of them as fund results (one-offs) and keep only the LG cash-cover deposit profit
+  as FIN_INC; part of the amounts may be bank-deposit income.'
+- No going-concern paragraph or emphasis of matter accompanies the called SIDF loan in the FY2025 audit report or the interims.
+- The cause of the Q3 2026 net loss (gross profit SAR 4.2m against SAR 19.8m in Q3 2025) is not explained in the interim.

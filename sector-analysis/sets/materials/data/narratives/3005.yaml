@@ -1,0 +1,237 @@
+ticker: '3005'
+headline: The SIDF called its whole loan (letter of 14 September 2025) after a missed instalment, and UACC again failed to pay part of the instalments due
+  by 30 September 2026, so all SAR 126.7m of debt is current; it is still repaying (SAR 80m in FY2025, SAR 75m in 9M 2026). Revenue recovered from SAR 169m
+  (FY2023, the year after the mill No. 1 breakdown) to SAR 279m (FY2025) and rose 15.6% to SAR 227m in 9M 2026, but the gross margin fell to 24.9% and Q3
+  2026 was a small loss.
+lfl_basis:
+  definition_used: Standard bridge on IFRS revenue. UACC is a single Saudi company with one plant and no subsidiaries or associates, so perimeter, FX, hyperinflation
+    and accounting steps are none identified (the City Cement share-exchange offer lapsed). Organic growth equals reported growth (-23.6%, +57.2%, +5.1%,
+    +15.6%). The swing in FY2023-FY2024 is mostly the loss and return of cement mill No. 1, which the filings describe in tonnes a day but do not convert
+    into revenue, so it is shown as not determinable new (restored) capacity.
+  perimeter_changes:
+  - event: City Cement share-exchange offer for all UACC shares
+    date: 2024-10-24 to 2025-10-24
+    effect: lapsed; no change
+    source: 3005_UACC/2024_Annual_filed2025-03-18.pdf p.12
+  capacity_changes:
+  - event: Cement mill No. 1 breakdown (sales down 1,161 tonnes a day) and replacement of the damaged unit
+    date: 2022-08-09 to 2023-10
+    effect: revenue effect not quantified (not determinable)
+    source: 3005_UACC/2022_Annual_filed2023-03-26.pdf p.33
+  - event: Grid connection and liquid-fuel displacement projects
+    date: '2026'
+    effect: cost projects; no capacity added
+    source: 3005_UACC/2026_Q3_filed2026-11-11.pdf p.15
+  fx_exposure: 'None: all sales are bulk and bagged cement in Saudi Arabia, in riyals.'
+  price_volume_support: Not determinable. Tonnes sold, capacity and prices are not printed; the only volume figure is the 1,161 tonnes a day lost after
+    the August 2022 mill breakdown.
+  confidence: High for the perimeter, FX, hyperinflation and accounting steps; the mill effect and the price/volume split are not determinable.
+  uncertain: How much of the FY2024 rebound and of the 9M 2026 growth is volume rather than price.
+price_volume:
+- period: FY2023 vs FY2022
+  text: Revenue fell SAR 52.3m (-23.6%) to SAR 169m. The company reports that the mill No. 1 breakdown cut sales by 1,161 tonnes a day from 9 August 2022;
+    no annual tonnes or prices are given, so the volume effect is not determinable.
+  basis: disclosed (daily volume loss); split not determinable
+  confidence: Medium
+  source: 3005_UACC/2022_Annual_filed2023-03-26.pdf p.33; 3005_UACC/2023_Annual_filed2024-03-07.pdf p.8
+  refs:
+  - 3005-FY2023-REV
+  - 3005-FY2022-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: Revenue fell 23.6% to SAR 169m with mill No. 1 out of service until the replacement unit (due end-October 2023), and gross profit fell 53.6%
+      to SAR 32.9m; gross margin 19.5% (32.0%). Finance cost was SAR 12.6m. A SAR 8.8m gain on modifying the SIDF loan (one-off) held up profit before zakat
+      (SAR 13.3m), but zakat of SAR 9.4m left attributable profit at SAR 3.95m (-82.8%); net margin 2.3%, ROE 0.5%. Operating cash flow was SAR 55.6m and
+      capex SAR 15.8m. Our operating income and EBITDA are restated lower by the FIN_INC correction (see data notes).
+    source: 3005_UACC/2023_Annual_filed2024-03-07.pdf p.8 (P&L), p.10 (cash flow), p.25 (SIDF); 3005_UACC/2022_Annual_filed2023-03-26.pdf p.33
+    refs:
+    - 3005-FY2023-REV
+    - 3005-FY2023-GP
+    - 3005-FY2023-FIN_COST
+    - 3005-FY2023-PBT
+    - 3005-FY2023-ZAKAT_TAX
+    - 3005-FY2023-NI_ATTR
+    - 3005-FY2023-CFO
+    - 3005-FY2023-CAPEX
+  - period: FY2024
+    driver: Revenue rose 57.2% to SAR 266m with the mill back, and gross profit to SAR 82.9m; gross margin 31.2%. Finance cost fell to SAR 11.9m as SAR
+      40m of the SIDF loan was repaid. Attributable profit was SAR 47.7m (n.m. growth from a very low base); net margin 18.0%, ROE 6.0%. Operating cash
+      flow fell to SAR 37.6m as clinker and work-in-progress inventory kept rising; capex was SAR 6.0m.
+    source: 3005_UACC/2024_Annual_filed2025-03-18.pdf p.9 (P&L), p.11 (cash flow), p.31 (SIDF)
+    refs:
+    - 3005-FY2024-REV
+    - 3005-FY2024-GP
+    - 3005-FY2024-FIN_COST
+    - 3005-FY2024-NI_ATTR
+    - 3005-FY2024-CFO
+    - 3005-FY2024-CAPEX
+  - period: FY2025
+    driver: Revenue rose 5.1% to SAR 279m but gross profit fell 7.2% to SAR 77.0m; gross margin 27.6%. Finance cost fell to SAR 9.4m. Attributable profit
+      fell 4.1% to SAR 45.8m; net margin 16.4%, ROE 5.5%. Operating cash flow doubled to SAR 76.0m; SAR 80m of the SIDF loan was repaid, debt fell to SAR
+      200m and net debt to SAR 184m; net debt / EBITDA 1.6x. FX differences (a SAR 0.1m loss) are not split and stay in operating income.
+    source: 3005_UACC/2025_Annual_filed2026-03-17.pdf p.9 (P&L), p.11 (cash flow), p.30-31 (SIDF), p.35 (other income)
+    refs:
+    - 3005-FY2025-REV
+    - 3005-FY2025-GP
+    - 3005-FY2025-FIN_COST
+    - 3005-FY2025-NI_ATTR
+    - 3005-FY2025-CFO
+    - 3005-FY2025-DEBT
+    - 3005-FY2025-NET_DEBT
+  - period: 9M2026
+    driver: Revenue rose 15.6% to SAR 227m but cost of sales rose 22.6%, so gross profit fell 1.6% to SAR 56.3m; gross margin 24.9% (29.2%). Q3 2026 alone
+      had gross profit of SAR 4.2m (SAR 19.8m) and a net loss of SAR 1.5m; the interim does not explain it. EBITDA fell to SAR 84.9m, EBITDA margin 37.5%
+      (44.1%); operating margin 20.4% (23.3%). Lower finance cost (SAR 5.0m against SAR 7.1m), lower overheads and lower zakat lifted attributable profit
+      10.1% to SAR 35.9m; net margin 15.8%. Operating cash flow rose to SAR 80.2m (SAR 44.9m restated); SAR 75m of the SIDF loan was repaid and net debt
+      fell to SAR 124m, net debt / EBITDA 1.1x (annualised).
+    source: 3005_UACC/2026_Q3_filed2026-11-11.pdf p.5 (P&L), p.7 (cash flow), p.11-12 (SIDF)
+    refs:
+    - 3005-9M2026-REV
+    - 3005-9M2026-COGS
+    - 3005-9M2025-COGS
+    - 3005-9M2026-GP
+    - 3005-9M2026-EBITDA_C
+    - 3005-9M2025-EBITDA_C
+    - 3005-9M2026-OPINC
+    - 3005-9M2026-FIN_COST
+    - 3005-9M2025-FIN_COST
+    - 3005-9M2026-NI_ATTR
+    - 3005-9M2026-CFO
+    - 3005-9M2025-CFO
+    - 3005-9M2026-NET_DEBT
+  one_offs:
+  - item: 'Fine imposed by a regulatory authority: provision against the paid amount (legal case) (loss)'
+    period: FY2022
+    amount_sar_m: 10.0
+    line: Separate line in the income statement (provision against legal case, note 12)
+    source: 3005_UACC/2022_Annual_filed2023-03-26.pdf p.7, p.24
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Loss on disposal of the gearbox of cement mill No. 1 (loss)
+    period: FY2022
+    amount_sar_m: 1.925
+    line: Separate line in the income statement (note 5)
+    source: 3005_UACC/2022_Annual_filed2023-03-26.pdf p.7, p.19
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Gains on highly liquid financial investments (Al Rajhi Commodities Mudaraba Fund units and bank treasury placements, not split)
+    period: FY2022
+    amount_sar_m: 0.699
+    line: Other income (other revenue note)
+    source: 3005_UACC/2022_Annual_filed2023-03-26.pdf p.30, p.24
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Gain on modification of the SIDF loan (rescheduling not a significant modification under IFRS 9)
+    period: FY2023
+    amount_sar_m: 8.761
+    line: Separate line in the income statement
+    source: 3005_UACC/2023_Annual_filed2024-03-07.pdf p.8, p.25
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Loss on disposal of property, plant and equipment (loss)
+    period: FY2023
+    amount_sar_m: 0.005
+    line: Separate line in the income statement
+    source: 3005_UACC/2023_Annual_filed2024-03-07.pdf p.8, p.10
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Gains on highly liquid financial investments (Al Rajhi Commodities Mudaraba Fund units and bank treasury placements, not split)
+    period: FY2023
+    amount_sar_m: 0.858
+    line: Other income (note 22)
+    source: 3005_UACC/2024_Annual_filed2025-03-18.pdf p.37
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Loss on disposal of property, plant and equipment (loss)
+    period: FY2024
+    amount_sar_m: 0.002
+    line: Separate line in the income statement
+    source: 3005_UACC/2024_Annual_filed2025-03-18.pdf p.9, p.11
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Gains on highly liquid financial investments (Al Rajhi Commodities Mudaraba Fund units and bank treasury placements, not split)
+    period: FY2024
+    amount_sar_m: 1.609
+    line: Other income (note 22)
+    source: 3005_UACC/2024_Annual_filed2025-03-18.pdf p.37, p.30
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Loss on disposal of property, plant and equipment (loss)
+    period: FY2025
+    amount_sar_m: 0.368
+    line: Separate line in the income statement
+    source: 3005_UACC/2025_Annual_filed2026-03-17.pdf p.9, p.11
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Gains on highly liquid financial investments (Al Rajhi Commodities Mudaraba Fund units and bank treasury placements, not split)
+    period: FY2025
+    amount_sar_m: 0.276
+    line: Other income (note 22)
+    source: 3005_UACC/2025_Annual_filed2026-03-17.pdf p.35, p.29
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Loss on disposal of property, plant and equipment (loss)
+    period: 9M2025
+    amount_sar_m: 0.001
+    line: Separate line in the income statement
+    source: 3005_UACC/2026_Q3_filed2026-11-11.pdf p.5, p.7
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Gain on disposal of property, plant and equipment
+    period: 9M2026
+    amount_sar_m: 0.004
+    line: Separate line in the income statement
+    source: 3005_UACC/2026_Q3_filed2026-11-11.pdf p.5, p.7
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+developments:
+- date: '2022-08-09'
+  category: operations
+  text: Major malfunction of cement mill No. 1; sales fell 1,161 tonnes a day; the damaged unit was replaced (expected end-October 2023) and its gearbox
+    written out as a disposal (loss SAR 1.9m).
+  source: 3005_UACC/2022_Annual_filed2023-03-26.pdf p.19, p.33
+- date: 2023-Q3
+  category: financing
+  text: SIDF loan rescheduled into 8 semi-annual instalments to January 2028 (modification gain SAR 8.8m).
+  source: 3005_UACC/2023_Annual_filed2024-03-07.pdf p.25
+- date: '2024-10-24'
+  category: M&A
+  text: Implementation agreement for City Cement to offer new City shares for all UACC shares; it lapsed on 24 October 2025 without completion.
+  source: 3005_UACC/2024_Annual_filed2025-03-18.pdf p.12; 3003_CITY_CEMENT/2025_Q3_filed2025-10-30.pdf p.18
+- date: '2025-09-14'
+  category: financing
+  text: After a missed instalment the SIDF declared the whole loan due and payable; the loan was moved to current liabilities. UACC kept repaying (SAR 80m
+    in FY2025, SAR 75m in 9M 2026) but again failed to pay part of the instalments due by 30 September 2026; SAR 128m remains.
+  source: 3005_UACC/2025_Annual_filed2026-03-17.pdf p.30; 3005_UACC/2026_Q3_filed2026-11-11.pdf p.11-12
+- date: '2025-12-18'
+  category: financing
+  text: Riyad Bank facilities renewed to December 2028 (Tawarruq SAR 50m, direct financing SAR 50m, guarantees SAR 15m); a SAR 60m SNB revolving facility
+    (15 February 2026) is unused.
+  source: 3005_UACC/2026_Q3_filed2026-11-11.pdf p.12
+- date: '2026'
+  category: operations
+  text: Grid connection to the national electricity network (SAR 17.8m contract; SAR 30.7m committed by June 2026), a natural-gas study and liquid-fuel
+    displacement projects.
+  source: 3005_UACC/2026_Q1_filed2026-04-30.pdf p.16; 3005_UACC/2026_Q3_filed2026-11-11.pdf p.15
+what_it_means:
+  improved: Revenue recovered after the mill breakdown (SAR 169m in FY2023 to SAR 279m in FY2025, +15.6% in 9M 2026), operating cash flow rose to SAR 80.2m
+    in 9M 2026, and debt fell from SAR 318m (FY2022) to SAR 127m.
+  weakened: The SIDF loan is in default and wholly current, with instalments missed again by September 2026; the gross margin fell to 24.9% in 9M 2026 and
+    Q3 2026 was loss-making.
+  why: Profit depends on running both mills; FY2023 lost a mill for most of the year. Clinker and work-in-progress inventory has grown from SAR 225m (FY2021)
+    to SAR 414m, tying up cash that could have met the SIDF instalments.
+  uncertain: Whether the SIDF enforces immediate repayment or agrees a new schedule, why Q3 2026 margins collapsed, and how much the grid and fuel projects
+    will save.
+confidence_overall: Medium
+data_notes:
+- 'FIN_INC corrected in stage B (g8 decision): it now holds only the profit on the letter-of-guarantee cash-cover deposit (SAR 1.0m in FY2022, SAR 0.7m
+  in FY2023, nil in FY2024 and FY2025). Returns on ''highly liquid financial investments'' (Al Rajhi Commodities Mudaraba Fund units with bank treasury
+  placements, not split) are one-offs inside operating income (SAR 0.7m, 0.9m, 1.6m, 0.3m). After the dataset is rebuilt we calculate operating income of
+  SAR 44.8m, 25.3m, 67.8m and 60.6m and EBITDA of SAR 98.5m (44.5% of revenue), 78.5m (46.5%), 120m (45.3%) and 114m (40.7%) for FY2022-FY2025; the 9M figures
+  do not change.'
+- EBITDA excluding one-offs we calculate as SAR 110m (FY2022, adding back the SAR 10m fine and the SAR 1.9m gearbox loss), SAR 68.9m (FY2023, without the
+  SAR 8.8m SIDF modification gain), SAR 119m (FY2024), SAR 114m (FY2025) and unchanged in 9M 2025 and 9M 2026.
+- The SIDF loan (SAR 126.7m net at 30 September 2026) is wholly current since the SIDF letter of 14 September 2025; the scheduled dates in the 2026 Q3 interim
+  run to 12 January 2028. There is no going-concern paragraph or emphasis of matter in the FY2025 audit report (BDO, unmodified).
+- Finance cost includes SIDF follow-up fees and amortisation of deferred finance costs (SAR 3.9m in 9M 2026, SAR 6.0m in 9M 2025) besides profit on the
+  loan; FY2022 also held SAR 1.25m of guarantee bank fees and SAR 1.0m of rehabilitation-provision unwinding.
+- 'Operating cash flow is after finance costs paid (SAR 2.4m in 9M 2026 inside operating activities). 9M 2025 operating cash flow is SAR 44.9m as re-presented
+  in the 2026 Q3 interim (SAR 49.9m first published): advances for assets moved to investing (note 12).'
+- 'Opening balance sheet: 31 December 2021 total assets are SAR 1,195m as restated in the FY2022 annual (note 15, limestone exploitation fees: inventory
+  +SAR 8.9m, payables +SAR 5.4m, equity +SAR 3.4m, FY2021 profit +SAR 3.4m).'
+- 9M finance income is not printed (other income, net has no breakdown in the interims), so 9M FIN_INC is 0 and any liquid-investment returns stay inside
+  9M operating income.
+- 'Expected credit losses: SAR 0.4m charge in FY2022, small or nil later. Inventory impairments of SAR 0.8m (FY2024, FY2025) and SAR 0.6m (9M 2026) stay
+  in operating income.'
+- The FY2022 SAR 10m charge is a provision against a fine paid to a regulatory authority (lost on appeal in 2023); it is a one-off and not in IMPAIR_CF.
+- Parts of the FY2022 and FY2023 annuals (statements, PP&E note) and the FY2025 other-income note are scanned; figures were read by OCR or from the page
+  image and checked against totals.
