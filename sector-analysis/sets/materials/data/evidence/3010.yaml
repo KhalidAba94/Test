@@ -1,0 +1,335 @@
+# Evidence from Arabian Cement Company filings. Facts only; page = physical PDF page; amounts in SAR m (the filings print SAR '000).
+# The FY2023 annual is scanned and was read by OCR (checked against totals).
+ticker: '3010'
+company: Arabian Cement Company
+perimeter_changes:
+- event: Ready Mix Concrete and Construction Supplies (36.67% associate, Jordan) classified as held for sale and discontinued operation
+  type: discontinued
+  date: '2025-12-29'
+  consideration: waiver of Qatrana shares held by Ready Mix and Al-Rousha plus SAR 17.8m cash
+  revenue_contribution: null
+  profit_contribution: 6.839
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 3010_ACC/2025_Annual_filed2026-02-23.pdf
+  page: 45
+  quote: At 31 December 2025, Ready Mix Concrete and Construction Supplies Company was classified as an asset held for sale and as a discontinued operation.
+- event: 29.2% of Ready Mix sold to Al Hijaz Cement Company for SAR 50m; gain SAR 12.5m
+  type: disposal
+  date: '2026-07-22'
+  consideration: 50.0
+  revenue_contribution: null
+  profit_contribution: 12.5
+  pro_forma_revenue: null
+  period: 9M2026
+  unit: SAR m
+  source: 3010_ACC/2026_Q3_filed2026-10-29.pdf
+  page: 22
+  quote: sold 7,300,000 shares, representing 29.2% of its interest in Ready Mix Concrete and Construction Supplies Company, to Al Hijaz Cement Company for a
+    cash
+- event: 7.41% of Ready Mix swapped for 2,272,727 Qatrana shares; Qatrana stake raised by 9.4% to 96.14% (purchase of minority interest, no change of control)
+  type: acquisition
+  date: '2026-07-22'
+  consideration: 48.95
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: 9M2026
+  unit: SAR m
+  source: 3010_ACC/2026_Q3_filed2026-10-29.pdf
+  page: 22
+  quote: the Group acquired an additional 9.4% interest in the shares of Qtrana Cement Company, increasing its ownership interest to 96.14%.
+segments:
+- period: FY2022
+  segment: Inside KSA
+  basis: geographic
+  revenue: 665.43
+  profit: null
+  unit: SAR m (profit = profit from continuing operations)
+  source: 3010_ACC/2023_Annual_filed2024-03-14.pdf
+  page: 52
+- period: FY2022
+  segment: Outside KSA (Jordan)
+  basis: geographic
+  revenue: 305.519
+  profit: null
+  unit: SAR m (profit = profit from continuing operations)
+  source: 3010_ACC/2023_Annual_filed2024-03-14.pdf
+  page: 52
+- period: FY2023
+  segment: Inside KSA
+  basis: geographic
+  revenue: 555.361
+  profit: null
+  unit: SAR m (profit = profit from continuing operations)
+  source: 3010_ACC/2024_Annual_filed2025-02-25.pdf
+  page: 51
+- period: FY2023
+  segment: Outside KSA (Jordan)
+  basis: geographic
+  revenue: 320.399
+  profit: null
+  unit: SAR m (profit = profit from continuing operations)
+  source: 3010_ACC/2024_Annual_filed2025-02-25.pdf
+  page: 51
+- period: FY2024
+  segment: Inside KSA
+  basis: geographic
+  revenue: 575.302
+  profit: 152.269
+  unit: SAR m (profit = profit from continuing operations)
+  source: 3010_ACC/2025_Annual_filed2026-02-23.pdf
+  page: 56
+- period: FY2024
+  segment: Outside KSA (Jordan)
+  basis: geographic
+  revenue: 282.553
+  profit: 30.929
+  unit: SAR m (profit = profit from continuing operations)
+  source: 3010_ACC/2025_Annual_filed2026-02-23.pdf
+  page: 56
+- period: FY2025
+  segment: Inside KSA
+  basis: geographic
+  revenue: 649.781
+  profit: 158.174
+  unit: SAR m (profit = profit from continuing operations)
+  source: 3010_ACC/2025_Annual_filed2026-02-23.pdf
+  page: 55
+- period: FY2025
+  segment: Outside KSA (Jordan)
+  basis: geographic
+  revenue: 412.418
+  profit: 19.109
+  unit: SAR m (profit = profit from continuing operations)
+  source: 3010_ACC/2025_Annual_filed2026-02-23.pdf
+  page: 55
+- period: 9M2025
+  segment: Inside KSA
+  basis: geographic
+  revenue: 485.281
+  profit: 104.95
+  unit: SAR m (profit = profit from continuing operations)
+  source: 3010_ACC/2026_Q3_filed2026-10-29.pdf
+  page: 19
+- period: 9M2025
+  segment: Outside KSA (Jordan)
+  basis: geographic
+  revenue: 278.787
+  profit: 6.65
+  unit: SAR m (profit = profit from continuing operations)
+  source: 3010_ACC/2026_Q3_filed2026-10-29.pdf
+  page: 19
+- period: 9M2026
+  segment: Inside KSA
+  basis: geographic
+  revenue: 429.321
+  profit: 96.331
+  unit: SAR m (profit = profit from continuing operations)
+  source: 3010_ACC/2026_Q3_filed2026-10-29.pdf
+  page: 19
+- period: 9M2026
+  segment: Outside KSA (Jordan)
+  basis: geographic
+  revenue: 279.645
+  profit: 29.423
+  unit: SAR m (profit = profit from continuing operations)
+  source: 3010_ACC/2026_Q3_filed2026-10-29.pdf
+  page: 19
+revenue_drivers:
+- period: FY2025
+  driver: Two products (cement and clinker) sold through distributors; no further revenue split
+  value: null
+  unit: SAR m
+  source: 3010_ACC/2025_Annual_filed2026-02-23.pdf
+  page: 53
+  quote: The Group sells its all products through distributers.
+- period: FY2025
+  driver: Jordan revenue up 46.0% (we calculate)
+  value: 412.419
+  unit: SAR m
+  source: 3010_ACC/2025_Annual_filed2026-02-23.pdf
+  page: 53
+  quote: The Hashemite Kingdom of Jordan 412,419 282,553
+- period: FY2025
+  driver: Raw materials in cost of revenue
+  value: 427.201
+  unit: SAR m
+  source: 3010_ACC/2025_Annual_filed2026-02-23.pdf
+  page: 54
+  quote: Raw Materials 427,201 363,611
+- period: FY2025
+  driver: Useful lives of plant, installations and power extended from 20 to 30 years
+  value: -12.0
+  unit: SAR m
+  source: 3010_ACC/2025_Annual_filed2026-02-23.pdf
+  page: 20
+  quote: decrease depreciation expense by SR 12 million in the current year and is expected to decrease depreciation expense by approximately SR49 million each
+    year
+one_offs:
+- period: FY2022
+  item: Gain on disposal of property, plant and equipment and investment property
+  amount: 1.111
+  unit: SAR m
+  pnl_line: Inside other income (cash-flow adjustment; other income note)
+  recurring: false
+  source: 3010_ACC/2022_Annual_filed2023-03-01.pdf
+  page: 13
+  quote: Gain on disposal of property, plant and equipment and investment property 31 (1,111) (38)
+- period: FY2023
+  item: Gain on disposal of property and equipment
+  amount: 0.088
+  unit: SAR m
+  pnl_line: Inside other income (cash-flow adjustment; other income note)
+  recurring: false
+  source: 3010_ACC/2023_Annual_filed2024-03-14.pdf
+  page: 14
+  quote: Gain on disposal of property and equipment 30 (88) (1,111)
+- period: FY2024
+  item: Gain on disposal of property and equipment
+  amount: 0.071
+  unit: SAR m
+  pnl_line: Inside other income (cash-flow adjustment; other income note)
+  recurring: false
+  source: 3010_ACC/2024_Annual_filed2025-02-25.pdf
+  page: 14
+  quote: Gain on disposal of property and equipment 30 (71) (88)
+- period: FY2025
+  item: Profits on disposal of property, plant and equipment and investment properties
+  amount: 0.04
+  unit: SAR m
+  pnl_line: Inside other income (note 31)
+  recurring: false
+  source: 3010_ACC/2025_Annual_filed2026-02-23.pdf
+  page: 56
+  quote: Profits on disposal of property, plant and equipment and investment properties 40 71
+restatements:
+- period_restated: FY2024
+  item: Share of results of associates (and profit before zakat)
+  from: 12.227
+  to: 4.399
+  unit: SAR m
+  reason: Ready Mix re-presented as a discontinued operation (note 16); PBT 194.004 to 186.176
+  source: 3010_ACC/2025_Annual_filed2026-02-23.pdf
+  page: 45
+  quote: Group’s share of results during the year 6,839 7,828
+- period_restated: 9M2025
+  item: Share of results of associates (and profit before zakat)
+  from: 5.556
+  to: 0.947
+  unit: SAR m
+  reason: Ready Mix re-presented as a discontinued operation (note 13); PBT 139.681 to 135.072
+  source: 3010_ACC/2026_Q3_filed2026-10-29.pdf
+  page: 6
+  quote: Profit from discontinued operations 13 18,922 1,594 22,020 4,609
+significant_events:
+- date: '2023'
+  event: Reversal of impairment of Qatrana property, plant and equipment
+  financial_effect: SAR 17.5m credit (IMPAIR_CF, outside EBITDA)
+  source: 3010_ACC/2023_Annual_filed2024-03-14.pdf
+  page: 39
+  quote: This study resulted in a refund of the impairment charge in the amount of SR 17.5 million, bringing the impairment charge to SR 245.2 million
+- date: '2025'
+  event: Qatrana bank loan largely repaid
+  financial_effect: SAR 67.5m repaid in 2025; group debt SAR 19.4m at FY2025
+  source: 3010_ACC/2025_Annual_filed2026-02-23.pdf
+  page: 47
+  quote: During 2025 a settlements of SR 67.52 million (JD 12. 7 million) has been made
+- date: '2025-02-13'
+  event: Jordan Court of Cassation rejects Qatrana appeal on carried-forward tax losses
+  financial_effect: Income tax provision SAR 9.5m (below PBT)
+  source: 3010_ACC/2025_Annual_filed2026-02-23.pdf
+  page: 52
+  quote: The Subsidiary recorded an income tax provision amounting to SR 9.5 million (JD 1.8 million).
+- date: '2025-07-13'
+  event: Extraordinary general assembly approves transfer of statutory reserves to retained earnings
+  financial_effect: none on total equity
+  source: 3010_ACC/2025_Annual_filed2026-02-23.pdf
+  page: 17
+  quote: On 13 July 2025, the extraordinary general assembly meeting was held, and the assembly approved transferring the
+- date: '2026'
+  event: Jordan 2021 tax penalties of SAR 7.9m waived under a settlement
+  financial_effect: none in profit (penalties were never booked)
+  source: 3010_ACC/2026_Q3_filed2026-10-29.pdf
+  page: 24
+  quote: approving the settlement and reconciliation of the penalties imposed for the year 2021, amounting to SR 7.9 million (JD 1.49 million)
+- date: '2026'
+  event: Parent takes short-term loans of SAR 125m
+  financial_effect: DEBT SAR 153m at 30 September 2026
+  source: 3010_ACC/2026_Q3_filed2026-10-29.pdf
+  page: 23
+  quote: During the period ended 30 September 2026, the Parent obtained short-term loans amounting to SR 125 million.
+audit_opinion:
+- period: FY2022
+  opinion: Unmodified (KPMG Professional Services)
+  emphasis_of_matter: null
+  source: 3010_ACC/2022_Annual_filed2023-03-01.pdf
+  page: 2
+- period: FY2023
+  opinion: Unmodified (Ernst & Young)
+  emphasis_of_matter: null
+  source: 3010_ACC/2023_Annual_filed2024-03-14.pdf
+  page: 3
+- period: FY2024
+  opinion: Unmodified (Ernst & Young)
+  emphasis_of_matter: null
+  source: 3010_ACC/2024_Annual_filed2025-02-25.pdf
+  page: 3
+- period: FY2025
+  opinion: Unmodified (Ernst & Young)
+  emphasis_of_matter: null
+  source: 3010_ACC/2025_Annual_filed2026-02-23.pdf
+  page: 3
+- period: 9M2026
+  opinion: Review conclusion unmodified (Ernst & Young)
+  emphasis_of_matter: null
+  source: 3010_ACC/2026_Q3_filed2026-10-29.pdf
+  page: 3
+kpis_in_filings:
+- period: 9M2026
+  kpi: Projects in progress (mainly efficiency works on production lines)
+  value: 111.0
+  unit: SAR m
+  source: 3010_ACC/2026_Q3_filed2026-10-29.pdf
+  page: 19
+- period: 9M2026
+  kpi: Provision for slow-moving inventories
+  value: 109.407
+  unit: SAR m
+  source: 3010_ACC/2026_Q3_filed2026-10-29.pdf
+  page: 21
+- period: FY2025
+  kpi: FVOCI investment in Southern Province Cement (1.52%)
+  value: 47.632
+  unit: SAR m
+  source: 3010_ACC/2025_Annual_filed2026-02-23.pdf
+  page: 42
+- period: 9M2026
+  kpi: Qatrana net assets (carrying value)
+  value: 761.0
+  unit: SAR m
+  source: 3010_ACC/2026_Q3_filed2026-10-29.pdf
+  page: 22
+special_extractions:
+- item: Other income breakdown (annual)
+  period: FY2025
+  amount: 16.05
+  unit: SAR m
+  source: 3010_ACC/2025_Annual_filed2026-02-23.pdf
+  page: 56
+  quote: Return on Islamic deposits 1,172 4,226
+  note: 'FY2025: rent 10.045, deposit return 1.172 (FIN_INC), disposal gains 0.040 (one-off), FX loss (1.588), other 6.381.'
+- item: Interim "other revenues, net" (no breakdown; includes deposit returns)
+  period: 9M2025, 9M2026
+  amount: 8.931
+  unit: SAR m
+  source: 3010_ACC/2026_Q3_filed2026-10-29.pdf
+  page: 6
+  quote: Other revenues, net 3,409 7,852 8,931 16,681
+  note: FIN_INC is blank for 9M periods; one-offs inside it cannot be identified (9M2025 16.681).
+open_questions:
+- The interim "other revenues, net" (SAR 8.9m in 9M2026, SAR 16.7m in 9M2025) has no breakdown, so 9M finance income and any disposal results are not known.
+- Why third-quarter 2026 revenue fell 21.6% to SAR 230m and gross profit to SAR 33.4m (SAR 87.6m); the interim does not explain it.
+- What drove the 46.0% rise in Jordan revenue in FY2025 (volume, price or exports); no tonnes or prices are given.
+- Why inventories rose by SAR 138.7m in 9M2026 (operating cash flow SAR 6.6m); slow-moving provisions are SAR 109.4m.
