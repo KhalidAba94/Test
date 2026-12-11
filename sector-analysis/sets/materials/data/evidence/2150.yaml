@@ -272,17 +272,17 @@ restatements:
   from: 33.163
   to: 32.023705
   unit: SAR m
-  reason: 'The FY2023 annual cash flow depreciation (32,989,582 + 173,118) includes 1,138,995 of the discontinued Dammam factory (segment note); g13 decision:
+  reason: 'The FY2023 annual cash flow depreciation (32,989,582 + 173,118) includes 1,138,995 of the discontinued Dammam factory (segment note); sector rule:
     continuing basis'
   source: 2150_ZOUJAJ/2022_Annual_filed2023-03-16.pdf
   page: 36
   quote: Depreciation on property, plant and equipment 31,850,587 1,138,995 32,989,582
 - period_restated: FY2023
-  item: DA_CF (XBRL double-counted right-of-use depreciation; stage A)
+  item: DA_CF (XBRL double-counted right-of-use depreciation)
   from: 31.724
   to: 31.490317
   unit: SAR m
-  reason: 'NOT A RESTATEMENT: XBRL tagging, corrected to the cash flow in stage A'
+  reason: 'NOT A RESTATEMENT: XBRL tagging, corrected to the cash flow'
   source: 2150_ZOUJAJ/2024_Annual_filed2025-03-23.pdf
   page: 11
   quote: null
@@ -291,7 +291,7 @@ restatements:
   from: null
   to: 1.462
   unit: SAR m
-  reason: Same item as the FY2025 'provision against exploration license' (other income note); kept in IMPAIR_CF per g13 decision
+  reason: Same item as the FY2025 'provision against exploration license' (other income note); kept in IMPAIR_CF under the sector rule
   source: 2150_ZOUJAJ/2026_Q3_filed2026-11-02.pdf
   page: 7
   quote: null
@@ -459,6 +459,6 @@ open_questions:
   riyal sign misread by OCR, so we read SAR 85.2m (SAR 25.7m).'
 - Deposit income is not printed in any period (inside 'Others - net' of other income), so FIN_INC is blank; the 30m one-month deposit at end-2024 earned
   an unknown amount.
-- The g13 decision lists the 2024 lease modification as a one-off, but the filing shows equal reductions of the right-of-use asset and lease liability (168,990)
+- An earlier listing included the 2024 lease modification as a one-off, but the filing shows equal reductions of the right-of-use asset and lease liability (168,990)
   with no gain or loss, so nothing is registered.
 - The 2025 fire claim is unquantified; no insurance income was booked by 30 September 2026.
