@@ -1,0 +1,280 @@
+# Evidence from Southern Province Cement Company filings. Facts only; page = physical PDF page; amounts in SAR m (the filings print SAR).
+# Scanned pages read by OCR: FY2022 annual pp.7-10, FY2023 annual pp.6-9, FY2024 annual pp.6-9, FY2025 annual pp.3 and 6-10, 2025 Q3 pp.3-7,
+# 2026 Q3 p.3; 2026 Q3 pp.4, 5 and 7 have a text layer with missing numbers and were read from the page images.
+ticker: '3050'
+company: Southern Province Cement Company
+perimeter_changes:
+- event: None. Single company operating three cement plants (Jazan, Bisha, Tehama); no subsidiaries, associates, acquisitions or disposals of a business
+  type: none
+  date: null
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2022-9M2026
+  unit: SAR m
+  source: 3050_SPCC/2025_Annual_filed2026-04-07.pdf
+  page: 11
+  quote: 'The Company operates through three factories, which are as follows:'
+  status: not found
+segments:
+- {period: FY2022, segment: Jazan, basis: geographic, revenue: 450.985, profit: null, unit: SAR m, source: 3050_SPCC/2023_Annual_filed2024-03-22.pdf, page: 39,
+  note: cement 375.728, clinker 75.257}
+- {period: FY2022, segment: Bisha, basis: geographic, revenue: 324.469, profit: null, unit: SAR m, source: 3050_SPCC/2023_Annual_filed2024-03-22.pdf, page: 39}
+- {period: FY2022, segment: Tehama, basis: geographic, revenue: 446.955, profit: null, unit: SAR m, source: 3050_SPCC/2023_Annual_filed2024-03-22.pdf, page: 39,
+  note: cement 404.336, clinker 42.619}
+- {period: FY2023, segment: Jazan, basis: geographic, revenue: 364.084, profit: 74.966, unit: SAR m, source: 3050_SPCC/2024_Annual_filed2025-04-08.pdf, page: 39,
+  note: cement 274.018, clinker 90.067; profit before zakat as first reported}
+- {period: FY2023, segment: Bisha, basis: geographic, revenue: 292.277, profit: 85.446, unit: SAR m, source: 3050_SPCC/2024_Annual_filed2025-04-08.pdf, page: 39}
+- {period: FY2023, segment: Tehama, basis: geographic, revenue: 413.903, profit: 116.094, unit: SAR m, source: 3050_SPCC/2024_Annual_filed2025-04-08.pdf, page: 39,
+  note: cement 366.104, clinker 47.800}
+- {period: FY2024, segment: Jazan, basis: geographic, revenue: 319.768, profit: 86.802, unit: SAR m, source: 3050_SPCC/2025_Annual_filed2026-04-07.pdf, page: 38,
+  note: cement 275.675, clinker 44.093; profit before zakat restated}
+- {period: FY2024, segment: Bisha, basis: geographic, revenue: 276.134, profit: 95.907, unit: SAR m, source: 3050_SPCC/2025_Annual_filed2026-04-07.pdf, page: 38}
+- {period: FY2024, segment: Tehama, basis: geographic, revenue: 339.126, profit: 122.712, unit: SAR m, source: 3050_SPCC/2025_Annual_filed2026-04-07.pdf, page: 38}
+- {period: FY2025, segment: Jazan, basis: geographic, revenue: 293.079, profit: -4.323, unit: SAR m, source: 3050_SPCC/2025_Annual_filed2026-04-07.pdf, page: 38,
+  note: cement 263.603, clinker 29.476}
+- {period: FY2025, segment: Bisha, basis: geographic, revenue: 298.472, profit: -12.131, unit: SAR m, source: 3050_SPCC/2025_Annual_filed2026-04-07.pdf, page: 38}
+- {period: FY2025, segment: Tehama, basis: geographic, revenue: 275.787, profit: 34.991, unit: SAR m, source: 3050_SPCC/2025_Annual_filed2026-04-07.pdf, page: 38,
+  note: cement 265.087, clinker 10.700}
+- {period: 9M2025, segment: Jazan, basis: geographic, revenue: 227.353, profit: 12.814, unit: SAR m, source: 3050_SPCC/2026_Q3_filed2026-11-12.pdf, page: 13,
+  note: cement 204.884, clinker 22.468; restated}
+- {period: 9M2025, segment: Bisha, basis: geographic, revenue: 218.256, profit: 49.469, unit: SAR m, source: 3050_SPCC/2026_Q3_filed2026-11-12.pdf, page: 13}
+- {period: 9M2025, segment: Tehama, basis: geographic, revenue: 188.129, profit: 28.216, unit: SAR m, source: 3050_SPCC/2026_Q3_filed2026-11-12.pdf, page: 13}
+- {period: 9M2026, segment: Jazan, basis: geographic, revenue: 223.802, profit: 40.836, unit: SAR m, source: 3050_SPCC/2026_Q3_filed2026-11-12.pdf, page: 12,
+  note: cement 150.577, clinker 73.225}
+- {period: 9M2026, segment: Bisha, basis: geographic, revenue: 197.131, profit: 60.828, unit: SAR m, source: 3050_SPCC/2026_Q3_filed2026-11-12.pdf, page: 12}
+- {period: 9M2026, segment: Tehama, basis: geographic, revenue: 220.114, profit: 8.867, unit: SAR m, source: 3050_SPCC/2026_Q3_filed2026-11-12.pdf, page: 12,
+  note: cement 169.601, clinker 50.513}
+revenue_drivers:
+- period: FY2025
+  driver: Revenue by product - cement 827.162 (FY2024 890.935), clinker 40.176 (FY2024 44.093)
+  value: 40.176
+  unit: SAR m
+  source: 3050_SPCC/2025_Annual_filed2026-04-07.pdf
+  page: 35
+  quote: 'Cement 827,162,439 890,935,440 Clinker 40,175,813 44,093,410'
+- period: FY2023
+  driver: Revenue by product - cement 932.398 (FY2022 1,104.533), clinker 137.866 (FY2022 117.876)
+  value: 137.866
+  unit: SAR m
+  source: 3050_SPCC/2023_Annual_filed2024-03-22.pdf
+  page: 35
+  quote: 'Cement 932,398,412 1,104,533,378 Clinker 137,865,766 117,875,623'
+- period: 9M2026
+  driver: Revenue by product - cement 517.309 (9M2025 611.269), clinker 123.738 (9M2025 22.468)
+  value: 123.738
+  unit: SAR m
+  source: 3050_SPCC/2026_Q3_filed2026-11-12.pdf
+  page: 12
+  quote: 'Revenue from selling clinker 73,225,275 - 50,513,100 - 123,738,375'
+- period: FY2025
+  driver: Customer concentration - two largest customers about 80% of revenue (FY2024 74%; FY2023 66%)
+  value: 80
+  unit: '%'
+  source: 3050_SPCC/2025_Annual_filed2026-04-07.pdf
+  page: 39
+  quote: 'Revenue from the company''s two largest customers represents approximately 80% (31 December 2024: 74%) of the company''s total revenue.'
+- period: FY2025
+  driver: Export fees in selling and distribution expenses (FY2024 4.515; FY2023 10.553; FY2022 7.601)
+  value: 3.967
+  unit: SAR m
+  source: 3050_SPCC/2025_Annual_filed2026-04-07.pdf
+  page: 35
+  quote: 'Export fees 3,966,637 4,514,971'
+- period: FY2025
+  driver: Government grants in other income (none in earlier years)
+  value: 3.0
+  unit: SAR m
+  source: 3050_SPCC/2025_Annual_filed2026-04-07.pdf
+  page: 36
+  quote: 'Government grants 3,000,000 -'
+- period: FY2025
+  driver: Currency - core transactions in riyals and US dollars; some euro, not material
+  value: null
+  unit: SAR m
+  source: 3050_SPCC/2025_Annual_filed2026-04-07.pdf
+  page: 40
+  quote: 'the Company''s core transactions during the period were denominated in Saudi Riyals and US Dollars.'
+one_offs:
+- {period: FY2022, item: Losses on disposal of property and equipment, amount: -0.017, unit: SAR m, pnl_line: Other income, recurring: false,
+  source: 3050_SPCC/2023_Annual_filed2024-03-22.pdf, page: 36, quote: 'Losses on disposal of property and equipment (24) (16,860)'}
+- {period: FY2023, item: Losses on disposal of property and equipment (SAR 24), amount: -0.00002, unit: SAR m, pnl_line: Other income, recurring: false,
+  source: 3050_SPCC/2023_Annual_filed2024-03-22.pdf, page: 36, quote: 'Losses on disposal of property and equipment (24) (16,860)'}
+- {period: FY2024, item: Insurance claims, amount: 4.879, unit: SAR m, pnl_line: Other income, recurring: false, source: 3050_SPCC/2025_Annual_filed2026-04-07.pdf,
+  page: 36, quote: 'Insurance claims 389,450 4,878,578'}
+- {period: FY2024, item: Gains on disposal of property and equipment, amount: 0.662, unit: SAR m, pnl_line: Other income, recurring: false,
+  source: 3050_SPCC/2025_Annual_filed2026-04-07.pdf, page: 36, quote: 'Gains on disposal of property and equipment 308,142 661,565'}
+- {period: FY2025, item: Gains on disposal of investment properties, amount: 7.524, unit: SAR m, pnl_line: Other income, recurring: false,
+  source: 3050_SPCC/2025_Annual_filed2026-04-07.pdf, page: 36, quote: 'Gains on disposal of investment properties 7,523,624 -'}
+- {period: FY2025, item: Insurance claims, amount: 0.389, unit: SAR m, pnl_line: Other income, recurring: false, source: 3050_SPCC/2025_Annual_filed2026-04-07.pdf,
+  page: 36, quote: 'Insurance claims 389,450 4,878,578'}
+- {period: FY2025, item: Gains on disposal of property and equipment, amount: 0.308, unit: SAR m, pnl_line: Other income, recurring: false,
+  source: 3050_SPCC/2025_Annual_filed2026-04-07.pdf, page: 36, quote: 'Gains on disposal of property and equipment 308,142 661,565'}
+- {period: 9M2025, item: Gain on disposal of property, plant and equipment, amount: 0.147, unit: SAR m, pnl_line: Other income (cash flow adjustment),
+  recurring: false, source: 3050_SPCC/2026_Q3_filed2026-11-12.pdf, page: 14, quote: 'Loss / (gain) of disposals during the period 10,919 )147,102('}
+- {period: 9M2026, item: Loss on disposal of property, plant and equipment, amount: -0.011, unit: SAR m, pnl_line: Other income (cash flow adjustment),
+  recurring: false, source: 3050_SPCC/2026_Q3_filed2026-11-12.pdf, page: 14, quote: 'Loss / (gain) of disposals during the period 10,919 )147,102('}
+restatements:
+- period_restated: FY2024
+  item: Net profit (ten prior-year errors corrected in the FY2025 annual)
+  from: 243.746
+  to: 193.027
+  unit: SAR m
+  reason: Note 34 - borrowing costs capitalised wrongly, loan fees, land, 2023 bonus, strategic spares, Ministry fees, limestone count, spare-parts
+    allowance for the decommissioned Jazan line, Jazan depreciation, accrued interest; cost of revenue +34.31, finance cost +16.41
+  source: 3050_SPCC/2025_Annual_filed2026-04-07.pdf
+  page: 46
+  quote: 'Net profit 243,746,337 (50,719,380) - 193,026,957'
+- period_restated: FY2024
+  item: Total assets 4,428.36 to 4,326.08; equity 3,371.47 to 3,241.75; 1 January 2024 retained earnings -88.7
+  from: 4428.36
+  to: 4326.076
+  unit: SAR m
+  reason: Note 34 (PP&E -31.3, inventory -66.1, prepayments -4.8 at 31 December 2024)
+  source: 3050_SPCC/2025_Annual_filed2026-04-07.pdf
+  page: 46
+  quote: 'Retained earnings 1,258,916,874 (129,718,999) 12,551,903 1,141,749,778'
+- period_restated: 9M2025
+  item: Net profit (2026 Q3 note 17 - spares, Ministry fees, limestone count, Jazan depreciation)
+  from: 44.262
+  to: 21.612
+  unit: SAR m
+  reason: Cost of revenue 511.84 to 534.49; FY2025 itself not restated
+  source: 3050_SPCC/2026_Q3_filed2026-11-12.pdf
+  page: 19
+  quote: 'Net profit 44,262,239 (22,650,012) 21,612,227'
+- period_restated: 9M2025
+  item: 30 September 2025 total assets 4,925.27 and borrowings 1,238.77 as first reported; restated values 4,831.69 and 1,243.25 appear only in the
+    2026 Q3 XBRL
+  from: 4925.266
+  to: 4831.693
+  unit: SAR m
+  reason: Effect of the note 34 and note 17 corrections on the 30 September 2025 balance sheet
+  source: 3050_SPCC/2025_Q3_filed2025-11-19.pdf
+  page: 4
+  quote: null
+  note: 'First-reported values from the 2025 Q3 PDF (scanned, p.4): total assets 4,925,265,592; bank facilities 1,179,839,738 + 58,931,120.'
+- period_restated: FY2022
+  item: Finance costs (interest on employee benefit obligations moved into finance costs) 10.35 to 14.06
+  from: 10.35
+  to: 14.056
+  unit: SAR m
+  reason: FY2023 annual note 32 - comparative figures reclassified, no effect on profit or equity
+  source: 3050_SPCC/2023_Annual_filed2024-03-22.pdf
+  page: 45
+  quote: 'The comparative figures for the year ended on 31 December 2022 have been reclassified to conform with the current presentation'
+- period_restated: FY2021
+  item: Equity (limestone extraction fee error, -21.02)
+  from: 3207.492
+  to: 3186.468
+  unit: SAR m
+  reason: FY2022 annual note 27
+  source: 3050_SPCC/2022_Annual_filed2023-03-31.pdf
+  page: 42
+  quote: null
+significant_events:
+- date: '2021'
+  event: Decision to replace the two Jazan production lines with one 5,000 tpd line, to be completed by 2026
+  financial_effect: Projects in progress 1.1bn at end-2025 (502.3 at end-2024); borrowing costs capitalised 51.0 in FY2025 (27.3 in FY2024)
+  source: 3050_SPCC/2025_Annual_filed2026-04-07.pdf
+  page: 26
+  quote: 'replace the two production lines of Jazan factory and to establish a production line with a production capacity of 5 thousand tons per day'
+- date: '2026-07-01'
+  event: Interest capitalisation on the Jazan project stopped from the start of Q3 2026 (total capitalised 154.1; 26.7 in 9M2026, 33.4 in 9M2025)
+  financial_effect: Interest on the project loans is expensed from Q3 2026; 163.9 transferred from projects in progress to PP&E in 9M2026
+  source: 3050_SPCC/2026_Q3_filed2026-11-12.pdf
+  page: 14
+  quote: 'the Company ceased capitalizing interest on the project effective from the beginning of the third quarter of 2026.'
+- date: '2025'
+  event: Loan restructured; net effect of loan restructuring credited to finance cost (FY2025 -11.89, FY2024 -1.21; FY2023 loss 7.64)
+  financial_effect: Inside finance costs, outside operating income
+  source: 3050_SPCC/2025_Annual_filed2026-04-07.pdf
+  page: 36
+  quote: 'Net effect of loan restructuring )11,892,723( )1,211,639('
+- date: '2026-09-30'
+  event: Bank facilities of 1.63bn (drawn 1.46bn), repayable quarterly from 6 October 2025 to the end of 2033; borrowings 1,435.6
+  financial_effect: DEBT rose from 253.4 (FY2022) to 1,435.6 (9M2026)
+  source: 3050_SPCC/2026_Q3_filed2026-11-12.pdf
+  page: 15
+  quote: 'The facilities are repayable in variable quarterly instalments commencing on 6 October 2025 through the end of 2033.'
+- date: '2025'
+  event: Investment property (land) sold for 13.0, gain 7.5
+  financial_effect: One-off gain in other income
+  source: 3050_SPCC/2025_Annual_filed2026-04-07.pdf
+  page: 27
+  quote: 'the Company disposed of investment properties for proceeds amounting to SAR 13,000,000, resulting in a gain of SAR 7.5 million'
+- date: '2025'
+  event: The Ministry of Industry claimed 15.5 for clinker quantities that differed from the mining return; the company estimated 7.0 and restated
+  financial_effect: Part of the note 34 restatement
+  source: 3050_SPCC/2025_Annual_filed2026-04-07.pdf
+  page: 45
+  quote: 'indicating discrepancies between the clinker quantities reported in the Board of Directors'' report and those declared in the mining return'
+- date: '2025-12-31'
+  event: Public Investment Fund owns 37.4%
+  financial_effect: null
+  source: 3050_SPCC/2025_Annual_filed2026-04-07.pdf
+  page: 11
+  quote: 'The Public Investment Fund owns 37,4%, while 62,6% is owned by other shareholders'
+audit_opinion:
+- period: FY2022
+  opinion: Unmodified (KPMG Professional Services)
+  emphasis_of_matter: null
+  source: 3050_SPCC/2022_Annual_filed2023-03-31.pdf
+  page: 2
+- period: FY2023
+  opinion: Unmodified (KPMG Professional Services)
+  emphasis_of_matter: null
+  source: 3050_SPCC/2023_Annual_filed2024-03-22.pdf
+  page: 2
+- period: FY2024
+  opinion: Unmodified (KPMG Professional Services)
+  emphasis_of_matter: null
+  source: 3050_SPCC/2024_Annual_filed2025-04-08.pdf
+  page: 2
+- period: FY2025
+  opinion: Unmodified (BDO Dr. Mohamed Al-Amri & Co.); key audit matter existence and valuation of inventory (spare parts 243.8, clinker work in
+    progress 652)
+  emphasis_of_matter: null (Other Matter - FY2024 audited by another auditor; BDO audited the note 34 adjustments)
+  source: 3050_SPCC/2025_Annual_filed2026-04-07.pdf
+  page: 3
+- period: 9M2025
+  opinion: Unmodified review conclusion (BDO Dr. Mohamed Al-Amri & Co.)
+  emphasis_of_matter: null
+  source: 3050_SPCC/2025_Q3_filed2025-11-19.pdf
+  page: 3
+- period: 9M2026
+  opinion: Unmodified review conclusion (BDO Dr. Mohamed Al-Amri & Co.)
+  emphasis_of_matter: null
+  source: 3050_SPCC/2026_Q3_filed2026-11-12.pdf
+  page: 3
+kpis_in_filings:
+- period: FY2022-9M2026
+  kpi: Production and sales volumes (tonnes), utilisation and average selling prices
+  value: null
+  unit: count
+  source: 3050_SPCC/2025_Annual_filed2026-04-07.pdf
+  page: null
+  status: not found
+  note: Only the capacity of the new Jazan line (5,000 tpd) is given; revenue is split by product and by plant.
+- period: 9M2026
+  kpi: Work in progress (production under processing), against 692.14 at 31 December 2025
+  value: 773.595
+  unit: SAR m
+  source: 3050_SPCC/2026_Q3_filed2026-11-12.pdf
+  page: 14
+special_extractions:
+- item: FIN_INC corrected to Murabaha income only (currency differences left in operating income)
+  values: {FY2022: 5.979, FY2023: 11.673, FY2024: 7.841, FY2025: 2.727}
+  unit: SAR m
+  source: 3050_SPCC/2025_Annual_filed2026-04-07.pdf
+  page: 36
+  quote: 'Murabaha income 2,726,810 7,840,577'
+  note: Override rows added in sets/materials/data/overrides_parts/3050.csv; FY2022 and FY2023 from the FY2023 annual p.37.
+- item: EBITDA excluding identified one-offs (we calculate, after the FIN_INC correction)
+  values: {FY2022: 513.290, FY2023: 397.614, FY2024: 434.682, FY2025: 163.406, 9M2025: 197.027, 9M2026: 205.620}
+  unit: SAR m
+open_questions:
+- How much of the 9M2026 clinker revenue (123.7 against 22.5) comes from the new Jazan line; the filings do not split the line's output.
+- Whether the Ministry's full claim of 15.5 on clinker quantities (7.0 provided) will be settled at the provided amount.
+- The currency differences in finance income are not split between trade and financing balances; they are kept in operating income.
