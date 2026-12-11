@@ -1,0 +1,460 @@
+# Evidence from Arabian Pipes Company (APC) filings. Facts only; page = physical PDF page; amounts in SAR m (the filings print SR '000).
+# The FY2022 annual is scanned (OCR). The primary statements of the FY2023-FY2025 annuals and of the 2026 Q3 interim are scanned too (OCR);
+# the notes have a text layer. FY2022 figures are as restated in the FY2023 annual (note 33).
+ticker: '2200'
+company: Arabian Pipes Company
+perimeter_changes:
+- event: No subsidiaries, associates or acquisitions; the statements cover the Company and its Al-Jubail branch only
+  type: none
+  date: FY2022-9M2026
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 2200_APC/2025_Annual_filed2026-03-02.pdf
+  page: 11
+  quote: These financial statements include the following branch of the company
+  status: not found
+segments:
+- {period: FY2022, segment: Steel pipes manufacturing and packaging (restated), basis: product, revenue: 479.048, profit: null, unit: SAR m,
+  source: 2200_APC/2023_Annual_filed2024-03-12.pdf, page: 36}
+- {period: FY2023, segment: Steel pipes manufacturing and packaging, basis: product, revenue: 1076.711, profit: null, unit: SAR m, source: 2200_APC/2024_Annual_filed2025-03-06.pdf,
+  page: 38}
+- {period: FY2023, segment: 'Other operating revenues (scrap sales, re-presented from other income)', basis: product, revenue: 12.422, profit: null,
+  unit: SAR m, source: 2200_APC/2024_Annual_filed2025-03-06.pdf, page: 38}
+- {period: FY2024, segment: Steel pipes manufacturing and packaging, basis: product, revenue: 1127.424, profit: null, unit: SAR m, source: 2200_APC/2025_Annual_filed2026-03-02.pdf,
+  page: 38}
+- {period: FY2024, segment: Other operating revenues, basis: product, revenue: 10.849, profit: null, unit: SAR m, source: 2200_APC/2025_Annual_filed2026-03-02.pdf,
+  page: 38}
+- {period: FY2025, segment: Steel pipes manufacturing and packaging, basis: product, revenue: 860.452, profit: null, unit: SAR m, source: 2200_APC/2025_Annual_filed2026-03-02.pdf,
+  page: 38}
+- {period: FY2025, segment: Other operating revenues, basis: product, revenue: 13.603, profit: null, unit: SAR m, source: 2200_APC/2025_Annual_filed2026-03-02.pdf,
+  page: 38}
+- {period: 9M2025, segment: Steel pipes manufacturing and packaging, basis: product, revenue: 725.137, profit: null, unit: SAR m, source: 2200_APC/2026_Q3_filed2026-11-02.pdf,
+  page: 18}
+- {period: 9M2025, segment: Other operating revenues, basis: product, revenue: 11.495, profit: null, unit: SAR m, source: 2200_APC/2026_Q3_filed2026-11-02.pdf,
+  page: 18}
+- {period: 9M2026, segment: Steel pipes manufacturing and packaging, basis: product, revenue: 487.896, profit: null, unit: SAR m, source: 2200_APC/2026_Q3_filed2026-11-02.pdf,
+  page: 18}
+- {period: 9M2026, segment: Other operating revenues, basis: product, revenue: 8.537, profit: null, unit: SAR m, source: 2200_APC/2026_Q3_filed2026-11-02.pdf,
+  page: 18}
+- {period: FY2022, segment: Outside Saudi Arabia (restated), basis: geographic, revenue: 7.38, profit: null, unit: SAR m, source: 2200_APC/2023_Annual_filed2024-03-12.pdf,
+  page: 36}
+- {period: FY2023, segment: Outside Saudi Arabia (re-presented; 8.366 in the FY2023 annual), basis: geographic, revenue: 5.642, profit: null,
+  unit: SAR m, source: 2200_APC/2024_Annual_filed2025-03-06.pdf, page: 38}
+- {period: FY2024, segment: Outside Saudi Arabia, basis: geographic, revenue: 4.774, profit: null, unit: SAR m, source: 2200_APC/2025_Annual_filed2026-03-02.pdf,
+  page: 38}
+- {period: FY2025, segment: Outside Saudi Arabia, basis: geographic, revenue: 11.629, profit: null, unit: SAR m, source: 2200_APC/2025_Annual_filed2026-03-02.pdf,
+  page: 38}
+- {period: 9M2025, segment: Outside Saudi Arabia, basis: geographic, revenue: 8.657, profit: null, unit: SAR m, source: 2200_APC/2026_Q3_filed2026-11-02.pdf,
+  page: 18}
+- {period: 9M2026, segment: Outside Saudi Arabia, basis: geographic, revenue: 1.393, profit: null, unit: SAR m, source: 2200_APC/2026_Q3_filed2026-11-02.pdf,
+  page: 18}
+revenue_drivers:
+- period: FY2023
+  driver: 'Revenue from semi-governmental customers, recognised over time (FY2022 restated: 412.952; private sector 452.094 against 66.096)'
+  value: 624.617
+  unit: SAR m
+  source: 2200_APC/2023_Annual_filed2024-03-12.pdf
+  page: 36
+  quote: Semi-governmental customers 624,617 412,952
+- period: FY2024
+  driver: 'Revenue from semi-governmental customers (FY2023 re-presented: 624.497; private sector 261.790 against 464.636)'
+  value: 876.483
+  unit: SAR m
+  source: 2200_APC/2024_Annual_filed2025-03-06.pdf
+  page: 38
+  quote: Semi-governmental customers 876,483 624,497
+- period: FY2025
+  driver: 'Revenue from semi-governmental customers (FY2024: 876.483; private sector 430.173 against 261.790)'
+  value: 443.882
+  unit: SAR m
+  source: 2200_APC/2025_Annual_filed2026-03-02.pdf
+  page: 38
+  quote: Semi-governmental customers 443,882 876,483
+- period: 9M2026
+  driver: 'Revenue from semi-governmental customers (9M2025: 351.537; private sector 181.961 against 385.095)'
+  value: 314.472
+  unit: SAR m
+  source: 2200_APC/2026_Q3_filed2026-11-02.pdf
+  page: 18
+  quote: Semi-governmental customers 314,472 351,537
+- period: FY2023
+  driver: 'Share of revenue from Saudi Aramco and its suppliers (FY2022: 86%; the FY2024 annual gives 93% for FY2023)'
+  value: 94.0
+  unit: '%'
+  source: 2200_APC/2023_Annual_filed2024-03-12.pdf
+  page: 41
+  quote: "The Company's revenues from sales to Aramco and its suppliers represent 94% of the Company's total revenues for the year 2023 (2022:
+    86%)."
+- period: FY2024
+  driver: 'Share of revenue from Saudi Aramco and its suppliers (the FY2025 annual gives 97% for FY2024)'
+  value: 96.0
+  unit: '%'
+  source: 2200_APC/2024_Annual_filed2025-03-06.pdf
+  page: 44
+  quote: The company’s revenue from sales to Saudi Aramco and its suppliers represents 96% of the company’s total
+- period: FY2025
+  driver: Share of revenue from Saudi Aramco and its suppliers (FY2024 97%)
+  value: 93.3
+  unit: '%'
+  source: 2200_APC/2025_Annual_filed2026-03-02.pdf
+  page: 43
+  quote: The company’s revenue from sales to Saudi Aramco and its suppliers represents 93.3% of the
+- period: FY2023
+  driver: Unexecuted contracts at 31 December 2023, including new supply contracts with Saudi Aramco (backlog in the FY2024 annual note 23-5 is 1,449.146)
+  value: 1469.0
+  unit: SAR m
+  source: 2200_APC/2023_Annual_filed2024-03-12.pdf
+  page: 42
+  quote: The Company signed new supply contracts with Saudi Aramco and other companies, and the total unexecuted contracts was SR 1,469 million
+- period: FY2024
+  driver: 'Transaction price allocated to unsatisfied performance obligations at 31 December 2024 (31 December 2023: 1,449.146), expected to be completed in 2025'
+  value: 1028.923
+  unit: SAR m
+  source: 2200_APC/2024_Annual_filed2025-03-06.pdf
+  page: 38
+  quote: packaging activities 1,028,923 1,449,146
+- period: FY2025
+  driver: Transaction price allocated to unsatisfied performance obligations at 31 December 2025, expected to be completed in 2026
+  value: 570.085
+  unit: SAR m
+  source: 2200_APC/2025_Annual_filed2026-03-02.pdf
+  page: 38
+  quote: packaging activities (projects under progress) 570,085 1,028,923
+- period: 9M2026
+  driver: 'Transaction price allocated to unsatisfied performance obligations at 30 September 2026 (30 September 2025: 749.216), expected to be completed by 30 September 2027'
+  value: 1073.043
+  unit: SAR m
+  source: 2200_APC/2026_Q3_filed2026-11-02.pdf
+  page: 19
+  quote: packaging activities (ongoing projects) 1,073,043 749,216
+- period: FY2023
+  driver: 'Raw materials in cost of revenue (FY2022 restated: 382.586; the FY2024 annual gives 756.114 for FY2023)'
+  value: 767.702
+  unit: SAR m
+  source: 2200_APC/2023_Annual_filed2024-03-12.pdf
+  page: 37
+  quote: Raw materials 767,702 382,586
+- period: FY2025
+  driver: 'Raw materials in cost of revenue (FY2024: 741.791)'
+  value: 567.208
+  unit: SAR m
+  source: 2200_APC/2025_Annual_filed2026-03-02.pdf
+  page: 39
+  quote: Raw materials 567,208 741,791
+- period: 9M2026
+  driver: 'Raw materials in cost of revenue (9M2025: 485.985); idle production costs 5.456 (4.736)'
+  value: 340.041
+  unit: SAR m
+  source: 2200_APC/2026_Q3_filed2026-11-02.pdf
+  page: 19
+  quote: Raw materials 340,041 485,985
+one_offs:
+- period: FY2022
+  item: Reversal of provision for VAT fines, waived in full by ZATCA under its penalty relief initiative
+  amount: 8.66
+  unit: SAR m
+  pnl_line: Other income (note 26-1)
+  recurring: false
+  source: 2200_APC/2023_Annual_filed2024-03-12.pdf
+  page: 38
+  quote: Reversal of provision for VAT fines (26-1) - 8,660
+- period: FY2022
+  item: Loss on disposal of property, plant and equipment
+  amount: -0.033
+  unit: SAR m
+  pnl_line: Inside operating profit (cash-flow add-back, restated FY2022 column, OCR)
+  recurring: false
+  source: 2200_APC/2023_Annual_filed2024-03-12.pdf
+  page: 10
+  quote: Loss on disposal of property, plant, and equipment 42 33
+- period: FY2023
+  item: Loss on disposal of property, plant and equipment
+  amount: -0.042
+  unit: SAR m
+  pnl_line: Inside operating profit (cash-flow add-back, OCR)
+  recurring: false
+  source: 2200_APC/2023_Annual_filed2024-03-12.pdf
+  page: 10
+  quote: Loss on disposal of property, plant, and equipment 42 33
+- period: FY2024
+  item: Gain on derecognition of the Saudi Industrial Development Fund financing on early settlement (0.896 in the FY2024 annual, p.40)
+  amount: 1.018
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 2200_APC/2025_Annual_filed2026-03-02.pdf
+  page: 40
+  quote: Fund financing 197 1,018
+- period: FY2025
+  item: Reversal of provisions made in prior years for settlements requested by a major customer, after the final settlement in 2025
+  amount: 9.458
+  unit: SAR m
+  pnl_line: Other income (note 27)
+  recurring: false
+  source: 2200_APC/2025_Annual_filed2026-03-02.pdf
+  page: 40
+  quote: This amount relates to provisions the company had made in prior years for settlements requested by a major customer
+- period: FY2025
+  item: Gain on derecognition of the National Development Fund financing on early settlement
+  amount: 0.197
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 2200_APC/2025_Annual_filed2026-03-02.pdf
+  page: 35
+  quote: This early settlement resulted in a profit of SR 197 thousand due to the cancellation of the financial obligations
+- period: FY2025
+  item: Loss on disposal of assets
+  amount: -1.018
+  unit: SAR m
+  pnl_line: Other income (note 27)
+  recurring: false
+  source: 2200_APC/2025_Annual_filed2026-03-02.pdf
+  page: 40
+  quote: Loss on disposal of assets (1,018) -
+- period: 9M2025
+  item: Reversal of provisions for settlements requested by a major customer
+  amount: 9.458
+  unit: SAR m
+  pnl_line: Other income, net (note 16)
+  recurring: false
+  source: 2200_APC/2026_Q3_filed2026-11-02.pdf
+  page: 19
+  quote: Reversal of provision no longer needed (*) - 9,458
+- period: 9M2025
+  item: Gain on derecognition of the National Development Fund financing
+  amount: 0.197
+  unit: SAR m
+  pnl_line: Other income, net (note 16)
+  recurring: false
+  source: 2200_APC/2026_Q3_filed2026-11-02.pdf
+  page: 19
+  quote: the Saudi National Development Fund financing - 197
+- period: 9M2026
+  item: Gain on disposal of property, plant and equipment
+  amount: 0.071
+  unit: SAR m
+  pnl_line: Other income, net (note 16)
+  recurring: false
+  source: 2200_APC/2026_Q3_filed2026-11-02.pdf
+  page: 19
+  quote: Gain on disposal of property, plant and equipment 71 -
+restatements:
+- period_restated: FY2022
+  item: Revenue (IFRS 15 over-time recognition for certain contracts, note 33 d)
+  from: 531.638
+  to: 479.048
+  unit: SAR m
+  reason: 'Errors corrected in the FY2023 annual: revenue -52.6, cost of revenue -34.1 under IFRS 15'
+  source: 2200_APC/2023_Annual_filed2024-03-12.pdf
+  page: 45
+  quote: Revenue d 531,638 (52,590) - 479,048
+- period_restated: FY2022
+  item: Net profit (loss) for the year (restatements a-e)
+  from: 8.995
+  to: -10.488
+  unit: SAR m
+  reason: 'Spare-parts depreciation (a), lease terms (b), slow-moving allowance (c), IFRS 15 (d), IAS 20 grant on the SIDF loan (e)'
+  source: 2200_APC/2023_Annual_filed2024-03-12.pdf
+  page: 45
+  quote: Net profit (loss) for the year 8,995 (19,483) - (10,488)
+- period_restated: FY2022
+  item: Total equity at 31 December 2022
+  from: 115.044
+  to: 101.311
+  unit: SAR m
+  reason: Restatements a-e; total assets 766.072 to 768.553 after reclassifications f-m
+  source: 2200_APC/2023_Annual_filed2024-03-12.pdf
+  page: 44
+  quote: Total equity 115,044 (13,733) - 101,311
+- period_restated: FY2021
+  item: Total equity at 1 January 2022
+  from: 105.7
+  to: 111.45
+  unit: SAR m
+  reason: Restatements a-e raised opening retained earnings by 5.75
+  source: 2200_APC/2023_Annual_filed2024-03-12.pdf
+  page: 46
+  quote: Restated balance 400,000 120,000 (3,062) (405,488) 111,450
+- period_restated: FY2023
+  item: Revenue (scrap sales moved from other income, note 35 c)
+  from: 1076.711
+  to: 1089.133
+  unit: SAR m
+  reason: Scrap is generated by every manufacturing process, so its proceeds were reclassified to revenue; gross profit 224.851 to 237.273
+  source: 2200_APC/2024_Annual_filed2025-03-06.pdf
+  page: 46
+  quote: the proceeds from the sale of scrap were reclassified from the other income account, net, to the revenue account.
+- period_restated: FY2023
+  item: Finance charges (bank charges moved from general and administrative expenses, note 35 a)
+  from: 32.087
+  to: 40.441
+  unit: SAR m
+  reason: Finance charges on bank facilities and financing of SR 8.4m had been in G&A; FX losses of SR 1.4m moved from G&A to other income (b)
+  source: 2200_APC/2024_Annual_filed2025-03-06.pdf
+  page: 46
+  quote: The financial charges were reclassified from general and administrative expenses to the financial expenses account.
+- period_restated: 9M2025
+  item: Cost of revenue (idle production costs moved from general and administrative expenses, note 22)
+  from: 566.499
+  to: 571.235
+  unit: SAR m
+  reason: Reclassification of 4.736; gross profit 170.133 to 165.397, net profit unchanged
+  source: 2200_APC/2026_Q3_filed2026-11-02.pdf
+  page: 21
+  quote: Cost of revenue (566,499) (4,736) (571,235)
+significant_events:
+- date: '2022-02-20'
+  event: Extraordinary general assembly approved absorbing SR 300m of accumulated losses by reducing share capital from SR 400m to SR 100m
+  financial_effect: Within equity
+  source: 2200_APC/2023_Annual_filed2024-03-12.pdf
+  page: 29
+  quote: to restructure its capital by absorbing accumulated losses of SR 300 million through reducing its share capital from SR 400 million to SR 100
+- date: '2022-11-30'
+  event: ZATCA waived in full the SR 8.66m of penalties for late VAT filing demanded in 2021
+  financial_effect: Provision of 8.66 reversed into FY2022 other income
+  source: 2200_APC/2023_Annual_filed2024-03-12.pdf
+  page: 38
+  quote: the Company obtained a relief from ZATCA who waived full amount of financial penalties related to value-added tax.
+- date: FY2022
+  event: Going-concern material uncertainty; current liabilities exceeded current assets by SAR 154.5m and operating cash flow was negative
+  financial_effect: Emphasis of matter in the FY2022 audit report; net current liabilities SR 25.6m at end-2023 (SR 145.2m for end-2022 as restated)
+  source: 2200_APC/2022_Annual_filed2023-03-29.pdf
+  page: 3
+  quote: These circumstances indicate the existence of a material uncertainty that may cast doubt on the company's ability to continue as a going
+    concern.
+- date: '2024-07-10'
+  event: Bonus issue of one share for every two approved; capital raised from SR 100m to SR 150m from retained earnings
+  financial_effect: Within equity
+  source: 2200_APC/2024_Annual_filed2025-03-06.pdf
+  page: 31
+  quote: The Extraordinary General Assembly, in its meeting held on 4 Muharram 1446H (corresponding to 10 July 2024), approved the Board of
+    Directors' recommendation
+- date: '2024'
+  event: SIDF loan (SR 236.5m facility, SR 54m outstanding at end-2023) settled early; NDF letter-of-credit financing (SR 109.5m) rescheduled
+    on 1 July 2024 to 1 January 2028
+  financial_effect: Derecognition gain 0.896 (1.018 in the FY2025 comparatives) in other income
+  source: 2200_APC/2024_Annual_filed2025-03-06.pdf
+  page: 33
+  quote: the Company made an early settlement for the entire balance of financing during 2024
+- date: '2025-01-08'
+  event: Share split from SR 10 to SR 1 nominal value approved (150 million shares)
+  financial_effect: none
+  source: 2200_APC/2024_Annual_filed2025-03-06.pdf
+  page: 40
+  quote: the Company’s shares after the adjustment has become 150 million shares instead of 15 million shares.
+- date: '2025-06-03'
+  event: Bonus issue of one share for every three (capital SR 150m to SR 200m) and a dividend of SR 22.5m (SR 0.15 a share) for 2024 approved;
+    dividend paid 26 June 2025
+  financial_effect: Dividend paid 22.5
+  source: 2200_APC/2026_Q3_filed2026-11-02.pdf
+  page: 15
+  quote: The Extraordinary General Assembly, held on 7 Dhu al-Hijjah 1446 AH (corresponding to 3 June 2025), ap- proved the Board of Directors'
+    recommendation
+- date: '2025'
+  event: NDF financing settled early; final settlement obtained with a major customer, releasing prior-year provisions
+  financial_effect: Gains of 0.197 (NDF) and 9.458 (provision reversal) in other income
+  source: 2200_APC/2025_Annual_filed2026-03-02.pdf
+  page: 35
+  quote: The Company made an early settlement for the entire balance of financing during 2025.
+- date: '2025-12-31'
+  event: Some bank facility covenants (such as the leverage ratio) not met; official waiver letter obtained; the same at 30 September 2026
+  financial_effect: Facilities stay current; no reclassification needed
+  source: 2200_APC/2025_Annual_filed2026-03-02.pdf
+  page: 35
+  quote: The company was unable to meet some of these commitments. The company obtained an official waiver letter as of 31 December, 2025.
+- date: '2026-06-22'
+  event: Dividend of SR 34m (SR 0.17 a share) for 2025 approved; paid 12 July 2026
+  financial_effect: Dividend paid 34.0 in 9M2026
+  source: 2200_APC/2026_Q3_filed2026-11-02.pdf
+  page: 15
+  quote: The dividends were deposited into shareholders’ bank accounts on 27 Muharram 1448H (12 July 2026).
+- date: '2026-08-01'
+  event: Useful lives of some property, plant and equipment lengthened after an external technical assessment of modernisation upgrades
+  financial_effect: Depreciation 1.24 lower in 9M2026 (below EBITDA)
+  source: 2200_APC/2026_Q3_filed2026-11-02.pdf
+  page: 11
+  quote: This resulted in a decrease in depreciation by 1.24 million for nine-month periods ended 30 September 2026.
+- date: '2026-08-24'
+  event: Capital raised from SR 200m to SR 252m from retained earnings; 50m bonus shares (one for four) and 2m treasury shares for the employee
+    long-term incentive plan
+  financial_effect: Within equity
+  source: 2200_APC/2026_Q3_filed2026-11-02.pdf
+  page: 15
+  quote: The remaining 2,000,000 newly issued shares will be allocated as treasury shares under the Company's Employee Share Incentive Plan
+audit_opinion:
+- period: FY2022
+  opinion: Unmodified (Mazars Al Kharashi & Co.)
+  emphasis_of_matter: Going concern, material uncertainty (net current liabilities SAR 154.5m, negative operating cash flow SAR 43.5m)
+  source: 2200_APC/2022_Annual_filed2023-03-29.pdf
+  page: 3
+- period: FY2023
+  opinion: Unmodified (Maham Company for Professional Services; key audit matter revenue recognition; other matter on the predecessor auditor)
+  emphasis_of_matter: null
+  source: 2200_APC/2023_Annual_filed2024-03-12.pdf
+  page: 3
+- period: FY2024
+  opinion: Unmodified (Maham Company for Professional Services)
+  emphasis_of_matter: null
+  source: 2200_APC/2024_Annual_filed2025-03-06.pdf
+  page: 3
+- period: FY2025
+  opinion: Unmodified (Maham Company for Professional Services)
+  emphasis_of_matter: null
+  source: 2200_APC/2025_Annual_filed2026-03-02.pdf
+  page: 3
+- period: 9M2026
+  opinion: Unmodified review conclusion on the nine months to 30 September 2026 (Maham Company for Professional Services)
+  emphasis_of_matter: null
+  source: 2200_APC/2026_Q3_filed2026-11-02.pdf
+  page: 3
+kpis_in_filings:
+- period: FY2022-9M2026
+  kpi: Volumes (tonnes), capacity, utilisation, average prices, steel-price pass-through
+  value: null
+  unit: count
+  source: 2200_APC/2025_Annual_filed2026-03-02.pdf
+  page: null
+  status: not found
+  note: The statements give revenue by customer type (semi-government over time, private sector at a point in time), exports, the Saudi Aramco
+    share of revenue, the contract backlog and raw materials in cost of revenue. APC reports a single operating segment.
+special_extractions:
+- item: Finance income (FIN_INC) basis
+  source: 2200_APC/2025_Annual_filed2026-03-02.pdf p.40; 2200_APC/2024_Annual_filed2025-03-06.pdf p.40; 2200_APC/2026_Q3_filed2026-11-02.pdf
+    p.19
+  note: 'Income on short-term Islamic Murabaha deposits, inside other income: none (FY2022), 1.977 (FY2023), 0.573 (FY2024), 2.475 (FY2025), 2.394
+    (9M2025), 2.353 (9M2026).'
+- item: Finance cost (FIN_COST) basis
+  source: 2200_APC/2023_Annual_filed2024-03-12.pdf p.37-38; 2200_APC/2024_Annual_filed2025-03-06.pdf p.40, 46; 2200_APC/2025_Annual_filed2026-03-02.pdf
+    p.39
+  note: 'FY2022 finance charges (19.163) exclude bank charges of 5.492 left in G&A. From FY2023 charges on bank facilities and financing are
+    in finance charges (FY2023 re-presented: 8.4 moved from G&A). FY2025: bank facilities and term financing 26.625, end-of-service benefits
+    1.284, leases 1.279, decommissioning 0.101.'
+- item: Government grant income (IAS 20, SIDF and NDF loans) kept in operating income
+  source: 2200_APC/2023_Annual_filed2024-03-12.pdf p.38; 2200_APC/2025_Annual_filed2026-03-02.pdf p.35, 40; 2200_APC/2026_Q3_filed2026-11-02.pdf
+    p.19
+  note: 'Financing revenues from government grants in other income: 1.010 (FY2022), 2.973 (FY2023), 2.100 (FY2024; 2.222 in the FY2024 annual),
+    0.303 (FY2025 and 9M2025), none in 9M2026. The grant balance was nil at end-2025.'
+- item: Other items kept in operating income (not one-offs)
+  source: 2200_APC/2023_Annual_filed2024-03-12.pdf p.10, 37; 2200_APC/2025_Annual_filed2026-03-02.pdf p.9, 39; 2200_APC/2026_Q3_filed2026-11-02.pdf
+    p.5, 7, 19
+  note: 'Slow-moving inventory and inventory impairment: reversal 3.366 (FY2022), charge 9.550 (FY2023), 2.626 (FY2024), 0.632 (FY2025), 0.671
+    (9M2025), reversal 4.405 (9M2026). Expected credit losses: 1.360 (FY2023), 0.803 (FY2024), reversals 0.102 (FY2025), 0.146 (9M2025), 0.400
+    (9M2026). FX losses: 1.373 (FY2023), 2.131 (FY2024), 2.088 (FY2025), 1.762 (9M2025), 1.036 (9M2026). Idle production costs: 6.160 (FY2022,
+    G&A), 4.736 (9M2025) and 5.456 (9M2026) in cost of revenue.'
+- item: FY2021 opening balance sheet units (stage A correction)
+  source: 2200_APC/2022_Annual_filed2023-03-29.pdf p.7
+  note: 'The FY2022 XBRL holds SR ''000 amounts tagged as riyals; the FY2021 balances were rescaled from the PDF: total assets 560.619, total
+    equity 105.7, cash 8.529, borrowings 283.662, lease liabilities 19.864.'
+open_questions:
+- The FY2025 annual does not give the amount, year or income-statement line of the customer-settlement provisions reversed in 2025 (9.458),
+  so it is not known which earlier year bore the charge.
+- No tonnes, prices or capacity are disclosed, so the 23.2% fall in FY2025 revenue and the 32.6% fall in 9M2026 cannot be split into volume
+  and price.
+- The covenant waivers at 31 December 2025 and 30 September 2026 do not say which ratios were missed or by how much.
+- FY2022 operating cash flow is -50.897 in the restatement table of note 33 (p.45) but -51.907 in the restated cash-flow statement (p.10);
+  the 1.010 difference equals the grant income, and financing cash flow differs by the same amount.
