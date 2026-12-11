@@ -1,0 +1,429 @@
+ticker: '2010'
+headline: >-
+  SABIC's reported revenue fell from SAR 183,077m in FY2022 to SAR 116,525m in FY2025 and by 10.7% to SAR 79,127m in 9M 2026, but
+  much of the drop is a change of perimeter: the FY2025 annual re-presented FY2024 without the European Petrochemicals (EP) and
+  Engineering Thermoplastics (ETP) businesses being sold, removing SAR 22,244m of FY2024 revenue, so on the old perimeter FY2024
+  revenue fell only 1.1% (we calculate). Attributable profit swung to losses of SAR 2,772m (FY2023) and SAR 25,779m (FY2025), driven
+  mainly by losses on businesses being sold (Hadeed, EP, ETP) that sit below operating income; excluding one-offs we calculate EBITDA
+  fell from SAR 34,638m in FY2022 to SAR 16,150m in FY2025, and net cash of SAR 13,552m at end-2022 became net debt of SAR 3,635m at
+  30 September 2026.
+lfl_basis:
+  definition_used: >-
+    Standard bridge on continuing IFRS revenue, each year taken from the latest filing that presents it. Product and feedstock price
+    changes are part of like-for-like growth. FY2023/FY2022: none identified, because the FY2023 annual re-presented FY2022 without
+    Hadeed, which was sold to PIF (FY2023 revenue also excludes it). FY2024/FY2023: perimeter step of -22,244.0 (calculated: FY2024
+    revenue as re-presented in the FY2025 annual, 117,736.5, less FY2024 as first reported, 139,980.5, equal to the FY2024 revenue of
+    EP 14,757.3 and ETP 7,486.7), because FY2023 still includes EP and ETP; like-for-like growth on the old perimeter is -1.1% against
+    reported -16.8%. FY2025/FY2024: EP and ETP are out of both years; the Film & Sheet business sold on 1 September 2024 (consideration
+    937.4, above the 588.7 threshold) is in FY2024 for eight months, but its revenue is not disclosed, so the step is not determinable
+    and like-for-like growth is not determinable (reported -1.0%). 9M2026/9M2025: same perimeter (EP and ETP discontinued in both),
+    so like-for-like growth equals reported growth (-10.7%) apart from FX. FX is not determinable in every comparison (foreign
+    subsidiaries translate into riyals but the effect on revenue is not quantified); no hyperinflation or revenue accounting change was
+    found; new capacity is not determinable.
+  perimeter_changes:
+  - event: Hadeed (Saudi Iron and Steel Company) sold to the Public Investment Fund; discontinued from the agreement of 3 September 2023
+    date: '2024-05-31'
+    effect: >-
+      re-presented out of FY2022 and FY2023, so no bridge step; loss on sale SAR 3,235m including fair-value losses of SAR 2,931m (FY2023)
+      and SAR 304m (FY2024), below PBT
+    source: 2010_SABIC/2024_Annual_filed2025-03-05.pdf p.94-95; 2010_SABIC/2023_Annual_filed2024-03-06.pdf p.94
+  - event: Film & Sheet business (part of Petrochemicals) sold for SAR 937m
+    date: '2024-09-01'
+    effect: >-
+      eight months in FY2024 revenue, none in FY2025; revenue not disclosed (not determinable); gain SAR 291m in other operating income
+      (one-off)
+    source: 2010_SABIC/2024_Annual_filed2025-03-05.pdf p.96; 2010_SABIC/2025_Annual_filed2026-03-11.pdf p.86
+  - event: 20.62% stake in Aluminium Bahrain (ALBA), an associate, sold to Ma'aden for BHD 363 million (about SAR 3,612m)
+    date: '2025-02-19'
+    effect: equity-accounted, so no revenue; gain of about SAR 13m, line not named
+    source: 2010_SABIC/2025_Annual_filed2026-03-11.pdf p.98
+  - event: European Petrochemicals (SABIC Europe B.V.) to be sold to AEQUITA; held for sale and discontinued from 16 December 2025
+    date: '2025-12-16'
+    effect: >-
+      FY2024 re-presented without it (FY2024 revenue SAR 14,757m; FY2025 SAR 13,667m); closing expected by the end of 2026
+    source: 2010_SABIC/2025_Annual_filed2026-03-11.pdf p.94-95; 2010_SABIC/2026_Q3_filed2026-11-01.pdf p.12
+  - event: Engineering Thermoplastics in the Americas and Europe sold to Mutares; discontinued from 16 December 2025, deconsolidated 3 August 2026
+    date: '2026-08-03'
+    effect: >-
+      FY2024 re-presented without it (FY2024 revenue SAR 7,487m; FY2025 SAR 6,850m); loss on sale SAR 5,883m, below PBT
+    source: 2010_SABIC/2025_Annual_filed2026-03-11.pdf p.96-97; 2010_SABIC/2026_Q3_filed2026-11-01.pdf p.13-15
+  capacity_changes:
+  - event: Teesside (United Kingdom) cracker closed, impairment SAR 3,514m and restructuring provisions SAR 266m
+    date: '2025'
+    effect: part of the discontinued EP business, so outside continuing revenue and EBITDA
+    source: 2010_SABIC/2025_Q3_filed2025-11-09.pdf p.12; 2010_SABIC/2025_Annual_filed2026-03-11.pdf p.95
+  - event: No revenue from new plants or lines is quantified in any filing
+    date: FY2022-9M2026
+    effect: not determinable
+    source: 2010_SABIC/2025_Annual_filed2026-03-11.pdf p.85, p.100
+  fx_exposure: >-
+    The riyal is pegged to the US dollar, and most sales are priced in dollars. SABIC's foreign subsidiaries translate into riyals:
+    translation differences in other comprehensive income were -1,668.5 (FY2022), +538.4 (FY2023), -1,256.0 (FY2024), +1,777.6
+    (FY2025) and +134.8 (9M2026), but the effect on revenue is never quantified, so the FX step is not determinable. Revenue by customer
+    location in FY2025: Rest of Asia 28%, China 20%, Saudi Arabia 16%, Americas 10%, Europe 9%, Africa 8%, others 9%. FX results inside
+    other operating income and expenses (gain 382.1 in FY2022, gain 217.6 in FY2025) stay in operating profit.
+  price_volume_support: >-
+    Not determinable. No production or sales volumes, average prices, capacity or utilisation are printed. The filings give revenue by
+    segment and by customer location, revenue by type (goods, logistics, other), related-party sales, and management comments (the 2026
+    regional conflict raised some product prices and logistics and feedstock costs).
+  confidence: >-
+    Medium: the FY2024 perimeter step is calculated from disclosed figures; Film & Sheet and FX are not determinable; no price/volume split.
+  uncertain: >-
+    The Film & Sheet revenue for January-August 2024; the FX effect of the foreign subsidiaries; how much of the FY2025 and 9M 2026
+    change is price rather than volume.
+price_volume:
+- period: FY2023 vs FY2022
+  text: >-
+    Revenue fell SAR 41,539m (-22.7%) to SAR 141,537m on the same perimeter (both years without Hadeed). Petrochemicals & Specialties
+    fell 20.4% to SAR 131,258m and Agri-Nutrients 43.6% to SAR 10,279m. Revenue from customers in Europe fell to SAR 29,533m (SAR
+    42,423m) and in the Americas to SAR 14,720m (SAR 19,388m). No volumes or prices are given.
+  basis: disclosed (segments and customer location); price/volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 2010_SABIC/2023_Annual_filed2024-03-06.pdf p.97, p.98; 2010_SABIC/2024_Annual_filed2025-03-05.pdf p.98
+  refs:
+  - 2010-FY2023-REV
+  - 2010-FY2022-REV
+- period: FY2024 vs FY2023
+  text: >-
+    Reported revenue fell SAR 23,801m (-16.8%) to SAR 117,736m, but SAR 22,244m of that is the removal of EP and ETP from FY2024 only.
+    On the old perimeter (FY2024 as first reported, SAR 139,981m) we calculate revenue fell 1.1%: Petrochemicals & Specialties -1.3%
+    to SAR 129,497m and Agri-Nutrients +2.0% to SAR 10,483m. The Film & Sheet business left the group on 1 September 2024. No volumes or
+    prices are given.
+  basis: calculated (perimeter step from disclosed figures); price/volume split not determinable
+  confidence: Medium
+  source: 2010_SABIC/2024_Annual_filed2025-03-05.pdf p.10, p.98; 2010_SABIC/2025_Annual_filed2026-03-11.pdf p.10, p.95, p.97
+  refs:
+  - 2010-FY2024-REV
+  - 2010-FY2023-REV
+- period: FY2025 vs FY2024
+  text: >-
+    Revenue fell SAR 1,211m (-1.0%) to SAR 116,525m. Petrochemicals fell 3.1% to SAR 103,936m while Agri-Nutrients rose 20.1% to SAR
+    12,590m. Other revenue rose to SAR 1,479m (SAR 609m) and includes SAR 863m of licence and engineering revenue from the SABIC Fujian
+    joint venture; without it we calculate revenue fell about 1.8%. FY2024 still holds eight months of Film & Sheet. No volumes or prices
+    are given.
+  basis: disclosed (segments and revenue types); price/volume split not determinable
+  confidence: Medium
+  source: 2010_SABIC/2025_Annual_filed2026-03-11.pdf p.85, p.100
+  refs:
+  - 2010-FY2025-REV
+  - 2010-FY2024-REV
+- period: 9M2026 vs 9M2025
+  text: >-
+    Revenue fell SAR 9,446m (-10.7%) to SAR 79,127m. Petrochemicals fell 11.7% to SAR 65,177m and Agri-Nutrients 13.6% to SAR 8,330m,
+    while Specialties rose 9.2% to SAR 5,620m. Logistic services fell to SAR 1,651m (SAR 2,705m) and other revenue to SAR 408m (SAR
+    1,259m). The company reports that the regional conflict disrupted transport routes and feedstock supply but raised the prices of
+    certain products; no volumes or prices are given.
+  basis: disclosed (segments and revenue types); price/volume split not determinable
+  confidence: Medium
+  source: 2010_SABIC/2026_Q3_filed2026-11-01.pdf p.16, p.20, p.24
+  refs:
+  - 2010-9M2026-REV
+  - 2010-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: >-
+      Revenue fell 22.7% and gross profit 46.6% to SAR 22,074m; gross margin 15.6% (22.6%). Other operating expenses rose to SAR 1,757m
+      (SAR 270m), mainly demolition, restructuring and miscellaneous provisions of SAR 1,147m and impairment of non-operating assets of
+      SAR 391m. Finance income held a SAR 1,975m fair-value gain on derivatives over shares of subsidiaries and joint ventures, which we
+      move into operating income as a one-off. We calculate our operating income fell to SAR 4,366m and EBITDA to SAR 20,059m;
+      excluding one-offs EBITDA fell 47.7% to SAR 18,119m, an EBITDA margin excluding one-offs of 12.8%. Impairments of SAR 2,243m
+      (including SAR 368m on Clariant) are outside EBITDA. Profit from continuing operations attributable to shareholders was SAR 1,305m,
+      but the discontinued Hadeed business lost SAR 4,077m (including a SAR 2,931m fair-value loss), so attributable profit was a loss
+      of SAR 2,772m; net margin -2.0%; ROE -1.6%. Minority interests took SAR 2,388m. Operating cash flow was SAR 24,453m and capital
+      spending SAR 10,493m.
+    source: >-
+      2010_SABIC/2024_Annual_filed2025-03-05.pdf p.10 (P&L), p.87 (finance income), p.94 (Hadeed), p.98 (segments);
+      2010_SABIC/2023_Annual_filed2024-03-06.pdf p.86 (other operating income and expenses), p.87
+    refs:
+    - 2010-FY2023-REV
+    - 2010-FY2023-GP
+    - 2010-FY2023-OPINC
+    - 2010-FY2023-EBITDA_C
+    - 2010-FY2023-EBITDA_U
+    - 2010-FY2022-EBITDA_U
+    - 2010-FY2023-FIN_INC
+    - 2010-FY2023-IMPAIR_CF
+    - 2010-FY2023-NI_ATTR
+    - 2010-FY2023-NI_NCI
+    - 2010-FY2023-CFO
+    - 2010-FY2023-CAPEX
+  - period: FY2024
+    driver: >-
+      FY2024 is on the new perimeter (without EP and ETP) while FY2023 is not, so the changes below cross the perimeter break. Gross
+      profit was SAR 25,361m; gross margin 21.5%. Other operating income included a SAR 291m gain on selling Film & Sheet (one-off).
+      EBITDA was SAR 20,236m, EBITDA margin 17.2%; excluding one-offs we calculate SAR 19,984m. Impairments of SAR 1,996m, including SAR
+      1,170m on Clariant and a SAR 201m loss on the ALBA stake held for sale, are outside EBITDA. Profit from continuing operations
+      attributable to shareholders was SAR 5,090m; discontinued operations lost SAR 3,552m (EP SAR 1,601m, ETP SAR 1,393m and Hadeed SAR
+      557m), leaving attributable profit of SAR 1,539m; net margin 1.3%; ROE 1.0%. Operating cash flow fell to SAR 16,359m and capital
+      spending was SAR 10,200m; net cash fell to SAR 2,769m.
+    source: >-
+      2010_SABIC/2025_Annual_filed2026-03-11.pdf p.10 (P&L), p.86 (other operating income), p.95, p.97 (EP, ETP), p.100 (segments);
+      2010_SABIC/2024_Annual_filed2025-03-05.pdf p.94 (Hadeed), p.96 (ALBA, Film & Sheet)
+    refs:
+    - 2010-FY2024-REV
+    - 2010-FY2024-GP
+    - 2010-FY2024-OPINC
+    - 2010-FY2024-EBITDA_C
+    - 2010-FY2024-EBITDA_U
+    - 2010-FY2024-IMPAIR_CF
+    - 2010-FY2024-NI_ATTR
+    - 2010-FY2024-CFO
+    - 2010-FY2024-CAPEX
+    - 2010-FY2024-NET_DEBT
+  - period: FY2025
+    driver: >-
+      Revenue fell 1.0% and gross profit 17.2% to SAR 20,997m; gross margin 18.0% (21.5%). Other operating expenses rose to SAR 1,894m
+      (SAR 1,310m): the company reports a SAR 1,130m severance package for a workforce optimisation initiative, inside SAR 1,203m of
+      demolition, restructuring and miscellaneous provisions. Petrochemicals' income from operations fell to SAR 331m (SAR 6,402m) while
+      Agri-Nutrients rose to SAR 4,036m (SAR 3,025m). EBITDA fell 21.0% to SAR 15,985m, EBITDA margin 13.7%; excluding one-offs (a SAR
+      165m loss on disposals) we calculate SAR 16,150m. Our operating income was SAR 2,430m, operating margin 2.1%, after SAR 1,493m of
+      impairments of associates (Clariant SAR 1,263m, Dussur SAR 229m); with PP&E impairments, including SAR 911m on Ibn Rushd, IMPAIR_CF
+      was SAR 2,699m, outside EBITDA. Finance cost rose to SAR 4,039m, including SAR 1,143m of derivative losses. Continuing operations
+      lost SAR 1,533m for shareholders, and the EP and ETP businesses lost SAR 24,379m, mostly fair-value losses of SAR 9,847m and SAR
+      5,329m and the SAR 3,514m Teesside impairment, so the attributable loss was SAR 25,779m; net margin -22.1%; ROE -18.1%. Operating
+      cash flow was SAR 15,959m and capital spending SAR 8,775m; net cash SAR 2,702m.
+    source: >-
+      2010_SABIC/2025_Annual_filed2026-03-11.pdf p.10 (P&L), p.13 (cash flow), p.39 (Ibn Rushd), p.47 (associates), p.86 (other
+      operating income and expenses, severance), p.87 (finance), p.95, p.97 (discontinued), p.100 (segments)
+    refs:
+    - 2010-FY2025-REV
+    - 2010-FY2025-GP
+    - 2010-FY2025-OPINC
+    - 2010-FY2025-EBITDA_C
+    - 2010-FY2025-EBITDA_U
+    - 2010-FY2024-EBITDA_C
+    - 2010-FY2025-IMPAIR_CF
+    - 2010-FY2025-FIN_COST
+    - 2010-FY2025-NI_ATTR
+    - 2010-FY2025-NI_NCI
+    - 2010-FY2025-CFO
+    - 2010-FY2025-CAPEX
+    - 2010-FY2025-NET_DEBT
+  - period: 9M2026
+    driver: >-
+      Revenue fell 10.7% but gross profit only 7.1% to SAR 15,913m; gross margin 20.1% (19.3%). 9M 2025 carried the SAR 1,118m severance
+      charge. EBITDA fell 5.3% to SAR 12,224m, EBITDA margin 15.4% (14.6%); the interim gives no breakdown of other operating income and
+      expenses, so no 9M one-offs are identified. Our operating income rose 39.8% to SAR 5,652m, operating margin 7.1% (4.6%), but only
+      because it includes a SAR 1,883m reversal of the Clariant impairment (Clariant's share price rose from CHF 7.05 to CHF 10.70);
+      SABIC's own income from operations fell to SAR 4,220m (SAR 5,245m). Integral joint-venture results include a SAR 422m insurance
+      claim (below our operating income). Continuing operations earned SAR 3,274m for shareholders (SAR 1,827m), but discontinued
+      operations lost SAR 3,594m (ETP SAR 2,689m to its sale on 3 August 2026, including SAR 1,285m of recycled translation losses; EP
+      SAR 905m), so the attributable loss narrowed to SAR 320m (SAR 4,841m); net margin -0.4%; ROE -0.3%. Operating cash flow fell to
+      SAR 7,961m and capital spending to SAR 4,021m. Debt rose to SAR 42,432m with a USD 4.6 billion term loan from an Aramco
+      subsidiary, and net debt was SAR 3,635m, 0.2x annualised EBITDA.
+    source: >-
+      2010_SABIC/2026_Q3_filed2026-11-01.pdf p.5 (P&L), p.8 (cash flow), p.12-15 (discontinued), p.16 (term loan, insurance claim),
+      p.17 (Clariant), p.24 (segments); 2010_SABIC/2025_Q3_filed2025-11-09.pdf p.11 (severance)
+    refs:
+    - 2010-9M2026-REV
+    - 2010-9M2026-GP
+    - 2010-9M2026-EBITDA_C
+    - 2010-9M2025-EBITDA_C
+    - 2010-9M2026-OPINC
+    - 2010-9M2025-OPINC
+    - 2010-9M2026-IMPAIR_CF
+    - 2010-9M2026-SHARE_JV
+    - 2010-9M2026-NI_ATTR
+    - 2010-9M2025-NI_ATTR
+    - 2010-9M2026-CFO
+    - 2010-9M2026-CAPEX
+    - 2010-9M2026-DEBT
+    - 2010-9M2026-NET_DEBT
+  one_offs:
+  - item: Fair-value gain on derivative financial instruments (option rights, put and forward contracts over shares), moved from finance income
+    period: FY2022
+    amount_sar_m: 669.592
+    line: Finance income (note 30); inside our operating income after the stage B correction
+    source: 2010_SABIC/2023_Annual_filed2024-03-06.pdf p.87
+    tax_nci: 'Tax effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Insurance claims (gain)
+    period: FY2022
+    amount_sar_m: 95.084
+    line: Other operating income (note 29)
+    source: 2010_SABIC/2023_Annual_filed2024-03-06.pdf p.86
+    tax_nci: 'Tax effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Loss on disposal of plant and equipment
+    period: FY2022
+    amount_sar_m: 54.659
+    line: Other operating expenses (note 29)
+    source: 2010_SABIC/2023_Annual_filed2024-03-06.pdf p.86
+    tax_nci: 'Tax effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Fair-value gain on derivative financial instruments, moved from finance income
+    period: FY2023
+    amount_sar_m: 1975.392
+    line: Finance income (note 30); inside our operating income after the stage B correction
+    source: 2010_SABIC/2024_Annual_filed2025-03-05.pdf p.87
+    tax_nci: 'Tax effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Insurance claims (gain)
+    period: FY2023
+    amount_sar_m: 2.74
+    line: Other operating income (note 29)
+    source: 2010_SABIC/2023_Annual_filed2024-03-06.pdf p.86
+    tax_nci: 'Tax effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Loss on disposal of plant and equipment
+    period: FY2023
+    amount_sar_m: 37.363
+    line: Other operating expenses (note 29)
+    source: 2010_SABIC/2023_Annual_filed2024-03-06.pdf p.86
+    tax_nci: 'Tax effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Gain on sale of the Film & Sheet business
+    period: FY2024
+    amount_sar_m: 291.359
+    line: Other operating income (note 29)
+    source: 2010_SABIC/2025_Annual_filed2026-03-11.pdf p.86; 2010_SABIC/2024_Annual_filed2025-03-05.pdf p.96
+    tax_nci: 'Tax effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Loss from disposal of plant and equipment (re-presented)
+    period: FY2024
+    amount_sar_m: 38.668
+    line: Other operating expenses (note 29)
+    source: 2010_SABIC/2025_Annual_filed2026-03-11.pdf p.86
+    tax_nci: 'Tax effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Loss from disposal of plant and equipment
+    period: FY2025
+    amount_sar_m: 165.466
+    line: Other operating expenses (note 29)
+    source: 2010_SABIC/2025_Annual_filed2026-03-11.pdf p.86
+    tax_nci: 'Tax effect and minority share not disclosed: not determinable, profit kept as reported'
+developments:
+- date: '2023-09-03'
+  category: M&A
+  text: >-
+    Agreement to sell Hadeed (Saudi Iron and Steel Company) to the Public Investment Fund; completed on 31 May 2024 for SAR 5,989m with a
+    loss on sale of SAR 3,235m. SAR 2,000m received from PIF in 9M 2026 settled the remaining receivable.
+  source: 2010_SABIC/2024_Annual_filed2025-03-05.pdf p.94-95; 2010_SABIC/2026_Q3_filed2026-11-01.pdf p.21
+- date: '2024-09-01'
+  category: M&A
+  text: >-
+    Film & Sheet business sold for SAR 937m (cash SAR 562m and long-term receivables SAR 375m); gain SAR 291m.
+  source: 2010_SABIC/2024_Annual_filed2025-03-05.pdf p.96
+- date: '2025-02-19'
+  category: M&A
+  text: >-
+    Sale of the 20.62% ALBA stake to Ma'aden completed for BHD 363 million (about SAR 3,612m); the company reports a gain of SAR 13m,
+    mainly recycled other comprehensive income. This is a transaction between two Materials companies.
+  source: 2010_SABIC/2025_Annual_filed2026-03-11.pdf p.98
+- date: '2025-03-16'
+  category: financing
+  text: >-
+    Syndicated Murabaha loans of SAR 8,100m signed to settle existing loans and fund working capital.
+  source: 2010_SABIC/2025_Q3_filed2025-11-09.pdf p.11
+- date: '2025'
+  category: operations
+  text: >-
+    Decision to close the Teesside cracker in the United Kingdom: impairment SAR 3,514m and restructuring provisions SAR 266m, inside the
+    discontinued EP business. Severance package for a workforce optimisation initiative: SAR 1,130m in FY2025 (SAR 1,118m in 9M 2025).
+  source: 2010_SABIC/2025_Q3_filed2025-11-09.pdf p.11-12; 2010_SABIC/2025_Annual_filed2026-03-11.pdf p.86
+- date: '2025-12-16'
+  category: strategy
+  text: >-
+    The board authorised selling the European Petrochemicals business to AEQUITA (enterprise value SAR 1,875m, paid through vendor loan
+    notes) and the Engineering Thermoplastics business in the Americas and Europe to Mutares (enterprise value SAR 1,687.5m); both became
+    discontinued operations, with fair-value losses of SAR 9,847m and SAR 5,329m in FY2025.
+  source: 2010_SABIC/2025_Annual_filed2026-03-11.pdf p.94-97
+- date: '2026-03-03'
+  category: financing
+  text: >-
+    Dividend of SAR 4,500m (SAR 1.50 a share) for the second half of 2025, making SAR 9,000m (SAR 3.00 a share) for the year. The
+    general reserve of SAR 110,889m was moved to retained earnings during 2025.
+  source: 2010_SABIC/2025_Annual_filed2026-03-11.pdf p.108, p.12
+- date: '2026-05-21'
+  category: financing
+  text: >-
+    Term loan of USD 4,600 million (SAR 17,250m) from Aramco Asia Singapore, used to repay a USD 2,850 million (SAR 10,688m) revolving
+    facility with another Aramco subsidiary; a CNY 2,086 million (SAR 1,125m) revolving loan from Bank of China was drawn in February 2026.
+  source: 2010_SABIC/2026_Q3_filed2026-11-01.pdf p.16
+- date: '2026-08-03'
+  category: M&A
+  text: >-
+    ETP sale to Mutares completed and the business deconsolidated; loss on sale SAR 5,883m. The EP sale is expected to close before the
+    end of 2026.
+  source: 2010_SABIC/2026_Q3_filed2026-11-01.pdf p.12-15
+- date: '2026'
+  category: event
+  text: >-
+    The company reports that the regional conflict in the Middle East disrupted transport routes and feedstock supply, raised logistics
+    costs and some product prices, and that the financial impact cannot yet be estimated. Integral joint ventures booked a SAR 422m
+    insurance claim.
+  source: 2010_SABIC/2026_Q3_filed2026-11-01.pdf p.16
+- date: FY2022-9M2026
+  category: M&A
+  text: >-
+    SABIC consolidates three listed Materials companies, SABIC Agri-Nutrients (50.10%), Yansab (52.08%) and Saudi Kayan (35.00%), and
+    holds 30% of Ma'aden Phosphate and 15% of Ma'aden Wa'ad Al Shamal Phosphate (associates). Most of the subsidiaries' sales go to SABIC
+    as marketer, so their revenue and profit are counted both in SABIC's figures and in their own.
+  source: 2010_SABIC/2025_Annual_filed2026-03-11.pdf p.109, p.69, p.45
+what_it_means:
+  improved: >-
+    In 9M 2026 the gross margin rose to 20.1% (19.3%) and the attributable loss narrowed to SAR 320m (SAR 4,841m) as the loss-making
+    European businesses were sold and Agri-Nutrients kept earning; FY2025 Agri-Nutrients income from operations rose to SAR 4,036m.
+  weakened: >-
+    EBITDA excluding one-offs fell from SAR 34,638m (FY2022) to SAR 16,150m (FY2025) and reported EBITDA fell again in 9M 2026, to SAR
+    12,224m. Net cash of SAR 13,552m at end-2022 became net debt of SAR 3,635m at 30 September 2026, with debt at SAR 42,432m.
+  why: >-
+    Petrochemical margins fell: Petrochemicals' income from operations dropped to SAR 331m in FY2025. The reported revenue fall from
+    FY2023 to FY2024 is mostly the removal of EP and ETP from FY2024 (on the old perimeter we calculate -1.1%). The FY2023 and FY2025
+    attributable losses come mainly from businesses being sold (Hadeed, EP, ETP), which sit below operating income, plus impairments of
+    Clariant.
+  uncertain: >-
+    The EP sale to AEQUITA has not closed and its price depends on vendor loan notes; the ETP earn-out and the effect of the regional
+    conflict on feedstock and shipping are not yet known; the Film & Sheet revenue and the FX effect on revenue are not disclosed.
+confidence_overall: Medium
+data_notes:
+- >-
+  Perimeter break: FY2022 (from the FY2023 annual) and FY2023 (from the FY2024 annual) include EP and ETP; FY2024 and FY2025 (FY2025
+  annual) and both 9M periods (2026 Q3 interim) exclude them. Growth in profit lines from FY2023 to FY2024 therefore crosses the break.
+  FY2024 as first reported: revenue SAR 139,981m, income from operations SAR 5,737m (FY2024 annual p.10, p.98).
+- >-
+  DA_CF and IMPAIR_CF are continuing operations only (segment note), to match continuing PBT; CFO and CAPEX are the printed cash-flow
+  totals, which include discontinued operations. Printed against used (SAR '000): FY2025 depreciation and amortisation 12,897,679 against
+  10,855,874 and impairments 21,267,211 against 2,698,814; FY2024 13,009,105 / 10,966,985 and 2,411,925 / 1,995,533; FY2023 14,214,375 /
+  13,450,742 and 4,775,464 / 2,242,552; FY2022 depreciation 14,157,688 / 12,959,819; 9M2025 depreciation 13,323,401 / 8,138,937; 9M2026
+  impairment (859,397) / (1,882,500).
+- >-
+  SHARE_JV includes the results of integral joint ventures, which SABIC shows inside its own income from operations; our operating
+  income excludes them. Integral joint ventures plus associates (SAR '000): FY2025 443,363 + 33,455; FY2024 765,158 + 913,507; 9M2026
+  450,998 + 75,108; 9M2025 480,606 + 245,791. Impairments of associates (Clariant, Dussur and others) are in IMPAIR_CF in every year; for
+  FY2022 and FY2023 they were taken out of the associates line (net SAR 1,148.4m and SAR 398.1m). Clariant impairments: SAR 1,589.6m
+  in FY2022 (net of a SAR 441.2m ALBA reversal), SAR 367.5m (FY2023), SAR 1,170.3m (FY2024), SAR 1,263.1m (FY2025), SAR 722.9m (9M2025)
+  and a SAR 1,882.5m reversal (9M2026). The FY2022 Marafiq partial-divestiture gain (SAR 221.0m) is inside associates.
+- >-
+  Interim balance-sheet splits are ours: ST_DEP is calculated; DEBT is the carrying value from the fair-value note in SAR millions
+  (42,432 at 30 September 2026 and 33,797 at 30 September 2025, 2026 Q3 p.18); LEASE_LIAB is the combined borrowings-and-leases line
+  less that debt.
+- >-
+  FY2023 is kept as reported. The FY2025 annual restated only the balance sheet at 1 January 2024 and 31 December 2024 for Marafiq (note
+  42, p.108): investments in associates -474,950 thousand; restated 1 January 2024 total assets 293,905,501, total equity 194,807,590 and
+  equity attributable 166,953,664 (SAR '000); FY2024 total assets 278,018,793 to 277,543,843. The FY2023 annual re-presented FY2022 for
+  Hadeed and moved SAR 669.6m of derivative gains from finance cost to finance income.
+- >-
+  Stage B correction: FIN_INC is interest-type income only, so the fair-value gains on derivatives over shares of subsidiaries and joint
+  ventures (SAR 669.6m in FY2022, SAR 1,975.4m in FY2023) were removed from FIN_INC (FY2022 SAR 738.7m, FY2023 SAR 1,650.9m) and sit in
+  our operating income as one-offs. Finance cost is kept as printed although it holds derivative losses (SAR 40.2m FY2024, SAR 1,143.1m
+  FY2025) and FX on borrowings (SAR 277.4m FY2022, SAR 68.8m FY2023, SAR 55.6m FY2024, SAR 87.7m FY2025). If the FY2025 derivative
+  losses were in operating income, our FY2025 operating income would be about SAR 1,287m. The interims do not split finance income and
+  cost, so 9M figures may hold derivative results (the 2025 Q3 interim reports Level 3 fair-value gains of SAR 96m and losses of SAR 356m
+  for 9M2025, line not stated).
+- >-
+  After the stage B corrections we calculate: EBITDA SAR 35,348m in FY2022 and SAR 20,059m in FY2023 (EBITDA margin 19.3% and 14.2%);
+  operating margin 11.3% (FY2022) and 3.1% (FY2023); EBITDA excluding one-offs SAR 34,638m, SAR 18,119m, SAR 19,984m and SAR 16,150m
+  for FY2022-FY2025 (margins 18.9%, 12.8%, 17.0% and 13.9%). 9M EBITDA has no one-offs (14.6% and 15.4%). The dataset shows these after
+  the next rebuild.
+- >-
+  Severance is not a one-off (the filings do not call it non-recurring): SAR 1,130m in FY2025 and SAR 1,118m in 9M2025 in other operating
+  expenses. Excluding it as well, we calculate EBITDA excluding one-offs of about SAR 17,280m in FY2025 and EBITDA of about SAR 14,022m
+  in 9M2025. Demolition, restructuring and miscellaneous provisions (SAR 1,147.0m FY2023, SAR 312.5m FY2024, SAR 1,203.3m FY2025) and
+  impairment of non-operating assets are operating costs, not one-offs.
+- >-
+  Not registered as one-offs: the ALBA sale gain of about SAR 13m (line not named); FX results inside other operating income and expenses
+  (gain SAR 382.1m FY2022, expense SAR 40.1m FY2023, expense SAR 57.0m FY2024 as re-presented, gain SAR 217.6m FY2025), which are not split
+  between financing and trade balances; the 9M2026 insurance claim of SAR 422m inside integral joint-venture results.
+- >-
+  Discontinued operations (Hadeed, EP, ETP) are below PBT and inside NI and NI_ATTR only. Total loss from discontinued operations:
+  FY2023 SAR 4,076.9m, FY2024 SAR 3,551.8m (re-presented; SAR 557.4m first reported), FY2025 SAR 24,379.3m, 9M2025 SAR 6,668.5m, 9M2026
+  SAR 3,594.1m; FY2022 a profit of SAR 743.9m. Profit from continuing operations attributable to shareholders: SAR 15,785.9m, SAR
+  1,304.7m, SAR 5,090.4m, -SAR 1,533.1m, SAR 1,827.0m and SAR 3,273.8m.
+- >-
+  Overlap in sector totals: SABIC consolidates SABIC Agri-Nutrients (2020), Yansab (2290) and Saudi Kayan (2350), all listed Materials
+  companies; their revenue and profit are counted in SABIC and again in their own figures, and their sales to SABIC as marketer are
+  counted again in SABIC's external sales (see the cross-holdings register).
