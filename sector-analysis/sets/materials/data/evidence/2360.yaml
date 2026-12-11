@@ -1,0 +1,468 @@
+# Evidence from Saudi Vitrified Clay Pipes Company filings. Facts only; page = physical PDF page; amounts in SAR m (the filings print SAR).
+# The FY2022 annual is scanned and the FY2023 annual statements (p9-12) are scanned: read by OCR and tied to subtotals. Few XBRL files exist.
+ticker: '2360'
+company: Saudi Vitrified Clay Pipes Company (SVCP)
+perimeter_changes:
+- event: Saudi Land Factory for Cement Products (cement pipes) acquired, 100%
+  type: acquisition
+  date: '2024-03-20'
+  consideration: 25.0
+  revenue_contribution: 8.292138
+  profit_contribution: -5.38
+  pro_forma_revenue: null
+  period: FY2024
+  unit: SAR m
+  source: 2360_SVCP/2025_Annual_filed2026-04-08.pdf
+  page: 13
+  quote: On 20 March 2024, the Company announced that it had settled the purchase price of ⃁ 25,000,000, finalized the statutory procedures
+  note: Agreement 6 February 2024. FY2024 cement-pipe revenue 8,292,138 and segment loss about 5.38 (FY2024 annual p40); Q1 2024 revenue 115,310 and Q1
+    2025 6,854,558 (2025 Q1 p16). Goodwill 7,427,433, impaired by 2.3m in 2025 (p35). Doha Concrete is to take 45% (not yet completed).
+- event: Laffan Pipes Company (HDPE pipes) set up 3 June 2024; 45% issued to Laffan Pipes Factory (Qatar) for machinery on 16 September 2026
+  type: new_subsidiary
+  date: '2026-09-16'
+  consideration: 21.950015
+  revenue_contribution: 0.0
+  profit_contribution: -10.150927
+  pro_forma_revenue: null
+  period: 9M2026
+  unit: SAR m
+  source: 2360_SVCP/2026_Q3_filed2026-11-19.pdf
+  page: 8
+  quote: Accordingly, the Group’s ownership interest in the subsidiary decreased from 100% to 55%, while the Group retained control.
+  note: Machinery valued at 21,950,015 against an agreed 30,000,000; 8,049,985 loss (p22). NCI 17,558,662 at 30 Sep 2026 (p4). Plant completed end Q3 2026;
+    plastic-pipe revenue nil (p21).
+- event: Factory 2 (Second Industrial City, Riyadh) assets sold and land lease assigned
+  type: disposal
+  date: 2025-Q3
+  consideration: 45.0
+  revenue_contribution: null
+  profit_contribution: 21.780174
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 2360_SVCP/2025_Annual_filed2026-04-08.pdf
+  page: 34
+  quote: The net book value of the assets sold amounted to ⃁ 23,219,826, resulting in a gain of ⃁ 21,780,174
+  note: 'Asset sale, not a business: 9.0m on signing and 36.0m plus VAT after MODON approved the lease assignment.'
+segments:
+- period: FY2023
+  segment: Vitrified clay pipes (only segment)
+  basis: product
+  revenue: 75.674966
+  profit: null
+  unit: SAR m
+  source: 2360_SVCP/2024_Annual_filed2025-04-10.pdf
+  page: 40
+- period: FY2024
+  segment: Vitrified clay pipes
+  basis: product
+  revenue: 50.194876
+  profit: -101.62
+  unit: SAR m
+  source: 2360_SVCP/2024_Annual_filed2025-04-10.pdf
+  page: 40
+- period: FY2024
+  segment: Cement pipes (Saudi Land)
+  basis: product
+  revenue: 8.292138
+  profit: -5.38
+  unit: SAR m
+  source: 2360_SVCP/2024_Annual_filed2025-04-10.pdf
+  page: 40
+- period: FY2025
+  segment: Vitrified clay pipes
+  basis: product
+  revenue: 36.512229
+  profit: null
+  unit: SAR m
+  source: 2360_SVCP/2025_Annual_filed2026-04-08.pdf
+  page: 43
+- period: FY2025
+  segment: Cement pipes
+  basis: product
+  revenue: 31.756276
+  profit: null
+  unit: SAR m
+  source: 2360_SVCP/2025_Annual_filed2026-04-08.pdf
+  page: 43
+- period: 9M2025
+  segment: Vitrified clay pipes
+  basis: product
+  revenue: 23.327021
+  profit: -5.856503
+  unit: SAR m
+  source: 2360_SVCP/2026_Q3_filed2026-11-19.pdf
+  page: 21
+- period: 9M2025
+  segment: Cement pipes
+  basis: product
+  revenue: 21.26738
+  profit: -1.867962
+  unit: SAR m
+  source: 2360_SVCP/2026_Q3_filed2026-11-19.pdf
+  page: 21
+- period: 9M2026
+  segment: Vitrified clay pipes
+  basis: product
+  revenue: 19.518688
+  profit: -23.989096
+  unit: SAR m
+  source: 2360_SVCP/2026_Q3_filed2026-11-19.pdf
+  page: 21
+- period: 9M2026
+  segment: Cement pipes
+  basis: product
+  revenue: 23.696634
+  profit: -7.152121
+  unit: SAR m
+  source: 2360_SVCP/2026_Q3_filed2026-11-19.pdf
+  page: 21
+- period: 9M2026
+  segment: Plastic pipes (Laffan)
+  basis: product
+  revenue: 0.0
+  profit: -10.150369
+  unit: SAR m
+  source: 2360_SVCP/2026_Q3_filed2026-11-19.pdf
+  page: 21
+- period: FY2025
+  segment: Sales outside Saudi Arabia (clay pipes)
+  basis: geographic
+  revenue: 4.66678
+  profit: null
+  unit: SAR m
+  source: 2360_SVCP/2025_Annual_filed2026-04-08.pdf
+  page: 43
+- period: FY2024
+  segment: Sales outside Saudi Arabia
+  basis: geographic
+  revenue: 4.897787
+  profit: null
+  unit: SAR m
+  source: 2360_SVCP/2025_Annual_filed2026-04-08.pdf
+  page: 43
+revenue_drivers:
+- period: FY2024
+  driver: Management expected clay-pipe sales to improve on National Water Company and National Housing Company projects
+  value: null
+  unit: SAR m
+  source: 2360_SVCP/2024_Annual_filed2025-04-10.pdf
+  page: 15
+  quote: expects an improvement in sales of clay pipes during 2025 compared to 2024
+- period: FY2025
+  driver: Raw materials and production supplies used rose with the cement-pipe business
+  value: 40.429277
+  unit: SAR m
+  source: 2360_SVCP/2025_Annual_filed2026-04-08.pdf
+  page: 43
+  quote: Raw Materials and Production Supplies Used 40,429,277 17,703,945
+- period: FY2025
+  driver: Freight expenses in selling costs
+  value: 6.192988
+  unit: SAR m
+  source: 2360_SVCP/2025_Annual_filed2026-04-08.pdf
+  page: 43
+  quote: Freight expenses 6,192,988 1,909,361
+- period: FY2025
+  driver: 'Inventory charges in cost of revenue: slow-moving provision 1.96, NRV write-down 3.03, losses on disposal of spare parts 2.34'
+  value: 7.330211
+  unit: SAR m
+  source: 2360_SVCP/2025_Annual_filed2026-04-08.pdf
+  page: 43
+  quote: Losses on disposal of spare parts 2,343,910 -
+- period: FY2025
+  driver: No volumes, capacity, utilisation or prices are printed
+  value: null
+  unit: SAR m
+  source: 2360_SVCP/2025_Annual_filed2026-04-08.pdf
+  page: 43
+  quote: null
+one_offs:
+- period: FY2022
+  item: Insurance compensation (final settlement for the 2021 fire at the first factory)
+  amount: 13.074745
+  unit: SAR m
+  pnl_line: Other income (note 25-C)
+  recurring: false
+  source: 2360_SVCP/2023_Annual_filed2024-05-06.pdf
+  page: 35
+  quote: This amount represents the final compensation settlement received from the insurance Company as a result of the fire
+- period: FY2022
+  item: Gain on sale of property, machinery and equipment
+  amount: 0.008996
+  unit: SAR m
+  pnl_line: Other income (note 25)
+  recurring: false
+  source: 2360_SVCP/2023_Annual_filed2024-05-06.pdf
+  page: 35
+  quote: Gains from the sale of property, machinery and equipment 180,820 8,996
+- period: FY2022
+  item: Gain on amendments to right-of-use assets and lease liabilities
+  amount: 0.248081
+  unit: SAR m
+  pnl_line: Other income (note 25)
+  recurring: false
+  source: 2360_SVCP/2023_Annual_filed2024-05-06.pdf
+  page: 35
+  quote: Amendments to right-of-use assets and lease liabilities - 248,081
+- period: FY2023
+  item: Compensation for terminating supply contracts with a customer
+  amount: 3.416808
+  unit: SAR m
+  pnl_line: Other income (note 25-B)
+  recurring: false
+  source: 2360_SVCP/2023_Annual_filed2024-05-06.pdf
+  page: 35
+  quote: it was agreed between the company and one of the customers to terminate contracts for existing supply projects in exchange for financial compensation
+- period: FY2023
+  item: Gain on sale of property, machinery and equipment
+  amount: 0.18082
+  unit: SAR m
+  pnl_line: Other income (note 25)
+  recurring: false
+  source: 2360_SVCP/2023_Annual_filed2024-05-06.pdf
+  page: 35
+  quote: Gains from the sale of property, machinery and equipment 180,820 8,996
+- period: FY2024
+  item: Gain on disposal of property, plant and equipment
+  amount: 0.060397
+  unit: SAR m
+  pnl_line: Other income (note 23)
+  recurring: false
+  source: 2360_SVCP/2025_Annual_filed2026-04-08.pdf
+  page: 44
+  quote: Gain on disposal of property, plant and equipment- Note 5 21,985,694 60,397
+- period: FY2025
+  item: Gain on disposal of property, plant and equipment (including SAR 21.78m on the sale of Factory 2)
+  amount: 21.985694
+  unit: SAR m
+  pnl_line: Other income (note 23)
+  recurring: false
+  source: 2360_SVCP/2025_Annual_filed2026-04-08.pdf
+  page: 44
+  quote: Gain on disposal of property, plant and equipment- Note 5 21,985,694 60,397
+- period: FY2025
+  item: Gain on derecognition of lease contracts
+  amount: 0.15088
+  unit: SAR m
+  pnl_line: Other income (note 23)
+  recurring: false
+  source: 2360_SVCP/2025_Annual_filed2026-04-08.pdf
+  page: 44
+  quote: Gains on derecognition of lease contracts 150,880 -
+- period: 9M2025
+  item: Gain on disposal of property, plant and equipment (mainly Factory 2)
+  amount: 21.761783
+  unit: SAR m
+  pnl_line: Other income (cash-flow adjustment)
+  recurring: false
+  source: 2360_SVCP/2026_Q3_filed2026-11-19.pdf
+  page: 7
+  quote: Gains on sale of property, plant and equipment (182,993) (21,761,783)
+- period: 9M2025
+  item: Gain on disposal of lease liabilities
+  amount: 0.150879
+  unit: SAR m
+  pnl_line: Other income (cash-flow adjustment)
+  recurring: false
+  source: 2360_SVCP/2025_Q3_filed2025-11-18.pdf
+  page: 7
+  quote: Gain on disposal of lease liabilities (150,879) -
+- period: 9M2026
+  item: Gain on sale of property, plant and equipment
+  amount: 0.182993
+  unit: SAR m
+  pnl_line: Other income (cash-flow adjustment)
+  recurring: false
+  source: 2360_SVCP/2026_Q3_filed2026-11-19.pdf
+  page: 7
+  quote: Gains on sale of property, plant and equipment (182,993) (21,761,783)
+- period: 9M2026
+  item: Loss on valuation of machinery contributed by Laffan Qatar (agreed value SAR 30.0m against fair value SAR 21.95m)
+  amount: -8.049985
+  unit: SAR m
+  pnl_line: Separate line in the income statement (note 22)
+  recurring: false
+  source: 2360_SVCP/2026_Q3_filed2026-11-19.pdf
+  page: 22
+  quote: between the agreed contractual value and the fair value of the machinery and equipment received has been recognized as a loss
+restatements:
+- period_restated: FY2023
+  item: Total assets; lease liabilities; gross profit; finance cost; depreciation (leases not previously under IFRS 16)
+  from: 238.192469
+  to: 240.132133
+  unit: SAR m
+  reason: 'FY2024 annual note 28(a): lease accounting errors corrected; equity -0.32m'
+  source: 2360_SVCP/2024_Annual_filed2025-04-10.pdf
+  page: 41
+  quote: Adjusting the recognition of right-of-use assets and lease liabilities for certain lease contracts with terms ranging from
+- period_restated: FY2023
+  item: ECL reversal of 1,440,817 moved out of G&A to its own line
+  from: null
+  to: 1.440817
+  unit: SAR m
+  reason: FY2024 annual note 28 reclassification
+  source: 2360_SVCP/2024_Annual_filed2025-04-10.pdf
+  page: 42
+  quote: null
+- period_restated: FY2022
+  item: Finance cost now includes interest on employee benefits
+  from: 0.192574
+  to: 0.587401
+  unit: SAR m
+  reason: FY2023 annual note 24
+  source: 2360_SVCP/2023_Annual_filed2024-05-06.pdf
+  page: 35
+  quote: Interest of employee benefits 15 936,503 394,827
+- period_restated: 9M2025
+  item: Operating cash flow and capex re-presented (interest paid and capitalised interest)
+  from: -15.703725
+  to: -16.439392
+  unit: SAR m
+  reason: 2026 Q3 comparative; no note
+  source: 2360_SVCP/2026_Q3_filed2026-11-19.pdf
+  page: 7
+  quote: null
+- period_restated: FY2022
+  item: Balance sheet at 1 January 2023 restated (TA 299.43 to 301.58) but kept as reported (decision 1)
+  from: 299.42556
+  to: 301.580275
+  unit: SAR m
+  reason: FY2024 annual note 28
+  source: 2360_SVCP/2024_Annual_filed2025-04-10.pdf
+  page: 42
+  quote: null
+significant_events:
+- date: '2022'
+  event: Final insurance settlement for the 2021 fire at the first factory
+  financial_effect: SAR 13.07m in other income (one-off)
+  source: 2360_SVCP/2023_Annual_filed2024-05-06.pdf
+  page: 35
+  quote: This amount represents the final compensation settlement received from the insurance Company as a result of the fire
+- date: '2024-08-07'
+  event: Board recommended an SAR 80m rights issue; CMA approved it on 2 April 2026; the EGM rejected it on 12 July 2026
+  financial_effect: No capital raised
+  source: 2360_SVCP/2026_Q3_filed2026-11-19.pdf
+  page: 8
+  quote: resolved not to approve the proposal to increase the Company's share capital by ⃁ 80,000,000 through a rights issue.
+- date: '2024-11-05'
+  event: EGM used the SAR 75m statutory reserve to offset accumulated losses
+  financial_effect: No effect on total equity
+  source: 2360_SVCP/2025_Annual_filed2026-04-08.pdf
+  page: 12
+  quote: approve the transfer of the statutory reserve balance amounting to ⃁ 75 million to offset the Company’s accumulated losses.
+- date: '2025-02-25'
+  event: Contract (SAR 16.6m) to build the Laffan HDPE pipe factory; SAR 20m long-term loan from the Saudi Investment Bank in Q1 2025
+  financial_effect: Capex SAR 33.9m in FY2025
+  source: 2360_SVCP/2024_Annual_filed2025-04-10.pdf
+  page: 42
+  quote: null
+- date: '2025-12-31'
+  event: 'FY2025 audit: material uncertainty on going concern; loans of SAR 12.38m current after covenant breaches'
+  financial_effect: Accumulated losses above 50% of capital
+  source: 2360_SVCP/2025_Annual_filed2026-04-08.pdf
+  page: 14
+  quote: indicate the existence of a material uncertainty that may cast significant doubt on the Group’s ability to continue as a going concern.
+- date: '2026-09-30'
+  event: '2026 Q3: loans of SAR 28.93m current after covenant breaches; current liabilities exceed current assets by SAR 38.92m'
+  financial_effect: Material-uncertainty paragraph in the review report
+  source: 2360_SVCP/2026_Q3_filed2026-11-19.pdf
+  page: 9
+  quote: loans amounting to ⃁ 28,933,523 were classified as current liabilities
+- date: '2026-10-22'
+  event: EGM approved a capital reduction from SAR 150m to SAR 45.43m (-69.7%); an SAR 90m rights issue awaits CMA and EGM approval
+  financial_effect: SAR 105m of accumulated losses extinguished (after the period end)
+  source: 2360_SVCP/2026_Q3_filed2026-11-19.pdf
+  page: 24
+  quote: representing a reduction of 69.7% of the share capital, by extinguishing part of the Company’s accumulated losses amounting to ⃁ 104,571,250
+- date: 2026-Q4
+  event: New electricity and water tariffs, effective 1 January 2027, announced after the period end
+  financial_effect: Not yet assessed
+  source: 2360_SVCP/2026_Q3_filed2026-11-19.pdf
+  page: 24
+  quote: null
+audit_opinion:
+- period: FY2022
+  opinion: Unmodified (RSM Allied Accountants)
+  emphasis_of_matter: null
+  source: 2360_SVCP/2022_Annual_filed2023-03-09.pdf
+  page: 3
+- period: FY2023
+  opinion: Unmodified (RSM Allied Accountants); key audit matters impairment of PP&E and revenue recognition
+  emphasis_of_matter: null
+  source: 2360_SVCP/2023_Annual_filed2024-05-06.pdf
+  page: 3
+- period: FY2024
+  opinion: Unmodified (Alzoman, Alfahad & Alhajjaj); key audit matter impairment of PP&E
+  emphasis_of_matter: null
+  source: 2360_SVCP/2024_Annual_filed2025-04-10.pdf
+  page: 3
+- period: FY2025
+  opinion: Unmodified (Alzoman, Alfahad & Alhajjaj)
+  emphasis_of_matter: Material uncertainty related to going concern (net loss SAR 32.5m; accumulated losses above 50% of capital; depends on the rights
+    issue)
+  source: 2360_SVCP/2025_Annual_filed2026-04-08.pdf
+  page: 3
+- period: 9M2025
+  opinion: Review conclusion unmodified (Alzoman, Alfahad & Alhajjaj)
+  emphasis_of_matter: Material uncertainty related to going concern (accumulated losses SAR 57m, 38% of capital)
+  source: 2360_SVCP/2025_Q3_filed2025-11-18.pdf
+  page: 3
+- period: 9M2026
+  opinion: Review conclusion unmodified (Alzoman, Alfahad & Alhajjaj)
+  emphasis_of_matter: Material uncertainty related to going concern (net loss SAR 42.27m; current liabilities exceed current assets by SAR 38.92m)
+  source: 2360_SVCP/2026_Q3_filed2026-11-19.pdf
+  page: 3
+kpis_in_filings:
+- period: FY2025
+  kpi: Loans classified as current after covenant breaches
+  value: 12.379182
+  unit: SAR m
+  source: 2360_SVCP/2025_Annual_filed2026-04-08.pdf
+  page: 14
+- period: 9M2026
+  kpi: Loans classified as current after covenant breaches
+  value: 28.933523
+  unit: SAR m
+  source: 2360_SVCP/2026_Q3_filed2026-11-19.pdf
+  page: 9
+- period: 9M2026
+  kpi: Non-controlling interests (45% of Laffan Pipes)
+  value: 17.558662
+  unit: SAR m
+  source: 2360_SVCP/2026_Q3_filed2026-11-19.pdf
+  page: 4
+- period: 9M2026
+  kpi: 'Due to related parties: SAR 7.5m owed for shares to be issued to Doha Concrete Moulds in Saudi Land, plus SAR 0.83m to Laffan Qatar (outside DEBT)'
+  value: 8.325144
+  unit: SAR m
+  source: 2360_SVCP/2026_Q3_filed2026-11-19.pdf
+  page: 20
+- period: FY2025
+  kpi: Sales volumes, capacity, utilisation and prices
+  value: not found
+  unit: count
+  source: 2360_SVCP/2025_Annual_filed2026-04-08.pdf
+  page: 43
+special_extractions:
+- item: Finance cost includes interest on end-of-service benefits (restated from FY2022)
+  period: FY2022-FY2025
+  amount: null
+  unit: SAR m
+  source: 2360_SVCP/2025_Annual_filed2026-04-08.pdf
+  page: 44
+  quote: null
+  note: FY2022 0.39, FY2023 0.94, FY2025 0.68 (leases 0.32, loans 0.83). Deposit interest of 0.85 in FY2023 is FIN_INC (FY2023 annual note 25).
+- item: Q1 cement-pipe revenue used for the FY2025/FY2024 perimeter estimate
+  period: FY2025
+  amount: 6.854558
+  unit: SAR m
+  source: 2360_SVCP/2025_Q1_filed2025-05-21.pdf
+  page: 16
+  quote: Cement pipe sector sales 6,854,558 115,310
+open_questions:
+- 'FY2025 perimeter: the step (SAR 6.74m) assumes Saudi Land''s 20-31 March revenue was similar in 2025 and 2024; a day-count split gives SAR 5.9m.'
+- FY2025 cost of revenue includes 'losses on disposal of spare parts' of SAR 2.34m. The PP&E note shows fully depreciated capital spare parts disposed at
+  nil book value, so we treat the loss as an inventory item (not a one-off); the filing does not say which spare parts were disposed of.
+- The 9M2026 gain on sale of PP&E (SAR 0.18m) was not in the stage A list; it is registered as a one-off.
+- Whether the SAR 7.5m owed for Saudi Land shares to Doha Concrete Moulds will be settled in cash or in shares (2026 Q3 note 22).

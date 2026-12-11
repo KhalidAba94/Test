@@ -1,0 +1,242 @@
+ticker: '2150'
+headline: 'Zoujaj''s own glass-container business is small and thin-margin: revenue rose 37.0% to SAR 154m in FY2023, fell to SAR 129m in FY2025 and rose
+  5.8% to SAR 111m in 9M 2026, when our operating income was only SAR 2.4m. Profit comes from the 55% float-glass joint ventures, which sit outside our
+  operating income: their share (SAR 105m in 9M 2026, Gulf Guard SAR 67.2m and Guardian RAK SAR 37.3m) was 99.0% of profit before zakat (we calculate),
+  so attributable profit rose 71.3% to SAR 102m. Capex of SAR 67.5m for the furnace rebuild lifted debt to SAR 102m.'
+lfl_basis:
+  definition_used: 'Standard bridge on IFRS revenue from glass containers (one Riyadh factory). Perimeter, FX, hyperinflation and accounting steps are none
+    identified: the Dammam bottle factory had no revenue after 2019 and FY2022 revenue is continuing operations; Silica Mining is an asset acquisition (exploration
+    licence); the float-glass joint ventures are equity-accounted; the Saudi Arabian Glass concentration lapsed. Organic growth therefore equals reported
+    growth (+37.0%, -9.7%, -7.5%, +5.8%). New capacity (the sixth line from Q1 2025) is not determinable.'
+  perimeter_changes:
+  - event: Dammam glass-bottle factory (closed 2019) sold
+    date: '2022-08-14'
+    effect: no revenue in FY2021-FY2022; loss of SAR 5.7m below continuing profit
+    source: 2150_ZOUJAJ/2022_Annual_filed2023-03-16.pdf p.34-36
+  - event: Silica Mining Company (100%), exploration licence
+    date: '2025'
+    effect: asset acquisition, no revenue
+    source: 2150_ZOUJAJ/2025_Annual_filed2026-03-31.pdf p.13
+  - event: Economic concentration with Saudi Arabian Glass Company
+    date: '2025-05-12'
+    effect: MoU expired; no change
+    source: 2150_ZOUJAJ/2025_Q2_filed2025-08-04.pdf p.12
+  capacity_changes:
+  - event: Sixth line, 25,000 tonnes a year (SAR 43.2m)
+    date: 2025-Q1
+    effect: revenue not disclosed (not determinable)
+    source: 2150_ZOUJAJ/2025_Q1_filed2025-05-05.pdf p.9
+  - event: Furnace 01 rebuild, 210 to 280 tonnes a day (about SAR 58.5m)
+    date: 2025-2026
+    effect: under construction at 30 September 2026
+    source: 2150_ZOUJAJ/2025_Q1_filed2025-05-05.pdf p.12; 2150_ZOUJAJ/2026_Q3_filed2026-11-02.pdf p.12
+  fx_exposure: 'None identified: transactions are mostly in riyals or US dollars (FY2025 annual note 32). Exports from Riyadh were 48% of FY2022 revenue,
+    28% of FY2025 and 33% of 9M 2026.'
+  price_volume_support: Not determinable. No tonnes, prices or utilisation are printed; the filings split revenue only by timing (over time for customised
+    products) and by inside or outside Saudi Arabia.
+  confidence: High for the perimeter, FX, hyperinflation and accounting steps; new capacity and the price/volume split are not determinable.
+  uncertain: How much revenue the sixth line added in FY2025 and 9M 2026, and how much of the 2025 revenue fall reflects the Q3 2025 fire.
+price_volume:
+- period: FY2025 vs FY2024
+  text: 'Revenue fell SAR 10.4m (-7.5%) to SAR 129m: sales outside Saudi Arabia fell to SAR 35.5m (SAR 49.6m) while domestic sales rose to SAR 93.1m (SAR
+    89.3m). No tonnes or prices are given, so the split between volume and price is not determinable.'
+  basis: disclosed amounts; split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 2150_ZOUJAJ/2025_Annual_filed2026-03-31.pdf p.36
+  refs:
+  - 2150-FY2025-REV
+  - 2150-FY2024-REV
+- period: 9M2026 vs 9M2025
+  text: Revenue rose SAR 6.1m (+5.8%) to SAR 111m, all from exports (SAR 37.2m against SAR 30.4m); domestic sales were flat at SAR 74.0m.
+  basis: disclosed amounts; split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 2150_ZOUJAJ/2026_Q3_filed2026-11-02.pdf p.15
+  refs:
+  - 2150-9M2026-REV
+  - 2150-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: Revenue rose 37.0% to SAR 154m (exports 45% of sales) and gross profit to SAR 35.2m from SAR 3.4m; gross margin 22.9% (3.1%), after FY2022 cost
+      of sales had carried SAR 2.4m of inventory write-offs. Our operating income was SAR 20.7m, operating margin 13.4%; EBITDA SAR 52.4m, EBITDA margin
+      34.0%. The joint-venture share fell to SAR 36.4m (SAR 127m) as Gulf Guard swung to a SAR 4.1m loss while Guardian RAK earned SAR 40.5m; joint-venture
+      dividends were SAR 54.3m. Attributable profit fell 54.1% to SAR 47.9m, net margin 31.1%, ROE 6.8%. Operating cash flow was SAR 40.8m and capex SAR
+      11.6m.
+    source: 2150_ZOUJAJ/2023_Annual_filed2024-04-03.pdf p.9 (P&L), p.11 (cash flow), p.27 (joint ventures), p.33 (cost of revenue), p.37 (geography)
+    refs:
+    - 2150-FY2023-REV
+    - 2150-FY2023-GP
+    - 2150-FY2022-GP
+    - 2150-FY2023-OPINC
+    - 2150-FY2023-EBITDA_C
+    - 2150-FY2023-SHARE_JV
+    - 2150-FY2022-SHARE_JV
+    - 2150-FY2023-NI_ATTR
+    - 2150-FY2023-CFO
+    - 2150-FY2023-CAPEX
+  - period: FY2024
+    driver: Revenue fell 9.7% to SAR 139m as exports dropped to 36% of sales; gross profit fell 3.4% to SAR 34.0m, gross margin 24.5%, helped by lower raw-material
+      costs (SAR 35.8m against SAR 52.1m). Our operating income was SAR 15.9m, operating margin 11.4%; EBITDA SAR 45.7m, EBITDA margin 32.9%. The joint-venture
+      share rose to SAR 85.5m (Gulf Guard SAR 66.7m, Guardian RAK SAR 18.8m) and their dividends to SAR 96.1m. Attributable profit rose 102.2% to SAR 96.8m,
+      net margin 69.7%, ROE 13.1%. Operating cash flow was SAR 43.5m; capex rose to SAR 66.1m, mostly the sixth line, which started in Q1 2025.
+    source: 2150_ZOUJAJ/2024_Annual_filed2025-03-23.pdf p.9 (P&L), p.11 (cash flow), p.33 (cost of revenue), p.36 (geography); 2150_ZOUJAJ/2025_Annual_filed2026-03-31.pdf
+      p.27 (joint ventures)
+    refs:
+    - 2150-FY2024-REV
+    - 2150-FY2024-GP
+    - 2150-FY2024-OPINC
+    - 2150-FY2024-EBITDA_C
+    - 2150-FY2024-SHARE_JV
+    - 2150-FY2024-NI_ATTR
+    - 2150-FY2024-CFO
+    - 2150-FY2024-CAPEX
+  - period: FY2025
+    driver: 'Revenue fell 7.5% to SAR 129m: exports fell to SAR 35.5m (SAR 49.6m) and domestic sales rose to SAR 93.1m. Gross profit fell 39.0% to SAR 20.7m,
+      gross margin 16.1%, as utilities (SAR 17.2m) and salaries (SAR 22.6m) rose while materials fell to SAR 28.4m; a fire hit one Riyadh line in Q3 (insured,
+      not quantified). Our operating result was a loss of SAR 1.7m, operating margin -1.3%; EBITDA SAR 31.4m, EBITDA margin 24.4%. Other income includes
+      the SAR 1.46m provision against the Silica exploration licence (in IMPAIR_CF, not a one-off) and a SAR 0.12m disposal gain (one-off). The joint-venture
+      share rose to SAR 90.5m (Gulf Guard SAR 74.3m, Guardian RAK SAR 16.2m), but only Guardian RAK paid a dividend (SAR 24.7m). Attributable profit fell
+      13.6% to SAR 83.7m, net margin 65.1%, ROE 10.6%. Operating cash flow fell 86.3% to SAR 6.0m as inventories rose SAR 18.8m and trade receivables SAR
+      9.6m; capex was SAR 45.3m and net debt turned positive at SAR 16.9m (net debt / EBITDA 0.5x).'
+    source: 2150_ZOUJAJ/2025_Annual_filed2026-03-31.pdf p.9 (P&L), p.11 (cash flow), p.27 (joint ventures), p.33-34 (cost of revenue, other income), p.36
+      (geography), p.42 (fire, Silica)
+    refs:
+    - 2150-FY2025-REV
+    - 2150-FY2025-GP
+    - 2150-FY2025-OPINC
+    - 2150-FY2025-EBITDA_C
+    - 2150-FY2025-IMPAIR_CF
+    - 2150-FY2025-SHARE_JV
+    - 2150-FY2025-NI_ATTR
+    - 2150-FY2025-CFO
+    - 2150-FY2025-CAPEX
+    - 2150-FY2025-NET_DEBT
+  - period: 9M2026
+    driver: Revenue rose 5.8% to SAR 111m on exports (SAR 37.2m against SAR 30.4m). Gross profit rose 26.7% to SAR 23.4m, gross margin 21.0% (17.6%), but
+      SAR 3.9m of that came from lower depreciation (SAR 20.8m against SAR 24.6m), which EBITDA adds back. Our operating income was SAR 2.4m, operating
+      margin 2.1%; EBITDA fell 15.7% to SAR 23.2m, EBITDA margin 20.8% (26.1%), also because 9M 2025 included the SAR 1.46m licence write-down in IMPAIR_CF.
+      The joint-venture share rose to SAR 105m (Gulf Guard SAR 67.2m, Guardian RAK SAR 37.3m) and their dividends to SAR 49.5m (SAR 24.7m). Attributable
+      profit rose 71.3% to SAR 102m, net margin 92.1%, ROE 16.1% (annualised). Operating cash flow was SAR 17.9m; capex doubled to SAR 67.5m for the furnace
+      rebuild, so debt rose to SAR 102m and net debt to SAR 41.9m (net debt / EBITDA 1.4x annualised).
+    source: 2150_ZOUJAJ/2026_Q3_filed2026-11-02.pdf p.5 (P&L), p.7 (cash flow), p.12 (CWIP, joint ventures), p.13 (loans), p.15 (geography)
+    refs:
+    - 2150-9M2026-REV
+    - 2150-9M2026-GP
+    - 2150-9M2025-GP
+    - 2150-9M2026-DA_CF
+    - 2150-9M2025-DA_CF
+    - 2150-9M2026-OPINC
+    - 2150-9M2026-EBITDA_C
+    - 2150-9M2025-IMPAIR_CF
+    - 2150-9M2026-SHARE_JV
+    - 2150-9M2026-NI_ATTR
+    - 2150-9M2026-CFO
+    - 2150-9M2026-CAPEX
+    - 2150-9M2026-DEBT
+    - 2150-9M2026-NET_DEBT
+  one_offs:
+  - item: Gain on disposal of property, plant and equipment
+    period: FY2023
+    amount_sar_m: 0.007826
+    line: Inside other income, net (note 26)
+    source: 2150_ZOUJAJ/2023_Annual_filed2024-04-03.pdf p.34, 11
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Gain on disposal of property, plant and equipment
+    period: FY2024
+    amount_sar_m: 0.171761
+    line: Inside other income, net (note 26)
+    source: 2150_ZOUJAJ/2025_Annual_filed2026-03-31.pdf p.34, 11
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Gain on disposal of property, plant and equipment
+    period: FY2025
+    amount_sar_m: 0.120435
+    line: Inside other income, net (note 26)
+    source: 2150_ZOUJAJ/2025_Annual_filed2026-03-31.pdf p.34, 11
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Gain on disposal of property, plant and equipment
+    period: 9M2025
+    amount_sar_m: 0.048342
+    line: Inside other income (cash-flow adjustment)
+    source: 2150_ZOUJAJ/2026_Q3_filed2026-11-02.pdf p.7
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Gain on disposal of property, plant and equipment
+    period: 9M2026
+    amount_sar_m: 0.164227
+    line: Inside other income (cash-flow adjustment)
+    source: 2150_ZOUJAJ/2026_Q3_filed2026-11-02.pdf p.7
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+developments:
+- date: '2022-08-14'
+  category: M&A
+  text: The Dammam glass-bottle factory, closed since 2019, was sold for SAR 0.8m after the board decided to sell it on 18 May 2022; the discontinued loss
+    was SAR 5.7m (impairment SAR 2.8m, disposal loss SAR 1.7m, depreciation SAR 1.1m).
+  source: 2150_ZOUJAJ/2022_Annual_filed2023-03-16.pdf p.34-35
+- date: 2025-Q1
+  category: capacity
+  text: The sixth line (25,000 tonnes a year of glass containers) started commercial production; SAR 43.2m was capitalised.
+  source: 2150_ZOUJAJ/2025_Q1_filed2025-05-05.pdf p.9
+- date: '2025-05-12'
+  category: M&A
+  text: The memorandum of understanding with Saudi Arabian Glass Company expired, after the competition authority had conditionally approved an economic
+    concentration.
+  source: 2150_ZOUJAJ/2025_Q2_filed2025-08-04.pdf p.12; 2150_ZOUJAJ/2024_Annual_filed2025-03-23.pdf p.41
+- date: '2025-06-01'
+  category: capital
+  text: The General Assembly moved the SAR 98.7m statutory reserve to retained earnings.
+  source: 2150_ZOUJAJ/2025_Annual_filed2026-03-31.pdf p.10, p.30
+- date: '2025'
+  category: M&A
+  text: Silica Mining Company (exploration licence for silica sand in Al-Kharj) was acquired as an asset. The former owner won SAR 3.4m (paid) and Zoujaj's
+    suit to cancel the purchase failed (appeal dismissed 6 April 2026); the licence is carried at SAR 1.94m after a SAR 1.46m provision.
+  source: 2150_ZOUJAJ/2025_Annual_filed2026-03-31.pdf p.13, p.42; 2150_ZOUJAJ/2026_Q3_filed2026-11-02.pdf p.16
+- date: 2025-Q3
+  category: operations
+  text: A fire damaged machinery on one Riyadh production line; the company says the loss and business interruption are fully insured, and the claim was
+    still being processed at 30 September 2026. No amounts are given.
+  source: 2150_ZOUJAJ/2025_Q3_filed2025-11-10.pdf p.14; 2150_ZOUJAJ/2026_Q3_filed2026-11-02.pdf p.16
+- date: 2025-2026
+  category: capacity
+  text: Furnace 01 is being rebuilt and expanded from 210 to 280 tonnes a day (about SAR 58.5m). 9M 2026 capex was SAR 67.5m, borrowing costs of SAR 1.9m
+    were capitalised and debt rose to SAR 102m, including SAR 62.5m of new Alinma loans.
+  source: 2150_ZOUJAJ/2025_Q1_filed2025-05-05.pdf p.12; 2150_ZOUJAJ/2026_Q3_filed2026-11-02.pdf p.7, p.12-13
+- date: '2026'
+  category: capital
+  text: Dividends of SAR 0.75 a share were declared on 24 March and 5 September 2026 (SAR 24.67m each).
+  source: 2150_ZOUJAJ/2026_Q3_filed2026-11-02.pdf p.15
+what_it_means:
+  improved: 9M 2026 revenue rose 5.8% on exports, the gross margin recovered to 21.0%, and the joint ventures' share of profit and dividends both rose sharply
+    (SAR 105m and SAR 49.5m).
+  weakened: 'The glass-container business itself barely breaks even: operating margin -1.3% in FY2025 and 2.1% in 9M 2026, against 13.4% in FY2023, and
+    EBITDA margin fell from 34.0% (FY2023) to 20.8% (9M 2026). Net cash of SAR 15.0m at end-2024 became net debt of SAR 41.9m as the furnace rebuild was
+    funded with loans.'
+  why: Zoujaj is mainly a holder of two 55% float-glass joint ventures (Gulf Guard in Jubail, Guardian RAK in the UAE). We calculate their share at 112%
+    of profit before zakat in FY2022, 68.4% in FY2023, 85.5% in FY2024, 103.9% in FY2025 and 99.0% in 9M 2026 (Gulf Guard alone 63.6%). In its own business,
+    costs (utilities, salaries) rose while export sales fell, and the 2025 fire and the line additions disrupted production. The filings give no volumes
+    or prices.
+  uncertain: Joint-venture results and dividends (Gulf Guard paid none in 2025), the timing and return of the furnace rebuild, the outcome of the fire insurance
+    claim, and what the sixth line adds.
+confidence_overall: Medium
+data_notes:
+- 'FY2022 is on the continuing-operations basis: the Dammam factory''s loss (SAR 5.66m, including a SAR 2.83m held-for-sale impairment) is below continuing
+  profit, and the held-for-sale impairment is not in IMPAIR_CF. Stage B adds an override taking FY2022 DA_CF from SAR 33.16m to SAR 32.02m (provenance C;
+  Dammam depreciation of SAR 1.14m removed). Until the dataset is rebuilt it still shows the old FY2022 EBITDA (SAR 22.7m); on the new basis we calculate
+  FY2022 EBITDA at SAR 21.6m, 19.2% of revenue.'
+- 'Write-offs are in IMPAIR_CF and are not one-offs: PP&E written off SAR 0.21m (FY2023) and the SAR 1.462m provision against the Silica exploration licence
+  (FY2025, and 9M 2025 as presented in the 2026 Q3 comparative). The 2025 Q3 interim and the 2026 Q3 comparative cash flow call the 9M 2025 charge a ''provision
+  for litigation'' (the 2025 Q3 interim also booked a SAR 3.4m litigation provision in other liabilities), while the FY2025 annual calls it a ''provision
+  against exploration license''.'
+- 'Finance cost is taken as printed and includes FX losses (SAR 0.07m FY2022, 0.30m FY2023, 0.36m FY2024, 0.36m FY2025) and interest on end-of-service benefits
+  (SAR 0.34m in FY2025). FIN_INC is not printed in any period: deposit income sits unquantified in ''Others - net'' of other income, so it stays inside
+  our operating income (basis break against companies that print it).'
+- The 2024 lease modification (two MODON land contracts merged) reduced the right-of-use asset and the lease liability by the same SAR 0.17m; no gain or
+  loss was booked, so no one-off is registered.
+- 'Inventory write-offs and provisions are not one-offs: SAR 2.35m written off in FY2022 cost of sales, provisions of SAR 1.33m in FY2025 and SAR 0.90m
+  (plus SAR 0.22m NRV) in 9M 2026.'
+- EBITDA excluding one-offs (PP&E disposal gains only) we calculate as SAR 52.4m (FY2023), SAR 45.5m (FY2024), SAR 31.3m (FY2025), SAR 27.4m (9M 2025) and
+  SAR 23.0m (9M 2026); FY2022 had none in continuing operations.
+- 'Joint-venture share of profit before zakat, we calculate: FY2022 112.3% (Gulf Guard 57.3%, Guardian RAK 55.0%), FY2023 68.4%, FY2024 85.5%, FY2025 103.9%
+  (Gulf Guard 85.3%), 9M 2025 99.5%, 9M 2026 99.0%. The joint ventures are 55% owned and equity-accounted; SNLEC (50%) is carried at SAR 1 and being liquidated.'
+- The 2026 Q3 CWIP figure (note 6.1, scanned) is OCR-garbled ('385.153 million'); we read SAR 85.2m (SAR 25.7m at end-2025) from the context.
+- The FY2025 annual notes and auditor pages and the 2025 interims are scanned and were read by OCR, checked against totals. Opinions FY2022-FY2025 are unmodified
+  (Baker Tilly MKM & Co. for FY2022-FY2023, Baker Tilly Professional Services since) and the 2026 Q3 review is clean; there is no going-concern language.
+  There is no minority interest.
