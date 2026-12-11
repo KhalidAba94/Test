@@ -8,7 +8,15 @@ intro: 'Financial analysis of the 12 Saudi Main Market companies in Consumer Dis
 coverage_note: 'File-level checks (company name, period, units, assurance) were done inside every file - see Sources. Every core figure was compared with the PDF statements by an analyst, and every disclosed
   figure was then searched for on its PDF page (Data sheet: PDF match status and manual check).'
 group_word: sector
-overview_note: OVERVIEW_NOTE_PLACEHOLDER
+overview_note: 'Notes: (1) Two fuel retailers, Aldrees (39.5% of FY2025 revenue) and SASCO (18.1%), record fuel sales gross at a gross margin of about 3% (3.2% in FY2025), so the sector''s revenue growth
+  and margins move with their weight; without them, the EBITDA margin excluding one-offs stayed between 11.0% and 12.0% in FY2022-FY2025 (we calculate). (2) Abo Moati''s year ends on 31 March: each fiscal
+  year is shown under the calendar year holding most of its months, and its six-month year-to-date figures are left out of the sector''s 9M totals. Cenomi Retail (AFG International since 2025) moved its
+  year-end to 31 December, so its FY2022 is nine months and is left out of the FY2022 sector totals (11 companies). (3) eXtra''s revenue includes Islamic financing income from its consumer-finance arm (Tasheel),
+  whose funding cost is in cost of revenue and which holds all of eXtra''s borrowings from FY2024. Fitaihi''s dividends on listed shares stay in operating income. (4) Cenomi Retail''s auditors reported
+  a going-concern material uncertainty for FY2023-FY2025 (management repeats it in 9M 2026); its equity has been negative since end-2023, and its new main shareholder, Al Futtaim, has given a letter of
+  support. Baazeem''s 9M 2026 review conclusion is qualified over its Qatar establishment, registered in the chairman''s name. (5) Reported profit includes one-offs: Cenomi Retail''s SAR 210m gain on selling
+  brands (FY2024), Al Saif Gallery''s SAR 43.0m gain on land and a building sold to its chairman (FY2024), SACO''s SAR 42.2m gain on selling a warehouse (FY2025) and SASCO''s fair-value gains on investments
+  (SAR 54.1m in FY2025 and SAR 62.4m in 9M 2026); see ''EBITDA excl. identified one-offs''.'
 sections:
 - heading: 'Start here: the five rules behind every number'
   lines:
@@ -98,14 +106,14 @@ sections:
     are rarely in the statements.
 - heading: How the figures were checked
   lines:
-  - 'Stage 1, by analysts: every core figure of every company and period was compared with the audited or reviewed PDF statements, page by page (6,811 checks, about 140 per company). Scanned pages were
-    read by OCR and checked against printed subtotals or by eye. 3,631 matched as they were, 525 were corrected and 1,781 added where the exchange''s XBRL file was wrong or missing, and 874 were ''not applicable''
+  - 'Stage 1, by analysts: every core figure of every company and period was compared with the audited or reviewed PDF statements, page by page (1,673 checks, about 140 per company). Scanned pages were
+    read by OCR and checked against printed subtotals or by eye. 1,117 matched as they were, 139 were corrected and 182 added where the exchange''s XBRL file was wrong or missing, and 235 were ''not applicable''
     or ''not printed'' for that company (e.g. no gross profit line). Each correction cites its file and page (Data sheet).'
-  - 'Stage 2, automatic: every disclosed figure (5,907) was searched for on its PDF page, including the OCR text of scanned pages, and the line it was found on was compared with the figure''s label. Of
-    the 1,845 calculated figures, 1,829 were recomputed from their inputs and all reproduce; the other 16 are sums of printed lines checked against the PDF page.'
-  - 'Stage 3, manual: the 1,769 figures the search could not place, or found on a line with a different label, were matched to the stage 1 page checks: 1,762 confirmed and 7 accepted limitations, listed
-    below.'
-  - ACCEPTED_LIMITATIONS_PLACEHOLDER
+  - 'Stage 2, automatic: every disclosed figure (1,449) was searched for on its PDF page, including the OCR text of scanned pages, and the line it was found on was compared with the figure''s label. Of
+    the 457 calculated figures, 456 were recomputed from their inputs and all reproduce; the other one is a sum of printed lines checked against the PDF page.'
+  - 'Stage 3, manual: the 484 figures the search could not place, or found on a line with a different label, were matched to the stage 1 page checks: 484 confirmed.'
+  - 'No accepted limitations. Of these, 26 figures did not match a stage 1 check as they now stand: 14 sums of printed lines (such as depreciation built from its cash-flow lines, or store write-offs added
+    to impairments in stage 2), 10 nil lines and 2 figures printed on a different page from the one first recorded. Each was checked on its PDF page and confirmed (Data sheet: manual check).'
   - Calculated figures (operating income, EBITDA, free cash flow, net debt, ratios) are recomputed from their inputs; sector totals and ratios on the sector sheet are live Excel formulas over the company
     figures and were checked against an independent calculation.
 - heading: Confidence
