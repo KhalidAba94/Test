@@ -39,7 +39,7 @@ OP_M,Operating companies,Operating margin,Ratio,%,ratio of totals,Operating inco
 NET_M,All,Net margin,Ratio,%,ratio of totals,Net profit attributable ÷ revenue.,NI_ATTR / REV
 ROE,All,Return on equity (funds: return on net assets),Ratio,%,ratio of totals,Net profit attributable ÷ average of opening and closing attributable equity; 9M and short years annualised (× 12 ÷ months). n.m. on zero or negative average equity; such companies are left out of group ROE.,NI_ATTR / avg(EQ_ATTR)
 CAPEX_INT,Operating companies,Capex intensity,Ratio,%,ratio of totals,Capex ÷ revenue (malls: capex incl. investment-property spend ÷ revenue).,CAPEX / REV
-ND_EBITDA,Operating companies,Net debt / EBITDA,Ratio,x,ratio of totals,Net debt at period end ÷ EBITDA (calculated); 9M and short-year EBITDA annualised. n.m. when annualised EBITDA is below SAR 10m or negative.,NET_DEBT / EBITDA_C
+ND_EBITDA,Operating companies,Net debt / EBITDA,Ratio,x,ratio of totals,"Net debt at period end ÷ EBITDA (calculated); 9M and short-year EBITDA annualised. n.m. when annualised EBITDA is negative or below SAR 10m, or when EBITDA is below 1% of the same period's revenue (sector rows: summed EBITDA below 1% of summed revenue).",NET_DEBT / EBITDA_C
 FFO_M,REITs,FFO margin,Ratio,%,ratio of totals,FFO ÷ revenue.,FFO / REV
 LTV,REITs,Loan to value (book),Ratio,%,ratio of totals,Borrowings ÷ total assets at period end (book values).,DEBT / TA
 PAYOUT,REITs,Payout,Ratio,%,ratio of totals,Distributions declared ÷ FFO.,DIST / FFO
