@@ -37,6 +37,18 @@ def checked_value(c):
         return pv * sc
     return num(c["ours_sar_m"]) if c["status"] in ("ok",) else None
 rev, todo = [], []
+def full_pdf(pdf, fr):
+    """Archive-relative PDF path: <sector dir>/<company dir>/<file>. Some page checks recorded the bare file name;
+    the company folder is then taken from the fact's own source (always <ticker>_<NAME>/...)."""
+    if not pdf or pdf.count("/") >= 2:
+        return pdf
+    if "/" not in pdf:
+        comp = fr.get("source_id", "").split(" | ")[0].split("/")[0]
+        if comp.split("_")[0] == fr["ticker"]:
+            pdf = f"{comp}/{pdf}"
+    return f'{arch[fr["sector"]]}/{pdf}'
+
+
 for fid, t in trace.items():
     # every disclosed figure with a stage A page check is recorded, so the cited page is the primary statement page
     # the analyst checked (the automatic search often hits a note that repeats the figure); exceptions are flagged in why_listed
@@ -68,9 +80,7 @@ for fid, t in trace.items():
         special = ("confirmed", {"pdf": t.get("pdf_used", ""), "page": t.get("pages", ""), "pdf_value": "", "unit": ""}, "found by the full trace as a comparative in a later filing")
     if special and not any(c["status"] in ("ok", "corrected", "added") and checked_value(c) is not None and abs(checked_value(c) - v) <= max(0.0015, 1e-4 * abs(v)) for c in cands):
         oc, c, note = special
-        pdf = c.get("pdf", "")
-        if pdf and pdf.count("/") < 2:
-            pdf = f'{arch[fr["sector"]]}/{pdf}'
+        pdf = full_pdf(c.get("pdf", ""), fr)
         rev.append({"fact_id": fid, "ticker": fr["ticker"], "period": fr["period"], "metric_code": fr["metric_code"],
                     "value_sar_m": fr["value_sar_m"], "value_reviewed": fr["value_sar_m"], "why_listed": why,
                     "outcome": oc, "pdf_checked": pdf, "page": c.get("page", ""), "value_seen": c.get("pdf_value", ""), "unit_seen": c.get("unit", ""),
@@ -83,7 +93,7 @@ for fid, t in trace.items():
         if cv is not None and abs(cv - v) <= max(0.0015, 1e-4 * abs(v)):
             ok = c; break
     if ok:
-        pdf = ok["pdf"] if ok["pdf"].count("/") >= 2 else f'{arch[fr["sector"]]}/{ok["pdf"]}'
+        pdf = full_pdf(ok["pdf"], fr)
         rev.append({"fact_id": fid, "ticker": fr["ticker"], "period": fr["period"], "metric_code": fr["metric_code"],
                     "value_sar_m": fr["value_sar_m"], "value_reviewed": fr["value_sar_m"],
                     "why_listed": {"not_found": "not located automatically in the PDFs", "pdf_override_page": "override page recorded, value not re-found by search",
