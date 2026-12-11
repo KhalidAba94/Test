@@ -1,0 +1,1431 @@
+"""Build the Excel workbook (live formulas tracing to the Data sheet).
+
+Usage: python build_workbook.py <root_dir> <out.xlsx>
+
+Conventions: blue = hard-coded inputs (Data, Adjustments), green = links to
+another sheet, black = formulas on the sheet. Missing values are blank,
+never zero. Partial-year (9M) columns are kept apart from full years.
+"""
+from __future__ import annotations
+
+import csv
+import json
+import os
+import re
+import sys
+
+import yaml
+from openpyxl import Workbook
+from openpyxl.chart import BarChart, LineChart, Reference
+from openpyxl.comments import Comment
+from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
+from openpyxl.utils import get_column_letter
+from openpyxl.worksheet.datavalidation import DataValidation  # noqa: F401  (kept for template users)
+
+FONT = "Arial"
+BLUE, GREEN, BLACK, GREY, RED = "0000FF", "008000", "000000", "808080", "C00000"
+HDR_FILL = PatternFill("solid", fgColor="1F3864")
+SUB_FILL = PatternFill("solid", fgColor="D9E1F2")
+YTD_FILL = PatternFill("solid", fgColor="FFF2CC")
+OPEN_FILL = PatternFill("solid", fgColor="EDEDED")
+NOTE_FILL = PatternFill("solid", fgColor="F2F2F2")
+THIN = Side(style="thin", color="BFBFBF")
+BOX = Border(top=THIN, bottom=THIN, left=THIN, right=THIN)
+
+FY = ["FY2022", "FY2023", "FY2024", "FY2025"]
+YTD = ["9M2025", "9M2026"]
+PAIRS = [("FY2023", "FY2022"), ("FY2024", "FY2023"), ("FY2025", "FY2024"), ("9M2026", "9M2025")]
+NUM = '#,##0.0;(#,##0.0);0.0'   # one decimal (methodology); a true zero shows 0.0, a missing figure stays blank
+NUM1 = '#,##0.0;(#,##0.0);0.0'
+PCT = '0.0%;(0.0%);0.0%'
+PCT2 = '0.00%;(0.00%);0.00%'   # ROA and margin on assets need two decimals
+BP = '0" bp";(0" bp");"0 bp"'   # cost of risk in basis points (value x 10,000), as on the HTML page
+XF = '0.0"x";(0.0"x");0.0"x"'          # multiples (net debt / EBITDA)
+PP = '+0.0" pp";-0.0" pp";"0.0 pp"'
+
+NAMES = {}
+CROW = {}   # ticker -> (company sheet, value rows, growth rows, ratio rows): the Overview links to these cells
+SHORT_YTD = {}   # ticker -> months in its year-to-date slots when shorter than the group's (e.g. a March year-end: 6)
+YTD_END = {}     # ticker -> (day and month, short month) when its year-to-date ends on another date than 30 Sep (config "ytd_end")
+END_TXT = {"03": ("31 March", "Mar"), "06": ("30 June", "Jun"), "09": ("30 September", "Sep"), "12": ("31 December", "Dec")}
+
+
+def pdisp(t, p):
+    """Period code as shown for a company: a short year-to-date slot is labelled by its true length (6M2026, not 9M2026)."""
+    m = SHORT_YTD.get(t)
+    return f"{m}M{p[2:]}" if m and p in YTD else p
+
+
+def sdisp(t, x):
+    """Fact ids and comparisons ('9M2026/9M2025') of a company with short year-to-date slots, as shown in the workbook."""
+    if t in SHORT_YTD and isinstance(x, str):
+        for p in YTD:
+            x = x.replace(p, pdisp(t, p))
+    return x
+
+
+def f(bold=False, color=BLACK, size=10, italic=False, underline=None):
+    return Font(name=FONT, bold=bold, color=color, size=size, italic=italic, underline=underline)
+
+
+def load_csv(path):
+    if not os.path.exists(path):
+        return []
+    return list(csv.DictReader(open(path, encoding="utf-8")))
+
+
+def load_yaml(path):
+    if not os.path.exists(path):
+        return {}
+    return yaml.safe_load(open(path, encoding="utf-8")) or {}
+
+
+def title(ws, text, sub=None):
+    ws["A1"] = text
+    ws["A1"].font = f(True, "1F3864", 14)
+    if sub:
+        ws["A2"] = sub
+        ws["A2"].font = f(False, GREY, 9, italic=True)
+    ws["A3"] = "◀ Contents"
+    ws["A3"].hyperlink = "#Contents!A1"
+    ws["A3"].font = f(color="0563C1", underline="single", size=9)
+
+
+def header_row(ws, row, values, start_col=1, fill=HDR_FILL, color="FFFFFF"):
+    for i, v in enumerate(values):
+        c = ws.cell(row=row, column=start_col + i, value=v)
+        c.font = f(True, color, 9)
+        c.fill = fill
+        c.alignment = Alignment(horizontal="center", vertical="center", wrap_text=True)
+        c.border = BOX
+
+
+def section(ws, row, text, ncols=12):
+    c = ws.cell(row=row, column=1, value=text)
+    c.font = f(True, "1F3864", 11)
+    for col in range(1, ncols + 1):
+        ws.cell(row=row, column=col).fill = SUB_FILL
+    return row + 1
+
+
+def para(ws, row, text, ncols=12, height=None, bold=False, color=BLACK, fill=None):
+    ws.merge_cells(start_row=row, start_column=1, end_row=row, end_column=ncols)
+    c = ws.cell(row=row, column=1, value=client_text(text))
+    c.alignment = Alignment(wrap_text=True, vertical="top")
+    c.font = f(bold, color, 9)
+    if fill:
+        c.fill = fill
+    if height is None:
+        height = max(15, 13 * (len(str(text)) // 150 + 1))
+    ws.row_dimensions[row].height = height
+    return row + 1
+
+
+def lookup(key):
+    # a fact row with an empty value must stay blank (INDEX of an empty cell would return 0)
+    return f'=IFERROR(IF(INDEX(Data!$G:$G,MATCH("{key}",Data!$A:$A,0))="","",INDEX(Data!$G:$G,MATCH("{key}",Data!$A:$A,0))),"")'
+
+
+def growth_formula(cur, pri):
+    return f'=IF(AND(ISNUMBER({cur}),ISNUMBER({pri})),IF(AND({pri}>=10,{cur}>=0),{cur}/{pri}-1,"n.m."),"")'
+
+
+# ---------------------------------------------------------------- sheets
+
+def build_data(wb, facts):
+    ws = wb.create_sheet("Data")
+    title(ws, "Data: every figure used, with its source", "One row per company x period x metric. Values in SAR million. "
+          "Provenance: D = disclosed, R = restated comparative used, C = calculated (formula in 'Location'). Blue = input.")
+    cols = ["fact_id", UNIT[0], "ticker", "company", "period", "metric_code", "value_sar_m", "provenance",
+            "source_id (archive file)", "location (XBRL row / PDF page / formula)", "PDF checked", "PDF match status",
+            "PDF page(s)", "line item label", "originally reported (SAR m)", "original source", "assurance", "note",
+            "how traced to the PDF (full trace)", "manual check against the PDF"]
+    header_row(ws, 5, cols)
+    r = 6
+    for x in facts:
+        if x.get("value_sar_m") in ("", None):
+            continue   # a fact without a value is not a figure
+        vals = [sdisp(x["ticker"], x["fact_id"]), x["sector"], x["ticker"], x["company"], pdisp(x["ticker"], x["period"]), x["metric_code"],
+                float(x["value_sar_m"]) if x["value_sar_m"] not in ("", None) else None, x["provenance"],
+                x["source_id"], x["location"], x.get("pdf_file", ""), x.get("pdf_status", ""), x.get("pdf_pages", ""),
+                x.get("line_item_label", ""), float(x["original_value"]) if x.get("original_value") not in ("", None) else None,
+                x.get("original_source", ""), x.get("assurance", ""), client_text(x.get("note", "")),
+                x.get("trace_status", ""), x.get("review", "")]
+        for i, v in enumerate(vals, start=1):
+            if isinstance(v, str) and v.startswith("="):
+                v = "formula: " + v[1:].strip()
+            c = ws.cell(row=r, column=i, value=v)
+            c.font = f(color=BLUE if i == 7 else BLACK, size=9)
+            if i in (7, 15):
+                c.number_format = NUM1
+        r += 1
+    widths = [22, 8, 7, 28, 9, 12, 13, 6, 44, 40, 34, 14, 10, 40, 13, 40, 9, 40, 20, 30]
+    for i, w in enumerate(widths, start=1):
+        ws.column_dimensions[get_column_letter(i)].width = w
+    ws.freeze_panes = "A6"
+    ws.auto_filter.ref = f"A5:{get_column_letter(len(cols))}{r - 1}"
+    return ws
+
+
+TPL = {}   # sector key -> template, from config/sectors.json (set in main)
+ORDER = []
+
+
+def company_rows(sector):
+    if TPL.get(sector) == "reit":
+        rows = [("REV", "Revenue (rental income)", "val"), ("REV", "  growth YoY", "growth"),
+                ("NI_ATTR", "Net income", "val"), ("NI_ATTR", "  growth YoY", "growth"),
+                ("FFO", "Funds from operations (FFO)", "val"), ("DIST", "Distributions declared", "val"),
+                ("TA", "Total assets (period-end)", "val"), ("DEBT", "Borrowings (period-end)", "val"),
+                ("CASH", "Cash and cash equivalents (period-end)", "val"), ("ST_DEP", "Short-term bank deposits (period-end; blank = none held)", "val"),
+                ("NET_DEBT", "Net debt (C; negative = net cash)", "val"),
+                ("EQ_ATTR", "Net assets attributable to unitholders (book, period-end)", "val"),
+                ("NAV_FV", "Net assets at fair value (period-end)", "val")]
+        ratios = [("Net margin", "NI_ATTR", "REV_M", False), ("FFO margin", "FFO", "REV_M", False),
+                  ("Loan to value (borrowings / total assets)", "DEBT", "TA", False),
+                  ("Return on net assets (YTD annualised)", "NI_ATTR", "EQ_ATTR", True), ("Distributions / FFO", "DIST", "FFO", False)]
+        return rows, ratios
+    if TPL.get(sector) == "corporate":
+        rows = [("REV", "Revenue", "val"), ("REV", "  growth YoY", "growth"), ("OIRS", "Other income related to sales*", "val"),
+                ("REV_M", "Revenue incl. other income related to sales (margin base)*", "val"), ("GP", "Gross profit", "val"),
+                ("OPINC", "Operating income (calculated, one definition)", "val"), ("EBITDA_C", "EBITDA (calculated)", "val"),
+                ("EBITDA_U", "EBITDA excl. identified one-offs", "val"),
+                ("NI_ATTR", "Net profit attributable to shareholders", "val"), ("NI_ATTR", "  growth YoY", "growth"),
+                ("CFO", "Operating cash flow", "val"), ("CAPEX", "Capex", "val"), ("FCF", "Free cash flow (C)", "val"),
+                ("TA", "Total assets (period-end)", "val"), ("EQ_ATTR", "Equity attributable (period-end)", "val")]
+        ratios = [("EBITDA margin", "EBITDA_C", "REV_M", False), ("EBITDA margin excl. one-offs", "EBITDA_U", "REV_M", False),
+                  ("Operating margin", "OPINC", "REV_M", False),
+                  ("Net margin", "NI_ATTR", "REV_M", False), ("ROE (YTD annualised)", "NI_ATTR", "EQ_ATTR", True),
+                  ("Capex / revenue", "CAPEX", "REV_M", False)]
+        if sector != "Energy":
+            # other corporate sectors: no Aramco-style other income related to sales
+            rows = [x for x in rows if x[0] not in ("OIRS", "REV_M")]
+        # balance-sheet funding lines (all corporate sectors)
+        i = rows.index(("TA", "Total assets (period-end)", "val"))
+        rows[i:i] = [("DEBT", "Borrowings (period-end)", "val"), ("LEASE_LIAB", "Lease liabilities (period-end)", "val"),
+                     ("CASH", "Cash and cash equivalents (period-end)", "val"),
+                     ("ST_DEP", "Short-term bank deposits (period-end; blank = none held)", "val"), ("NET_DEBT", "Net debt (C; negative = net cash)", "val")]
+        j = rows.index(("CAPEX", "Capex", "val"))
+        rows[j + 1:j + 1] = [("IP_CAPEX", "Investment-property spend", "val"), ("CAPEX_TOT", "Capex incl. investment property (C)", "val")]
+        ratios = ratios + [("Net debt / EBITDA (x; 9M EBITDA annualised)", "NET_DEBT", "EBITDA_C", "ann")]
+    else:
+        rows = [("TOI", "Total operating income (TOI)", "val"), ("TOI", "  growth YoY", "growth"),
+                ("NSCI", "Net special commission / financing income", "val"), ("FEES_NET", "Net fee & commission income", "val"),
+                ("OTHER_OI", "Other operating income (C)", "val"), ("OPEX_PRE", "Operating expenses before impairment", "val"),
+                ("PPOP", "Pre-provision operating profit (C)", "val"), ("IMPAIR_TOTAL", "Impairment charges (total)", "val"),
+                ("IMPAIR_FIN", "  credit-loss line on the income statement", "val"), ("ECL_LOANS", "  ECL on loans and financing (note basis)", "val"), ("NI_ATTR", "Net profit attributable to shareholders", "val"),
+                ("NI_ATTR", "  growth YoY", "growth"), ("TA", "Total assets (period-end)", "val"),
+                ("LOANS", "Net financing (period-end)", "val"), ("DEPOSITS", "Customer deposits (period-end)", "val"),
+                ("EQ_ATTR", "Equity attributable incl. Tier 1 sukuk", "val"), ("T1_SUKUK", "Tier 1 sukuk (period-end)", "val"),
+                ("T1_COST", "Tier 1 sukuk distributions", "val"), ("EQ_ORD", "Ordinary equity (C)", "val")]
+        ratios = [("Cost-to-income", "OPEX_PRE", "TOI", False), ("ROE on ordinary equity (YTD annualised)", "NI_ATTR-T1_COST", "EQ_ORD", True),
+                  ("ROA (YTD annualised)", "NI_ATTR", "TA", True), ("Cost of risk, bp (ECL on loans; YTD annualised)", "ECL_LOANS", "LOANS", True),
+                  ("NSCI / avg assets (YTD annualised)", "NSCI", "TA", True), ("Net fees / TOI", "FEES_NET", "TOI", False),
+                  ("Loans / deposits", "LOANS", "DEPOSITS", False)]
+    return rows, ratios
+
+
+PCOL = {"FY2021": "B", "FY2022": "C", "FY2023": "D", "FY2024": "E", "FY2025": "F", "9M2025": "I", "9M2026": "J"}
+OPENING = {"FY2022": "FY2021", "FY2023": "FY2022", "FY2024": "FY2023", "FY2025": "FY2024", "9M2025": "FY2024", "9M2026": "FY2025"}
+
+
+RK_OF = {}
+METRIC_NAMES = {}   # metric code -> plain name (config/metrics.csv), for client text
+
+
+def orig_shown(x):
+    """The originally reported value is shown only when it comes from an earlier filing and differs from the value used."""
+    o, v = x.get("original_value"), x.get("value_sar_m")
+    if o in ("", None) or v in ("", None) or x.get("original_source", "") in ("", x.get("source_id", "")):
+        return False
+    try:
+        return abs(float(o) - float(v)) > 0.0005
+    except ValueError:
+        return False
+
+
+def pretty_src(sid):
+    """Archive file name -> readable source: '2025 Annual PDF (filed 2026-02-17)'."""
+    fn = (sid or "").split("/")[-1]
+    m = re.match(r"(\d{4})_(Annual|Q1|Q2|Q3|Q4)_filed(\d{4}-\d{2}-\d{2})[^.]*\.(pdf|xls)$", fn)
+    if not m:
+        return fn
+    y, l, d, ext = m.groups()
+    return f"{y} {l} {'PDF' if ext == 'pdf' else 'XBRL'} (filed {d})"
+
+
+def client_text(x):
+    """Rewrite analyst working notes into client language: no internal process words, file names or metric codes."""
+    if not isinstance(x, str) or not x:
+        return x
+    rules = [
+        (r"\bOVERRIDE:\s*", "Taken from the PDF statements: "),
+        (r"Missing in (?:our|the XBRL-derived) data[;.,]?\s*", "Not in the exchange's XBRL file; "),
+        (r"\bOur figure\b", "The XBRL figure"), (r"\bour figure\b", "the XBRL figure"),
+        (r"\bOur (?=[-(]?\d)", "The XBRL value "), (r"\bour (?=[-(]?\d)", "the XBRL value "),
+        (r"\bour data\b", "the XBRL data"), (r"\bOur data\b", "The XBRL data"),
+        (r"XBRL-derived (?:value|data|figure)", "XBRL value"),
+        (r"\bthe brief\b", "our definition"), (r"\bThe brief\b", "Our definition"),
+        (r"\b[Ss]tage [AB]\b(?: overrides?)?", "the page check"), (r",?\s*REITs part \d\b", ""),
+        (r"Restatement/reclassification note:\s*", "Restated in a later filing: "),
+        (r"\boverrides?\b", "corrections"), (r"\bOverrides?\b", "Corrections"),
+        (r"\bR chip\b", "R (restated) mark"), (r"\b[A-Za-z_]*reasons_\d{4}\.csv\b", "the Restatements sheet"),
+        (r"\boneoffs_\d{4}\.csv\b", "the One_offs sheet"), (r"\bdataset\.json\b", "the tables"), (r"\bfacts\.csv\b", "the Data sheet"),
+        (r"\bbrief section \d\b", "the one-off definition"), (r"\blatest-restated rule\b", "latest restated figures"),
+        (r"\bone-off rule\b", "one-off definition"), (r"\b[Cc]ompany narratives?\b", "company pages"),
+        (r"\bevidence files?\b", "company filings"), (r"\bnarratives\b", "company pages"),
+        (r"\bSR (?=[\d(])", "SAR "), (r"\bYtd\b", "YTD"),
+    ]
+    for a, b in rules:
+        x = re.sub(a, b, x)
+    if METRIC_NAMES:
+        x = re.sub(r"\b(" + "|".join(sorted(map(re.escape, METRIC_NAMES), key=len, reverse=True)) + r")\b",
+                   lambda m: (lambda nm: nm if nm[:2].isupper() else nm[0].lower() + nm[1:])(METRIC_NAMES[m.group(1)]) if m.group(1) not in ("REV",) else "revenue", x)
+    return re.sub(r"\s{2,}", " ", x).strip()
+UNIT = ["sector"]   # "group" for sets whose groups are not exchange sectors (guide: group_word)
+OVERVIEW_NOTE = [""]   # guide: overview_note
+HAS_REIT = [False]   # any REIT template in the set (REIT wording in client text)
+
+
+def build_overview_banks(wb, ws, ds, comp_sheets, cfg_all=None):
+    """Bank variant of the Overview: income, efficiency, returns, credit cost and funding, linked to the bank pages."""
+    cols = [UNIT[0].capitalize(), "Bank", "Ticker", "Total operating income FY2025 (SAR m)", "TOI growth FY2025", "TOI CAGR 2022–25",
+            "Cost-to-income FY2025", "ROE on ordinary equity FY2025", "Cost of risk FY2025 (bp)", "Loans / deposits FY2025",
+            "Net profit FY2025 (SAR m)", "Net profit growth FY2025", "TOI growth 9M 2026", "Net profit 9M 2026 (SAR m)", "Net profit growth 9M 2026"]
+    header_row(ws, 5, cols)
+    src = {4: ("v", "TOI", "F"), 5: ("g", "TOI", "F"), 6: ("v", "TOI", "G"), 7: ("x", "CI", "F"), 8: ("x", "ROE", "F"), 9: ("x", "COR", "F"),
+           10: ("x", "LDR", "F"), 11: ("v", "NI_ATTR", "F"), 12: ("g", "NI_ATTR", "F"), 13: ("v", "TOI", "K"), 14: ("v", "NI_ATTR", "J"),
+           15: ("v", "NI_ATTR", "K")}
+    fmts = [None, None, None, NUM, PCT, PCT, PCT, PCT, BP, PCT, NUM, PCT, PCT, NUM, PCT]
+    BANK_GKEY = {5: "TOI|FY2025", 12: "NI_ATTR|FY2025", 13: "TOI|9M2026", 15: "NI_ATTR|9M2026"}
+    tagw = {}   # columns widened to fit a tag
+    r = 6
+    for sector, S in ds.items():
+        for t in S["tickers"]:
+            c = S["companies"][t]
+            ser, g, ra = c["series"], c["growth"], c["ratios"]
+            sv = lambda m, p: (ser.get(m, {}).get(p) or {}).get("v")
+            vals = [S["config"].get("name", sector), c["name"], t, sv("TOI", "FY2025"), g.get("TOI", {}).get("FY2025/FY2024"),
+                    g.get("TOI", {}).get("CAGR_2022_2025"), ra.get("CI", {}).get("FY2025"), ra.get("ROE", {}).get("FY2025"),
+                    ra.get("COR", {}).get("FY2025"), ra.get("LDR", {}).get("FY2025"), sv("NI_ATTR", "FY2025"),
+                    g.get("NI_ATTR", {}).get("FY2025/FY2024"), g.get("TOI", {}).get("9M2026/9M2025"), sv("NI_ATTR", "9M2026"),
+                    g.get("NI_ATTR", {}).get("9M2026/9M2025")]
+            ccfg = ((cfg_all or {}).get(sector, {}).get("constituents") or {}).get(t, {})
+            gn = ccfg.get("growth_notes", {})   # a visible tag and a comment on a growth figure (e.g. a base effect)
+            flag = ccfg.get("overview_flag")    # a known distortion of the 9M comparison: " *" on the 9M columns
+            for i, (v, fm) in enumerate(zip(vals, fmts), start=1):
+                lk = None
+                if t in CROW and i in src:
+                    sh, vrows, grows, xrows = CROW[t]
+                    kind, code, col = src[i]
+                    row = {"v": vrows, "g": grows, "x": xrows}[kind].get(code)
+                    if row:
+                        lk = f"=IF('{sh}'!{col}{row}=\"\",\"\",'{sh}'!{col}{row})"
+                cell = ws.cell(row=r, column=i, value=lk if lk else v)
+                cell.font = f(size=9)
+                tg = " *" if flag and i >= 13 else ""
+                g = gn.get(BANK_GKEY.get(i, "-"))
+                if g and g.get("tag"):
+                    tg += f' ({g["tag"]})'
+                    tagw[i] = max(tagw.get(i, 0), 7 + len(tg))
+                if fm:
+                    cell.number_format = fm if not tg else ";".join(f'{x}"{tg}"' for x in fm.split(";")) + f';@"{tg}"'
+                tips = ([flag] if flag and i >= 13 else []) + ([g["text"]] if g else [])
+                if tips and v is not None:
+                    cell.comment = Comment(" ".join(tips), "analysis")
+            ws.cell(row=r, column=2).hyperlink = f"#'{comp_sheets[t]}'!A1"
+            ws.cell(row=r, column=2).font = f(color="0563C1", underline="single", size=9)
+            r += 1
+    for i, w in enumerate([12, 30, 8, 15, 11, 11, 12, 13, 12, 12, 13, 12, 12, 13, 12], start=1):
+        ws.column_dimensions[get_column_letter(i)].width = max(w, tagw.get(i, 0))
+    ws.freeze_panes = "D6"
+    ws.auto_filter.ref = f"A5:{get_column_letter(len(cols))}{r - 1}"
+    if OVERVIEW_NOTE[0]:
+        ws.merge_cells(start_row=r + 1, start_column=1, end_row=r + 1, end_column=len(cols))
+        c = ws.cell(row=r + 1, column=1, value=OVERVIEW_NOTE[0])
+        c.alignment = Alignment(wrap_text=True, vertical="top")
+        c.font = f(size=9)
+        width = sum(ws.column_dimensions[get_column_letter(i)].width or 8.43 for i in range(1, len(cols) + 1))
+        ws.row_dimensions[r + 1].height = max(43, 12 * (-(-len(OVERVIEW_NOTE[0]) // int(width))) + 7)
+    return ws
+
+
+def build_overview(wb, ds, comp_sheets, cfg_all=None):
+    """One row per company: size, growth, margins, returns and leverage side by side (values from the dataset that
+    the company sheets reproduce with formulas)."""
+    ws = wb.create_sheet("Overview", 2)
+    any_reit = any(S["config"].get("template") == "reit" for S in ds.values())
+    title(ws, "Overview: all companies side by side (FY2025 and 9M 2026)",
+          "Each value is a formula linked to the company sheet (click a name to open it), so it follows any change there. "
+          + ("Operating companies show EBITDA margin and net debt / EBITDA; REITs show FFO margin and loan to value instead. " if any_reit else "")
+          + "n.m. = not meaningful (see How_to_read); blank = not available. 9M 2026 is compared only with 9M 2025.")
+    rt = (lambda s: s) if any_reit else (lambda s: s.split(" (REIT")[0].replace("; REIT: FFO", ""))
+    if ds and all(S["config"].get("template") == "bank" for S in ds.values()):
+        return build_overview_banks(wb, ws, ds, comp_sheets, cfg_all)
+    cols = [UNIT[0].capitalize(), "Company", "Ticker", "Revenue FY2025 (SAR m)", "Revenue growth FY2025", "Revenue CAGR 2022–25", rt("EBITDA margin FY2025 (REIT: FFO margin)"),
+            "Net margin FY2025", "ROE FY2025", rt("Net debt / EBITDA FY2025 (REIT: LTV)"), "Net profit FY2025 (SAR m)",
+            rt("Free cash flow FY2025 (SAR m; REIT: FFO)"), "Revenue growth 9M 2026", "Net profit 9M 2026 (SAR m)", "Net profit growth 9M 2026"]
+    ytd_col = any(t in SHORT_YTD for S in ds.values() for t in S["tickers"])   # some year-to-date is not January to September
+    if ytd_col:
+        cols = cols + ["YTD period of the 9M 2026 columns"]
+    header_row(ws, 5, cols)
+    tagw = {}   # columns widened to fit a tag
+    r = 6
+    for sector, S in ds.items():
+        reit = S["config"].get("template") == "reit"
+        for t in S["tickers"]:
+            c = S["companies"][t]
+            ser, g, ra = c["series"], c["growth"], c["ratios"]
+            def sv(m, p):
+                return (ser.get(m, {}).get(p) or {}).get("v")
+            vals = [S["config"].get("name", sector), c["name"], t, sv("REV", "FY2025"), g.get("REV", {}).get("FY2025/FY2024"),
+                    g.get("REV", {}).get("CAGR_2022_2025"), ra.get("FFO_M" if reit else "EBITDA_M", {}).get("FY2025"),
+                    ra.get("NET_M", {}).get("FY2025"), ra.get("ROE", {}).get("FY2025"), ra.get("LTV" if reit else "ND_EBITDA", {}).get("FY2025"),
+                    sv("NI_ATTR", "FY2025"), sv("FFO" if reit else "FCF", "FY2025"), g.get("REV", {}).get("9M2026/9M2025"), sv("NI_ATTR", "9M2026"), g.get("NI_ATTR", {}).get("9M2026/9M2025")]
+            fmts = [None, None, None, NUM, PCT, PCT, PCT, PCT, PCT, (PCT if reit else XF), NUM, NUM, PCT, NUM, PCT]
+            # the company-sheet cell behind each column: (kind, code, column); None = no such cell (value kept as is)
+            src = {4: ("v", "REV", "F"), 5: ("g", "REV", "F"), 6: ("v", "REV", "G"), 7: ("x", "FFO_M" if reit else "EBITDA_M", "F"),
+                   8: ("x", "NET_M", "F"), 9: ("x", "ROE", "F"), 10: ("x", "LTV" if reit else "ND_EBITDA", "F"), 11: ("v", "NI_ATTR", "F"),
+                   12: ("v", "FFO" if reit else "FCF", "F"), 13: ("v", "REV", "K"), 14: ("v", "NI_ATTR", "J"), 15: ("v", "NI_ATTR", "K")}
+            def link(i):
+                if t not in CROW or i not in src:
+                    return None
+                sh, vrows, grows, xrows = CROW[t]
+                kind, code, col = src[i]
+                row = {"v": vrows, "g": grows, "x": xrows}[kind].get(code)
+                if not row:
+                    return None
+                ref = f"'{sh}'!{col}{row}"
+                return f'=IF({ref}="","",{ref})'
+            gn = ((cfg_all or {}).get(sector, {}).get("constituents") or {}).get(t, {}).get("growth_notes", {})
+            # n.m. where the company sheet shows n.m.: the inputs exist but the ratio or growth is not meaningful
+            # (blank stays "not available")
+            isn = lambda *mp: all(isinstance(sv(m, q), (int, float)) for m, q in mp)
+            mb = "REV_M" if sv("REV_M", "FY2025") is not None else "REV"
+            need = {4: isn(("REV", "FY2025"), ("REV", "FY2024")),
+                    5: isn(*[("REV", q) for q in FY]),
+                    6: isn(("FFO" if reit else "EBITDA_C", "FY2025"), (mb, "FY2025")),
+                    7: isn(("NI_ATTR", "FY2025"), (mb, "FY2025")),
+                    8: isn(("NI_ATTR", "FY2025"), ("EQ_ATTR", "FY2025"), ("EQ_ATTR", "FY2024")),
+                    9: isn(("DEBT", "FY2025"), ("TA", "FY2025")) if reit else isn(("NET_DEBT", "FY2025"), ("EBITDA_C", "FY2025")),
+                    12: isn(("REV", "9M2026"), ("REV", "9M2025")),
+                    14: isn(("NI_ATTR", "9M2026"), ("NI_ATTR", "9M2025"))}
+            for i, ok in need.items():
+                if vals[i] is None and ok:
+                    vals[i] = "n.m."
+            ccfg = ((cfg_all or {}).get(sector, {}).get("constituents") or {}).get(t, {})
+            tag, tip = "", []
+            if t in SHORT_YTD and t in YTD_END:   # a year-to-date ending on another date (e.g. nine months to 30 June)
+                tag = f" ({SHORT_YTD[t]}M to {YTD_END[t][1]})"
+                tip.append(f"{SHORT_YTD[t]} months to {YTD_END[t][0]} 2026 against the same {SHORT_YTD[t]} months a year earlier (the fiscal year does not end in December), "
+                           f"not January to September; left out of the {UNIT[0]}'s 9M totals.")
+            elif t in SHORT_YTD:   # a short year-to-date (e.g. March year-end): labelled, never read as nine months
+                tag = f" ({SHORT_YTD[t]}M to Sep)"
+                tip.append(f"{SHORT_YTD[t]} months to 30 September 2026 against the same {SHORT_YTD[t]} months of 2025 (the fiscal year does not end in December), "
+                           f"not nine months; left out of the {UNIT[0]}'s 9M totals.")
+            if ccfg.get("overview_flag"):   # a known distortion of this company's 9M comparison (see the note under the table)
+                tag += " *"
+                tip.append(ccfg["overview_flag"])
+            for i, (v, fm) in enumerate(zip(vals, fmts), start=1):
+                lk = link(i)
+                cell = ws.cell(row=r, column=i, value=lk if lk else v)
+                cell.font = f(size=9)
+                tg = tag if i >= 13 else ""
+                g = gn.get({5: "REV|FY2025", 13: "REV|9M2026", 15: "NI_ATTR|9M2026"}.get(i, "-"))
+                if g and g.get("tag"):
+                    tg += f' ({g["tag"]})'
+                    tagw[i] = max(tagw.get(i, 0), 7 + len(tg))
+                if fm and (lk or isinstance(v, (int, float))):
+                    cell.number_format = fm if not tg else ";".join(f'{x}"{tg}"' for x in fm.split(";")) + f';@"{tg}"'
+                tips = (tip if i >= 13 else []) + ([g["text"]] if g else [])
+                if tips and v is not None:
+                    cell.comment = Comment(" ".join(tips), "analysis")
+            if ytd_col:   # the period behind the 9M 2026 columns in words, so it reads without the number-format tag
+                if t in SHORT_YTD:
+                    per = f"{SHORT_YTD[t]}M to {YTD_END[t][1] if t in YTD_END else 'Sep'} (not in the {UNIT[0]}'s 9M totals)"
+                elif sv("REV", "9M2026") is None and sv("NI_ATTR", "9M2026") is None:
+                    per = "none (no 2026 filing)"
+                else:
+                    per = "9M to Sep"
+                ws.cell(row=r, column=len(cols), value=per).font = f(size=9)
+            ws.cell(row=r, column=2).hyperlink = f"#'{comp_sheets[t]}'!A1"
+            ws.cell(row=r, column=2).font = f(color="0563C1", underline="single", size=9)
+            r += 1
+    wide = any(g.get("tag") for c0 in (cfg_all or {}).values() if isinstance(c0, dict) for x in (c0.get("constituents") or {}).values() for g in (x.get("growth_notes") or {}).values())
+    for i, w in enumerate([22, 30, 8, 14, 12, 12, 14, 11, 11, 14, 13, 14, 12, 13, 18 if wide else 12] + ([30] if ytd_col else []), start=1):
+        ws.column_dimensions[get_column_letter(i)].width = max(w, tagw.get(i, 0))   # a tagged column is widened to fit its tag
+    ws.freeze_panes = "D6"
+    ws.auto_filter.ref = f"A5:{get_column_letter(len(cols))}{r - 1}"
+    if OVERVIEW_NOTE[0]:   # a note under the table (e.g. treatments that affect comparability), one merged row
+        ws.merge_cells(start_row=r + 1, start_column=1, end_row=r + 1, end_column=len(cols))
+        c = ws.cell(row=r + 1, column=1, value=OVERVIEW_NOTE[0])
+        c.alignment = Alignment(wrap_text=True, vertical="top")
+        c.font = f(size=9)
+        # about one 9pt character per unit of merged column width; 12pt per wrapped line, at least the old 43pt
+        width = sum(ws.column_dimensions[get_column_letter(i)].width or 8.43 for i in range(1, len(cols) + 1))
+        lines = -(-len(OVERVIEW_NOTE[0]) // int(width))
+        ws.row_dimensions[r + 1].height = max(43, 12 * lines + 7)
+    return ws
+
+
+def build_company(wb, sector, t, cfg, ds, narr, adj_rows, facts_idx, sheetname, sector_sheet):
+    ws = wb.create_sheet(sheetname)
+    cinfo = ds["companies"][t]
+    top = cfg["top_line"]
+    yl = cfg.get("ytd_label", "9M")   # REIT group: H1 (half-yearly fund reports)
+    # year-end month: from the FY2025 top-line fact; a company read only from PDFs has no period_end, so config "fy_end" (month) is used
+    fy_end = ((facts_idx.get((t, "FY2025", top)) or {}).get("period_end", "")
+              or ("2025-%s-31" % cfg["constituents"].get(t, {}).get("fy_end", "12")))
+    ytd_m = {p: int(float((facts_idx.get((t, p, top)) or {}).get("period_months") or 9)) for p in ("9M2025", "9M2026")}
+    # true length of every period column: 9M slots as above; a short financial year (e.g. a 9-month transition year) is annualised too
+    pmon = dict(ytd_m, **{p: int(float((facts_idx.get((t, p, top)) or {}).get("period_months") or 12)) for p in ("FY2022", "FY2023", "FY2024", "FY2025")})
+    MON = {"03": "31 Mar", "06": "30 Jun", "07": "31 Jul", "09": "30 Sep", "12": "31 Dec"}
+    fye_txt = MON.get(fy_end[5:7], fy_end[5:])
+    ytd_txt = (f"2026 YTD column = the {ytd_m['9M2026']} months to {YTD_END[t][0]} 2026 (fiscal year ends {fye_txt}; FY columns = fiscal years shown under the calendar year holding most of their months) vs the same months a year earlier; left out of sector 9M totals" if t in YTD_END else
+               "2026 YTD = 9M (1 Jan–30 Sep 2026) vs 9M 2025" if ytd_m["9M2026"] == 9 else
+               "2026 YTD = H1 (1 Jan–30 Jun 2026) vs H1 2025 (half-yearly fund reports)" if ytd_m["9M2026"] == 6 and yl == "H1" else
+               f"2026 YTD column = the {ytd_m['9M2026']} months to 30 Sep 2026 (fiscal year ends {fye_txt}; FY columns = fiscal years shown under the calendar year holding most of their months); left out of sector 9M totals")
+    title(ws, f'{cinfo["name"]} ({t}) · {cfg.get("name", sector)} · {cinfo["sub_industry"]}',
+          f'Legal name in filings: {cinfo["legal_name"]} · Year-end {fye_txt} · SAR million unless stated · '
+          f'{ytd_txt}, never compared with full years.')
+    c = ws["C3"]; c.value = f"◀ {sector} {UNIT[0]}"; c.hyperlink = f"#'{sector_sheet}'!A1"; c.font = f(color="0563C1", underline="single", size=9)
+    ws.column_dimensions["A"].width = 46
+    for col in "BCDEFGIJK":
+        ws.column_dimensions[col].width = 12
+    ws.column_dimensions["H"].width = 2
+    ws.column_dimensions["L"].width = 60
+    r = 5
+    r = section(ws, r, "A. Annual trends and comparable 2026 YTD (SAR m)")
+    ccfg = cfg["constituents"].get(t, {})
+    pl = ccfg.get("period_labels", {})   # short or non-calendar years are labelled in the column header
+    hdr = [pl.get("FY2021", "FY2021 (opening)")] + [pl.get(p, p if pmon.get(p, 12) == 12 else f"{p} ({pmon[p]}m)") for p in ("FY2022", "FY2023", "FY2024", "FY2025")]
+    def plab(p):   # year-to-date column label: a short year-to-date (March year-end) is named by its months, e.g. "6M to Sep 2026"
+        if p in YTD and t in SHORT_YTD:
+            return pl.get(p) or f"{SHORT_YTD[t]}M to {YTD_END.get(t, ('', 'Sep'))[1]} {p[2:]}"
+        return f"{yl} {p[2:]}" if p in YTD else p
+    def ptxt(x):   # period codes inside narrative and register text for this company
+        x = str(x or "")
+        for p in YTD:
+            if t in SHORT_YTD:
+                x = x.replace(p, plab(p))
+        return x
+    header_row(ws, r, ["Metric"] + hdr + ["CAGR 2022–25", "", plab("9M2025"), plab("9M2026"), "YTD change", f"Basis / provenance (FY2025 · {plab('9M2026')})"])
+    ws.cell(row=r, column=8).fill = PatternFill(None)
+    r += 1
+    rows, ratios = company_rows(sector)
+    if TPL.get(sector) in ("corporate", "reit"):
+        # the company ratios mirror the group sheet's ratio list (config), on revenue (REV_M = REV outside Energy;
+        # in Energy the margin base keeps Aramco's other income related to sales)
+        ratios = []
+        for rk0, spec in cfg["ratios"].items():
+            den = spec[1].replace("avg:", "").replace("ann:", "")
+            if sector != "Energy":
+                den = den.replace("REV_M", "REV")
+            ratios.append((spec[2], spec[0], den, True if spec[1].startswith("avg:") else ("ann" if spec[1].startswith("ann:") else False)))
+            RK_OF[spec[2]] = rk0
+    rowmap, growmap, ratmap = {}, {}, {}
+    cnotes = ccfg.get("cell_notes", {})
+    gnotes = ccfg.get("growth_notes", {})   # "CODE|period" -> {"tag": short visible tag, "text": comment}: e.g. growth from a low base
+    def gtag(cell, key):
+        g = gnotes.get(key)
+        if g:
+            cell.comment = Comment(g["text"], "analysis")
+            if g.get("tag"):
+                cell.number_format = ";".join(f'{x}" ({g["tag"]})"' for x in PCT.split(";")) + f';@" ({g["tag"]})"'
+                ws.column_dimensions[cell.column_letter].width = max(ws.column_dimensions[cell.column_letter].width or 12, 18)
+    for code, label, kind in rows:
+        has = any((t, p, code) in facts_idx for p in PCOL)
+        if not has and code in ("OIRS", "REV_M", "GP", "T1_COST", "T1_SUKUK", "DEBT", "LEASE_LIAB", "CASH", "NET_DEBT", "FFO", "DIST", "NAV_FV",
+                                "ST_DEP", "IP_CAPEX", "CAPEX_TOT"):
+            continue
+        ws.cell(row=r, column=1, value=label).font = f(kind == "val" and not label.startswith("  "), size=9)
+        if kind == "val":
+            rowmap[code] = r
+            for p, col in PCOL.items():
+                if p == "FY2021" and code not in ("TA", "EQ_ATTR", "LOANS", "EQ_ORD", "T1_SUKUK", "DEPOSITS", "TE", "CASH", "ST_DEP", "DEBT", "LEASE_LIAB", "NET_DEBT", "NAV_FV"):
+                    ws[f"{col}{r}"].fill = OPEN_FILL
+                    continue
+                cell = ws[f"{col}{r}"]
+                cell.value = lookup(sdisp(t, f"{t}-{p}-{code}"))
+                cell.number_format = NUM
+                cell.font = f(color=GREEN, size=9)
+                if p.startswith("9M"):
+                    cell.fill = YTD_FILL
+                if p == "FY2021":
+                    cell.fill = OPEN_FILL
+                fx = facts_idx.get((t, p, code))
+                if fx and (fx["provenance"] in ("R", "C") or fx.get("note")):
+                    txt = {"R": "Restated comparative used", "C": "Calculated"}.get(fx["provenance"], "")
+                    if fx["provenance"] == "R" and orig_shown(fx):
+                        txt += f' (originally {float(fx["original_value"]):,.1f} in {pretty_src(fx["original_source"])})'
+                    if fx["provenance"] == "C":
+                        txt += f': {fx["location"]}'
+                    if fx.get("note"):
+                        txt += " " + fx["note"]
+                    cell.comment = Comment(client_text(txt)[:900], "analysis")
+            if any(f"{t}|{y}" in ds["sector"].get("short_fy", {}) for y in ("FY2022", "FY2023", "FY2024", "FY2025")):
+                ws[f"G{r}"] = "n.m."   # the FY2022–FY2025 span includes a short financial year, so it is not three years
+                ws[f"G{r}"].comment = Comment("Not meaningful: FY2022–FY2025 includes a short financial year, so the span is not three years (see the company's data notes).", "analysis")
+            else:
+                ws[f"G{r}"] = f'=IF(AND(ISNUMBER(F{r}),ISNUMBER(C{r})),IF(AND(C{r}>=10,F{r}>0),(F{r}/C{r})^(1/3)-1,"n.m."),"")'
+            ws[f"G{r}"].number_format = PCT
+            ws[f"K{r}"] = growth_formula(f"J{r}", f"I{r}")
+            ws[f"K{r}"].number_format = PCT
+            ws[f"K{r}"].fill = YTD_FILL
+            gtag(ws[f"K{r}"], f"{code}|9M2026")
+            prov = []
+            for p in ("FY2025", "9M2026"):
+                fx = facts_idx.get((t, p, code))
+                if fx:
+                    loc = fx.get("pdf_pages") and f'PDF p.{fx["pdf_pages"]}' or fx["location"]
+                    prov.append(f'{pdisp(t, p)}: {fx["provenance"]} · {pretty_src(fx["source_id"])} · {loc}')
+            ws[f"L{r}"] = " | ".join(prov)
+            ws[f"L{r}"].font = f(color=GREY, size=8)
+        else:
+            vr = rowmap[code]
+            growmap[code] = r
+            for p in ("FY2023", "FY2024", "FY2025"):
+                prev = {"FY2023": "FY2022", "FY2024": "FY2023", "FY2025": "FY2024"}[p]
+                sf = ds["sector"].get("short_fy", {})
+                if f"{t}|{p}" in sf or f"{t}|{prev}" in sf:
+                    ws[f"{PCOL[p]}{r}"] = "n.m."   # short financial year after a year-end change
+                    ws[f"{PCOL[p]}{r}"].comment = Comment("Not meaningful: one of the two years is a short financial year after a year-end change (see the company's data notes).", "analysis")
+                    continue
+                ws[f"{PCOL[p]}{r}"] = growth_formula(f"{PCOL[p]}{vr}", f"{PCOL[prev]}{vr}")
+                ws[f"{PCOL[p]}{r}"].number_format = PCT
+                gtag(ws[f"{PCOL[p]}{r}"], f"{code}|{p}")
+            for col in "CDEFGIJK":
+                ws[f"{col}{r}"].font = f(italic=True, size=9)
+        r += 1
+        if kind == "val" and code == "NET_DEBT" and "ST_DEP" in rowmap and any(
+                (facts_idx.get((t, p, "ST_DEP")) or {}).get("value_sar_m") not in ("", None) for p in PCOL):
+            # memo: net debt before deducting short-term deposits (deposits held outside cash can carry most of a net cash position)
+            nd, sd = rowmap["NET_DEBT"], rowmap["ST_DEP"]
+            ws.cell(row=r, column=1, value="  Net debt before short-term deposits (memo: net debt + deposits)").font = f(italic=True, size=9)
+            for p, col in PCOL.items():
+                c = ws[f"{col}{r}"]
+                c.value = f'=IF(ISNUMBER({col}{nd}),{col}{nd}+N({col}{sd}),"")'
+                c.number_format = NUM
+                c.font = f(italic=True, size=9)
+                if p.startswith("9M"):
+                    c.fill = YTD_FILL
+                if p == "FY2021":
+                    c.fill = OPEN_FILL
+            ws[f"L{r}"] = "Memo only: the headline net debt deducts short-term deposits, as for every company."
+            ws[f"L{r}"].font = f(color=GREY, size=8)
+            r += 1
+    r += 1
+    ws.cell(row=r, column=1, value="Ratios (calculated from the rows above; averages = (opening + closing) ÷ 2)").font = f(True, size=9)
+    r += 1
+    for label, num, den, avg in ratios:
+        if "-" in num:
+            a, b = num.split("-")
+            if a not in rowmap:
+                continue
+            numexpr = lambda col, a=a, b=b: (f"({col}{rowmap[a]}-N({col}{rowmap[b]}))" if b in rowmap else f"{col}{rowmap[a]}")
+        else:
+            if num not in rowmap:
+                continue
+            numexpr = lambda col, num=num: f"{col}{rowmap[num]}"
+        if den not in rowmap:
+            continue
+        # a short year-to-date is annualised from its own months: say so in the label (e.g. "6M EBITDA annualised")
+        ws.cell(row=r, column=1, value=label.replace("9M", f"{SHORT_YTD[t]}M") if t in SHORT_YTD else label).font = f(size=9)
+        # ratio key for the Overview links: the config ratio with the same numerator and denominator (bank pages use their own labels)
+        pair = {(sp[0], sp[1].replace("avg:", "").replace("ann:", "")): k0 for k0, sp in (cfg.get("ratios") or {}).items()}
+        ratmap[RK_OF.get(label) or pair.get((num, den), label)] = r
+        for p in ["FY2022", "FY2023", "FY2024", "FY2025", "9M2025", "9M2026"]:
+            col = PCOL[p]
+            n = numexpr(col)
+            ann = f"*12/{pmon[p]}" if pmon[p] != 12 and avg is True else ""
+            if avg == "ann":
+                d = f"({col}{rowmap[den]}" + (f"*12/{pmon[p]})" if pmon[p] != 12 else ")")
+                cond = f"AND(ISNUMBER({col}{rowmap[den]}),ISNUMBER({col}{rowmap[num]}))"
+                bk = "REV_M" if "REV_M" in rowmap else ("REV" if "REV" in rowmap else None)
+                # n.m. when (annualised) EBITDA is below SAR 10m, or below 1% of revenue (close to zero for the company's size)
+                small = f"OR({d}<10,AND(N({col}{rowmap[bk]})>0,{col}{rowmap[den]}<0.01*N({col}{rowmap[bk]})))" if bk else f"{d}<10"   # N(): AND/OR evaluate every argument, so a blank base must not raise #VALUE!
+                ws[f"{col}{r}"] = f'=IF({cond},IF({small},"n.m.",{n}/{d}),"")'
+                ws[f"{col}{r}"].number_format = XF
+                ws[f"{col}{r}"].font = f(size=9)
+                if p.startswith("9M"):
+                    ws[f"{col}{r}"].fill = YTD_FILL
+                continue
+            if avg:
+                oc = PCOL[OPENING[p]]
+                d = f"AVERAGE({col}{rowmap[den]},{oc}{rowmap[den]})"
+                cond = f"AND(ISNUMBER({col}{rowmap[den]}),ISNUMBER({oc}{rowmap[den]}),ISNUMBER({col}{rowmap[num.split('-')[0]]}))"
+            else:
+                d = f"{col}{rowmap[den]}"
+                cond = f"AND(ISNUMBER({col}{rowmap[den]}),ISNUMBER({col}{rowmap[num.split('-')[0]]}))"
+            if den == "LOANS" and num == "ECL_LOANS":
+                ws[f"{col}{r}"] = f'=IF({cond},IF({d}<>0,{n}{ann}/{d}*10000,""),"")'
+                ws[f"{col}{r}"].number_format = BP
+                ws[f"{col}{r}"].font = f(size=9)
+                if p.startswith("9M"):
+                    ws[f"{col}{r}"].fill = YTD_FILL
+                continue
+            if den in ("REV", "REV_M", "TOI") and not avg:
+                ws[f"{col}{r}"] = f'=IF({cond},IF({d}<10,"n.m.",{n}{ann}/{d}),"")'
+            elif avg:
+                ws[f"{col}{r}"] = f'=IF({cond},IF({d}<=0,"n.m.",{n}{ann}/{d}),"")'
+            else:
+                ws[f"{col}{r}"] = f'=IF({cond},IF({d}<>0,{n}{ann}/{d},""),"")'
+            ws[f"{col}{r}"].number_format = PCT2 if den in ("LOANS", "TA") else PCT
+            ws[f"{col}{r}"].font = f(size=9)
+            if p.startswith("9M"):
+                ws[f"{col}{r}"].fill = YTD_FILL
+            note = cnotes.get(f"{RK_OF.get(label, '')}|{p}")
+            if note:
+                ws[f"{col}{r}"].comment = Comment(note, "analysis")
+        # the multiple has its own branch above; attach its notes too
+        for p in ["FY2022", "FY2023", "FY2024", "FY2025", "9M2025", "9M2026"]:
+            note = cnotes.get(f"{RK_OF.get(label, '')}|{p}")
+            if note and avg == "ann":
+                ws[f"{PCOL[p]}{r}"].comment = Comment(note, "analysis")
+        r += 1
+    ws.cell(row=r, column=1, value="* Other income related to sales (Aramco only) is government compensation for regulated domestic prices. It is inside operating income, EBITDA and profit, so margins use revenue plus this income; revenue growth and sector totals use IFRS revenue." if sector == "Energy" else "").font = f(italic=True, color=GREY, size=8)
+    r += 2
+
+    # ---------------- B. growth bridge
+    r = section(ws, r, f"B. Reported vs like-for-like growth of {cfg['top_line_name'].lower()} (percentage points of prior-period {cfg['top_line_name'].lower()})")
+    comps = [f"{a}/{b}" for a, b in PAIRS]
+    yl_c = f"{SHORT_YTD[t]}M" if t in SHORT_YTD else yl
+    header_row(ws, r, ["Bridge step", "FY23 vs FY22", "FY24 vs FY23", "FY25 vs FY24", f"{yl_c}26 vs {yl_c}25"], start_col=1)
+    ws.cell(row=r, column=6, value="Adjustment basis (see Adjustments sheet)").font = f(True, size=9)
+    r += 1
+    toprow = rowmap.get(top)
+    colpairs = [("D", "C"), ("E", "D"), ("F", "E"), ("J", "I")]
+    steps = [("perimeter", "Perimeter (acquisitions / disposals)"), ("fx", "FX translation"),
+             ("hyperinflation", "Hyperinflation (IAS 29)"), ("accounting_other", "Accounting / presentation / other"),
+             ("new_capacity", "New capacity (organic expansion)")]
+    rep_row = r
+    sfy = ds["sector"].get("short_fy", {})
+    short_col = [f"{t}|{a}" in sfy or f"{t}|{b}" in sfy for a, b in PAIRS]   # a comparison across a short year: not meaningful
+    def _has(p):
+        x = facts_idx.get((t, p, top))
+        return bool(x) and x.get("value_sar_m") not in ("", None)
+    nodata_col = [not (_has(a) and _has(b)) for a, b in PAIRS]   # no top line in one of the periods: nothing to bridge
+    ws.cell(row=r, column=1, value="Reported growth").font = f(True, size=9)
+    for i, (cc, pc) in enumerate(colpairs):
+        if short_col[i]:
+            c = ws.cell(row=r, column=2 + i, value="n.m.")
+            c.comment = Comment("Not meaningful: one of the two years is a short financial year, so the periods are not comparable (see the data notes).", "analysis")
+            continue
+        ws.cell(row=r, column=2 + i, value=growth_formula(f"{cc}{toprow}", f"{pc}{toprow}")).number_format = PCT
+    r += 1
+    BAS = {"none identified": "none", "not determinable": "n.d.", "disclosed": "disclosed", "calculated": "calculated", "estimated": "estimated"}
+    SHORTC = {"FY2023/FY2022": "FY23", "FY2024/FY2023": "FY24", "FY2025/FY2024": "FY25", "9M2026/9M2025": f"{yl_c}26"}
+    step_rows = {}
+    for key, label in steps:
+        if key == "new_capacity" and TPL.get(sector) == "bank":
+            label = "New capacity: not applicable to banks (like-for-like = organic)"
+        ws.cell(row=r, column=1, value=f"  less: {label}").font = f(size=9)
+        step_rows[key] = r
+        bases = []
+        for i, comp in enumerate(comps):
+            pc = colpairs[i][1]
+            if short_col[i]:
+                ws.cell(row=r, column=2 + i, value="n.m.")
+                continue
+            mine = [a for a in adj_rows if a.get("ticker") == t and a.get("comparison") == comp and a.get("bridge_step") == key]
+            if not mine and nodata_col[i]:
+                continue   # no revenue in one of the two periods (e.g. a REIT fact sheet, a company not yet formed): left blank
+            if not mine:
+                ws.cell(row=r, column=2 + i, value="not assessed")   # no register entry: never shown as a zero
+                bases.append(f"{SHORTC[comp]}: not assessed")
+                continue
+            bases.append(f"{SHORTC[comp]}: " + "/".join(sorted({BAS.get(a.get('basis', ''), a.get('basis', '')) for a in mine})))
+            amt = f'SUMIFS(Adjustments!$F:$F,Adjustments!$B:$B,"{t}",Adjustments!$C:$C,"{sdisp(t, comp)}",Adjustments!$D:$D,"{key}")'
+            nd = f'COUNTIFS(Adjustments!$B:$B,"{t}",Adjustments!$C:$C,"{sdisp(t, comp)}",Adjustments!$D:$D,"{key}",Adjustments!$G:$G,"not determinable")'
+            ws.cell(row=r, column=2 + i, value=f'=IF({nd}>0,"not determinable",IF(AND(ISNUMBER({pc}{toprow}),N({pc}{toprow})>0),{amt}/{pc}{toprow},""))').number_format = PCT
+        c = ws.cell(row=r, column=6, value=" · ".join(bases))
+        c.font = f(size=8, color=GREY)
+        r += 1
+    org_row = r
+    ws.cell(row=r, column=1, value="Organic growth").font = f(True, size=9)
+    for i in range(4):
+        col = get_column_letter(2 + i)
+        pre = [f"{col}{step_rows[k]}" for k in ("perimeter", "fx", "hyperinflation", "accounting_other")]
+        if short_col[i]:
+            ws.cell(row=r, column=2 + i, value="n.m.")
+            continue
+        ws.cell(row=r, column=2 + i, value=f'=IF(NOT(ISNUMBER({col}{rep_row})),IF(ISTEXT({col}{rep_row}),{col}{rep_row},""),IF(OR({",".join(f"ISTEXT({x})" for x in pre)}),"not determinable",{col}{rep_row}-{"-".join(pre)}))').number_format = PCT
+    r += 1
+    ws.cell(row=r, column=1, value="Like-for-like growth (existing business)").font = f(True, size=9)
+    for i in range(4):
+        col = get_column_letter(2 + i)
+        if short_col[i]:
+            ws.cell(row=r, column=2 + i, value="n.m.").fill = SUB_FILL
+            continue
+        ws.cell(row=r, column=2 + i, value=f'=IF(NOT(ISNUMBER({col}{org_row})),IF({col}{org_row}="n.m.","n.m.",IF(ISTEXT({col}{org_row}),"not determinable","")),IF(ISTEXT({col}{step_rows["new_capacity"]}),"not determinable",{col}{org_row}-{col}{step_rows["new_capacity"]}))').number_format = PCT
+        ws.cell(row=r, column=2 + i).fill = SUB_FILL
+    r += 1
+    lfl = narr.get("lfl_basis", {}) or {}
+    for lab, keyn in (("LFL definition used", "definition_used"), ("Price / volume split", "price_volume_support"),
+                      ("FX exposure", "fx_exposure"), ("Confidence", "confidence")):
+        ws.cell(row=r, column=1, value=lab).font = f(True, size=9)
+        ws.merge_cells(start_row=r, start_column=2, end_row=r, end_column=12)
+        ws.cell(row=r, column=2, value=client_text(str(lfl.get(keyn, "pending"))))
+        ws.cell(row=r, column=2).alignment = Alignment(wrap_text=True, vertical="top")
+        ws.cell(row=r, column=2).font = f(size=9)
+        ws.row_dimensions[r].height = max(15, 13 * (len(str(lfl.get(keyn, ""))) // 140 + 1))
+        r += 1
+    pv = narr.get("price_volume", []) or []
+    if pv:
+        ws.cell(row=r, column=1, value="Price / volume / rate effects (where supported)").font = f(True, size=9)
+        r += 1
+        for item in pv:
+            r = para(ws, r, f'• {ptxt(item.get("period", ""))}: {item.get("text", "")} [{item.get("basis", "")}; confidence {item.get("confidence", "")}; {item.get("source", "")}]')
+    r += 1
+
+    # ---------------- C. profit & margin drivers
+    r = section(ws, r, "C. Profit and margin changes, including material one-offs")
+    pm = narr.get("profit_and_margin", {}) or {}
+    for d in pm.get("drivers", []) or []:
+        r = para(ws, r, f'• {ptxt(d.get("period", ""))}: {d.get("driver", "")}  [{d.get("source", "")}]')
+    ones = pm.get("one_offs", []) or []
+    if ones:
+        r = para(ws, r, "Amounts are pre-tax as disclosed. Reported profit is kept: an item is taken out of net profit only where the filing gives its tax or zakat effect and the minority share (column F).")
+        header_row(ws, r, ["One-off item", "Period", "Amount SAR m", "P&L line", "Source", "Tax and minority share"], fill=SUB_FILL, color=BLACK)
+        r += 1
+        for o in ones:
+            ws.cell(row=r, column=1, value=client_text(o.get("item", ""))).font = f(size=9)
+            ws.cell(row=r, column=1).alignment = Alignment(wrap_text=True)
+            ws.cell(row=r, column=2, value=ptxt(o.get("period", ""))).font = f(size=9)
+            amt = o.get("amount_sar_m")
+            c = ws.cell(row=r, column=3, value=amt if isinstance(amt, (int, float)) else None)
+            c.number_format = NUM1; c.font = f(color=BLUE, size=9)
+            ws.cell(row=r, column=4, value=o.get("line", "")).font = f(size=9)
+            ws.cell(row=r, column=5, value=o.get("source", "")).font = f(color=GREY, size=8)
+            ws.cell(row=r, column=6, value=client_text(o.get("tax_nci", ""))).font = f(size=8)
+            ws.merge_cells(start_row=r, start_column=6, end_row=r, end_column=12)
+            ws.cell(row=r, column=6).alignment = Alignment(wrap_text=True, vertical="top")
+            ws.row_dimensions[r].height = 26 if len(o.get("tax_nci", "") or "") < 90 else 38
+            r += 1
+    if not pm:
+        r = para(ws, r, "Pending.")
+    r += 1
+    # ---------------- D. developments
+    r = section(ws, r, "D. Key developments: operations, capacity, acquisitions, strategy, business mix")
+    devs = narr.get("developments", []) or []
+    if devs:
+        header_row(ws, r, ["Development", "Date", "Category"], fill=SUB_FILL, color=BLACK)
+        ws.cell(row=r, column=4, value="Source").font = f(True, size=9)
+        r += 1
+        for d in devs:
+            ws.cell(row=r, column=1, value=client_text(d.get("text", ""))).font = f(size=9)
+            ws.cell(row=r, column=1).alignment = Alignment(wrap_text=True, vertical="top")
+            ws.cell(row=r, column=2, value=str(d.get("date", ""))).font = f(size=9)
+            ws.cell(row=r, column=3, value=d.get("category", "")).font = f(size=9)
+            ws.merge_cells(start_row=r, start_column=4, end_row=r, end_column=12)
+            ws.cell(row=r, column=4, value=d.get("source", "")).font = f(color=GREY, size=8)
+            ws.row_dimensions[r].height = max(26, 13 * (len(d.get("text", "")) // 55 + 1))
+            r += 1
+    else:
+        r = para(ws, r, "Pending.")
+    r += 1
+    # ---------------- E. what it means
+    r = section(ws, r, "E. What it means")
+    wim = narr.get("what_it_means", {}) or {}
+    for lab in ("improved", "weakened", "why", "uncertain"):
+        if wim.get(lab):
+            r = para(ws, r, f"{lab.capitalize()}: {wim[lab]}")
+    if narr.get("confidence_overall"):
+        r = para(ws, r, f'Overall confidence: {narr["confidence_overall"]}', bold=True)
+    r += 1
+    # ---------------- F. data notes
+    r = section(ws, r, "F. Data quality notes for this company")
+    for n in narr.get("data_notes", []) or []:
+        r = para(ws, r, "• " + n)
+    ws.freeze_panes = "B7"
+    CROW[t] = (sheetname, dict(rowmap), growmap, ratmap)
+    return ws
+
+
+def build_sector(wb, sector, cfg, ds, narr, comp_sheets):
+    sname = f"{sector}_{UNIT[0].capitalize()}"
+    ws = wb.create_sheet(sname, 4 + ORDER.index(sector))
+    tickers = ds["tickers"]
+    top, prof = cfg["top_line"], cfg["profit"]
+    largest = ds["sector"]["largest_by_top_line_FY2025"]
+    yl, ym = cfg.get("ytd_label", "9M"), int(cfg.get("ytd_months", 9))
+    title(ws, f"{cfg.get('name', sector)} summary, FY2022–FY2025 and {yl} 2026",
+          f"SAR million. {UNIT[0].capitalize()} totals are sums of the listed companies' reported results, not consolidated {UNIT[0]} figures. "
+          f"{UNIT[0].capitalize()} ratios are calculated from summed numerators and denominators, never averaged. "
+          f"{UNIT[0].capitalize()} growth uses a matched sample (companies with data in both periods). 9M columns are partial-year and "
+          f"compared only with {yl} 2025. Constituents: {len(tickers)} companies. {cfg.get('classification_note', '')}")
+    ws.column_dimensions["A"].width = 42
+    for col in "BCDEFGHIJKL":
+        ws.column_dimensions[col].width = 12
+    periods = ["FY2021", "FY2022", "FY2023", "FY2024", "FY2025", "9M2025", "9M2026"]
+    pc = {p: get_column_letter(2 + i) for i, p in enumerate(periods)}   # B..H
+
+    # calc block at the bottom: matrices for each needed metric
+    needed = {top, prof}
+    for rk, spec in cfg["ratios"].items():
+        for part in (spec[0], spec[1].replace("avg:", "").replace("ann:", "")):
+            for m in part.split("-"):
+                needed.add(m)
+    needed |= ({"EBITDA_C", "EBITDA_U", "OPINC", "CAPEX", "FCF", "REV_M", "CFO", "NET_DEBT", "DEBT", "LEASE_LIAB", "EQ_ATTR"} if TPL.get(sector) == "corporate" else
+               {"FFO", "DIST", "REV_M", "NET_DEBT", "DEBT", "NAV_FV"} if TPL.get(sector) == "reit" else {"NSCI", "FEES_NET", "OPEX_PRE", "IMPAIR_TOTAL", "PPOP"})
+    if TPL.get(sector) == "corporate" and "IP_CAPEX" in cfg.get("table_metrics", []):
+        needed |= {"IP_CAPEX"}
+    needed = [m for m in needed if m]
+    base = 400
+    mat = {}
+    r = base
+    ws.cell(row=r - 1, column=1, value="Calculation block: company x period matrices pulled from Data (inputs to the tables above)").font = f(True, GREY, 9)
+    for m in sorted(needed):
+        header_row(ws, r, [m] + periods, fill=SUB_FILL, color=BLACK)
+        r += 1
+        first = r
+        for t in tickers:
+            ws.cell(row=r, column=1, value=f'{ds["companies"][t]["name"]} ({t})').font = f(size=9)
+            for p in periods:
+                c = ws[f"{pc[p]}{r}"]
+                STOCK = {"TA", "TE", "EQ_ATTR", "EQ_ORD", "CASH", "ST_DEP", "DEBT", "LEASE_LIAB", "NET_DEBT", "NAV_FV", "LOANS", "DEPOSITS", "T1_SUKUK"}
+                if f"{t}|{p}" in ds["sector"].get("ytd_not_9m", {}) or (f"{t}|{p}" in ds["sector"].get("short_fy", {}) and m not in STOCK):
+                    c.value = None   # YTD shorter than nine months, or a short year's flows: excluded from sector totals
+                    continue
+                c.value = lookup(sdisp(t, f"{t}-{p}-{m}"))
+                c.number_format = NUM
+                c.font = f(color=GREEN, size=9)
+            r += 1
+        mat[m] = (first, r - 1)
+    # helper flags: 1 where a company's average (opening + closing) denominator is positive. Group returns on equity
+    # leave out companies with zero or negative average equity (their own ROE is n.m.)
+    for rk, spec in cfg["ratios"].items():
+        if not spec[1].startswith("avg:"):
+            continue
+        dm = spec[1][4:]
+        key = f"POS_{dm}"
+        if key in mat or dm not in mat:
+            continue
+        r += 1
+        header_row(ws, r, [f"{key} (1 = average {dm} positive)"] + periods, fill=SUB_FILL, color=BLACK)
+        r += 1
+        first = r
+        a0, _ = mat[dm]
+        for i, t in enumerate(tickers):
+            ws.cell(row=r, column=1, value=f'{ds["companies"][t]["name"]} ({t})').font = f(size=9)
+            for p in periods:
+                if p == "FY2021":
+                    continue
+                cur, opn = f"{pc[p]}{a0 + i}", f"{pc[OPENING[p]]}{a0 + i}"
+                ws[f"{pc[p]}{r}"] = f'=IF(AND(ISNUMBER({cur}),ISNUMBER({opn})),IF({cur}+{opn}>0,1,0),0)'
+                ws[f"{pc[p]}{r}"].font = f(color=GREY, size=9)
+            r += 1
+        mat[key] = (first, r - 1)
+        r += 1
+
+    chart_src = None   # rows feeding the revenue-by-company chart: every company, or the top 5 by FY2025 plus "Other"
+    if len(tickers) > 6:
+        ta0 = mat[top][0]
+        v25 = {x: ((ds["companies"][x]["series"].get(top, {}).get("FY2025") or {}).get("v") or 0) for x in tickers}
+        top5 = sorted(tickers, key=lambda x: -v25[x])[:5]
+        r += 1
+        header_row(ws, r, [f"CHART: {top} top 5 by FY2025 + other"] + periods, fill=SUB_FILL, color=BLACK)
+        hdr = r
+        r += 1
+        chart_src = []
+        for x in top5:
+            ws.cell(row=r, column=1, value=ds["companies"][x]["name"]).font = f(size=9)
+            for p in FY:
+                ws[f"{pc[p]}{r}"] = f"=N({pc[p]}{ta0 + tickers.index(x)})"
+                ws[f"{pc[p]}{r}"].number_format = NUM
+            chart_src.append((r, ds["companies"][x]["name"]))
+            r += 1
+        ws.cell(row=r, column=1, value=f"Other ({len(tickers) - 5} companies)").font = f(size=9)
+        for p in FY:
+            col = pc[p]
+            ws[f"{col}{r}"] = f"=SUM({col}{mat[top][0]}:{col}{mat[top][1]})-SUM(" + ",".join(f"{col}{rr}" for rr, _ in chart_src) + ")"
+            ws[f"{col}{r}"].number_format = NUM
+        chart_src.append((r, f"Other ({len(tickers) - 5} companies)"))
+        chart_hdr = hdr
+        r += 1
+
+    def rng(m, p, exclude=None):
+        a, b = mat[m]
+        col = pc[p]
+        return f"{col}{a}:{col}{b}"
+
+    def row_of(m, t):
+        return mat[m][0] + tickers.index(t)
+
+    r = 5
+    sec_rows = {}
+
+    # rows of the totals blocks: the top line and profit (checked against analyze.py) plus the other table metrics the
+    # commentary quotes, so every group figure in the text can be read off the sheet
+    if TPL.get(sector) == "corporate":
+        TOT = [(top, cfg["top_line_name"]), ("EBITDA_C", "EBITDA (calculated)"), ("EBITDA_U", "EBITDA excl. identified one-offs"),
+               (prof, "Net profit attributable to shareholders"), ("CFO", "Operating cash flow"), ("CAPEX", "Capex")]
+        if "IP_CAPEX" in mat:
+            TOT.append(("IP_CAPEX", "Investment-property spend"))
+        TOT += [("FCF", "Free cash flow"), ("DEBT", "Borrowings (period-end)"), ("LEASE_LIAB", "Lease liabilities (period-end)"),
+                ("NET_DEBT", "Net debt (period-end; negative = net cash)"), ("EQ_ATTR", "Equity attributable (period-end)")]
+    elif TPL.get(sector) == "reit":
+        TOT = [(top, cfg["top_line_name"]), (prof, "Net profit attributable to shareholders"), ("FFO", "Funds from operations (FFO)"),
+               ("DIST", "Distributions declared"), ("DEBT", "Borrowings (period-end)"), ("NAV_FV", "Net assets at fair value (period-end)")]
+    else:
+        TOT = [(top, cfg["top_line_name"]), (prof, "Net profit attributable to shareholders")]
+    TOT = [(m, lab) for m, lab in TOT if m in mat]
+
+    # coverage rule (as analyze.py): a group figure needs the companies behind it to make up >= 75% of the block's
+    # FY2025 top line; weights = the FY2025 top-line column of the calc block
+    WR = rng(top, "FY2025")
+
+    def wtot(excl):
+        return f"(SUM({WR})-N({pc['FY2025']}{row_of(top, excl)}))" if excl else f"SUM({WR})"
+
+    def cov(mask, excl):
+        return f"SUMPRODUCT({mask},{WR})/{wtot(excl)}"
+
+    def totals_block(r, label, excl=None):
+        r = section(ws, r, label, 12)
+        header_row(ws, r, ["", "FY2022", "FY2023", "FY2024", "FY2025", "CAGR 2022–25", "", f"{yl} 2025", f"{yl} 2026", "YTD change", "Companies (FY2025)"])
+        r += 1
+        cols = {"FY2022": "B", "FY2023": "C", "FY2024": "D", "FY2025": "E", "9M2025": "H", "9M2026": "I"}
+        out = {}
+        nblock = len(tickers) - (1 if excl else 0)
+        for m, lab in TOT:
+            ws.cell(row=r, column=1, value=lab).font = f(True, size=9)
+            for p, col in cols.items():
+                a, b = mat[m]
+                # blank (not 0) when no company in the block reports the period
+                cnt = f"SUMPRODUCT(--ISNUMBER({pc[p]}{a}:{pc[p]}{b}))"
+                if excl:
+                    i = row_of(m, excl)
+                    cv = cov(f"--ISNUMBER({pc[p]}{a}:{pc[p]}{b}),--(ROW({pc[p]}{a}:{pc[p]}{b})<>{i})", excl)
+                    formula = f'=IF({cnt}-ISNUMBER({pc[p]}{i})=0,"",IF({cv}<0.75,"n.a.",SUM({pc[p]}{a}:{pc[p]}{b})-N({pc[p]}{i})))'
+                else:
+                    cv = cov(f"--ISNUMBER({pc[p]}{a}:{pc[p]}{b})", None)
+                    formula = f'=IF({cnt}=0,"",IF({cv}<0.75,"n.a.",SUM({pc[p]}{a}:{pc[p]}{b})))'
+                ws[f"{col}{r}"] = formula
+                ws[f"{col}{r}"].number_format = NUM
+                tinfo = ds["sector"]["ex_largest" if excl else "all"][m]["totals"][p]
+                if tinfo["missing"]:
+                    ws[f"{col}{r}"].comment = Comment(f'{tinfo["n"]} companies in this total; not in it (short year, period before listing, or not reported): ' + ", ".join(ds["companies"][x]["name"] for x in tinfo["missing"] if x in ds["companies"]), "analysis")
+                if p.startswith("9M"):
+                    ws[f"{col}{r}"].fill = YTD_FILL
+            ws[f"K{r}"] = f'=SUMPRODUCT(--ISNUMBER({rng(m, "FY2025")}))' + (f"-ISNUMBER({pc['FY2025']}{row_of(m, excl)})" if excl else "")
+            vr = r
+            out[m] = vr
+            r += 1
+            ws.cell(row=r, column=1, value="  growth (matched sample)").font = f(italic=True, size=9)
+            for cur, pri in PAIRS:
+                col = cols[cur]
+                cr, prr = rng(m, cur), rng(m, pri)
+                a, b = mat[m]
+                if excl:
+                    i = row_of(m, excl)
+                    mask = f"--ISNUMBER({cr}),--ISNUMBER({prr}),--(ROW({cr})<>{i})"
+                else:
+                    mask = f"--ISNUMBER({cr}),--ISNUMBER({prr})"
+                g0 = f'IF(AND(SUMPRODUCT({mask},{prr})>=10,SUMPRODUCT({mask},{cr})>=0),SUMPRODUCT({mask},{cr})/SUMPRODUCT({mask},{prr})-1,"n.m.")'
+                ws[f"{col}{r}"] = f'=IFERROR(IF(SUMPRODUCT({mask},{WR})=0,{g0},IF({cov(mask, excl)}<0.75,"n.a.",{g0})),"n.m.")'
+                ws[f"{col}{r}"].number_format = PCT
+                if cur.startswith("9M"):
+                    ws[f"{col}{r}"].fill = YTD_FILL
+            # CAGR on matched FY2022/FY2025 sample
+            c25, c22 = rng(m, "FY2025"), rng(m, "FY2022")
+            # sample: companies with figures in every year FY2022-FY2025 (as analyze.py)
+            mask = f"--ISNUMBER({c25}),--ISNUMBER({c22}),--ISNUMBER({rng(m, 'FY2023')}),--ISNUMBER({rng(m, 'FY2024')})" + (f",--(ROW({c25})<>{row_of(m, excl)})" if excl else "")
+            c0 = f'IF(AND(SUMPRODUCT({mask},{c22})>=10,SUMPRODUCT({mask},{c25})>0),(SUMPRODUCT({mask},{c25})/SUMPRODUCT({mask},{c22}))^(1/3)-1,"n.m.")'
+            ws[f"F{vr}"] = f'=IFERROR(IF(SUMPRODUCT({mask},{WR})=0,{c0},IF({cov(mask, excl)}<0.75,"n.a.",{c0})),"n.m.")'
+            ws[f"F{vr}"].number_format = PCT
+            ginfo = ds["sector"]["ex_largest" if excl else "all"].get(m, {}).get("growth", {}).get("CAGR_2022_2025", {})
+            samp = ginfo.get("sample", [])
+            pool = [x for x in tickers if x != excl]
+            if samp is not None and len(samp) < len(pool):
+                left = [ds["companies"][x]["name"] for x in pool if x not in samp]
+                ws[f"F{vr}"].comment = Comment(f"CAGR on the {len(samp)} of {len(pool)} companies with figures in every year 2022–2025; left out: " + ", ".join(left) + " (short year or missing year).", "analysis")
+            ws[f"J{vr}"] = f'=IF(ISNUMBER(I{r}),I{r},IF(I{r}="n.a.","n.a.","n.m."))'
+            ws[f"J{vr}"].number_format = PCT
+            tnote = (cfg.get("total_notes") or {}).get(f"{m}|YTD")
+            if tnote and not excl:
+                ws[f"J{vr}"].comment = Comment(tnote, "analysis")
+            ws[f"J{vr}"].fill = YTD_FILL
+            ws[f"I{r}"].fill = YTD_FILL
+            r += 1
+        # how many companies each top-line total covers (a short year or a missing filing leaves a company out)
+        ws.cell(row=r, column=1, value=f"  companies in the {cfg['top_line_name'].lower()} total (of {nblock})").font = f(italic=True, size=9, color=GREY)
+        for p, col in cols.items():
+            cnt = f'SUMPRODUCT(--ISNUMBER({rng(top, p)}))' + (f"-ISNUMBER({pc[p]}{row_of(top, excl)})" if excl else "")
+            ws[f"{col}{r}"] = "=" + cnt
+            ws[f"{col}{r}"].font = f(italic=True, size=9, color=GREY)
+            tinfo = ds["sector"]["ex_largest" if excl else "all"][top]["totals"][p]
+            if tinfo["missing"]:
+                ws[f"{col}{r}"].comment = Comment("Not in this total: " + ", ".join(ds["companies"][x]["name"] for x in tinfo["missing"] if x in ds["companies"]) + ". A short financial year, a period before listing, or a figure the filings do not give.", "analysis")
+        r += 1
+        # ratios from totals
+        for rk, spec in cfg["ratios"].items():
+            ws.cell(row=r, column=1, value=spec[2]).font = f(size=9)
+            for p, col in cols.items():
+                nparts = spec[0].split("-")
+                dm = spec[1].replace("avg:", "").replace("ann:", "")
+                avg = spec[1].startswith("avg:")
+                annd = spec[1].startswith("ann:")
+                masks = [f"--ISNUMBER({rng(nparts[0], p)})", f"--ISNUMBER({rng(dm, p)})"]
+                if avg:
+                    masks.append(f"--ISNUMBER({rng(dm, OPENING[p])})")
+                if avg and f"POS_{dm}" in mat:
+                    masks.append(f"--({rng(f'POS_{dm}', p)}=1)")   # companies with zero or negative average equity are left out
+                if excl:
+                    masks.append(f"--(ROW({rng(nparts[0], p)})<>{row_of(nparts[0], excl)})")
+                mk = ",".join(masks)
+                need = -(-nblock // 2)   # a group ratio needs at least half the companies; otherwise "n.a."
+                used_n = f"SUMPRODUCT({mk})"
+                # ROW() offsets differ per matrix: build masks on aligned matrices only (same ticker order)
+                num = f"SUMPRODUCT({mk},{rng(nparts[0], p)})"
+                if len(nparts) > 1:
+                    num += f"-SUMPRODUCT({mk},{rng(nparts[1], p)})"
+                if avg:
+                    den = f"(SUMPRODUCT({mk},{rng(dm, p)})+SUMPRODUCT({mk},{rng(dm, OPENING[p])}))/2"
+                    ann = f"*12/{ym}" if p.startswith("9M") else ""
+                elif annd:
+                    den, ann = f"SUMPRODUCT({mk},{rng(dm, p)})" + (f"*12/{ym}" if p.startswith("9M") else ""), ""
+                else:
+                    den, ann = f"SUMPRODUCT({mk},{rng(dm, p)})", ""
+                if rk == "COR":
+                    ws[f"{col}{r}"] = f'=IFERROR(({num}){ann}/({den})*10000,"")'
+                    ws[f"{col}{r}"].number_format = BP
+                elif annd:
+                    bk = "REV_M" if "REV_M" in mat else ("REV" if "REV" in mat else None)
+                    # n.m. when group EBITDA (annualised) is below SAR 10m, or below 1% of the same companies' revenue
+                    small = (f"OR(({den})<10,SUMPRODUCT({mk},{rng(dm, p)})<0.01*SUMPRODUCT({mk},{rng(bk, p)}))" if bk else f"({den})<10")
+                    ws[f"{col}{r}"] = f'=IFERROR(IF({used_n}=0,"",IF({cov(mk, excl)}<0.75,"n.a.",IF({small},"n.m.",({num})/({den})))),"")'
+                    ws[f"{col}{r}"].number_format = XF
+                elif avg:
+                    ws[f"{col}{r}"] = f'=IFERROR(IF({used_n}=0,"",IF({cov(mk, excl)}<0.75,"n.a.",IF(({den})<=0,"n.m.",({num}){ann}/({den})))),"")'
+                    ws[f"{col}{r}"].number_format = PCT2 if rk in ("ROA", "NSCI_YLD") else PCT
+                else:
+                    ws[f"{col}{r}"] = f'=IFERROR(IF({used_n}=0,"",IF({cov(mk, excl)}<0.75,"n.a.",({num}){ann}/({den}))),"")'
+                    ws[f"{col}{r}"].number_format = XF if rk == "ND_EBITDA" else (PCT2 if rk in ("ROA", "NSCI_YLD") else PCT)
+                rinfo = ds["sector"]["ratios_all" if not excl else "ratios_ex_largest"][rk][p]
+                gnote = (cfg.get("cell_notes") or {}).get(f"{rk}|{p}")
+                if gnote and not excl:
+                    ws[f"{col}{r}"].comment = Comment(gnote, "analysis")
+                if rinfo["excluded"]:
+                    pre = (f"n.a.: the {rinfo['n']} of {nblock} companies with the inputs make up less than 75% of the group's FY2025 {cfg['top_line_name'].lower()}. "
+                           if rinfo["v"] == "n.a." else f'{rinfo["n"]} of {nblock} companies. ')
+                    ws[f"{col}{r}"].comment = Comment(((gnote + " ") if gnote and not excl else "") + pre + "Left out (missing inputs, short year" + (", or zero or negative average equity" if avg else "") + "): "
+                                                      + ", ".join(ds["companies"][x]["name"] for x in rinfo["excluded"] if x in ds["companies"]), "analysis")
+                if p.startswith("9M"):
+                    ws[f"{col}{r}"].fill = YTD_FILL
+            r += 1
+        return r + 1, out
+
+    r, sec_rows = totals_block(r, f"1. {UNIT[0].capitalize()} totals: " + (f"sum of the {len(tickers)} listed companies' reported results (not consolidated)"
+                                                                            if len(tickers) > 1 else "one company"))
+    if cfg.get("totals_notes"):   # notes on what the totals above leave out (shown under the table)
+        r -= 1
+        for n in cfg["totals_notes"]:
+            r = para(ws, r, "Note: " + n, color=GREY)
+        r += 1
+    lname = ds["companies"][largest]["name"]
+    if len(tickers) > 1:   # a one-company group has no "excluding the largest" view
+        r, _ = totals_block(r, f"2. Excluding the largest company ({lname}, largest by FY2025 {cfg['top_line_name'].lower()})", excl=largest)
+
+    # 3. company contributions
+    if len(tickers) > 1:
+        r = section(ws, r, f"3. Company contribution: share of {UNIT[0]} and contribution to {UNIT[0]} growth")
+    for m, lab in (((top, cfg["top_line_name"]), (prof, "Net profit attributable")) if len(tickers) > 1 else ()):
+        header_row(ws, r, [f"{lab}: share of {UNIT[0]}" if m != prof else f"{lab}: share of the profits of companies in profit (loss = made a loss)",
+                           "FY2022", "FY2023", "FY2024", "FY2025", "", "", f"{yl} 2025", f"{yl} 2026"])
+        if m == prof:
+            ws.cell(row=r, column=1).alignment = Alignment(wrap_text=True, vertical="center")
+            ws.row_dimensions[r].height = 26
+        r += 1
+        for t in tickers:
+            nm = ds["companies"][t]["name"]
+            c = ws.cell(row=r, column=1, value=nm)
+            c.hyperlink = f"#'{comp_sheets[t]}'!A1"
+            c.font = f(color="0563C1", underline="single", size=9)
+            for p, col in (("FY2022", "B"), ("FY2023", "C"), ("FY2024", "D"), ("FY2025", "E"), ("9M2025", "H"), ("9M2026", "I")):
+                i = row_of(m, t)
+                sh = f'IF(ISNUMBER({pc[p]}{i}),{pc[p]}{i}/SUM({rng(m, p)}),"")'
+                if m == prof:   # a share of a total that nets losses against profits is not meaningful: shares of the profits of companies in profit
+                    sh = f'IF(ISNUMBER({pc[p]}{i}),IF({pc[p]}{i}>0,{pc[p]}{i}/SUMIF({rng(m, p)},">0"),"loss"),"")'
+                ws[f"{col}{r}"] = f'=IF({cov(f"--ISNUMBER({rng(m, p)})", None)}<0.75,"n.a.",{sh})'
+                ws[f"{col}{r}"].number_format = PCT
+            r += 1
+        header_row(ws, r, [f"{lab}: contribution to {UNIT[0]} growth (pp)", "FY23 vs FY22", "FY24 vs FY23", "FY25 vs FY24", "", "", "", "", f"{yl}26 vs {yl}25"])
+        r += 1
+        for t in tickers:
+            ws.cell(row=r, column=1, value=ds["companies"][t]["name"]).font = f(size=9)
+            for (cur, pri), col in zip(PAIRS, ("B", "C", "D", "I")):
+                i = row_of(m, t)
+                cr, prr = rng(m, cur), rng(m, pri)
+                ws[f"{col}{r}"] = (f'=IF({cov(f"--ISNUMBER({cr}),--ISNUMBER({prr})", None)}<0.75,"n.a.",IF(AND(ISNUMBER({pc[cur]}{i}),ISNUMBER({pc[pri]}{i})),'
+                                   f'({pc[cur]}{i}-{pc[pri]}{i})/SUMPRODUCT(--ISNUMBER({cr}),--ISNUMBER({prr}),{prr}),""))')
+                ws[f"{col}{r}"].number_format = PCT
+            r += 1
+        r += 1
+    # HHI (not for a one-company group)
+    hhi_row = r
+    if len(tickers) > 1:
+        ws.cell(row=r, column=1, value=f"Concentration (HHI, 0–10,000) of {cfg['top_line_name'].lower()}").font = f(size=9)
+        for p, col in (("FY2022", "B"), ("FY2023", "C"), ("FY2024", "D"), ("FY2025", "E"), ("9M2025", "H"), ("9M2026", "I")):
+            rg = rng(top, p)
+            ws[f"{col}{r}"] = f'=IF({cov(f"--ISNUMBER({rg})", None)}<0.75,"n.a.",IFERROR(SUMSQ({rg})/SUM({rg})^2*10000,""))'
+            ws[f"{col}{r}"].number_format = "#,##0"
+        r += 2
+
+    # 4. narrative
+    r = section(ws, r, "4. Main changes since 2022 and their drivers")
+    for d in narr.get("main_changes", []) or []:
+        r = para(ws, r, f'• {d.get("change", "")} Driver: {d.get("driver", "")}  [{d.get("evidence", "")}]')
+    r += 1
+    r = section(ws, r, "5. Takeaways")
+    tk = narr.get("takeaways", {}) or {}
+    for lab in ("improved", "weakened", "why", "concentration", "ytd_2026", "uncertain"):
+        if tk.get(lab):
+            r = para(ws, r, f'{ {"ytd_2026": "2026 YTD"}.get(lab, lab.replace("_", " ").capitalize()) }: {tk[lab]}')
+    r += 1
+    r = section(ws, r, "5b. Data notes: series breaks, bases and classification")
+    seen_n = set()
+    for n in (narr.get("data_notes", []) or []) + [cfg.get("margin_base_note", ""), cfg.get("classification_note", "")]:
+        if n and n.strip() not in seen_n:
+            seen_n.add(n.strip())
+            r = para(ws, r, "• " + n)
+    r += 1
+    r = section(ws, r, "6. Charts (full years and 9M shown in separate charts)")
+    chart_row = r
+    # charts from calc block
+    a, b = mat[top]
+    ch = BarChart(); ch.type = "col"; ch.grouping = "stacked"; ch.overlap = 100
+    ch.title = f"{cfg['top_line_name']} by company, FY2022–FY2025 (SAR m)"
+    src = chart_src or [(row_of(top, t), ds["companies"][t]["name"]) for t in tickers]
+    for i, _ in src:
+        ref = Reference(ws, min_col=3, max_col=6, min_row=i, max_row=i)
+        ch.add_data(ref, from_rows=True, titles_from_data=False)
+        ch.series[-1].tx = None
+    from openpyxl.chart.series import SeriesLabel
+    from openpyxl.chart.data_source import StrRef
+    for s, (i, _) in zip(ch.series, src):
+        s.tx = SeriesLabel(strRef=StrRef(f"'{ws.title}'!$A${i}"))   # legend names read from column A
+    if chart_src:
+        ch.title = f"{cfg['top_line_name']} by company (top 5 + other), SAR m"
+        ch.series[-1].graphicalProperties.solidFill = "A6A6A6"   # "Other" in grey
+        ch.set_categories(Reference(ws, min_col=3, max_col=6, min_row=chart_hdr, max_row=chart_hdr))
+    else:
+        ch.set_categories(Reference(ws, min_col=3, max_col=6, min_row=a - 1, max_row=a - 1))
+    _fix_chart(ch); ch.height, ch.width = (9.5 if chart_src else 8), 16
+    ws.add_chart(ch, f"A{chart_row}")
+    a2, b2 = mat[prof]
+    ch2 = BarChart(); ch2.type = "col"; ch2.grouping = "clustered"
+    ch2.title = f"Net profit attributable: {yl} 2025 vs {yl} 2026 (partial year, SAR m)"
+    for p, col in (("9M2025", 7), ("9M2026", 8)):
+        ref = Reference(ws, min_col=col, max_col=col, min_row=a2 - 1, max_row=b2)
+        ch2.add_data(ref, titles_from_data=True)
+    ch2.set_categories(Reference(ws, min_col=1, max_col=1, min_row=a2, max_row=b2))
+    _fix_chart(ch2); ch2.height, ch2.width = 8, 16
+    ws.add_chart(ch2, f"G{chart_row}")
+    ws.freeze_panes = "B5"
+    return ws, sname
+
+
+def _fix_chart(ch):
+    ch.roundedCorners = False
+    if ch.legend is not None:
+        ch.legend.overlay = False
+        ch.legend.position = "b"
+    try:
+        ch.x_axis.delete = False
+        ch.y_axis.delete = False
+        ch.y_axis.numFmt = "#,##0"
+        ch.y_axis.majorGridlines = None
+    except AttributeError:
+        pass
+
+
+TEXTCOLS = {"notes", "note", "method", "assumptions", "item", "reason", "flags", "status_reason", "read_note", "label", "definition", "relationship"}
+NUMCOLS = {"amount_sar_m", "stake", "value_sar_m", "value used (SAR m)", "originally reported (SAR m)", "original_value"}
+
+
+def simple_table(wb, name, heading, sub, rows, cols, widths=None, index=None, blue_cols=()):
+    ws = wb.create_sheet(name) if index is None else wb.create_sheet(name, index)
+    title(ws, heading, sub)
+    header_row(ws, 5, [UNIT[0] if c == "sector" else c for c in cols])
+    r = 6
+    for x in rows:
+        for i, c in enumerate(cols, start=1):
+            v = x.get(c, "")
+            try:
+                if c in blue_cols and v not in ("", None):
+                    v = float(v)
+            except ValueError:
+                pass
+            if c in TEXTCOLS and isinstance(v, str):
+                v = client_text(v)
+            if c in NUMCOLS and isinstance(v, str) and re.fullmatch(r"-?\d+(\.\d+)?", v.strip()):
+                v = float(v)   # amounts are stored as numbers, not text
+            cell = ws.cell(row=r, column=i, value=v)
+            cell.font = f(color=BLUE if c in blue_cols else BLACK, size=9)
+            cell.alignment = Alignment(wrap_text=True, vertical="top")
+            if isinstance(v, float) and c in NUMCOLS:
+                cell.number_format = NUM1
+        r += 1
+    for i, w in enumerate(widths or [], start=1):
+        ws.column_dimensions[get_column_letter(i)].width = w
+    ws.freeze_panes = "A6"
+    if rows:
+        ws.auto_filter.ref = f"A5:{get_column_letter(len(cols))}{r - 1}"
+    return ws
+
+
+def main(root, out):
+    ds = json.load(open(os.path.join(root, "data", "dataset.json")))
+    cfg_all = json.load(open(os.path.join(root, "config", "sectors.json")))
+    import sectors
+    SEC = [s for s in sectors.load(root) if s["key"] in ds]
+    TPL.update({s["key"]: s["template"] for s in SEC})
+    ORDER[:] = [s["key"] for s in SEC]
+    facts = [x for _, fp in sectors.facts_paths(root) for x in load_csv(fp)]
+    facts_idx = {(x["ticker"], x["period"], x["metric_code"]): x for x in facts}
+    adj = load_csv(os.path.join(root, "data", "adjustments.csv"))
+    guide0 = load_yaml(os.path.join(root, "data", "narratives", "guide.yaml"))
+    SHORT_YTD.clear()
+    YTD_END.clear()
+    for sector, S in ds.items():
+        ym0 = int(cfg_all.get(sector, {}).get("ytd_months", 9))
+        for t0, c0 in (cfg_all.get(sector, {}).get("constituents") or {}).items():
+            if str(c0.get("ytd_end") or "09") != "09":
+                YTD_END[t0] = END_TXT.get(str(c0["ytd_end"]), (str(c0["ytd_end"]), str(c0["ytd_end"])))
+        for k, v in ((S.get("sector") or {}).get("ytd_not_9m") or {}).items():
+            if int(v) != ym0 or k.split("|")[0] in YTD_END:
+                SHORT_YTD[k.split("|")[0]] = int(v)
+    UNIT[0] = guide0.get("group_word", "sector")
+    OVERVIEW_NOTE[0] = guide0.get("overview_note", "")
+    HAS_REIT[0] = any(S["config"].get("template") == "reit" for S in ds.values())
+    KEEP = {"ROE", "LTV", "FFO", "FCF", "EBITDA", "HHI", "CAGR", "GROWTH", "ORGANIC", "CONTRIB", "SHARE", "NAV", "TOI"}
+    METRIC_NAMES.update({m["metric_code"]: m["name"] for m in load_csv(os.path.join(root, "config", "metrics.csv"))
+                         if m["metric_code"] not in KEEP and m.get("category") != "Analysis"})
+    wb = Workbook()
+    wb.remove(wb.active)
+    contents = wb.create_sheet("Contents")
+    # one company name per ticker in the Data sheet, the same name as on the rest of the workbook (XBRL entity names
+    # vary between filings; the legal name is on each company page)
+    disp = {t: c["name"] for S in ds.values() for t, c in S["companies"].items()}
+    for x in facts:
+        x["company"] = disp.get(x["ticker"], x.get("company", ""))
+    build_data(wb, facts)
+    # Adjustments sheet: columns A..M fixed (B ticker, C comparison, D step, F amount, G basis)
+    adj_cols = ["adj_id", "ticker", "comparison", "bridge_step", "metric_affected", "amount_sar_m", "basis", "method",
+                "assumptions", "source", "page", "confidence", "notes"]
+    simple_table(wb, "Adjustments", "Adjustments register: like-for-like bridge inputs",
+                 "Each row moves reported growth towards like-for-like. amount_sar_m = contribution to the change in the top line "
+                 "(positive = added growth). basis: disclosed | calculated | estimated | none identified (the filings show there was nothing) | not determinable. Blue = input.",
+                 [dict(a, comparison=sdisp(a.get("ticker"), a.get("comparison"))) for a in adj], adj_cols, [9, 7, 14, 16, 10, 12, 14, 50, 40, 40, 8, 10, 40], blue_cols=("amount_sar_m",))
+    comp_sheets = {}
+    for sector in ORDER:
+        for t in ds[sector]["tickers"]:
+            short = ds[sector]["companies"][t]["name"].split(" (")[0].replace(" ", "")[:14]
+            comp_sheets[t] = f"{cfg_all[sector].get('code', sector[0])}_{t}_{short}"
+    for s in SEC:
+        sector = s["key"]
+        cfg = cfg_all[sector]
+        sec_narr = load_yaml(os.path.join(root, "data", "narratives", f"sector_{s['slug']}.yaml"))
+        _, sname = build_sector(wb, sector, cfg, ds[sector], sec_narr, comp_sheets)
+        for t in ds[sector]["tickers"]:
+            narr = load_yaml(os.path.join(root, "data", "narratives", f"{t}.yaml"))
+            build_company(wb, sector, t, cfg, ds[sector], narr, adj, facts_idx, comp_sheets[t], sname)
+    build_overview(wb, ds, comp_sheets, cfg_all)
+    # coverage, sources, policy, review, template changes, methodology, metrics
+    cov = load_csv(os.path.join(root, "data", "coverage.csv"))
+
+    if cov:
+        simple_table(wb, "Coverage", "Coverage: available filings and gaps by company and period",
+                     guide0.get("coverage_note", "File-level checks (company name, period, units, assurance) were done inside every file - see Sources. Individual values were matched to PDF text where it exists (Data: PDF match status); figures on scanned pages rest on the XBRL file, with a sample checked visually by the independent auditors."),
+                     cov, list(cov[0].keys()), [10, 8, 28] + [16] * (len(cov[0]) - 3), index=2)
+    src = [x for s in SEC if os.path.exists(os.path.join(root, "data", s["slug"], "sources.csv")) for x in load_csv(os.path.join(root, "data", s["slug"], "sources.csv"))]
+    if src:
+        simple_table(wb, "Sources", "Source register: every archive file reviewed",
+                     "Checks were done inside the files, never from filenames alone. Status: used | used-with-flag | unreadable | excluded.",
+                     src, list(src[0].keys()), [40, 8, 7, 30, 6, 30, 12, 11, 28, 16, 11, 11, 9, 14, 10, 6, 7, 7, 12, 40, 20, 40, 50, 6])
+    for fn, name, heading, sub in (
+        ("policy/items.csv", "Budget_Policy_Facts", "Budget and policy: verified facts and statements (forward-looking section, kept separate)",
+         "Final budget vs preliminary statement vs ministerial statement vs regulatory measure. Dated official sources."),
+        ("policy/impacts.csv", "Budget_Policy_Impact", "Budget and policy: impact assessment by sector and company (interpretation)",
+         "Direction, timing, significance and confidence are our interpretation and do not feed historical or like-for-like figures."),
+        ("one_offs.csv", "One_offs", "One-offs register: items removed in EBITDA excluding one-offs",
+         "Material items the filing calls non-recurring, or clearly outside normal operations, that sit inside our operating income (in_metric OPINC" + ("; for REITs, items inside FFO, listed only" if HAS_REIT[0] else "") + "). "
+         "Impairments" + (" and fair-value gains on investment property" if HAS_REIT[0] else "") + " are already outside EBITDA and are not listed. Net profit is never adjusted unless the filing gives both the tax/zakat effect and the minority share; "
+         "each company page states that status."),
+        ("cross_holdings.csv", "Cross_holdings", "Cross-holdings: where one listed company owns another on the list",
+         "Group totals are simple sums of listed companies, not consolidated. These holdings mean some revenue or profit appears twice (or in another group). Amounts from the holder's notes; derived figures are marked in the note."),
+        ("review_log.csv", "Review_Log", "Independent review log", "Issues raised by independent reviewers, fixes and re-checks."),
+        ("template_changes.csv", "Template_Changes", "Template improvements identified in the pilots", "Applied before roll-out to other sectors."),
+    ):
+        rows = load_csv(os.path.join(root, "data", fn))
+        if name in (guide0.get("hide_sheets") or []):   # e.g. a pilot's technical review log, summarised in How_to_read instead
+            continue
+        if rows and "period" in rows[0] and "ticker" in rows[0]:
+            rows = [dict(x, period=pdisp(x["ticker"], x["period"])) for x in rows]
+        if rows:
+            simple_table(wb, name, heading, sub, rows, list(rows[0].keys()), [12] + [28] * (len(rows[0]) - 1))
+    # restatements register: every figure used from a later filing that changed it (provenance R), with the reason
+    rst = []
+    for x in facts:
+        if x.get("provenance") != "R":
+            continue
+        rst.append({"ticker": x["ticker"], "company": ds[x["sector"]]["companies"].get(x["ticker"], {}).get("name", x.get("company", "")),
+                    "period": pdisp(x["ticker"], x["period"]), "metric_code": x["metric_code"], "value used (SAR m)": x["value_sar_m"],
+                    "originally reported (SAR m)": x.get("original_value", "") if orig_shown(x) else "",
+                    "first reported in": x.get("original_source", "") if orig_shown(x) else "",
+                    "figure used from": x.get("source_id", ""), "reason": client_text(x.get("note", ""))})
+    if rst:
+        simple_table(wb, "Restatements", "Restatements and re-presentations: every figure taken from a later filing that changed it",
+                     f"{len(rst)} figures (provenance R). The figure used is the comparative in the latest filing that shows the period. "
+                     "The originally reported value is shown where the archive holds the earlier filing's figure; otherwise the reason describes the change.",
+                     rst, list(rst[0].keys()), [7, 24, 9, 11, 12, 12, 36, 36, 90])
+    met = load_csv(os.path.join(root, "config", "metrics.csv"))
+    simple_table(wb, "Definitions", "Metric definitions", f"All {UNIT[0]}s use these definitions; {UNIT[0]} ratios are ratios of totals.",
+                 met, list(met[0].keys()), [14, 18, 36, 14, 9, 14, 90, 30], index=1)
+    guide = load_yaml(os.path.join(root, "data", "narratives", "guide.yaml"))
+    gs = wb.create_sheet("How_to_read", 1)
+    title(gs, "How to read this workbook, and the methodology in brief")
+    gs.column_dimensions["A"].width = 150
+    gs.page_setup.orientation = "landscape"   # the 150-wide column prints within the page
+    gs.page_setup.scale = 70
+    r = 5
+    for sec in guide.get("sections", []):
+        gs.cell(row=r, column=1, value=sec["heading"]).font = f(True, "1F3864", 11)
+        r += 1
+        for line in sec.get("lines", []):
+            c = gs.cell(row=r, column=1, value=line)
+            c.alignment = Alignment(wrap_text=True, vertical="top")
+            c.font = f(size=9)
+            gs.row_dimensions[r].height = max(14, 13 * (len(line) // 170 + 1))
+            r += 1
+        r += 1
+    # final sheet order: guidance first, then each sector followed by its companies, then registers
+    order = ["Contents", "How_to_read", "Overview", "Definitions", "Coverage"]
+    for sector in ORDER:   # each sector (or group) sheet followed by its companies, in configured order
+        order += [f"{sector}_{UNIT[0].capitalize()}"] + [comp_sheets[t] for t in ds[sector]["tickers"]]
+    order += ["Budget_Policy_Impact", "Budget_Policy_Facts", "Adjustments", "One_offs", "Restatements", "Cross_holdings", "Data", "Sources", "Review_Log", "Template_Changes"]
+    order = [n for n in order if n in wb.sheetnames] + [n for n in wb.sheetnames if n not in order]
+    wb._sheets = [wb[n] for n in order]
+    # contents
+    title(contents, guide.get("workbook_title", "Saudi sector & company financial analysis 2022–2026: pilot sectors Energy and Banks"),
+          f"Built from the 'Tadawul Financials' archive. Figures in SAR million unless stated. As of {guide.get('as_of', '')}.")
+    contents["A3"].value = None
+    contents["A3"].hyperlink = None
+    r = 5
+    for ws in wb.worksheets:
+        if ws.title == "Contents":
+            continue
+        c = contents.cell(row=r, column=1, value=ws.title)
+        c.hyperlink = f"#'{ws.title}'!A1"
+        c.font = f(color="0563C1", underline="single", size=10)
+        contents.cell(row=r, column=2, value=ws["A1"].value).font = f(size=9, color=GREY)
+        r += 1
+    contents.column_dimensions["A"].width = 30
+    contents.column_dimensions["B"].width = 110
+    wb.save(out)
+    print("workbook ->", out)
+
+
+if __name__ == "__main__":
+    main(*sys.argv[1:3])

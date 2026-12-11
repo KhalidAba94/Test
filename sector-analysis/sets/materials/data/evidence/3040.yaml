@@ -1,0 +1,360 @@
+# Evidence from Qassim Cement Company filings. Facts only; page = physical PDF page; amounts in SAR m (the filings print SAR).
+# Scanned pages read by OCR: the whole FY2022 annual, FY2025 annual pp.3-7 (auditor's report and statements), 2025 Q3 p.3 and 2026 Q3 p.3 (review reports).
+# There is no 2026 Q3 XBRL file; 9M2026 figures come from the PDF.
+ticker: '3040'
+company: Qassim Cement Company
+perimeter_changes:
+- event: Acquisition of 100% of Hail Cement Company by issuing 20,559,000 new Qassim shares (fair value SAR 58.5 a share)
+  type: acquisition
+  date: '2024-06-10'
+  consideration: 1202.702
+  revenue_contribution: 143.667
+  profit_contribution: 31.443
+  pro_forma_revenue: 1097.2
+  period: FY2024
+  unit: SAR m
+  source: 3040_QACCO/2025_Annual_filed2026-02-25.pdf
+  page: 48
+  quote: 'On June 10, 2024, Qassim Cement Company acquired 100% of the issued share capital of Hail Cement Company'
+  note: Contribution from the FY2024 annual p.54 (revenue 143,667,203, net profit after zakat 31,443,434); pro-forma FY2024 revenue 1,097.2 and net
+    profit 300.7 from the FY2025 annual p.49. Net assets at fair value 1,158.1 after the purchase-price allocation; goodwill 25.4 (note 36). The
+    implementation agreement was signed on 21 December 2023 (FY2023 annual p.46). Acquisition costs of 23 were expensed in G&A.
+- event: Tiqniyat Alkharsanah Aljahizah Company (100%, ready-mix concrete) established; authorised capital SAR 50,000, unpaid
+  type: new_subsidiary
+  date: '2026-04-02'
+  consideration: null
+  revenue_contribution: 7.181
+  profit_contribution: 4.073
+  pro_forma_revenue: null
+  period: 9M2026
+  unit: SAR m
+  source: 3040_QACCO/2026_Q3_filed2026-11-02.pdf
+  page: 8
+  quote: 'On April 02, 2026, the Company established a subsidiary in the Kingdom of Saudi Arabia named Tiqniyat Alkharsanah Aljahizah Company'
+  note: Revenue and profit before zakat are those of the new Ready Mix Concrete segment (p.12); the notes do not name the segment's company, but the
+    subsidiary table (p.9) gives Tiqniyat's activity as ready-mix.
+- event: Acquisition of 100% of Wasil Al Bina & Altashyed Trading Company (cement transport and distribution, Riyadh) for SAR 1.0m cash
+  type: acquisition
+  date: '2026-09-14'
+  consideration: 1.0
+  revenue_contribution: 4.02
+  profit_contribution: 0.06
+  pro_forma_revenue: 832.2
+  period: 9M2026
+  unit: SAR m
+  source: 3040_QACCO/2026_Q3_filed2026-11-02.pdf
+  page: 19
+  quote: 'Wasil Al Bina & Altashyed Trading Company contributed revenue amounting to ⃀ 4.02 million and net profit after Zakat amounting to ⃀ 0.06 million'
+  note: Provisional net assets 1.354 and a bargain purchase gain of 0.354 (pp.18-19). Pro-forma 9M2026 group revenue 832.20 and net profit 160.33
+    if acquired on 1 January 2026.
+- event: Acquisition of 100% of AMIX Ready Mix Concrete Company for SAR 65m (after the period end)
+  type: acquisition
+  date: '2026-10-08'
+  consideration: 65.0
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: 9M2026
+  unit: SAR m
+  source: 3040_QACCO/2026_Q3_filed2026-11-02.pdf
+  page: 18
+  quote: 'On October 08, 2026, the Group completed the acquisition of 100% of the share capital of AMIX Ready Mix Concrete Company.'
+  note: Share purchase agreement 8 September 2026; competition authority no-objection 6 October 2026. Not in the 9M2026 figures.
+segments:
+- {period: FY2022, segment: Cement (operating sector), basis: operating, revenue: 678.456, profit: 160.128, unit: SAR m, source: 3040_QACCO/2022_Annual_filed2023-02-27.pdf,
+  page: 38, note: profit before zakat}
+- {period: FY2022, segment: Investing sector, basis: operating, revenue: 0.0, profit: -5.074, unit: SAR m, source: 3040_QACCO/2022_Annual_filed2023-02-27.pdf,
+  page: 38, note: profit before zakat; FVTPL and amortised-cost investments}
+- {period: FY2025, segment: Cement (single operating segment; bulk and bagged cement sold in Saudi Arabia), basis: operating, revenue: 1133.303,
+  profit: null, unit: SAR m, source: 3040_QACCO/2025_Annual_filed2026-02-25.pdf, page: 41}
+- {period: 9M2025, segment: Cement, basis: operating, revenue: 842.982, profit: 212.545, unit: SAR m, source: 3040_QACCO/2026_Q3_filed2026-11-02.pdf,
+  page: 12, note: profit before zakat}
+- {period: 9M2026, segment: Cement, basis: operating, revenue: 737.326, profit: 173.819, unit: SAR m, source: 3040_QACCO/2026_Q3_filed2026-11-02.pdf,
+  page: 12, note: 'external revenue 739.919 less 2.593 sold to the ready-mix segment; profit before zakat'}
+- {period: 9M2026, segment: Ready Mix Concrete, basis: operating, revenue: 7.181, profit: 4.073, unit: SAR m, source: 3040_QACCO/2026_Q3_filed2026-11-02.pdf,
+  page: 12, note: profit before zakat}
+- {period: 9M2026, segment: Transportation and Distribution, basis: operating, revenue: 4.023, profit: 0.057, unit: SAR m, source: 3040_QACCO/2026_Q3_filed2026-11-02.pdf,
+  page: 12, note: Wasil from 14 September 2026; profit before zakat}
+revenue_drivers:
+- period: FY2025
+  driver: Revenue is bulk and bagged cement sold in Saudi Arabia through distributors; no other products
+  value: 1133.303
+  unit: SAR m
+  source: 3040_QACCO/2025_Annual_filed2026-02-25.pdf
+  page: 39
+  quote: 'the entire amount of revenue is a result of bulk and bagged cement sales within the Kingdom of Saudi Arabia only'
+- period: FY2024
+  driver: Fuel-price support from the Ministry of Industry and Mineral Resources (sector competitiveness initiative), in other income
+  value: 40.474
+  unit: SAR m
+  source: 3040_QACCO/2024_Annual_filed2025-03-26.pdf
+  page: 43
+  quote: 'industrial sector competitiveness initiative by the Ministry of Industry and Mineral Resources due to the rising fuel prices as of 1 January 2024.'
+- period: FY2025
+  driver: Fuel-price support (sector competitiveness initiative), in other income
+  value: 70.423
+  unit: SAR m
+  source: 3040_QACCO/2025_Annual_filed2026-02-25.pdf
+  page: 41
+  quote: 'Support for the sector competitiveness initiative * 70,422,567 40,473,645'
+- period: 9M2026
+  driver: Fuel-price support (sector competitiveness initiative), in other income; 9M2025 48.512
+  value: 51.566
+  unit: SAR m
+  source: 3040_QACCO/2026_Q3_filed2026-11-02.pdf
+  page: 15
+  quote: 'competitiveness initiative * 17,767,602 16,937,668 51,565,774 48,511,698'
+- period: FY2023
+  driver: Aramco notice that fuel prices would be adjusted from 1 January 2024 (subsequent event)
+  value: null
+  unit: SAR m
+  source: 3040_QACCO/2023_Annual_filed2024-02-29.pdf
+  page: 47
+  quote: 'that the price of fuel used in the Company''s activities would be adjusted as at 01 January 2024.'
+- period: FY2024
+  driver: Aramco notice of a further fuel price adjustment from 1 January 2025
+  value: null
+  unit: SAR m
+  source: 3040_QACCO/2024_Annual_filed2025-03-26.pdf
+  page: 55
+  quote: 'adjustment of fuel prices used in Qassim Cement Company''s activities, effective from 1 January 2025.'
+- period: FY2025
+  driver: Aramco notice of a further fuel price adjustment from 1 January 2026; impact still being analysed
+  value: null
+  unit: SAR m
+  source: 3040_QACCO/2025_Annual_filed2026-02-25.pdf
+  page: 53
+  quote: 'regarding the adjustment of fuel prices used in Qassim Cement Company''s activities, effective from January 01 2026.'
+- period: 9M2026
+  driver: Customer concentration - two major customers
+  value: 26
+  unit: '%'
+  source: 3040_QACCO/2026_Q3_filed2026-11-02.pdf
+  page: 12
+  quote: 'Revenue from two major customers accounted for 26% of the total revenue for the period (31% for nine-month period ended September 30, 2025).'
+- period: 9M2026
+  driver: Q3 2026 revenue 181.170 against 246.828 in Q3 2025
+  value: 181.17
+  unit: SAR m
+  source: 3040_QACCO/2026_Q3_filed2026-11-02.pdf
+  page: 5
+  quote: 'Revenue 5 181,169,984 246,828,223 748,530,142 842,981,851'
+- {period: FY2022, driver: 'Dividends from FVTPL fund investments (separate face line; dividends received, kept in operating income and EBITDA as a driver, not a one-off)',
+  value: 5.572, unit: SAR m, source: 3040_QACCO/2023_Annual_filed2024-02-29.pdf, page: 9, quote: 'Dividends from investments at fair value through profit or loss 2,442,053 5,571,574'}
+- {period: FY2023, driver: 'Dividends from FVTPL fund investments (separate face line; dividends received, kept in operating income and EBITDA as a driver, not a one-off)',
+  value: 2.442, unit: SAR m, source: 3040_QACCO/2024_Annual_filed2025-03-26.pdf, page: 10, quote: 'Dividends from investments at fair value through 3,676,753 2,442,053'}
+- {period: FY2024, driver: 'Dividends from FVTPL fund investments (separate face line; dividends received, kept in operating income and EBITDA as a driver, not a one-off)',
+  value: 3.677, unit: SAR m, source: 3040_QACCO/2025_Annual_filed2026-02-25.pdf, page: 9, quote: 'Dividends from investments at fair value through profit or loss 2,433,016 3,676,753'}
+- {period: FY2025, driver: 'Dividends from FVTPL fund investments (separate face line; dividends received, kept in operating income and EBITDA as a driver, not a one-off)',
+  value: 2.433, unit: SAR m, source: 3040_QACCO/2025_Annual_filed2026-02-25.pdf, page: 9, quote: 'Dividends from investments at fair value through profit or loss 2,433,016 3,676,753'}
+- {period: 9M2025, driver: 'Dividends from FVTPL fund investments (separate face line; dividends received, kept in operating income and EBITDA as a driver, not a one-off)',
+  value: 1.702, unit: SAR m, source: 3040_QACCO/2026_Q3_filed2026-11-02.pdf, page: 5, quote: 'Dividends from investments at FVTPL 1,965,818 1,043,549 5,678,110 1,701,697'}
+- {period: 9M2026, driver: 'Dividends from FVTPL fund investments (separate face line; dividends received, kept in operating income and EBITDA as a driver, not a one-off)',
+  value: 5.678, unit: SAR m, source: 3040_QACCO/2026_Q3_filed2026-11-02.pdf, page: 5, quote: 'Dividends from investments at FVTPL 1,965,818 1,043,549 5,678,110 1,701,697'}
+one_offs:
+- {period: FY2022, item: Unrealized loss on investments at FVTPL, amount: -19.149, unit: SAR m, pnl_line: Separate face line, recurring: false,
+  source: 3040_QACCO/2023_Annual_filed2024-02-29.pdf, page: 9, quote: 'Unrealized gains\(losses) on investments at FVTPL, net 10 14,944,274 (19,149,182)'}
+- {period: FY2022, item: Realized loss on investments at FVTPL, amount: -1.765, unit: SAR m, pnl_line: Separate face line, recurring: false,
+  source: 3040_QACCO/2023_Annual_filed2024-02-29.pdf, page: 9, quote: 'Realized gains\(losses) on investments at FVTPL, net 3,371,750 (1,764,531)'}
+- {period: FY2022, item: Loss on disposal of property, plant and equipment, amount: -0.001, unit: SAR m, pnl_line: Other income, recurring: false,
+  source: 3040_QACCO/2023_Annual_filed2024-02-29.pdf, page: 11, quote: 'Losses on disposal of property, plant and equipment 4,243 832'}
+- {period: FY2023, item: Unrealized gain on investments at FVTPL, amount: 14.944, unit: SAR m, pnl_line: Separate face line, recurring: false,
+  source: 3040_QACCO/2024_Annual_filed2025-03-26.pdf, page: 10, quote: 'Unrealized gains on investments at FVTPL, net 10 21,295,976 14,944,274'}
+- {period: FY2023, item: Realized gain on investments at FVTPL, amount: 3.372, unit: SAR m, pnl_line: Separate face line, recurring: false,
+  source: 3040_QACCO/2024_Annual_filed2025-03-26.pdf, page: 10, quote: 'Realized gains on investments at FVTPL 1,768,591 3,371,750'}
+- {period: FY2023, item: Revenues from insurance claims, amount: 0.255, unit: SAR m, pnl_line: Other income, recurring: false, source: 3040_QACCO/2024_Annual_filed2025-03-26.pdf,
+  page: 43, quote: 'Revenues from insurance claims - 255,032'}
+- {period: FY2023, item: Contractors compensations, amount: 0.492, unit: SAR m, pnl_line: Other income, recurring: false, source: 3040_QACCO/2024_Annual_filed2025-03-26.pdf,
+  page: 43, quote: 'Contractors compensations 1,661,230 492,082', note: 'The FY2023 annual (p.37) printed 413,820 before the FY2024 re-grouping'}
+- {period: FY2023, item: Losses on the sale and disposal of fixed assets, amount: -0.004, unit: SAR m, pnl_line: Other income, recurring: false,
+  source: 3040_QACCO/2024_Annual_filed2025-03-26.pdf, page: 43, quote: 'Losses on the sale and disposal of fixed assets (13,986) (4,243)'}
+- {period: FY2024, item: Unrealized gains on investments at FVTPL, amount: 21.296, unit: SAR m, pnl_line: Separate face line, recurring: false,
+  source: 3040_QACCO/2025_Annual_filed2026-02-25.pdf, page: 9, quote: 'Unrealized gains on investments at FVTPL, net 10 2,003,172 21,295,976'}
+- {period: FY2024, item: Realized gains on investments at FVTPL, amount: 1.769, unit: SAR m, pnl_line: Separate face line, recurring: false,
+  source: 3040_QACCO/2025_Annual_filed2026-02-25.pdf, page: 9, quote: 'Realized gains on investments at FVTPL 3,522,047 1,768,591'}
+- {period: FY2024, item: Contractors compensations, amount: 1.661, unit: SAR m, pnl_line: Other income, recurring: false, source: 3040_QACCO/2025_Annual_filed2026-02-25.pdf,
+  page: 41, quote: 'Contractors’ compensations 6,948 1,661,230'}
+- {period: FY2024, item: Losses on the sale and disposal of PP&E, amount: -0.014, unit: SAR m, pnl_line: Other income, recurring: false, source: 3040_QACCO/2025_Annual_filed2026-02-25.pdf,
+  page: 41, quote: 'Losses on the sale and disposal of PPE (26) (13,986)'}
+- {period: FY2024, item: Acquisition transaction costs (Hail Cement), amount: -23.006, unit: SAR m, pnl_line: General and administrative expenses,
+  recurring: false, source: 3040_QACCO/2025_Annual_filed2026-02-25.pdf, page: 49, quote: 'Acquisition costs of 23 million arose as a result of the acquisition have been recognised as part of administrative'}
+- {period: FY2025, item: Unrealized gains on investments at FVTPL, amount: 2.003, unit: SAR m, pnl_line: Separate face line, recurring: false,
+  source: 3040_QACCO/2025_Annual_filed2026-02-25.pdf, page: 9, quote: 'Unrealized gains on investments at FVTPL, net 10 2,003,172 21,295,976'}
+- {period: FY2025, item: Realized gains on investments at FVTPL, amount: 3.522, unit: SAR m, pnl_line: Separate face line, recurring: false,
+  source: 3040_QACCO/2025_Annual_filed2026-02-25.pdf, page: 9, quote: 'Realized gains on investments at FVTPL 3,522,047 1,768,591'}
+- {period: FY2025, item: Contractors compensations, amount: 0.007, unit: SAR m, pnl_line: Other income, recurring: false, source: 3040_QACCO/2025_Annual_filed2026-02-25.pdf,
+  page: 41, quote: 'Contractors’ compensations 6,948 1,661,230'}
+- {period: FY2025, item: Losses on the sale and disposal of PP&E (SAR 26), amount: -0.00003, unit: SAR m, pnl_line: Other income, recurring: false,
+  source: 3040_QACCO/2025_Annual_filed2026-02-25.pdf, page: 41, quote: 'Losses on the sale and disposal of PPE (26) (13,986)'}
+- {period: 9M2025, item: Unrealized gains on investments at FVTPL, amount: 2.681, unit: SAR m, pnl_line: Separate face line, recurring: false,
+  source: 3040_QACCO/2026_Q3_filed2026-11-02.pdf, page: 5, quote: 'Unrealized gains / (losses) on investments at FVTPL, net 3,264,387 1,344,641 (3,303,409) 2,681,165'}
+- {period: 9M2025, item: Realized gains on investments at FVTPL, amount: 3.248, unit: SAR m, pnl_line: Separate face line, recurring: false,
+  source: 3040_QACCO/2026_Q3_filed2026-11-02.pdf, page: 5, quote: 'Realized (losses) / gains on investments at FVTPL, net (347,623) 3,261,749 (486,550) 3,247,987'}
+- {period: 9M2025, item: Contractors' compensation, amount: 0.045, unit: SAR m, pnl_line: Other income, recurring: false, source: 3040_QACCO/2026_Q3_filed2026-11-02.pdf,
+  page: 15, quote: 'Contractors’ compensation 6,411,947 - 6,411,947 44,898'}
+- {period: 9M2025, item: Property, plant and equipment written off / disposed of, amount: -0.553, unit: SAR m, pnl_line: Not stated (cash flow adjustment),
+  recurring: false, source: 3040_QACCO/2025_Q3_filed2025-11-04.pdf, page: 10, quote: 'Written off / disposal during the period / year (552,579) (13,986)',
+  note: 'The 2026 Q3 cash flow (p.7) calls it PP&E written off; the FY2025 annual shows proceeds from disposal of 552,579 and a full-year loss of SAR 26 (pp.11, 41)'}
+- {period: 9M2026, item: Unrealized loss on investments at FVTPL, amount: -3.303, unit: SAR m, pnl_line: Separate face line, recurring: false,
+  source: 3040_QACCO/2026_Q3_filed2026-11-02.pdf, page: 5, quote: 'Unrealized gains / (losses) on investments at FVTPL, net 3,264,387 1,344,641 (3,303,409) 2,681,165'}
+- {period: 9M2026, item: Realized loss on investments at FVTPL, amount: -0.487, unit: SAR m, pnl_line: Separate face line, recurring: false,
+  source: 3040_QACCO/2026_Q3_filed2026-11-02.pdf, page: 5, quote: 'Realized (losses) / gains on investments at FVTPL, net (347,623) 3,261,749 (486,550) 3,247,987'}
+- {period: 9M2026, item: Contractors' compensation, amount: 6.412, unit: SAR m, pnl_line: Other income, recurring: false, source: 3040_QACCO/2026_Q3_filed2026-11-02.pdf,
+  page: 15, quote: 'Contractors’ compensation 6,411,947 - 6,411,947 44,898'}
+- {period: 9M2026, item: Bargain purchase gain (Wasil Al Bina), amount: 0.354, unit: SAR m, pnl_line: Separate face line, recurring: false,
+  source: 3040_QACCO/2026_Q3_filed2026-11-02.pdf, page: 5, quote: 'Bargain purchase gain 20 354,237 - 354,237 -'}
+restatements:
+- period_restated: FY2021
+  item: Equity and profit (limestone exploitation fee not accrued)
+  from: 1735.573
+  to: 1732.179
+  unit: SAR m
+  reason: Correction of an error (FY2022 annual note 19); 2021 profit 295.27 to 291.87
+  source: 3040_QACCO/2022_Annual_filed2023-02-27.pdf
+  page: 32
+  quote: 'there was an error in calculating the accrued expenses of the limestone exploitation, which is due in favor of the Ministry'
+- period_restated: FY2023
+  item: Finance costs and gross profit (end-of-service interest moved to finance costs)
+  from: 0.959
+  to: 2.795
+  unit: SAR m
+  reason: Comparatives rearranged and reclassified (FY2024 annual note 2-3); gross profit 151.10 to 152.39; profit unchanged
+  source: 3040_QACCO/2024_Annual_filed2025-03-26.pdf
+  page: 14
+  quote: 'Certain comparative figures have been rearranged and reclassified to conform to the current year’s'
+- period_restated: FY2024
+  item: Net profit (Hail purchase-price allocation, measurement-period adjustments)
+  from: 301.349
+  to: 287.491
+  unit: SAR m
+  reason: FY2025 annual note 37; cost of revenue +8.00, selling +5.48, G&A +0.38; total assets 3,137.02 to 3,117.09; equity 2,764.00 to 2,750.15
+  source: 3040_QACCO/2025_Annual_filed2026-02-25.pdf
+  page: 52
+  quote: 'Profit for the year 301,349,338 (13,858,142) 287,491,196'
+- period_restated: FY2024
+  item: Cash and cash equivalents (Murabaha of three months or less reclassified from investments at amortised cost); also 1 January 2024 (39.99 to 200.82)
+  from: 106.802
+  to: 286.802
+  unit: SAR m
+  reason: FY2025 annual note 37 reclassification; FY2023 kept as reported (cash 39.99, ST_DEP 160.83)
+  source: 3040_QACCO/2025_Annual_filed2026-02-25.pdf
+  page: 51
+  quote: 'management reassessed these investments and concluded that they meet the criteria for classification as cash and cash equivalents'
+- period_restated: FY2024
+  item: Operating cash flow
+  from: 317.092
+  to: 312.966
+  unit: SAR m
+  reason: FY2025 annual note 37 (measurement-period and reclassification adjustments; FVTPL dividends shown in investing activities)
+  source: 3040_QACCO/2025_Annual_filed2026-02-25.pdf
+  page: 52
+  quote: 'Net cash generated from operating activities 317,092,499 (4,126,139) 312,966,360'
+significant_events:
+- date: '2023-12-21'
+  event: Implementation agreement with Hail Cement Company for a share swap (0.21 new Qassim share per Hail share)
+  financial_effect: Hail valued at about SAR 1,299m in the agreement; completed 10 June 2024
+  source: 3040_QACCO/2023_Annual_filed2024-02-29.pdf
+  page: 47
+  quote: 'The implementation agreement stipulates a share swap equation (ratio) of (0.21) for any new share in Qassim Cement Company'
+- date: '2024-06-10'
+  event: Hail Cement acquisition completed; 47.6m of treasury shares arose from Hail's own holding (19.3) and a fund holding (28.4)
+  financial_effect: Treasury shares 47,617,914 deducted from equity
+  source: 3040_QACCO/2025_Annual_filed2026-02-25.pdf
+  page: 53
+  quote: 'Total treasury shares 47,617,914 47,617,914'
+- date: '2025-12-31'
+  event: Fourth production line (10,000 tpd) at Buraydah under construction; completion expected in 2028; capital commitments 1,400.1
+  financial_effect: Capital work in progress; borrowing cost capitalised 0.6 at 6%
+  source: 3040_QACCO/2025_Annual_filed2026-02-25.pdf
+  page: 41
+  quote: 'The major capital commitment pertains to the project of establishing a fourth production line at its plant site in Buraydah city'
+- date: '2025-12-31'
+  event: First bank borrowing (short-term, 100.0) drawn in 2025
+  financial_effect: DEBT 100.6 at 31 December 2025
+  source: 3040_QACCO/2025_Annual_filed2026-02-25.pdf
+  page: 11
+  quote: 'Proceeds from short term borrowings 100,000,000 -'
+- date: '2026-09-30'
+  event: Murabaha facility drawn for the fourth line - 242.75 long-term, repayable semi-annually after a two-year grace period to 2035
+  financial_effect: DEBT 254.2 at 30 September 2026 (net debt 97.8)
+  source: 3040_QACCO/2026_Q3_filed2026-11-02.pdf
+  page: 15
+  quote: 'The long-term borrowings are repayable after a grace period of two years on semi-annual payments up to 2035.'
+- date: '2026-04-02'
+  event: Tiqniyat Alkharsanah Aljahizah (ready-mix) set up; Wasil Al Bina acquired 14 September 2026; AMIX Ready Mix acquired 8 October 2026 (65.0)
+  financial_effect: New ready-mix and transport segments from 2026
+  source: 3040_QACCO/2026_Q3_filed2026-11-02.pdf
+  page: 8
+  quote: 'The Group is engaged in manufacturing and producing cement, production of ready-mix concrete, transportation and distribution of cement.'
+audit_opinion:
+- period: FY2022
+  opinion: Unmodified (KPMG Professional Services)
+  emphasis_of_matter: null
+  source: 3040_QACCO/2022_Annual_filed2023-02-27.pdf
+  page: 3
+- period: FY2023
+  opinion: Unmodified (KPMG Professional Services); key audit matter revenue recognition
+  emphasis_of_matter: null
+  source: 3040_QACCO/2023_Annual_filed2024-02-29.pdf
+  page: 3
+- period: FY2024
+  opinion: Unmodified (KPMG Professional Services); key audit matters include revenue recognition
+  emphasis_of_matter: null
+  source: 3040_QACCO/2024_Annual_filed2025-03-26.pdf
+  page: 3
+- period: FY2025
+  opinion: Unmodified (BDO Dr. Mohamed Al-Amri & Co.); key audit matters acquisition accounting of Hail Cement and existence of clinker inventory
+    (521.5 of work in progress 570.3)
+  emphasis_of_matter: null (Other Matter - FY2024 audited by another auditor, unmodified opinion of 26 March 2025)
+  source: 3040_QACCO/2025_Annual_filed2026-02-25.pdf
+  page: 3
+- period: 9M2025
+  opinion: Unmodified review conclusion (BDO Dr. Mohamed Al-Amri & Co.)
+  emphasis_of_matter: null
+  source: 3040_QACCO/2025_Q3_filed2025-11-04.pdf
+  page: 3
+- period: 9M2026
+  opinion: Unmodified review conclusion (BDO Dr. Mohamed Al-Amri & Co.)
+  emphasis_of_matter: null
+  source: 3040_QACCO/2026_Q3_filed2026-11-02.pdf
+  page: 3
+kpis_in_filings:
+- period: FY2022-9M2026
+  kpi: Production and sales volumes (tonnes), capacity utilisation and average selling prices
+  value: null
+  unit: count
+  source: 3040_QACCO/2025_Annual_filed2026-02-25.pdf
+  page: null
+  status: not found
+  note: The statements give no tonnes or prices; capacity is given only for the fourth line under construction (10,000 tpd).
+- period: FY2025
+  kpi: Work-in-progress inventory (mainly clinker)
+  value: 570.3
+  unit: SAR m
+  source: 3040_QACCO/2025_Annual_filed2026-02-25.pdf
+  page: 5
+- period: 9M2026
+  kpi: Work-in-progress (clinker) inventory, against 548.81 at 31 December 2025
+  value: 614.03
+  unit: SAR m
+  source: 3040_QACCO/2026_Q3_filed2026-11-02.pdf
+  page: 14
+special_extractions:
+- item: EBITDA excluding identified one-offs (we calculate; EBITDA_C less the one-offs on the One_offs sheet)
+  values: {FY2022: 239.308, FY2023: 183.808, FY2024: 405.785, FY2025: 402.187, 9M2025: 302.934, 9M2026: 258.870}
+  unit: SAR m
+  note: FVTPL fund dividends are kept in EBITDA as dividends received (sector rule); only the FVTPL fair-value and realised results and the other listed items are excluded.
+- item: Hail pre-acquisition 2024 revenue (we calculate)
+  value: 129.622
+  unit: SAR m
+  source: 3040_QACCO/2025_Annual_filed2026-02-25.pdf
+  page: 49
+  quote: 'revenues for year ended December 31, 2024 would have been ⃀ 1,097.2 million'
+  note: 1,097.2 pro-forma less 967.578 reported.
+open_questions:
+- The 9M2025 PP&E item of 0.553 is called written off in the interim cash flows but the FY2025 annual shows matching disposal proceeds and a full-year
+  loss of SAR 26; we treat it as a disposal result in 9M2025.
+- The pre-acquisition revenue of Hail for 1 January to 9 June 2025 is not disclosed; the FY2025 perimeter step assumes it equals the 2024 amount
+  (129.6).
+- Wasil's full-period revenue (pro-forma 9M2026 group revenue 832.20 against 748.53) implies a large transport business; how much of it is
+  transport of Qassim's own cement is not disclosed.

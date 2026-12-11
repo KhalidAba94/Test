@@ -1,0 +1,257 @@
+ticker: '1301'
+headline: >-
+  Aslak (United Wire Factories) makes wire and mesh products for construction and consumers. Revenue fell from SAR 1,026m in FY2022 to SAR
+  707m in FY2024 and recovered to SAR 771m in FY2025, while profit fell from SAR 56.7m to SAR 5.2m as margins thinned. In 9M2026 revenue
+  fell 4.3% but gross margin rose to 10.7% and profit to SAR 23.7m, helped by a SAR 11.8m share of its associate's results, despite SAR
+  10.6m of credit-loss charges. The company has no borrowings.
+lfl_basis:
+  definition_used: >-
+    Standard bridge on IFRS revenue. Aslak is a single Saudi company with branches and no subsidiaries; its 30% associate A One Fence Arabia
+    (bought in August 2023 for SAR 0.28m) is equity-accounted and adds no revenue, and the proposed 40% stake in Al Raedah was not completed
+    by 30 September 2026. Perimeter, FX and hyperinflation are none identified in every comparison, and no accounting change affects revenue.
+    New capacity is not determinable (no new lines described). Organic growth equals reported growth: -22.8% (FY2023), -10.8% (FY2024),
+    +8.9% (FY2025) and -4.3% in 9M2026.
+  perimeter_changes:
+  - event: 30% of A One Fence Arabia for Industry acquired (equity-accounted associate)
+    date: '2023-08'
+    effect: none on revenue; share of results in our operating income is excluded (SHARE_JV)
+    source: 1301_ASLAK/2024_Annual_filed2025-03-20.pdf p.25
+  capacity_changes:
+  - event: Capex SAR 39.1m in FY2024, mostly capital work in progress for new machinery and an ERP system; no new line or capacity figure
+      given
+    date: FY2024
+    effect: not determinable
+    source: 1301_ASLAK/2024_Annual_filed2025-03-20.pdf p.23-24
+  fx_exposure: >-
+    Almost all sales are in Saudi Arabia; exports were SAR 13.5m in FY2025 and SAR 10.5m in 9M2026. The functional currency is the riyal.
+  price_volume_support: >-
+    Not determinable. The filings give revenue and gross profit for the industrial (construction) and commercial (consumer) segments and
+    export sales, but no tonnes, prices or capacity.
+  confidence: High for the perimeter, FX, hyperinflation and accounting steps; new capacity and the price and volume split are not
+    determinable.
+  uncertain: >-
+    Whether the revenue fall to FY2024 and the FY2025 recovery were driven by volumes or steel prices; how the Al Raedah acquisition, paid in
+    new shares, will change the perimeter.
+price_volume:
+- period: FY2023 vs FY2022
+  text: >-
+    Revenue fell SAR 234m (-22.8%): industrial products -32.7% to SAR 448m and commercial products -4.4% to SAR 344m. No tonnes or prices
+    are given.
+  basis: disclosed (segments); split not determinable
+  confidence: High for the amounts; the price and volume split is not determinable
+  source: 1301_ASLAK/2023_Annual_filed2024-04-01.pdf p.21
+  refs:
+  - 1301-FY2023-REV
+  - 1301-FY2022-REV
+- period: FY2024 vs FY2023
+  text: >-
+    Revenue fell SAR 85m (-10.8%): industrial -20.1% to SAR 358m, commercial +1.3% to SAR 349m.
+  basis: disclosed (segments); split not determinable
+  confidence: High for the amounts; the price and volume split is not determinable
+  source: 1301_ASLAK/2024_Annual_filed2025-03-20.pdf p.30
+  refs:
+  - 1301-FY2024-REV
+  - 1301-FY2023-REV
+- period: FY2025 vs FY2024
+  text: >-
+    Revenue rose SAR 63m (+8.9%): industrial +26.7% to SAR 454m, commercial -9.3% to SAR 316m. Exports rose to SAR 13.5m (SAR 6.1m).
+  basis: disclosed (segments); split not determinable
+  confidence: High for the amounts; the price and volume split is not determinable
+  source: 1301_ASLAK/2025_Annual_filed2026-04-06.pdf p.35
+  refs:
+  - 1301-FY2025-REV
+  - 1301-FY2024-REV
+- period: 9M2026 vs 9M2025
+  text: >-
+    Revenue fell SAR 23m (-4.3%): industrial +16.5% to SAR 378m, commercial -34.5% to SAR 146m.
+  basis: disclosed (segments); split not determinable
+  confidence: High for the amounts; the price and volume split is not determinable
+  source: 1301_ASLAK/2026_Q3_filed2026-11-17.pdf p.18
+  refs:
+  - 1301-9M2026-REV
+  - 1301-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: >-
+      Revenue -22.8% to SAR 793m, mostly lower industrial (construction) sales. Gross profit -39.7% to SAR 64.7m; gross margin 8.2% (10.5%);
+      the industrial segment earned SAR 57.9m and commercial SAR 6.8m. Our operating income fell to SAR 25.4m and EBITDA -54.0% to SAR 36.6m;
+      EBITDA margin 4.6% (7.8%). The new associate contributed SAR 1.4m. Profit -64.0% to SAR 20.4m; net margin 2.6%; ROE 5.0%. Operating
+      cash flow was SAR 3.7m as re-presented (SAR 81.1m). Cash fell to SAR 37.8m after the SAR 70.2m capital reduction paid in August 2023 and
+      SAR 28.1m of dividends; there were no borrowings.
+    source: 1301_ASLAK/2023_Annual_filed2024-04-01.pdf p.7 (P&L, OCR), p.9 (cash flow, OCR), p.21 (segments); 1301_ASLAK/2024_Annual_filed2025-03-20.pdf
+      p.9-10, p.30, p.35
+    refs:
+    - 1301-FY2023-REV
+    - 1301-FY2023-GP
+    - 1301-FY2023-OPINC
+    - 1301-FY2023-EBITDA_C
+    - 1301-FY2023-SHARE_JV
+    - 1301-FY2023-NI_ATTR
+    - 1301-FY2023-CFO
+    - 1301-FY2023-CASH
+  - period: FY2024
+    driver: >-
+      Revenue -10.8% to SAR 707m as industrial sales fell again. Gross profit -10.5% to SAR 57.9m; gross margin 8.2%. Our operating income
+      SAR 19.7m and EBITDA -13.3% to SAR 31.8m; EBITDA margin 4.5%. Share of the associate rose to SAR 3.3m. Profit -20.5% to SAR 16.2m; net
+      margin 2.3%; ROE 4.4%. Operating cash flow was SAR 68.0m as re-presented, after a SAR 11.25m interest-free loan to the associate; capex
+      rose to SAR 39.1m (new machinery and an ERP system) and dividends were SAR 21.1m.
+    source: 1301_ASLAK/2024_Annual_filed2025-03-20.pdf p.7 (P&L), p.9 (cash flow), p.23-25 (PP&E, associate); 1301_ASLAK/2025_Annual_filed2026-04-06.pdf
+      p.9 (cash flow), p.35 (segments)
+    refs:
+    - 1301-FY2024-REV
+    - 1301-FY2024-GP
+    - 1301-FY2024-OPINC
+    - 1301-FY2024-EBITDA_C
+    - 1301-FY2024-SHARE_JV
+    - 1301-FY2024-NI_ATTR
+    - 1301-FY2024-CFO
+    - 1301-FY2024-CAPEX
+  - period: FY2025
+    driver: >-
+      Revenue +8.9% to SAR 771m: industrial +26.7%, commercial -9.3%. Gross profit still fell 15.0% to SAR 49.2m; gross margin 6.4% (8.2%),
+      with lower gross profit in both segments. Selling expenses rose to SAR 23.5m (SAR 20.5m) as shipping costs rose to SAR 11.1m (SAR 7.5m),
+      and the company booked SAR 1.0m of credit losses and SAR 0.65m of impairment on advances to suppliers. Our operating income fell to SAR
+      6.9m and EBITDA -38.3% to SAR 19.6m; EBITDA margin 2.5%. Finance income of SAR 1.4m (unwinding of the discount on the loan to the
+      associate) and SAR 3.1m of associate results are outside our operating income. Profit -68.1% to SAR 5.2m; net margin 0.7%; ROE 1.4%.
+      Operating cash flow SAR 29.9m; dividends SAR 14.0m; cash SAR 48.2m and no borrowings.
+    source: 1301_ASLAK/2025_Annual_filed2026-04-06.pdf p.7 (P&L, OCR), p.9 (cash flow, OCR), p.34 (expenses, other income), p.35 (segments)
+    refs:
+    - 1301-FY2025-REV
+    - 1301-FY2025-GP
+    - 1301-FY2025-OPINC
+    - 1301-FY2025-EBITDA_C
+    - 1301-FY2025-FIN_INC
+    - 1301-FY2025-SHARE_JV
+    - 1301-FY2025-NI_ATTR
+    - 1301-FY2025-CFO
+    - 1301-FY2025-CASH
+  - period: 9M2026
+    driver: >-
+      Revenue -4.3% to SAR 524m: industrial +16.5% to SAR 378m, commercial -34.5% to SAR 146m. Gross profit +56.1% to SAR 55.9m; gross
+      margin 10.7% (6.5%). Against that, the company charged SAR 10.6m of expected credit losses (SAR 0.6m), mostly on balances under legal
+      collection, SAR 2.8m of impairment on advances to suppliers and SAR 3.9m of inventory provisions, including stock-count discrepancies;
+      a SAR 1.25m reversal of 2025 board remuneration helped. Our operating income rose to SAR 15.4m (SAR 4.9m) and EBITDA +68.4% to SAR
+      23.8m; EBITDA margin 4.5% (2.6%). The share of the associate's results jumped to SAR 11.8m (SAR 2.2m). Profit rose to SAR 23.7m (SAR
+      3.9m); net margin 4.5%; ROE 8.6% annualised. Operating cash flow SAR 21.5m; cash SAR 68.8m with no borrowings.
+    source: 1301_ASLAK/2026_Q3_filed2026-11-17.pdf p.5 (P&L), p.7 (cash flow, OCR), p.13-16 (associate, inventory, receivables, related
+      parties), p.18 (segments)
+    refs:
+    - 1301-9M2026-REV
+    - 1301-9M2025-REV
+    - 1301-9M2026-GP
+    - 1301-9M2026-OPINC
+    - 1301-9M2026-EBITDA_C
+    - 1301-9M2025-EBITDA_C
+    - 1301-9M2026-SHARE_JV
+    - 1301-9M2026-NI_ATTR
+    - 1301-9M2026-CFO
+    - 1301-9M2026-CASH
+  one_offs:
+  - item: Gain on disposal of property, plant and equipment (gain)
+    period: FY2022
+    amount_sar_m: 0.066
+    line: Other income (cash-flow adjustment)
+    source: 1301_ASLAK/2023_Annual_filed2024-04-01.pdf p.9
+    tax_nci: 'No minority interests; the zakat effect is not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of property, plant and equipment (gain)
+    period: FY2023
+    amount_sar_m: 0.021
+    line: Other income (cash-flow adjustment)
+    source: 1301_ASLAK/2024_Annual_filed2025-03-20.pdf p.9
+    tax_nci: 'No minority interests; the zakat effect is not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of property, plant and equipment (gain)
+    period: FY2024
+    amount_sar_m: 0.011
+    line: Other income (note 22)
+    source: 1301_ASLAK/2025_Annual_filed2026-04-06.pdf p.9, p.34
+    tax_nci: 'No minority interests; the zakat effect is not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of property, plant and equipment (gain)
+    period: FY2025
+    amount_sar_m: 0.385
+    line: Other income (note 22)
+    source: 1301_ASLAK/2025_Annual_filed2026-04-06.pdf p.9, p.34
+    tax_nci: 'No minority interests; the zakat effect is not disclosed: not determinable, profit kept as reported'
+  - item: Gain from lease liability adjustments (gain)
+    period: FY2025
+    amount_sar_m: 0.025
+    line: Other income (note 22)
+    source: 1301_ASLAK/2025_Annual_filed2026-04-06.pdf p.34
+    tax_nci: 'No minority interests; the zakat effect is not disclosed: not determinable, profit kept as reported'
+  - item: Gain on sale of property, plant and equipment (gain)
+    period: 9M2025
+    amount_sar_m: 0.239
+    line: Inside operating profit (cash-flow adjustment)
+    source: 1301_ASLAK/2026_Q3_filed2026-11-17.pdf p.7
+    tax_nci: 'No minority interests; the zakat effect is not disclosed: not determinable, profit kept as reported'
+  - item: Gain on sale of property, plant and equipment (gain)
+    period: 9M2026
+    amount_sar_m: 0.004
+    line: Inside operating profit (cash-flow adjustment)
+    source: 1301_ASLAK/2026_Q3_filed2026-11-17.pdf p.7
+    tax_nci: 'No minority interests; the zakat effect is not disclosed: not determinable, profit kept as reported'
+developments:
+- date: '2023-08-02'
+  category: financing
+  text: Shareholders approved a capital reduction of SAR 70.2m (SAR 351m to SAR 280.8m, cancelling 7.02 million shares), paid on 10 August
+    2023. Dividends paid were SAR 50.9m (2022), SAR 28.1m (2023), SAR 21.1m (2024) and SAR 14.0m (2025).
+  source: 1301_ASLAK/2024_Annual_filed2025-03-20.pdf p.8-10; 1301_ASLAK/2025_Annual_filed2026-04-06.pdf p.9
+- date: '2023-08'
+  category: M&A
+  text: Aslak bought 30% of A One Fence Arabia for Industry (equity-accounted associate) and in 2023-2024 lent it SAR 11.25m interest-free,
+    repayable after 30 months. Its share of the associate's results rose from SAR 1.4m (FY2023) to SAR 11.8m in 9M2026.
+  source: 1301_ASLAK/2024_Annual_filed2025-03-20.pdf p.25; 1301_ASLAK/2026_Q3_filed2026-11-17.pdf p.13, p.16
+- date: '2024-12-31'
+  category: M&A
+  text: Aslak signed a share purchase agreement to buy 40% of Al Raedah Industrial Investment in exchange for new Aslak shares. The General
+    Authority for Competition gave its no-objection on 1 March 2026; other conditions (CMA approval of the capital increase, an extraordinary
+    general assembly) were still outstanding at 30 September 2026.
+  source: 1301_ASLAK/2026_Q3_filed2026-11-17.pdf p.8
+- date: '2026-06'
+  category: event
+  text: >-
+    Stock-count discrepancies of SAR 6.57m were provided for at 30 June 2026; after goods of SAR 2.76m were confirmed delivered, the provision
+    was SAR 3.81m at 30 September 2026 and the company has taken legal action. The credit-loss allowance includes SAR 15.6m of balances under
+    legal collection.
+  source: 1301_ASLAK/2026_Q3_filed2026-11-17.pdf p.14
+- date: '2026-11-09'
+  category: financing
+  text: The board resolved a cash dividend of SAR 28.08m (SAR 1 a share) after the 9M2026 period end.
+  source: 1301_ASLAK/2026_Q3_filed2026-11-17.pdf p.19
+what_it_means:
+  improved: >-
+    9M2026: gross margin rose to 10.7% (6.5%), driven by the industrial segment, and the associate became a meaningful profit source (SAR
+    11.8m). The balance sheet has no borrowings and SAR 68.8m of cash.
+  weakened: >-
+    Profit fell every year from FY2022 to FY2025 (SAR 56.7m to SAR 5.2m), and FY2025 ROE was 1.4%. In 9M2026 credit losses, advances
+    impairments and stock-count shortfalls cost about SAR 17m, and commercial revenue fell by a third.
+  why: >-
+    Construction demand drives the industrial segment and the filings give no prices or tonnes; costs such as shipping rose in FY2025, and
+    collection problems with some customers hit 9M2026.
+  uncertain: >-
+    Recovery of receivables under legal collection and of the missing stock; whether the associate's 9M2026 profit is repeatable; the timing
+    and dilution of the Al Raedah share deal.
+confidence_overall: Medium
+data_notes:
+- 'Finance cost (FIN_COST) basis break: the annuals include lease interest and interest on the defined benefit obligation (FY2025 SAR 0.21m +
+  SAR 0.60m); the interims show lease interest only, with defined-benefit interest inside operating expenses (not disclosed). FY2022 finance
+  cost is from the notes (SAR 0.42m) because the face had no line.'
+- 'Finance income (FIN_INC) is the "return on long-term receivables measured at present value": the unwinding of the discount on the
+  interest-free SAR 11.25m loan to the associate and on related-party receivables, which we treat as interest-type income on financial assets
+  at amortised cost: SAR 1.41m (FY2025), SAR 1.13m (9M2025), SAR 0.99m (9M2026); nil in FY2024; not printed for FY2022 and FY2023.'
+- 'Restatements: FY2023 gross profit is SAR 64.7m after the FY2024 annual (note 26) moved SAR 0.56m of lease and defined-benefit interest out of
+  cost of sales (first reported SAR 64.1m). FY2023 CFO is SAR 3.7m (first SAR 2.6m; lease payments moved to financing). FY2024 CFO is SAR 68.0m
+  (first SAR 79.0m; the loan to the associate and related-party movements moved into operating activities, FY2025 annual note 29), and the
+  FY2024 balance sheet was reclassified (total assets SAR 447m, first SAR 440m; lease liabilities SAR 2.3m, first SAR 2.6m).'
+- 'Not in IMPAIR_CF and not one-offs: impairment of advances to suppliers (SAR 0.65m on the FY2025 face, SAR 0.43m net in the cash flow after a
+  SAR 0.21m release; SAR 2.79m in 9M2026), expected credit losses (SAR 0.65m FY2022, SAR 0.41m FY2023, SAR 0.92m FY2024, SAR 1.04m FY2025, SAR
+  10.55m in 9M2026), inventory provisions (SAR 3.86m in 9M2026, including the stock-count discrepancy), and the SAR 1.25m reversal of 2025 board
+  remuneration in 9M2026. None is described as non-recurring.'
+- 'EBITDA excluding one-offs (we calculate): FY2022 SAR 79.5m (7.7% of revenue), FY2023 SAR 36.6m (4.6%), FY2024 SAR 31.8m (4.5%), FY2025 SAR
+  19.2m (2.5%), 9M2025 SAR 13.9m (2.5%), 9M2026 SAR 23.8m (4.5%); the one-offs are small disposal and lease gains. Without the SAR 10.55m
+  credit-loss charge, 9M2026 EBITDA would be SAR 34.3m (6.6% of revenue), we calculate.'
+- 'Debt (DEBT) is nil in every period; net debt is lease liabilities less cash, so it is negative (net cash of SAR 44.2m at FY2025 and SAR
+  65.2m at 30 September 2026) and the leverage multiple is not meaningful.'
+- 'Scanned pages: several statement pages (FY2023 and FY2025 annuals, 2026 Q3 interim) have a corrupt or missing text layer and were read by
+  OCR and checked against printed totals.'
+- 'Aslak has no subsidiaries or minority interests; it holds no shares in listed Materials companies (A One Fence Arabia is unlisted).'

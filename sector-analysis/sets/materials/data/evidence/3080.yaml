@@ -1,0 +1,504 @@
+# Evidence from Eastern Province Cement Company filings. Facts only; page = physical PDF page; amounts in SAR m (the filings print SAR '000).
+# The FY2023, FY2024 and FY2025 annual income statements are scanned and were read by OCR (checked against totals).
+ticker: '3080'
+company: Eastern Province Cement Company
+perimeter_changes:
+- event: Precast branch (Prainsa Saudi Arabia for Precast Concrete) converted into a 100% subsidiary; first consolidated statements
+  type: new_subsidiary
+  date: Q2 2023
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2023
+  unit: SAR m
+  source: 3080_EPCCO/2023_Annual_filed2024-03-16.pdf
+  page: 13
+  quote: consolidated financial statements have been prepared for the first time on consolidation basis. (In 2022, it was consolidated as a branch
+- event: Capital of Prainsa raised from SAR 55m to SAR 145m
+  type: new_subsidiary
+  date: '2025-01-16'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 3080_EPCCO/2025_Annual_filed2026-04-01.pdf
+  page: 11
+  quote: the commercial registration was amended, and the capital became ⃀ 145 million
+- status: not found
+  period: FY2022-9M2026
+  note: No acquisition, disposal, deconsolidation or discontinued operation. The SIIG shares sold in FY2022 and FY2024 were FVOCI investments.
+  source: 3080_EPCCO/2026_Q3_filed2026-10-29.pdf
+  page: 13
+  quote: The Group has a 31.58 % investment in the Arab Yemen Cement Company (“the Associate”)
+segments:
+- period: FY2022
+  segment: Cement
+  basis: operating
+  revenue: 562.418
+  profit: 135.122
+  unit: SAR m (profit = segment net profit)
+  source: 3080_EPCCO/2023_Annual_filed2024-03-16.pdf
+  page: 47
+- period: FY2022
+  segment: Precast
+  basis: operating
+  revenue: 221.803
+  profit: 8.178
+  unit: SAR m (profit = segment net profit)
+  source: 3080_EPCCO/2023_Annual_filed2024-03-16.pdf
+  page: 47
+- period: FY2022
+  segment: Eliminations
+  basis: operating
+  revenue: -0.024
+  profit: null
+  unit: SAR m (profit = segment net profit)
+  source: 3080_EPCCO/2023_Annual_filed2024-03-16.pdf
+  page: 47
+- period: FY2023
+  segment: Cement
+  basis: operating
+  revenue: 677.866
+  profit: 154.206
+  unit: SAR m (profit = segment net profit)
+  source: 3080_EPCCO/2024_Annual_filed2025-04-07.pdf
+  page: 46
+- period: FY2023
+  segment: Precast (restated)
+  basis: operating
+  revenue: 326.052
+  profit: 42.286
+  unit: SAR m (profit = segment net profit)
+  source: 3080_EPCCO/2024_Annual_filed2025-04-07.pdf
+  page: 46
+- period: FY2023
+  segment: Eliminations
+  basis: operating
+  revenue: -8.252
+  profit: null
+  unit: SAR m (profit = segment net profit)
+  source: 3080_EPCCO/2024_Annual_filed2025-04-07.pdf
+  page: 46
+- period: FY2024
+  segment: Cement
+  basis: operating
+  revenue: 870.72
+  profit: 206.901
+  unit: SAR m (profit = segment net profit)
+  source: 3080_EPCCO/2025_Annual_filed2026-04-01.pdf
+  page: 47
+- period: FY2024
+  segment: Precast
+  basis: operating
+  revenue: 345.515
+  profit: 40.982
+  unit: SAR m (profit = segment net profit)
+  source: 3080_EPCCO/2025_Annual_filed2026-04-01.pdf
+  page: 47
+- period: FY2024
+  segment: Eliminations
+  basis: operating
+  revenue: -5.589
+  profit: null
+  unit: SAR m (profit = segment net profit)
+  source: 3080_EPCCO/2025_Annual_filed2026-04-01.pdf
+  page: 47
+- period: FY2025
+  segment: Cement
+  basis: operating
+  revenue: 881.197
+  profit: 157.627
+  unit: SAR m (profit = segment net profit)
+  source: 3080_EPCCO/2025_Annual_filed2026-04-01.pdf
+  page: 47
+- period: FY2025
+  segment: Precast
+  basis: operating
+  revenue: 385.734
+  profit: 44.838
+  unit: SAR m (profit = segment net profit)
+  source: 3080_EPCCO/2025_Annual_filed2026-04-01.pdf
+  page: 47
+- period: FY2025
+  segment: Eliminations
+  basis: operating
+  revenue: -4.946
+  profit: null
+  unit: SAR m (profit = segment net profit)
+  source: 3080_EPCCO/2025_Annual_filed2026-04-01.pdf
+  page: 47
+- period: 9M2025
+  segment: Cement
+  basis: operating
+  revenue: 646.958
+  profit: 129.717
+  unit: SAR m (profit = segment net profit)
+  source: 3080_EPCCO/2026_Q3_filed2026-10-29.pdf
+  page: 18
+- period: 9M2025
+  segment: Precast
+  basis: operating
+  revenue: 264.987
+  profit: 31.378
+  unit: SAR m (profit = segment net profit)
+  source: 3080_EPCCO/2026_Q3_filed2026-10-29.pdf
+  page: 18
+- period: 9M2025
+  segment: Eliminations
+  basis: operating
+  revenue: -4.056
+  profit: null
+  unit: SAR m (profit = segment net profit)
+  source: 3080_EPCCO/2026_Q3_filed2026-10-29.pdf
+  page: 18
+- period: 9M2026
+  segment: Cement
+  basis: operating
+  revenue: 753.111
+  profit: 184.823
+  unit: SAR m (profit = segment net profit)
+  source: 3080_EPCCO/2026_Q3_filed2026-10-29.pdf
+  page: 18
+- period: 9M2026
+  segment: Precast
+  basis: operating
+  revenue: 257.554
+  profit: 6.668
+  unit: SAR m (profit = segment net profit)
+  source: 3080_EPCCO/2026_Q3_filed2026-10-29.pdf
+  page: 18
+- period: 9M2026
+  segment: Eliminations
+  basis: operating
+  revenue: -2.494
+  profit: null
+  unit: SAR m (profit = segment net profit)
+  source: 3080_EPCCO/2026_Q3_filed2026-10-29.pdf
+  page: 18
+revenue_drivers:
+- period: FY2022
+  driver: Revenue from other countries (exports)
+  value: 31.225
+  unit: SAR m
+  source: 3080_EPCCO/2023_Annual_filed2024-03-16.pdf
+  page: 48
+  quote: Other countries 23,476 31,225
+- period: FY2025
+  driver: Revenue from other countries (exports)
+  value: 1.766
+  unit: SAR m
+  source: 3080_EPCCO/2025_Annual_filed2026-04-01.pdf
+  page: 47
+  quote: Other countries 1,766 23,709
+- period: 9M2026
+  driver: Revenue from other countries (exports)
+  value: 6.98
+  unit: SAR m
+  source: 3080_EPCCO/2026_Q3_filed2026-10-29.pdf
+  page: 18
+  quote: Other countries 6,980 1,767
+- period: FY2025
+  driver: Saudi Aramco gas and diesel price adjustment from 1 January 2025, about 3% of cost of sales
+  value: 3.0
+  unit: '%'
+  source: 3080_EPCCO/2024_Annual_filed2025-04-07.pdf
+  page: 51
+  quote: adjustments to the prices of gas and diesel used in the company's operations, effective January 1, 2025
+- period: FY2025
+  driver: Rental income inside other income
+  value: 9.438
+  unit: SAR m
+  source: 3080_EPCCO/2025_Annual_filed2026-04-01.pdf
+  page: 46
+  quote: Rental income 9,438 10,029
+- period: FY2025
+  driver: Scrap sales inside other income
+  value: 5.071
+  unit: SAR m
+  source: 3080_EPCCO/2025_Annual_filed2026-04-01.pdf
+  page: 46
+  quote: Scrap sales 5,071 3,671
+one_offs:
+- period: FY2022
+  item: Loss on disposal of property, plant and equipment
+  amount: -1.686
+  unit: SAR m
+  pnl_line: Separate line in the income statement above profit before zakat
+  recurring: false
+  source: 3080_EPCCO/2023_Annual_filed2024-03-16.pdf
+  page: 10
+  quote: Loss on disposal of property, plant and equipment (2,202) (1.686)
+- period: FY2023
+  item: Gains from revaluation of investments at fair value through profit or loss (discretionary portfolio)
+  amount: 14.577
+  unit: SAR m
+  pnl_line: Separate line in the income statement above profit before zakat (added by the restatement, note 39 A)
+  recurring: false
+  source: 3080_EPCCO/2024_Annual_filed2025-04-07.pdf
+  page: 8
+  quote: Gains from revaluation of investments at fair value through profit or loss 6,438 14.577
+- period: FY2023
+  item: Loss on disposal of property, plant and equipment
+  amount: -2.202
+  unit: SAR m
+  pnl_line: Separate line in the income statement above profit before zakat
+  recurring: false
+  source: 3080_EPCCO/2024_Annual_filed2025-04-07.pdf
+  page: 8
+  quote: Loss on disposal of property. plant and equipment (1,930) (2,202)
+- period: FY2024
+  item: Gains from revaluation of investments at fair value through profit or loss
+  amount: 6.438
+  unit: SAR m
+  pnl_line: Separate line in the income statement above profit before zakat
+  recurring: false
+  source: 3080_EPCCO/2025_Annual_filed2026-04-01.pdf
+  page: 8
+  quote: (Loss) / gains from revaluation of investments at fair value through profit or loss (4,251) 6.438
+- period: FY2024
+  item: Realized gains from the sale of investments at fair value through profit or loss
+  amount: 1.657
+  unit: SAR m
+  pnl_line: Separate line in the income statement above profit before zakat
+  recurring: false
+  source: 3080_EPCCO/2025_Annual_filed2026-04-01.pdf
+  page: 8
+  quote: Realized gains from the sale of investments at fair value through profit or loss 1,757 1,657
+- period: FY2024
+  item: Loss on disposal of property, plant and equipment
+  amount: -1.93
+  unit: SAR m
+  pnl_line: Separate line in the income statement above profit before zakat
+  recurring: false
+  source: 3080_EPCCO/2025_Annual_filed2026-04-01.pdf
+  page: 8
+  quote: Loss on disposal of property. plant and equipment (2,401) 1,930)
+- period: FY2025
+  item: Loss from revaluation of investments at fair value through profit or loss
+  amount: -4.251
+  unit: SAR m
+  pnl_line: Separate line in the income statement above profit before zakat
+  recurring: false
+  source: 3080_EPCCO/2025_Annual_filed2026-04-01.pdf
+  page: 8
+  quote: (Loss) / gains from revaluation of investments at fair value through profit or loss (4,251) 6.438
+- period: FY2025
+  item: Realized gains from the sale of investments at fair value through profit or loss
+  amount: 1.757
+  unit: SAR m
+  pnl_line: Separate line in the income statement above profit before zakat
+  recurring: false
+  source: 3080_EPCCO/2025_Annual_filed2026-04-01.pdf
+  page: 8
+  quote: Realized gains from the sale of investments at fair value through profit or loss 1,757 1,657
+- period: FY2025
+  item: Loss on disposal of property, plant and equipment
+  amount: -2.401
+  unit: SAR m
+  pnl_line: Separate line in the income statement above profit before zakat
+  recurring: false
+  source: 3080_EPCCO/2025_Annual_filed2026-04-01.pdf
+  page: 8
+  quote: Loss on disposal of property. plant and equipment (2,401) 1,930)
+- period: 9M2025
+  item: Gains from revaluation of investments at fair value through profit or loss
+  amount: 3.004
+  unit: SAR m
+  pnl_line: Separate line in the income statement above profit before zakat
+  recurring: false
+  source: 3080_EPCCO/2026_Q3_filed2026-10-29.pdf
+  page: 5
+  quote: fair value through profit or loss (218) 2,363 5,123 3,004
+- period: 9M2025
+  item: Loss on disposal of property, plant and equipment
+  amount: -0.685
+  unit: SAR m
+  pnl_line: Separate line in the income statement above profit before zakat
+  recurring: false
+  source: 3080_EPCCO/2026_Q3_filed2026-10-29.pdf
+  page: 7
+  quote: (Gains) / losses from disposal of property, plant and equipment (171) 685
+- period: 9M2026
+  item: Gains from investments at fair value through profit or loss (fair-value change 1.780 and realized gain 3.343)
+  amount: 5.123
+  unit: SAR m
+  pnl_line: Separate line in the income statement above profit before zakat
+  recurring: false
+  source: 3080_EPCCO/2026_Q3_filed2026-10-29.pdf
+  page: 5
+  quote: fair value through profit or loss (218) 2,363 5,123 3,004
+- period: 9M2026
+  item: Gain on disposal of property, plant and equipment
+  amount: 0.171
+  unit: SAR m
+  pnl_line: Separate line in the income statement above profit before zakat
+  recurring: false
+  source: 3080_EPCCO/2026_Q3_filed2026-10-29.pdf
+  page: 7
+  quote: (Gains) / losses from disposal of property, plant and equipment (171) 685
+restatements:
+- period_restated: FY2023
+  item: Revenue, net
+  from: 984.576
+  to: 995.666
+  unit: SAR m
+  reason: 'Note 39 B: precast revenue recalculated under IFRS 15'
+  source: 3080_EPCCO/2024_Annual_filed2025-04-07.pdf
+  page: 53
+  quote: Revenue, net B 984,576 11,090 995,666
+- period_restated: FY2023
+  item: Cost of revenue
+  from: 675.699
+  to: 702.501
+  unit: SAR m
+  reason: Note 39 C
+  source: 3080_EPCCO/2024_Annual_filed2025-04-07.pdf
+  page: 53
+  quote: Cost of revenue C (675,699) (26,802) (702,501)
+- period_restated: FY2023
+  item: Net profit for the year
+  from: 197.627
+  to: 196.492
+  unit: SAR m
+  reason: Note 39 A-C; FVTPL gain 14.577 moved from OCI into profit
+  source: 3080_EPCCO/2024_Annual_filed2025-04-07.pdf
+  page: 53
+  quote: Net profit for the year 197,627 (1,135) 196,492
+- period_restated: 1 January 2023
+  item: Total equity
+  from: 2359.723
+  to: 2373.43
+  unit: SAR m
+  reason: Note 39; opening balance sheet only, FY2022 figures kept as first published
+  source: 3080_EPCCO/2024_Annual_filed2025-04-07.pdf
+  page: 53
+  quote: Total equity 2,359,723 13,707 2,373,430
+- period_restated: FY2021
+  item: Total equity (31 December 2021)
+  from: 2411.755
+  to: 2402.261
+  unit: SAR m
+  reason: FY2022 annual note 37 (limestone royalty); our FY2021 opening balance is the restated figure
+  source: 3080_EPCCO/2022_Annual_filed2023-03-25.pdf
+  page: 10
+  quote: Balance at December 31, 2021 (restated) 860,000 430,000 404,639 479,457 242,943 (14,778) 2.402.261
+significant_events:
+- date: '2024-02-29'
+  event: Contract with Sinoma CDI for a 10,000 t/day clinker line at the Khursaniyah plant
+  financial_effect: Advances SAR 498.8m at FY2025 (SAR 172.3m at FY2024); capex SAR 604m in FY2025
+  source: 3080_EPCCO/2025_Annual_filed2026-04-01.pdf
+  page: 32
+  quote: Sinoma CDI on February 29, 2024, to design, supply, build, and operate a cement production line with a capacity
+- date: '2024'
+  event: Remaining 1.1m SIIG shares sold for SAR 22.1m
+  financial_effect: Gain SAR 13.4m to retained earnings (not profit)
+  source: 3080_EPCCO/2024_Annual_filed2025-04-07.pdf
+  page: 35
+  quote: the group sold all of its 1,100 million shares in the Saudi Industrial Investment Group for SR 22,053
+- date: '2022'
+  event: 1.2m SIIG shares sold for SAR 42.6m
+  financial_effect: Realized gain SAR 33.1m to retained earnings (not profit)
+  source: 3080_EPCCO/2022_Annual_filed2023-03-25.pdf
+  page: 34
+  quote: During the year the Company sold 1,200,000 shares of its investment in the Saudi Industrial Investment Company for
+- date: '2025-09-11'
+  event: SIDF facility of SAR 300m; plant mortgaged as collateral
+  financial_effect: SAR 213.1m outstanding at 30 September 2026
+  source: 3080_EPCCO/2026_Q3_filed2026-10-29.pdf
+  page: 15
+  quote: mortgaging the company's entire plant located on Al-Khurasania, including all fixed and movable assets
+- date: '2026-05-01'
+  event: Useful lives of cement machinery, equipment and heavy trucks revised (10-36 years, previously 15-20)
+  financial_effect: Depreciation SAR 7.6m lower in 9M2026; about SAR 12m in FY2026 and SAR 18.2m in FY2027
+  source: 3080_EPCCO/2026_Q3_filed2026-10-29.pdf
+  page: 11
+  quote: depreciation expense for the period ended September 30, 2026, decreased by 7.6 million ⃀.
+- date: FY2022-9M2026
+  event: Arab Yemen Cement (31.58%) impaired each period; the associate's auditor reports a going-concern material uncertainty
+  financial_effect: Impairment SAR 13.6m, 18.3m, 39.3m, 25.8m and 14.3m (9M2026); cumulative SAR 178.3m
+  source: 3080_EPCCO/2026_Q3_filed2026-10-29.pdf
+  page: 13
+  quote: includes a material uncertainty related to the associate's ability to continue as a going concern
+audit_opinion:
+- period: FY2022
+  opinion: Unmodified (Al-Bassam & Co.)
+  emphasis_of_matter: null
+  source: 3080_EPCCO/2022_Annual_filed2023-03-25.pdf
+  page: 3
+- period: FY2023
+  opinion: Unmodified (Al-Bassam & Co.)
+  emphasis_of_matter: null
+  source: 3080_EPCCO/2023_Annual_filed2024-03-16.pdf
+  page: 3
+- period: FY2024
+  opinion: Unmodified (BDO Dr. Mohamed Al-Amri & Co.)
+  emphasis_of_matter: null
+  source: 3080_EPCCO/2024_Annual_filed2025-04-07.pdf
+  page: 3
+- period: FY2025
+  opinion: Unmodified (BDO Dr. Mohamed Al-Amri & Co.)
+  emphasis_of_matter: null
+  source: 3080_EPCCO/2025_Annual_filed2026-04-01.pdf
+  page: 3
+- period: 9M2026
+  opinion: Review conclusion unmodified (BDO Dr. Mohamed Al-Amri & Co.)
+  emphasis_of_matter: null
+  source: 3080_EPCCO/2026_Q3_filed2026-10-29.pdf
+  page: 3
+kpis_in_filings:
+- period: FY2025
+  kpi: Capital commitments
+  value: 333.6
+  unit: SAR m
+  source: 3080_EPCCO/2025_Annual_filed2026-04-01.pdf
+  page: 48
+- period: 9M2026
+  kpi: Credit facilities (SNB 174.9, BSF 175.0, SIDF 228.8 less unearned costs 15.7)
+  value: 563.072
+  unit: SAR m
+  source: 3080_EPCCO/2026_Q3_filed2026-10-29.pdf
+  page: 15
+- period: 9M2026
+  kpi: Investments at FVTPL (funds 182.1, discretionary portfolio 111.8)
+  value: 293.929
+  unit: SAR m
+  source: 3080_EPCCO/2026_Q3_filed2026-10-29.pdf
+  page: 14
+- period: 9M2026
+  kpi: 'FVOCI: Industrialization and Energy Services Company (3.79%)'
+  value: 230.806
+  unit: SAR m
+  source: 3080_EPCCO/2026_Q3_filed2026-10-29.pdf
+  page: 12
+- period: FY2025
+  kpi: Borrowing costs capitalised on projects under construction
+  value: 4.8
+  unit: SAR m
+  source: 3080_EPCCO/2025_Annual_filed2026-04-01.pdf
+  page: 32
+special_extractions:
+- item: 'Interim finance income (FIN_INC) derived: dividend and Murabaha income less Aramco dividends (cash flow)'
+  period: 9M2025, 9M2026
+  amount: null
+  unit: SAR m
+  source: 3080_EPCCO/2026_Q3_filed2026-10-29.pdf
+  page: 7
+  quote: null
+  note: '9M2025: 3.319 - 2.133 = 1.186; 9M2026: 4.184 - 2.185 = 1.999 (Murabaha income received in the cash flow).'
+- item: Reversal of provision for guarantee (cash-flow adjustment)
+  period: FY2025
+  amount: 9.452
+  unit: SAR m
+  source: 3080_EPCCO/2025_Annual_filed2026-04-01.pdf
+  page: 10
+  quote: Reversal of provision for guarantee 9,452 -
+  note: Provision for guarantee fell from 9,489 to 37 (p.43). Income-statement line not stated.
+open_questions:
+- 'FY2025 loss on disposal: 2.401 on the income statement against 2.940 in the cash flow (which includes intangible assets); we use 2.401.'
+- Where the FY2025 reversal of the guarantee provision (SAR 9.5m) sits in the income statement (probably other income); not stated.
+- The FY2022 revenue effect of the IFRS 15 precast correction (note 39 B says the 2022 comparatives were adjusted but gives only the 1 January 2023 balance sheet).
+- Why precast net profit fell to SAR 6.7m in 9M2026 (SAR 31.4m in 9M2025) while precast revenue fell only 2.8%; the interim does not say.
+- When the new 10,000 t/day line will start production and what it adds to capacity; not printed.

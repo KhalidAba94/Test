@@ -1,0 +1,310 @@
+ticker: '2330'
+headline: >-
+  Advanced spent SAR 10.0bn of capital from FY2022 to 9M 2026, mainly on its propane dehydrogenation and polypropylene complex (APOC), completed
+  in July 2025: FY2025 revenue rose 59.7% to SAR 3,502m (APOC sales SAR 1,209m) and EBITDA to SAR 838m. But net debt reached SAR 9,311m and interest
+  is no longer capitalised, so finance cost rose to SAR 355m in 9M 2026 and the period closed with an attributable loss of SAR 64.9m even though
+  EBITDA rose 29.3%.
+lfl_basis:
+  definition_used: >-
+    Standard bridge on IFRS revenue as reported. The perimeter step is none identified in every comparison: APOC was a subsidiary throughout (the
+    March 2026 purchase of SK Gas's 15% is a transaction with minorities) and SK Advanced, the Korean associate sold in March 2026, was equity-accounted.
+    FX is none identified: plants are Saudi and no translation difference is reported for the Dutch marketing company set up in July 2025; there
+    is no hyperinflation, and the restatements (FY2024 annual note 33, FY2025 annual note 33) did not change revenue. New capacity is the one
+    material step: APOC's 2025 sales of SAR 1,209m (disclosed, before inter-company eliminations; nil in 2024). Without it we calculate revenue
+    of the existing business rose 4.6% in FY2025. For 9M 2026 the APOC split is not disclosed, so like-for-like growth is not determinable; reported
+    growth was +23.6%.
+  perimeter_changes:
+  - event: SK Gas's 15% of APOC bought for SAR 605m (SAR 485m cash plus the SK Advanced stake at SAR 120m)
+    date: '2026-03-31'
+    effect: transaction with minorities; no revenue effect; SAR 230m difference booked in retained earnings
+    source: 2330_ADVANCED/2026_Q3_filed2026-11-10.pdf p.11, p.16
+  - event: 30% stake in SK Advanced (Korean associate) disposed
+    date: '2026-03-31'
+    effect: >-
+      equity-accounted, carried at nil after the FY2024 impairment; gain SAR 120m and FX reserve loss SAR 100m in other income (one-offs)
+    source: 2330_ADVANCED/2026_Q3_filed2026-11-10.pdf p.16, p.22
+  capacity_changes:
+  - event: APOC propane dehydrogenation (PDH) and two polypropylene (PP) plants completed
+    date: 2025-07
+    effect: APOC sales SAR 1,209m in FY2025 (nil in FY2024), before inter-company eliminations
+    source: 2330_ADVANCED/2025_Annual_filed2026-02-23.pdf p.38, p.63
+  - event: New isopropanol (IPA) plant under construction
+    date: '2026'
+    effect: commitments SAR 226m at September 2026; no revenue yet
+    source: 2330_ADVANCED/2026_Q3_filed2026-11-10.pdf p.19
+  fx_exposure: >-
+    Operating assets are in Saudi Arabia; overseas sales were 90% of FY2025 sales and 89% of 9M 2026 sales, made from Saudi plants. The only foreign
+    investee, SK Advanced (Korea), was equity-accounted; its translation reserve (SAR -100m) was recycled to profit or loss on its disposal in
+    2026. The FX step is none identified.
+  price_volume_support: >-
+    Not determinable. No volumes, prices or utilisation are printed; the filings give the domestic/overseas split and APOC's summarised sales
+    and profit for the year only.
+  confidence: >-
+    High for perimeter, FX, hyperinflation and accounting steps; Medium for the FY2025 new-capacity amount (before eliminations); 9M 2026 new
+    capacity not determinable.
+  uncertain: >-
+    How much of APOC's SAR 1,209m was sold outside the group; APOC's share of 9M 2025 and 9M 2026 sales; price versus volume in the existing polypropylene
+    business.
+price_volume:
+- period: FY2023 vs FY2022
+  text: >-
+    Revenue fell SAR 575m (-19.5%) to SAR 2,374m from the existing polypropylene plant; the filings give no volumes or prices.
+  basis: not determinable
+  confidence: Not determinable
+  source: 2330_ADVANCED/2023_Annual_filed2024-02-25.pdf p.8
+  refs:
+  - 2330-FY2023-REV
+  - 2330-FY2022-REV
+- period: FY2024 vs FY2023
+  text: >-
+    Revenue fell SAR 181m (-7.6%) to SAR 2,193m; domestic sales were 15% of the total. No volumes or prices are given.
+  basis: not determinable
+  confidence: Not determinable
+  source: >-
+    2330_ADVANCED/2024_Annual_filed2025-03-05.pdf p.9; 2330_ADVANCED/2025_Annual_filed2026-02-23.pdf p.53
+  refs:
+  - 2330-FY2024-REV
+  - 2330-FY2023-REV
+- period: FY2025 vs FY2024
+  text: >-
+    Revenue rose SAR 1,309m (+59.7%) to SAR 3,502m. APOC, in operation from July 2025, sold SAR 1,209m (before inter-company eliminations); we
+    calculate the existing business added SAR 100m (+4.6%). Overseas sales rose to 90% of the total (85%). No volumes or prices are given.
+  basis: disclosed (APOC sales); remainder calculated
+  confidence: Medium
+  source: 2330_ADVANCED/2025_Annual_filed2026-02-23.pdf p.53, p.63
+  refs:
+  - 2330-FY2025-REV
+  - 2330-FY2024-REV
+- period: 9M2026 vs 9M2025
+  text: >-
+    Revenue rose SAR 550m (+23.6%) to SAR 2,880m, with nine months of APOC against about three in 9M 2025; third-quarter sales fell to SAR 974m
+    (SAR 1,018m). The APOC split and volumes are not disclosed.
+  basis: not determinable
+  confidence: Not determinable
+  source: 2330_ADVANCED/2026_Q3_filed2026-11-10.pdf p.4, p.19
+  refs:
+  - 2330-9M2026-REV
+  - 2330-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: >-
+      Revenue fell 19.5% to SAR 2,374m and gross profit 15.8% to SAR 451m; the gross margin rose to 19.0% (18.2%). Our operating income fell 30.1%
+      to SAR 284m (operating margin 12.0%) and EBITDA 25.7% to SAR 462m (EBITDA margin 19.5%); there were no one-offs. The Korean associate SK
+      Advanced lost SAR 97.0m for Advanced (SAR 109m). Finance cost stayed low at SAR 28.1m because SAR 283m of interest on the APOC project loans
+      was capitalised (SAR 63.3m in FY2022). Attributable profit fell 41.9% to SAR 171m; net margin 7.2%, ROE 5.3%. Capital spending of SAR 3,328m
+      on APOC took borrowings to SAR 6,912m and net debt / EBITDA to 13.3x.
+    source: >-
+      2330_ADVANCED/2023_Annual_filed2024-02-25.pdf p.8, p.13, p.36; 2330_ADVANCED/2024_Annual_filed2025-03-05.pdf p.9, p.60
+    refs:
+    - 2330-FY2023-REV
+    - 2330-FY2023-GP
+    - 2330-FY2023-OPINC
+    - 2330-FY2023-EBITDA_C
+    - 2330-FY2023-FIN_COST
+    - 2330-FY2023-NI_ATTR
+    - 2330-FY2023-CAPEX
+    - 2330-FY2023-DEBT
+    - 2330-FY2023-NET_DEBT
+    - 2330-FY2022-REV
+    - 2330-FY2022-GP
+    - 2330-FY2022-OPINC
+    - 2330-FY2022-EBITDA_C
+    - 2330-FY2022-NI_ATTR
+  - period: FY2024
+    driver: >-
+      Revenue fell 7.6% to SAR 2,193m and gross profit 36.2% to SAR 288m (gross margin 13.1%). SK Advanced was written down to nil: a SAR 212m
+      impairment on its own face line (in IMPAIR_CF, outside EBITDA) on top of a SAR 133m share of its losses. Our operating income was a SAR
+      108m loss (operating margin -4.9%) and EBITDA fell 35.4% to SAR 298m (EBITDA margin 13.6%). Finance cost was SAR 17.1m after capitalising
+      SAR 406m of APOC interest. The attributable loss was SAR 259m; net margin -11.8%, ROE -8.5%. Operating cash flow fell to SAR 34.9m while
+      capital spending was SAR 2,232m; borrowings reached SAR 8,209m and net debt / EBITDA 27.7x.
+    source: >-
+      2330_ADVANCED/2024_Annual_filed2025-03-05.pdf p.9, p.37, p.41; 2330_ADVANCED/2025_Annual_filed2026-02-23.pdf p.7, p.11
+    refs:
+    - 2330-FY2024-REV
+    - 2330-FY2024-GP
+    - 2330-FY2024-OPINC
+    - 2330-FY2024-EBITDA_C
+    - 2330-FY2024-IMPAIR_CF
+    - 2330-FY2024-SHARE_JV
+    - 2330-FY2024-FIN_COST
+    - 2330-FY2024-NI_ATTR
+    - 2330-FY2024-CFO
+    - 2330-FY2024-CAPEX
+    - 2330-FY2024-DEBT
+    - 2330-FY2024-NET_DEBT
+    - 2330-FY2023-REV
+    - 2330-FY2023-GP
+    - 2330-FY2023-EBITDA_C
+  - period: FY2025
+    driver: >-
+      Revenue rose 59.7% to SAR 3,502m and gross profit 132.5% to SAR 670m (gross margin 19.1%) as APOC's plants started in July. Depreciation
+      of PP&E rose to SAR 342m (SAR 181m), so EBITDA rose faster than operating income: EBITDA 180.9% to SAR 838m (EBITDA margin 23.9%), our operating
+      income to SAR 489m (operating margin 14.0%). No one-offs were identified. Capitalisation of interest stopped at completion (SAR 182m capitalised
+      against SAR 406m in FY2024), so net finance cost jumped to SAR 253m (SAR 14.1m) and interest paid to SAR 280m (SAR 150m). Attributable profit
+      was SAR 226m; net margin 6.5%, ROE 7.6%. Operating cash flow recovered to SAR 582m; borrowings rose to SAR 9,244m and net debt / EBITDA
+      was 11.1x. A covenant breach on a SAR 1.6bn facility put it in current liabilities until a waiver after year end.
+    source: 2330_ADVANCED/2025_Annual_filed2026-02-23.pdf p.7, p.11, p.38, p.47-48, p.63
+    refs:
+    - 2330-FY2025-REV
+    - 2330-FY2025-GP
+    - 2330-FY2025-OPINC
+    - 2330-FY2025-DA_CF
+    - 2330-FY2025-EBITDA_C
+    - 2330-FY2025-FIN_COST
+    - 2330-FY2025-NI_ATTR
+    - 2330-FY2025-CFO
+    - 2330-FY2025-DEBT
+    - 2330-FY2025-NET_DEBT
+    - 2330-FY2024-REV
+    - 2330-FY2024-GP
+    - 2330-FY2024-OPINC
+    - 2330-FY2024-EBITDA_C
+    - 2330-FY2024-FIN_COST
+    - 2330-FY2024-CFO
+  - period: 9M2026
+    driver: >-
+      Revenue rose 23.6% to SAR 2,880m, but gross profit fell 6.6% to SAR 444m and the gross margin to 15.4% (20.4%) as nine months of APOC depreciation
+      (D&A SAR 442m against SAR 214m) went through cost of sales; selling costs rose to SAR 63.7m (SAR 27.5m). EBITDA rose 29.3% to SAR 737m (EBITDA
+      margin 25.6% against 24.5%); our operating income fell 17.0% to SAR 295m (operating margin 10.3%). Other income holds two one-offs from
+      the March 2026 SK Advanced disposal: a SAR 120m gain and a SAR 100m FX loss recycled from equity. Finance cost tripled to SAR 355m (SAR
+      119m) with little interest left to capitalise, turning profit before zakat to a SAR 59.4m loss and the attributable result to a SAR 64.9m
+      loss (SAR 225m profit); net margin -2.3%. Operating cash flow fell 23.1% to SAR 473m and capital spending 67.5% to SAR 463m; net debt /
+      EBITDA was 9.5x.
+    source: 2330_ADVANCED/2026_Q3_filed2026-11-10.pdf p.4, p.8, p.9, p.16, p.22
+    refs:
+    - 2330-9M2026-REV
+    - 2330-9M2026-GP
+    - 2330-9M2026-OPINC
+    - 2330-9M2026-DA_CF
+    - 2330-9M2026-EBITDA_C
+    - 2330-9M2026-FIN_COST
+    - 2330-9M2026-PBT
+    - 2330-9M2026-NI_ATTR
+    - 2330-9M2026-CFO
+    - 2330-9M2026-CAPEX
+    - 2330-9M2026-NET_DEBT
+    - 2330-9M2025-REV
+    - 2330-9M2025-GP
+    - 2330-9M2025-OPINC
+    - 2330-9M2025-DA_CF
+    - 2330-9M2025-EBITDA_C
+    - 2330-9M2025-FIN_COST
+    - 2330-9M2025-NI_ATTR
+    - 2330-9M2025-CFO
+    - 2330-9M2025-CAPEX
+  one_offs:
+  - item: Gain on disposal of property, plant and equipment
+    period: FY2022
+    amount_sar_m: 0.823
+    line: Other income, net (cash-flow adjustment)
+    source: 2330_ADVANCED/2022_Annual_filed2023-03-01.pdf p.14
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: >-
+      Gain on disposal of the 30% stake in SK Advanced (associate), transferred to SK Gas at 120 as part of the APOC minority buy-out
+    period: 9M2026
+    amount_sar_m: 120.359
+    line: Other income, net (note 18)
+    source: 2330_ADVANCED/2026_Q3_filed2026-11-10.pdf p.8, 16, 22
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Foreign-currency translation loss recycled from equity on disposal of SK Advanced
+    period: 9M2026
+    amount_sar_m: 100.013
+    line: Other income, net (note 18)
+    source: 2330_ADVANCED/2026_Q3_filed2026-11-10.pdf p.8, 16, 22
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+developments:
+- date: 2023-05
+  category: financing
+  text: >-
+    Last dividend paid: SAR 0.55 a share (SAR 142.5m) for Q4 2022. Treasury shares of SAR 79.3m bought in 2023.
+  source: 2330_ADVANCED/2025_Annual_filed2026-02-23.pdf p.62
+- date: '2024'
+  category: M&A
+  text: SK Advanced (30% associate in Korea) impaired to nil (SAR 212m).
+  source: 2330_ADVANCED/2024_Annual_filed2025-03-05.pdf p.41
+- date: 2025-07
+  category: capacity
+  text: >-
+    APOC's propane dehydrogenation plant and two polypropylene plants (carried at SAR 10.4bn) completed; capitalisation of costs ceased and depreciation
+    began.
+  source: 2330_ADVANCED/2025_Annual_filed2026-02-23.pdf p.4, p.38
+- date: '2025-07-07'
+  category: strategy
+  text: Advanced Global Marketing Company B.V. registered in Amsterdam as a marketing subsidiary.
+  source: 2330_ADVANCED/2026_Q3_filed2026-11-10.pdf p.11
+- date: '2025-12-31'
+  category: financing
+  text: >-
+    Covenant breaches: SIDF waiver obtained before year end; on the SAR 1.6bn SNB facility a breach (event of default) put the whole balance in
+    current liabilities until a waiver after year end. Net working capital was in deficit by SAR 1.9bn.
+  source: >-
+    2330_ADVANCED/2025_Annual_filed2026-02-23.pdf p.47-48; 2330_ADVANCED/2026_Q3_filed2026-11-10.pdf p.21
+- date: '2026-03-31'
+  category: M&A
+  text: >-
+    SK Gas's 15% of APOC bought for SAR 605m (SAR 485m cash plus the SK Advanced stake at SAR 120m); APOC is now wholly owned.
+  source: 2330_ADVANCED/2026_Q3_filed2026-11-10.pdf p.11, p.16
+- date: '2026'
+  category: financing
+  text: >-
+    SIDF deferred two 2026 instalments of its SAR 3bn loan (first repayment now July 2027); working-capital deficit SAR 1.7bn at September 2026;
+    IPA plant commitments SAR 226m.
+  source: 2330_ADVANCED/2026_Q3_filed2026-11-10.pdf p.17, p.19, p.21
+- date: '2026'
+  category: event
+  text: >-
+    The company warns of a possible continued closure of the Strait of Hormuz and unstable propane supply; the financial effect cannot be estimated.
+  source: 2330_ADVANCED/2026_Q3_filed2026-11-10.pdf p.11
+- date: '2026-09-30'
+  category: mix
+  text: >-
+    The TASNEE stake held at fair value through OCI fell to SAR 290m (cost SAR 432m; SAR 343m at end-2025).
+  source: 2330_ADVANCED/2026_Q3_filed2026-11-10.pdf p.15
+what_it_means:
+  improved: >-
+    APOC more than doubled the earnings base: EBITDA was SAR 838m in FY2025 (SAR 298m in FY2024) and SAR 737m in 9M 2026, and operating cash flow
+    recovered to SAR 582m in FY2025.
+  weakened: >-
+    Net debt rose from SAR 2,958m (FY2022) to SAR 9,311m, and with interest no longer capitalised finance cost (SAR 355m in 9M 2026) now exceeds
+    our operating income (SAR 295m), leaving 9M 2026 at a loss.
+  why: >-
+    The new complex added revenue and depreciation at the same time as interest moved from the balance sheet to profit or loss; the FY2024 loss
+    came from the SK Advanced impairment and share of losses.
+  uncertain: >-
+    Propane supply and shipping through the Strait of Hormuz, compliance with loan covenants after the FY2025 breaches, and the working-capital
+    deficit.
+confidence_overall: Medium
+data_notes:
+- >-
+  Every Advanced XBRL file in the archive holds the period one year before its name (2025_Annual_filed2025-03-23.xls is FY2024); FY2025 and 9M
+  2026 were read from the scanned PDFs by OCR and checked against printed subtotals.
+- >-
+  Finance basis break: FY2022-FY2024 finance income comes from the cash note in rounded millions (SAR 1.4m, SAR 17.4m, SAR 3.06m) and FIN_COST
+  is calculated as net finance cost plus that income; from FY2025 only net finance cost is printed, so FIN_COST is net and FIN_INC blank. Finance
+  charges capitalised on the APOC loans: SAR 63.3m (FY2022), SAR 283m (FY2023), SAR 406m (FY2024), SAR 182m (FY2025); in 9M 2026 SAR 20.2m of
+  short-term murabaha interest (SAR 76.5m) and no SIDF interest (SAR 22.5m) were capitalised.
+- >-
+  9M 2025 DEBT (SAR 9,178m) is as printed in the 2025 Q3 interim, before the netting of unamortised transaction costs (SAR 90.7m at end-2024)
+  applied from the FY2025 annual (note 33); FY2024 total assets were restated from SAR 12,650m to SAR 12,559m for the same reason. FY2023 cost
+  of sales was re-presented in the FY2024 annual (note 33): employee-benefit interest of SAR 4.5m moved to finance cost (gross profit SAR 447m
+  to SAR 451m). 9M 2025 operating cash flow is SAR 615m as re-presented in the 2026 Q3 interim (SAR 626m first published; retentions payable moved
+  to investing).
+- >-
+  IMPAIR_CF holds the FY2024 SK Advanced impairment (SAR 212m, separate face line). SK Advanced's losses were in the share of results (SAR 109m,
+  SAR 97.0m, SAR 133m in FY2022-FY2024) and unrecognised from 2025 (SAR 114m unrecognised in 9M 2025).
+- >-
+  EBITDA excluding one-offs (all inside our operating income) we calculate at SAR 621m (FY2022), SAR 462m (FY2023), SAR 298m (FY2024), SAR 838m
+  (FY2025), SAR 570m (9M 2025) and SAR 717m (9M 2026), margins of 21.1%, 19.5%, 13.6%, 23.9%, 24.5% and 24.9%; on that basis 9M 2026 EBITDA rose
+  25.7%. Net profit is kept as reported because the zakat effect and minority share of the one-offs are not disclosed.
+- >-
+  Other income is not broken down except for the 9M 2026 disposal items (FY2025 SAR 14.0m; 9M 2025 SAR 8.7m); impairment of financial assets SAR
+  1.0m and slow-moving inventory provisions SAR 2.3m (FY2025) and SAR 1.9m (FY2024) stay in operating income.
+- >-
+  The TASNEE (2060) stake is a strategic equity investment at fair value through OCI: SAR 788m (FY2021), SAR 460m (FY2022), SAR 461m (FY2023),
+  SAR 378m (FY2024), SAR 343m (FY2025), SAR 290m (September 2026), against cost of SAR 432m; no dividends are reported. It is in the cross-holdings
+  register.
+- >-
+  The APOC minority buy-out (SAR 605m against a minority carrying amount of SAR 375m) went through equity, not profit; minorities' share of results
+  was SAR -2.1m, -4.2m, -5.8m, +5.7m (FY2022-FY2025) and SAR 0.7m in 9M 2026. The directors prepare the accounts on a going-concern basis; the
+  FY2025 auditor (Deloitte) reports no material uncertainty.

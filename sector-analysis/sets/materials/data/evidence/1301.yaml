@@ -1,0 +1,243 @@
+# Evidence from United Wire Factories Company (Aslak) filings. Facts only; page = physical PDF page; amounts in SAR m (the filings print SAR).
+# Calendar year; 9M = nine months to 30 September. Several statement pages (FY2023 and FY2025 annuals, 2026 Q3 interim) have a corrupt or
+# missing text layer and were read by OCR.
+ticker: '1301'
+company: United Wire Factories Company (Aslak)
+perimeter_changes:
+- event: 30% interest in A One Fence Arabia for Industry Company acquired in August 2023; equity-accounted associate (no revenue consolidated)
+  type: acquisition
+  date: '2023-08'
+  consideration: 0.282
+  revenue_contribution: null
+  profit_contribution: 1.37
+  pro_forma_revenue: null
+  period: FY2023
+  unit: SAR m
+  source: 1301_ASLAK/2024_Annual_filed2025-03-20.pdf
+  page: 25
+  quote: company owns 30% of the capital.
+  note: Share of results 1.37 (FY2023), 3.31 (FY2024), 3.15 (FY2025), 11.81 (9M2026); interest-free loan of 11.25 to the associate (2026 Q3
+    interim p.16). Consideration from the FY2023 cash flow (A23 p.9). Below the 0.5% materiality threshold for a revenue step.
+- event: Proposed acquisition of 40% of Al Raedah Industrial Investment Company through the issue of new shares; SPA signed 31 December 2024,
+    General Authority for Competition no-objection 1 March 2026, other conditions outstanding at 30 September 2026
+  type: acquisition
+  date: '2024-12-31'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: 9M2026
+  unit: SAR m
+  source: 1301_ASLAK/2026_Q3_filed2026-11-17.pdf
+  page: 8
+  quote: And until this date, certain conditions for completing the transaction remain outstanding.
+  status: pending
+segments:
+- {period: FY2022, segment: Industrial segment, basis: operating, revenue: 666.1, profit: 86.0, unit: SAR m, source: 1301_ASLAK/2023_Annual_filed2024-04-01.pdf,
+  page: 21}
+- {period: FY2022, segment: Commercial segment, basis: operating, revenue: 360.3, profit: 21.3, unit: SAR m, source: 1301_ASLAK/2023_Annual_filed2024-04-01.pdf,
+  page: 21}
+- {period: FY2023, segment: Industrial segment (gross profit as re-presented), basis: operating, revenue: 448.4, profit: 57.9, unit: SAR m, source: 1301_ASLAK/2024_Annual_filed2025-03-20.pdf,
+  page: 30}
+- {period: FY2023, segment: Commercial segment, basis: operating, revenue: 344.4, profit: 6.8, unit: SAR m, source: 1301_ASLAK/2024_Annual_filed2025-03-20.pdf,
+  page: 30}
+- {period: FY2024, segment: Industrial segment, basis: operating, revenue: 358.3, profit: 44.9, unit: SAR m, source: 1301_ASLAK/2025_Annual_filed2026-04-06.pdf,
+  page: 35}
+- {period: FY2024, segment: Commercial segment, basis: operating, revenue: 349.0, profit: 13.0, unit: SAR m, source: 1301_ASLAK/2025_Annual_filed2026-04-06.pdf,
+  page: 35}
+- {period: FY2025, segment: Industrial segment, basis: operating, revenue: 454.1, profit: 36.9, unit: SAR m, source: 1301_ASLAK/2025_Annual_filed2026-04-06.pdf,
+  page: 35}
+- {period: FY2025, segment: Commercial segment, basis: operating, revenue: 316.5, profit: 12.4, unit: SAR m, source: 1301_ASLAK/2025_Annual_filed2026-04-06.pdf,
+  page: 35}
+- {period: 9M2025, segment: Industrial segment, basis: operating, revenue: 324.4, profit: 28.0, unit: SAR m, source: 1301_ASLAK/2026_Q3_filed2026-11-17.pdf,
+  page: 18}
+- {period: 9M2025, segment: Commercial segment, basis: operating, revenue: 222.9, profit: 7.8, unit: SAR m, source: 1301_ASLAK/2026_Q3_filed2026-11-17.pdf,
+  page: 18}
+- {period: 9M2026, segment: Industrial segment, basis: operating, revenue: 377.8, profit: 45.1, unit: SAR m, source: 1301_ASLAK/2026_Q3_filed2026-11-17.pdf,
+  page: 18}
+- {period: 9M2026, segment: Commercial segment, basis: operating, revenue: 146.0, profit: 10.8, unit: SAR m, source: 1301_ASLAK/2026_Q3_filed2026-11-17.pdf,
+  page: 18}
+- {period: FY2025, segment: Exports (outside Saudi Arabia), basis: geographic, revenue: 13.54, profit: null, unit: SAR m, source: 1301_ASLAK/2025_Annual_filed2026-04-06.pdf,
+  page: 35}
+- {period: 9M2026, segment: Exports (outside Saudi Arabia), basis: geographic, revenue: 10.47, profit: null, unit: SAR m, source: 1301_ASLAK/2026_Q3_filed2026-11-17.pdf,
+  page: 18}
+revenue_drivers:
+- period: FY2025
+  driver: Segment definitions; segment gross profit is the measure management uses
+  value: null
+  unit: SAR m
+  source: 1301_ASLAK/2025_Annual_filed2026-04-06.pdf
+  page: 35
+  quote: 'Industrial Segment: Includes products that serve the construction sector for building, construction, and housing projects.'
+- period: FY2025
+  driver: Shipment and transportation in selling expenses (FY2024 7.47)
+  value: 11.083
+  unit: SAR m
+  source: 1301_ASLAK/2025_Annual_filed2026-04-06.pdf
+  page: 34
+  quote: Shipment and transportation 11,083,334 7,470,277
+- period: 9M2026
+  driver: 'Provision for expected credit losses, 9M2026 (9M2025: 0.63); the allowance includes 15.62 on balances under legal collection'
+  value: 10.552
+  unit: SAR m
+  source: 1301_ASLAK/2026_Q3_filed2026-11-17.pdf
+  page: 7
+  quote: Provision for expected credit losses 10,551,508 629,630
+- period: 9M2026
+  driver: Impairment of advances to suppliers (FY2025 0.65 on the face, 0.43 net in the cash flow)
+  value: 2.791
+  unit: SAR m
+  source: 1301_ASLAK/2026_Q3_filed2026-11-17.pdf
+  page: 7
+  quote: Impairment of advances to suppliers 2,790,586 -
+- period: 9M2026
+  driver: Inventory count discrepancies provided for at 30 June 2026 (6.57), cut to 3.81 at 30 September 2026 after goods of 2.76 were confirmed
+    delivered; inventory provision charged 3.86 in 9M2026
+  value: 6.57
+  unit: SAR m
+  source: 1301_ASLAK/2026_Q3_filed2026-11-17.pdf
+  page: 14
+  quote: As at 30 June 2026, inventory count discrepancies amounted to SAR 6.57 million, for which
+- period: 9M2026
+  driver: Board remuneration of 1.25 accrued for 2025 reversed after the General Assembly did not approve it
+  value: 1.25
+  unit: SAR m
+  source: 1301_ASLAK/2026_Q3_filed2026-11-17.pdf
+  page: 16
+  quote: '(December 31, 2025: SAR 1,250,000, which was reversed as the General'
+- period: 9M2026
+  driver: Share of the associate's results (9M2025 2.21)
+  value: 11.808
+  unit: SAR m
+  source: 1301_ASLAK/2026_Q3_filed2026-11-17.pdf
+  page: 7
+  quote: The Company’s share of the associate’s results (11,808,182) (2,213,653)
+one_offs:
+- {period: FY2022, item: Gain on disposal of property, plant and equipment, amount: 0.066, unit: SAR m, pnl_line: Other income (cash-flow adjustment),
+  recurring: false, source: 1301_ASLAK/2023_Annual_filed2024-04-01.pdf, page: 9, quote: 'Gains on disposal of property, plant, and equipment
+    (21,474) (66,217)'}
+- {period: FY2023, item: Gain on disposal of property, plant and equipment, amount: 0.021, unit: SAR m, pnl_line: Other income (cash-flow adjustment),
+  recurring: false, source: 1301_ASLAK/2023_Annual_filed2024-04-01.pdf, page: 9, quote: 'Gains on disposal of property, plant, and equipment
+    (21,474) (66,217)'}
+- {period: FY2024, item: Gain on disposal of property, plant and equipment, amount: 0.011, unit: SAR m, pnl_line: Other income (note 22),
+  recurring: false, source: 1301_ASLAK/2025_Annual_filed2026-04-06.pdf, page: 34, quote: 'Gains from disposal of property, plant and equipment
+    385,356 11,084', note: The FY2024 annual cash flow (p.9) prints this line as 22,060.}
+- {period: FY2025, item: Gain on disposal of property, plant and equipment, amount: 0.385, unit: SAR m, pnl_line: Other income (note 22),
+  recurring: false, source: 1301_ASLAK/2025_Annual_filed2026-04-06.pdf, page: 34, quote: 'Gains from disposal of property, plant and equipment
+    385,356 11,084'}
+- {period: FY2025, item: Gain from lease liability adjustments (lease modification), amount: 0.025, unit: SAR m, pnl_line: Other income (note
+    22), recurring: false, source: 1301_ASLAK/2025_Annual_filed2026-04-06.pdf, page: 34, quote: 'Effect of lease adjustments (Note 8) 24,991
+    -'}
+- {period: 9M2025, item: Gain on sale of property, plant and equipment, amount: 0.239, unit: SAR m, pnl_line: Inside operating profit (cash-flow
+    adjustment), recurring: false, source: 1301_ASLAK/2026_Q3_filed2026-11-17.pdf, page: 7, quote: 'Gain on sale of property, plant and equipment
+    (4,351) (239,289)'}
+- {period: 9M2026, item: Gain on sale of property, plant and equipment, amount: 0.004, unit: SAR m, pnl_line: Inside operating profit (cash-flow
+    adjustment), recurring: false, source: 1301_ASLAK/2026_Q3_filed2026-11-17.pdf, page: 7, quote: 'Gain on sale of property, plant and equipment
+    (4,351) (239,289)'}
+restatements:
+- period_restated: FY2023
+  item: Gross profit (lease and defined-benefit interest moved out of cost of sales)
+  from: 64.147
+  to: 64.712
+  unit: SAR m
+  reason: FY2024 annual note 26 moved 190,006 of lease interest and 374,858 of defined-benefit interest to finance cost
+  source: 1301_ASLAK/2024_Annual_filed2025-03-20.pdf
+  page: 35
+  quote: Cost of sales 728,634,878 )564,864( 728,070,014
+- period_restated: FY2023
+  item: Net cash from operating activities (lease payments moved to financing)
+  from: 2.650
+  to: 3.682
+  unit: SAR m
+  reason: Lease payments of 1,032,476 shown in financing in the FY2024 annual comparative column
+  source: 1301_ASLAK/2024_Annual_filed2025-03-20.pdf
+  page: 9
+  quote: Lease liabilities paid
+  note: The cash-flow page has a corrupt text layer; amounts from our reading of the page.
+- period_restated: FY2024
+  item: Net cash from operating activities (related-party flows moved into operating activities)
+  from: 79.018
+  to: 68.046
+  unit: SAR m
+  reason: FY2025 annual note 29; the loan to the associate and related-party movements now in operating activities as net change in related
+    parties (-10,988,351)
+  source: 1301_ASLAK/2025_Annual_filed2026-04-06.pdf
+  page: 9
+  quote: Net change in related parties - (10,988,351)
+- period_restated: FY2024
+  item: Total assets at 31 December 2024 (note 29 reclassifications)
+  from: 440.326
+  to: 447.189
+  unit: SAR m
+  reason: Related-party balances presented gross (+7.82 receivables), due from related parties -0.64, prepaid lease offset against lease
+    liabilities (-0.31); spare parts 6.62 moved from inventory to PP&E and 1.97 into the associate
+  source: 1301_ASLAK/2025_Annual_filed2026-04-06.pdf
+  page: 41
+  quote: Certain comparative information for the prior year has been reclassified to conform to the presentation in the current year.
+  note: Quote from p.40 (note 29 heading); the reconciliation table is on p.41.
+significant_events:
+- date: '2023-08-02'
+  event: Extraordinary General Assembly approved a capital reduction of SAR 70.2m (SAR 351m to SAR 280.8m, 7.02m shares cancelled), paid to
+    shareholders on 10 August 2023
+  financial_effect: Cash returned 70.2; equity reduced
+  source: 1301_ASLAK/2024_Annual_filed2025-03-20.pdf
+  page: 10
+  quote: the share capital reduction by an amount of SR 70,200,000 from SR 351,000,000 to SR 280,800,000 based
+- date: '2024-12-31'
+  event: Share purchase agreement to acquire 40% of Al Raedah Industrial Investment Company in exchange for new Aslak shares
+  financial_effect: Pending; no-objection from the General Authority for Competition on 1 March 2026
+  source: 1301_ASLAK/2026_Q3_filed2026-11-17.pdf
+  page: 8
+  quote: a no-objection certificate from the General Authority for Competition to complete the acquisition
+- date: '2026-11-09'
+  event: Board resolved a cash dividend of SAR 28.08m (SAR 1 a share) after the 9M2026 period end; dividends paid were 50.9 (2022), 28.1
+    (2023), 21.1 (2024), 14.0 (2025)
+  financial_effect: Cash outflow after 30 September 2026
+  source: 1301_ASLAK/2026_Q3_filed2026-11-17.pdf
+  page: 19
+  quote: The Board of Directors resolved to distribute cash dividends totalling SAR 28,080,000, equivalent to SAR
+- date: '2026'
+  event: Regional geopolitical escalation noted; the company reports no impact
+  financial_effect: none
+  source: 1301_ASLAK/2026_Q3_filed2026-11-17.pdf
+  page: 19
+  quote: There is no impact on the company.
+audit_opinion:
+- {period: FY2022, opinion: Unmodified (Baker Tilly MKM & Co.), emphasis_of_matter: null, source: 1301_ASLAK/2022_Annual_filed2023-03-08.pdf,
+  page: 3}
+- {period: FY2023, opinion: Unmodified (Baker Tilly MKM & Co.), emphasis_of_matter: null, source: 1301_ASLAK/2023_Annual_filed2024-04-01.pdf,
+  page: 3}
+- {period: FY2024, opinion: Unmodified (RSM Allied Accountants); other-matter paragraph on the prior-year auditor, emphasis_of_matter: null,
+  source: 1301_ASLAK/2024_Annual_filed2025-03-20.pdf, page: 5}
+- {period: FY2025, opinion: Unmodified (Alzoman, Alfahad & Alhajjaj Professional Services); other-matter paragraph on the FY2024 audit by
+    another auditor, emphasis_of_matter: null, source: 1301_ASLAK/2025_Annual_filed2026-04-06.pdf, page: 4}
+- {period: 9M2026, opinion: Unmodified review conclusion (RSM Allied Accountants); other-matter paragraph, emphasis_of_matter: null, source: 1301_ASLAK/2026_Q3_filed2026-11-17.pdf,
+  page: 3}
+kpis_in_filings:
+- period: FY2022-9M2026
+  kpi: Tonnes, capacity, utilisation, steel wire rod prices, order backlog
+  value: null
+  unit: count
+  source: 1301_ASLAK/2025_Annual_filed2026-04-06.pdf
+  page: null
+  status: not found
+  note: The statements give segment revenue and gross profit (industrial, commercial), exports, ECL and inventory provisions only.
+special_extractions:
+- item: Finance cost (FIN_COST) basis
+  source: 1301_ASLAK/2025_Annual_filed2026-04-06.pdf p.7; 1301_ASLAK/2026_Q3_filed2026-11-17.pdf p.5
+  note: 'Annuals: lease interest plus interest on the defined benefit obligation (FY2025 0.21 + 0.60). Interims: lease interest only; the
+    defined-benefit interest is inside operating expenses and not disclosed. FY2022 is from the notes (0.42) because the face had no finance
+    cost line.'
+- item: Finance income (FIN_INC)
+  source: 1301_ASLAK/2025_Annual_filed2026-04-06.pdf p.7; 1301_ASLAK/2026_Q3_filed2026-11-17.pdf p.5
+  note: 'Returns from long-term receivables measured at present value (unwinding of the discount on the interest-free loan to the associate and
+    on related-party receivables): 1.41 (FY2025), 1.13 (9M2025), 0.99 (9M2026); nil in FY2024; not printed for FY2022 and FY2023.'
+- item: Debt
+  source: 1301_ASLAK/2025_Annual_filed2026-04-06.pdf p.40
+  note: No borrowings in any period; the capital-management note computes net debt as borrowings (if any) plus lease liabilities less cash.
+    Letters of guarantee 95.4 and letters of credit 15.7 at 30 September 2026 (p.19 of the 2026 Q3 interim).
+open_questions:
+- The FY2024 PP&E disposal gain is 11,084 in the FY2025 annual note but 22,060 in the FY2024 annual cash flow; we use the later note.
+- The parties behind the inventory count discrepancy (SAR 3.81m still provided at 30 September 2026) and the legal cases on SAR 15.6m of
+  receivables are not named, and recoveries are not estimated.
+- The terms and timing of the Al Raedah 40% acquisition (share price SAR 29.7 in the FY2024 annual, p.11) are not final.

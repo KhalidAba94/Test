@@ -1,0 +1,436 @@
+# Evidence from Saudi Paper Manufacturing Company (SPM) filings. Facts only; page = physical PDF page; amounts in SAR m (the filings print SAR).
+ticker: '2300'
+company: Saudi Paper Manufacturing Company (SPM)
+perimeter_changes:
+- event: Non-operating Jordanian subsidiaries (Al Madar Paper Trading and Saudi Paper Converting Company Jordan) sold
+  type: discontinued
+  date: '2024'
+  consideration: 3.533
+  revenue_contribution: null
+  profit_contribution: -1.114
+  pro_forma_revenue: null
+  period: FY2024
+  unit: SAR m
+  source: 2300_SPM/2024_Annual_filed2025-04-09.pdf
+  page: 13
+  quote: >-
+    the Group sold its non-operating subsidiaries Al Madar Paper Trading Jordon and Saudi Paper Converting Company Jordan.
+  note: Loss 1.114 re-presented as discontinued in the FY2025 annual (note 32.2, p.53). No revenue.
+- event: Morocco Paper Manufacturing Company (ceased operations, fully impaired) sold for MAD 19m; completed in 2025
+  type: discontinued
+  date: 2024-09-30 (announced) / 2025 (completed)
+  consideration: 6.16
+  revenue_contribution: null
+  profit_contribution: 6.16
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 2300_SPM/2025_Annual_filed2026-04-01.pdf
+  page: 52
+  quote: >-
+    The amount was recognized as a gain from discontinued operations, since the carrying value of the subsidiary’s net assets was nil
+  note: Net proceeds MAD 14.84m (SR 6.16m), collected in 9M2026 (2026 Q3 p.10). Below PBT.
+- event: East Gas Company, 26% associate (equity method)
+  type: new_subsidiary
+  date: all periods
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: 2.291
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 2300_SPM/2025_Annual_filed2026-04-01.pdf
+  page: 33
+  quote: >-
+    Investment in an associate at December 31, 2025 and 2024 represents the Group’s 26% equity interest in East Gas Company
+  note: >-
+    Associate, not consolidated; share of results 3.2, 3.4, 1.6, 2.3, 1.7 and 4.4 in FY2022-FY2025, 9M2025 and 9M2026.
+segments:
+- period: FY2025
+  segment: 'Manufacturing (tissue paper): external revenue and profit before zakat'
+  basis: operating
+  revenue: 808.065
+  profit: 63.791
+  unit: SAR m
+  source: 2300_SPM/2025_Annual_filed2026-04-01.pdf
+  page: 45
+- period: FY2025
+  segment: >-
+    Trading and others (waste paper collection): external revenue and profit before zakat incl. discontinued gain 6.16
+  basis: operating
+  revenue: 42.229
+  profit: 5.972
+  unit: SAR m
+  source: 2300_SPM/2025_Annual_filed2026-04-01.pdf
+  page: 45
+- period: FY2024
+  segment: Manufacturing
+  basis: operating
+  revenue: 804.213
+  profit: 84.744
+  unit: SAR m
+  source: 2300_SPM/2025_Annual_filed2026-04-01.pdf
+  page: 45
+- period: FY2024
+  segment: Trading and others
+  basis: operating
+  revenue: 33.031
+  profit: 1.856
+  unit: SAR m
+  source: 2300_SPM/2025_Annual_filed2026-04-01.pdf
+  page: 45
+- period: FY2023
+  segment: 'Manufacturing (FY2022: 629.4)'
+  basis: product
+  revenue: 780.303
+  profit: null
+  unit: SAR m
+  source: 2300_SPM/2023_Annual_filed2024-03-21.pdf
+  page: 42
+- period: FY2023
+  segment: 'Trading and others (FY2022: 62.5)'
+  basis: product
+  revenue: 30.78
+  profit: null
+  unit: SAR m
+  source: 2300_SPM/2023_Annual_filed2024-03-21.pdf
+  page: 42
+- period: 9M2026
+  segment: 'Manufacturing (9M2025: revenue 594.7, profit before zakat 45.2)'
+  basis: operating
+  revenue: 714.707
+  profit: 110.868
+  unit: SAR m
+  source: 2300_SPM/2026_Q3_filed2026-11-12.pdf
+  page: 19
+- period: 9M2026
+  segment: 'Trading and others (9M2025: revenue 31.4)'
+  basis: operating
+  revenue: 33.965
+  profit: -3.099
+  unit: SAR m
+  source: 2300_SPM/2026_Q3_filed2026-11-12.pdf
+  page: 19
+- period: FY2025
+  segment: 'Saudi Arabia (FY2024: 693.1)'
+  basis: geographic
+  revenue: 700.824
+  profit: null
+  unit: SAR m
+  source: 2300_SPM/2025_Annual_filed2026-04-01.pdf
+  page: 46
+- period: FY2025
+  segment: 'GCC countries (FY2024: 73.6)'
+  basis: geographic
+  revenue: 89.213
+  profit: null
+  unit: SAR m
+  source: 2300_SPM/2025_Annual_filed2026-04-01.pdf
+  page: 46
+- period: FY2025
+  segment: 'Other countries (FY2024: 70.5)'
+  basis: geographic
+  revenue: 60.257
+  profit: null
+  unit: SAR m
+  source: 2300_SPM/2025_Annual_filed2026-04-01.pdf
+  page: 46
+- period: 9M2026
+  segment: 'Other GCC countries (9M2025: 62.1)'
+  basis: geographic
+  revenue: 111.844
+  profit: null
+  unit: SAR m
+  source: 2300_SPM/2026_Q3_filed2026-11-12.pdf
+  page: 20
+revenue_drivers:
+- period: FY2025
+  driver: 'Raw materials, consumables and change in finished products in cost of revenue (FY2024: 397.6)'
+  value: 395.793
+  unit: SAR m
+  source: 2300_SPM/2025_Annual_filed2026-04-01.pdf
+  page: 43
+  quote: Raw materials, consumables and change in finished products 395,793,266 397,599,020
+- period: FY2025
+  driver: 'Utilities in cost of revenue (FY2024: 49.6)'
+  value: 54.095
+  unit: SAR m
+  source: 2300_SPM/2025_Annual_filed2026-04-01.pdf
+  page: 43
+  quote: Utilities 29 54,095,409 49,589,483
+- period: FY2023
+  driver: 'Utilities in cost of revenue (FY2022: 35.0); raw materials 396.9 (371.6)'
+  value: 44.695
+  unit: SAR m
+  source: 2300_SPM/2023_Annual_filed2024-03-21.pdf
+  page: 42
+  quote: Utilities 29 44,694,650 34,953,955
+- period: FY2025
+  driver: 'Allowance for expected credit losses charged (FY2024: 5.1); not a one-off'
+  value: 16.854
+  unit: SAR m
+  source: 2300_SPM/2025_Annual_filed2026-04-01.pdf
+  page: 11
+  quote: Allowance for expected credit losses 16,853,753 5,138,514
+- period: FY2025
+  driver: 'Government grant income (SIDF deferred grant amortised; FY2024: 0.3); recurring support, not a one-off'
+  value: 6.015
+  unit: SAR m
+  source: 2300_SPM/2025_Annual_filed2026-04-01.pdf
+  page: 44
+  quote: Government grant income 6,014,858 346,878
+- period: FY2024
+  driver: Reversal of old creditor balances in other income (not called non-recurring; kept)
+  value: 5.202
+  unit: SAR m
+  source: 2300_SPM/2024_Annual_filed2025-04-09.pdf
+  page: 45
+  quote: Reversal of old creditor's balances 5,201,637 -
+- period: FY2024
+  driver: Collection from written-off receivables (kept)
+  value: 2.143
+  unit: SAR m
+  source: 2300_SPM/2024_Annual_filed2025-04-09.pdf
+  page: 45
+  quote: Collection from written off receivables 2,142,556 87,982
+- period: 9M2026
+  driver: 'Scrap sales (9M2025: 1.5)'
+  value: 6.977
+  unit: SAR m
+  source: 2300_SPM/2026_Q3_filed2026-11-12.pdf
+  page: 21
+  quote: Scrap sales 622,257 758,065 6,977,093 1,501,343
+- period: 9M2026
+  driver: 'Foreign exchange losses, not tied to a financing balance (9M2025: 9.0 on the euro loan)'
+  value: -0.289
+  unit: SAR m
+  source: 2300_SPM/2026_Q3_filed2026-11-12.pdf
+  page: 21
+  quote: Foreign exchange losses - 196,454 288,534 9,027,195
+one_offs:
+- period: FY2022
+  item: Gain on sale of a piece of land and building (sold for SR 24.7m, carrying value SR 5.8m)
+  amount: 18.9675
+  unit: SAR m
+  pnl_line: Other income (note 26.1)
+  recurring: false
+  source: 2300_SPM/2023_Annual_filed2024-03-21.pdf
+  page: 43
+  quote: Gain on sale of property, plant and equipment* 263,041 18,967,515
+- period: FY2023
+  item: Gain on sale of property, plant and equipment
+  amount: 0.263
+  unit: SAR m
+  pnl_line: Other income (note 26.1)
+  recurring: false
+  source: 2300_SPM/2023_Annual_filed2024-03-21.pdf
+  page: 43
+  quote: Gain on sale of property, plant and equipment* 263,041 18,967,515
+- period: FY2024
+  item: Gain on translation of financial liability (euro loan from Arab Banking Corporation)
+  amount: 4.2916
+  unit: SAR m
+  pnl_line: Other income (note 26.1)
+  recurring: false
+  source: 2300_SPM/2024_Annual_filed2025-04-09.pdf
+  page: 45
+  quote: Gain on translation of financial liability 4,291,568 -
+- period: FY2024
+  item: Gain on sale of property, plant and equipment
+  amount: 0.1466
+  unit: SAR m
+  pnl_line: Other income (note 26.1)
+  recurring: false
+  source: 2300_SPM/2024_Annual_filed2025-04-09.pdf
+  page: 45
+  quote: Gain on sale of property, plant and equipment 146,625 263,041
+- period: FY2025
+  item: Foreign exchange losses on the euro loan (early settled on 26 November 2025)
+  amount: -9.7554
+  unit: SAR m
+  pnl_line: Other expenses (note 26.2)
+  recurring: false
+  source: 2300_SPM/2025_Annual_filed2026-04-01.pdf
+  page: 44
+  quote: Foreign exchange losses 9,755,386 ---
+- period: FY2025
+  item: Insurance claim
+  amount: 1.2022
+  unit: SAR m
+  pnl_line: Other income (note 26.1)
+  recurring: false
+  source: 2300_SPM/2025_Annual_filed2026-04-01.pdf
+  page: 44
+  quote: Insurance claim 1,202,172 ---
+- period: FY2025
+  item: Loss on disposal of property, plant and equipment
+  amount: -0.0389
+  unit: SAR m
+  pnl_line: Other expenses (note 26.2)
+  recurring: false
+  source: 2300_SPM/2025_Annual_filed2026-04-01.pdf
+  page: 44
+  quote: Loss on disposal of property, plant and equipment 38,913 ---
+- period: 9M2025
+  item: Loss on translation of financial liability (euro loan)
+  amount: -9.0272
+  unit: SAR m
+  pnl_line: Other expenses
+  recurring: false
+  source: 2300_SPM/2025_Q3_filed2025-11-16.pdf
+  page: 16
+  quote: Loss on translation of financial liability 196,454 --- 9,027,195 ---
+- period: 9M2026
+  item: Fair value gain on financial assets at fair value through profit or loss
+  amount: 0.8869
+  unit: SAR m
+  pnl_line: Other income (note 12.1)
+  recurring: false
+  source: 2300_SPM/2026_Q3_filed2026-11-12.pdf
+  page: 21
+  quote: Fair value gain on financial assets at fair
+- period: 9M2026
+  item: Gain on disposal of property, plant and equipment
+  amount: 0.0209
+  unit: SAR m
+  pnl_line: Other income (cash-flow adjustment)
+  recurring: false
+  source: 2300_SPM/2026_Q3_filed2026-11-12.pdf
+  page: 8
+  quote: Gain on disposal of property, plant and equipment (20,873) -
+restatements:
+- period_restated: FY2022
+  item: Finance charges
+  from: 27.375
+  to: 27.918
+  unit: SAR m
+  reason: Employee end-of-service benefit interest moved from G&A (note 34)
+  source: 2300_SPM/2023_Annual_filed2024-03-21.pdf
+  page: 53
+  quote: General and administrative expenses Finance charges 542,768
+- period_restated: FY2023
+  item: Net cash generated from operating activities
+  from: 60.433
+  to: 59.745
+  unit: SAR m
+  reason: Lease interest moved from financing into finance cost paid
+  source: 2300_SPM/2024_Annual_filed2025-04-09.pdf
+  page: 11
+  quote: Net cash generated from operating activities 73,586,411 59,745,097
+- period_restated: FY2024
+  item: Profit before zakat (continuing operations)
+  from: 86.6
+  to: 87.714
+  unit: SAR m
+  reason: Loss on disposal of the Jordanian subsidiaries moved to discontinued operations (notes 32.2, 33)
+  source: 2300_SPM/2025_Annual_filed2026-04-01.pdf
+  page: 53
+  quote: 'Loss from discontinued operations (Note: 32.2) --- (1,114,049) (1,114,049)'
+- period_restated: FY2024
+  item: Net cash generated from operating activities
+  from: 73.586
+  to: 73.485
+  unit: SAR m
+  reason: Deposit profit moved to investing (below the 0.5% restatement threshold; kept as disclosed)
+  source: 2300_SPM/2025_Annual_filed2026-04-01.pdf
+  page: 11
+  quote: Net cash generated from operating activities 66,229,838 73,485,300
+significant_events:
+- date: 2021-10-18 / 2022
+  event: >-
+    Rights issue of SR 145m (14.5m shares) to fund expansion and working capital, completed in 2022 (capital SR 337m); a SR 100m rights
+    issue was completed in 2021
+  financial_effect: Equity raised
+  source: 2300_SPM/2022_Annual_filed2023-03-21.pdf
+  page: 12
+  quote: >-
+    Company by SR 145 million by way of right issue to support the expansion activities and provide working capital
+- date: '2023-11-27'
+  event: 105,262 treasury shares bought for SR 3.88m
+  financial_effect: Equity -3.9
+  source: 2300_SPM/2026_Q3_filed2026-11-12.pdf
+  page: 10
+  quote: acquired 105,262 ordinary shares for ^ 3.88 million.
+- date: 2024 (after FY2023 year-end)
+  event: Agreement to buy a sixth production line for tissue rolls, 60,000 tonnes a year, about SR 300m
+  financial_effect: Capital spending SAR 115m (FY2024) and SAR 114m (FY2025)
+  source: 2300_SPM/2023_Annual_filed2024-03-21.pdf
+  page: 53
+  quote: to produce sanitary paper rolls with a production capacity of 60 thousand tons.
+- date: '2024-04-25'
+  event: >-
+    EGM approved a 10% bonus issue (capital SR 337m to SR 370.7m), cash dividend of SR 16.85m and transfer of the statutory reserve
+    to retained earnings; a further SR 27.80m dividend in August 2024
+  financial_effect: Dividends SR 44.5m paid in 2024
+  source: 2300_SPM/2025_Annual_filed2026-04-01.pdf
+  page: 13
+  quote: capital of the Company by SR 33.7 million (10%) through issuance of bonus shares.
+- date: '2024'
+  event: >-
+    SIDF facility of SR 150m for plant and machinery (interest-free; difference to fair value booked as a deferred government grant)
+  financial_effect: Deferred grant 24.1 at FY2025, amortised into other income
+  source: 2300_SPM/2025_Annual_filed2026-04-01.pdf
+  page: 37
+  quote: >-
+    difference between the amount received and fair value of loan is recognized as deferred government grant and amortized
+- date: '2025'
+  event: SR 246m transferred from capital work in progress (new paper machine)
+  financial_effect: Machinery +211
+  source: 2300_SPM/2025_Annual_filed2026-04-01.pdf
+  page: 29
+  quote: Transfer from CWIP --- 32,996,054 210,980,631 936,486 1,000,000 (245,913,171) ---
+- date: '2025-11-26'
+  event: Early settlement of the euro loan from Arab Banking Corporation (Bahrain)
+  financial_effect: FX loss 9.8 in FY2025 (one-off)
+  source: 2300_SPM/2025_Annual_filed2026-04-01.pdf
+  page: 38
+  quote: >-
+    On November 26, 2025, the Company elected to early settle its foreign currency–denominated loan, denominated in
+- date: '2026-06-03'
+  event: Dividend of SR 0.50 a share (SR 18.48m) for 2025 paid
+  financial_effect: Cash -18.5
+  source: 2300_SPM/2026_Q3_filed2026-11-12.pdf
+  page: 22
+  quote: The dividends were distributed on 17 Thul Hijjah 1447H (corresponding to 3 June 2026).
+audit_opinion:
+- period: FY2022
+  opinion: unmodified
+  emphasis_of_matter: null
+  source: 2300_SPM/2022_Annual_filed2023-03-21.pdf
+  page: 3
+- period: FY2023
+  opinion: unmodified
+  emphasis_of_matter: null
+  source: 2300_SPM/2023_Annual_filed2024-03-21.pdf
+  page: 3
+- period: FY2024
+  opinion: unmodified
+  emphasis_of_matter: null
+  source: 2300_SPM/2024_Annual_filed2025-04-09.pdf
+  page: 3
+- period: FY2025
+  opinion: unmodified (Moore El Sayed El Ayouty)
+  emphasis_of_matter: null
+  source: 2300_SPM/2025_Annual_filed2026-04-01.pdf
+  page: 3
+kpis_in_filings:
+- period: FY2023
+  kpi: Capacity of the planned sixth tissue line
+  value: 60000
+  unit: count
+  source: 2300_SPM/2023_Annual_filed2024-03-21.pdf
+  page: 53
+- period: all
+  kpi: Production and sales volumes, prices, utilisation
+  value: null
+  unit: count
+  source: 2300_SPM/2025_Annual_filed2026-04-01.pdf
+  page: 45
+  status: not found
+special_extractions: []
+open_questions:
+- >-
+  When the sixth tissue line started producing and how much it adds: the SR 246m transfer from work in progress in 2025 is the only
+  sign, and no volumes are printed.
+- The revenue of the Kuwaiti subsidiary (85%) and the translation effect on revenue are not disclosed.
+- Whether the 9M2026 FX loss (SAR 0.3m) relates to any financing balance; it is kept in operating income.

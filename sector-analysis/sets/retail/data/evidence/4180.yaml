@@ -1,0 +1,379 @@
+# Evidence from Fitaihi Holding Group filings. Facts only; page = physical PDF page; amounts in SAR m (the filings print SAR) unless a unit says otherwise.
+# Segment profit is the net (loss)/profit by segment as printed (after zakat). Investing-activity "revenue" is FVOCI dividends plus the share of the associate's result (FY2025: 10.02 + 3.58 = 13.60), so it is not in our REV, which is commercial net sales only. FY2022 is the restated column of the FY2023 annual (the FY2022 annual printed commercial net profit 4.15 on OCR, investing -18.39).
+ticker: '4180'
+company: Fitaihi Holding Group
+perimeter_changes:
+- event: No acquisitions, disposals or discontinued operations FY2022-9M2026; group = parent plus Fitaihi Retail Company and a second wholly owned Saudi subsidiary
+  type: null
+  date: null
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2022-9M2026
+  unit: SAR m
+  source: 4180_FITAIHI_GROUP/2025_Annual_filed2026-03-19.pdf
+  page: 13
+  quote: The activities of the Parent Company (Fitaihi Holding Group Company), and the subsidiary company (Fitaihi Retail Company), are concentrated in the trade
+    of gold, jewelry
+  status: not found
+  note: 'Searched all four annuals and the two Q3 interims for acquisitions, disposals, held-for-sale and discontinued operations: none. Branch list (FY2025 annual
+    p13): nine commercial registrations, all in Jeddah, the newest dated 28 December 2016.'
+segments:
+- period: FY2022
+  segment: Commercial activity (retail of gold, jewellery and other goods)
+  basis: operating
+  revenue: 53.347
+  gross_profit: 19.424
+  profit: 1.15
+  unit: SAR m
+  source: 4180_FITAIHI_GROUP/2023_Annual_filed2024-04-06.pdf
+  page: 33
+- period: FY2022
+  segment: Investing activity (dividends and share of associate), restated
+  basis: operating
+  revenue: -24.147
+  gross_profit: -24.147
+  profit: -33.016
+  unit: SAR m
+  source: 4180_FITAIHI_GROUP/2023_Annual_filed2024-04-06.pdf
+  page: 33
+- period: FY2023
+  segment: Commercial activity
+  basis: operating
+  revenue: 45.721
+  gross_profit: 20.756
+  profit: 0.056
+  unit: SAR m
+  source: 4180_FITAIHI_GROUP/2023_Annual_filed2024-04-06.pdf
+  page: 33
+- period: FY2023
+  segment: Investing activity
+  basis: operating
+  revenue: 13.988
+  gross_profit: 13.988
+  profit: 5.152
+  unit: SAR m
+  source: 4180_FITAIHI_GROUP/2023_Annual_filed2024-04-06.pdf
+  page: 33
+- period: FY2024
+  segment: Commercial activity
+  basis: operating
+  revenue: 42.135
+  gross_profit: 17.23
+  profit: -2.572
+  unit: SAR m
+  source: 4180_FITAIHI_GROUP/2025_Annual_filed2026-03-19.pdf
+  page: 24
+- period: FY2024
+  segment: Investing activity
+  basis: operating
+  revenue: 25.809
+  gross_profit: 25.809
+  profit: 17.087
+  unit: SAR m
+  source: 4180_FITAIHI_GROUP/2025_Annual_filed2026-03-19.pdf
+  page: 24
+- period: FY2025
+  segment: Commercial activity
+  basis: operating
+  revenue: 45.183
+  gross_profit: 16.766
+  profit: -1.312
+  unit: SAR m
+  source: 4180_FITAIHI_GROUP/2025_Annual_filed2026-03-19.pdf
+  page: 24
+- period: FY2025
+  segment: Investing activity
+  basis: operating
+  revenue: 13.603
+  gross_profit: 13.603
+  profit: 5.358
+  unit: SAR m
+  source: 4180_FITAIHI_GROUP/2025_Annual_filed2026-03-19.pdf
+  page: 24
+- period: 9M2025
+  segment: Commercial activity
+  basis: operating
+  revenue: 32.447
+  gross_profit: 12.02
+  profit: -1.546
+  unit: SAR m
+  source: 4180_FITAIHI_GROUP/2026_Q3_filed2026-11-08.pdf
+  page: 13
+- period: 9M2025
+  segment: Investing activity
+  basis: operating
+  revenue: 12.039
+  gross_profit: 12.039
+  profit: 5.934
+  unit: SAR m
+  source: 4180_FITAIHI_GROUP/2026_Q3_filed2026-11-08.pdf
+  page: 13
+- period: 9M2026
+  segment: Commercial activity
+  basis: operating
+  revenue: 33.421
+  gross_profit: 13.218
+  profit: -3.02
+  unit: SAR m
+  source: 4180_FITAIHI_GROUP/2026_Q3_filed2026-11-08.pdf
+  page: 13
+- period: 9M2026
+  segment: Investing activity
+  basis: operating
+  revenue: 9.735
+  gross_profit: 9.735
+  profit: 3.177
+  unit: SAR m
+  source: 4180_FITAIHI_GROUP/2026_Q3_filed2026-11-08.pdf
+  page: 13
+revenue_drivers:
+- period: FY2025
+  driver: 'Net sales are retail sales of gold and jewellery, all recognised at a point in time: 45.2 (FY2024 42.1; FY2023 45.7; FY2022 53.3)'
+  value: 45.183
+  unit: SAR m
+  source: 4180_FITAIHI_GROUP/2025_Annual_filed2026-03-19.pdf
+  page: 30
+  quote: The Group’s retail sales mainly represent sales of gold and jewelry, in addition to other complementary goods.
+- period: FY2025
+  driver: '"Loss from operation" (retail gross profit less selling, distribution and G&A expenses): -8.41 (FY2024 -7.88; FY2023 -5.76; FY2022 -4.41); 9M2026 -7.15
+    (9M2025 -7.25). The retail business loses money before investment income'
+  value: -8.413
+  unit: SAR m
+  source: 4180_FITAIHI_GROUP/2025_Annual_filed2026-03-19.pdf
+  page: 8
+  quote: Loss from operation (8,412,913) (7,881,262)
+- period: FY2025
+  driver: 'Dividends from FVOCI equity investments (inside operating income): 10.02 (FY2024 7.93; FY2023 6.37; FY2022 15.29); 9M2026 8.48 (9M2025 10.02)'
+  value: 10.02
+  unit: SAR m
+  source: 4180_FITAIHI_GROUP/2025_Annual_filed2026-03-19.pdf
+  page: 8
+  quote: Dividend from equity instrument at fair value through other comprehensive income 10,020,369 7,932,713
+- period: FY2025
+  driver: 'Share of result of the associate International Medical Center Company (19.25%, hospitals, Jeddah): 3.58 (FY2024 17.88; FY2023 7.44; FY2022 -39.43 restated);
+    9M2026 1.25 (9M2025 2.02). The associate''s own net income fell from 94.4 to 20.8'
+  value: 3.582
+  unit: SAR m
+  source: 4180_FITAIHI_GROUP/2025_Annual_filed2026-03-19.pdf
+  page: 26
+  quote: Group’s share of the business results of the associate company 3,582,366 17,876,777
+- period: FY2025
+  driver: Associate (International Medical Center) revenue 1,389.2 (FY2024 1,465.3); net income attributable 20.8 (94.4)
+  value: 1389.218
+  unit: SAR m
+  source: 4180_FITAIHI_GROUP/2025_Annual_filed2026-03-19.pdf
+  page: 27
+  quote: Net income of the parent company 20,847,851 94,365,498
+- period: FY2025
+  driver: 'FVOCI portfolio of quoted shares, concentrated on the Egyptian Stock Exchange (EGP 1,974.8m translated): net book value 155.2 (FY2024 155.0); 30 September
+    2026 152.8. Fair-value changes go through other comprehensive income only'
+  value: 155.159
+  unit: SAR m
+  source: 4180_FITAIHI_GROUP/2025_Annual_filed2026-03-19.pdf
+  page: 33
+  quote: investments in the stock market are concentrated on the Egyptian Stock Exchange, and therefore their fair value is affected by the exchange rate
+- period: FY2025
+  driver: Selling and distribution expenses 12.9 (FY2024 12.0), of which advertising and marketing 2.0 (1.4); G&A 12.3 (13.2), salaries 8.0 (9.1)
+  value: 12.909
+  unit: SAR m
+  source: 4180_FITAIHI_GROUP/2025_Annual_filed2026-03-19.pdf
+  page: 31
+  quote: Advertising and marketing 1,984,082 1,394,567
+- period: FY2025
+  driver: 'Finance cost on lease liabilities, the only finance cost (no bank debt): 0.087 (FY2024 0.137); page printed as an image, figure per XBRL'
+  value: 0.087
+  unit: SAR m
+  source: 4180_FITAIHI_GROUP/2025_Annual_filed2026-03-19.pdf
+  page: 8
+  quote: Finance costs - lease liabilities
+one_offs:
+- recurring: false
+  unit: SAR m
+  period: FY2022
+  item: Gain on disposal of property and equipment
+  amount: 0.002174
+  pnl_line: Face of profit or loss (restated FY2022 column)
+  source: 4180_FITAIHI_GROUP/2023_Annual_filed2024-04-06.pdf
+  page: 8
+  quote: Gain from the sales of property and equipment - 2,174
+- recurring: false
+  unit: SAR m
+  period: FY2023
+  item: Net profit on investments at fair value through profit or loss (fund bought for 15.0, sold for 15.18)
+  amount: 0.178812
+  pnl_line: Face of profit or loss; note 24
+  source: 4180_FITAIHI_GROUP/2023_Annual_filed2024-04-06.pdf
+  page: 42
+  quote: Proceeds from the sale of financial investments at fair value through profit and loss 15,178,812
+- recurring: false
+  unit: SAR m
+  period: FY2024
+  item: Gain on disposal of property and equipment
+  amount: 0.06
+  pnl_line: Face of profit or loss
+  source: 4180_FITAIHI_GROUP/2024_Annual_filed2025-04-01.pdf
+  page: 8
+  quote: Gain from the sales of property and equipment 60,000 -
+- recurring: false
+  unit: SAR m
+  period: FY2025
+  item: Write-back of untraceable customer and supplier balances
+  amount: 1.980429
+  pnl_line: Other income / (expenses), note 22
+  source: 4180_FITAIHI_GROUP/2025_Annual_filed2026-03-19.pdf
+  page: 31
+  quote: Closed Accounts of Untraceable Customers/Suppliers 1,980,429 -
+- recurring: false
+  unit: SAR m
+  period: 9M2025
+  item: Write-off of customer and supplier balances (credit; same item as FY2025)
+  amount: 1.980429
+  pnl_line: Other expenses, net, note 14
+  source: 4180_FITAIHI_GROUP/2025_Q3_filed2025-11-13.pdf
+  page: 17
+  quote: Write off customer and supplier balances 1,980,429 -
+- recurring: false
+  unit: SAR m
+  period: 9M2026
+  item: Gain on disposal of property and equipment
+  amount: 0.01087
+  pnl_line: Other income (expenses), net, note 14
+  source: 4180_FITAIHI_GROUP/2026_Q3_filed2026-11-08.pdf
+  page: 16
+  quote: Gain on disposal of property and equipment 2,174 - 10,870 -
+restatements:
+- period_restated: FY2022
+  item: Share of result of the associate (International Medical Center) and related balances
+  from: -24.813
+  to: -39.434
+  unit: SAR m
+  reason: The associate's audited FY2022 accounts became available; the group adjusted its share (FY2023 annual note 29). PBT -13.81 to -28.43; net loss -17.24 to
+    -31.87; total assets 485.16 to 470.54; equity 460.28 to 445.66. The FY2022 statements were re-issued with an unmodified opinion, removing the qualification.
+  source: 4180_FITAIHI_GROUP/2023_Annual_filed2024-04-06.pdf
+  page: 47
+  quote: The effect of these adjustments is to increase the net loss for the year ended 31 December 2022 by SAR 14.6 million
+significant_events:
+- date: '2023-03-29'
+  event: 'FY2022 accounts issued with a qualified opinion: the associate''s figures were based on unaudited information'
+  financial_effect: null
+  source: 4180_FITAIHI_GROUP/2022_Annual_filed2023-03-29.pdf
+  page: 3
+  quote: We were unable to obtain sufficient appropriate audit evidence regarding the recorded amount of the investment as of December 31, 2022
+- date: '2023-11-16'
+  event: FY2022 accounts re-issued with an unmodified opinion after the associate's share was adjusted (net loss +14.6)
+  financial_effect: -14.621
+  source: 4180_FITAIHI_GROUP/2023_Annual_filed2024-04-06.pdf
+  page: 3
+  quote: the Group re-issued its consolidated Financial statements at 16 November 2023 with un-modified Audit opinion
+- date: '2023-01-01'
+  event: Board recommended a cash dividend of 11.0 for FY2022 from retained earnings (paid in FY2023)
+  financial_effect: -11.0
+  source: 4180_FITAIHI_GROUP/2023_Annual_filed2024-04-06.pdf
+  page: 39
+  quote: from the balance of retained earnings in the amount of 11,000,000 Saudi riyals
+- date: '2025'
+  event: Dividend of 6.875 paid in FY2025 (cash flow); no dividend paid in FY2024 or 9M2026
+  financial_effect: -6.875
+  source: 4180_FITAIHI_GROUP/2025_Annual_filed2026-03-19.pdf
+  page: 11
+  quote: Dividends paid (6,875,000)
+- date: '2025'
+  event: Auditor changed from Dr. Mohamed Al-Amri & Co. (BDO) to El Sayed El Ayouty & Co. (Moore) from the 2025 interim reviews
+  financial_effect: null
+  source: 4180_FITAIHI_GROUP/2025_Q3_filed2025-11-13.pdf
+  page: 3
+  quote: the consolidated financial statements of the Company for the year ended December 31, 2024, were audited by another auditor
+- date: '2026-09-30'
+  event: Statutory reserve of 68.68 transferred to retained earnings in 2026 (no effect on total equity)
+  financial_effect: 0.0
+  source: 4180_FITAIHI_GROUP/2026_Q3_filed2026-11-08.pdf
+  page: 7
+  quote: Transferred from Statutory Reserve 68,676,942 -
+- date: '2026-09-30'
+  event: Entire holding in Obour Land Company (FVOCI) sold for 13.09 cash; cumulative fair-value gains of 2.31 moved from the FVOCI reserve to retained earnings,
+    not through profit
+  financial_effect: 13.092
+  source: 4180_FITAIHI_GROUP/2026_Q3_filed2026-11-08.pdf
+  page: 15
+  quote: the Company sold its entire investment in Obour Land Company, classified as an investment in equity instruments at fair value through other comprehensive
+    income
+audit_opinion:
+- period: FY2022
+  opinion: 'Qualified (Dr. Mohamed Al-Amri & Co., BDO), 29 March 2023: associate investment and share of loss based on unaudited information; accounts re-issued unmodified
+    on 16 November 2023 (FY2023 annual p3)'
+  emphasis_of_matter: None
+  source: 4180_FITAIHI_GROUP/2022_Annual_filed2023-03-29.pdf
+  page: 3
+- period: FY2023
+  opinion: Unmodified (Dr. Mohamed Al-Amri & Co., BDO)
+  emphasis_of_matter: 'Other matter on the restated FY2022 comparatives; key audit matter: existence and valuation of inventory (94.1, about 19% of total assets),
+    p4'
+  source: 4180_FITAIHI_GROUP/2023_Annual_filed2024-04-06.pdf
+  page: 3
+- period: FY2024
+  opinion: Unmodified (Dr. Mohamed Al-Amri & Co., BDO); the page is an image, read visually
+  emphasis_of_matter: 'Key audit matter: existence and valuation of inventory, p4'
+  source: 4180_FITAIHI_GROUP/2024_Annual_filed2025-04-01.pdf
+  page: 3
+- period: FY2025
+  opinion: Unmodified (El Sayed El Ayouty & Co., Moore)
+  emphasis_of_matter: 'Other matter says the FY2024 auditor expressed a modified opinion on 31/3/2025, which conflicts with the FY2024 report and the 2025 Q3 review
+    report; key audit matter: inventory (about 100.9, 20% of total assets), p4'
+  source: 4180_FITAIHI_GROUP/2025_Annual_filed2026-03-19.pdf
+  page: 3
+- period: 9M2025
+  opinion: Review conclusion unmodified (El Sayed El Ayouty & Co.)
+  emphasis_of_matter: 'Other matter: comparatives reviewed and audited by another auditor, who expressed an "Unmodified Conclusion" on the FY2024 accounts'
+  source: 4180_FITAIHI_GROUP/2025_Q3_filed2025-11-13.pdf
+  page: 3
+- period: 9M2026
+  opinion: Review conclusion unmodified
+  emphasis_of_matter: None
+  source: 4180_FITAIHI_GROUP/2026_Q3_filed2026-11-08.pdf
+  page: 3
+kpis_in_filings:
+- period: FY2022-9M2026
+  kpi: Store counts, openings and closures, selling space, same-store sales, gold volumes or gold prices
+  value: null
+  unit: null
+  source: 4180_FITAIHI_GROUP/2025_Annual_filed2026-03-19.pdf
+  page: null
+  status: not found
+- period: FY2025
+  kpi: Commercial registrations of branches (all in Jeddah)
+  value: 9
+  unit: count
+  source: 4180_FITAIHI_GROUP/2025_Annual_filed2026-03-19.pdf
+  page: 13
+- period: FY2025
+  kpi: Inventory (key audit matter), about 20% of total assets
+  value: 100.926
+  unit: SAR m
+  source: 4180_FITAIHI_GROUP/2025_Annual_filed2026-03-19.pdf
+  page: 4
+special_extractions:
+- item: Investment income inside OPINC (by decision, dividends from FVOCI shares are operating income; the associate is in SHARE_JV)
+  values:
+    FY2022: dividends 15.287; loss from operation -4.413
+    FY2023: dividends 6.372; loss from operation -5.760
+    FY2024: dividends 7.933; loss from operation -7.881
+    FY2025: dividends 10.020; loss from operation -8.413
+    9M2025: dividends 10.020; loss from operation -7.252
+    9M2026: dividends 8.482; loss from operation -7.152
+  unit: SAR m
+  source: 4180_FITAIHI_GROUP/2023_Annual_filed2024-04-06.pdf; 4180_FITAIHI_GROUP/2024_Annual_filed2025-04-01.pdf; 4180_FITAIHI_GROUP/2025_Annual_filed2026-03-19.pdf;
+    4180_FITAIHI_GROUP/2026_Q3_filed2026-11-08.pdf
+  page: 8; 8; 8; 5
+open_questions:
+- The FY2025 auditor's report (Other matter, p3) says the FY2024 accounts received a "modified opinion" on 31/3/2025, but the FY2024 report (p3) is unmodified and
+  the same firm's 2025 Q3 review report (p3) calls it an "Unmodified Conclusion". Treated as a wording error; FY2024 recorded as unmodified.
+- 'Margins and sales: the filings give no gold prices, volumes, store counts or reasons for the move in retail gross margin (36.4% FY2022, 45.4% FY2023, 40.9% FY2024,
+  37.1% FY2025); price and volume are not determinable.'
+- The untraceable-balance credit of 1.98 is labelled a "write off" in the 2025 Q3 interim but is a credit to profit (balances closed); registered as a one-off gain
+  in FY2025 and 9M2025. The filings do not say whether the balances were receivables or payables in total.
+- The FY2022 annual (OCR) printed commercial-segment net profit of 4.15 while the FY2023 restated column shows 1.15 with no restatement of the commercial segment;
+  probably an OCR or print difference. FY2023 annual figures used.
+- 'The FY2022 re-issue date: note 29 (p47) refers to statements "previously issued on 21 March 2023" while the audit report of the original accounts is dated 29 March
+  2023 per the FY2023 annual p3.'

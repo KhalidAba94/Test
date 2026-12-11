@@ -1,0 +1,520 @@
+# Evidence from Consolidated Gruenenfelder Saady Holding Company (CGS) filings. Facts only; page = physical PDF page; amounts in SAR m (the filings print SAR).
+# Fiscal year ends 31 March and is labelled by the calendar year holding most of its months: FY2023 = April 2023 to March 2024, FY2024 = April 2024 to March 2025, FY2025 = April 2025 to March 2026.
+# The slots 9M2025 and 9M2026 are the six months April to September (6M to September 2025 and 2026), not nine months.
+# The first filing is the FY2024 annual (filed 8 December 2025); FY2023 figures are its audited comparatives. FY2022 has closing balances (31 March 2023) only.
+# The FY2025 annual statements (pages 7-11) and the 2026 Q2 statements (pages 3-7) are scanned; quotes from them are OCR text checked against the printed totals.
+ticker: '4147'
+company: Consolidated Gruenenfelder Saady Holding Company (CGS)
+perimeter_changes:
+- event: Coldstores Group of Saudi Arabia (100%) acquired from the joint owners under common control
+  type: acquisition
+  date: '2021-03-17'
+  consideration: 30.0
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2021
+  unit: SAR m
+  source: 4147_CGS/2024_Annual_periodEnd2025-03-31_FYE31-03_filed2025-12-08.pdf
+  page: 45
+  quote: On 17 March 2021, the Parent Company acquired 100% shareholding of Coldstores Group of Saudi Arabia against purchase consideration of SR 30 million
+  note: Before the first income statement in the dataset (FY2023); no effect on any comparison. The shareholders later waived the purchase loans (41.7 for both 2021 acquisitions), booked as additional capital contribution.
+- event: Consolidated Grunenfelder Saady Company (100%) acquired from the joint owners under common control
+  type: acquisition
+  date: '2021-12-20'
+  consideration: 11.7
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2021
+  unit: SAR m
+  source: 4147_CGS/2024_Annual_periodEnd2025-03-31_FYE31-03_filed2025-12-08.pdf
+  page: 45
+  quote: On 20 December 2021, the Parent Company acquired 100% shareholding of Consolidated Grunenfelder Saady Company against purchase consideration of SR 11.7 million
+  note: Before the first income statement in the dataset; no effect on any comparison.
+- event: Al Saadi Refrigeration Air Conditioning W.L.L. (Bahrain, 100%) acquired from the controlling shareholders for no consideration (common control, predecessor method)
+  type: acquisition
+  date: '2024-04-01'
+  consideration: 0.0
+  revenue_contribution: 9.784
+  profit_contribution: 0.105
+  pro_forma_revenue: null
+  period: FY2024
+  unit: SAR m
+  source: 4147_CGS/2024_Annual_periodEnd2025-03-31_FYE31-03_filed2025-12-08.pdf
+  page: 53
+  quote: Revenue from the external customers 494,553,459 9,784,160 504,337,619
+  note: 'Bahrain segment external revenue 9.784 and segment profit before zakat and tax 0.105 in FY2024, its first year in the group (consolidated prospectively from 1 April 2024; note 30, p.51-52). Net assets 5.467 booked as additional capital contribution (p.45). In FY2023 the group sold 3.773 to related parties (p.42), now intra-group; Al Saadi''s own FY2023 revenue is not disclosed. Bahrain external revenue was 7.697 in FY2025 (FY2025 annual p.53), 4.538 in 6M to September 2025 and 2.944 in 6M to September 2026 (2026 Q2 p.18-19). Threshold 0.5% of FY2023 revenue = 1.75.'
+segments:
+- period: FY2023
+  segment: Sale of goods (refrigerated and non-refrigerated truck bodies with cooling units; automotive and special products)
+  basis: operating
+  revenue: 239.172
+  profit: 34.53
+  unit: SAR m
+  source: 4147_CGS/2024_Annual_periodEnd2025-03-31_FYE31-03_filed2025-12-08.pdf
+  page: 52
+- period: FY2023
+  segment: Contract activities (installation and commissioning of cold stores)
+  basis: operating
+  revenue: 65.11
+  profit: 5.564
+  unit: SAR m
+  source: 4147_CGS/2024_Annual_periodEnd2025-03-31_FYE31-03_filed2025-12-08.pdf
+  page: 52
+- period: FY2023
+  segment: Service activities (servicing and repairs)
+  basis: operating
+  revenue: 44.866
+  profit: 11.626
+  unit: SAR m
+  source: 4147_CGS/2024_Annual_periodEnd2025-03-31_FYE31-03_filed2025-12-08.pdf
+  page: 52
+- period: FY2024
+  segment: Sale of goods - automotive solutions
+  basis: operating
+  revenue: 309.848
+  profit: 52.961
+  unit: SAR m
+  source: 4147_CGS/2025_Annual_periodEnd2026-03-31_FYE31-03_filed2026-06-30.pdf
+  page: 52
+- period: FY2024
+  segment: Sale of goods - customized solutions
+  basis: operating
+  revenue: 52.856
+  profit: 5.567
+  unit: SAR m
+  source: 4147_CGS/2025_Annual_periodEnd2026-03-31_FYE31-03_filed2026-06-30.pdf
+  page: 52
+- period: FY2024
+  segment: Contract activities (cold stores)
+  basis: operating
+  revenue: 99.673
+  profit: 3.634
+  unit: SAR m
+  source: 4147_CGS/2025_Annual_periodEnd2026-03-31_FYE31-03_filed2026-06-30.pdf
+  page: 52
+- period: FY2024
+  segment: Service activities
+  basis: operating
+  revenue: 41.961
+  profit: 13.0
+  unit: SAR m
+  source: 4147_CGS/2025_Annual_periodEnd2026-03-31_FYE31-03_filed2026-06-30.pdf
+  page: 52
+- period: FY2025
+  segment: Sale of goods - automotive solutions
+  basis: operating
+  revenue: 248.939
+  profit: 32.543
+  unit: SAR m
+  source: 4147_CGS/2025_Annual_periodEnd2026-03-31_FYE31-03_filed2026-06-30.pdf
+  page: 52
+- period: FY2025
+  segment: Sale of goods - customized solutions
+  basis: operating
+  revenue: 68.083
+  profit: 6.559
+  unit: SAR m
+  source: 4147_CGS/2025_Annual_periodEnd2026-03-31_FYE31-03_filed2026-06-30.pdf
+  page: 52
+- period: FY2025
+  segment: Contract activities (cold stores)
+  basis: operating
+  revenue: 121.628
+  profit: 3.207
+  unit: SAR m
+  source: 4147_CGS/2025_Annual_periodEnd2026-03-31_FYE31-03_filed2026-06-30.pdf
+  page: 52
+- period: FY2025
+  segment: Service activities
+  basis: operating
+  revenue: 38.494
+  profit: 13.611
+  unit: SAR m
+  source: 4147_CGS/2025_Annual_periodEnd2026-03-31_FYE31-03_filed2026-06-30.pdf
+  page: 52
+- period: 9M2025
+  segment: Sale of goods - automotive solutions (6M to September 2025)
+  basis: operating
+  revenue: 104.124
+  profit: 14.172
+  unit: SAR m
+  source: 4147_CGS/2026_Q2_periodEnd2026-09-30_FYE31-03_filed2026-11-12.pdf
+  page: 18
+- period: 9M2025
+  segment: Sale of goods - customized solutions (6M to September 2025)
+  basis: operating
+  revenue: 17.179
+  profit: 2.222
+  unit: SAR m
+  source: 4147_CGS/2026_Q2_periodEnd2026-09-30_FYE31-03_filed2026-11-12.pdf
+  page: 18
+- period: 9M2025
+  segment: Contract activities (6M to September 2025)
+  basis: operating
+  revenue: 46.249
+  profit: -1.09
+  unit: SAR m
+  source: 4147_CGS/2026_Q2_periodEnd2026-09-30_FYE31-03_filed2026-11-12.pdf
+  page: 18
+- period: 9M2025
+  segment: Service activities (6M to September 2025)
+  basis: operating
+  revenue: 19.877
+  profit: 6.684
+  unit: SAR m
+  source: 4147_CGS/2026_Q2_periodEnd2026-09-30_FYE31-03_filed2026-11-12.pdf
+  page: 18
+- period: 9M2026
+  segment: Sale of goods - automotive solutions (6M to September 2026)
+  basis: operating
+  revenue: 88.737
+  profit: 7.98
+  unit: SAR m
+  source: 4147_CGS/2026_Q2_periodEnd2026-09-30_FYE31-03_filed2026-11-12.pdf
+  page: 18
+- period: 9M2026
+  segment: Sale of goods - customized solutions (6M to September 2026)
+  basis: operating
+  revenue: 40.018
+  profit: 3.67
+  unit: SAR m
+  source: 4147_CGS/2026_Q2_periodEnd2026-09-30_FYE31-03_filed2026-11-12.pdf
+  page: 18
+- period: 9M2026
+  segment: Contract activities (6M to September 2026)
+  basis: operating
+  revenue: 78.131
+  profit: 4.242
+  unit: SAR m
+  source: 4147_CGS/2026_Q2_periodEnd2026-09-30_FYE31-03_filed2026-11-12.pdf
+  page: 18
+- period: 9M2026
+  segment: Service activities (6M to September 2026)
+  basis: operating
+  revenue: 23.257
+  profit: 5.193
+  unit: SAR m
+  source: 4147_CGS/2026_Q2_periodEnd2026-09-30_FYE31-03_filed2026-11-12.pdf
+  page: 18
+- period: FY2023
+  segment: Kingdom of Saudi Arabia
+  basis: geographic
+  revenue: 345.081
+  profit: null
+  unit: SAR m
+  source: 4147_CGS/2024_Annual_periodEnd2025-03-31_FYE31-03_filed2025-12-08.pdf
+  page: 42
+- period: FY2023
+  segment: Outside Saudi Arabia
+  basis: geographic
+  revenue: 4.066
+  profit: null
+  unit: SAR m
+  source: 4147_CGS/2024_Annual_periodEnd2025-03-31_FYE31-03_filed2025-12-08.pdf
+  page: 42
+- period: FY2024
+  segment: Kingdom of Saudi Arabia
+  basis: geographic
+  revenue: 490.037
+  profit: null
+  unit: SAR m
+  source: 4147_CGS/2024_Annual_periodEnd2025-03-31_FYE31-03_filed2025-12-08.pdf
+  page: 42
+- period: FY2024
+  segment: Outside Saudi Arabia (including Al Saadi, Bahrain, 9.784)
+  basis: geographic
+  revenue: 14.3
+  profit: null
+  unit: SAR m
+  source: 4147_CGS/2024_Annual_periodEnd2025-03-31_FYE31-03_filed2025-12-08.pdf
+  page: 42
+- period: FY2024
+  segment: Bahrain (Al Saadi, legal-entity segment)
+  basis: geographic
+  revenue: 9.784
+  profit: 0.105
+  unit: SAR m
+  source: 4147_CGS/2024_Annual_periodEnd2025-03-31_FYE31-03_filed2025-12-08.pdf
+  page: 53
+- period: FY2025
+  segment: Kingdom of Saudi Arabia
+  basis: geographic
+  revenue: 470.536
+  profit: null
+  unit: SAR m
+  source: 4147_CGS/2025_Annual_periodEnd2026-03-31_FYE31-03_filed2026-06-30.pdf
+  page: 44
+- period: FY2025
+  segment: Outside Saudi Arabia
+  basis: geographic
+  revenue: 6.608
+  profit: null
+  unit: SAR m
+  source: 4147_CGS/2025_Annual_periodEnd2026-03-31_FYE31-03_filed2026-06-30.pdf
+  page: 44
+- period: FY2025
+  segment: Bahrain (Al Saadi, legal-entity segment)
+  basis: geographic
+  revenue: 7.697
+  profit: 1.168
+  unit: SAR m
+  source: 4147_CGS/2025_Annual_periodEnd2026-03-31_FYE31-03_filed2026-06-30.pdf
+  page: 53
+- period: 9M2025
+  segment: Kingdom of Saudi Arabia (6M to September 2025)
+  basis: geographic
+  revenue: 179.707
+  profit: null
+  unit: SAR m
+  source: 4147_CGS/2026_Q2_periodEnd2026-09-30_FYE31-03_filed2026-11-12.pdf
+  page: 16
+- period: 9M2025
+  segment: Outside Saudi Arabia (6M to September 2025; Al Saadi 4.5)
+  basis: geographic
+  revenue: 7.722
+  profit: null
+  unit: SAR m
+  source: 4147_CGS/2026_Q2_periodEnd2026-09-30_FYE31-03_filed2026-11-12.pdf
+  page: 16
+- period: 9M2026
+  segment: Kingdom of Saudi Arabia (6M to September 2026)
+  basis: geographic
+  revenue: 214.634
+  profit: null
+  unit: SAR m
+  source: 4147_CGS/2026_Q2_periodEnd2026-09-30_FYE31-03_filed2026-11-12.pdf
+  page: 16
+- period: 9M2026
+  segment: Outside Saudi Arabia (6M to September 2026; Al Saadi 2.9, the rest other GCC sales by the Saudi companies)
+  basis: geographic
+  revenue: 15.509
+  profit: null
+  unit: SAR m
+  source: 4147_CGS/2026_Q2_periodEnd2026-09-30_FYE31-03_filed2026-11-12.pdf
+  page: 16
+revenue_drivers:
+- period: FY2023
+  driver: 'Revenue by type: truck bodies with cooling units 239.2; cold stores 65.1; servicing and repairs 44.9 (after the FY2024 annual reclassified 4.7 into servicing)'
+  value: 239.172
+  unit: SAR m
+  source: 4147_CGS/2024_Annual_periodEnd2025-03-31_FYE31-03_filed2025-12-08.pdf
+  page: 42
+  quote: Sales of refrigeration/non-refrigeration bodies with cooling units 362,704,172 239,172,083
+- period: FY2024
+  driver: 'Cold-store installation revenue (recognised over time) 99.7 (FY2023: 65.1); truck bodies 362.7 (239.2); servicing 42.0 (44.9)'
+  value: 99.673
+  unit: SAR m
+  source: 4147_CGS/2024_Annual_periodEnd2025-03-31_FYE31-03_filed2025-12-08.pdf
+  page: 42
+  quote: Installation and commissioning of cold stores 99,672,873 65,109,537
+- period: FY2024
+  driver: 'Revenue recognised from opening contract liabilities 51.78 (FY2023: 23.68); contract liabilities at 31 March 2025 45.4 (55.1)'
+  value: 51.78
+  unit: SAR m
+  source: 4147_CGS/2024_Annual_periodEnd2025-03-31_FYE31-03_filed2025-12-08.pdf
+  page: 43
+  quote: Revenue recognised during the year that was included in the contract liability balance at the beginning of the period amounting to SR 51.78 million
+- period: FY2025
+  driver: 'Truck bodies 317.0 (FY2024: 362.7), of which automotive 248.9 (309.8) and customized 68.1 (52.9); cold stores 121.6 (99.7); servicing 38.5 (42.0)'
+  value: 248.939
+  unit: SAR m
+  source: 4147_CGS/2025_Annual_periodEnd2026-03-31_FYE31-03_filed2026-06-30.pdf
+  page: 52
+  quote: Revenue 248,938,858 68,082,574 121,627,972 38,494,164 477,143,568
+- period: FY2025
+  driver: Contract assets (work executed but not billed on cold-store projects) recognised for the first time at 31 March 2026
+  value: 18.332
+  unit: SAR m
+  source: 4147_CGS/2025_Annual_periodEnd2026-03-31_FYE31-03_filed2026-06-30.pdf
+  page: 44
+  quote: Contract assets represent the value of work executed but not yet billed for ongoing projects.
+- period: FY2025
+  driver: 'Inventory obsolescence provision: reversal 6.9 in cost of revenue (FY2024: charge 1.3), of which 5.4 from the change in estimate applied prospectively from 1 April 2025'
+  value: 6.898
+  unit: SAR m
+  source: 4147_CGS/2025_Annual_periodEnd2026-03-31_FYE31-03_filed2026-06-30.pdf
+  page: 45
+  quote: (Reversal) Charge of provision for slow moving inventories (note 7) (6,897,686) 1,295,582
+- period: FY2025
+  driver: Effect of the change in estimate for inventory obsolescence (risk-based matrix replacing 50%/100% ageing rates)
+  value: 5.4
+  unit: SAR m
+  source: 4147_CGS/2025_Annual_periodEnd2026-03-31_FYE31-03_filed2026-06-30.pdf
+  page: 29
+  quote: (before effects of taxation and zakat) of 5.4 million, with a corresponding increase in net profit for the year of the same amount.
+- period: 9M2026
+  driver: 'Six months to 30 September 2026: change in inventory provision estimate (effective 1 April 2026) cut the provision expense by 1.55; reversal of slow-moving provision 1.53 (6M to September 2025: 2.66)'
+  value: 1.55
+  unit: SAR m
+  source: 4147_CGS/2026_Q2_periodEnd2026-09-30_FYE31-03_filed2026-11-12.pdf
+  page: 9
+  quote: The revision resulted in a decrease in the inventory provision expense of 1.55 million for the period ended 30 September 2026
+- period: 9M2026
+  driver: Six months to 30 September 2026, change in warranty provision estimate (effective 1 April 2026)
+  value: 1.49
+  unit: SAR m
+  source: 4147_CGS/2026_Q2_periodEnd2026-09-30_FYE31-03_filed2026-11-12.pdf
+  page: 9
+  quote: The revision resulted in a decrease in warranty provision expense of 1.49 million for the period ended 30 September 2026
+- period: 9M2026
+  driver: 'Contract assets 56.6 at 30 September 2026 (18.3 at 31 March 2026); cash used for contract assets 38.7 in the six months'
+  value: 56.637
+  unit: SAR m
+  source: 4147_CGS/2026_Q2_periodEnd2026-09-30_FYE31-03_filed2026-11-12.pdf
+  page: 4
+  quote: Contract assets 8 56,637,172 18,331,957
+- period: 9M2026
+  driver: 'Cold-store installation revenue 78.1 in the six months to 30 September 2026 (46.2); truck bodies 128.8 (121.3); servicing 23.3 (19.9)'
+  value: 78.131
+  unit: SAR m
+  source: 4147_CGS/2026_Q2_periodEnd2026-09-30_FYE31-03_filed2026-11-12.pdf
+  page: 16
+  quote: Installation and commissioning of cold stores 29,466,267 27,941,243 78,131,154 46,249,331
+one_offs:
+- period: FY2023
+  item: Claim received
+  amount: 0.528
+  unit: SAR m
+  pnl_line: Other income (inside our operating income)
+  recurring: false
+  source: 4147_CGS/2024_Annual_periodEnd2025-03-31_FYE31-03_filed2025-12-08.pdf
+  page: 44
+  quote: Claim received - 527,964
+restatements:
+- period_restated: FY2023
+  item: Servicing and repairs revenue (total revenue unchanged at 349.147)
+  from: 40.182
+  to: 44.866
+  unit: SAR m
+  reason: 'FY2024 annual note 32: 0.280 moved from truck bodies and 4.404 from cold stores into servicing and repairs; no effect on revenue, profit or equity'
+  source: 4147_CGS/2024_Annual_periodEnd2025-03-31_FYE31-03_filed2025-12-08.pdf
+  page: 53
+  quote: Certain of the prior period items have been reclassified to conform with the classification and presentation in the current year.
+- period_restated: FY2024
+  item: Cost of revenue (gross profit 116.450 to 115.724; operating profit unchanged)
+  from: 387.887
+  to: 388.614
+  unit: SAR m
+  reason: 'FY2025 annual note 33: costs reclassified between cost of revenue (+0.726), general and administration (+0.162) and selling and distribution (-0.888); no effect on profit'
+  source: 4147_CGS/2025_Annual_periodEnd2026-03-31_FYE31-03_filed2026-06-30.pdf
+  page: 53
+  quote: Certain comparative figures related to cost of revenue, general and administration expenses, and selling and distribution expenses have been reclassified
+- period_restated: FY2024
+  item: Net cash from operating activities
+  from: 88.539
+  to: 88.962
+  unit: SAR m
+  reason: Lease interest paid (0.423), shown in operating cash flow in the FY2024 annual, is not deducted there in the FY2025 annual; the dataset uses the FY2025 annual figure
+  source: 4147_CGS/2025_Annual_periodEnd2026-03-31_FYE31-03_filed2026-06-30.pdf
+  page: 11
+  quote: Net cash generated from operating activities 36,710,591 88.961.972
+significant_events:
+- date: '2020-09-06'
+  event: Company formed as a mixed limited liability company in Riyadh (holding company for the group)
+  financial_effect: null
+  source: 4147_CGS/2025_Annual_periodEnd2026-03-31_FYE31-03_filed2026-06-30.pdf
+  page: 12
+  quote: formed under the Regulations for Companies in the Kingdom of Saudi Arabia with the commercial registration number 1010651887
+- date: '2023'
+  event: A shareholder contributed two plots of freehold land (fair value 12.7) for no consideration; a further plot (4.3) followed in FY2024
+  financial_effect: Land added to property and equipment and to additional capital contribution (no cash; non-cash transactions 12.673 FY2023, 4.288 FY2024)
+  source: 4147_CGS/2024_Annual_periodEnd2025-03-31_FYE31-03_filed2025-12-08.pdf
+  page: 45
+  quote: During 2023, a shareholder of the Company transferred two plots of freehold land with a fair value of SR 12.7 million for no consideration.
+- date: FY2024
+  event: Share capital raised from SR 1m to SR 100m by capitalising retained earnings and additional capital contribution; par value cut to SR 1
+  financial_effect: No cash; 34.8 of retained earnings and 64.2 of additional capital contribution moved into share capital
+  source: 4147_CGS/2024_Annual_periodEnd2025-03-31_FYE31-03_filed2025-12-08.pdf
+  page: 44
+  quote: the shareholders of the Company resolved to increase the company’s share capital from SR 1 million to SR 100 million
+- date: '2024-12-09'
+  event: Converted to a closed joint stock company; on 11 December 2024 the general assembly approved an IPO of 30 million existing shares (30%)
+  financial_effect: null
+  source: 4147_CGS/2025_Annual_periodEnd2026-03-31_FYE31-03_filed2026-06-30.pdf
+  page: 12
+  quote: The Group announced in its prospectus the offering of 30 million ordinary shares of the Company for public offering on the Saudi Stock Exchange
+- date: '2025-06-25'
+  event: Capital Market Authority approved the offering and listing
+  financial_effect: null
+  source: 4147_CGS/2025_Annual_periodEnd2026-03-31_FYE31-03_filed2026-06-30.pdf
+  page: 12
+  quote: the Capital Market Authority announced its approval for the offering and listing of the Group’s shares on the Saudi Stock Exchange
+- date: '2025-12-09'
+  event: Shares listed and began trading on the Saudi Exchange Main Market (symbol 4147); existing shares sold, no new capital
+  financial_effect: No proceeds to the company; share capital unchanged at 100.0
+  source: 4147_CGS/2025_Annual_periodEnd2026-03-31_FYE31-03_filed2026-06-30.pdf
+  page: 46
+  quote: (*) The IPO did not result in any additional capital being raised by the Group.
+- date: FY2023-FY2025
+  event: 'Dividends paid: 21.84 (FY2023), 28.16 (FY2024, 0.28 per share), 10.0 (FY2025, 0.10 per share)'
+  financial_effect: Financing cash outflows
+  source: 4147_CGS/2025_Annual_periodEnd2026-03-31_FYE31-03_filed2026-06-30.pdf
+  page: 51
+  quote: the shareholders of the Company resolved to distribute cash dividends of 0.10 per share amounting to 10,000,000
+- date: '2026-05-12'
+  event: Extraordinary general meeting moved the statutory reserve (0.3) to retained earnings
+  financial_effect: Equity reclassification only
+  source: 4147_CGS/2026_Q2_periodEnd2026-09-30_FYE31-03_filed2026-11-12.pdf
+  page: 17
+  quote: the reserve amounting to 300,000 has been transferred to retained earnings
+- date: '2026-09-16'
+  event: General assembly approved a dividend of 23.3 (0.233 per share) for the year to 31 March 2026, paid after 30 September 2026
+  financial_effect: Dividends payable 23.3 at 30 September 2026
+  source: 4147_CGS/2026_Q2_periodEnd2026-09-30_FYE31-03_filed2026-11-12.pdf
+  page: 17
+  quote: On 16 September 2026, the Ordinary General Assembly approved the distribution of cash dividends of 23.3 million, representing 0.233 per share
+audit_opinion:
+- period: FY2023
+  opinion: No separate filing; FY2023 figures are the audited comparatives in the FY2024 annual (EY, unmodified)
+  emphasis_of_matter: null
+  source: 4147_CGS/2024_Annual_periodEnd2025-03-31_FYE31-03_filed2025-12-08.pdf
+  page: 3
+- period: FY2024
+  opinion: Unmodified (Ernst & Young Professional Services); no key audit matters reported (closed joint stock company at the time)
+  emphasis_of_matter: null
+  source: 4147_CGS/2024_Annual_periodEnd2025-03-31_FYE31-03_filed2025-12-08.pdf
+  page: 3
+- period: FY2025
+  opinion: Unmodified (Ernst & Young Professional Services); key audit matter revenue recognition (percentage-of-completion on cold-store contracts)
+  emphasis_of_matter: null
+  source: 4147_CGS/2025_Annual_periodEnd2026-03-31_FYE31-03_filed2026-06-30.pdf
+  page: 3-4
+- period: 9M2025
+  opinion: Six months to 30 September 2025 are unaudited comparatives in the 2026 Q2 interim (no 2025 Q2 interim in the source set)
+  emphasis_of_matter: null
+  source: 4147_CGS/2026_Q2_periodEnd2026-09-30_FYE31-03_filed2026-11-12.pdf
+  page: 3
+- period: 9M2026
+  opinion: Review conclusion unmodified (Ernst & Young), six months to 30 September 2026
+  emphasis_of_matter: null
+  source: 4147_CGS/2026_Q2_periodEnd2026-09-30_FYE31-03_filed2026-11-12.pdf
+  page: 3
+kpis_in_filings:
+- period: FY2023 to 6M to September 2026
+  kpi: Units of truck bodies sold, cold-store area or projects, production capacity, order backlog
+  value: null
+  unit: units / SAR
+  source: 4147_CGS/2025_Annual_periodEnd2026-03-31_FYE31-03_filed2026-06-30.pdf
+  page: 44
+  status: not found
+  note: The statements give revenue by product line, by segment (automotive, customized, contract, service), by timing and by Saudi/outside Saudi, plus contract assets and liabilities and letters of guarantee (16.9 at 30 September 2026). No volumes or backlog.
+special_extractions:
+- item: Other income composition (inside our operating income)
+  source: 4147_CGS/2024_Annual_periodEnd2025-03-31_FYE31-03_filed2025-12-08.pdf p.44; 4147_CGS/2025_Annual_periodEnd2026-03-31_FYE31-03_filed2026-06-30.pdf p.46; 4147_CGS/2026_Q2_periodEnd2026-09-30_FYE31-03_filed2026-11-12.pdf p.5
+  note: 'FY2023 3.463: exchange gain on financial transactions 0.740, HRDF 1.269, scrap sales 0.640, claim received 0.528 (one-off), other 0.286. FY2024 4.845: exchange gain 1.572, HRDF 1.129, scrap 0.948, Murabaha income 0.255 (FIN_INC, split out in the FY2025 annual), other 0.942. FY2025 3.062: scrap 0.991, HRDF 0.847, Murabaha income 0.228 (FIN_INC), exchange loss -0.306, other 1.303. Six months to September: 0.863 (2025) and 1.085 (2026), not split. The company says its FX exposure relates primarily to operating activities (net USD liabilities 17.1 and EUR 3.5 at 31 March 2026; FY2025 annual p.49), so FX is kept in operating income.'
+- item: Credit losses, inventory and warranty provisions (inside operating income and EBITDA)
+  source: 4147_CGS/2024_Annual_periodEnd2025-03-31_FYE31-03_filed2025-12-08.pdf p.7, p.43; 4147_CGS/2025_Annual_periodEnd2026-03-31_FYE31-03_filed2026-06-30.pdf p.11, p.45; 4147_CGS/2026_Q2_periodEnd2026-09-30_FYE31-03_filed2026-11-12.pdf p.5, p.7, p.9
+  note: 'Expected credit losses: FY2023 1.722, FY2024 0.254, FY2025 2.774; six months to September 0.802 (2025) and 0.933 (2026). Slow-moving inventory provision: FY2024 charge 1.296; FY2025 reversal 6.898 (5.4 from the change in estimate); reversals of 2.656 (6M to September 2025) and 1.526 (6M to September 2026; estimate change 1.55). Warranty expense 0.857 (FY2023), 1.642 (FY2024), 4.095 (FY2025); the 2026 warranty estimate change cut the expense by 1.49. Allowance against refundable deposits (G&A) 1.80, 1.24, 0.77.'
+- item: Zakat and income tax
+  source: 4147_CGS/2024_Annual_periodEnd2025-03-31_FYE31-03_filed2025-12-08.pdf p.7, p.38; 4147_CGS/2025_Annual_periodEnd2026-03-31_FYE31-03_filed2026-06-30.pdf p.9, p.40
+  note: 'Zakat on the Saudi shareholding and income tax on the foreign shareholding (GK Gruenenfelder International AG); Al Saadi (Bahrain) pays neither. Zakat 1.543 / income tax 5.530 / deferred credit 0.403 (FY2023); 1.685 / 7.794 / 0.536 (FY2024); 2.784 / 5.124 (FY2025). Six months to September 2026: zakat 1.564, income tax 1.594, deferred 0.065.'
+- item: Finance lines
+  source: 4147_CGS/2025_Annual_periodEnd2026-03-31_FYE31-03_filed2026-06-30.pdf p.46; 4147_CGS/2026_Q2_periodEnd2026-09-30_FYE31-03_filed2026-11-12.pdf p.5
+  note: 'No bank borrowings in any period. Finance cost is accretion on end-of-service benefits and lease liabilities: 0.679 (FY2023), 1.261 (FY2024), 1.474 (FY2025), 0.296 and 0.603 in the six months. Murabaha income (FIN_INC) is shown only in the FY2025 annual (0.255 FY2024, 0.228 FY2025); for FY2023 and the six-month periods any deposit income stays inside other income and our operating income.'
+open_questions:
+- 'Inventory provision reversals (FY2025 6.9, of which 5.4 from the change in estimate; 6M to September 2025 2.66; 6M to September 2026 1.53 with a 1.55 estimate change) and the 1.49 warranty estimate change: the filings present them as prospective changes in estimate, not as one-time items, so they are kept in operating income as drivers. EBITDA without them is in the narrative data notes.'
+- Al Saadi's FY2023 revenue (before it joined the group) is not disclosed; the FY2024 perimeter step uses its FY2024 external revenue (9.784). Group sales of 3.773 to related parties in FY2023 may include sales to Al Saadi that became intra-group.
+- FY2022 has no income statement in the source set (first filing is the FY2024 annual), so FY2023 growth and the FY2023/FY2022 bridge are not determinable.
+- No volumes, prices or order backlog are disclosed; the fall in the gross margin in the six months to September 2026 (18.8% vs 24.0%) is not explained beyond higher cost of revenue and lower automotive revenue.
