@@ -1,0 +1,252 @@
+ticker: '2223'
+headline: Luberef's earnings fell for three years as the gap between its base-oil and by-product prices and the cost of Saudi Aramco feedstock narrowed
+  (EBITDA SAR 2,536m in FY2022, SAR 1,148m in FY2025), then recovered in 9M 2026, when EBITDA rose 86.6% to SAR 1,807m (EBITDA margin 21.6%). It is a single
+  company with net cash since FY2023, and Saudi Aramco is both its feedstock supplier and its largest customer.
+lfl_basis:
+  definition_used: 'Standard bridge on IFRS revenue. Luberef has no subsidiaries (its Hamriyah free-zone establishment in the UAE is treated as a branch)
+    and made no acquisitions or disposals, so organic growth equals reported growth: -10.6% (FY2023), +5.8% (FY2024), -19.3% (FY2025) and +27.8% (9M 2026).
+    FX is none identified to FY2025 (riyal, dirham and dollar are pegged; other exposure stated as not material) and not determinable for 9M 2026, when
+    sales to Europe grew.'
+  perimeter_changes: []
+  capacity_changes:
+  - event: Turnaround costs of SAR 72.5m capitalised in 2023
+    date: '2023'
+    effect: effect on volumes and revenue not disclosed (not determinable)
+    source: 2223_LUBEREF/2023_Annual_filed2024-03-04.pdf p.27
+  - event: Projects in capital work in progress (SAR 915m at end-2025); SAR 509m transferred into service in 9M 2026
+    date: 2025-2026
+    effect: revenue contribution not disclosed (not determinable)
+    source: 2223_LUBEREF/2025_Annual_filed2026-02-15.pdf p.30; 2223_LUBEREF/2026_Q3_filed2026-11-11.pdf p.13
+  fx_exposure: Transactions are principally in riyals, UAE dirhams, euros and US dollars; the company states that exposure to currencies not pegged to the
+    riyal is not material. 9M 2026 sales to the Netherlands (SAR 269m) and Cyprus (SAR 92.1m) have no disclosed invoicing currency, so FX is not determinable
+    for that comparison.
+  price_volume_support: Not determinable. No volumes or prices are published. The filings give base-oil and by-product revenue and the cost of materials,
+    so we calculate revenue less cost of materials as a rough spread.
+  confidence: High for perimeter and accounting; Medium for FX to FY2025; Not determinable for capacity and price/volume.
+  uncertain: How much of each change is price rather than volume, and what the projects completed in 2026 add.
+price_volume:
+- period: FY2025 vs FY2024
+  text: Base-oil revenue fell from SAR 5,268m to SAR 4,340m and by-product revenue from SAR 4,768m to SAR 3,763m; cost of materials fell from SAR 7,766m
+    to SAR 6,103m. We calculate revenue less cost of materials of SAR 2,000m (SAR 2,270m). No volumes or prices are given, so the split is not determinable.
+  basis: not determinable
+  confidence: Not determinable
+  source: 2223_LUBEREF/2025_Annual_filed2026-02-15.pdf p.50-51
+  refs:
+  - 2223-FY2025-REV
+  - 2223-FY2024-REV
+- period: 9M2026 vs 9M2025
+  text: Base-oil revenue rose from SAR 3,454m to SAR 4,286m and by-product revenue from SAR 3,080m to SAR 4,067m, while cost of materials rose from SAR
+    4,961m to SAR 5,883m. We calculate revenue less cost of materials of SAR 2,470m (SAR 1,573m). No volumes or prices are given.
+  basis: not determinable
+  confidence: Not determinable
+  source: 2223_LUBEREF/2026_Q3_filed2026-11-11.pdf p.18-19
+  refs:
+  - 2223-9M2026-REV
+  - 2223-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: 'Revenue fell 10.6% to SAR 9,489m: base-oil revenue fell from SAR 5,770m to SAR 5,249m and by-product revenue from SAR 4,844m to SAR 4,239m.
+      Cost of materials fell less (SAR 7,388m to SAR 6,907m), so revenue less cost of materials, which we calculate, narrowed from SAR 3,226m to SAR 2,582m.
+      Gross profit fell 23.6% to SAR 1,858m; gross margin 19.6% (22.9%). EBITDA fell 24.6% to SAR 1,912m; EBITDA margin 20.1%. Cost of revenue includes
+      a SAR 12.5m reversal of the 2022 rain-damage provision after the insurance claim succeeded (one-off). Depreciation fell to SAR 321m, partly because
+      the Yanbu plant''s useful life was extended from October 2023. Finance cost rose to SAR 142m, and finance income rose to SAR 131m as cash was placed
+      in Murabaha deposits. Net profit fell 23.7% to SAR 1,510m; net margin 15.9%, ROE 30.3%. Operating cash flow rose 15.1% to SAR 2,322m and capex was
+      SAR 213m; the company ended the year with net cash of SAR 52.9m.'
+    source: 2223_LUBEREF/2023_Annual_filed2024-03-04.pdf p.8 (P&L), p.10 (cash flow), p.27 (PP&E, useful lives), p.30-31 (inventory), p.31-32 (Murabaha
+      deposits), p.41 (revenue)
+    refs:
+    - 2223-FY2023-REV
+    - 2223-FY2023-COGS
+    - 2223-FY2023-GP
+    - 2223-FY2023-EBITDA_C
+    - 2223-FY2023-DA_CF
+    - 2223-FY2023-FIN_COST
+    - 2223-FY2023-FIN_INC
+    - 2223-FY2023-NI
+    - 2223-FY2023-CFO
+    - 2223-FY2023-CAPEX
+    - 2223-FY2023-NET_DEBT
+    - 2223-FY2022-GP
+  - period: FY2024
+    driver: 'Revenue rose 5.8% to SAR 10,036m: by-product revenue rose to SAR 4,768m and base-oil revenue was SAR 5,268m (including SAR 237m of freight).
+      Cost of materials rose faster, to SAR 7,766m, so revenue less cost of materials narrowed to SAR 2,270m (we calculate). Gross profit fell 28.1% to
+      SAR 1,336m; gross margin 13.3%. EBITDA fell 33.5% to SAR 1,272m; EBITDA margin 12.7%. It includes SAR 10.1m of insurance compensation for the 2022
+      rain damage (one-off). Zakat and tax of SAR 16.4m are after a SAR 7.9m income-tax reversal. Net profit fell 35.6% to SAR 972m; net margin 9.7%, ROE
+      21.0%. Borrowings fell from SAR 1,942m to SAR 902m. Operating cash flow fell 22.1% to SAR 1,808m and capex was SAR 203m; net cash was SAR 117m.'
+    source: 2223_LUBEREF/2025_Annual_filed2026-02-15.pdf p.7-8 (balance sheet and P&L comparatives), p.10-11 (cash flow), p.50-51 (revenue, costs), p.52
+      (zakat and tax); 2223_LUBEREF/2024_Annual_filed2025-02-26.pdf p.7 (borrowings), p.31 (insurance)
+    refs:
+    - 2223-FY2024-REV
+    - 2223-FY2024-GP
+    - 2223-FY2024-EBITDA_C
+    - 2223-FY2024-ZAKAT_TAX
+    - 2223-FY2024-NI
+    - 2223-FY2024-DEBT
+    - 2223-FY2024-CFO
+    - 2223-FY2024-CAPEX
+    - 2223-FY2024-NET_DEBT
+    - 2223-FY2023-DEBT
+  - period: FY2025
+    driver: 'Revenue fell 19.3% to SAR 8,103m: base-oil revenue fell to SAR 4,340m and by-products to SAR 3,763m, and sales to the UAE (SAR 1,630m against
+      SAR 2,271m) and India (SAR 534m against SAR 803m) fell. Cost of materials fell to SAR 6,103m, and revenue less cost of materials was SAR 2,000m (we
+      calculate). Gross profit fell 11.7% to SAR 1,179m, but the gross margin rose to 14.5%. EBITDA fell 9.7% to SAR 1,148m; EBITDA margin 14.2%. Finance
+      income fell to SAR 46.6m with lower Murabaha balances. Net profit fell 12.0% to SAR 855m; net margin 10.6%, ROE 19.1%. Operating cash flow fell 16.1%
+      to SAR 1,518m; capex rose to SAR 444m and capital work in progress reached SAR 915m. Net cash was SAR 424m; net debt / EBITDA -0.37x.'
+    source: 2223_LUBEREF/2025_Annual_filed2026-02-15.pdf p.8 (P&L), p.10 (cash flow), p.30 (PP&E), p.50 (geographic revenue), p.51 (costs, finance income)
+    refs:
+    - 2223-FY2025-REV
+    - 2223-FY2025-GP
+    - 2223-FY2025-EBITDA_C
+    - 2223-FY2025-FIN_INC
+    - 2223-FY2025-NI
+    - 2223-FY2025-CFO
+    - 2223-FY2025-CAPEX
+    - 2223-FY2025-NET_DEBT
+  - period: 9M2026
+    driver: 'Revenue rose 27.8% to SAR 8,353m: base-oil revenue rose to SAR 4,286m (SAR 3,454m) and by-products to SAR 4,067m (SAR 3,080m). Sales to Saudi
+      Arabia, South Africa and the Netherlands rose; S-Oil Europe B.V. bought SAR 361m of base oil (SAR 23.4m). Cost of materials rose less, to SAR 5,883m
+      (SAR 4,961m), so revenue less cost of materials widened to SAR 2,470m from SAR 1,573m (we calculate). Gross profit rose 81.8% to SAR 1,766m; gross
+      margin 21.1% (14.9%). EBITDA rose 86.6% to SAR 1,807m; EBITDA margin 21.6% (14.8%). It is after a SAR 27.4m impairment charge on receivables, including
+      a specific SAR 29.7m provision on related-party balances. Net profit rose 105.0% to SAR 1,528m; net margin 18.3%, ROE 43.4% (annualised). Operating
+      cash flow rose 109.6% to SAR 1,856m; capex rose 60.9% to SAR 453m, and SAR 509m of projects moved into service. Net cash rose to SAR 1,162m after
+      SAR 589m of dividends paid.'
+    source: 2223_LUBEREF/2026_Q3_filed2026-11-11.pdf p.5 (P&L), p.7 (cash flow), p.13 (PP&E), p.14 (receivables), p.17 (related parties), p.18-19 (revenue,
+      costs)
+    refs:
+    - 2223-9M2026-REV
+    - 2223-9M2026-GP
+    - 2223-9M2026-EBITDA_C
+    - 2223-9M2026-NI
+    - 2223-9M2026-CFO
+    - 2223-9M2026-CAPEX
+    - 2223-9M2026-NET_DEBT
+    - 2223-9M2025-REV
+    - 2223-9M2025-GP
+    - 2223-9M2025-EBITDA_C
+    - 2223-9M2025-NI
+    - 2223-9M2025-CFO
+    - 2223-9M2025-CAPEX
+  one_offs:
+  - item: Fair-value gain on interest-rate swaps not designated as hedges
+    period: FY2022
+    amount_sar_m: 6.336
+    line: Fair value gain on derivative financial instruments (separate line)
+    source: 2223_LUBEREF/2022_Annual_filed2023-02-22.pdf p.8, p.10, p.40
+    tax_nci: 'Zakat and tax effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Provision for spare parts and consumables damaged by heavy rain in Jeddah (loss)
+    period: FY2022
+    amount_sar_m: 11.06
+    line: Cost of revenue (inventory provision)
+    source: 2223_LUBEREF/2022_Annual_filed2023-02-22.pdf p.32
+    tax_nci: 'Zakat and tax effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Loss on disposals of property and equipment (loss)
+    period: FY2022
+    amount_sar_m: 0.13
+    line: Other expenses - net
+    source: 2223_LUBEREF/2023_Annual_filed2024-03-04.pdf p.10
+    tax_nci: 'Zakat and tax effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Reversal of the rain-damage inventory provision after the successful insurance claim
+    period: FY2023
+    amount_sar_m: 12.459
+    line: Cost of revenue (reversal of inventory provision)
+    source: 2223_LUBEREF/2023_Annual_filed2024-03-04.pdf p.30, p.31
+    tax_nci: 'Zakat and tax effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Loss on disposals of property and equipment (loss)
+    period: FY2023
+    amount_sar_m: 0.106
+    line: Other expenses - net
+    source: 2223_LUBEREF/2023_Annual_filed2024-03-04.pdf p.10
+    tax_nci: 'Zakat and tax effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Insurance claim compensation (2022 Jeddah rain damage) in other income
+    period: FY2024
+    amount_sar_m: 10.131
+    line: Other income
+    source: 2223_LUBEREF/2025_Annual_filed2026-02-15.pdf p.10, p.36; 2223_LUBEREF/2024_Annual_filed2025-02-26.pdf p.31
+    tax_nci: 'Zakat and tax effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Loss on disposals of property and equipment (loss)
+    period: FY2024
+    amount_sar_m: 0.112
+    line: Other (expenses) / income
+    source: 2223_LUBEREF/2025_Annual_filed2026-02-15.pdf p.10
+    tax_nci: 'Zakat and tax effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Loss on disposals of property and equipment (loss)
+    period: FY2025
+    amount_sar_m: 0.082
+    line: Other (expenses) / income
+    source: 2223_LUBEREF/2025_Annual_filed2026-02-15.pdf p.10
+    tax_nci: 'Zakat and tax effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Loss on disposal of property, plant and equipment (loss)
+    period: 9M2025
+    amount_sar_m: 0.031
+    line: Other income / expenses
+    source: 2223_LUBEREF/2026_Q3_filed2026-11-11.pdf p.7
+    tax_nci: 'Zakat and tax effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+developments:
+- date: '2022-06-30'
+  category: financing
+  text: 'Retained earnings capitalised before the IPO: share capital raised from SAR 441m to SAR 1,687.5m (bonus issue).'
+  source: 2223_LUBEREF/2022_Annual_filed2023-02-22.pdf p.7, p.34
+- date: '2022-12-28'
+  category: financing
+  text: Listed on the Saudi Exchange main market. Jadwa sold 50.625 million existing shares (30%); no new shares were issued and Saudi Aramco keeps 70%.
+    Luberef bought 580,000 of its shares from Jadwa for SAR 57.4m.
+  source: 2223_LUBEREF/2022_Annual_filed2023-02-22.pdf p.11
+- date: '2022'
+  category: event
+  text: Heavy rain in Jeddah damaged spare parts and consumables (SAR 11.1m provision); the insurance claim succeeded in 2023 (provision reversed, SAR 12.5m)
+    and SAR 10.1m of compensation was received in 2024.
+  source: 2223_LUBEREF/2022_Annual_filed2023-02-22.pdf p.32; 2223_LUBEREF/2023_Annual_filed2024-03-04.pdf p.31; 2223_LUBEREF/2024_Annual_filed2025-02-26.pdf
+    p.31
+- date: '2023'
+  category: operations
+  text: Turnaround costs of SAR 72.5m capitalised; Yanbu expansion contractor claims of SAR 35.6m accepted.
+  source: 2223_LUBEREF/2023_Annual_filed2024-03-04.pdf p.27
+- date: '2024'
+  category: financing
+  text: Borrowings cut from SAR 1,942m to SAR 902m (repayments of SAR 1,039m).
+  source: 2223_LUBEREF/2024_Annual_filed2025-02-26.pdf p.7; 2223_LUBEREF/2025_Annual_filed2026-02-15.pdf p.7, p.11
+- date: '2025'
+  category: financing
+  text: Statutory reserve of SAR 506.25m transferred to retained earnings; KPMG replaced PwC as auditor.
+  source: 2223_LUBEREF/2025_Annual_filed2026-02-15.pdf p.3, p.39
+- date: '2026-04-01'
+  category: ownership
+  text: Saudi Aramco transferred its 70% holding to its wholly owned Aramco Downstream Company, which became the immediate parent.
+  source: 2223_LUBEREF/2026_Q3_filed2026-11-11.pdf p.8
+- date: '2026'
+  category: capacity
+  text: SAR 509m of capital work in progress transferred into service in 9M 2026; capital commitments were SAR 1,053m at end-2025.
+  source: 2223_LUBEREF/2026_Q3_filed2026-11-11.pdf p.13; 2223_LUBEREF/2025_Annual_filed2026-02-15.pdf p.60
+- date: '2026-07-30'
+  category: financing
+  text: Interim dividend of SAR 4 per share (SAR 673m) approved, after the FY2025 final dividend of SAR 3.5 per share (SAR 589m).
+  source: 2223_LUBEREF/2026_Q3_filed2026-11-11.pdf p.21
+what_it_means:
+  improved: '9M 2026 margins recovered: gross margin 21.1% and EBITDA SAR 1,807m, with operating cash flow of SAR 1,856m and net cash of SAR 1,162m. Borrowings
+    were cut by more than half in 2024.'
+  weakened: From FY2022 to FY2025, EBITDA fell from SAR 2,536m to SAR 1,148m and net profit from SAR 1,978m to SAR 855m as the spread between product prices
+    and feedstock costs narrowed. In 9M 2026 a SAR 29.7m provision was needed on related-party receivables.
+  why: Profit is the margin between base-oil and by-product prices and the cost of feedstock bought from Saudi Aramco, which also buys the by-products.
+    Sales to Saudi Aramco and to entities under its common control were about 36% and 20% of FY2025 revenue.
+  uncertain: No volumes or prices are published, so price and volume cannot be separated; it is not yet visible what the projects completed in 2026 add,
+    or how long the 2026 spreads last; the 9M 2026 interim also notes uncertainty from regional geopolitical developments.
+confidence_overall: Medium
+data_notes:
+- DEBT was corrected in stage A to current plus non-current borrowings (the XBRL held only one part); lease liabilities and Murabaha deposits (ST_DEP, maturities
+  over three months) were added. FIN_INC is profit on Murabaha deposits plus finance income on unwinding of loans (SAR 45.6m + SAR 1.0m in FY2025).
+- 'FY2022 cost of revenue and gross profit are as re-presented in the FY2023 annual (note 35): SAR 70.1m of freight moved from selling and distribution
+  expenses to cost of revenue; operating profit unchanged.'
+- EBITDA excluding one-offs we calculate as SAR 2,541m (FY2022), SAR 1,899m (FY2023), SAR 1,262m (FY2024), SAR 1,148m (FY2025), SAR 968m (9M 2025) and SAR
+  1,807m (9M 2026). The rain-damage items are one-offs because the filing presents them as storm damage covered by insurance.
+- 'Not one-offs: the FY2022 write-off of capital work in progress (SAR 24.5m, in IMPAIR_CF; most of FY2022 "other expenses" of SAR 25.3m); the FY2024 income-tax
+  reversal (SAR 7.9m, in the tax line); expected credit losses (SAR 27.4m in 9M 2026 including a specific SAR 29.7m provision on related-party receivables);
+  and a FY2024 inventory-provision reversal of SAR 3.5m (SAR 2.9m net of additions in the cash flow), which note 10 footnotes to the 2022 rain but does
+  not explain.'
+- Operating cash flow is before finance cost paid, which is shown in financing activities.
+- Base-oil revenue includes freight services (SAR 80.4m FY2023, SAR 236.5m FY2024, SAR 137.6m FY2025). Revenue less cost of materials is our rough spread
+  measure; it ignores freight costs and other production costs.
+- Depreciation is lower from October 2023 because the useful life of the Yanbu plant was extended; EBITDA is not affected.
+- 'No minority interest: EQ_ATTR equals total equity. Listed since 28 December 2022, so FY2022 is the IPO year; the bonus issue of 30 June 2022 changed
+  share capital, not equity.'
+- The statement pages of every annual and of the 2026 Q3 interim are scanned and were read by OCR, checked against subtotals; the notes are text.
