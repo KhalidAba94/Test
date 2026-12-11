@@ -1,0 +1,336 @@
+ticker: "3007"
+headline: >-
+  Zahrat Al Waha, a Riyadh maker of plastic bottle preforms and caps, saw revenue fall every year from SAR 625m in FY2022 to SAR
+  475m in FY2025 as preform sales and exports to Yemen shrank, and net profit fell from SAR 33.9m in FY2023 to SAR 3.2m in FY2025.
+  In 9M 2026 revenue rose 30.6% to SAR 496m, helped by the printing and packing lines started in 2025, the gross margin jumped to
+  16.8% and net profit reached SAR 47.4m (a SAR 1.9m loss in 9M 2025), including SAR 5.8m of refunds and a disposal gain.
+  Receivables rose SAR 84.0m, so operating cash flow was negative.
+lfl_basis:
+  definition_used: >-
+    Standard bridge on IFRS revenue as reported. Zahrat Al Waha is a single Saudi company with no subsidiaries and no acquisitions
+    or disposals, so perimeter, FX, hyperinflation and accounting steps are none identified. The only step is new capacity: the
+    printing and packing segments started in Q1 2025 and the segment note gives their sales, SAR 12.4m in FY2025 (disclosed) and
+    SAR 33.5m in 9M 2026 against SAR 6.4m in 9M 2025 (+SAR 27.2m, disclosed). Excluding them we calculate revenue fell 15.0% in
+    FY2025 and rose 23.9% in 9M 2026. New capacity is not determinable for FY2023 and FY2024.
+  perimeter_changes: []
+  capacity_changes:
+  - event: Printing (labels) and packing (shrink and stretch film) segments started
+    date: 2025-Q1
+    effect: +SAR 12.4m FY2025/FY2024 and +SAR 27.2m 9M2026/9M2025 (disclosed)
+    source: 3007_OASIS/2025_Annual_filed2026-03-08.pdf p.41; 3007_OASIS/2026_Q3_filed2026-11-01.pdf p.18-p.20
+  fx_exposure: >-
+    No foreign operations. Exports, sold from Saudi Arabia and mostly to Yemen, fell from SAR 149m (23.8% of revenue) in FY2022 to
+    SAR 65.6m (13.8%) in FY2025, and were SAR 56.3m (11.4%) in 9M 2026. Invoice currencies are not given; the 9M 2026 interim
+    shows an FX loss of SAR 0.3m.
+  price_volume_support: >-
+    Not determinable. No volumes, prices, capacity or utilisation are printed; the filings give sales by segment, local and export
+    sales, exports by country and customer and supplier concentration.
+  confidence: >-
+    High for the perimeter, FX, hyperinflation and accounting steps and for the FY2025 new-capacity step; Medium for the 9M 2026
+    new-capacity step (ramp-up of segments started in the comparative period); new capacity is not determinable for FY2023 and
+    FY2024.
+  uncertain: >-
+    How much of the 9M 2026 preform growth (+27.0%) and the earlier declines is price (resin costs pass through) rather than
+    volume.
+price_volume:
+- period: FY2023 vs FY2022
+  text: >-
+    Revenue fell 8.4% to SAR 572m: preforms fell 10.5% to SAR 478m while caps rose 4.0% to SAR 94.8m. Exports fell to SAR 117m
+    (SAR 149m), of which Yemen SAR 104m (SAR 132m); local sales fell to SAR 456m (SAR 476m). No volumes or prices are given.
+  basis: disclosed (segments, geography); price/volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 3007_OASIS/2023_Annual_filed2024-03-05.pdf p.43, p.44
+  refs:
+  - 3007-FY2023-REV
+  - 3007-FY2022-REV
+- period: FY2024 vs FY2023
+  text: >-
+    Revenue fell 4.9% to SAR 545m: preforms fell 6.8% to SAR 445m and caps rose 4.8% to SAR 99.4m. Exports fell to SAR 82.3m
+    (Yemen SAR 72.8m) while local sales rose to SAR 462m (SAR 456m). No volumes or prices are given.
+  basis: disclosed (segments, geography); price/volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 3007_OASIS/2024_Annual_filed2025-03-25.pdf p.35, p.36
+  refs:
+  - 3007-FY2024-REV
+  - 3007-FY2023-REV
+- period: FY2025 vs FY2024
+  text: >-
+    Revenue fell 12.7% to SAR 475m: preforms fell 18.4% to SAR 363m, caps were flat at SAR 99.6m and the new printing and packing
+    segments added SAR 12.4m. Exports fell to SAR 65.6m (Yemen SAR 54.7m) and local sales to SAR 410m. No volumes or prices are
+    given.
+  basis: disclosed (segments, geography); price/volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 3007_OASIS/2025_Annual_filed2026-03-08.pdf p.41-p.43
+  refs:
+  - 3007-FY2025-REV
+  - 3007-FY2024-REV
+- period: 9M2026 vs 9M2025
+  text: >-
+    Revenue rose 30.6% to SAR 496m: preforms rose 27.0% to SAR 372m, caps 12.3% to SAR 89.5m, and printing and packing to SAR
+    33.5m (SAR 6.4m). Local sales rose to SAR 439m (SAR 323m) and exports were SAR 56.3m (SAR 55.9m). Third-quarter revenue was
+    SAR 186m (SAR 122m). No volumes or prices are given.
+  basis: disclosed (segments, geography); price/volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 3007_OASIS/2026_Q3_filed2026-11-01.pdf p.5, p.18-p.20
+  refs:
+  - 3007-9M2026-REV
+  - 3007-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: >-
+      Revenue fell 8.4% to SAR 572m, but gross profit rose 22.1% to SAR 70.4m and the gross margin to 12.3% (9.2%), with preforms
+      gross profit up to SAR 45.8m (SAR 40.6m) and caps to SAR 24.6m (SAR 17.1m). FY2022 had also carried a SAR 4.5m inventory
+      write-down. Selling costs rose to SAR 12.0m (SAR 10.1m) and G&A to SAR 8.5m; credit losses were SAR 2.5m. FVTPL investments
+      gained SAR 4.8m against a SAR 3.0m loss in FY2022 (one-offs). EBITDA rose 33.7% to SAR 84.2m, EBITDA margin 14.7%; excluding
+      one-offs we calculate a 20.6% rise. Our operating income rose 68.1% to SAR 54.3m (operating margin 9.5%). Finance cost rose
+      to SAR 16.7m (SAR 12.6m). Net profit rose 115.2% to SAR 33.9m; net margin 5.9%; ROE 11.1%. Operating cash flow was SAR 80.9m
+      (SAR 9.4m) as receivables fell; capex was SAR 43.0m and net debt / EBITDA 2.9x.
+    source: >-
+      3007_OASIS/2023_Annual_filed2024-03-05.pdf p.8 (P&L), p.10 (cash flow), p.43-p.44 (segments, exports)
+    refs:
+    - 3007-FY2023-REV
+    - 3007-FY2023-GP
+    - 3007-FY2022-GP
+    - 3007-FY2023-EBITDA_C
+    - 3007-FY2023-OPINC
+    - 3007-FY2023-FIN_COST
+    - 3007-FY2023-NI_ATTR
+    - 3007-FY2023-CFO
+    - 3007-FY2023-CAPEX
+    - 3007-FY2023-NET_DEBT
+  - period: FY2024
+    driver: >-
+      Revenue fell 4.9% to SAR 545m and gross profit 14.0% to SAR 60.6m (gross margin 11.1%): preforms gross profit fell to SAR
+      36.4m (SAR 45.8m) while caps held at SAR 24.2m. Selling costs rose to SAR 15.8m (SAR 12.0m), G&A to SAR 9.8m and credit
+      losses to SAR 3.3m. The FVTPL gain was SAR 1.7m (a one-off). EBITDA fell 21.4% to SAR 66.2m, EBITDA margin 12.1%; excluding
+      one-offs we calculate an 18.8% fall. Our operating income fell 35.1% to SAR 35.2m (operating margin 6.5%). Finance cost rose
+      to SAR 20.0m. Net profit fell 64.3% to SAR 12.1m; net margin 2.2%; ROE 3.9%. Operating cash flow was SAR 73.1m as
+      re-presented (after finance costs paid); dividends of SAR 30.4m were paid and net debt / EBITDA was 3.3x.
+    source: >-
+      3007_OASIS/2024_Annual_filed2025-03-25.pdf p.8 (P&L), p.22 (FVTPL), p.35-p.36 (segments, exports);
+      3007_OASIS/2025_Annual_filed2026-03-08.pdf p.11, p.44 (cash flow, re-presentation)
+    refs:
+    - 3007-FY2024-REV
+    - 3007-FY2024-GP
+    - 3007-FY2024-EBITDA_C
+    - 3007-FY2024-OPINC
+    - 3007-FY2024-FIN_COST
+    - 3007-FY2024-NI_ATTR
+    - 3007-FY2024-CFO
+    - 3007-FY2024-NET_DEBT
+  - period: FY2025
+    driver: >-
+      Revenue fell 12.7% to SAR 475m and gross profit 17.2% to SAR 50.2m (gross margin 10.6%): preforms gross profit fell to SAR
+      33.3m and caps to SAR 20.9m, and the new printing and packing segments made a gross loss of SAR 4.0m in their first year.
+      Selling costs were SAR 16.4m and G&A SAR 9.7m; credit losses fell to SAR 0.6m. FVTPL investments lost SAR 3.0m (a one-off).
+      EBITDA fell 19.4% to SAR 53.3m, EBITDA margin 11.2%; excluding one-offs we calculate a 12.5% fall. Our operating income fell
+      40.2% to SAR 21.1m (operating margin 4.4%). Finance cost fell to SAR 15.4m as loans were repaid. Net profit fell 73.5% to
+      SAR 3.2m; net margin 0.7%; ROE 1.1%. Operating cash flow rose to SAR 86.0m as inventories fell SAR 37.8m; debt fell to SAR
+      170.5m and net debt / EBITDA was 3.1x.
+    source: >-
+      3007_OASIS/2025_Annual_filed2026-03-08.pdf p.8 (balance sheet), p.9 (P&L), p.11 (cash flow), p.26 (FVTPL), p.41-p.43
+      (segments, exports)
+    refs:
+    - 3007-FY2025-REV
+    - 3007-FY2025-GP
+    - 3007-FY2025-EBITDA_C
+    - 3007-FY2025-OPINC
+    - 3007-FY2025-FIN_COST
+    - 3007-FY2025-NI_ATTR
+    - 3007-FY2025-CFO
+    - 3007-FY2025-DEBT
+    - 3007-FY2025-NET_DEBT
+  - period: 9M2026
+    driver: >-
+      Revenue rose 30.6% to SAR 496m and gross profit 143.0% to SAR 83.1m; the gross margin rose to 16.8% (9.0%). Preforms gross
+      profit rose to SAR 52.7m (SAR 20.5m) and caps to SAR 30.2m (SAR 16.5m), the latter after a SAR 3.13m rebate from the main
+      supplier in cost of sales (kept in EBITDA); printing turned to a small gross profit. Selling costs fell to SAR 12.5m, G&A
+      rose to SAR 8.2m (SAR 6.9m) and credit losses to SAR 5.9m (SAR 2.0m). Other income of SAR 5.9m held one-offs: a SAR 3.4m
+      zakat refund for 2019-2020, a SAR 1.5m customs refund and a SAR 0.9m disposal gain; FVTPL investments lost SAR 0.4m. EBITDA
+      rose 135.3% to SAR 83.9m, EBITDA margin 16.9%; excluding one-offs we calculate a 114.3% rise. Our operating income was SAR
+      61.9m (SAR 11.3m; operating margin 12.5%). Net profit was SAR 47.4m (a SAR 1.9m loss); net margin 9.6%; annualised ROE
+      20.1%. Receivables rose SAR 84.0m, so operating cash flow was -SAR 14.4m (SAR 43.7m); net debt / EBITDA was 1.8x on
+      annualised EBITDA.
+    source: >-
+      3007_OASIS/2026_Q3_filed2026-11-01.pdf p.4 (balance sheet), p.5 (P&L), p.7 (cash flow), p.13 (FVTPL, receivables), p.15
+      (other income), p.18-p.20 (segments)
+    refs:
+    - 3007-9M2026-REV
+    - 3007-9M2025-REV
+    - 3007-9M2026-GP
+    - 3007-9M2025-GP
+    - 3007-9M2026-EBITDA_C
+    - 3007-9M2025-EBITDA_C
+    - 3007-9M2026-OPINC
+    - 3007-9M2025-OPINC
+    - 3007-9M2026-NI_ATTR
+    - 3007-9M2025-NI_ATTR
+    - 3007-9M2026-CFO
+    - 3007-9M2025-CFO
+    - 3007-9M2026-NET_DEBT
+  one_offs:
+  - item: >-
+      Unrealised (2,767,894) and realised (184,522) losses on FVTPL investments (dividends of 316,516 excluded)
+    period: FY2022
+    amount_sar_m: -2.952
+    line: FVTPL result lines below the company operating profit
+    source: 3007_OASIS/2023_Annual_filed2024-03-05.pdf p.8, 10
+    tax_nci: >-
+      Zakat effect not disclosed; single company with no minority interests: not determinable, profit kept as reported
+  - item: Gain on disposal of property, plant and equipment
+    period: FY2022
+    amount_sar_m: 0.132
+    line: Other income/(expenses), net
+    source: 3007_OASIS/2023_Annual_filed2024-03-05.pdf p.10
+    tax_nci: >-
+      Zakat effect not disclosed; single company with no minority interests: not determinable, profit kept as reported
+  - item: >-
+      Unrealised (4,181,945) and realised (653,925) gains on FVTPL investments (dividends of 312,246 excluded)
+    period: FY2023
+    amount_sar_m: 4.836
+    line: FVTPL result lines below the company operating profit
+    source: 3007_OASIS/2023_Annual_filed2024-03-05.pdf p.8, 10
+    tax_nci: >-
+      Zakat effect not disclosed; single company with no minority interests: not determinable, profit kept as reported
+  - item: Gain on disposal of property, plant and equipment
+    period: FY2023
+    amount_sar_m: 0.0
+    line: Other income/(expenses), net
+    source: 3007_OASIS/2023_Annual_filed2024-03-05.pdf p.10
+    tax_nci: >-
+      Zakat effect not disclosed; single company with no minority interests: not determinable, profit kept as reported
+  - item: >-
+      Realised (1,529,694) and unrealised (212,828) gains on FVTPL investments (dividends of 194,619 excluded)
+    period: FY2024
+    amount_sar_m: 1.743
+    line: FVTPL result lines below the company operating profit
+    source: 3007_OASIS/2024_Annual_filed2025-03-25.pdf p.8, 22
+    tax_nci: >-
+      Zakat effect not disclosed; single company with no minority interests: not determinable, profit kept as reported
+  - item: >-
+      Realised (122,315) and fair-value (2,899,281) losses on FVTPL investments (dividends of about 0.231m excluded)
+    period: FY2025
+    amount_sar_m: -3.022
+    line: Net changes in investments at FVTPL
+    source: 3007_OASIS/2025_Annual_filed2026-03-08.pdf p.9, 11, 26
+    tax_nci: >-
+      Zakat effect not disclosed; single company with no minority interests: not determinable, profit kept as reported
+  - item: >-
+      Realised (+0.012m) and unrealised (1.001m) results on FVTPL investments (dividends of 0.174m excluded)
+    period: 9M2025
+    amount_sar_m: -0.991
+    line: Net changes in investments at FVTPL
+    source: 3007_OASIS/2026_Q3_filed2026-11-01.pdf p.7, 13
+    tax_nci: >-
+      Zakat effect not disclosed; single company with no minority interests: not determinable, profit kept as reported
+  - item: >-
+      Zakat refunded for the 2019-2020 assessments after a final judgment (prior-year zakat inside other income)
+    period: 9M2026
+    amount_sar_m: 3.359
+    line: Other income
+    source: 3007_OASIS/2026_Q3_filed2026-11-01.pdf p.15
+    tax_nci: >-
+      Zakat effect not disclosed; single company with no minority interests: not determinable, profit kept as reported
+  - item: Customs duties refundable on raw materials (refund from a government authority)
+    period: 9M2026
+    amount_sar_m: 1.524
+    line: Other income
+    source: 3007_OASIS/2026_Q3_filed2026-11-01.pdf p.15
+    tax_nci: >-
+      Zakat effect not disclosed; single company with no minority interests: not determinable, profit kept as reported
+  - item: Gain on disposal of property, plant and equipment
+    period: 9M2026
+    amount_sar_m: 0.932
+    line: Other income
+    source: 3007_OASIS/2026_Q3_filed2026-11-01.pdf p.15, 7
+    tax_nci: >-
+      Zakat effect not disclosed; single company with no minority interests: not determinable, profit kept as reported
+  - item: >-
+      Realised (367,700) and fair-value (63,253) losses on FVTPL investments (dividends of 0.183m excluded)
+    period: 9M2026
+    amount_sar_m: -0.431
+    line: Net changes in investments at FVTPL
+    source: 3007_OASIS/2026_Q3_filed2026-11-01.pdf p.7, 13
+    tax_nci: >-
+      Zakat effect not disclosed; single company with no minority interests: not determinable, profit kept as reported
+developments:
+- date: "2022-05-09"
+  category: financing
+  text: >-
+    Bonus shares raised capital from SAR 150m to SAR 225m (22.5m shares of SAR 10), transferred from retained earnings.
+  source: 3007_OASIS/2022_Annual_filed2023-03-06.pdf p.13
+- date: 2025-Q1
+  category: capacity
+  text: >-
+    Printing (labels and stickers) and packing (shrink and stretch film) segments started operating, with SAR 32.2m of machinery;
+    sales of SAR 12.4m in FY2025 and SAR 33.5m in 9M 2026.
+  source: 3007_OASIS/2025_Annual_filed2026-03-08.pdf p.41; 3007_OASIS/2026_Q3_filed2026-11-01.pdf p.18
+- date: "2025-11-18"
+  category: financing
+  text: >-
+    Share split from SAR 10 to SAR 1 per share approved (225m shares; capital unchanged at SAR 225m); EPS comparatives restated.
+  source: 3007_OASIS/2026_Q3_filed2026-11-01.pdf p.8, p.15
+- date: "2025"
+  category: event
+  text: KPMG replaced RSM as auditor for FY2025 (BDO audited FY2022).
+  source: 3007_OASIS/2025_Annual_filed2026-03-08.pdf p.44
+- date: "2026"
+  category: event
+  text: >-
+    Zakat of SAR 3.4m for 2019-2020 recovered after a final judgment; no dividend paid in 9M 2026 (SAR 10.1m in 2025).
+  source: 3007_OASIS/2026_Q3_filed2026-11-01.pdf p.15
+what_it_means:
+  improved: >-
+    In 9M 2026 revenue rose 30.6%, preform and cap gross profit more than doubled in total and EBITDA reached SAR 83.9m; the new
+    printing and packing lines grew to SAR 33.5m of sales.
+  weakened: >-
+    Revenue fell from SAR 625m in FY2022 to SAR 475m in FY2025 and net profit to SAR 3.2m; in 9M 2026 receivables jumped to SAR
+    237m net, operating cash flow turned negative and short-term loans rose to SAR 208m.
+  why: >-
+    Preform sales and exports to Yemen fell from FY2022 to FY2025 while finance costs of SAR 12.6m to SAR 20.0m a year weighed on
+    profit; in 9M 2026 higher preform and cap sales, wider gross margins, a supplier rebate and SAR 5.8m of refunds and gains
+    lifted earnings.
+  uncertain: >-
+    Whether the 9M 2026 margins last, how collectable the larger receivables are (expected credit losses of SAR 37.3m), and the
+    dependence on two customers (23.8% of sales) and one supplier (70.6% of purchases).
+confidence_overall: Medium
+data_notes:
+- >-
+  Borrowings: the stage A decision says Zahrat Al Waha has no borrowings, but the balance sheets show bank loans: SAR 170.5m at
+  end-2025 (short-term 164.7, long-term 5.85) and SAR 211.6m at 30 September 2026; finance costs were SAR 12.6m to SAR 20.0m a
+  year. DEBT and NET_DEBT include them. The company has no leases (no right-of-use assets or lease liabilities; it owns its land,
+  buildings and plant), so LEASE_LIAB is nil, and no finance income, so FIN_INC is blank.
+- >-
+  FVTPL investments (listed shares and a fund managed by Alistithmar Capital, SAR 21.7m) are shown below the company's operating
+  profit but sit inside our operating income; their realised and fair-value results are one-offs, while dividends (SAR 0.32m
+  FY2022, 0.31m FY2023, 0.19m FY2024, 0.23m FY2025, 0.17m 9M 2025, 0.18m 9M 2026) stay in EBITDA. The company's operating profit
+  (SAR 23.9m in FY2025) therefore differs from ours (SAR 21.1m).
+- >-
+  The 2026 Q3 interim shows a separate foreign-exchange line inside operating profit (loss of SAR 0.3m in 9M 2026, gain of SAR
+  0.1m in 9M 2025), not split between trade and financing balances; it stays in operating income. The annuals do not show FX
+  separately.
+- >-
+  FY2022 carried a SAR 4.5m inventory write-down on the face ("Impairment in inventory value"); it is not a one-off and not
+  IMPAIR_CF. Without it we calculate FY2022 EBITDA of SAR 67.4m. The SAR 3.13m rebate from the main supplier in 9M 2026 caps cost
+  of sales is not a one-off; without it we calculate 9M 2026 EBITDA of SAR 80.7m.
+- >-
+  EBITDA excluding one-offs, we calculate: SAR 65.8m (FY2022), 79.3m (FY2023), 64.4m (FY2024), 56.3m (FY2025), 36.6m (9M 2025) and
+  78.5m (9M 2026), an EBITDA margin excluding one-offs of 10.5%, 13.9%, 11.8%, 11.9%, 9.7% and 15.8%. Net profit is kept as
+  reported (zakat effect not disclosed; no minority interests).
+- >-
+  Operating cash flow basis: FY2022 (SAR 9.4m) and FY2023 (SAR 80.9m) show only part of finance costs paid in operating activities
+  (SAR 1.3m and 0.8m), the rest in financing. FY2024 was re-presented in the FY2025 annual (note 29: SAR 86.1m to 73.1m, moving
+  SAR 14.4m of finance costs paid into operating and SAR 1.4m of FVTPL trading out of investing) and 9M 2025 in the 2026 Q3
+  interim (note 18: SAR 52.3m to 43.7m). FY2024 onwards are after finance costs paid, so the FY2024/FY2023 change is on mixed
+  bases.
+- >-
+  Scans: the FY2025 annual statements (pp8-11) are text-less images read by OCR; the 2026 Q3 text layer of pp4-7 is unreliable
+  (for example "t2t,85t,436") and was re-read by OCR and checked against printed totals.
+- >-
+  Expected credit losses on trade receivables: SAR 2.4m (FY2022), 2.5m (FY2023), 3.3m (FY2024), 0.6m (FY2025), 2.0m (9M 2025) and
+  5.9m (9M 2026); the allowance was SAR 37.3m against gross receivables of SAR 275m at 30 September 2026, which include SAR 27.2m
+  due from Hana Water, owned by the chairman (sales of SAR 19.8m in 9M 2026).
+- >-
+  Capital: bonus shares in May 2022 (SAR 150m to SAR 225m) and a share split in November 2025 (SAR 10 to SAR 1 per share); EPS
+  comparatives restated. No volumes, prices, capacity or utilisation are printed.
