@@ -47,7 +47,7 @@ NAMES = {}
 CROW = {}   # ticker -> (company sheet, value rows, growth rows, ratio rows): the Overview links to these cells
 SHORT_YTD = {}   # ticker -> months in its year-to-date slots when shorter than the group's (e.g. a March year-end: 6)
 YTD_END = {}     # ticker -> (day and month, short month) when its year-to-date ends on another date than 30 Sep (config "ytd_end")
-END_TXT = {"03": ("31 March", "Mar"), "06": ("30 June", "Jun"), "09": ("30 September", "Sep"), "12": ("31 December", "Dec")}
+END_TXT = {"03": ("31 March", "Mar"), "06": ("30 June", "Jun"), "07": ("31 July", "Jul"), "09": ("30 September", "Sep"), "12": ("31 December", "Dec")}
 
 
 def pdisp(t, p):
