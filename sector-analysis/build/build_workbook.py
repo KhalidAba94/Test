@@ -1321,7 +1321,7 @@ def main(root, out):
     comp_sheets = {}
     for sector in ORDER:
         for t in ds[sector]["tickers"]:
-            short = ds[sector]["companies"][t]["name"].split(" (")[0].replace(" ", "")[:14]
+            short = ds[sector]["companies"][t]["name"].split(" (")[0].replace(" ", "").replace("'", "")[:14]   # an apostrophe would break the quoted sheet references
             comp_sheets[t] = f"{cfg_all[sector].get('code', sector[0])}_{t}_{short}"
     for s in SEC:
         sector = s["key"]
