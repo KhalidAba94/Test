@@ -1,0 +1,424 @@
+ticker: '1213'
+headline: >-
+  Naseej's revenue fell from SAR 280m in FY2022 to SAR 72.0m in FY2025 (36.4% a year) and by a further 82.0% to SAR 11.4m in 9M 2026;
+  the filings give no reason for the latest fall. Gross profit turned into losses of SAR 9.8m in FY2025 and SAR 12.7m in 9M 2026, and
+  the company lost money in every period, SAR 34.0m in FY2025 and SAR 30.1m in 9M 2026. Accumulated losses reached 86.2% of capital
+  at end-2025 and equity was negative at 30 June 2026. A SAR 163.5m rights issue approved on 26 August 2026 left cash of SAR 156m and
+  net cash of SAR 26.2m at 30 September 2026, but the reviewer qualified the Q2 and Q3 2026 conclusions because the going-concern uncertainty
+  is not disclosed.
+lfl_basis:
+  definition_used: >-
+    Standard bridge on reported IFRS revenue, each year taken from the latest filing that presents it (comparatives are unchanged).
+    Naseej makes carpets, rugs and yarn in two Jeddah factories and sells through 10 branches in Saudi Arabia and by export; its three
+    subsidiaries are wholly owned and unchanged, so perimeter, FX and hyperinflation are none identified in every comparison, and no
+    accounting change touches revenue (the 2026 Q3 interim re-presents only the 9M2025 cash flow). New capacity is not determinable:
+    the filings list the same two factories and 10 branches every year and give no capacity or volumes; in 2025 capacity was sold rather
+    than added. Organic growth therefore equals reported growth: -7.0% (FY2023), -24.5% (FY2024), -63.4% (FY2025) and -82.0% (9M2026).
+  perimeter_changes:
+  - event: >-
+      No acquisition, disposal or discontinued operation in FY2022-9M2026; three wholly owned subsidiaries throughout
+    date: FY2022-9M2026
+    effect: none
+    source: 1213_NASEEJ/2025_Annual_filed2026-04-02.pdf p.18; 1213_NASEEJ/2026_Q3_filed2026-11-09.pdf p.11
+  - event: 2025 sale of buildings, machinery, furniture and vehicles (cost 60.7, net book value 7.5) for 30.4
+    date: '2025'
+    effect: asset sale, not a business; gain 23.0 is a one-off
+    source: 1213_NASEEJ/2025_Annual_filed2026-04-02.pdf p.14, p.41
+  capacity_changes:
+  - event: >-
+      Two factories (Jeddah Industrial Thread Factory, Al-Sorayai Carpet Factory) and 10 branches in every year; a SAR 28.3m SIDF loan
+      in 2022 financed the expansion of the yarn and rug factories; machinery at cost 31.1 sold in 2025
+    date: FY2022-9M2026
+    effect: no capacity, volume or new-line revenue disclosed (not determinable)
+    source: >-
+      1213_NASEEJ/2023_Annual_filed2024-03-27.pdf p.47; 1213_NASEEJ/2025_Annual_filed2026-04-02.pdf p.16, p.41; 1213_NASEEJ/2026_Q3_filed2026-11-09.pdf
+      p.10
+  fx_exposure: >-
+    The riyal is pegged to the US dollar. The company reports that all significant transactions are in Saudi riyals and US dollars and
+    that its euro exposure is immaterial. Exports were SAR 43.8m (15.6% of revenue) in FY2022, SAR 36.6m (14.1%) in FY2023, SAR 32.5m
+    (16.5%) in FY2024 and SAR 12.0m (16.6%) in FY2025; the interims give no split. No foreign subsidiary, so no FX step.
+  price_volume_support: >-
+    Not determinable. The filings give revenue for two segments (flooring and non-flooring), local and export sales, and cost of sales
+    by nature (raw materials, salaries, fuel and power). No square metres, tonnes, prices, capacity or utilisation.
+  confidence: >-
+    High for the bridge (no step found); Low for the drivers, because the filings give no volumes and no reason for the 2025-2026 fall
+    in sales.
+  uncertain: Why sales fell 63.4% in FY2025 and 82.0% in 9M 2026, and whether the factories are still producing at scale.
+price_volume:
+- period: FY2023 vs FY2022
+  text: >-
+    Revenue fell SAR 19.7m (-7.0%) to SAR 261m. Flooring fell 5.0% to SAR 235.7m and non-flooring 22.9% to SAR 24.8m. Local sales fell
+    5.3% to SAR 223.9m and exports 16.4% to SAR 36.6m. No volumes or prices are given.
+  basis: disclosed (segments, local and export); price/volume split not determinable
+  confidence: High for the amounts
+  source: 1213_NASEEJ/2023_Annual_filed2024-03-27.pdf p.51
+  refs:
+  - 1213-FY2023-REV
+  - 1213-FY2022-REV
+- period: FY2024 vs FY2023
+  text: >-
+    Revenue fell SAR 63.8m (-24.5%) to SAR 197m. Flooring fell 26.7% to SAR 172.8m and non-flooring 3.7% to SAR 23.9m; local sales fell
+    26.6% to SAR 164.3m and exports 11.3% to SAR 32.5m. Raw materials consumed fell to SAR 94.5m (SAR 140.5m), which points to lower
+    volumes, but none are given.
+  basis: disclosed (segments, local and export, cost of sales by nature)
+  confidence: High for the amounts
+  source: 1213_NASEEJ/2025_Annual_filed2026-04-02.pdf p.50; 1213_NASEEJ/2024_Annual_filed2025-04-06.pdf p.50
+  refs:
+  - 1213-FY2024-REV
+  - 1213-FY2023-REV
+- period: FY2025 vs FY2024
+  text: >-
+    Revenue fell SAR 124.7m (-63.4%) to SAR 72.0m. Flooring fell 65.2% to SAR 60.1m and non-flooring 50.1% to SAR 11.9m; local sales
+    fell to SAR 60.1m (SAR 164.3m) and exports to SAR 12.0m (SAR 32.5m). Raw materials consumed fell to SAR 26.3m (SAR 94.5m) and fuel
+    and power to SAR 3.9m (SAR 9.1m). The company sold SAR 11.5m of previously impaired stock (SAR 7.8m). The annual report gives no
+    reason for the fall.
+  basis: disclosed (segments, local and export, cost of sales by nature)
+  confidence: High for the amounts; cause not disclosed
+  source: 1213_NASEEJ/2025_Annual_filed2026-04-02.pdf p.44, p.50
+  refs:
+  - 1213-FY2025-REV
+  - 1213-FY2024-REV
+- period: 9M2026 vs 9M2025
+  text: >-
+    Revenue fell SAR 51.9m (-82.0%) to SAR 11.4m: flooring SAR 9.8m (SAR 51.6m) and non-flooring SAR 1.7m (SAR 11.7m). Quarterly sales
+    were SAR 4.8m, SAR 3.6m and SAR 2.9m in Q1-Q3 2026, against SAR 26.2m, SAR 19.4m and SAR 17.7m a year earlier. The reviewer reports
+    that net sales declined by 82%; the interims give no reason (no stoppage, stock clearance or funding constraint is mentioned).
+  basis: disclosed (segments, quarterly sales); cause not disclosed
+  confidence: High for the amounts
+  source: >-
+    1213_NASEEJ/2026_Q3_filed2026-11-09.pdf p.3, p.6, p.17; 1213_NASEEJ/2026_Q1_filed2026-05-06.pdf p.6; 1213_NASEEJ/2026_Q2_filed2026-08-13.pdf
+    p.6
+  refs:
+  - 1213-9M2026-REV
+  - 1213-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: >-
+      Revenue fell 7.0% but gross profit rose 7.9% to SAR 53.9m; gross margin 20.7% (17.8%). Cost of sales includes a SAR 3.4m release
+      of the inventory provision from a change of estimate (not a one-off). Expected credit losses swung to a SAR 7.7m net reversal
+      from a SAR 1.7m charge, and general and administrative expenses fell to SAR 12.8m (SAR 16.7m), while other income fell to SAR
+      4.5m (SAR 8.9m, which held a SAR 5.9m reversal of accrued loan interest, a one-off). We calculate operating income rose 71.6%
+      to SAR 21.0m, operating margin 8.1% (4.4%), and EBITDA rose 18.6% to SAR 38.5m, EBITDA margin 14.8% (11.6%); excluding one-offs
+      (SAR 4.0m, mainly a SAR 2.5m discount on settling the SABB loans) we calculate EBITDA of SAR 34.5m (SAR 24.0m). Finance cost rose
+      to SAR 11.1m and zakat to SAR 26.4m, of which SAR 20.7m for earlier years, so the net loss widened to SAR 15.9m; net margin -6.1%;
+      ROE -16.3%. Operating cash flow was SAR 29.2m (SAR -14.6m) as receivables and stock were run down, and debt fell 12.6% to SAR
+      184m.
+    source: 1213_NASEEJ/2023_Annual_filed2024-03-27.pdf p.12 (income statement), p.14 (cash flow), p.45, p.47-49, p.51-52
+    refs:
+    - 1213-FY2023-REV
+    - 1213-FY2023-GP
+    - 1213-FY2023-OPINC
+    - 1213-FY2023-EBITDA_C
+    - 1213-FY2022-EBITDA_C
+    - 1213-FY2023-FIN_COST
+    - 1213-FY2023-ZAKAT_TAX
+    - 1213-FY2023-NI_ATTR
+    - 1213-FY2023-CFO
+    - 1213-FY2023-DEBT
+  - period: FY2024
+    driver: >-
+      Revenue fell 24.5% and gross profit 67.1% to SAR 17.7m; gross margin 9.0%, as factory salaries (SAR 27.5m against SAR 30.5m) and
+      depreciation fell much less than sales. Selling and distribution expenses fell to SAR 26.8m (SAR 32.2m) and general and administrative
+      to SAR 11.7m, but FY2023 had held the SAR 7.7m credit-loss reversal and other income turned to a SAR 1.3m net expense. We calculate
+      an operating loss of SAR 22.5m, operating margin -11.4%, and EBITDA of SAR -7.2m, EBITDA margin -3.7%; excluding one-offs (SAR
+      0.3m) EBITDA was SAR -7.5m. Finance cost rose to SAR 14.2m; zakat was SAR 5.8m (SAR 2.7m for earlier years); the net loss was
+      SAR 42.6m, net margin -21.6%, ROE -61.7%. Operating cash flow rose 9.6% to SAR 32.0m because stock fell by SAR 51.7m and receivables
+      by SAR 27.2m; debt fell 13.1% to SAR 160m. Accumulated losses reached 56.0% of capital (we calculate), and the auditor added a
+      material-uncertainty paragraph.
+    source: >-
+      1213_NASEEJ/2025_Annual_filed2026-04-02.pdf p.12 (income statement comparatives), p.50-51; 1213_NASEEJ/2024_Annual_filed2025-04-06.pdf
+      p.3, p.14 (cash flow, OCR), p.49
+    refs:
+    - 1213-FY2024-REV
+    - 1213-FY2024-GP
+    - 1213-FY2024-OPINC
+    - 1213-FY2024-EBITDA_C
+    - 1213-FY2024-FIN_COST
+    - 1213-FY2024-ZAKAT_TAX
+    - 1213-FY2024-NI_ATTR
+    - 1213-FY2024-CFO
+    - 1213-FY2024-DEBT
+    - 1213-FY2024-EQ_ATTR
+  - period: FY2025
+    driver: >-
+      Revenue fell 63.4% and gross profit turned into a SAR 9.8m loss; gross margin -13.5% (flooring gross loss SAR 11.5m). Selling
+      and distribution expenses fell to SAR 19.2m (travel SAR 1.4m against SAR 4.5m, commissions almost nil) and general and administrative
+      to SAR 10.4m, but expected credit losses rose to SAR 4.1m. Other income of SAR 23.1m held a SAR 23.0m gain on selling buildings,
+      machinery, furniture and vehicles (a one-off). We calculate an operating loss of SAR 20.5m, operating margin -28.4%, and EBITDA
+      of SAR -7.8m, EBITDA margin -10.9%; excluding one-offs we calculate EBITDA of SAR -30.0m (SAR -7.5m). Finance cost fell to SAR
+      10.5m as debt was repaid; the associate lost SAR 1.2m; the net loss was SAR 34.0m, net margin -47.2%, ROE -108.1%. Operating cash
+      flow fell 57.5% to SAR 13.6m; with SAR 30.4m of sale proceeds, debt fell 23.1% to SAR 123m (the SIDF loan was repaid). Equity
+      fell to SAR 15.0m and current liabilities exceeded current assets by SAR 26.0m.
+    source: >-
+      1213_NASEEJ/2025_Annual_filed2026-04-02.pdf p.11-12 (balance sheet, income statement), p.14 (cash flow), p.18, p.41, p.45-51
+    refs:
+    - 1213-FY2025-REV
+    - 1213-FY2025-GP
+    - 1213-FY2025-OPINC
+    - 1213-FY2025-EBITDA_C
+    - 1213-FY2025-FIN_COST
+    - 1213-FY2025-SHARE_JV
+    - 1213-FY2025-NI_ATTR
+    - 1213-FY2025-CFO
+    - 1213-FY2025-DEBT
+    - 1213-FY2025-EQ_ATTR
+  - period: 9M2026
+    driver: >-
+      Revenue fell 82.0% and cost of sales (SAR 24.1m) was more than twice revenue, so the gross loss widened to SAR 12.7m (SAR 1.0m);
+      gross margin -111.4%. Selling expenses fell to SAR 10.9m (SAR 14.5m) and general and administrative to SAR 6.1m (SAR 7.8m); expected
+      credit losses were SAR 2.6m (SAR 0.4m). Other income fell to SAR 7.8m (SAR 22.5m), almost all disposal gains in both periods (SAR
+      7.5m and SAR 22.4m, one-offs). We calculate an operating loss of SAR 24.5m, operating margin -214.5%, and EBITDA of SAR -18.0m;
+      9M 2025 EBITDA of SAR 8.1m (EBITDA margin 12.9%) was positive only because of its disposal gain. Excluding one-offs we calculate
+      EBITDA of SAR -25.5m (SAR -14.3m). The net loss was SAR 30.1m (SAR 8.7m); annualised ROE -52.6%. Operating cash flow was SAR 1.3m
+      (SAR 14.6m restated, both before interest paid). The rights issue raised SAR 163.5m less SAR 10.7m of costs; at 30 September 2026
+      cash was SAR 156m against debt of SAR 122m, and equity SAR 138m.
+    source: 1213_NASEEJ/2026_Q3_filed2026-11-09.pdf p.3-8 (review report and statements, OCR), p.10, p.16-17
+    refs:
+    - 1213-9M2026-REV
+    - 1213-9M2026-GP
+    - 1213-9M2026-OPINC
+    - 1213-9M2026-EBITDA_C
+    - 1213-9M2025-EBITDA_C
+    - 1213-9M2026-NI_ATTR
+    - 1213-9M2026-CFO
+    - 1213-9M2025-CFO
+    - 1213-9M2026-CASH
+    - 1213-9M2026-DEBT
+    - 1213-9M2026-EQ_ATTR
+  one_offs:
+  - item: Reversal of accrued interest on loans (debt settlement / waiver gain in other income)
+    period: FY2022
+    amount_sar_m: 5.891
+    line: Other income - net
+    source: 1213_NASEEJ/2022_Annual_filed2023-03-30.pdf p.51
+    tax_nci: >-
+      No minorities (all subsidiaries wholly owned); zakat effect not disclosed: not determinable, profit kept as reported
+  - item: Gain on change in fair value of interest-rate swaps
+    period: FY2022
+    amount_sar_m: 1.261
+    line: Change in fair value of derivatives (own line, after operating profit)
+    source: 1213_NASEEJ/2022_Annual_filed2023-03-30.pdf p.12, p.14, p.48
+    tax_nci: >-
+      No minorities (all subsidiaries wholly owned); zakat effect not disclosed: not determinable, profit kept as reported
+  - item: Gain on termination of lease obligation, net
+    period: FY2022
+    amount_sar_m: 0.761
+    line: Inside operating profit (cash-flow add-back)
+    source: 1213_NASEEJ/2022_Annual_filed2023-03-30.pdf p.14
+    tax_nci: >-
+      No minorities (all subsidiaries wholly owned); zakat effect not disclosed: not determinable, profit kept as reported
+  - item: Gain on disposal of property, plant and equipment
+    period: FY2022
+    amount_sar_m: 0.527
+    line: Other income - net
+    source: 1213_NASEEJ/2022_Annual_filed2023-03-30.pdf p.14, p.51
+    tax_nci: >-
+      No minorities (all subsidiaries wholly owned); zakat effect not disclosed: not determinable, profit kept as reported
+  - item: Gain on disposal of property, plant and equipment
+    period: FY2023
+    amount_sar_m: 1.636
+    line: Other income - net
+    source: 1213_NASEEJ/2023_Annual_filed2024-03-27.pdf p.14, p.52
+    tax_nci: >-
+      No minorities (all subsidiaries wholly owned); zakat effect not disclosed: not determinable, profit kept as reported
+  - item: Loss on change in fair value of interest-rate swaps
+    period: FY2023
+    amount_sar_m: 0.181
+    line: Change in fair value of derivatives (own line, after operating profit)
+    source: 1213_NASEEJ/2023_Annual_filed2024-03-27.pdf p.12, p.14, p.49
+    tax_nci: >-
+      No minorities (all subsidiaries wholly owned); zakat effect not disclosed: not determinable, profit kept as reported
+  - item: Discount on early settlement of all Saudi British Bank (SABB) loans
+    period: FY2023
+    amount_sar_m: 2.51
+    line: Not stated; inferred other income
+    source: 1213_NASEEJ/2023_Annual_filed2024-03-27.pdf p.48
+    tax_nci: >-
+      No minorities (all subsidiaries wholly owned); zakat effect not disclosed: not determinable, profit kept as reported
+  - item: Gain on disposal of property, plant and equipment
+    period: FY2024
+    amount_sar_m: 0.322
+    line: Other income - net
+    source: 1213_NASEEJ/2024_Annual_filed2025-04-06.pdf p.14, p.51
+    tax_nci: >-
+      No minorities (all subsidiaries wholly owned); zakat effect not disclosed: not determinable, profit kept as reported
+  - item: Loss on change in fair value of interest-rate swaps
+    period: FY2024
+    amount_sar_m: 0.003
+    line: Not on the face of the income statement (cash-flow add-back)
+    source: 1213_NASEEJ/2024_Annual_filed2025-04-06.pdf p.14, p.48
+    tax_nci: >-
+      No minorities (all subsidiaries wholly owned); zakat effect not disclosed: not determinable, profit kept as reported
+  - item: >-
+      Gain on disposal of property, plant and equipment (2025 asset sales: cost 60.7, net book value 7.5, proceeds 30.4)
+    period: FY2025
+    amount_sar_m: 22.973
+    line: Other income - net
+    source: 1213_NASEEJ/2025_Annual_filed2026-04-02.pdf p.14, p.41, p.51
+    tax_nci: >-
+      No minorities (all subsidiaries wholly owned); zakat effect not disclosed: not determinable, profit kept as reported
+  - item: Loss on termination of lease obligation, net
+    period: FY2025
+    amount_sar_m: 0.831
+    line: Inside operating loss (cash-flow add-back)
+    source: 1213_NASEEJ/2025_Annual_filed2026-04-02.pdf p.14, p.43
+    tax_nci: >-
+      No minorities (all subsidiaries wholly owned); zakat effect not disclosed: not determinable, profit kept as reported
+  - item: Gain on disposal of property, plant and equipment
+    period: 9M2025
+    amount_sar_m: 22.401
+    line: Other income - net
+    source: 1213_NASEEJ/2026_Q3_filed2026-11-09.pdf p.8
+    tax_nci: >-
+      No minorities (all subsidiaries wholly owned); zakat effect not disclosed: not determinable, profit kept as reported
+  - item: Gain on disposal of property, plant and equipment
+    period: 9M2026
+    amount_sar_m: 7.505
+    line: Other income - net
+    source: 1213_NASEEJ/2026_Q3_filed2026-11-09.pdf p.8
+    tax_nci: >-
+      No minorities (all subsidiaries wholly owned); zakat effect not disclosed: not determinable, profit kept as reported
+developments:
+- date: '2022-07-18'
+  category: capital
+  text: >-
+    Extraordinary general assembly approved a capital reduction from SAR 211.6m to SAR 109.0m (cancelling 10.3 million shares) to absorb
+    SAR 102.7m of accumulated losses, which were 48.5% of capital at end-2021 (we calculate). No profit effect.
+  source: 1213_NASEEJ/2026_Q3_filed2026-11-09.pdf p.10; 1213_NASEEJ/2022_Annual_filed2023-03-30.pdf p.13
+- date: '2022'
+  category: financing
+  text: >-
+    SAR 28.3m SIDF loan to finance the expansion of the Jeddah yarn plant and rug factories, secured on the yarn plant; repaid by end-2025.
+    A SAR 5.9m reversal of accrued loan interest went to other income.
+  source: 1213_NASEEJ/2023_Annual_filed2024-03-27.pdf p.47; 1213_NASEEJ/2022_Annual_filed2023-03-30.pdf p.51
+- date: '2023'
+  category: financing
+  text: All Saudi British Bank loans (SAR 9.2m at end-2022) were settled at a discount of SAR 2.5m.
+  source: 1213_NASEEJ/2023_Annual_filed2024-03-27.pdf p.48; 1213_NASEEJ/2023_Q3_filed2023-11-09.pdf p.13
+- date: '2024'
+  category: financing
+  text: >-
+    Loans restructured with Al Rajhi Bank (SAR 14.8m, last instalment December 2027) and Riyad Bank (SAR 106.2m, maturity October 2031).
+    The auditor drew attention to covenant breaches with several banks at end-2024 and end-2025; the company reports the loans were
+    not repayable on demand at end-2025.
+  source: 1213_NASEEJ/2025_Annual_filed2026-04-02.pdf p.3, p.47
+- date: '2024-12-31'
+  category: event
+  text: >-
+    Accumulated losses of SAR 61.05m passed half of capital (56.0%, we calculate; 17.3% at end-2023), and the FY2024 audit report added
+    a material uncertainty on going concern.
+  source: 1213_NASEEJ/2024_Annual_filed2025-04-06.pdf p.3
+- date: '2025'
+  category: tax
+  text: >-
+    Naseej accepted the zakat committee (GSTC) decisions on its objections for 2017 and 2020, a zakat difference of SAR 26.3m agreed
+    with ZATCA in instalments. Charges for earlier years were SAR 20.7m (FY2023), SAR 2.7m (FY2024) and SAR 1.9m (FY2025), inside the
+    zakat line.
+  source: 1213_NASEEJ/2025_Annual_filed2026-04-02.pdf p.49; 1213_NASEEJ/2024_Annual_filed2025-04-06.pdf p.49
+- date: '2025'
+  category: portfolio
+  text: >-
+    Buildings, machinery, furniture and vehicles with a cost of SAR 60.7m and a net book value of SAR 7.5m were sold for SAR 30.4m (gain
+    SAR 23.0m), and management plans to sell more non-operational assets as part of restructuring its asset portfolio. A further SAR
+    10.5m of assets was sold in 9M 2026 (gain SAR 7.5m).
+  source: 1213_NASEEJ/2025_Annual_filed2026-04-02.pdf p.14, p.18, p.41; 1213_NASEEJ/2026_Q3_filed2026-11-09.pdf p.8
+- date: '2025-12-31'
+  category: event
+  text: >-
+    Accumulated losses of SAR 94.0m were 86.2% of capital (we calculate) and current liabilities exceeded current assets by SAR 26.0m;
+    the FY2025 audit report again carries a material-uncertainty paragraph and a covenant emphasis of matter. The rights issue had been
+    announced on 23 October 2025.
+  source: 1213_NASEEJ/2025_Annual_filed2026-04-02.pdf p.3, p.18
+- date: '2026-06-30'
+  category: event
+  text: >-
+    Equity was negative at SAR -10.4m (accumulated losses SAR 119.4m against capital of SAR 109.0m). The reviewer qualified the H1 2026
+    conclusion because the going-concern disclosures were not sufficient (current liabilities above current assets by SAR 60.3m); the
+    Q1 2026 review had carried a material-uncertainty paragraph (accumulated losses SAR 104.8m).
+  source: 1213_NASEEJ/2026_Q2_filed2026-08-13.pdf p.3-5; 1213_NASEEJ/2026_Q1_filed2026-05-06.pdf p.3
+- date: '2026-08-26'
+  category: capital
+  text: >-
+    Extraordinary general assembly approved the rights issue: capital rose from SAR 109.0m to SAR 272.4m (16.3 million new shares, SAR
+    163.5m), with issue costs of SAR 10.7m charged to accumulated losses. Cash was SAR 156m at 30 September 2026 and accumulated losses
+    fell to 49.5% of the larger capital.
+  source: 1213_NASEEJ/2026_Q3_filed2026-11-09.pdf p.5, p.7, p.10
+- date: '2026-09-30'
+  category: event
+  text: >-
+    The reviewer qualified the 9M 2026 conclusion: the interim statements do not disclose the material uncertainty on going concern
+    (9M sales down 82%, gross loss SAR 12.7m), and note 9 says management sees no going-concern indicators. Naseej breached covenants
+    on its Saudi National Bank loan (SAR 9.3m) and repaid it in full after the period end.
+  source: 1213_NASEEJ/2026_Q3_filed2026-11-09.pdf p.3-4, p.16-17, p.19
+what_it_means:
+  improved: >-
+    The balance sheet after the rights issue: at 30 September 2026 Naseej had cash of SAR 156m against debt of SAR 122m (net cash of
+    SAR 26.2m including leases, from net debt of SAR 214m at end-2022), equity of SAR 138m and accumulated losses below half of capital.
+    Debt fell every year from SAR 248m at end-2021, helped by asset sales of SAR 30.4m in 2025.
+  weakened: >-
+    The business itself: revenue fell from SAR 280m (FY2022) to SAR 72.0m (FY2025) and to SAR 11.4m in 9M 2026, gross profit turned
+    into losses, and EBITDA excluding one-offs was SAR -30.0m in FY2025 and SAR -25.5m in 9M 2026 (we calculate). Reported profit since
+    FY2024 leans on gains from selling assets. The reviewer qualified the last two interim conclusions.
+  why: >-
+    Naseej's sales of carpets, rugs and yarn collapsed while factory costs fell more slowly, so each fall in sales cut deeper into gross
+    profit. Losses ate the capital twice: a 2022 reduction absorbed SAR 102.7m, and by mid-2026 equity was negative again until the
+    rights issue. The filings do not say why sales fell.
+  uncertain: >-
+    Why sales fell and whether production can recover; how the rights-issue cash will be used (the reviewer had no supporting evidence
+    for management's plans); further sales of non-operational assets; and the remaining covenant position with banks.
+confidence_overall: Medium-Low
+data_notes:
+- >-
+  Going concern and capital: accumulated losses were 48.5% of capital at end-2021 (SAR 102.7m of SAR 211.6m) before the July 2022 reduction
+  to SAR 109.0m; then 3.3% (end-2022), 17.3% (end-2023), 56.0% (end-2024), 86.2% (end-2025), 96.1% (31 March 2026) and 109.5% (30 June
+  2026, equity SAR -10.4m), and 49.5% of the enlarged capital of SAR 272.4m at 30 September 2026 (we calculate; the reviewer reports
+  49.48%). Material-uncertainty paragraphs: FY2024 and FY2025 audits, 2025 Q1 and Q3 and 2026 Q1 reviews. Qualified review conclusions:
+  H1 2026 and 9M 2026, both for insufficient going-concern disclosure. The filings do not give the dates of the Exchange disclosures
+  on accumulated losses.
+- >-
+  Cash-flow basis break: FY2022-FY2025 operating cash flow is after interest paid (the annual cash flows add back only lease interest),
+  while the 2026 Q3 interim shows 9M2026 and 9M2025 before interest paid and lease payments. 9M2025 CFO was first reported at SAR 4.9m
+  and re-presented at SAR 14.6m without a note: 4.902 + 7.656 (interest on borrowings) + 0.156 (lease interest) + 1.895 (lease principal)
+  = 14.609. We keep the re-presented figure. With interest on borrowings paid inside operating cash flow, as in the annuals, 9M2026
+  CFO would be about SAR -5.4m (1.337 - 6.773), we calculate. Disposal proceeds for 9M2025 also moved from SAR 29.958m to SAR 29.988m.
+- >-
+  Finance cost is the income-statement figure. The 9M cash flows add back more interest than the income statement charges: SAR 7.4m
+  (borrowings 6.773 + leases 0.593) against SAR 6.2m in 9M2026 (gap SAR 1.2m) and SAR 7.8m against SAR 7.5m in 9M2025 (gap SAR 0.3m);
+  the reason is not given.
+- >-
+  DEBT includes the SIDF loan (SAR 20.9m end-2022, SAR 19.1m end-2023, SAR 14.7m end-2024, repaid by end-2025) and the interest-free
+  Ministry of Finance loan (SAR 20.2m end-2022 to SAR 11.5m at end-2025 and 30 September 2026) at carrying amount. At 30 September 2026
+  debt was Riyad Bank SAR 95.2m, SNB SAR 9.3m (repaid after the period end), Al Rajhi SAR 6.0m and the Ministry of Finance SAR 11.5m.
+  Net debt / EBITDA was 6.6x (FY2022), 4.9x (FY2023) and 12.1x on annualised 9M2025 EBITDA (which holds the SAR 22.4m disposal gain);
+  it is n.m. for FY2024, FY2025 and 9M2026 because EBITDA was negative (and Naseej had net cash at 30 September 2026).
+- >-
+  EBITDA excluding one-offs (we calculate): SAR 24.0m (FY2022, margin 8.6%), SAR 34.5m (FY2023, 13.3%), SAR -7.5m (FY2024, -3.8%), SAR
+  -30.0m (FY2025, -41.6%), SAR -14.3m (9M2025, -22.5%) and SAR -25.5m (9M2026, -223.3%). FY2023 also holds a SAR 3.4m inventory-provision
+  release from a change of estimate (cost of sales) and a SAR 7.7m net reversal of expected credit losses, neither a one-off: without
+  them FY2023 EBITDA would be SAR 35.1m reported (13.5%) and SAR 23.4m excluding one-offs, 9.2% below FY2022's SAR 25.8m on the same
+  basis (excluding one-offs and the SAR 1.7m credit-loss charge).
+- >-
+  Interest-rate swaps: note 16 says the swaps (nominal SAR 94.5m) were designated as cash-flow hedges, but every fair-value change is
+  booked in profit or loss on its own line (FY2022 +1.261, FY2023 -0.181, FY2024 -0.003 in the cash flow only) and there is no hedge
+  reserve or OCI amount. We treat them as derivatives outside hedge accounting: one-offs inside operating income. If they were treated
+  as hedges of finance cost, EBITDA excluding one-offs would be SAR 1.3m higher in FY2022 and SAR 0.2m lower in FY2023.
+- >-
+  The SAR 2.51m SABB settlement discount (FY2023) is registered as a one-off in other income; the line is not stated, but the SABB balance
+  was cleared in Q3 2023, when other income rose by SAR 4.5m including SAR 1.8m of disposal gains (2023 Q3 interim). If it was in finance
+  cost, FY2023 operating income and EBITDA would be SAR 2.5m lower and it would not be a one-off.
+- >-
+  Expected credit losses and inventory provisions stay in EBITDA (sector rule): credit losses SAR 1.7m (FY2022), SAR -7.7m (FY2023),
+  SAR 0.4m (FY2024), SAR 4.1m (FY2025), SAR 0.4m (9M2025), SAR 2.6m (9M2026); the allowance was SAR 38.9m at end-2025 against gross
+  receivables of SAR 82.7m, with SAR 36.2m over three years old. Inventory provision releases of SAR 5.2m (9M2025) and SAR 1.1m (9M2026).
+  Zakat for earlier years (SAR 20.7m in FY2023) is inside the zakat charge, below operating income. IMPAIR_CF is nil: the FY2025 impairment
+  review of PP&E found no impairment.
+- >-
+  The FY2024 annual is fully scanned and the statement pages of the other filings are scanned; all were read by OCR and checked against
+  printed totals. Short-term rent in cost of sales is small (SAR 1.4m in FY2023, SAR 1.1m in FY2024, SAR 1.2m in FY2025), below 5% of
+  EBITDA in the years EBITDA was positive; the selling-expense line called rent in FY2022-FY2024 is right-of-use depreciation and finance
+  charges (relabelled in FY2025).
+- >-
+  No minority interests (all three subsidiaries wholly owned). SHARE_JV is the 25% associate Arabian Calcium Carbonate, equity-accounted
+  on unaudited management accounts (nil in 9M2025). The 9M2026 ROE is annualised on average equity, which jumped with the rights issue
+  in Q3 2026.
