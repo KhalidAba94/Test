@@ -1,6 +1,8 @@
 # Evidence from Tihama for Advertising, Public Relations and Marketing Company filings. Facts only; page = physical PDF page; amounts in SAR m
 # unless the quote shows SAR as printed. Fiscal year ends 31 March (FY2025 = April 2025 to March 2026); the 9M2025 and 9M2026 slots hold the
-# three months to 30 June 2025 and 2026. Pages 1-13 of the FY2022 annual and the review reports of the Q1 interims are scanned (OCR cache).
+# six months to 30 September 2025 and 2026, from the results announcement of 8 December 2026 (Saudi Exchange no. 99684; read from Argaam's copy,
+# figures as given by the reviewer). Entries marked "three months to June" record the first-quarter interims; they no longer feed the YTD columns
+# and are kept for the Sources sheet only. Pages 1-13 of the FY2022 annual and the review reports of the Q1 interims are scanned (OCR cache).
 ticker: '4070'
 company: Tihama for Advertising, Public Relations and Marketing Company
 perimeter_changes:
@@ -557,6 +559,19 @@ revenue_drivers:
     source: 4070_TAPRCO/2025_Annual_periodEnd2026-03-31_FYE31-03_filed2026-07-19.pdf
     page: 49
     quote: Fees related to the liquidation of subsidiaries 2,500,000 -
+  - period: 9M2026 (six months to September 2026)
+    driver: >-
+      Headline lines from the results announcement: revenue 0.60 (14.50 re-presented; 32.51 as first reported, 2025 Q2 interim p.6), gross profit
+      0.27 (5.51; 13.19 first reported), company operating loss 39.74 (10.39), attributable loss 50.43 (21.96); Q2 revenue 0.07 (13.87), Q2 loss
+      41.55 (18.50). Reasons given: lower school-book sales pending clearance and alignment with approved curricula, then the main supplier's
+      cancellation of Tihama Distribution's exclusive agency on 11 September 2026; higher media-content production revenue; higher provisions for
+      obsolete and slow-moving inventory; receivable impairments (per the reviewer's reading of the announcement); lower share of associates; lower
+      other income; higher FVTPL losses. Equity excluding minorities 95.06 at 30 September 2026; accumulated losses 107.30 (46.8% of capital).
+    value: 0.6
+    unit: SAR m
+    source: Saudi Exchange announcement no. 99684 (8 December 2026)
+    page: null
+    quote: null
 one_offs:
   - period: FY2022
     item: Gain from disposal of investment properties
@@ -1271,6 +1286,11 @@ special_extractions:
       FY2022 -24.4 (calculated EBITDA -27.2); FY2023 -40.4 (-48.3); FY2024 -24.0 (-19.1); FY2025 -30.7 (-73.3); 3M Jun 2025 -5.0 (-2.4); 3M Jun
       2026 -7.9 (-8.4).
 open_questions:
+  - >-
+    The interim statements for the six months to 30 September 2026 are not in the archive (Drive folder last updated 25 November 2026); the
+    Saudi Exchange site could not be reached from this environment. Cash, the 30 September balance sheet, cash flow and the review conclusion
+    for the half are therefore open. Argaam gives attributable equity a year earlier as 183.43, against 181.06 in the 2025 Q2 interim (p.5);
+    the gap may be the FY2025 annual's note 32 restatement (+2.1), not confirmed.
   - >-
     The FY2025 auditor's report qualifies a net gain from discontinued operations of 12,320,753 (p.3), while the income statement shows 12,900,748
     (p.8) and note 28 a gain on loss of control of 24,051,396; the 579,995 gap is not explained.

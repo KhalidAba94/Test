@@ -168,6 +168,10 @@ def main(src_dir, sector, meta_csv, out_sources, out_cov):
     for r in rows:
         if r["source_id"] in snotes:
             r["read_note"] = (r.get("read_note", "") + " " + snotes[r["source_id"]]).strip()
+    # documents used that are not archive files (e.g. a results announcement published before the statements): data/extra_sources.csv
+    xs_path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(out_sources))), "extra_sources.csv")
+    if os.path.exists(xs_path):
+        rows += [x for x in csv.DictReader(open(xs_path, encoding="utf-8")) if x.get("sector") == sector]
     fields = ["source_id", "sector", "ticker", "file", "file_type", "doc_type", "period_label_in_name", "filed",
               "company_named_in_file", "symbol_in_file", "period_start", "period_end", "assurance", "currency",
               "unit_scale", "pages", "name_found_in_text", "period_end_found_in_text", "status", "status_reason",

@@ -259,6 +259,7 @@ def client_text(x):
     if not isinstance(x, str) or not x:
         return x
     rules = [
+        (r"\bOVERRIDE:\s*(?=[^.]*\bresults announcement\b)", ""),   # the note itself names the announcement as its source
         (r"\bOVERRIDE:\s*", "Taken from the PDF statements: "),
         (r"Missing in (?:our|the XBRL-derived) data[;.,]?\s*", "Not in the exchange's XBRL file; "),
         (r"\bOur figure\b", "The XBRL figure"), (r"\bour figure\b", "the XBRL figure"),
@@ -355,17 +356,18 @@ def build_overview(wb, ds, comp_sheets, cfg_all=None):
     the company sheets reproduce with formulas)."""
     ws = wb.create_sheet("Overview", 2)
     any_reit = any(S["config"].get("template") == "reit" for S in ds.values())
-    title(ws, "Overview: all companies side by side (FY2025 and 9M 2026)",
+    ytd_col = any(t in SHORT_YTD for S in ds.values() for t in S["tickers"])   # some year-to-date is not January to September
+    title(ws, "Overview: all companies side by side (FY2025 and " + ("YTD 2026)" if ytd_col else "9M 2026)"),
           "Each value is a formula linked to the company sheet (click a name to open it), so it follows any change there. "
           + ("Operating companies show EBITDA margin and net debt / EBITDA; REITs show FFO margin and loan to value instead. " if any_reit else "")
-          + "n.m. = not meaningful (see How_to_read); blank = not available. 9M 2026 is compared only with 9M 2025.")
+          + "n.m. = not meaningful (see How_to_read); blank = not available. "
+          + ("Year-to-date 2026 is compared only with the same months of 2025; column P gives each company's period." if ytd_col else "9M 2026 is compared only with 9M 2025."))
     rt = (lambda s: s) if any_reit else (lambda s: s.split(" (REIT")[0].replace("; REIT: FFO", ""))
     if ds and all(S["config"].get("template") == "bank" for S in ds.values()):
         return build_overview_banks(wb, ws, ds, comp_sheets, cfg_all)
     cols = [UNIT[0].capitalize(), "Company", "Ticker", "Revenue FY2025 (SAR m)", "Revenue growth FY2025", "Revenue CAGR 2022–25", rt("EBITDA margin FY2025 (REIT: FFO margin)"),
             "Net margin FY2025", "ROE FY2025", rt("Net debt / EBITDA FY2025 (REIT: LTV)"), "Net profit FY2025 (SAR m)",
             rt("Free cash flow FY2025 (SAR m; REIT: FFO)"), "Revenue growth 9M 2026", "Net profit 9M 2026 (SAR m)", "Net profit growth 9M 2026"]
-    ytd_col = any(t in SHORT_YTD for S in ds.values() for t in S["tickers"])   # some year-to-date is not January to September
     if ytd_col:   # some companies' year-to-date is not January-September: label M:O as YTD and give each row's period in P
         cols = cols[:12] + ["Revenue growth YTD 2026", "Net profit YTD 2026 (SAR m)", "Net profit growth YTD 2026",
                             "YTD period (columns M–O)"]
@@ -457,6 +459,11 @@ def build_overview(wb, ds, comp_sheets, cfg_all=None):
     wide = any(g.get("tag") for c0 in (cfg_all or {}).values() if isinstance(c0, dict) for x in (c0.get("constituents") or {}).values() for g in (x.get("growth_notes") or {}).values())
     for i, w in enumerate([22, 30, 8, 14, 12, 12, 14, 11, 11, 14, 13, 14, 12, 13, 18 if wide else 12] + ([42] if ytd_col else []), start=1):
         ws.column_dimensions[get_column_letter(i)].width = max(w, tagw.get(i, 0))   # a tagged column is widened to fit its tag
+    # company names in full: column B fits the longest name (9pt, about 0.9 width units a character), wrapped beyond that
+    longest = max((len(S["companies"][t]["name"]) for S in ds.values() for t in S["tickers"]), default=0)
+    ws.column_dimensions["B"].width = max(30, min(52, -(-longest * 9 // 10) + 2))
+    for rr in range(6, r):
+        ws.cell(row=rr, column=2).alignment = Alignment(wrap_text=True, vertical="top")
     ws.freeze_panes = "D6"
     ws.auto_filter.ref = f"A5:{get_column_letter(len(cols))}{r - 1}"
     if OVERVIEW_NOTE[0]:   # a note under the table (e.g. treatments that affect comparability), one merged row

@@ -37,10 +37,16 @@ for sector in [k for k in _SLUG if k in ds]:
     for t in ds[sector]["tickers"]:
         row = {"sector": sector, "ticker": t, "company": ds[sector]["companies"][t]["name"]}
         flags = []
+        ccfg0 = (_RAW.get(sector, {}).get("constituents", {}) or {}).get(t, {})
         for per, y, l in PER:
+            sm = (ccfg0.get("short_periods") or {}).get(per)
+            if per.startswith("9M") and sm in (3, 6, 9):   # e.g. a March year-end: six months to September = its fiscal Q2 filing
+                l = f"Q{int(sm) // 3}"
             d = docs.get((t, y, l), {})
             pdf, xls = d.get("pdf"), d.get("xls")
             have = []
+            if d.get("announcement") and not pdf:   # results announcement only; statements not yet in the archive
+                have.append("results announcement (statements not in archive)")
             if pdf:
                 stm = scanned.get(f"{_ARCH[sector]}/{pdf['source_id']}") or scanned.get(f"{sector}/{pdf['source_id']}")
                 have.append("PDF" + (f"(statements scanned, read by OCR: p.{stm})" if stm else ""))
@@ -58,7 +64,7 @@ for sector in [k for k in _SLUG if k in ds]:
                 prov = {"D": "", "R": " [restated]", "C": " [calc]"}.get(fx["provenance"], "")
                 cell = f'{"+".join(have) or "no own filing"}; value used from {used}{prov}'
                 if "OVERRIDE" in fx.get("note", ""):
-                    cell += " [from PDF]"
+                    cell += " [from PDF]" if fx["source_id"].lower().endswith(".pdf") else " [from the results announcement]"
             elif anyfx:
                 # the period is covered but the top line is not printed (e.g. a REIT fact sheet without rental income)
                 src0 = anyfx[0]["source_id"].split("/")[-1].split("_filed")[0].replace("_", " ")
