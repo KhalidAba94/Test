@@ -1,0 +1,207 @@
+# Evidence from Jahez International Company for Information Systems Technology filings. Facts only; page = physical PDF page;
+# amounts in SAR m (the filings print riyals) unless a unit says otherwise. The FY2022 and FY2025 annuals and the FY2023 annual's
+# primary statements (p.7-10, p.52-53) are scanned and were read from the OCR cache.
+ticker: '6017'
+company: Jahez International Company for Information Systems Technology
+perimeter_changes:
+- event: Marn Business Information Technology Company (point-of-sale and restaurant software), 100%; goodwill 62.354; revenue from the acquisition date 1.087, loss 1.418
+  type: acquisition
+  date: '2023-01-02'
+  consideration: 60.0
+  revenue_contribution: 1.087
+  profit_contribution: -1.418
+  pro_forma_revenue: null
+  period: FY2023
+  unit: SAR m
+  source: 6017_JAHEZ/2023_Annual_filed2024-03-27.pdf
+  page: 55
+  quote: "From the acquisition date 1,086,884 (1,418,145)"
+- event: SOL Company for Trading, 35% acquired and consolidated under IFRS 3 (acquisition method); trademark 13.6 recognised; FY2024 revenue contribution 36.2, loss 6.7; FY2023 contribution (26-31 December) not disclosed
+  type: acquisition
+  date: '2023-12-26'
+  consideration: 5.0
+  revenue_contribution: 36.2
+  profit_contribution: -6.7
+  pro_forma_revenue: null
+  period: FY2024
+  unit: SAR m
+  source: 6017_JAHEZ/2024_Annual_filed2025-03-17.pdf
+  page: 60
+  quote: "During 2024, Sol trading company contributed SAR 36.2 million in Revenue and SAR 6.7 million in losses"
+- event: Remaining 40% of Joint Preparation Company for Meals bought (60% to 100%); already a consolidated subsidiary, accounted for as an equity transaction (no perimeter change); contingent consideration 2.9
+  type: null
+  date: '2024-02-04'
+  consideration: 4.8
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2024
+  unit: SAR m
+  source: 6017_JAHEZ/2024_Annual_filed2025-03-17.pdf
+  page: 58
+  quote: "The purchase was accounted for as an equity transaction with the owners, and there is no impact on the consolidated statement of profit or loss"
+- event: Snoonu Holding L.L.C. (Qatar; delivery in Qatar and Oman), 76.56%; cash 801.687 plus 1,538,460 Jahez shares (34.615) and a 75.0 capital increase; net assets 257.710, goodwill 656.580; net cash outflow 725.895; PPA final. Revenue from the acquisition date 227.576 (loss 3.224); 'from beginning of the period (15 October 2024)' 848.517 (gain 12.502)
+  type: acquisition
+  date: '2025-10-06'
+  consideration: 836.302
+  revenue_contribution: 227.576
+  profit_contribution: -3.224
+  pro_forma_revenue: 848.517
+  period: FY2025
+  unit: SAR m
+  source: 6017_JAHEZ/2025_Annual_filed2026-04-07.pdf
+  page: 62
+  quote: "On October 6, 2025, the Group completed the legal formalities and procedures for the acquisition of a 76.56% stake in Snoonu Holding L.L.C."
+- event: Snoonu revenue contribution after acquisition date (Q4 2025)
+  type: acquisition
+  date: '2025-10-06'
+  consideration: null
+  revenue_contribution: 227.576
+  profit_contribution: -3.224
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 6017_JAHEZ/2025_Annual_filed2026-04-07.pdf
+  page: 63
+  quote: "From Acquisition Date (06 October 2025) 227,576,370 (3,223,962)"
+- event: Snoonu revenue for 9M2026 is not disclosed separately; outside-Kingdom delivery segment (Bahrain, Kuwait, Snoonu Qatar and Oman) net revenue 946.240 against 183.153 in 9M2025
+  type: acquisition
+  date: '2025-10-06'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: 9M2026
+  unit: SAR m
+  source: 6017_JAHEZ/2026_Q3_filed2026-11-17.pdf
+  page: 35
+  quote: "Net revenue 1,232,482,054 946,240,231 336,961,649 59,190,968 (338,259,104) 2,236,615,798"
+  status: not found (Snoonu-only revenue)
+- event: Logi Kuwait Company for Consumer Orders Delivery established (capital KWD 1,000); started operating in Q1 2026
+  type: new_subsidiary
+  date: '2025-05-27'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: 9M2026
+  unit: SAR m
+  source: 6017_JAHEZ/2026_Q3_filed2026-11-17.pdf
+  page: 9
+  quote: "Logi Kuwait Company for Consumer Delivery Services was established on 27 May 2025 and started its operation during first quarter of 2026."
+- event: Wholly owned subsidiary established in Egypt (capital EGP 10,000); no operations reported
+  type: new_subsidiary
+  date: '2023-07-30'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2023
+  unit: SAR m
+  source: 6017_JAHEZ/2023_Annual_filed2024-03-27.pdf
+  page: 14
+  quote: "On 30 July 2023 the Company established a wholly owned subsidiary in Egypt (limited liability company)."
+segments:
+# Net revenue after customer promotions and cash back; inter-segment logistics revenue is eliminated. Profit = net segment profit (after zakat).
+- {period: FY2023, segment: Delivery platforms - inside the Kingdom, basis: operating, revenue: 1717.064, profit: 258.545, unit: SAR m, source: 6017_JAHEZ/2024_Annual_filed2025-03-17.pdf, page: 51}
+- {period: FY2023, segment: Delivery platforms - outside the Kingdom (Bahrain, Kuwait), basis: operating, revenue: 48.473, profit: -97.188, unit: SAR m, source: 6017_JAHEZ/2024_Annual_filed2025-03-17.pdf, page: 51}
+- {period: FY2023, segment: Logistics activity (mostly inter-segment), basis: operating, revenue: 404.126, profit: -5.990, unit: SAR m, source: 6017_JAHEZ/2024_Annual_filed2025-03-17.pdf, page: 51}
+- {period: FY2023, segment: Other activities, basis: operating, revenue: 14.620, profit: -36.669, unit: SAR m, source: 6017_JAHEZ/2024_Annual_filed2025-03-17.pdf, page: 51}
+- {period: FY2023, segment: Eliminations, basis: operating, revenue: -399.528, profit: null, unit: SAR m, source: 6017_JAHEZ/2024_Annual_filed2025-03-17.pdf, page: 51}
+- {period: FY2024, segment: Delivery platforms - inside the Kingdom, basis: operating, revenue: 1927.540, profit: 288.814, unit: SAR m, source: 6017_JAHEZ/2024_Annual_filed2025-03-17.pdf, page: 50}
+- {period: FY2024, segment: Delivery platforms - outside the Kingdom, basis: operating, revenue: 211.787, profit: -59.367, unit: SAR m, source: 6017_JAHEZ/2024_Annual_filed2025-03-17.pdf, page: 50}
+- {period: FY2024, segment: Logistics activity, basis: operating, revenue: 423.049, profit: -7.775, unit: SAR m, source: 6017_JAHEZ/2024_Annual_filed2025-03-17.pdf, page: 50}
+- {period: FY2024, segment: Other activities, basis: operating, revenue: 72.766, profit: -37.454, unit: SAR m, source: 6017_JAHEZ/2024_Annual_filed2025-03-17.pdf, page: 50}
+- {period: FY2024, segment: Eliminations, basis: operating, revenue: -416.479, profit: null, unit: SAR m, source: 6017_JAHEZ/2024_Annual_filed2025-03-17.pdf, page: 50}
+- {period: FY2025, segment: Delivery platforms - inside the Kingdom, basis: operating, revenue: 1760.951, profit: 214.107, unit: SAR m, source: 6017_JAHEZ/2025_Annual_filed2026-04-07.pdf, page: 53, note: rotated scanned page (OCR cache)}
+- {period: FY2025, segment: "Delivery platforms - outside the Kingdom (incl. Snoonu from 6 October)", basis: operating, revenue: 462.442, profit: -35.632, unit: SAR m, source: 6017_JAHEZ/2025_Annual_filed2026-04-07.pdf, page: 53}
+- {period: FY2025, segment: Logistics activity, basis: operating, revenue: 428.842, profit: -25.484, unit: SAR m, source: 6017_JAHEZ/2025_Annual_filed2026-04-07.pdf, page: 53}
+- {period: FY2025, segment: Other activities, basis: operating, revenue: 107.955, profit: -95.046, unit: SAR m, source: 6017_JAHEZ/2025_Annual_filed2026-04-07.pdf, page: 53}
+- {period: FY2025, segment: Eliminations, basis: operating, revenue: -436.550, profit: null, unit: SAR m, source: 6017_JAHEZ/2025_Annual_filed2026-04-07.pdf, page: 53}
+- {period: 9M2025, segment: Delivery platforms - inside the Kingdom, basis: operating, revenue: 1369.912, profit: 183.7, unit: SAR m, source: 6017_JAHEZ/2026_Q3_filed2026-11-17.pdf, page: 36}
+- {period: 9M2025, segment: Delivery platforms - outside the Kingdom (Bahrain, Kuwait), basis: operating, revenue: 183.153, profit: -21.5, unit: SAR m, source: 6017_JAHEZ/2026_Q3_filed2026-11-17.pdf, page: 36}
+- {period: 9M2025, segment: Logistics activity, basis: operating, revenue: 322.054, profit: -17.2, unit: SAR m, source: 6017_JAHEZ/2026_Q3_filed2026-11-17.pdf, page: 36}
+- {period: 9M2025, segment: Other activities, basis: operating, revenue: 77.908, profit: -31.3, unit: SAR m, source: 6017_JAHEZ/2026_Q3_filed2026-11-17.pdf, page: 36}
+- {period: 9M2026, segment: Delivery platforms - inside the Kingdom, basis: operating, revenue: 1232.482, profit: 75.4, unit: SAR m, source: 6017_JAHEZ/2026_Q3_filed2026-11-17.pdf, page: 35}
+- {period: 9M2026, segment: "Delivery platforms - outside the Kingdom (Bahrain, Kuwait, Snoonu Qatar and Oman)", basis: operating, revenue: 946.240, profit: -67.5, unit: SAR m, source: 6017_JAHEZ/2026_Q3_filed2026-11-17.pdf, page: 35}
+- {period: 9M2026, segment: Logistics activity, basis: operating, revenue: 336.962, profit: -19.1, unit: SAR m, source: 6017_JAHEZ/2026_Q3_filed2026-11-17.pdf, page: 35}
+- {period: 9M2026, segment: Other activities, basis: operating, revenue: 59.191, profit: -44.6, unit: SAR m, source: 6017_JAHEZ/2026_Q3_filed2026-11-17.pdf, page: 35}
+- {period: FY2022, segment: Segment table (scanned, values not readable in the OCR cache), basis: operating, revenue: null, profit: null, unit: SAR m, source: 6017_JAHEZ/2023_Annual_filed2024-03-27.pdf, page: 53, status: not found}
+revenue_drivers:
+- {period: FY2023, driver: "Revenue from commissions (FY2022 534.226)", value: 689.408, unit: SAR m, source: 6017_JAHEZ/2023_Annual_filed2024-03-27.pdf, page: 43, quote: "Revenue from commissions 689,407,989 534,226,310"}
+- {period: FY2023, driver: "Revenue from delivery fees (FY2022 989.576)", value: 1043.998, unit: SAR m, source: 6017_JAHEZ/2023_Annual_filed2024-03-27.pdf, page: 43, quote: "Revenue from delivery fees 1,043,998,059 989,576,203"}
+- {period: FY2024, driver: "Revenue from commissions (FY2023 689.408)", value: 957.669, unit: SAR m, source: 6017_JAHEZ/2024_Annual_filed2025-03-17.pdf, page: 48, quote: "Revenue from commissions 957,669,002 689,407,989"}
+- {period: FY2024, driver: "Revenue from delivery fees (FY2023 1,043.998)", value: 1133.474, unit: SAR m, source: 6017_JAHEZ/2024_Annual_filed2025-03-17.pdf, page: 48, quote: "Revenue from delivery fees 1,133,473,721 1,043,998,059"}
+- {period: FY2024, driver: "Promotional compensations and cash back deducted from revenue (FY2023 135.009)", value: 168.318, unit: SAR m, source: 6017_JAHEZ/2024_Annual_filed2025-03-17.pdf, page: 48, quote: "Promotional compensations and cash back (168,317,979) (135,009,448)"}
+- {period: FY2025, driver: "Revenue from commissions (FY2024 957.669)", value: 1113.798, unit: SAR m, source: 6017_JAHEZ/2025_Annual_filed2026-04-07.pdf, page: 51, quote: "Revenue from commissions 1,113,798,493 957,669,002"}
+- {period: FY2025, driver: "Revenue from delivery fees (FY2024 1,133.474)", value: 985.385, unit: SAR m, source: 6017_JAHEZ/2025_Annual_filed2026-04-07.pdf, page: 51, quote: "Revenue from delivery fees 985,384,922 1,133,473,721"}
+- {period: FY2025, driver: "Revenue from sales of goods and subscriptions (FY2024 75.575)", value: 172.291, unit: SAR m, source: 6017_JAHEZ/2025_Annual_filed2026-04-07.pdf, page: 51, quote: "Revenue from sales of goods and subscriptions 172,291,374 75,574,732"}
+- {period: FY2025, driver: "Promotional compensations and cash back (FY2024 168.318)", value: 197.975, unit: SAR m, source: 6017_JAHEZ/2025_Annual_filed2026-04-07.pdf, page: 51, quote: "Promotional compensations and cash back (197,975,349) (168,317,979)"}
+- {period: FY2025, driver: "Cost of delivery (FY2024 1,213.597)", value: 1087.703, unit: SAR m, source: 6017_JAHEZ/2025_Annual_filed2026-04-07.pdf, page: 51, quote: "Cost of delivery 1,087,702,829 1,213,596,633"}
+- {period: FY2025, driver: "Advertising and publicity expense (FY2024 110.061)", value: 151.749, unit: SAR m, source: 6017_JAHEZ/2025_Annual_filed2026-04-07.pdf, page: 52, quote: "Advertising and publicity 151,749,482 110,061,479"}
+- {period: 9M2026, driver: "Revenue from commissions (9M2025 793.357)", value: 1059.631, unit: SAR m, source: 6017_JAHEZ/2026_Q3_filed2026-11-17.pdf, page: 31, quote: "Revenue from commissions 1,059,631,174 793,356,851"}
+- {period: 9M2026, driver: "Revenue from delivery fees (9M2025 737.582)", value: 815.043, unit: SAR m, source: 6017_JAHEZ/2026_Q3_filed2026-11-17.pdf, page: 31, quote: "Revenue from delivery fees 815,043,296 737,581,668"}
+- {period: 9M2026, driver: "Revenue from sales of goods and subscriptions (9M2025 81.386)", value: 253.417, unit: SAR m, source: 6017_JAHEZ/2026_Q3_filed2026-11-17.pdf, page: 31, quote: "Revenue from sales of goods and subscriptions 253,416,993 81,386,347"}
+- {period: 9M2026, driver: "Promotional compensation and cash back (9M2025 155.358)", value: 179.244, unit: SAR m, source: 6017_JAHEZ/2026_Q3_filed2026-11-17.pdf, page: 31, quote: "Promotional compensation and cash back (179,243,920) (155,358,112)"}
+- {period: 9M2026, driver: "Cost of goods sold (9M2025 47.086)", value: 205.972, unit: SAR m, source: 6017_JAHEZ/2026_Q3_filed2026-11-17.pdf, page: 31, quote: "Cost of goods sold 205,972,440 47,085,612"}
+- {period: 9M2026, driver: Amortization of acquired brand (Snoonu) in marketing expenses, value: 10.378, unit: SAR m, source: 6017_JAHEZ/2026_Q3_filed2026-11-17.pdf, page: 31, quote: "Amortization of acquired brand 10,378,196 --"}
+one_offs:
+- {period: FY2022, item: "Drivers' salaries, wages and benefits before completing procedures to join the operating team, presented as non-recurring", amount: 62.688, unit: SAR m, pnl_line: General and administrative expenses (other drivers related expenses), recurring: false, source: 6017_JAHEZ/2022_Annual_filed2023-03-22.pdf, page: 39, quote: "This cost is considered as non-recurring and is not expected to be incurred during the subsequent periods"}
+- {period: FY2022, item: "Governmental charges for terminating drivers' services (same line; not called non-recurring; kept in profit as a restructuring-type cost)", amount: 16.840, unit: SAR m, pnl_line: General and administrative expenses, recurring: null, source: 6017_JAHEZ/2022_Annual_filed2023-03-22.pdf, page: 39, quote: "in losses incurred by the Company in return for terminating the services of certain drivers.", status: not a one-off}
+- {period: FY2022, item: Unrealized gain on investments at FVTPL, amount: 1.767, unit: SAR m, pnl_line: Unrealized gains on investments at FVTPL (below operating profit, inside OPINC), recurring: false, source: 6017_JAHEZ/2023_Annual_filed2024-03-27.pdf, page: 8, quote: "Unrealized gains on investments at FVTPL 7 3,326,897 1,766,705"}
+- {period: FY2023, item: Unrealized gain on investments at FVTPL, amount: 3.327, unit: SAR m, pnl_line: Unrealized gains on investments at FVTPL, recurring: false, source: 6017_JAHEZ/2023_Annual_filed2024-03-27.pdf, page: 8, quote: "Unrealized gains on investments at FVTPL 7 3,326,897 1,766,705"}
+- {period: FY2023, item: Loss on disposal of right-of-use assets (lease terminations), amount: 0.529, unit: SAR m, pnl_line: not stated, recurring: false, source: 6017_JAHEZ/2023_Annual_filed2024-03-27.pdf, page: 10, quote: "Loss on disposal of right of use assets 6 529,143 -"}
+- {period: FY2024, item: Unrealized loss on investments at FVTPL, amount: 6.109, unit: SAR m, pnl_line: Unrealized losses on investments at FVTPL, recurring: false, source: 6017_JAHEZ/2025_Annual_filed2026-04-07.pdf, page: 9, quote: "Unrealized losses on investments at FYTPL i (11,308,115) (6,108,755)"}
+- {period: FY2024, item: Gain on right-of-use assets (lease terminations), amount: 0.315, unit: SAR m, pnl_line: not stated, recurring: false, source: 6017_JAHEZ/2025_Annual_filed2026-04-07.pdf, page: 11, quote: "Gain from right-of-use of assets (1,096,007) (315,155)"}
+- {period: FY2024, item: Loss on disposal of property and equipment, amount: 4.508, unit: SAR m, pnl_line: not stated, recurring: false, source: 6017_JAHEZ/2025_Annual_filed2026-04-07.pdf, page: 11, quote: "Losses from disposal of fixed assets 1,599 4,507,708"}
+- {period: FY2024, item: Loss on disposal of intangible assets, amount: 0.074, unit: SAR m, pnl_line: not stated, recurring: false, source: 6017_JAHEZ/2025_Annual_filed2026-04-07.pdf, page: 11, quote: "Losses from disposal of intangible assets - 74,227"}
+- {period: FY2025, item: Unrealized loss on investments at FVTPL, amount: 11.308, unit: SAR m, pnl_line: Unrealized losses on investments at FVTPL, recurring: false, source: 6017_JAHEZ/2025_Annual_filed2026-04-07.pdf, page: 9, quote: "Unrealized losses on investments at FYTPL i (11,308,115) (6,108,755)"}
+- {period: FY2025, item: Gain on right-of-use assets (lease terminations), amount: 1.096, unit: SAR m, pnl_line: not stated, recurring: false, source: 6017_JAHEZ/2025_Annual_filed2026-04-07.pdf, page: 11, quote: "Gain from right-of-use of assets (1,096,007) (315,155)"}
+- {period: FY2025, item: Loss on disposal of property and equipment, amount: 0.0016, unit: SAR m, pnl_line: not stated, recurring: false, source: 6017_JAHEZ/2025_Annual_filed2026-04-07.pdf, page: 11, quote: "Losses from disposal of fixed assets 1,599 4,507,708"}
+- {period: 9M2025, item: Unrealized gain on investments at FVTPL, amount: 0.903, unit: SAR m, pnl_line: Unrealized gain on investments at FVTPL, recurring: false, source: 6017_JAHEZ/2026_Q3_filed2026-11-17.pdf, page: 4, quote: "FVTPL 5 128,738 6,144,807 128,738 902,988"}
+- {period: 9M2025, item: Gain from disposal of right-of-use assets, amount: 0.092, unit: SAR m, pnl_line: not stated, recurring: false, source: 6017_JAHEZ/2026_Q3_filed2026-11-17.pdf, page: 6, quote: "Gain from disposal of right-of-use of assets (802,883) (92,347)"}
+- {period: 9M2026, item: Increase in fair value of investments at FVTPL, amount: 23.879, unit: SAR m, pnl_line: "Unrealized gain on investments at FVTPL (net 0.129 after the impairment below)", recurring: false, source: 6017_JAHEZ/2026_Q3_filed2026-11-17.pdf, page: 24, quote: "Changes in fair value 23,878,738 (11,308,115) 902,988"}
+- {period: 9M2026, item: Impairment loss on an investment at FVTPL, amount: 23.750, unit: SAR m, pnl_line: Unrealized gain on investments at FVTPL (netted), recurring: false, source: 6017_JAHEZ/2026_Q3_filed2026-11-17.pdf, page: 24, quote: "Impairment loss on investment (23,750,000) -- --"}
+- {period: 9M2026, item: Gain from disposal of right-of-use assets, amount: 0.803, unit: SAR m, pnl_line: not stated, recurring: false, source: 6017_JAHEZ/2026_Q3_filed2026-11-17.pdf, page: 6, quote: "Gain from disposal of right-of-use of assets (802,883) (92,347)"}
+- {period: 9M2026, item: Loss from disposal of property and equipment, amount: 0.455, unit: SAR m, pnl_line: not stated, recurring: false, source: 6017_JAHEZ/2026_Q3_filed2026-11-17.pdf, page: 6, quote: "Loss from disposal of property and equipment 454,638 --"}
+# Not one-offs under sector rules: goodwill impairment on Marn 11.78 (FY2025, IMPAIR_CF); credit losses (31.5 in FY2025); prior-year zakat
+# releases (in the zakat line, below PBT).
+- {period: FY2025, item: Goodwill impairment (Marn) - non-financial impairment, kept in IMPAIR_CF, amount: 11.780, unit: SAR m, pnl_line: Goodwill impairment, recurring: null, source: 6017_JAHEZ/2025_Annual_filed2026-04-07.pdf, page: 9, quote: "Goodwill impairment 5 (11,780,000) -", status: not a one-off}
+restatements:
+- {period_restated: none, item: "No restatement of revenue or profit found. The 2026 Q2 XBRL tags for 31 December 2025 Islamic facilities and lease liabilities differ from the printed statements (tagging error, not a restatement; values kept from the FY2025 annual)", from: null, to: null, unit: SAR m, reason: XBRL tagging, source: 6017_JAHEZ/2026_Q2_filed2026-08-16.pdf, page: 4, quote: null, status: not found}
+significant_events:
+- {date: '2022-01-05', event: "Listing on the Parallel Market (Nomu), code 9526; capital raised from SAR 96m to SAR 104.9m in the offering (net proceeds 749.1)", financial_effect: equity +749.1, source: 6017_JAHEZ/2024_Annual_filed2025-03-17.pdf, page: 12, quote: "On 2 Jumadah II 1443H (corresponding to 5 January 2022), the Company’s shares were listed and started trading in the Parallel Market"}
+- {date: '2022-11-29', event: "Agreement to buy The Chefz (SAR 325m cash, SAR 325m in new shares, up to SAR 100m earn-out); extended to 31 October 2023; not completed and not mentioned in the FY2023 annual", financial_effect: none, source: 6017_JAHEZ/2023_Q2_filed2023-09-04.pdf, page: 28, quote: "On 5 Jumada I 1444H (corresponding to 29 November 2022), A purchase agreement was signed to acquire"}
+- {date: '2023-01-02', event: Marn acquired for SAR 60m, financial_effect: goodwill 62.354, source: 6017_JAHEZ/2023_Annual_filed2024-03-27.pdf, page: 54, quote: "On 2 January 2023, the Group completed the process and legal formalities of the acquisition of the entire"}
+- {date: '2023-12-26', event: SOL Company for Trading 35% acquired for SAR 5m (consolidated), financial_effect: "revenue +36.2 in FY2024", source: 6017_JAHEZ/2024_Annual_filed2025-03-17.pdf, page: 59, quote: "On 26 December 2023, the Group completed the process and legal formalities of the acquisition of 35% of"}
+- {date: '2024-12-10', event: Move to the Main Market (TASI) under code 6017, financial_effect: none, source: 6017_JAHEZ/2024_Annual_filed2025-03-17.pdf, page: 12, quote: "On 9 Jumadah II 1446 H (corresponding to 10 December 2024), the Company’s shares were listed and started trading in the main market"}
+- {date: '2025', event: "Tawarruq (Islamic) facility of SAR 150m drawn (SAIBOR-linked, repayable to 2033, secured on head-office land); DEBT 165.1 at end-2025", financial_effect: "finance costs rose; Tawarruq profit expense 3.8 in FY2025", source: 6017_JAHEZ/2025_Annual_filed2026-04-07.pdf, page: 42, quote: "During 2025, the group entered into an Islamic financing facility (Tawarruq) agreement amounting to SAR"}
+- {date: '2025-10-06', event: Snoonu (Qatar) 76.56% acquired, financial_effect: "cash 801.7 plus shares 34.6 and capital increase 75.0; goodwill 656.6; cash fell from 1,054.1 to 428.4", source: 6017_JAHEZ/2025_Annual_filed2026-04-07.pdf, page: 62, quote: "On October 6, 2025, the Group completed the legal formalities and procedures for the acquisition of a 76.56% stake in Snoonu Holding L.L.C."}
+- {date: '2025', event: Goodwill on Marn impaired, financial_effect: "impairment 11.78 (IMPAIR_CF)", source: 6017_JAHEZ/2025_Annual_filed2026-04-07.pdf, page: 9, quote: "Goodwill impairment 5 (11,780,000) -"}
+- {date: '2025-12-31', event: "Treasury shares 5,737,557 at year end (7,269,017): 1,000,000 bought, 2,531,460 reissued (1,538,460 to the Snoonu seller)", financial_effect: equity, source: 6017_JAHEZ/2025_Annual_filed2026-04-07.pdf, page: 43, quote: "Treasury shares at the end of the year 5,737,557 7,269,017"}
+- {date: '2026', event: "9M2026: an FVTPL investment was impaired by 23.75 while other holdings gained 23.88 (net +0.13)", financial_effect: one-offs offset, source: 6017_JAHEZ/2026_Q3_filed2026-11-17.pdf, page: 24, quote: "Impairment loss on investment (23,750,000) -- --"}
+audit_opinion:
+- {period: FY2022, opinion: unmodified (KPMG), emphasis_of_matter: none, source: 6017_JAHEZ/2022_Annual_filed2023-03-22.pdf, page: 3}
+- {period: FY2023, opinion: unmodified (KPMG), emphasis_of_matter: none, source: 6017_JAHEZ/2023_Annual_filed2024-03-27.pdf, page: 3}
+- {period: FY2024, opinion: unmodified (KPMG), emphasis_of_matter: none, source: 6017_JAHEZ/2024_Annual_filed2025-03-17.pdf, page: 3}
+- {period: FY2025, opinion: unmodified (KPMG), emphasis_of_matter: none, source: 6017_JAHEZ/2025_Annual_filed2026-04-07.pdf, page: 3}
+- {period: 9M2026, opinion: unmodified review conclusion (KPMG), emphasis_of_matter: none, source: 6017_JAHEZ/2026_Q3_filed2026-11-17.pdf, page: 2}
+kpis_in_filings:
+- {period: FY2022-9M2026, kpi: "Orders, GMV, active customers, restaurant partners or couriers", value: null, unit: count, source: 6017_JAHEZ/2025_Annual_filed2026-04-07.pdf, page: 51, status: not found}
+- {period: FY2025, kpi: Customer promotions and cash back as % of gross revenue (we calculate from p.51), value: 7.9, unit: '%', source: 6017_JAHEZ/2025_Annual_filed2026-04-07.pdf, page: 51}
+special_extractions:
+- name: FY2022 other drivers related expenses (G&A)
+  unit: SAR m
+  rows:
+  - {period: FY2022, total: 79.528, onboarding_salaries_non_recurring: 62.688, termination_governmental_charges: 16.840, source: 6017_JAHEZ/2022_Annual_filed2023-03-22.pdf, page: 39, note: "FY2023 annual p.44: no such expenses incurred in 2023"}
+- name: Finance income and costs
+  unit: SAR m
+  rows:
+  - {period: FY2025, finance_income: 33.560, finance_costs: 8.879, source: 6017_JAHEZ/2025_Annual_filed2026-04-07.pdf, page: 9, note: "Tawarruq profit expense 3.839 (p.42)"}
+  - {period: 9M2026, finance_income_on_short_term_deposits: 2.357, finance_costs: 17.264, source: 6017_JAHEZ/2026_Q3_filed2026-11-17.pdf, page: 4}
+open_questions:
+- Snoonu's own revenue for 9M2026 is not disclosed; the 9M2026 perimeter step (SAR 763m) is estimated from the outside-Kingdom segment and assumes Bahrain and Kuwait were flat.
+- The Snoonu note labels its full-period revenue (SAR 848.5m) 'from beginning of the period (15 October 2024)'; the period it covers is unclear, so it is not used as pro-forma revenue for FY2025.
+- The FY2024 and FY2025 annuals print an IFRS 3-style table for Joint Preparation Company for Meals (net liabilities SAR 18.4m; revenue 'from the acquisition date' SAR 17.7m), while note 34.1 says the purchase of the remaining 40% was an equity transaction for an already-consolidated subsidiary; we treat it as no perimeter change.
+- The FY2022 'other drivers related expenses' line (SAR 79.5m) mixes SAR 62.7m presented as non-recurring (one-off) and SAR 16.8m of termination charges not called non-recurring (kept in profit); if the whole line were treated as one-off, FY2022 EBITDA excluding one-offs would be SAR 16.8m higher.
+- Kuwait (dinar pegged to a basket) revenue is not split from Bahrain, so the currency effect cannot be sized, though it is likely small.
