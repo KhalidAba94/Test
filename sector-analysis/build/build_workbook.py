@@ -366,9 +366,11 @@ def build_overview(wb, ds, comp_sheets, cfg_all=None):
             "Net margin FY2025", "ROE FY2025", rt("Net debt / EBITDA FY2025 (REIT: LTV)"), "Net profit FY2025 (SAR m)",
             rt("Free cash flow FY2025 (SAR m; REIT: FFO)"), "Revenue growth 9M 2026", "Net profit 9M 2026 (SAR m)", "Net profit growth 9M 2026"]
     ytd_col = any(t in SHORT_YTD for S in ds.values() for t in S["tickers"])   # some year-to-date is not January to September
-    if ytd_col:
-        cols = cols + ["YTD period of the 9M 2026 columns"]
+    if ytd_col:   # some companies' year-to-date is not January-September: label M:O as YTD and give each row's period in P
+        cols = cols[:12] + ["Revenue growth YTD 2026", "Net profit YTD 2026 (SAR m)", "Net profit growth YTD 2026",
+                            "YTD period (columns M–O)"]
     header_row(ws, 5, cols)
+    ws.row_dimensions[5].height = 54   # room for three to four wrapped header lines
     tagw = {}   # columns widened to fit a tag
     r = 6
     for sector, S in ds.items():
@@ -434,7 +436,8 @@ def build_overview(wb, ds, comp_sheets, cfg_all=None):
                 g = gn.get({5: "REV|FY2025", 13: "REV|9M2026", 15: "NI_ATTR|9M2026"}.get(i, "-"))
                 if g and g.get("tag"):
                     tg += f' ({g["tag"]})'
-                    tagw[i] = max(tagw.get(i, 0), 7 + len(tg))
+                if tg:   # widen the column to fit a value plus its tag (period tags included)
+                    tagw[i] = max(tagw.get(i, 0), 9 + len(tg))
                 if fm and (lk or isinstance(v, (int, float))):
                     cell.number_format = fm if not tg else ";".join(f'{x}"{tg}"' for x in fm.split(";")) + f';@"{tg}"'
                 tips = (tip if i >= 13 else []) + ([g["text"]] if g else [])
@@ -452,7 +455,7 @@ def build_overview(wb, ds, comp_sheets, cfg_all=None):
             ws.cell(row=r, column=2).font = f(color="0563C1", underline="single", size=9)
             r += 1
     wide = any(g.get("tag") for c0 in (cfg_all or {}).values() if isinstance(c0, dict) for x in (c0.get("constituents") or {}).values() for g in (x.get("growth_notes") or {}).values())
-    for i, w in enumerate([22, 30, 8, 14, 12, 12, 14, 11, 11, 14, 13, 14, 12, 13, 18 if wide else 12] + ([30] if ytd_col else []), start=1):
+    for i, w in enumerate([22, 30, 8, 14, 12, 12, 14, 11, 11, 14, 13, 14, 12, 13, 18 if wide else 12] + ([42] if ytd_col else []), start=1):
         ws.column_dimensions[get_column_letter(i)].width = max(w, tagw.get(i, 0))   # a tagged column is widened to fit its tag
     ws.freeze_panes = "D6"
     ws.auto_filter.ref = f"A5:{get_column_letter(len(cols))}{r - 1}"
@@ -944,6 +947,25 @@ def build_sector(wb, sector, cfg, ds, narr, comp_sheets):
         chart_hdr = hdr
         r += 1
 
+    # rows feeding the 9M profit chart: tickers as labels (short, so they do not overlap), and companies with no 9M
+    # figure in the sector totals in either year left out (no empty categories)
+    p9 = ds["sector"]["all"][prof]["totals"]
+    no9m = [x for x in tickers if x in p9.get("9M2025", {}).get("missing", []) and x in p9.get("9M2026", {}).get("missing", [])]
+    r += 1
+    header_row(ws, r, [f"CHART: {prof} {yl} by ticker"] + periods, fill=SUB_FILL, color=BLACK)
+    ch2_hdr = r
+    r += 1
+    for x in tickers:
+        if x in no9m:
+            continue
+        ws.cell(row=r, column=1, value=str(x)).font = f(size=9)
+        for p in ("9M2025", "9M2026"):
+            src_cell = f"{pc[p]}{mat[prof][0] + tickers.index(x)}"
+            ws[f"{pc[p]}{r}"] = f'=IF(ISNUMBER({src_cell}),{src_cell},"")'
+            ws[f"{pc[p]}{r}"].number_format = NUM
+        r += 1
+    ch2_last = r - 1
+
     def rng(m, p, exclude=None):
         a, b = mat[m]
         col = pc[p]
@@ -982,8 +1004,26 @@ def build_sector(wb, sector, cfg, ds, narr, comp_sheets):
         return f"SUMPRODUCT({mask},{WR})/{wtot(excl)}"
 
     def totals_block(r, label, excl=None):
-        r = section(ws, r, label, 12)
-        header_row(ws, r, ["", "FY2022", "FY2023", "FY2024", "FY2025", "CAGR 2022–25", "", f"{yl} 2025", f"{yl} 2026", "YTD change", "Companies (FY2025)"])
+        # visible notes beside the main table (the 9M drivers and the bases behind a row), from the sector narrative
+        tnotes = {} if excl else (narr.get("table_notes") or {})
+        r = section(ws, r, label, 16 if tnotes else 12)
+        header_row(ws, r, ["", "FY2022", "FY2023", "FY2024", "FY2025", "CAGR 2022–25", "", f"{yl} 2025", f"{yl} 2026", "YTD change", "Companies (FY2025)"]
+                   + (["Notes: 9M drivers and bases"] if tnotes else []))
+        if tnotes:
+            for col in "MNOP":
+                ws.column_dimensions[col].width = 12
+                ws[f"{col}{r}"].fill = HDR_FILL
+            ws.merge_cells(start_row=r, start_column=12, end_row=r, end_column=16)
+
+        def side_note(r1, r2, text):
+            ws.merge_cells(start_row=r1, start_column=12, end_row=r2, end_column=16)
+            c = ws.cell(row=r1, column=12, value=client_text(text))
+            c.alignment = Alignment(wrap_text=True, vertical="top")
+            c.font = f(size=9)
+            # about 66 characters per line across L:P (width 60) at 9pt; 12pt per line, shared by the merged rows
+            per = max(15, -(-(12 * -(-len(text) // 66) + 3) // (r2 - r1 + 1)))
+            for rr in range(r1, r2 + 1):
+                ws.row_dimensions[rr].height = max(ws.row_dimensions[rr].height or 15, per)
         r += 1
         cols = {"FY2022": "B", "FY2023": "C", "FY2024": "D", "FY2025": "E", "9M2025": "H", "9M2026": "I"}
         out = {}
@@ -1047,6 +1087,8 @@ def build_sector(wb, sector, cfg, ds, narr, comp_sheets):
                 ws[f"J{vr}"].comment = Comment(tnote, "analysis")
             ws[f"J{vr}"].fill = YTD_FILL
             ws[f"I{r}"].fill = YTD_FILL
+            if tnotes.get(m):
+                side_note(vr, r, tnotes[m])
             r += 1
         # how many companies each top-line total covers (a short year or a missing filing leaves a company out)
         ws.cell(row=r, column=1, value=f"  companies in the {cfg['top_line_name'].lower()} total (of {nblock})").font = f(italic=True, size=9, color=GREY)
@@ -1113,6 +1155,8 @@ def build_sector(wb, sector, cfg, ds, narr, comp_sheets):
                                                       + ", ".join(ds["companies"][x]["name"] for x in rinfo["excluded"] if x in ds["companies"]), "analysis")
                 if p.startswith("9M"):
                     ws[f"{col}{r}"].fill = YTD_FILL
+            if tnotes.get(rk):
+                side_note(r, r, tnotes[rk])
             r += 1
         return r + 1, out
 
@@ -1150,16 +1194,40 @@ def build_sector(wb, sector, cfg, ds, narr, comp_sheets):
                 ws[f"{col}{r}"] = f'=IF({cov(f"--ISNUMBER({rng(m, p)})", None)}<0.75,"n.a.",{sh})'
                 ws[f"{col}{r}"].number_format = PCT
             r += 1
-        header_row(ws, r, [f"{lab}: contribution to {UNIT[0]} growth (pp)", "FY23 vs FY22", "FY24 vs FY23", "FY25 vs FY24", "", "", "", "", f"{yl}26 vs {yl}25"])
+        header_row(ws, r, [f"{lab}: contribution to {UNIT[0]} growth (pp; n.m. where {UNIT[0]} growth is n.m.)", "FY23 vs FY22", "FY24 vs FY23", "FY25 vs FY24", "", "", "", "", f"{yl}26 vs {yl}25"])
+        ws.cell(row=r, column=1).alignment = Alignment(wrap_text=True, vertical="center")
+        ws.row_dimensions[r].height = 26
         r += 1
         for t in tickers:
             ws.cell(row=r, column=1, value=ds["companies"][t]["name"]).font = f(size=9)
             for (cur, pri), col in zip(PAIRS, ("B", "C", "D", "I")):
                 i = row_of(m, t)
                 cr, prr = rng(m, cur), rng(m, pri)
+                base = f"SUMPRODUCT(--ISNUMBER({cr}),--ISNUMBER({prr}),{prr})"
+                now = f"SUMPRODUCT(--ISNUMBER({cr}),--ISNUMBER({prr}),{cr})"
+                # a contribution is a share of the matched prior total: with a prior total below SAR 10m or negative (or a
+                # negative current total) the sector growth is n.m. and the signs would reverse, so n.m. here too
                 ws[f"{col}{r}"] = (f'=IF({cov(f"--ISNUMBER({cr}),--ISNUMBER({prr})", None)}<0.75,"n.a.",IF(AND(ISNUMBER({pc[cur]}{i}),ISNUMBER({pc[pri]}{i})),'
-                                   f'({pc[cur]}{i}-{pc[pri]}{i})/SUMPRODUCT(--ISNUMBER({cr}),--ISNUMBER({prr}),{prr}),""))')
+                                   f'IF(OR({base}<10,{now}<0),"n.m.",({pc[cur]}{i}-{pc[pri]}{i})/{base}),""))')
                 ws[f"{col}{r}"].number_format = PCT
+            r += 1
+        if m == prof:   # the change in SAR m, which reads correctly whatever the sign of the base
+            r += 1
+            header_row(ws, r, [f"{lab}: change vs prior period (SAR m)", "FY23 vs FY22", "FY24 vs FY23", "FY25 vs FY24", "", "", "", "", f"{yl}26 vs {yl}25"])
+            r += 1
+            for t in tickers:
+                ws.cell(row=r, column=1, value=ds["companies"][t]["name"]).font = f(size=9)
+                for (cur, pri), col in zip(PAIRS, ("B", "C", "D", "I")):
+                    i = row_of(m, t)
+                    ws[f"{col}{r}"] = f'=IF(AND(ISNUMBER({pc[cur]}{i}),ISNUMBER({pc[pri]}{i})),{pc[cur]}{i}-{pc[pri]}{i},"")'
+                    ws[f"{col}{r}"].number_format = NUM
+                r += 1
+            ws.cell(row=r, column=1, value=f"{UNIT[0].capitalize()} (companies with both periods)").font = f(True, size=9)
+            for (cur, pri), col in zip(PAIRS, ("B", "C", "D", "I")):
+                cr, prr = rng(m, cur), rng(m, pri)
+                ws[f"{col}{r}"] = f"=SUMPRODUCT(--ISNUMBER({cr}),--ISNUMBER({prr}),{cr})-SUMPRODUCT(--ISNUMBER({cr}),--ISNUMBER({prr}),{prr})"
+                ws[f"{col}{r}"].number_format = NUM
+                ws[f"{col}{r}"].font = f(True, size=9)
             r += 1
         r += 1
     # HHI (not for a one-company group)
@@ -1191,6 +1259,14 @@ def build_sector(wb, sector, cfg, ds, narr, comp_sheets):
             r = para(ws, r, "• " + n)
     r += 1
     r = section(ws, r, "6. Charts (full years and 9M shown in separate charts)")
+    tt = ds["sector"]["all"][top]["totals"]
+    andj = lambda xs: xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + " and " + xs[-1]
+    gaps = [f'{p} leaves out {andj([ds["companies"][x]["name"] for x in tt[p]["missing"] if x in ds["companies"]])}' for p in FY if tt.get(p, {}).get("missing")]
+    ctext = (f"Coverage: the {cfg['top_line_name'].lower()} chart shows every company with figures in each year"
+             + (f" ({'; '.join(gaps)}), so its bars are not a matched sample; " if gaps else "; ")
+             + f"the growth rates in section 1 compare the same companies in each pair of periods. The {yl} profit chart labels companies by ticker "
+             + "(names in the Overview)" + (f" and leaves out {andj([ds['companies'][x]['name'] for x in no9m])}, " + ("which have" if len(no9m) > 1 else "which has") + f" no {yl} figures in the {UNIT[0]} totals" if no9m else "") + ".")
+    r = para(ws, r, ctext, color=GREY)
     chart_row = r
     # charts from calc block
     a, b = mat[top]
@@ -1213,14 +1289,14 @@ def build_sector(wb, sector, cfg, ds, narr, comp_sheets):
         ch.set_categories(Reference(ws, min_col=3, max_col=6, min_row=a - 1, max_row=a - 1))
     _fix_chart(ch); ch.height, ch.width = (9.5 if chart_src else 8), 16
     ws.add_chart(ch, f"A{chart_row}")
-    a2, b2 = mat[prof]
     ch2 = BarChart(); ch2.type = "col"; ch2.grouping = "clustered"
-    ch2.title = f"Net profit attributable: {yl} 2025 vs {yl} 2026 (partial year, SAR m)"
+    ch2.title = f"Net profit attributable by ticker: {yl} 2025 vs {yl} 2026 (partial year, SAR m)"
     for p, col in (("9M2025", 7), ("9M2026", 8)):
-        ref = Reference(ws, min_col=col, max_col=col, min_row=a2 - 1, max_row=b2)
+        ref = Reference(ws, min_col=col, max_col=col, min_row=ch2_hdr, max_row=ch2_last)
         ch2.add_data(ref, titles_from_data=True)
-    ch2.set_categories(Reference(ws, min_col=1, max_col=1, min_row=a2, max_row=b2))
+    ch2.set_categories(Reference(ws, min_col=1, max_col=1, min_row=ch2_hdr + 1, max_row=ch2_last))
     _fix_chart(ch2); ch2.height, ch2.width = 8, 16
+    ch2.x_axis.tickLblPos = "low"   # labels along the bottom, clear of negative bars
     ws.add_chart(ch2, f"G{chart_row}")
     ws.freeze_panes = "B5"
     return ws, sname

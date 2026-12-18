@@ -1,8 +1,9 @@
 ticker: '1213'
 headline: >-
   Naseej's revenue fell from SAR 280m in FY2022 to SAR 72.0m in FY2025 (36.4% a year) and by a further 82.0% to SAR 11.4m in 9M 2026;
-  the filings give no reason for the latest fall. Gross profit turned into losses of SAR 9.8m in FY2025 and SAR 12.7m in 9M 2026, and
-  the company lost money in every period, SAR 34.0m in FY2025 and SAR 30.1m in 9M 2026. Accumulated losses reached 86.2% of capital
+  the company's results announcements attribute the falls to lower production, caused by supply-chain and raw-material constraints in
+  FY2025 and by limited operating liquidity in 2026. Gross profit turned into losses of SAR 9.8m in FY2025 and SAR 12.7m in 9M 2026,
+  and the company lost money in every period, SAR 34.0m in FY2025 and SAR 30.1m in 9M 2026. Accumulated losses reached 86.2% of capital
   at end-2025 and equity was negative at 30 June 2026. A SAR 163.5m rights issue approved on 26 August 2026 left cash of SAR 156m and
   net cash of SAR 26.2m at 30 September 2026, but the reviewer qualified the Q2 and Q3 2026 conclusions because the going-concern uncertainty
   is not disclosed.
@@ -38,12 +39,14 @@ lfl_basis:
     that its euro exposure is immaterial. Exports were SAR 43.8m (15.6% of revenue) in FY2022, SAR 36.6m (14.1%) in FY2023, SAR 32.5m
     (16.5%) in FY2024 and SAR 12.0m (16.6%) in FY2025; the interims give no split. No foreign subsidiary, so no FX step.
   price_volume_support: >-
-    Not determinable. The filings give revenue for two segments (flooring and non-flooring), local and export sales, and cost of sales
-    by nature (raw materials, salaries, fuel and power). No square metres, tonnes, prices, capacity or utilisation.
+    Not determinable. The financial statements give revenue for two segments (flooring and non-flooring), local and export sales, and
+    cost of sales by nature (raw materials, salaries, fuel and power), but no square metres, tonnes, prices, capacity or utilisation.
+    The company's results announcements give the reason for the falls (lower production) but no volumes or prices either.
   confidence: >-
-    High for the bridge (no step found); Low for the drivers, because the filings give no volumes and no reason for the 2025-2026 fall
-    in sales.
-  uncertain: Why sales fell 63.4% in FY2025 and 82.0% in 9M 2026, and whether the factories are still producing at scale.
+    High for the bridge (no step found); Low for the drivers: the results announcements attribute the 2025-2026 falls to lower production,
+    but no volumes or prices are given.
+  uncertain: >-
+    How far production has fallen (no volumes are given) and whether it can recover now that the rights issue has brought in cash.
 price_volume:
 - period: FY2023 vs FY2022
   text: >-
@@ -58,8 +61,8 @@ price_volume:
 - period: FY2024 vs FY2023
   text: >-
     Revenue fell SAR 63.8m (-24.5%) to SAR 197m. Flooring fell 26.7% to SAR 172.8m and non-flooring 3.7% to SAR 23.9m; local sales fell
-    26.6% to SAR 164.3m and exports 11.3% to SAR 32.5m. Raw materials consumed fell to SAR 94.5m (SAR 140.5m), which points to lower
-    volumes, but none are given.
+    26.6% to SAR 164.3m and exports 11.3% to SAR 32.5m. Raw materials consumed fell to SAR 94.5m (SAR 140.5m); no volumes or prices
+    are given.
   basis: disclosed (segments, local and export, cost of sales by nature)
   confidence: High for the amounts
   source: 1213_NASEEJ/2025_Annual_filed2026-04-02.pdf p.50; 1213_NASEEJ/2024_Annual_filed2025-04-06.pdf p.50
@@ -70,24 +73,28 @@ price_volume:
   text: >-
     Revenue fell SAR 124.7m (-63.4%) to SAR 72.0m. Flooring fell 65.2% to SAR 60.1m and non-flooring 50.1% to SAR 11.9m; local sales
     fell to SAR 60.1m (SAR 164.3m) and exports to SAR 12.0m (SAR 32.5m). Raw materials consumed fell to SAR 26.3m (SAR 94.5m) and fuel
-    and power to SAR 3.9m (SAR 9.1m). The company sold SAR 11.5m of previously impaired stock (SAR 7.8m). The annual report gives no
-    reason for the fall.
-  basis: disclosed (segments, local and export, cost of sales by nature)
+    and power to SAR 3.9m (SAR 9.1m). The company sold SAR 11.5m of previously impaired stock (SAR 7.8m). Naseej's FY2025 results announcement
+    on the Saudi Exchange (no. 93947) attributes the decline to lower production caused by supply-chain and raw-material constraints;
+    neither it nor the annual report gives volumes or prices, so the split between volume and price is not determinable.
+  basis: >-
+    disclosed (segments, local and export; reason from the results announcement); price/volume split not determinable
   confidence: High for the amounts; cause not disclosed
-  source: 1213_NASEEJ/2025_Annual_filed2026-04-02.pdf p.44, p.50
+  source: >-
+    1213_NASEEJ/2025_Annual_filed2026-04-02.pdf p.44, p.50; Naseej's FY2025 results announcement on the Saudi Exchange (no. 93947)
   refs:
   - 1213-FY2025-REV
   - 1213-FY2024-REV
 - period: 9M2026 vs 9M2025
   text: >-
     Revenue fell SAR 51.9m (-82.0%) to SAR 11.4m: flooring SAR 9.8m (SAR 51.6m) and non-flooring SAR 1.7m (SAR 11.7m). Quarterly sales
-    were SAR 4.8m, SAR 3.6m and SAR 2.9m in Q1-Q3 2026, against SAR 26.2m, SAR 19.4m and SAR 17.7m a year earlier. The reviewer reports
-    that net sales declined by 82%; the interims give no reason (no stoppage, stock clearance or funding constraint is mentioned).
+    were SAR 4.8m, SAR 3.6m and SAR 2.9m in Q1-Q3 2026, against SAR 26.2m, SAR 19.4m and SAR 17.7m a year earlier. The company's H1
+    2026 and 9M 2026 results announcement (no. 99063) attribute the decline to lower production due to limited operating liquidity;
+    they give no volumes or prices, and the interim statements themselves give no reason.
   basis: disclosed (segments, quarterly sales); cause not disclosed
   confidence: High for the amounts
   source: >-
     1213_NASEEJ/2026_Q3_filed2026-11-09.pdf p.3, p.6, p.17; 1213_NASEEJ/2026_Q1_filed2026-05-06.pdf p.6; 1213_NASEEJ/2026_Q2_filed2026-08-13.pdf
-    p.6
+    p.6; Naseej's H1 2026 results announcement and 9M 2026 results announcement (no. 99063) on the Saudi Exchange
   refs:
   - 1213-9M2026-REV
   - 1213-9M2025-REV
@@ -104,7 +111,8 @@ profit_and_margin:
       to SAR 11.1m and zakat to SAR 26.4m, of which SAR 20.7m for earlier years, so the net loss widened to SAR 15.9m; net margin -6.1%;
       ROE -16.3%. Operating cash flow was SAR 29.2m (SAR -14.6m) as receivables and stock were run down, and debt fell 12.6% to SAR
       184m.
-    source: 1213_NASEEJ/2023_Annual_filed2024-03-27.pdf p.12 (income statement), p.14 (cash flow), p.45, p.47-49, p.51-52
+    source: >-
+      1213_NASEEJ/2023_Annual_filed2024-03-27.pdf p.12 (income statement), p.14 (cash flow), p.45, p.47-49, p.51-52
     refs:
     - 1213-FY2023-REV
     - 1213-FY2023-GP
@@ -322,7 +330,8 @@ developments:
     Buildings, machinery, furniture and vehicles with a cost of SAR 60.7m and a net book value of SAR 7.5m were sold for SAR 30.4m (gain
     SAR 23.0m), and management plans to sell more non-operational assets as part of restructuring its asset portfolio. A further SAR
     10.5m of assets was sold in 9M 2026 (gain SAR 7.5m).
-  source: 1213_NASEEJ/2025_Annual_filed2026-04-02.pdf p.14, p.18, p.41; 1213_NASEEJ/2026_Q3_filed2026-11-09.pdf p.8
+  source: >-
+    1213_NASEEJ/2025_Annual_filed2026-04-02.pdf p.14, p.18, p.41; 1213_NASEEJ/2026_Q3_filed2026-11-09.pdf p.8
 - date: '2025-12-31'
   category: event
   text: >-
@@ -363,10 +372,12 @@ what_it_means:
   why: >-
     Naseej's sales of carpets, rugs and yarn collapsed while factory costs fell more slowly, so each fall in sales cut deeper into gross
     profit. Losses ate the capital twice: a 2022 reduction absorbed SAR 102.7m, and by mid-2026 equity was negative again until the
-    rights issue. The filings do not say why sales fell.
+    rights issue. The company's results announcements attribute the falls in sales to lower production: in FY2025 because of supply-chain
+    and raw-material constraints, and in 2026 because of limited operating liquidity.
   uncertain: >-
-    Why sales fell and whether production can recover; how the rights-issue cash will be used (the reviewer had no supporting evidence
-    for management's plans); further sales of non-operational assets; and the remaining covenant position with banks.
+    Whether production can recover now that the rights issue has brought in cash; how the rights-issue cash will be used (the reviewer
+    had no supporting evidence for management's plans); further sales of non-operational assets; and the remaining covenant position
+    with banks.
 confidence_overall: Medium-Low
 data_notes:
 - >-
@@ -408,11 +419,11 @@ data_notes:
   was cleared in Q3 2023, when other income rose by SAR 4.5m including SAR 1.8m of disposal gains (2023 Q3 interim). If it was in finance
   cost, FY2023 operating income and EBITDA would be SAR 2.5m lower and it would not be a one-off.
 - >-
-  Expected credit losses and inventory provisions stay in EBITDA (sector rule): credit losses SAR 1.7m (FY2022), SAR -7.7m (FY2023),
-  SAR 0.4m (FY2024), SAR 4.1m (FY2025), SAR 0.4m (9M2025), SAR 2.6m (9M2026); the allowance was SAR 38.9m at end-2025 against gross
-  receivables of SAR 82.7m, with SAR 36.2m over three years old. Inventory provision releases of SAR 5.2m (9M2025) and SAR 1.1m (9M2026).
-  Zakat for earlier years (SAR 20.7m in FY2023) is inside the zakat charge, below operating income. IMPAIR_CF is nil: the FY2025 impairment
-  review of PP&E found no impairment.
+  Expected credit losses and inventory provisions stay in EBITDA (as for every company): credit losses SAR 1.7m (FY2022), SAR -7.7m
+  (FY2023), SAR 0.4m (FY2024), SAR 4.1m (FY2025), SAR 0.4m (9M2025), SAR 2.6m (9M2026); the allowance was SAR 38.9m at end-2025 against
+  gross receivables of SAR 82.7m, with SAR 36.2m over three years old. Inventory provision releases of SAR 5.2m (9M2025) and SAR 1.1m
+  (9M2026). Zakat for earlier years (SAR 20.7m in FY2023) is inside the zakat charge, below operating income. IMPAIR_CF is nil: the
+  FY2025 impairment review of PP&E found no impairment.
 - >-
   The FY2024 annual is fully scanned and the statement pages of the other filings are scanned; all were read by OCR and checked against
   printed totals. Short-term rent in cost of sales is small (SAR 1.4m in FY2023, SAR 1.1m in FY2024, SAR 1.2m in FY2025), below 5% of
