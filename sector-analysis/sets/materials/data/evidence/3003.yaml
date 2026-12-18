@@ -1,0 +1,341 @@
+# Evidence from City Cement Company filings. Facts only; page = physical PDF page; amounts in SAR m (the filings print SAR).
+# The primary statements of several filings are scanned (FY2022 annual p.8-10, 2026 Q3 interim p.4-7): read by OCR and checked against totals.
+ticker: '3003'
+company: City Cement Company
+perimeter_changes:
+- event: TerraFuel Company set up with Tadweer (51%) and Lichtenberg Middle East (19.6%, related party); City holds 29.4% through Green Solutions
+  type: new_subsidiary
+  date: '2023'
+  consideration: null
+  revenue_contribution: 0.0
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2023
+  unit: SAR m
+  source: 3003_CITY_CEMENT/2026_Q3_filed2026-11-10.pdf
+  page: 9
+  quote: participated in establishing TerraFuel Company, with a capital of 6,770,000 ⃀ and an ownership percentage of 29.4%
+  note: Equity-accounted (carrying value SAR 3.43m at end-2025, SAR 2.93m at 30 Sep 2026); produces alternative fuels from waste. No revenue in the group.
+- event: Naizak for Mining Company established (100%, mining services)
+  type: new_subsidiary
+  date: '2024-10-06'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2024
+  unit: SAR m
+  source: 3003_CITY_CEMENT/2025_Annual_filed2026-03-24.pdf
+  page: 12
+  quote: the subsidiary company "Naizak for Mining" was established—a limited liability company wholly owned (100%) by City Cement Company
+  note: No external revenue shown; the segment note has only cement sales and environmental services.
+- event: Partnership agreement with Next Generation SCM (50% joint venture) to process natural raw materials
+  type: new_subsidiary
+  date: '2024-10-08'
+  consideration: null
+  revenue_contribution: 0.0
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2024
+  unit: SAR m
+  source: 3003_CITY_CEMENT/2025_Annual_filed2026-03-24.pdf
+  page: 12
+  quote: On October 8, 2024, City Cement Company, through its subsidiary "Naizak for Mining," signed a partnership agreement with Next Generation SCM Company.
+  note: Equity-accounted joint venture. City lent it SAR 1.53m by end-2025 and SAR 7.65m by 30 Sep 2026 (FY2025 annual p.37; 2026 Q3 p.18). The 2026 Q3
+    interim (p.9) dates the agreement 8 October 2025.
+- event: Implementation agreement for an offer to all Umm Al-Qura Cement shareholders in exchange for new City shares (lapsed)
+  type: acquisition
+  date: '2024-10-24'
+  consideration: null
+  revenue_contribution: 0.0
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 3003_CITY_CEMENT/2025_Q3_filed2025-10-30.pdf
+  page: 18
+  quote: The period specified for fulfilling the conditions of the Implementation Agreement ended on 02/05/1447H (corresponding to 24/10/2025G) without
+    fulfilling the conditions
+  note: Announced 27 October 2024 under Article 26 of the Merger and Acquisition Regulations; no exchange ratio is given; no business combination took place.
+segments:
+- period: FY2024
+  segment: Cement sales
+  basis: operating
+  revenue: 520.836
+  profit: null
+  unit: SAR m
+  source: 3003_CITY_CEMENT/2025_Annual_filed2026-03-24.pdf
+  page: 36
+- period: FY2024
+  segment: Environmental services (in other income)
+  basis: operating
+  revenue: 2.025
+  profit: null
+  unit: SAR m
+  source: 3003_CITY_CEMENT/2025_Annual_filed2026-03-24.pdf
+  page: 35
+- period: FY2025
+  segment: Cement sales
+  basis: operating
+  revenue: 519.638
+  profit: null
+  unit: SAR m
+  source: 3003_CITY_CEMENT/2025_Annual_filed2026-03-24.pdf
+  page: 36
+- period: FY2025
+  segment: Environmental services (in other income)
+  basis: operating
+  revenue: 1.735
+  profit: null
+  unit: SAR m
+  source: 3003_CITY_CEMENT/2025_Annual_filed2026-03-24.pdf
+  page: 35
+- period: 9M2025
+  segment: Cement sales (before the 2026 re-presentation)
+  basis: operating
+  revenue: 385.249
+  profit: null
+  unit: SAR m
+  source: 3003_CITY_CEMENT/2025_Q3_filed2025-10-30.pdf
+  page: 15
+revenue_drivers:
+- period: FY2025
+  driver: All cement is sold in Saudi Arabia through distributors and individuals; no volumes, prices or capacity are printed
+  value: null
+  unit: SAR m
+  source: 3003_CITY_CEMENT/2025_Annual_filed2026-03-24.pdf
+  page: 34
+  quote: entirely through distributors and individuals, and the sales occur at a point in time
+- period: FY2025
+  driver: Promotions and discount loyalty in selling expenses
+  value: 9.392
+  unit: SAR m
+  source: 3003_CITY_CEMENT/2025_Annual_filed2026-03-24.pdf
+  page: 34
+  quote: Promotions and Discount Loyalty 9,392,239 6,830,471
+- period: FY2025
+  driver: Clinker inventory at year end (key audit matter)
+  value: 49.967
+  unit: SAR m
+  source: 3003_CITY_CEMENT/2025_Annual_filed2026-03-24.pdf
+  page: 4
+  quote: clinker by an amount of 49,966,987
+- period: FY2025
+  driver: 'Useful lives of machinery and buildings lengthened from November 2025: lower depreciation'
+  value: -5.859
+  unit: SAR m
+  source: 3003_CITY_CEMENT/2025_Annual_filed2026-03-24.pdf
+  page: 19
+  quote: (Decrease)/increase in depreciation expense (5,859,335) (35,156,010) (35,156,010) (35,156,010)
+- period: 9M2026
+  driver: Industrial Sector Competitiveness Program support for April-September 2026 (grid connection), booked as a reduction in cost of sales
+  value: 9.678
+  unit: SAR m
+  source: 3003_CITY_CEMENT/2026_Q3_filed2026-11-10.pdf
+  page: 20
+  quote: government support receivable of SAR 9,678,201 and a corresponding reduction in cost of sales have been recognized
+- period: FY2025
+  driver: Income from bank deposits (inside other income; our FIN_INC)
+  value: 15.821
+  unit: SAR m
+  source: 3003_CITY_CEMENT/2025_Annual_filed2026-03-24.pdf
+  page: 35
+  quote: Income from bank deposits 15,820,527 12,180,353
+one_offs:
+- period: FY2022
+  item: Gains on changes in fair value of investments at FVTPL (units in open local investment funds)
+  amount: 4.843119
+  unit: SAR m
+  pnl_line: Separate line in the income statement (note 12)
+  recurring: false
+  source: 3003_CITY_CEMENT/2022_Annual_filed2023-03-20.pdf
+  page: 8
+  quote: Gains on changes in fair value investments in equity instruments 12 4,843,119
+- period: FY2022
+  item: Gain on sale of property, plant and equipment
+  amount: 0.462629
+  unit: SAR m
+  pnl_line: Inside other income (cash-flow adjustment)
+  recurring: false
+  source: 3003_CITY_CEMENT/2022_Annual_filed2023-03-20.pdf
+  page: 10
+  quote: Gain on sale property, plant and equipment (462,629)
+- period: FY2023
+  item: Gains on changes in fair value of investments at FVTPL (units in open local investment funds)
+  amount: 6.255349
+  unit: SAR m
+  pnl_line: Separate line in the income statement (note 13)
+  recurring: false
+  source: 3003_CITY_CEMENT/2023_Annual_filed2024-02-20.pdf
+  page: 8
+  quote: Gains on changes in fair value investments in equity instruments 13 6,255,349
+- period: FY2024
+  item: Gains on changes in fair value of investments at FVTPL (units in open local investment funds)
+  amount: 8.73509
+  unit: SAR m
+  pnl_line: Separate line in the income statement (note 13)
+  recurring: false
+  source: 3003_CITY_CEMENT/2024_Annual_filed2025-03-10.pdf
+  page: 9
+  quote: Gains of changes in fair value of investments in financial instruments through profit or loss 13 8,735,090
+- period: FY2025
+  item: Gains on changes in fair value of investments at FVTPL (units in open local investment funds)
+  amount: 13.231816
+  unit: SAR m
+  pnl_line: Separate line in the income statement (note 13)
+  recurring: false
+  source: 3003_CITY_CEMENT/2025_Annual_filed2026-03-24.pdf
+  page: 8
+  quote: Gains of change in fair value 13,231,816
+- period: FY2025
+  item: Loss from sale of property, plant and equipment
+  amount: -0.373664
+  unit: SAR m
+  pnl_line: Separate line in the income statement (note 6)
+  recurring: false
+  source: 3003_CITY_CEMENT/2025_Annual_filed2026-03-24.pdf
+  page: 8
+  quote: (Losses) from sale of Property, plant and equipment 6 (373,664)
+- period: 9M2025
+  item: Gains on changes in fair value of investments at FVTPL (units in open local investment funds)
+  amount: 9.071122
+  unit: SAR m
+  pnl_line: Separate line in the income statement
+  recurring: false
+  source: 3003_CITY_CEMENT/2026_Q3_filed2026-11-10.pdf
+  page: 5
+  quote: Gains of changes in fair value of financial investments through profit or loss 16,491,611 9,071,122
+- period: 9M2025
+  item: Loss on disposal of property, plant and equipment
+  amount: -0.373664
+  unit: SAR m
+  pnl_line: Inside the income statement (cash-flow adjustment)
+  recurring: false
+  source: 3003_CITY_CEMENT/2026_Q3_filed2026-11-10.pdf
+  page: 7
+  quote: (Gain)/Loss from disposal of property, plant and equipment (775,179) 373,664
+- period: 9M2026
+  item: Gains on changes in fair value of investments at FVTPL (units in open local investment funds)
+  amount: 16.491611
+  unit: SAR m
+  pnl_line: Separate line in the income statement (note 9)
+  recurring: false
+  source: 3003_CITY_CEMENT/2026_Q3_filed2026-11-10.pdf
+  page: 5
+  quote: Gains of changes in fair value of financial investments through profit or loss 16,491,611
+- period: 9M2026
+  item: Gain on disposal of property, plant and equipment
+  amount: 0.775179
+  unit: SAR m
+  pnl_line: Inside other income, net (cash-flow adjustment)
+  recurring: false
+  source: 3003_CITY_CEMENT/2026_Q3_filed2026-11-10.pdf
+  page: 7
+  quote: (Gain)/Loss from disposal of property, plant and equipment (775,179)
+restatements:
+- period_restated: 9M2025
+  item: Revenue (sales)
+  from: 385.249
+  to: 379.936
+  unit: SAR m
+  reason: Promotions and discounts moved from selling expenses to a deduction from sales (note 16); operating profit unchanged
+  source: 3003_CITY_CEMENT/2026_Q3_filed2026-11-10.pdf
+  page: 17
+  quote: Certain comparative figures in the statement of profit or loss have been reclassified to conform with the presentation of the current period.
+- period_restated: 9M2025
+  item: Gross profit
+  from: 124.263
+  to: 118.293
+  unit: SAR m
+  reason: Same reclassification; cost of sales also rose by SAR 0.66m and G&A fell by SAR 1.0m
+  source: 3003_CITY_CEMENT/2026_Q3_filed2026-11-10.pdf
+  page: 5
+  quote: Sales 84,461,802 96,232,573 305,906,602 379,936,308
+significant_events:
+- date: '2024-10-24'
+  event: Implementation agreement for a share-exchange offer to all Umm Al-Qura Cement shareholders (announced 27 October 2024)
+  financial_effect: none; lapsed on 24 October 2025
+  source: 3003_CITY_CEMENT/2025_Q3_filed2025-10-30.pdf
+  page: 18
+  quote: under which the Company agreed to submit an offer to the shareholders of Umm Al- Qura Cement Company to acquire all shares
+- date: 2025-11
+  event: Useful lives of machinery (25 to 40 years) and buildings (30 to 40 years) lengthened prospectively
+  financial_effect: depreciation SAR 5.9m lower in FY2025 and SAR 35.2m a year lower in 2026-2028
+  source: 3003_CITY_CEMENT/2025_Annual_filed2026-03-24.pdf
+  page: 19
+  quote: (Decrease)/increase in depreciation expense (5,859,335) (35,156,010)
+- date: '2026-11-04'
+  event: Ministry of Industry and Mineral Resources confirmed retrospective support for April-September 2026 for grid connection projects (adjusting event)
+  financial_effect: SAR 9.68m receivable; cost of sales reduced
+  source: 3003_CITY_CEMENT/2026_Q3_filed2026-11-10.pdf
+  page: 20
+  quote: received confirmation from the Ministry of Industry and Mineral Resources regarding the retrospective reinstatement of support
+- date: '2026'
+  event: 'Dividends paid in 9M2026: SAR 70m for H2 2025 (20 April 2026) and SAR 56m for H1 2026 (3 September 2026)'
+  financial_effect: SAR 126.0m cash out
+  source: 3003_CITY_CEMENT/2026_Q3_filed2026-11-10.pdf
+  page: 18
+  quote: the Company distributed cash dividends amounting to ⃀ 70 million (⃀0.50 per share) relating to the second half of 2025
+audit_opinion:
+- period: FY2022
+  opinion: Unmodified (BDO Dr. Mohamed Al-Amri & Co.)
+  emphasis_of_matter: null
+  source: 3003_CITY_CEMENT/2022_Annual_filed2023-03-20.pdf
+  page: 3
+- period: FY2023
+  opinion: Unmodified (BDO Dr. Mohamed Al-Amri & Co.)
+  emphasis_of_matter: null
+  source: 3003_CITY_CEMENT/2023_Annual_filed2024-02-20.pdf
+  page: 3
+- period: FY2024
+  opinion: Unmodified (BDO Dr. Mohamed Al-Amri & Co.)
+  emphasis_of_matter: null
+  source: 3003_CITY_CEMENT/2024_Annual_filed2025-03-10.pdf
+  page: 3
+- period: FY2025
+  opinion: Unmodified (BDO Dr. Mohamed Al-Amri & Co.); key audit matters revenue recognition and clinker inventory
+  emphasis_of_matter: null
+  source: 3003_CITY_CEMENT/2025_Annual_filed2026-03-24.pdf
+  page: 3
+kpis_in_filings:
+- period: FY2025
+  kpi: Sales volumes, capacity, utilisation, average prices
+  value: not found
+  unit: count
+  source: 3003_CITY_CEMENT/2025_Annual_filed2026-03-24.pdf
+  page: 34
+- period: FY2025
+  kpi: FVTPL fund units held (not counted in cash)
+  value: 394.564
+  unit: SAR m
+  source: 3003_CITY_CEMENT/2025_Annual_filed2026-03-24.pdf
+  page: 30
+- period: 9M2026
+  kpi: FVTPL fund units held (not counted in cash)
+  value: 345.055
+  unit: SAR m
+  source: 3003_CITY_CEMENT/2026_Q3_filed2026-11-10.pdf
+  page: 4
+special_extractions:
+- item: 'FY2025 cash: balance-sheet cash 13.78 and short-term deposit 146.0; the cash flow and note 15 count 100.0 of the deposit as a cash equivalent (113.78)'
+  period: FY2025
+  amount: 113.777
+  unit: SAR m
+  source: 3003_CITY_CEMENT/2025_Annual_filed2026-03-24.pdf
+  page: 31
+  quote: Cash and cash equivalents at the end of the year 15 113,777,135 42,358,215
+- item: Bank-deposit income inside other income (FIN_INC)
+  period: FY2022-FY2025
+  amount: null
+  unit: SAR m
+  source: 3003_CITY_CEMENT/2025_Annual_filed2026-03-24.pdf
+  page: 35
+  quote: Income from bank deposits 15,820,527 12,180,353
+  note: FY2022 3.748 and FY2023 10.992 (FY2023 annual p.33); FY2024 12.180; FY2025 15.821. The 9M interims net other income without a breakdown.
+open_questions:
+- The 2026 Q3 interim (p.9) dates the Next Generation SCM agreement 8 October 2025; the FY2024 and FY2025 annuals and the 2025 Q3 interim say 8 October
+  2024. We use 2024.
+- '9M finance income is not printed: other income, net (SAR 5.3m in 9M2026, SAR 16.8m in 9M2025) has no breakdown, so bank-deposit income stays inside our
+  9M operating income.'
+- The FY2022 'provisions no longer required' of SAR 4.1m is only partly explained (SAR 3.6m inventory obsolescence released, FY2022 annual note 10); not
+  treated as a one-off.

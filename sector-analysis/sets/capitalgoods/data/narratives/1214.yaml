@@ -1,0 +1,316 @@
+ticker: '1214'
+headline: >-
+  Revenue rose from SAR 1,037m (FY2022) to SAR 1,416m (FY2024), then slipped 1.5% to SAR 1,395m in FY2025 and 1.5% to SAR 1,097m in
+  9M 2026, as HVAC sales fell while home appliances grew. The gross margin peaked at 25.7% in FY2023 and was 23.4% in 9M 2026. EBITDA
+  rose 15.5% to SAR 105m in FY2025 but fell 27.0% to SAR 56.1m in 9M 2026. Profit leans on the 49% LG Shaker associate, the maker of
+  the air conditioners Shaker sells (SAR 23.8m-38.0m a year and SAR 18.7m in 9M 2026, 30%-57% of pre-tax profit), so attributable profit
+  (SAR 81.7m in FY2025; SAR 35.7m in 9M 2026, -45.0%) moves with it. One-offs are below SAR 1m a year.
+lfl_basis:
+  definition_used: >-
+    Standard bridge on IFRS revenue as reported. All revenue is earned in Saudi Arabia and transactions are in riyals and US dollars,
+    so FX and hyperinflation are none identified. The two subsidiaries sold (EMS in November 2022, New Vision in May 2023) are discontinued
+    operations outside continuing revenue in both years, so perimeter is none identified until FY2025, when Ajeek Maintenance Service
+    (electronics repair) moved from a 49% associate to a 90% subsidiary; its revenue is not disclosed, so the FY2025/FY2024 perimeter
+    step is not determinable (the "all other" segment, after-sales services and logistics, rose from SAR 4.8m to SAR 12.8m). Ajeek is
+    consolidated in both 9M periods. No accounting change affected revenue; the FY2023 annual filed in July 2024 is a re-filing, not
+    a restatement. New capacity is not determinable. Organic growth therefore equals reported growth (+19.2%, +14.5%, -1.5%, -1.5%),
+    subject to the small Ajeek effect in FY2025.
+  perimeter_changes:
+  - event: Emirates Modern Systems (EMS, UAE, 74%) sold for SAR 14.5m
+    date: '2022-11-02'
+    effect: discontinued operation; outside continuing revenue
+    source: 1214_SHAKER/2023_Annual_filed2024-07-09.pdf p.53
+  - event: New Vision Company (60%) sold for SAR 27.5m
+    date: '2023-05-16'
+    effect: discontinued operation; outside continuing revenue in FY2022 and FY2023
+    source: 1214_SHAKER/2023_Annual_filed2024-07-09.pdf p.54-55
+  - event: 'Ajeek Maintenance Service: 49% associate became a 90% subsidiary'
+    date: 2025-Q1
+    effect: 'revenue not disclosed: not determinable for FY2025/FY2024; consolidated in both 9M periods'
+    source: 1214_SHAKER/2025_Annual_filed2026-03-01.pdf p.15, p.34; 1214_SHAKER/2025_Q1_filed2025-05-14.pdf p.8
+  capacity_changes:
+  - event: HVAC service revenue rose from SAR 19.6m (FY2023) to SAR 51.8m (FY2024) and SAR 147.2m (FY2025)
+    date: FY2024-FY2025
+    effect: new contracts not quantified (not determinable)
+    source: 1214_SHAKER/2025_Annual_filed2026-03-01.pdf p.44; 1214_SHAKER/2024_Annual_filed2025-02-26.pdf p.43
+  fx_exposure: >-
+    None identified: all revenue is generated in Saudi Arabia; purchases are mainly in US dollars (pegged) and euro purchases are immaterial.
+    The separate FX loss line (SAR 0.5m-2.0m a year) is kept in operating income.
+  price_volume_support: >-
+    Not determinable. The filings give revenue by segment (HVAC, home appliances, other) and by goods and services, but no units sold
+    or prices.
+  confidence: >-
+    High for FX, hyperinflation and accounting steps; Low for the FY2025 perimeter step (Ajeek not quantified); new capacity not determinable.
+  uncertain: Ajeeks revenue in FY2025; the split of HVAC revenue changes between volume and price.
+price_volume:
+- period: FY2023 vs FY2022
+  text: >-
+    Revenue rose SAR 199m (+19.2%): HVAC +18.1% to SAR 800m and home appliances +21.2% to SAR 436m. No units or prices are given.
+  basis: disclosed (segments); split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: >-
+    1214_SHAKER/2024_Annual_filed2025-02-26.pdf p.43; 1214_SHAKER/2023_Annual_filed2024-07-09.pdf p.42-44
+  refs:
+  - 1214-FY2023-REV
+  - 1214-FY2022-REV
+- period: FY2024 vs FY2023
+  text: >-
+    Revenue rose SAR 180m (+14.5%): HVAC +31.7% to SAR 1,053m (service revenue SAR 51.8m against SAR 19.6m), while home appliances fell
+    18.0% to SAR 358m.
+  basis: disclosed (segments, goods and services); split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 1214_SHAKER/2024_Annual_filed2025-02-26.pdf p.43
+  refs:
+  - 1214-FY2024-REV
+  - 1214-FY2023-REV
+- period: FY2025 vs FY2024
+  text: >-
+    Revenue fell SAR 20.9m (-1.5%): HVAC -6.6% to SAR 984m (goods SAR 837m against SAR 1,002m; services SAR 147m against SAR 51.8m),
+    home appliances +11.2% to SAR 398m and other services SAR 12.8m (SAR 4.8m).
+  basis: disclosed (segments, goods and services); split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 1214_SHAKER/2025_Annual_filed2026-03-01.pdf p.42, p.44
+  refs:
+  - 1214-FY2025-REV
+  - 1214-FY2024-REV
+- period: 9M 2026 vs 9M 2025
+  text: >-
+    Revenue fell SAR 16.9m (-1.5%): HVAC -6.0% to SAR 736m (goods SAR 611m against SAR 675m; services SAR 126m against SAR 108m), home
+    appliances +8.0% to SAR 349m and other services SAR 12.1m (SAR 7.9m).
+  basis: disclosed (segments, goods and services); split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 1214_SHAKER/2026_Q3_filed2026-11-05.pdf p.15
+  refs:
+  - 1214-9M2026-REV
+  - 1214-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: >-
+      Revenue +19.2% to SAR 1,236m, with both HVAC and home appliances up about a fifth. Gross profit +33.7% to SAR 318m; gross margin
+      25.7% (22.9%). Credit losses on receivables fell to SAR 1.4m (SAR 10.7m), which offset higher selling costs (SAR 134m against
+      SAR 108m). Our operating income more than doubled (+119.6%) to SAR 88.7m and EBITDA rose 84.8% to SAR 99.1m; EBITDA margin 8.0%.
+      The only one-off is a SAR 0.2m asset-sale gain (SAR 0.9m in FY2022); excluding them we calculate EBITDA rose 87.4% to SAR 98.9m.
+      Finance costs rose to SAR 51.5m (SAR 22.2m) with higher rates. The LG Shaker share rose to SAR 36.1m (SAR 23.8m), 49% of pre-tax
+      profit. Attributable profit +99.3% to SAR 65.4m, including SAR 1.5m from discontinued operations (New Vision); net margin 5.3%;
+      ROE 9.5%.
+    source: >-
+      1214_SHAKER/2024_Annual_filed2025-02-26.pdf p.9, p.11, p.41, p.43; 1214_SHAKER/2023_Annual_filed2024-07-09.pdf p.9, p.53-55; 1214_SHAKER/2022_Annual_filed2023-03-13.pdf
+      p.9, p.44
+    refs:
+    - 1214-FY2023-REV
+    - 1214-FY2022-REV
+    - 1214-FY2023-GP
+    - 1214-FY2023-OPINC
+    - 1214-FY2023-EBITDA_C
+    - 1214-FY2022-EBITDA_C
+    - 1214-FY2023-FIN_COST
+    - 1214-FY2023-SHARE_JV
+    - 1214-FY2023-PBT
+    - 1214-FY2023-NI_ATTR
+  - period: FY2024
+    driver: >-
+      Revenue +14.5% to SAR 1,416m on HVAC (+31.7%), while home appliances fell 18.0%. Gross profit +9.1% to SAR 347m; gross margin
+      24.5%: HVAC gross profit rose to SAR 284m (SAR 231m) but home-appliance gross profit fell to SAR 59.8m (SAR 87.0m). Credit losses
+      rose to SAR 14.3m (SAR 1.4m) and G&A to SAR 115m (SAR 95.6m). Our operating income fell 9.3% to SAR 80.5m and EBITDA 8.1% to SAR
+      91.0m; EBITDA margin 6.4%. One-offs: a SAR 0.4m FVTPL gain and a SAR 0.75m write-off of an FVOCI equity investment; excluding
+      them we calculate EBITDA fell 7.6% to SAR 91.3m. Finance costs fell to SAR 32.9m as debt fell to SAR 271m (SAR 397m). The LG Shaker
+      share was SAR 38.0m (44% of pre-tax profit) and zakat fell to SAR 4.0m. Attributable profit +24.7% to SAR 81.6m; net margin 5.8%;
+      ROE 10.8%. Operating cash flow was SAR 161m (SAR 20.8m), helped by SAR 133m more trade payables.
+    source: 1214_SHAKER/2024_Annual_filed2025-02-26.pdf p.9, p.11, p.41, p.43-44
+    refs:
+    - 1214-FY2024-REV
+    - 1214-FY2024-GP
+    - 1214-FY2024-OPINC
+    - 1214-FY2024-EBITDA_C
+    - 1214-FY2024-FIN_COST
+    - 1214-FY2024-SHARE_JV
+    - 1214-FY2024-PBT
+    - 1214-FY2024-ZAKAT_TAX
+    - 1214-FY2024-NI_ATTR
+    - 1214-FY2024-CFO
+    - 1214-FY2024-DEBT
+  - period: FY2025
+    driver: >-
+      Revenue -1.5% to SAR 1,395m: HVAC goods fell to SAR 837m (SAR 1,002m) while HVAC services rose to SAR 147m and home appliances
+      +11.2%. Gross profit was flat at SAR 347m; gross margin 24.9%: home-appliance gross profit rose to SAR 86.4m (SAR 59.8m) and HVAC
+      fell to SAR 257m (SAR 284m). Cost of sales includes a SAR 8.7m inventory impairment (SAR 1.8m); credit losses were SAR 11.8m (SAR
+      14.3m) and selling costs fell to SAR 135m (SAR 141m). Our operating income rose 8.0% to SAR 86.9m and EBITDA 15.5% to SAR 105m,
+      helped by higher depreciation (SAR 18.3m against SAR 10.6m); EBITDA margin 7.5%. One-offs: a SAR 0.5m FVTPL gain and a SAR 0.03m
+      right-of-use loss; excluding them we calculate EBITDA rose 14.6% to SAR 105m. Finance costs fell to SAR 26.1m. The LG Shaker share
+      fell to SAR 26.6m (SAR 38.0m), 30% of pre-tax profit, although LG Shakers own profit fell only 3% to SAR 64.8m. Attributable profit
+      +0.2% to SAR 81.7m; net margin 5.9%; ROE 9.9%. Operating cash flow was -SAR 124m as inventories rose to SAR 428m (SAR 336m) and
+      receivables to SAR 499m (SAR 430m); debt rose to SAR 478m.
+    source: 1214_SHAKER/2025_Annual_filed2026-03-01.pdf p.11, p.13, p.34-35, p.42, p.44-45
+    refs:
+    - 1214-FY2025-REV
+    - 1214-FY2025-GP
+    - 1214-FY2025-OPINC
+    - 1214-FY2025-EBITDA_C
+    - 1214-FY2025-DA_CF
+    - 1214-FY2025-FIN_COST
+    - 1214-FY2025-SHARE_JV
+    - 1214-FY2025-PBT
+    - 1214-FY2025-NI_ATTR
+    - 1214-FY2025-CFO
+    - 1214-FY2025-DEBT
+  - period: 9M2026
+    driver: >-
+      Revenue -1.5% to SAR 1,097m: HVAC -6.0% to SAR 736m, home appliances +8.0% to SAR 349m. Gross profit -8.0% to SAR 257m; gross
+      margin 23.4% (25.0%), as HVAC gross profit fell to SAR 181m (SAR 207m). Selling costs rose to SAR 122m (SAR 107m), G&A fell to
+      SAR 87.4m (SAR 97.8m, including SAR 2.5m for the new employee share plan in 9M 2026), credit losses were SAR 7.8m (SAR 9.1m) and
+      the inventory impairment SAR 3.1m (SAR 7.6m). Our operating income fell 38.0% to SAR 40.4m and EBITDA 27.0% to SAR 56.1m; EBITDA
+      margin 5.1% (6.9%). There were no one-offs in 9M 2026; 9M 2025 had a SAR 0.6m FVTPL loss and a SAR 0.03m right-of-use loss, so
+      excluding them we calculate EBITDA fell 27.6%. Finance costs were SAR 18.3m (SAR 17.7m). The LG Shaker share fell to SAR 18.7m
+      (SAR 22.1m) but was 46% of pre-tax profit. Attributable profit -45.0% to SAR 35.7m; net margin 3.3%; ROE 5.5% (annualised). Operating
+      cash flow turned to +SAR 173m as inventories fell by SAR 160m, and debt fell to SAR 313m.
+    source: 1214_SHAKER/2026_Q3_filed2026-11-05.pdf p.5, p.7, p.11-12, p.15-17, p.21
+    refs:
+    - 1214-9M2026-REV
+    - 1214-9M2025-REV
+    - 1214-9M2026-GP
+    - 1214-9M2026-OPINC
+    - 1214-9M2026-EBITDA_C
+    - 1214-9M2025-EBITDA_C
+    - 1214-9M2026-FIN_COST
+    - 1214-9M2026-SHARE_JV
+    - 1214-9M2026-PBT
+    - 1214-9M2026-NI_ATTR
+    - 1214-9M2026-CFO
+    - 1214-9M2026-DEBT
+  one_offs:
+  - item: Gain on disposal of property and equipment
+    period: FY2022
+    amount_sar_m: 0.855
+    line: Other income (note 22)
+    source: 1214_SHAKER/2022_Annual_filed2023-03-13.pdf p.44, p.11
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of property and equipment
+    period: FY2023
+    amount_sar_m: 0.221
+    line: Other income (note 22)
+    source: 1214_SHAKER/2024_Annual_filed2025-02-26.pdf p.43, p.11
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Unrealised gain on investments at FVTPL (Al Rajhi Awaeed Fund and Tadawul shares)
+    period: FY2024
+    amount_sar_m: 0.434
+    line: Separate line above income from operations
+    source: 1214_SHAKER/2024_Annual_filed2025-02-26.pdf p.9, p.11
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Impairment loss on equity investment at FVOCI (loss)
+    period: FY2024
+    amount_sar_m: 0.75
+    line: Not named; cash-flow add-back to income before zakat
+    source: 1214_SHAKER/2024_Annual_filed2025-02-26.pdf p.11, p.8
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Unrealised gain on investments at FVTPL
+    period: FY2025
+    amount_sar_m: 0.5
+    line: Separate line above income from operations
+    source: 1214_SHAKER/2025_Annual_filed2026-03-01.pdf p.11, p.36
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Loss on disposal of right-of-use assets (loss)
+    period: FY2025
+    amount_sar_m: 0.034
+    line: Not named; cash-flow adjustment
+    source: 1214_SHAKER/2025_Annual_filed2026-03-01.pdf p.13
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Unrealised loss on investments at FVTPL (loss)
+    period: 9M2025
+    amount_sar_m: 0.589
+    line: Separate line above income from operations
+    source: 1214_SHAKER/2026_Q3_filed2026-11-05.pdf p.5, p.7
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Loss on disposal of right-of-use assets (loss)
+    period: 9M2025
+    amount_sar_m: 0.034
+    line: Not named; cash-flow adjustment
+    source: 1214_SHAKER/2026_Q3_filed2026-11-05.pdf p.7
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+developments:
+- date: '2022-05-15'
+  category: financing
+  text: >-
+    The EGM cut capital from SAR 630m to SAR 482.3m to absorb SAR 147.7m of accumulated losses (completed 19 June 2022).
+  source: 1214_SHAKER/2025_Annual_filed2026-03-01.pdf p.14
+- date: 2022-11-02 / 2023-05-16
+  category: M&A
+  text: >-
+    Sold Emirates Modern Systems (UAE, 74%) for SAR 14.5m and New Vision (60%) for SAR 27.5m; both are discontinued operations (results
+    SAR 3.1m in FY2022 and SAR 1.5m in FY2023).
+  source: 1214_SHAKER/2023_Annual_filed2024-07-09.pdf p.53-55
+- date: 2024-03-05 / 2024-07-09
+  category: event
+  text: >-
+    The FY2023 annual (audit report 5 March 2024) was filed again on 9 July 2024 with the same figures; it is not a restatement.
+  source: 1214_SHAKER/2023_Annual_filed2024-07-09.pdf p.7, p.13
+- date: '2024-05-19'
+  category: financing
+  text: >-
+    Bonus issue of 1 share for every 6.637685 raised capital from SAR 482.3m to SAR 555m, and SAR 71.7m of reserves moved to retained
+    earnings.
+  source: 1214_SHAKER/2025_Annual_filed2026-03-01.pdf p.14
+- date: 2025-Q1
+  category: M&A
+  text: >-
+    Ajeek Maintenance Service (electronics repair) became a 90% subsidiary from a 49% associate; terms not disclosed.
+  source: 1214_SHAKER/2025_Annual_filed2026-03-01.pdf p.15; 1214_SHAKER/2025_Q1_filed2025-05-14.pdf p.8
+- date: '2025-05-18'
+  category: financing
+  text: 'First dividend in the period: SAR 27.75m (SAR 0.5 a share) for FY2024.'
+  source: 1214_SHAKER/2026_Q3_filed2026-11-05.pdf p.8
+- date: '2026-01-08'
+  category: financing
+  text: >-
+    Bonus issue raised capital from SAR 555m to SAR 677.1m from retained earnings; 1.11m of the new shares fund an employee share option
+    plan (SAR 2.5m expense in 9M 2026). The FVTPL fund and shares were sold in January 2026 for SAR 11.2m.
+  source: 1214_SHAKER/2026_Q3_filed2026-11-05.pdf p.8, p.21; 1214_SHAKER/2025_Annual_filed2026-03-01.pdf p.53
+what_it_means:
+  improved: >-
+    Revenue grew 36.5% from FY2022 to FY2024 and the gross margin rose from 22.9% to 25.7% in FY2023; HVAC services grew from SAR 19.6m
+    (FY2023) to SAR 147m (FY2025) and home appliances recovered to SAR 398m in FY2025. Debt fell from SAR 544m (FY2022) to SAR 271m
+    (FY2024), and net debt to EBITDA from 9.2x to 2.9x.
+  weakened: >-
+    Since FY2024 HVAC goods sales have fallen (SAR 1,002m to SAR 837m in FY2025; -6.0% for the segment in 9M 2026), the gross margin
+    was 23.4% in 9M 2026 and EBITDA fell 27.0%. Working capital swings are large: operating cash flow was -SAR 124m in FY2025, and debt
+    rose back to SAR 478m before falling to SAR 313m in September 2026.
+  why: >-
+    Shaker distributes LG air conditioners and appliances and buys most of its HVAC goods from LG Shaker (SAR 646m in FY2025). Its own
+    operating margin is thin, so the 49% LG Shaker share (SAR 23.8m-38.0m a year, 30%-57% of pre-tax profit) decides much of net profit;
+    that share fell from SAR 38.0m (FY2024) to SAR 26.6m (FY2025).
+  uncertain: >-
+    Ajeeks contribution; why Shakers share of LG Shaker profit fell much more than LG Shakers own profit in FY2025 (the filing points
+    only to unrealised-profit eliminations); HVAC demand depends on the summer season.
+confidence_overall: Medium
+data_notes:
+- >-
+  The FY2023 annual in the archive was filed on 9 July 2024 but carries the audit report of 5 March 2024 and board approval of 27 February
+  2024 (FY2023 annual p.7, p.13); its figures equal the first filing and the FY2024 comparatives. It is a re-filing, not a restatement.
+  EPS is SAR 1.36 before the 2024 bonus issue and SAR 1.18 after it.
+- >-
+  DEBT is bank borrowings only; stage A removed the current lease liability that earlier figures included (FY2022 SAR 6.1m to 9M 2026
+  SAR 8.0m). LEASE_LIAB is shown separately and is in net debt. Borrowings are short-term Murabaha/Tawarruq facilities (SAR 1,481.7m
+  facilities, SAR 985.5m unused at 30 September 2026).
+- >-
+  Operating cash flow is after finance costs paid (SAR 50.8m FY2023, SAR 32.1m FY2024, SAR 24.8m FY2025, SAR 18.3m 9M 2026) and zakat
+  paid. Finance costs include bank charges (SAR 8.7m FY2024, SAR 4.5m FY2025) and, from FY2025, end-of-service interest (SAR 1.5m).
+  The FY2025 annual finance-cost note (p.45) prints the FY2023 breakdown as its 2024 column (total SAR 51.5m against SAR 32.9m on the
+  face). There is no finance income.
+- >-
+  LG Shaker (49%, maker of air conditioners) is equity-accounted and outside our operating income: share of profit SAR 23.8m, 36.1m,
+  38.0m, 26.6m (FY2022-FY2025), SAR 22.1m and 18.7m (9M 2025, 9M 2026). Shakers share differs from 49% of LG Shakers profit because
+  unrealised profit on goods Shaker still holds is eliminated. Carrying amount SAR 548.8m at 30 September 2026, including goodwill of
+  SAR 312.0m. LG Shaker paid a dividend of SAR 36.75m in December 2023 and none since.
+- >-
+  EBITDA excluding one-offs (we calculate): FY2022 SAR 52.8m, FY2023 SAR 98.9m, FY2024 SAR 91.3m, FY2025 SAR 104.7m, 9M 2025 SAR 77.5m,
+  9M 2026 SAR 56.1m. Net profit is not adjusted because the zakat effect is not disclosed.
+- >-
+  Kept in EBITDA: credit losses on receivables (SAR 10.7m FY2022, 1.4m FY2023, 14.3m FY2024, 11.8m FY2025, 9.1m 9M 2025, 7.8m 9M 2026),
+  inventory impairments in cost of sales (SAR 4.5m FY2023, 1.8m FY2024, 8.7m FY2025, 7.6m 9M 2025, 3.1m 9M 2026) and the FX loss line
+  (SAR 2.0m FY2022 to SAR 0.9m 9M 2026), which is not split by balance. IMPAIR_CF is nil from FY2024 and not printed for FY2022-FY2023.
+- >-
+  Discontinued operations (EMS, New Vision) are below profit before zakat: results SAR 3.1m (FY2022) and SAR 1.5m (FY2023), which is
+  why net profit exceeds continuing profit in those years.
+- >-
+  Source quality: the FY2022 and FY2023 annuals are fully scanned and the primary statements of the FY2024 and FY2025 annuals are images
+  (read by OCR and checked against printed totals). All four annual opinions (PwC) are unmodified with no emphasis of matter.

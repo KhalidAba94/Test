@@ -1,0 +1,793 @@
+# Evidence from Raydan Food Company filings. Facts only; page = physical PDF page; amounts in SAR m unless a unit says otherwise (the filings print SAR).
+ticker: '6012'
+company: Raydan Food Company (Ridan Company Food in the FY2025 annual)
+perimeter_changes:
+- event: Egyptian branches sold to Al-Raya Limited Company for Restaurants; Egyptian operations shown as discontinued in 2021 (sales 5.5 in 2021, nil in FY2022)
+  type: disposal
+  date: '2021-09-29'
+  consideration: 1.3
+  revenue_contribution: 0.0
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2022
+  unit: SAR m
+  source: 6012_RAYDAN/2022_Annual_filed2023-04-06.pdf
+  page: 37
+  quote: sell the assets of the branches of Raydan Food Group in the Arab Republic of Egypt for EGP 5.7 million, equivalent to SR 1.3 million
+  note: Before the analysis period; the Egyptian subsidiary (99%, later 100%) had no revenue in FY2022-FY2024 (discontinued sales nil in FY2022, p37). The FY2025 annual says franchise operations in Egypt continue (p66).
+- event: Purchase of the remaining non-controlling interest (SAR 3,452 of equity) in a subsidiary
+  type: acquisition
+  date: '2023'
+  consideration: null
+  revenue_contribution: 0.0
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2023
+  unit: SAR m
+  source: 6012_RAYDAN/2023_Annual_filed2024-04-02.pdf
+  page: 11
+  quote: Acquisition of non-controlling interests -- - 3,452 - 3,452 (3,452) -
+  note: No change in what was consolidated; NCI nil from FY2023.
+- event: Egyptian subsidiary (Raydan Egypt Kitchens and Restaurants, capital EGP 50,000) placed under liquidation and deconsolidated; FY2025 statements are stand-alone
+  type: deconsolidation
+  date: '2025-01-07'
+  consideration: null
+  revenue_contribution: 0.0
+  profit_contribution: -0.014139
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 6012_RAYDAN/2025_Annual_filed2026-04-09.pdf
+  page: 57
+  quote: presented on a stand-alone basis for the year ended 31 December, 2025, as the Company lost control over Ridan Egypt Restaurants and Kitchens Company
+  note: Board decision in January 2025 "to avoid foreign currency losses" (p57). No revenue. The FY2024 comparative shows the subsidiary costs (G&A 475,779 and finance costs 150,411) as "Liquidation deficit of a subsidiary" (626,190); FY2025 shows the change in liquidation liabilities (14,139). Liabilities at the liquidation date 438,619; net deficit 452,758 at 31 December 2025. The translation reserve of 279,728 was moved to accumulated losses, not through profit (p11).
+- event: Twelve branches exited under the 2026 restructuring plan (Al-Haramain, Al-Tayseer, Al-Zaydi, Al-Madinah 2, Al-Waziriyah, Al-Samer, Al-Shara'i, Al-Sanabel, Al-Majed, Al-Hamdaniyah, Riyadh Plan, Abhur) and Jabal Omar branch held for sale; all shown as discontinued operations
+  type: discontinued
+  date: '2026'
+  consideration: 10.149216
+  revenue_contribution: 7.95629
+  profit_contribution: -16.348214
+  pro_forma_revenue: null
+  period: 9M2026
+  unit: SAR m
+  source: 6012_RAYDAN/2026_Q3_filed2026-11-18.pdf
+  page: 24
+  quote: management exited and disposed of several branches during the period (Note 4), while Jabal Omar Branch was disposed of during the subsequent period.
+  note: 'Consideration = selling price of PP&E disposed of in 9M2026 (note 4/10, p18), including the Heraa sale and leaseback (8.0). Discontinued revenue 9M2025 33.7 (re-presented); 9M2025 revenue 94.4 as first reported, 60.7 continuing (p5, p35). Discontinued result 9M2026: PP&E disposal loss (17,864,421), operating results (4,042,454), lease derecognition gain 5,539,426, change in liquidation liabilities 19,235.'
+- event: Jabal Omar branch franchised to New Supply Trading Establishment for two years with sale of the branch assets; held for sale at 30 September 2026, control passed on 24 October 2026
+  type: discontinued
+  date: '2026-09-09'
+  consideration: 3.45
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: 9M2026
+  unit: SAR m
+  source: 6012_RAYDAN/2026_Q3_filed2026-11-18.pdf
+  page: 40
+  quote: Jabal Omar Branch for two years, together with the sale of the branch's assets for total consideration of SAR 3,450,000 inclusive of value added tax.
+  note: Consideration includes VAT. Net carrying amount held for sale 2,809,949 (p19). Jabal Omar Development Company approval to transfer the lease not yet obtained.
+segments:
+- period: FY2022
+  segment: Traditional meals
+  basis: operating
+  revenue: 148.956869
+  profit: -24.017713
+  unit: SAR m
+  source: 6012_RAYDAN/2023_Annual_filed2024-04-02.pdf
+  page: 52
+  note: Profit = segment net loss as printed.
+- period: FY2022
+  segment: Catering services
+  basis: operating
+  revenue: 7.481997
+  profit: 1.870499
+  unit: SAR m
+  source: 6012_RAYDAN/2023_Annual_filed2024-04-02.pdf
+  page: 52
+- period: FY2022
+  segment: Other segments
+  basis: operating
+  revenue: 2.738737
+  profit: -2.474325
+  unit: SAR m
+  source: 6012_RAYDAN/2023_Annual_filed2024-04-02.pdf
+  page: 52
+- period: FY2023
+  segment: Traditional meals
+  basis: operating
+  revenue: 146.174675
+  profit: -39.265779
+  unit: SAR m
+  source: 6012_RAYDAN/2024_Annual_filed2025-04-18.pdf
+  page: 56
+  note: FY2024 annual figures; the FY2023 annual (p52) shows the same revenue and a net loss of 31.0 for this segment (different expense allocation).
+- period: FY2023
+  segment: Catering services
+  basis: operating
+  revenue: 27.772535
+  profit: 6.943134
+  unit: SAR m
+  source: 6012_RAYDAN/2024_Annual_filed2025-04-18.pdf
+  page: 56
+- period: FY2023
+  segment: Other segments
+  basis: operating
+  revenue: 3.426524
+  profit: 1.433479
+  unit: SAR m
+  source: 6012_RAYDAN/2024_Annual_filed2025-04-18.pdf
+  page: 56
+- period: FY2024
+  segment: Traditional meals
+  basis: operating
+  revenue: 142.620441
+  profit: -72.59791
+  unit: SAR m
+  source: 6012_RAYDAN/2024_Annual_filed2025-04-18.pdf
+  page: 56
+- period: FY2024
+  segment: Catering services
+  basis: operating
+  revenue: 11.019314
+  profit: -1.770329
+  unit: SAR m
+  source: 6012_RAYDAN/2024_Annual_filed2025-04-18.pdf
+  page: 56
+- period: FY2024
+  segment: Other segments
+  basis: operating
+  revenue: 1.728005
+  profit: 1.262819
+  unit: SAR m
+  source: 6012_RAYDAN/2024_Annual_filed2025-04-18.pdf
+  page: 56
+- period: FY2025
+  segment: Traditional meals
+  basis: operating
+  revenue: 103.151353
+  profit: null
+  unit: SAR m
+  source: 6012_RAYDAN/2025_Annual_filed2026-04-09.pdf
+  page: 62
+- period: FY2025
+  segment: Catering services
+  basis: operating
+  revenue: 10.780198
+  profit: null
+  unit: SAR m
+  source: 6012_RAYDAN/2025_Annual_filed2026-04-09.pdf
+  page: 62
+- period: FY2025
+  segment: Other segments
+  basis: operating
+  revenue: 0.148701
+  profit: null
+  unit: SAR m
+  source: 6012_RAYDAN/2025_Annual_filed2026-04-09.pdf
+  page: 62
+- period: 9M2025
+  segment: Traditional meals (branches), continuing
+  basis: operating
+  revenue: 51.626538
+  profit: -26.755583
+  unit: SAR m
+  source: 6012_RAYDAN/2026_Q3_filed2026-11-18.pdf
+  page: 35
+  note: Re-presented for discontinued operations.
+- period: 9M2025
+  segment: Catering services, continuing
+  basis: operating
+  revenue: 8.922431
+  profit: 2.122563
+  unit: SAR m
+  source: 6012_RAYDAN/2026_Q3_filed2026-11-18.pdf
+  page: 35
+- period: 9M2025
+  segment: Other segments (head office and other activities)
+  basis: operating
+  revenue: 0.148701
+  profit: -0.731921
+  unit: SAR m
+  source: 6012_RAYDAN/2026_Q3_filed2026-11-18.pdf
+  page: 35
+- period: 9M2025
+  segment: Discontinued operations
+  basis: operating
+  revenue: 33.726056
+  profit: -3.087908
+  unit: SAR m
+  source: 6012_RAYDAN/2026_Q3_filed2026-11-18.pdf
+  page: 35
+- period: 9M2026
+  segment: Traditional meals (branches), continuing
+  basis: operating
+  revenue: 18.002879
+  profit: -21.558732
+  unit: SAR m
+  source: 6012_RAYDAN/2026_Q3_filed2026-11-18.pdf
+  page: 34
+- period: 9M2026
+  segment: Catering services, continuing
+  basis: operating
+  revenue: 3.006873
+  profit: -0.526429
+  unit: SAR m
+  source: 6012_RAYDAN/2026_Q3_filed2026-11-18.pdf
+  page: 34
+- period: 9M2026
+  segment: Other segments (head office and other activities)
+  basis: operating
+  revenue: -1.245654
+  profit: -1.245654
+  unit: SAR m
+  source: 6012_RAYDAN/2026_Q3_filed2026-11-18.pdf
+  page: 34
+  note: Printed as "Revenue/ Losses" (1,245,654) and included in continuing revenue of 19,764,098; not explained.
+- period: 9M2026
+  segment: Discontinued operations
+  basis: operating
+  revenue: 7.95629
+  profit: -16.348214
+  unit: SAR m
+  source: 6012_RAYDAN/2026_Q3_filed2026-11-18.pdf
+  page: 34
+- period: FY2022
+  segment: Western region (Saudi Arabia)
+  basis: geographic
+  revenue: 154.550196
+  profit: null
+  unit: SAR m
+  source: 6012_RAYDAN/2023_Annual_filed2024-04-02.pdf
+  page: 49
+  note: Rest of revenue from other regions of Saudi Arabia.
+- period: FY2023
+  segment: Western region (Saudi Arabia)
+  basis: geographic
+  revenue: 173.947209
+  profit: null
+  unit: SAR m
+  source: 6012_RAYDAN/2024_Annual_filed2025-04-18.pdf
+  page: 52
+  note: Rest of revenue from other regions of Saudi Arabia.
+- period: FY2024
+  segment: Western region (Saudi Arabia)
+  basis: geographic
+  revenue: 153.639755
+  profit: null
+  unit: SAR m
+  source: 6012_RAYDAN/2025_Annual_filed2026-04-09.pdf
+  page: 58
+  note: Rest of revenue from other regions of Saudi Arabia.
+- period: FY2025
+  segment: Western region (Saudi Arabia)
+  basis: geographic
+  revenue: 113.931551
+  profit: null
+  unit: SAR m
+  source: 6012_RAYDAN/2025_Annual_filed2026-04-09.pdf
+  page: 58
+  note: Rest of revenue from other regions of Saudi Arabia.
+revenue_drivers:
+- period: FY2024
+  driver: Branch sales
+  value: 128.714683
+  unit: SAR m
+  source: 6012_RAYDAN/2025_Annual_filed2026-04-09.pdf
+  page: 58
+  quote: Branch sales 100,733,996 128,714,683
+- period: FY2025
+  driver: Branch sales
+  value: 100.733996
+  unit: SAR m
+  source: 6012_RAYDAN/2025_Annual_filed2026-04-09.pdf
+  page: 58
+  quote: Branch sales 100,733,996 128,714,683
+- period: FY2024
+  driver: Catering contract sales
+  value: 18.760067
+  unit: SAR m
+  source: 6012_RAYDAN/2025_Annual_filed2026-04-09.pdf
+  page: 58
+  quote: Catering contract sales 14,226,391 18,760,067
+- period: FY2025
+  driver: Catering contract sales
+  value: 14.226391
+  unit: SAR m
+  source: 6012_RAYDAN/2025_Annual_filed2026-04-09.pdf
+  page: 58
+  quote: Catering contract sales 14,226,391 18,760,067
+- period: FY2024
+  driver: Hajj contract sales
+  value: 8.534287
+  unit: SAR m
+  source: 6012_RAYDAN/2025_Annual_filed2026-04-09.pdf
+  page: 58
+  quote: Hajj contract sales -- 8,534,287
+  note: Nil in FY2025.
+- period: FY2023
+  driver: Delivery company commissions (selling expenses)
+  value: 7.138859
+  unit: SAR m
+  source: 6012_RAYDAN/2023_Annual_filed2024-04-02.pdf
+  page: 49
+  quote: Delivery company commissions 7,138,859 2,204,685
+  note: 'FY2022: 2.2.'
+- period: FY2024
+  driver: Delivery company commissions (selling expenses)
+  value: 9.402882
+  unit: SAR m
+  source: 6012_RAYDAN/2024_Annual_filed2025-04-18.pdf
+  page: 53
+  quote: Delivery Company commissions 9,402,882 7,138,859
+- period: FY2025
+  driver: Delivery company commissions (selling expenses)
+  value: 5.834272
+  unit: SAR m
+  source: 6012_RAYDAN/2025_Annual_filed2026-04-09.pdf
+  page: 60
+  quote: Delivery companies’ commissions (23/1) 5,834,272 9,402,882
+- period: FY2023
+  driver: Consumables cost in cost of revenue
+  value: 96.365394
+  unit: SAR m
+  source: 6012_RAYDAN/2023_Annual_filed2024-04-02.pdf
+  page: 49
+  quote: Consumables cost 96,365,394 95,665,657
+  note: 'FY2022: 95.7.'
+- period: FY2025
+  driver: Consumables cost in cost of revenue
+  value: 65.2946
+  unit: SAR m
+  source: 6012_RAYDAN/2025_Annual_filed2026-04-09.pdf
+  page: 59
+  quote: Consumables cost 65,294,600 86,027,379
+  note: 'FY2024: 86.0.'
+- period: FY2023
+  driver: Salaries, wages and related costs in cost of revenue
+  value: 33.320763
+  unit: SAR m
+  source: 6012_RAYDAN/2023_Annual_filed2024-04-02.pdf
+  page: 49
+  quote: Salaries, wages, and related costs 33,320,763 25,714,071
+  note: 'FY2022: 25.7; FY2024 33.1; FY2025 31.8 (2025 Annual p59).'
+- period: FY2023
+  driver: Board remuneration (G&A)
+  value: 4.568704
+  unit: SAR m
+  source: 6012_RAYDAN/2023_Annual_filed2024-04-02.pdf
+  page: 49
+  quote: Board remuneration 4,568,704 478,209
+  note: 'FY2022: 0.5.'
+- period: FY2022
+  driver: Short-term and low-value lease rent in cost of revenue
+  value: 2.14189
+  unit: SAR m
+  source: 6012_RAYDAN/2023_Annual_filed2024-04-02.pdf
+  page: 49
+  quote: null
+  note: FY2023 1.876104 (same page); FY2024 0.664807 (2024 Annual p53; 0.663606 in the FY2025 annual comparative); FY2025 0.760187 (2025 Annual p59); 9M2026 0.189025 (2026 Q3 p22).
+- period: FY2025
+  driver: Supplier discounts and support deducted from cost of revenue
+  value: 0.034239
+  unit: SAR m
+  source: 6012_RAYDAN/2025_Annual_filed2026-04-09.pdf
+  page: 59
+  quote: Supplier discounts and support 22/2 (34,239) (465,976)
+  note: 'FY2024: 0.47.'
+- period: 9M2026
+  driver: Revenue decline per the company (going-concern note)
+  value: -67.6
+  unit: '%'
+  source: 6012_RAYDAN/2026_Q3_filed2026-11-18.pdf
+  page: 38
+  quote: representing a decrease of approximately 67.6%.
+  note: We calculate -67.4% (19.764 against 60.698).
+- period: 9M2026
+  driver: Short-term and low-value lease expense
+  value: 0.189025
+  unit: SAR m
+  source: 6012_RAYDAN/2026_Q3_filed2026-11-18.pdf
+  page: 22
+  quote: Expenses relating to short-term and low-value leases amounted to SAR 189,025 for the period ended 30
+one_offs:
+- period: FY2022
+  item: Loss on disposal of property, plant and equipment
+  amount: -2.422834
+  unit: SAR m
+  pnl_line: own line above operating loss
+  recurring: false
+  source: 6012_RAYDAN/2022_Annual_filed2023-04-06.pdf
+  page: 10
+  quote: Loss on disposal of property, plant and equipment 6 (2,422,834) (6,815,555)
+  registered: true
+  note: O-6012-01
+- period: FY2022
+  item: Profit from disposal of right-of-use assets
+  amount: 0.175544
+  unit: SAR m
+  pnl_line: own line above operating loss
+  recurring: false
+  source: 6012_RAYDAN/2022_Annual_filed2023-04-06.pdf
+  page: 10
+  quote: Profit from disposal of right of use assets 8 175,544 4,150,152
+  registered: true
+  note: O-6012-02
+- period: FY2023
+  item: Gain on disposal of property, plant and equipment
+  amount: 0.007438
+  unit: SAR m
+  pnl_line: own line above operating loss
+  recurring: false
+  source: 6012_RAYDAN/2024_Annual_filed2025-04-18.pdf
+  page: 10
+  quote: Gain on disposal of property, plant and equipment 5 5,000 7,438
+  registered: true
+  note: O-6012-03
+- period: FY2023
+  item: Expropriation compensation losses
+  amount: -0.102079
+  unit: SAR m
+  pnl_line: own line above operating loss
+  recurring: false
+  source: 6012_RAYDAN/2024_Annual_filed2025-04-18.pdf
+  page: 10
+  quote: Expropriation compensation losses _ (102,079)
+  registered: true
+  note: O-6012-04
+- period: FY2023
+  item: Provision for fall in Kilo 14 expropriation compensation ("Other receivable impairment provision")
+  amount: -1.084911
+  unit: SAR m
+  pnl_line: own line above operating loss
+  recurring: false
+  source: 6012_RAYDAN/2023_Annual_filed2024-04-02.pdf
+  page: 10
+  quote: Other receivable impairment provision 11 (1,084,911) --
+  registered: true
+  note: 'O-6012-05 (judgement: compensation item). Basis explained in 2024 Annual note 11/2 (p46).'
+- period: FY2024
+  item: Gain on disposal of property, plant and equipment
+  amount: 0.005
+  unit: SAR m
+  pnl_line: own line inside operating loss
+  recurring: false
+  source: 6012_RAYDAN/2025_Annual_filed2026-04-09.pdf
+  page: 10
+  quote: (Loss) Gain on disposal of property, plant and equipment 5 (636,890) 5,000
+  registered: true
+  note: O-6012-06
+- period: FY2024
+  item: Tax assessment differences (other income)
+  amount: 0.250282
+  unit: SAR m
+  pnl_line: other income
+  recurring: false
+  source: 6012_RAYDAN/2025_Annual_filed2026-04-09.pdf
+  page: 60
+  quote: Tax assessment differences -- 250,282
+  registered: true
+  note: O-6012-07; "Tax Audit Differences" in 2024 Annual note 24 (p54).
+- period: FY2025
+  item: Loss on disposal of property, plant and equipment
+  amount: -0.63689
+  unit: SAR m
+  pnl_line: own line inside operating loss
+  recurring: false
+  source: 6012_RAYDAN/2025_Annual_filed2026-04-09.pdf
+  page: 10
+  quote: (Loss) Gain on disposal of property, plant and equipment 5 (636,890) 5,000
+  registered: true
+  note: O-6012-08
+- period: FY2025
+  item: Gain on derecognition of right-of-use assets
+  amount: 0.321935
+  unit: SAR m
+  pnl_line: other income
+  recurring: false
+  source: 6012_RAYDAN/2025_Annual_filed2026-04-09.pdf
+  page: 60
+  quote: Gain on derecognition of right-of-use assets (Note 7) 321,935 --
+  registered: true
+  note: O-6012-09
+- period: FY2025
+  item: Reversal of Kilo 14 compensation provision
+  amount: 0.53489
+  unit: SAR m
+  pnl_line: own line inside operating loss
+  recurring: false
+  source: 6012_RAYDAN/2025_Annual_filed2026-04-09.pdf
+  page: 48
+  quote: The remaining amount of the provision, SAR 534,890, was reversed as it was no longer required.
+  registered: true
+  note: O-6012-10; compensation cheque SAR 4,003,921 dated 28 August 2025.
+- period: 9M2025
+  item: Gain on derecognition of a lease contract
+  amount: 0.104262
+  unit: SAR m
+  pnl_line: continuing operations (line not stated)
+  recurring: false
+  source: 6012_RAYDAN/2026_Q3_filed2026-11-18.pdf
+  page: 7
+  quote: Gain on derecognition of a lease contract (5,539,426) (104,262)
+  registered: true
+  note: O-6012-11
+- period: 9M2025
+  item: Reversal of provision no longer required (Kilo 14)
+  amount: 0.53489
+  unit: SAR m
+  pnl_line: continuing operations (line not stated)
+  recurring: false
+  source: 6012_RAYDAN/2026_Q3_filed2026-11-18.pdf
+  page: 7
+  quote: Reversal of provision no longer required -- (534,890)
+  registered: true
+  note: O-6012-12
+- period: 9M2025
+  item: Gain on disposal of PP&E (re-presented into discontinued operations)
+  amount: 1.51082
+  unit: SAR m
+  pnl_line: discontinued operations, below continuing loss before zakat
+  recurring: false
+  source: 6012_RAYDAN/2026_Q3_filed2026-11-18.pdf
+  page: 24
+  quote: Loss/ Gain on disposal of PPE (Note 4/10) (17,864,421) 1,510,820
+  registered: false
+  note: 'Not registered: below PBT after the re-presentation (driver only). Shown in operating results in the 2025 Q3 interim (p6).'
+- period: 9M2026
+  item: Net loss on disposal of PP&E, including the Heraa sale-and-leaseback loss of 816,998
+  amount: -17.864421
+  unit: SAR m
+  pnl_line: discontinued operations, below continuing loss before zakat
+  recurring: false
+  source: 6012_RAYDAN/2026_Q3_filed2026-11-18.pdf
+  page: 24
+  quote: Loss/ Gain on disposal of PPE (Note 4/10) (17,864,421) 1,510,820
+  registered: false
+  note: 'Not registered: note 7 puts it in the loss of discontinued operations, outside our operating income (driver only).'
+- period: 9M2026
+  item: Gain on derecognition of lease contracts of exited branches
+  amount: 5.539426
+  unit: SAR m
+  pnl_line: discontinued operations, below continuing loss before zakat
+  recurring: false
+  source: 6012_RAYDAN/2026_Q3_filed2026-11-18.pdf
+  page: 24
+  quote: Derecognition of lease contracts (Note 5) 5,539,426 --
+  registered: false
+  note: 'Not registered: inside discontinued operations (driver only).'
+- period: 9M2026
+  item: 'Provision for potential claims (restructuring: employee dues, trade payables, lease liabilities)'
+  amount: -4.05955
+  unit: SAR m
+  pnl_line: not stated
+  recurring: false
+  source: 6012_RAYDAN/2026_Q3_filed2026-11-18.pdf
+  page: 7
+  quote: Provision for potential claims 4,059,550 --
+  registered: false
+  note: 'Not registered: not presented as non-recurring (restructuring rule). Total provision 28,908,395 at 30 September 2026 (p29).'
+restatements:
+- period_restated: 9M2025
+  item: Revenue
+  from: 94.423726
+  to: 60.69767
+  unit: SAR m
+  reason: Re-presented for discontinued operations (branches exited in 2026 and Jabal Omar held for sale), note 7
+  source: 6012_RAYDAN/2026_Q3_filed2026-11-18.pdf
+  page: 35
+  quote: Revenue 51,626,538 8,922,431 148,701 60,697,670 33,726,056 94,423,726
+- period_restated: 9M2025
+  item: Loss before zakat (continuing)
+  from: -28.432631
+  to: -25.364941
+  unit: SAR m
+  reason: Re-presented for discontinued operations (2025 Q3 interim p6 showed the total)
+  source: 6012_RAYDAN/2026_Q3_filed2026-11-18.pdf
+  page: 5
+  quote: Loss before zakat (9,694,956) (10,273,218) (23,330,815) (25,364,941)
+- period_restated: 9M2025
+  item: Cash flow from operating activities
+  from: 6.632364
+  to: 4.501401
+  unit: SAR m
+  reason: Finance costs paid (2,130,963) moved from financing into operating activities
+  source: 6012_RAYDAN/2026_Q3_filed2026-11-18.pdf
+  page: 7
+  quote: Net cash (used in) generated from operating activities (2,568,032) 4,501,401
+- period_restated: FY2024
+  item: Finance costs
+  from: 5.1694
+  to: 5.018989
+  unit: SAR m
+  reason: 'FY2025 annual re-presented FY2024: Egyptian subsidiary costs (G&A 475,779, finance 150,411) moved to "Liquidation deficit of a subsidiary" (626,190); ECL 600,778 shown separately from G&A. Loss before zakat unchanged'
+  source: 6012_RAYDAN/2025_Annual_filed2026-04-09.pdf
+  page: 10
+  quote: Finance costs 26 (5,121,307) (5,018,989)
+- period_restated: FY2023
+  item: Finance costs
+  from: 5.022
+  to: 5.129313
+  unit: SAR m
+  reason: FY2024 annual moved the FY2023 currency valuation loss (107,313) into finance costs as "other finance costs" (note 25)
+  source: 6012_RAYDAN/2024_Annual_filed2025-04-18.pdf
+  page: 54
+  quote: Other finance costs 895,288 107,313
+- period_restated: FY2023
+  item: Cash flow from operating activities
+  from: 5.082168
+  to: 4.973444
+  unit: SAR m
+  reason: FY2024 annual reclassified SAR 108,724 of cash on hand into prepayments and other receivables
+  source: 6012_RAYDAN/2024_Annual_filed2025-04-18.pdf
+  page: 12
+  quote: Net cash flow generated from operating activities 16,160,533 4,973,444
+- period_restated: FY2022
+  item: Cash flow from operating activities
+  from: -18.586904
+  to: -24.650997
+  unit: SAR m
+  reason: FY2023 annual re-presented the FY2022 cash flow (note 32, comparatives reclassified); total change in cash unchanged
+  source: 6012_RAYDAN/2023_Annual_filed2024-04-02.pdf
+  page: 12
+  quote: Net cash flow Generated from\ (used in) operating 5,082,168 (24,650,997)
+- period_restated: FY2025
+  item: Total assets at 31 December 2025
+  from: 136.549435
+  to: 136.806587
+  unit: SAR m
+  reason: 2026 Q3 interim grosses up the subsidiary under liquidation (assets 257,152, liabilities 709,910); FY2025 kept as in the annual
+  source: 6012_RAYDAN/2026_Q3_filed2026-11-18.pdf
+  page: 4
+  quote: null
+significant_events:
+- date: '2017-02-26'
+  event: Listed on Nomu (30% of shares); moved to the Main Market after CMA approval of 17 November 2019
+  financial_effect: null
+  source: 6012_RAYDAN/2024_Annual_filed2025-04-18.pdf
+  page: 14
+  quote: the approval of the Capital Market Authority to transfer Raydan Food Company from the parallel market to the main market
+- date: '2021-08-25'
+  event: Rights issue of SAR 112.5m completed; capital SAR 337.5m
+  financial_effect: 112.5
+  source: 6012_RAYDAN/2024_Annual_filed2025-04-18.pdf
+  page: 14
+  quote: it was completed the process of offering and increasing capital on 25 August 2021.
+- date: '2022-10-05'
+  event: EGM approved capital reduction from SAR 337.5m to SAR 158.08m to absorb accumulated losses of SAR 179.4m (53.16% of capital)
+  financial_effect: -179.41533
+  source: 6012_RAYDAN/2024_Annual_filed2025-04-18.pdf
+  page: 14
+  quote: reduce the Company capital from SR 337,500,000 to become after the reduction by SR 158,084,670 by amortizing the amount of accumulated losses
+- date: '2023-10-10'
+  event: EGM transferred the statutory reserve of SAR 27.4m to accumulated losses
+  financial_effect: 27.413798
+  source: 6012_RAYDAN/2024_Annual_filed2025-04-18.pdf
+  page: 11
+  quote: Based on the decision of the extraordinary general assembly held on 10 October 2023, the Company's statutory reserve
+- date: '2025-03-16'
+  event: Sale of Al Andalus plot, Riyadh (carrying amount SAR 3.8m); further land sales on 1 September 2025 (Al Muntazahat, SAR 1m) and 10 December 2025 (two Al Jamiah plots, SAR 4.6m)
+  financial_effect: null
+  source: 6012_RAYDAN/2025_Annual_filed2026-04-09.pdf
+  page: 66
+  quote: Plan No. 1628, located in Al Andalus District, Riyadh, with a carrying amount of SAR 3.8 million.
+- date: '2025-08-28'
+  event: Kilo 14 expropriation compensation of SAR 4.0m received; provision of 0.53 reversed
+  financial_effect: 0.53489
+  source: 6012_RAYDAN/2025_Annual_filed2026-04-09.pdf
+  page: 48
+  quote: the State Real Estate Authority dated 28 August 2025, amounting to SAR 4,003,921, representing compensation for the Kilo 14 branch land that was expropriated.
+- date: '2025-11-02'
+  event: 'EGM approved capital reduction by cancelling 8,494,864 shares: capital from SAR 158.08m to SAR 73.14m (losses absorbed SAR 84.9m)'
+  financial_effect: -84.94864
+  source: 6012_RAYDAN/2025_Annual_filed2026-04-09.pdf
+  page: 49
+  quote: the Board of Directors’ recommendation to reduce the Company’s share capital by cancelling 8,494,864 shares
+- date: '2025-12-31'
+  event: Accumulated losses 76.6% of capital; working capital deficit SAR 60.0m; material uncertainty on going concern
+  financial_effect: null
+  source: 6012_RAYDAN/2025_Annual_filed2026-04-09.pdf
+  page: 66
+  quote: 'amounted to SAR 55,989,599, representing 76.6% of the capital (2024: SAR 77,386,141, representing'
+- date: '2026-01-22'
+  event: Heraa branch (Al-Nuzhah, Jeddah) sold for SAR 8.0m and leased back; loss on rights transferred 816,998
+  financial_effect: -0.816998
+  source: 6012_RAYDAN/2026_Q3_filed2026-11-18.pdf
+  page: 19
+  quote: a binding agreement was signed to sell an operating branch located in Al-Nuzhah District, Jeddah (Heraa Branch).
+- date: '2026-04-14'
+  event: Board approved study of branch exits; 12 branches exited in 9M2026 (discontinued operations)
+  financial_effect: -17.864421
+  source: 6012_RAYDAN/2026_Q3_filed2026-11-18.pdf
+  page: 18
+  quote: On 14 April 2026, the Company's Board of Directors approved a study of the options presented regarding a number of the Company's branches
+- date: '2026-09-30'
+  event: Loan from a local finance company repaid in full; mortgages released (DEBT nil)
+  financial_effect: -3.367843
+  source: 6012_RAYDAN/2026_Q3_filed2026-11-18.pdf
+  page: 16
+  quote: During the current period, the Company fully repaid the loan. Accordingly, the mortgages over the title deeds
+- date: '2026-09-30'
+  event: Accumulated losses SAR 95.7m, 130.8% of capital; equity SAR -22.5m; working capital deficit SAR 70.1m
+  financial_effect: null
+  source: 6012_RAYDAN/2026_Q3_filed2026-11-18.pdf
+  page: 38
+  quote: million, representing 130.8% of its share capital, compared to accumulated losses of SAR 56 million,
+- date: '2026-11-05'
+  event: Applications filed with the CMA to cut capital by SAR 58,508,824 and raise SAR 105m by rights issue
+  financial_effect: 105.0
+  source: 6012_RAYDAN/2026_Q3_filed2026-11-18.pdf
+  page: 40
+  quote: an application file for approval to reduce the Company's share capital by SAR 58,508,824 and an application file
+- date: '2026-10-24'
+  event: Jabal Omar branch assets handed to the franchisee (consideration SAR 3.45m incl. VAT)
+  financial_effect: 3.45
+  source: 6012_RAYDAN/2026_Q3_filed2026-11-18.pdf
+  page: 19
+  quote: On 24 October 2026, the branch assets were handed over to the new investor and control was transferred in full
+audit_opinion:
+- period: FY2022
+  opinion: unmodified (Ibrahim Ahmed Al-Bassam & Co.)
+  emphasis_of_matter: null
+  source: 6012_RAYDAN/2022_Annual_filed2023-04-06.pdf
+  page: 3
+- period: FY2023
+  opinion: unmodified (Al-Bassam & Co., 31 March 2024); key audit matter on the associate
+  emphasis_of_matter: null
+  source: 6012_RAYDAN/2023_Annual_filed2024-04-02.pdf
+  page: 3
+- period: FY2024
+  opinion: unmodified (PKF Al Bassam, 17 April 2025)
+  emphasis_of_matter: 'Material uncertainty related to going concern: accumulated losses 48.9% of capital, working capital deficit SAR 35.2m'
+  source: 6012_RAYDAN/2024_Annual_filed2025-04-18.pdf
+  page: 3
+- period: FY2025
+  opinion: unmodified (PKF Al Bassam)
+  emphasis_of_matter: 'Material uncertainty related to going concern: accumulated losses 76.6% of capital, working capital deficit SAR 60.0m'
+  source: 6012_RAYDAN/2025_Annual_filed2026-04-09.pdf
+  page: 3
+- period: 9M2026
+  opinion: unmodified review conclusion (PKF Al Bassam, 17 November 2026)
+  emphasis_of_matter: 'Material uncertainty related to going concern: accumulated losses 130.8% of capital, working capital deficit SAR 70.1m'
+  source: 6012_RAYDAN/2026_Q3_filed2026-11-18.pdf
+  page: 3
+kpis_in_filings:
+- period: 9M2026
+  kpi: Branch commercial registrations active at the statement date
+  value: 6
+  unit: count
+  source: 6012_RAYDAN/2026_Q3_filed2026-11-18.pdf
+  page: 10
+- period: 9M2026
+  kpi: Branch commercial registrations deregistered during the period (closed branches)
+  value: 11
+  unit: count
+  source: 6012_RAYDAN/2026_Q3_filed2026-11-18.pdf
+  page: 10
+- period: 9M2026
+  kpi: Branches whose assets were disposed of in the period
+  value: 12
+  unit: count
+  source: 6012_RAYDAN/2026_Q3_filed2026-11-18.pdf
+  page: 18
+- period: FY2025
+  kpi: Restaurant count
+  value: null
+  unit: count
+  source: 6012_RAYDAN/2025_Annual_filed2026-04-09.pdf
+  page: 58
+  status: not found
+special_extractions:
+- item: No XBRL file in the archive; every figure read from the PDFs (FY2022-FY2025 statements are scanned images read by OCR; interims from 2026 have a text layer).
+  source: 6012_RAYDAN/2026_Q3_filed2026-11-18.pdf
+  page: 5
+- item: D&A in the 9M cash flows includes the discontinued branches (PP&E depreciation 5,101,506 and right-of-use amortisation 5,077,806 in 9M2026; 7,080,223 and 6,090,081 in 9M2025); the split is not given.
+  source: 6012_RAYDAN/2026_Q3_filed2026-11-18.pdf
+  page: 7
+open_questions:
+- The g8 decision lists the 9M2026 PP&E disposal loss (-17.86, including the sale-and-leaseback loss) as a one-off, but note 7 (2026 Q3 p24) puts it, the 5.54 lease derecognition gain and the 9M2025 PP&E gain of 1.51 inside the loss of discontinued operations, below continuing loss before zakat. They are not in our operating income, so they are not registered.
+- FY2023 Kilo 14 compensation provision (1.08) and its FY2025 reversal (0.53) are registered as compensation one-offs; the face labels them impairment of other receivables (a driver under the IMPAIR_CF rule). Judgement call.
+- FY2025 audit report (p3) says the EGM approval of the share cancellation was announced on 29 June 2025; notes 1 and 13 (p14, p49) say 2 November 2025.
+- 9M2026 continuing revenue of 19,764,098 includes "Other segments" of (1,245,654), printed as "Revenue/ Losses" (p34); not explained.
+- The 9M2026 restructuring provision for potential claims (4,059,550) is added back in the cash flow, but the profit-or-loss line (continuing or discontinued) is not stated.
+- 'Loss on disposal of intangible assets of 563 (9M2026 cash flow p7): line and continuing/discontinued split not stated; immaterial.'

@@ -1,0 +1,386 @@
+# Evidence from Al Omran Industrial Trading filings (PDF only, no XBRL). Facts only; page = physical PDF page; amounts in SAR m (the filings print SAR); negative one-off amounts are losses.
+ticker: '4141'
+company: Al Omran Industrial Trading Company
+perimeter_changes:
+- event: >-
+    No acquisitions, disposals or discontinued operations; the group is the parent and Al-Omran Plastic Industries (70%)
+  type: null
+  date: null
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2022-9M2026
+  unit: SAR m
+  source: 4141_ALOMRAN/2025_Annual_filed2026-04-08.pdf
+  page: 12
+  status: not found
+  quote: Al-Omran for plastic industries 1010432884 Saudi Arabia ٪ 70 ٪ 70
+segments:
+- period: FY2022
+  segment: Industrial
+  basis: operating
+  revenue: 62.9
+  profit: null
+  unit: SAR m
+  source: 4141_ALOMRAN/2023_Annual_filed2024-04-14.pdf
+  page: 34
+- period: FY2022
+  segment: Commercial (trading)
+  basis: operating
+  revenue: 64.1
+  profit: null
+  unit: SAR m
+  source: 4141_ALOMRAN/2023_Annual_filed2024-04-14.pdf
+  page: 34
+- period: FY2023
+  segment: Industrial
+  basis: operating
+  revenue: 48.0
+  profit: null
+  unit: SAR m
+  source: 4141_ALOMRAN/2024_Annual_filed2025-04-09.pdf
+  page: 36
+- period: FY2023
+  segment: Commercial (trading)
+  basis: operating
+  revenue: 82.4
+  profit: null
+  unit: SAR m
+  source: 4141_ALOMRAN/2024_Annual_filed2025-04-09.pdf
+  page: 36
+- period: FY2024
+  segment: Industrial
+  basis: operating
+  revenue: 56.7
+  profit: null
+  unit: SAR m
+  source: 4141_ALOMRAN/2025_Annual_filed2026-04-08.pdf
+  page: 39
+- period: FY2024
+  segment: Commercial (trading)
+  basis: operating
+  revenue: 85.2
+  profit: null
+  unit: SAR m
+  source: 4141_ALOMRAN/2025_Annual_filed2026-04-08.pdf
+  page: 39
+- period: FY2025
+  segment: Industrial
+  basis: operating
+  revenue: 51.2
+  profit: null
+  unit: SAR m
+  source: 4141_ALOMRAN/2025_Annual_filed2026-04-08.pdf
+  page: 39
+- period: FY2025
+  segment: Commercial (trading)
+  basis: operating
+  revenue: 65.7
+  profit: null
+  unit: SAR m
+  source: 4141_ALOMRAN/2025_Annual_filed2026-04-08.pdf
+  page: 39
+- period: 9M2025
+  segment: Industrial
+  basis: operating
+  revenue: 40.8
+  profit: null
+  unit: SAR m
+  source: 4141_ALOMRAN/2026_Q3_filed2026-11-12.pdf
+  page: 18
+- period: 9M2025
+  segment: Commercial (trading)
+  basis: operating
+  revenue: 57.7
+  profit: null
+  unit: SAR m
+  source: 4141_ALOMRAN/2026_Q3_filed2026-11-12.pdf
+  page: 18
+- period: 9M2026
+  segment: Industrial
+  basis: operating
+  revenue: 18.8
+  profit: null
+  unit: SAR m
+  source: 4141_ALOMRAN/2026_Q3_filed2026-11-12.pdf
+  page: 17
+- period: 9M2026
+  segment: Commercial (trading)
+  basis: operating
+  revenue: 70.7
+  profit: null
+  unit: SAR m
+  source: 4141_ALOMRAN/2026_Q3_filed2026-11-12.pdf
+  page: 17
+- period: FY2024
+  segment: Revenue note split (industrial / commercial), opposite to the segment note
+  basis: product
+  revenue: 85.2 / 56.7
+  profit: null
+  unit: SAR m
+  source: 4141_ALOMRAN/2025_Annual_filed2026-04-08.pdf
+  page: 37
+revenue_drivers:
+- period: 9M2026
+  driver: Lower sales volumes partly offset by higher average selling prices
+  value: null
+  unit: SAR m
+  source: 4141_ALOMRAN/2026_Q3_filed2026-11-12.pdf
+  page: 8
+  quote: >-
+    mainly attributable to a decline in sales volumes, which was partially offset by an increase in the average selling price of certain
+    products
+- period: 9M2026
+  driver: 'Geography: all sales in Saudi Arabia'
+  value: null
+  unit: SAR m
+  source: 4141_ALOMRAN/2026_Q3_filed2026-11-12.pdf
+  page: 18
+  quote: >-
+    The Group had no sales outside the Kingdom of Saudi Arabia during the period, as all of its sales were generated within the Kingdom.
+- period: FY2022-FY2025
+  driver: 'Geography in the annuals: export sales below IFRS 8 thresholds, no split given'
+  value: null
+  unit: SAR m
+  source: 4141_ALOMRAN/2023_Annual_filed2024-04-14.pdf
+  page: 34
+  quote: >-
+    External sales did not meet any of the quantitative limits referred to in the International Financial Reporting Standard No. (8)
+- period: FY2022-FY2025
+  driver: Electricity and water in cost of revenue
+  value: 0.62 / 0.55 / 0.70 / 0.72
+  unit: SAR m
+  source: 4141_ALOMRAN/2025_Annual_filed2026-04-08.pdf
+  page: 37
+  quote: 'not quoted: cost-of-revenue note (Arabic-Indic numerals)'
+- period: FY2022-9M2026
+  driver: Volumes, capacity, prices and order backlog
+  value: null
+  unit: SAR m
+  source: 4141_ALOMRAN/2025_Annual_filed2026-04-08.pdf
+  page: 39
+  status: not found
+  quote: 'not found: revenue is given only by segment (industrial, commercial)'
+one_offs:
+- period: FY2022
+  item: Provision expense for contingent liabilities (zakat assessments 2014-2020 under objection)
+  amount: -0.3
+  unit: SAR m
+  pnl_line: Separate line above profit before zakat
+  recurring: false
+  source: 4141_ALOMRAN/2022_Annual_filed2023-04-09.pdf
+  page: 9
+  quote: Provision expense for contingent Liabilities (300,000) (997,211)
+- period: FY2023
+  item: Gain on settlement of lease obligations
+  amount: 0.245
+  unit: SAR m
+  pnl_line: Not named (cash-flow adjustment)
+  recurring: false
+  source: 4141_ALOMRAN/2023_Annual_filed2024-04-14.pdf
+  page: 11
+  quote: 'Settlements of lease obligations : (244,700) -'
+- period: FY2024
+  item: >-
+    Provision expense for contingent liabilities: final zakat assessment 2014-2018 (SAR 2.63m) above the provision held
+  amount: -0.333
+  unit: SAR m
+  pnl_line: Separate line above profit before zakat (note 19)
+  recurring: false
+  source: 4141_ALOMRAN/2024_Annual_filed2025-04-09.pdf
+  page: 32
+  quote: The Group recorded 332,814 Saudi Riyals as an expense on the income statement.
+- period: FY2024
+  item: Gain on sale of property, plant and equipment
+  amount: 0.47
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 4141_ALOMRAN/2024_Annual_filed2025-04-09.pdf
+  page: 11
+  quote: Capital Gains (469,522)
+- period: 9M2026
+  item: Gain on termination of three lease contracts
+  amount: 0.208
+  unit: SAR m
+  pnl_line: Other income (note 16)
+  recurring: false
+  source: 4141_ALOMRAN/2026_Q3_filed2026-11-12.pdf
+  page: 12
+  quote: >-
+    This resulted in a gain on lease termination of ⃁ 207,815, which was included in other income (Note 16).
+- period: 9M2026
+  item: Gain on disposal of property, plant and equipment
+  amount: 0.009
+  unit: SAR m
+  pnl_line: Other income (note 16)
+  recurring: false
+  source: 4141_ALOMRAN/2026_Q3_filed2026-11-12.pdf
+  page: 16
+  quote: Gain on disposal of property, plant and equipment 8,696
+- period: FY2025
+  item: 'Zakat differences assessed for 2023-2024 (inside the zakat charge, below PBT: not a one-off)'
+  amount: -0.759
+  unit: SAR m
+  pnl_line: Zakat
+  recurring: false
+  source: 4141_ALOMRAN/2025_Annual_filed2026-04-08.pdf
+  page: 36
+  quote: >-
+    Zakat differences were assessed for the years 2023 and 2024 in the amounts of SAR 372,806 and SAR 373,480
+restatements:
+- period_restated: FY2022
+  item: COGS / GP
+  from: 92.10 / 34.83
+  to: 92.25 / 34.68
+  unit: SAR m
+  reason: Reclassification in comparatives (note 28)
+  source: 4141_ALOMRAN/2023_Annual_filed2024-04-14.pdf
+  page: 36
+  quote: 28. RECLASSIFICATION IN COMPARATIVES
+- period_restated: FY2022
+  item: FIN_COST
+  from: 3.26
+  to: 3.39
+  unit: SAR m
+  reason: End-of-service interest (0.12) moved into finance costs (note 28)
+  source: 4141_ALOMRAN/2023_Annual_filed2024-04-14.pdf
+  page: 36
+  quote: 28. RECLASSIFICATION IN COMPARATIVES
+- period_restated: FY2022
+  item: DEBT / CFO
+  from: 45.62 / 7.69
+  to: 44.35 / 8.95
+  unit: SAR m
+  reason: Accrued financing charges (1.26) moved from loans to accruals (note 28)
+  source: 4141_ALOMRAN/2023_Annual_filed2024-04-14.pdf
+  page: 36
+  quote: 28. RECLASSIFICATION IN COMPARATIVES
+significant_events:
+- date: '2023-11-08'
+  event: Rights issue of SAR 60m doubled capital to SAR 120m (costs 2.87 in 2023 and 0.6 in 2024)
+  financial_effect: 60.0
+  source: 4141_ALOMRAN/2024_Annual_filed2025-04-09.pdf
+  page: 30
+  quote: >-
+    On November 8, 2023, the Extraordinary General Assembly approved an increase in the group’s capital by an amount of 60 million Saudi
+    riyals
+- date: 2024-2025
+  event: >-
+    New industrial complex in Sudair built (16.5 in 2024, 10.1 in 2025) and transferred to PP&E (26.6) in 2025
+  financial_effect: 26.6
+  source: 4141_ALOMRAN/2025_Annual_filed2026-04-08.pdf
+  page: 30
+  quote: >-
+    Projects under construction is represented in the expenditure on the construction of the new industrial complex in Sudair city
+- date: '2025-12-31'
+  event: >-
+    Plastic subsidiary (70%) has accumulated losses above half its capital; partners will keep funding it
+  financial_effect: -3.163
+  source: 4141_ALOMRAN/2025_Annual_filed2026-04-08.pdf
+  page: 12
+  quote: >-
+    The accumulated losses of Al-Omran Plastic Industries Company as on December 31, 2025, amounted to SR 3,163,012, which exceeds half
+    of the capital
+- date: 2026-01 to 2026-09
+  event: >-
+    Abaad Real Estate Investment (under common control) lent 2.92 interest-free, 1.25 repaid; net 1.67 in "due to related party" (3.74)
+  financial_effect: 1.675
+  source: 4141_ALOMRAN/2026_Q3_filed2026-11-12.pdf
+  page: 14
+  quote: >-
+    This funding is interest-free, bears no commissions or other financing charges, and is repayable on demand.
+- date: 2026-11
+  event: >-
+    Going-concern paragraph in the 2026 Q3 interim (no material uncertainty stated): 9M loss, negative operating cash flow, slow collections,
+    board-approved plan
+  financial_effect: -8.175
+  source: 4141_ALOMRAN/2026_Q3_filed2026-11-12.pdf
+  page: 8
+  quote: >-
+    the Group incurred a loss before zakat of ⃁ 8,175,238, mainly attributable to a decline in sales volumes
+- date: '2026'
+  event: >-
+    Auditor changed from Al Kharashi to Sultan Ahmed Alshubaily; the Q3 2026 review report has an other-matter paragraph on the predecessor
+  financial_effect: null
+  source: 4141_ALOMRAN/2026_Q3_filed2026-11-12.pdf
+  page: 3
+  quote: were audited and reviewed by another auditor who expressed an unmodified opinion
+audit_opinion:
+- period: FY2022
+  opinion: unmodified (Al Kharashi); key audit matters revenue and inventory
+  emphasis_of_matter: null
+  source: 4141_ALOMRAN/2022_Annual_filed2023-04-09.pdf
+  page: 3
+- period: FY2023
+  opinion: unmodified (Al Kharashi)
+  emphasis_of_matter: null
+  source: 4141_ALOMRAN/2023_Annual_filed2024-04-14.pdf
+  page: 3
+- period: FY2024
+  opinion: unmodified (Al Kharashi)
+  emphasis_of_matter: null
+  source: 4141_ALOMRAN/2024_Annual_filed2025-04-09.pdf
+  page: 3
+- period: FY2025
+  opinion: unmodified (Al Kharashi); note 5-1 going concern without material doubt
+  emphasis_of_matter: null
+  source: 4141_ALOMRAN/2025_Annual_filed2026-04-08.pdf
+  page: 3
+  quote: >-
+    In our opinion, the accompanying consolidated financial statements present fairly, in all material respects
+- period: 9M2026
+  opinion: unmodified review conclusion (Sultan Ahmed Alshubaily) with an other-matter paragraph
+  emphasis_of_matter: null
+  source: 4141_ALOMRAN/2026_Q3_filed2026-11-12.pdf
+  page: 3
+kpis_in_filings:
+- period: FY2022-9M2026
+  kpi: Inventory provision charge
+  value: 0.15 / 1.18 / 0 / 0.44 / 0 (9M2025) / 1.21 (9M2026)
+  unit: SAR m
+  source: >-
+    4141_ALOMRAN/2023_Annual_filed2024-04-14.pdf; 4141_ALOMRAN/2024_Annual_filed2025-04-09.pdf; 4141_ALOMRAN/2026_Q3_filed2026-11-12.pdf
+  page: 11; 11; 7
+- period: FY2023-9M2026
+  kpi: Expected credit loss charge
+  value: 1.01 (FY2023) / 0 (FY2024) / 4.40 (9M2026)
+  unit: SAR m
+  source: 4141_ALOMRAN/2024_Annual_filed2025-04-09.pdf; 4141_ALOMRAN/2026_Q3_filed2026-11-12.pdf
+  page: 11; 5, 7
+- period: FY2022-FY2025
+  kpi: End-of-service interest included in annual finance costs
+  value: 0.12 / 0.35 / 0.42 / 0.47
+  unit: SAR m
+  source: 4141_ALOMRAN/2025_Annual_filed2026-04-08.pdf; 4141_ALOMRAN/2023_Annual_filed2024-04-14.pdf
+  page: 38; 33
+special_extractions:
+- item: Going concern, FY2025 annual note 5-1
+  period: FY2025
+  unit: SAR m
+  source: 4141_ALOMRAN/2025_Annual_filed2026-04-08.pdf
+  page: 26
+  quote: >-
+    depends on achieving additional cash flows from its business and its success in increasing its capital through the issuance of priority
+    rights
+- item: Operating cash outflow explanation, 2026 Q3 note 1
+  period: 9M2026
+  unit: SAR m
+  source: 4141_ALOMRAN/2026_Q3_filed2026-11-12.pdf
+  page: 8
+  quote: This was mainly attributable to delays by customers in settling their outstanding balances
+open_questions:
+- >-
+  The FY2024 revenue note (industrial 85.2, commercial 56.7) and the segment note (56.7, 85.2) give opposite splits; gross margins support
+  the segment note.
+- >-
+  The income-statement line of the FY2023 lease-settlement gain (0.24) is not named; FY2023 also shows PP&E sale proceeds of 0.16 with
+  no gain or loss line.
+- >-
+  Deposit income for FY2022-FY2024 is not printed in the annuals (9M 2024 deposit income was 1.03), so it stays in our operating income
+  for those years.
+- Output and revenue of the Sudair complex are not disclosed.
+- >-
+  The briefs "FY2024 2.63 + 0.33" zakat charge: the filing shows only 0.33 charged to profit in FY2024; the 2.63 is the final assessment,
+  mostly covered by provisions made before FY2024.

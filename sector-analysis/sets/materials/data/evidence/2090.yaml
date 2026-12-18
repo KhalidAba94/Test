@@ -1,0 +1,430 @@
+# Evidence from National Gypsum Company filings. Facts only; page = physical PDF page; amounts in SAR m (the filings print SAR). Scanned pages read from OCR.
+ticker: '2090'
+company: National Gypsum Company
+perimeter_changes:
+- event: Qatari Saudi Gypsum Industries Company, 33.37% associate in Qatar (equity method), held in every period
+  type: new_subsidiary
+  date: all periods
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: 0.66
+  pro_forma_revenue: null
+  period: 9M2026
+  unit: SAR m
+  source: 2090_NGC/2026_Q3_filed2026-11-19.pdf
+  page: 16
+  quote: >-
+    The Company holds a 33.37% share as at 30 September 2026 (31 December 2025: 33.37%) in the Qatari Saudi Gypsum Industries
+  note: >-
+    Associate, not consolidated. Share of results 2.5, 3.0, 1.7, 0.66, 0.97 and 0.66 in FY2022-FY2025, 9M2025 and 9M2026.
+- event: >-
+    Riyadh gypsum-wall branch converted into a wholly owned limited liability company (The National Factory for Gypsum Walls)
+  type: new_subsidiary
+  date: '2026-09-08'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: 9M2026
+  unit: SAR m
+  source: 2090_NGC/2026_Q3_filed2026-11-19.pdf
+  page: 9
+  quote: >-
+    On 8 September 2026, the Company converted its branch, The National Factory for Gypsum Walls – Riyadh, registered under
+  note: The 9M2026 statements remain stand-alone; no change to revenue.
+segments:
+- period: FY2025
+  segment: 'Riyadh branch: net sales and gross profit (FY2024: 30.4 and 3.9)'
+  basis: geographic
+  revenue: 35.979
+  profit: 7.028
+  unit: SAR m
+  source: 2090_NGC/2025_Annual_filed2026-04-13.pdf
+  page: 39
+- period: FY2025
+  segment: 'Yanbu branch: net sales and gross loss (FY2024: 9.2 and 0.9)'
+  basis: geographic
+  revenue: 2.725
+  profit: -6.113
+  unit: SAR m
+  source: 2090_NGC/2025_Annual_filed2026-04-13.pdf
+  page: 39
+- period: FY2025
+  segment: 'Dammam branch: net sales and gross loss (FY2024: 23.7 and 2.4)'
+  basis: geographic
+  revenue: 21.878
+  profit: -0.354
+  unit: SAR m
+  source: 2090_NGC/2025_Annual_filed2026-04-13.pdf
+  page: 39
+- period: FY2023
+  segment: Riyadh / Yanbu / Dammam net sales 38.2 / 6.6 / 7.2; Riyadh gross profit shown
+  basis: geographic
+  revenue: 38.152
+  profit: 8.678
+  unit: SAR m
+  source: 2090_NGC/2024_Annual_filed2025-04-30.pdf
+  page: 35
+- period: 9M2026
+  segment: 'Riyadh branch: net revenue and gross profit (9M2025: 29.9 and 13.9)'
+  basis: geographic
+  revenue: 48.786
+  profit: 4.138
+  unit: SAR m
+  source: 2090_NGC/2026_Q3_filed2026-11-19.pdf
+  page: 20
+- period: 9M2026
+  segment: 'Yanbu branch: net revenue and gross loss (9M2025: 3.1 and -3.8)'
+  basis: geographic
+  revenue: 5.329
+  profit: -2.903
+  unit: SAR m
+  source: 2090_NGC/2026_Q3_filed2026-11-19.pdf
+  page: 20
+- period: 9M2026
+  segment: 'Dammam branch: net revenue and gross loss (9M2025: 16.2 and -3.5)'
+  basis: geographic
+  revenue: 20.643
+  profit: -1.705
+  unit: SAR m
+  source: 2090_NGC/2026_Q3_filed2026-11-19.pdf
+  page: 20
+revenue_drivers:
+- period: FY2024
+  driver: 'Gross gypsum-wall revenue (FY2023: 1.2); gypsum 49.6 (52.0)'
+  value: 15.311
+  unit: SAR m
+  source: 2090_NGC/2024_Annual_filed2025-04-30.pdf
+  page: 33
+  quote: Gypsum walls 15,310,550 1,166,218
+- period: FY2023
+  driver: 'Gross gypsum revenue (FY2022: 55.0)'
+  value: 52.048
+  unit: SAR m
+  source: 2090_NGC/2023_Annual_filed2024-04-17.pdf
+  page: 33
+  quote: Gypsum 52,047,989 54,970,365
+- period: FY2025
+  driver: >-
+    Gross revenue: gypsum 40.4 (49.6), gypsum walls 24.4 (15.3); discounts 4.2 (1.6). Read from OCR (the scan prints dots for some commas)
+  value: 24.419
+  unit: SAR m
+  source: 2090_NGC/2025_Annual_filed2026-04-13.pdf
+  page: 36
+  quote: Gypsum walls 24.418.581 15,310.550
+- period: FY2025
+  driver: Government grant for fuel transition in other income (none in FY2024); kept in EBITDA as support
+  value: 1.564
+  unit: SAR m
+  source: 2090_NGC/2025_Annual_filed2026-04-13.pdf
+  page: 37
+  quote: Government Grant for Fuel Transition
+- period: FY2025
+  driver: '"Net income from prior years" in other income (not explained); kept'
+  value: 0.816
+  unit: SAR m
+  source: 2090_NGC/2025_Annual_filed2026-04-13.pdf
+  page: 37
+  quote: Net Income from Prior Years
+- period: 9M2026
+  driver: >-
+    Dividends from the Riyadh Capital funds (FVTPL) within dividend income of 1.55 (9M2025: 1.31 of 1.71); FVOCI share dividends 0.37
+    (0.40)
+  value: 1.177
+  unit: SAR m
+  source: 2090_NGC/2026_Q3_filed2026-11-19.pdf
+  page: 17
+  quote: >-
+    Financial assets at fair value through profit or loss represent investments in funds managed by Riyadh Capital.
+- period: 9M2026
+  driver: Aramco notified a change in fuel prices used in production from 1 January 2026
+  value: null
+  unit: SAR m
+  source: 2090_NGC/2025_Annual_filed2026-04-13.pdf
+  page: 43
+  quote: >-
+    The Company's management received an official letter from Saudi Arabian Oil Company (Saudi Aramco) regarding the adjustment of
+one_offs:
+- period: FY2022
+  item: Unrealised fair-value gain on the Riyadh Capital closed fund (FVTPL)
+  amount: 0.0895
+  unit: SAR m
+  pnl_line: Unrealized gains on investments at FVTPL (face)
+  recurring: false
+  source: 2090_NGC/2023_Annual_filed2024-04-17.pdf
+  page: 9
+  quote: Unrealized gains on investments at fair value through profit or loss 146,404 89,515
+- period: FY2023
+  item: Gain from land expropriation compensation (Jeddah land expropriated by the state)
+  amount: 8.1094
+  unit: SAR m
+  pnl_line: Gain from land expropriation compensation (face)
+  recurring: false
+  source: 2090_NGC/2023_Annual_filed2024-04-17.pdf
+  page: 9
+  quote: Gain from Land expropriation compensation 5 8,109,386 -
+- period: FY2023
+  item: Unrealised fair-value gain on the Riyadh Capital closed fund (FVTPL)
+  amount: 0.1464
+  unit: SAR m
+  pnl_line: Unrealized gains on investments at FVTPL (face)
+  recurring: false
+  source: 2090_NGC/2023_Annual_filed2024-04-17.pdf
+  page: 9
+  quote: Unrealized gains on investments at fair value through profit or loss 146,404 89,515
+- period: FY2024
+  item: Penalty paid to the General Authority for Competition after the courts upheld its claim
+  amount: -10.7
+  unit: SAR m
+  pnl_line: Regulatory penalty (face, note 24)
+  recurring: false
+  source: 2090_NGC/2024_Annual_filed2025-04-30.pdf
+  page: 34
+  quote: the company recorded the expense and paid the full claimed amount of SAR 10.7 million.
+- period: FY2024
+  item: Unrealised fair-value gain on the Riyadh Capital closed fund (FVTPL)
+  amount: 0.1946
+  unit: SAR m
+  pnl_line: Unrealized gains on investments at FVTPL (face)
+  recurring: false
+  source: 2090_NGC/2024_Annual_filed2025-04-30.pdf
+  page: 9
+  quote: Unrealized gains on investments at fair value through profit or loss 8 194,599 146,404
+- period: FY2025
+  item: Fair-value loss on the Riyadh Capital funds (FVTPL)
+  amount: -0.0425
+  unit: SAR m
+  pnl_line: Unrealized gains/(losses) on investments at FVTPL (FY2025 annual p.8)
+  recurring: false
+  source: 2090_NGC/2026_Q3_filed2026-11-19.pdf
+  page: 17
+  quote: (Losses) from change in fair value during the period / year (24,437) (42,471)
+- period: FY2025
+  item: Loan restructuring gain (present-value adjustment on the rescheduled Riyad Bank Murabaha)
+  amount: 0.1088
+  unit: SAR m
+  pnl_line: Loan restructuring gain (face, note 25), above PBT and outside finance cost
+  recurring: false
+  source: 2090_NGC/2025_Annual_filed2026-04-13.pdf
+  page: 8
+  quote: Loan Restructuring Gain 25 108,825
+- period: 9M2025
+  item: Unrealised fair-value loss on the Riyadh Capital funds (FVTPL)
+  amount: -0.0303
+  unit: SAR m
+  pnl_line: Unrealized losses on financial assets at FVTPL (face p.5)
+  recurring: false
+  source: 2090_NGC/2026_Q3_filed2026-11-19.pdf
+  page: 7
+  quote: Unrealized loss of financial assets at fair value through profit or loss 7 24,437 30,302
+- period: 9M2026
+  item: Unrealised fair-value loss on the Riyadh Capital funds (FVTPL)
+  amount: -0.0244
+  unit: SAR m
+  pnl_line: Unrealized losses on financial assets at FVTPL (face p.5)
+  recurring: false
+  source: 2090_NGC/2026_Q3_filed2026-11-19.pdf
+  page: 17
+  quote: (Losses) from change in fair value during the period / year (24,437) (42,471)
+restatements:
+- period_restated: FY2022
+  item: 'Trade receivables: unrecorded expected credit losses'
+  from: null
+  to: 14.015
+  unit: SAR m
+  reason: Prior-period error, FY2023 annual note 24(A); FY2022 ECL charge 1.000 -> 3.107
+  source: 2090_NGC/2023_Annual_filed2024-04-17.pdf
+  page: 34
+  quote: >-
+    The Company did not record expected credit losses for trade receivables for the year ended on December 31, 2022 in the amount
+- period_restated: FY2022
+  item: Impairment of the Alpha and Beta projects in Dammam (and 5.915 on the Yanbu gypsum-wall line)
+  from: null
+  to: 29.679
+  unit: SAR m
+  reason: Prior-period error, note 24(B, C); booked to accumulated losses
+  source: 2090_NGC/2023_Annual_filed2024-04-17.pdf
+  page: 35
+  quote: >-
+    This impairment in plant and equipment was not recognized in the amount of SAR 29,678,755 as of December 31, 2022
+- period_restated: FY2022
+  item: Customer sales incentives not recorded (and 6.814 of slow-moving inventory)
+  from: null
+  to: 18.875
+  unit: SAR m
+  reason: Prior-period error, note 24(D, E); booked to accumulated losses
+  source: 2090_NGC/2023_Annual_filed2024-04-17.pdf
+  page: 35
+  quote: >-
+    The Company did not record the outstanding obligations to customers - against the incentives of sale due to its customers in the
+- period_restated: FY2021
+  item: Trade receivables at 1 January 2022 (ECL)
+  from: 29.767
+  to: 17.859
+  unit: SAR m
+  reason: 'Note 24: only the ECL correction reaches the 1 January 2022 balance sheet (total assets 502.2 -> 490.3)'
+  source: 2090_NGC/2023_Annual_filed2024-04-17.pdf
+  page: 35
+  quote: Trade receivables — net 29,767,064 (11,907,874) 17,859,190
+- period_restated: 9M2025
+  item: >-
+    Investment property at fair value (retrospective): gain in 9M2025 and uplift at 1 January 2025 (10.448) and 31 December 2025 (13.500)
+  from: 0.0
+  to: 0.27
+  unit: SAR m
+  reason: Change in accounting policy, 2026 Q3 note 21-1
+  source: 2090_NGC/2026_Q3_filed2026-11-19.pdf
+  page: 21
+  quote: The change in accounting policy has been accounted for retrospectively resulting in gains of
+- period_restated: 9M2025
+  item: Expected credit loss expense for the nine months (extra charge 4.246)
+  from: -1.42
+  to: 2.826
+  unit: SAR m
+  reason: Correction of prior-period error, 2026 Q3 note 21-2
+  source: 2090_NGC/2026_Q3_filed2026-11-19.pdf
+  page: 22
+  quote: >-
+    The Company corrected the calculation of the expected credit loss provision for the period ended 30 September 2025
+- period_restated: FY2025
+  item: Accumulated losses at 31 December 2025 (97.609 -> 88.813) and 1 January 2025 (66.807 -> 57.941)
+  from: -97.609
+  to: -88.813
+  unit: SAR m
+  reason: >-
+    2026 Q3 note 21: investment property +13.500, ECL -4.225, leases -0.478; FY2025 kept as in the annual (decision 6)
+  source: 2090_NGC/2026_Q3_filed2026-11-19.pdf
+  page: 22
+  quote: Impact of remeasuring investment properties at fair value 13,499,845 10,448,072
+significant_events:
+- date: '2023'
+  event: Land in Jeddah (Bani Malik) expropriated by the state; compensation of SR 8.15m
+  financial_effect: Gain 8.11 in FY2023 (one-off)
+  source: 2090_NGC/2023_Annual_filed2024-04-17.pdf
+  page: 25
+  quote: Land disposals during the year include the expropriation of the company’s land
+- date: '2024'
+  event: General Authority for Competition penalty upheld on appeal and paid
+  financial_effect: Expense 10.7 in FY2024 (one-off)
+  source: 2090_NGC/2024_Annual_filed2025-04-30.pdf
+  page: 34
+  quote: the company recorded the expense and paid the full claimed amount of SAR 10.7 million.
+- date: '2025'
+  event: >-
+    Short-term Murabaha from Riyad Bank (SR 31.5m) for projects and working capital, secured on land; rescheduled in 2025
+  financial_effect: DEBT 31.8 at FY2025; SR 1.71m of borrowing cost capitalised
+  source: 2090_NGC/2025_Annual_filed2026-04-13.pdf
+  page: 37
+  quote: >-
+    The Company obtained short-term Islamic financing facilities (Sharia-compliant Murabaha) from Riyad Bank amounting to SAR
+- date: '2025'
+  event: >-
+    Four plants completed and moved into use (Alpha and Beta Dammam, Gypsum Walls Riyadh 2, Panels Riyadh 1, Panels Dammam)
+  financial_effect: SR 122.6m transferred from projects in progress
+  source: 2090_NGC/2026_Q3_filed2026-11-19.pdf
+  page: 16
+  quote: Net Transfer to property, plant and equipment during the period / year - (122,568,423)
+- date: '2025-12-31'
+  event: >-
+    Impairment of property, plant and equipment (20.47) and strategic spare parts (2.07), less a projects-in-progress reversal (3.46)
+  financial_effect: IMPAIR_CF 19.08 in FY2025
+  source: 2090_NGC/2026_Q3_filed2026-11-19.pdf
+  page: 15
+  quote: relating to property, plant and equipment was recognized during the year ended 31 December 2025.
+- date: '2025-12-31'
+  event: >-
+    Auditor reports a material uncertainty related to going concern: total comprehensive loss of 35.5, current liabilities above current
+    assets by 10.79, cash 2.10
+  financial_effect: Relies on refinancing the Murabaha (31.8, all current)
+  source: 2090_NGC/2025_Annual_filed2026-04-13.pdf
+  page: 3
+  quote: >-
+    indicate that a material uncertainty exists that may cast significant doubt on the Company’s ability to continue as a going concern.
+- date: '2025-12-31'
+  event: Islamic financing all in current liabilities
+  financial_effect: Current liabilities include 31.8 of Murabaha
+  source: 2090_NGC/2025_Annual_filed2026-04-13.pdf
+  page: 12
+  quote: In addition, current liabilities include Islamic financing amounting to SAR 31,784,245
+- date: '2026-02-24'
+  event: >-
+    EGM approved transferring SR 30.77m from the statutory reserve to retained earnings; by 30 September 2026 the whole reserve (95.0)
+    had absorbed the accumulated losses (2.15 left)
+  financial_effect: Accumulated losses 97.6 at FY2025 cleared
+  source: 2090_NGC/2025_Annual_filed2026-04-13.pdf
+  page: 43
+  quote: >-
+    Pursuant to the Extraordinary General Assembly meeting held on 24 February 2026, the Board approved the transfer of SAR
+- date: '2026-01-01'
+  event: Investment property (Al-Olaya building) moved to the fair-value model, applied retrospectively
+  financial_effect: 'FV_IP: +0.27 in 9M2025 (restated), -1.55 in 9M2026'
+  source: 2090_NGC/2026_Q3_filed2026-11-19.pdf
+  page: 21
+  quote: >-
+    As at 1 January 2026, the Company changed its accounting policy to the fair value model for measuring investment properties
+- date: '2026-03-31'
+  event: >-
+    Land moved to the revaluation model (IAS 16, prospective); revaluation gain 233.3 in other comprehensive income
+  financial_effect: Equity 544.8 and total assets 612.4 at 30 September 2026
+  source: 2090_NGC/2026_Q3_filed2026-11-19.pdf
+  page: 15
+  quote: >-
+    The Company changed its accounting policy from the cost model to the revaluation model for measuring land at fair value
+- date: '2026-09-30'
+  event: >-
+    Interim going-concern note: current liabilities include Islamic financing of 31.9; management expects to renew it
+  financial_effect: No material-uncertainty wording in the interim note
+  source: 2090_NGC/2026_Q3_filed2026-11-19.pdf
+  page: 10
+  quote: the Company believes it will not encounter any difficulty in renewing or obtaining loans.
+audit_opinion:
+- period: FY2022
+  opinion: >-
+    qualified (Moore El Sayed El Ayouty & Co.): no impairment study for SR 42m of projects in progress and the SR 67m gypsum-wall plant,
+    and no expected-credit-loss study
+  emphasis_of_matter: null
+  source: 2090_NGC/2022_Annual_filed2023-04-06.pdf
+  page: 3
+- period: FY2023
+  opinion: unmodified (Alkharashi & Co., member of Forvis Mazars)
+  emphasis_of_matter: Other Matter on the predecessor auditor's qualified FY2022 opinion
+  source: 2090_NGC/2023_Annual_filed2024-04-17.pdf
+  page: 3
+- period: FY2024
+  opinion: unmodified (Alkharashi & Co., member of Forvis Mazars)
+  emphasis_of_matter: null
+  source: 2090_NGC/2024_Annual_filed2025-04-30.pdf
+  page: 3
+- period: FY2025
+  opinion: unmodified (Forvis Mazars)
+  emphasis_of_matter: Material uncertainty related to going concern (note 2-4)
+  source: 2090_NGC/2025_Annual_filed2026-04-13.pdf
+  page: 3
+kpis_in_filings:
+- period: 9M2026
+  kpi: 'Capital commitments (31 December 2025: 15.0)'
+  value: 18.7
+  unit: SAR m
+  source: 2090_NGC/2026_Q3_filed2026-11-19.pdf
+  page: 20
+- period: all
+  kpi: Production and sales volumes (tonnes), prices, capacity, utilisation
+  value: null
+  unit: count
+  source: 2090_NGC/2025_Annual_filed2026-04-13.pdf
+  page: 36
+  status: not found
+special_extractions: []
+open_questions:
+- >-
+  Revenue and output of the four plants completed in 2025 are not disclosed, so new capacity cannot be separated from the rest of the
+  9M2026 growth.
+- >-
+  Why 9M2026 cost of revenue (up 76%) outgrew revenue (up 52%) and turned the gross result into a loss; the interim gives no explanation
+  (the Aramco fuel price change from 1 January 2026 may be part of it).
+- What the FY2025 "net income from prior years" (SAR 0.8m) is.
+- >-
+  Whether the Murabaha (SAR 31.9m, all current) is renewed; the FY2025 auditor flags a material uncertainty while the 9M2026 note expects
+  renewal.
+- >-
+  The FY2022 cash-flow comparative moved SAR 0.05m between PP&E purchases and accrued expenses without explanation.

@@ -1,0 +1,342 @@
+ticker: "1201"
+headline: >-
+  Takween has lost money in every period since FY2022 (net losses of SAR 159m, SAR 223m, SAR 75.8m and SAR 202m, and SAR 124m in
+  9M 2026), and both the FY2025 audit report and the 2026 Q3 review carry a going-concern material uncertainty: accumulated losses
+  reached SAR 624m, more than half the SAR 765m capital, and equity fell to SAR 65.0m. Revenue shrank from SAR 1,045m in FY2022 to
+  SAR 602m in FY2025 as exports collapsed and a food-packaging plant closed; it rose 45.4% to SAR 654m in 9M 2026, of which SAR
+  167m came from SAAF, consolidated from 1 January 2026. After a capital reduction in 2023 and a SAR 300m rights issue in 2024,
+  the board is preparing another reduction and a SAR 400m rights issue.
+lfl_basis:
+  definition_used: >-
+    Standard bridge on IFRS revenue as reported. FY2022-FY2025 had no acquisitions or disposals of businesses (SAAF was a 30%
+    associate; the closed food-packaging plant was not a discontinued operation), so the perimeter step is none identified and the
+    declines are organic. In 9M 2026 the perimeter step is SAR 167.4m (disclosed): the non-woven fabrics segment created by the
+    acquisition of the remaining 70% of SAAF on 1 January 2026; excluding it we calculate revenue grew 8.2%. FX is not
+    determinable (New Marina in Egypt reports in Egyptian pounds; its revenue was SAR 30.8m in FY2023 and is not given later);
+    hyperinflation and accounting steps are none identified; new capacity is not determinable.
+  perimeter_changes:
+  - event: >-
+      Remaining 70% of Advanced Fabrics Factory (SAAF) acquired; SAAF consolidated as the non-woven fabrics segment
+    date: "2026-01-01"
+    effect: perimeter step +SAR 167.4m for 9M2026/9M2025 (disclosed)
+    source: 1201_TAKWEEN/2026_Q3_filed2026-11-08.pdf p.12, p.17
+  - event: One food-packaging plant closed and its assets held for sale, then sold
+    date: 2023-2026
+    effect: not a discontinued operation; treated as organic decline
+    source: 1201_TAKWEEN/2025_Annual_filed2026-05-03.pdf p.32
+  capacity_changes:
+  - event: Plants shut and impaired (SAR 50.0m in FY2022, SAR 42.1m in FY2023)
+    date: FY2022-FY2023
+    effect: lost revenue not disclosed (not determinable)
+    source: 1201_TAKWEEN/2024_Annual_filed2025-04-16.pdf p.32
+  fx_exposure: >-
+    Saudi entities sell in riyals; New Marina (Egypt) had revenue of SAR 28.2m (FY2022) and SAR 30.8m (FY2023), translated from
+    Egyptian pounds. Revenue from other countries (exports plus Egypt) was SAR 139m in FY2023, SAR 116m in FY2024 and SAR 93.8m in
+    FY2025; in 9M 2026 it was SAR 190m including SAAF exports of SAR 108m. The FX step is not determinable.
+  price_volume_support: >-
+    Not determinable. No volumes, prices, capacity or utilisation are printed; the filings give segment revenue and results,
+    revenue by country and supplier and customer concentration.
+  confidence: >-
+    High for the 9M 2026 perimeter step; Medium for the FY perimeter, hyperinflation and accounting steps; FX and new capacity are
+    not determinable.
+  uncertain: >-
+    How much revenue the closed plants and the Egyptian pound devaluations removed, and how much of the 9M 2026 organic growth of
+    8.2% is price rather than volume.
+price_volume:
+- period: FY2023 vs FY2022
+  text: >-
+    Revenue fell SAR 227m (-21.7%) to SAR 818m. Exports from Saudi Arabia fell to SAR 112m (SAR 263m) and domestic Saudi sales to
+    SAR 676m (SAR 754m); Egypt rose to SAR 30.8m. No volumes or prices are given.
+  basis: disclosed (geography); price/volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 1201_TAKWEEN/2023_Annual_filed2024-05-01.pdf p.8, p.41
+  refs:
+  - 1201-FY2023-REV
+  - 1201-FY2022-REV
+- period: FY2024 vs FY2023
+  text: >-
+    Revenue fell SAR 146m (-17.9%) to SAR 672m: food packaging fell 12.6% to SAR 555m and industrial packaging 36.4% to SAR 117m.
+    Saudi revenue was SAR 555m and other countries SAR 116m. No volumes or prices are given.
+  basis: disclosed (segments, geography); price/volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 1201_TAKWEEN/2024_Annual_filed2025-04-16.pdf p.42, p.43
+  refs:
+  - 1201-FY2024-REV
+  - 1201-FY2023-REV
+- period: FY2025 vs FY2024
+  text: >-
+    Revenue fell SAR 70.1m (-10.4%) to SAR 602m: food packaging fell 11.2% to SAR 493m and industrial packaging 6.8% to SAR 109m;
+    other countries fell to SAR 93.8m. Material costs fell to SAR 393m (SAR 455m). No volumes or prices are given.
+  basis: disclosed (segments, geography); price/volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 1201_TAKWEEN/2025_Annual_filed2026-05-03.pdf p.44, p.46
+  refs:
+  - 1201-FY2025-REV
+  - 1201-FY2024-REV
+- period: 9M2026 vs 9M2025
+  text: >-
+    Revenue rose SAR 204m (+45.4%) to SAR 654m. SAAF added SAR 167m of non-woven fabrics (SAR 108m of it outside Saudi Arabia);
+    food packaging rose 12.1% to SAR 412m and industrial packaging fell 9.1% to SAR 74.5m. Third-quarter revenue was SAR 232m (SAR
+    167m). No volumes or prices are given.
+  basis: disclosed (segments); price/volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 1201_TAKWEEN/2026_Q3_filed2026-11-08.pdf p.5, p.17, p.19
+  refs:
+  - 1201-9M2026-REV
+  - 1201-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: >-
+      Revenue fell 21.7% to SAR 818m and gross profit almost disappeared (SAR 0.9m; gross margin 0.1%), with food packaging making
+      a segment loss of SAR 141m. Impairments of SAR 42.1m on discontinued plants are outside EBITDA. EBITDA was a loss of SAR
+      60.1m (EBITDA margin -7.3%) and our operating loss widened to SAR 152m (operating margin -18.6%). The only one-off is a SAR
+      0.4m write-off of plant. Finance cost rose to SAR 64.4m (SAR 36.7m) and the share of the SAAF associate was a SAR 6.2m loss.
+      The net loss was SAR 223m; net margin -27.3%; ROE -70.0%. Net debt rose to SAR 730m; net debt / EBITDA is n.m. because
+      EBITDA was negative. The shareholders cut capital by SAR 485m to absorb losses.
+    source: >-
+      1201_TAKWEEN/2023_Annual_filed2024-05-01.pdf p.8 (P&L), p.10 (cash flow), p.31 (impairment), p.42 (other income);
+      1201_TAKWEEN/2024_Annual_filed2025-04-16.pdf p.42 (segments); 1201_TAKWEEN/2025_Annual_filed2026-05-03.pdf p.38 (capital
+      reduction)
+    refs:
+    - 1201-FY2023-REV
+    - 1201-FY2023-GP
+    - 1201-FY2023-IMPAIR_CF
+    - 1201-FY2023-EBITDA_C
+    - 1201-FY2023-OPINC
+    - 1201-FY2023-FIN_COST
+    - 1201-FY2022-FIN_COST
+    - 1201-FY2023-SHARE_JV
+    - 1201-FY2023-NI_ATTR
+    - 1201-FY2023-NET_DEBT
+    - 1201-FY2023-EQ_ATTR
+  - period: FY2024
+    driver: >-
+      Revenue fell 17.9% to SAR 672m, but gross profit recovered to SAR 71.3m (gross margin 10.6%). A credit-loss charge of SAR
+      15.5m and a SAR 2.8m loss on an ineffective raw-material hedge (in administrative expenses, kept in EBITDA) weighed on
+      costs; other income rose to SAR 14.7m, including a SAR 4.0m one-off gain on selling plant. EBITDA turned positive at SAR
+      30.6m, EBITDA margin 4.6%; our operating loss narrowed to SAR 11.1m (operating margin -1.7%). Excluding one-offs we
+      calculate EBITDA of SAR 26.6m. Finance cost was SAR 55.6m and the SAAF associate lost SAR 8.4m. The net loss narrowed to SAR
+      75.8m; net margin -11.3%; ROE -25.5%. A SAR 300m rights issue (net SAR 275m) cut debt to SAR 559m; net debt / EBITDA was
+      19.2x. Operating cash flow was -SAR 11.2m.
+    source: >-
+      1201_TAKWEEN/2024_Annual_filed2025-04-16.pdf p.8 (P&L), p.10 (cash flow), p.42 (segments), p.46 (other income), p.52
+      (hedge); 1201_TAKWEEN/2025_Annual_filed2026-05-03.pdf p.8, p.10, p.38
+    refs:
+    - 1201-FY2024-REV
+    - 1201-FY2024-GP
+    - 1201-FY2024-EBITDA_C
+    - 1201-FY2024-OPINC
+    - 1201-FY2024-FIN_COST
+    - 1201-FY2024-SHARE_JV
+    - 1201-FY2024-NI_ATTR
+    - 1201-FY2024-DEBT
+    - 1201-FY2024-NET_DEBT
+    - 1201-FY2024-CFO
+  - period: FY2025
+    driver: >-
+      Revenue fell 10.4% to SAR 602m; gross profit held at SAR 70.7m and the gross margin rose to 11.8% as material costs fell to
+      SAR 393m. Selling and administrative costs fell to SAR 72.5m (SAR 81.1m) and credit losses reversed by SAR 4.5m. EBITDA rose
+      54.1% to SAR 47.2m, EBITDA margin 7.8%; excluding a SAR 5.1m one-off loss on selling plant we calculate SAR 52.3m. A SAR
+      115m goodwill impairment (outside EBITDA) took our operating loss to SAR 110m (operating margin -18.2%). Finance cost rose
+      to SAR 67.2m and the SAAF associate lost SAR 27.3m. The net loss was SAR 202m; net margin -33.6%; ROE -69.4%. New leases
+      lifted lease liabilities to SAR 114m and net debt to SAR 681m, 14.4x EBITDA. Accumulated losses reached SAR 500m, above half
+      the capital, and the auditor added a going-concern material-uncertainty paragraph.
+    source: >-
+      1201_TAKWEEN/2025_Annual_filed2026-05-03.pdf p.3 (audit report), p.8 (P&L), p.10 (cash flow), p.33-p.35 (goodwill, SAAF),
+      p.40 (leases), p.44-p.47 (segments, costs, other income)
+    refs:
+    - 1201-FY2025-REV
+    - 1201-FY2025-GP
+    - 1201-FY2025-EBITDA_C
+    - 1201-FY2024-EBITDA_C
+    - 1201-FY2025-IMPAIR_CF
+    - 1201-FY2025-OPINC
+    - 1201-FY2025-FIN_COST
+    - 1201-FY2025-SHARE_JV
+    - 1201-FY2025-NI_ATTR
+    - 1201-FY2025-LEASE_LIAB
+    - 1201-FY2025-NET_DEBT
+    - 1201-FY2025-EQ_ATTR
+  - period: 9M2026
+    driver: >-
+      Revenue rose 45.4% to SAR 654m with SAAF; gross profit rose 25.1% to SAR 59.3m but the gross margin fell to 9.1% (10.5%).
+      G&A jumped to SAR 87.9m (SAR 28.3m), including a SAR 49.5m provision for the Bawabat Al-Hijaz legal claim, which a major
+      shareholder has agreed to indemnify; selling costs rose to SAR 36.5m and credit losses were a SAR 6.7m charge (a SAR 4.7m
+      reversal). One-offs were a SAR 50.6m bargain-purchase gain and a SAR 42.6m loss on remeasuring the 30% already held in SAAF,
+      plus a SAR 2.4m disposal loss; an SAR 12.4m impairment of assets held for sale is outside EBITDA. EBITDA was a loss of SAR
+      1.3m (EBITDA margin -0.2%) against SAR 37.8m; excluding one-offs we calculate a loss of SAR 6.9m. Finance cost rose to SAR
+      58.2m. The net loss was SAR 124m (SAR 51.4m); net margin -18.9%; annualised ROE -129.1% as equity fell to SAR 65.0m.
+      Operating cash flow was SAR 95.9m (-SAR 46.8m); net debt was SAR 717m and net debt / EBITDA is n.m.
+    source: >-
+      1201_TAKWEEN/2026_Q3_filed2026-11-08.pdf p.3 (review report), p.5 (P&L), p.7 (cash flow), p.12 (SAAF), p.17-p.19 (revenue,
+      segments), p.21-p.22 (legal claim)
+    refs:
+    - 1201-9M2026-REV
+    - 1201-9M2025-REV
+    - 1201-9M2026-GP
+    - 1201-9M2026-EBITDA_C
+    - 1201-9M2025-EBITDA_C
+    - 1201-9M2026-IMPAIR_CF
+    - 1201-9M2026-OPINC
+    - 1201-9M2026-FIN_COST
+    - 1201-9M2026-NI_ATTR
+    - 1201-9M2025-NI_ATTR
+    - 1201-9M2026-EQ_ATTR
+    - 1201-9M2026-CFO
+    - 1201-9M2026-NET_DEBT
+  one_offs:
+  - item: >-
+      Write-off of property, plant and equipment (combined with disposal results; the cash flow shows "write off/disposal of
+      PP&E")
+    period: FY2022
+    amount_sar_m: -0.242
+    line: Other income, net
+    source: 1201_TAKWEEN/2022_Annual_filed2023-03-19.pdf p.45
+    tax_nci: >-
+      Zakat effect not disclosed; the group has no minority interests: not determinable, profit kept as reported
+  - item: Write-off of property, plant and equipment (combined with disposal results)
+    period: FY2023
+    amount_sar_m: -0.443
+    line: Other income, net (note 26)
+    source: 1201_TAKWEEN/2023_Annual_filed2024-05-01.pdf p.42, 10
+    tax_nci: >-
+      Zakat effect not disclosed; the group has no minority interests: not determinable, profit kept as reported
+  - item: Gain on sale of property, plant and equipment (4,020) net of a write-off (4)
+    period: FY2024
+    amount_sar_m: 4.016
+    line: Other income, net
+    source: 1201_TAKWEEN/2024_Annual_filed2025-04-16.pdf p.46
+    tax_nci: >-
+      Zakat effect not disclosed; the group has no minority interests: not determinable, profit kept as reported
+  - item: >-
+      Loss on sale of property, plant and equipment (5,122) including a write-off (4); proceeds SAR 120.4m from the closed
+      food-packaging plant and other assets
+    period: FY2025
+    amount_sar_m: -5.126
+    line: Other income, net (note 27)
+    source: 1201_TAKWEEN/2025_Annual_filed2026-05-03.pdf p.47, 10
+    tax_nci: >-
+      Zakat effect not disclosed; the group has no minority interests: not determinable, profit kept as reported
+  - item: Loss on disposal of property, plant and equipment
+    period: 9M2025
+    amount_sar_m: -3.501
+    line: other income / expenses (cash-flow adjustment); proceeds SAR 99
+    source: 1201_TAKWEEN/2026_Q3_filed2026-11-08.pdf p.7
+    tax_nci: >-
+      Zakat effect not disclosed; the group has no minority interests: not determinable, profit kept as reported
+  - item: Loss on disposal of property, plant and equipment
+    period: 9M2026
+    amount_sar_m: -2.419
+    line: other income / expenses (cash-flow adjustment); proceeds SAR 0
+    source: 1201_TAKWEEN/2026_Q3_filed2026-11-08.pdf p.7
+    tax_nci: >-
+      Zakat effect not disclosed; the group has no minority interests: not determinable, profit kept as reported
+  - item: Gain on bargain purchase on the acquisition of the remaining 70% of SAAF (1 January 2026)
+    period: 9M2026
+    amount_sar_m: 50.61
+    line: Gain on bargain purchase (face)
+    source: 1201_TAKWEEN/2026_Q3_filed2026-11-08.pdf p.5, 7, 12
+    tax_nci: >-
+      Zakat effect not disclosed; the group has no minority interests: not determinable, profit kept as reported
+  - item: Loss on remeasurement of the previously held 30% interest in SAAF
+    period: 9M2026
+    amount_sar_m: -42.55
+    line: Remeasurement of previously held interest (face)
+    source: 1201_TAKWEEN/2026_Q3_filed2026-11-08.pdf p.5, 7
+    tax_nci: >-
+      Zakat effect not disclosed; the group has no minority interests: not determinable, profit kept as reported
+developments:
+- date: "2022-12-31"
+  category: event
+  text: >-
+    Note 1 to the FY2022 statements disclosed a material uncertainty on going concern (accumulated losses SAR 460m, net current
+    liabilities SAR 393m, covenant breaches); impairments of SAR 50.0m on old plants.
+  source: 1201_TAKWEEN/2022_Annual_filed2023-03-19.pdf p.12, p.31
+- date: "2023"
+  category: financing
+  text: >-
+    Capital reduced from SAR 950m to SAR 465m to absorb SAR 485m of accumulated losses; one food-packaging plant closed and its
+    assets classified as held for sale.
+  source: 1201_TAKWEEN/2025_Annual_filed2026-05-03.pdf p.38; 1201_TAKWEEN/2023_Annual_filed2024-05-01.pdf p.31
+- date: "2024"
+  category: financing
+  text: Rights issue of SAR 300m (net SAR 275m) raised capital to SAR 765m (76.5m shares).
+  source: 1201_TAKWEEN/2025_Annual_filed2026-05-03.pdf p.38, p.10
+- date: "2025"
+  category: event
+  text: >-
+    Goodwill impaired by SAR 115m; the auditor (Professional Consultants Company) added a going-concern material-uncertainty
+    paragraph; the board later approved a SAR 650m local sukuk programme.
+  source: 1201_TAKWEEN/2025_Annual_filed2026-05-03.pdf p.3, p.33, p.53
+- date: "2026-01-01"
+  category: acquisition
+  text: >-
+    Remaining 70% of SAAF acquired; consolidated as the non-woven fabrics segment (SAR 167m revenue in 9M 2026), with a SAR 50.6m
+    bargain-purchase gain and a SAR 42.6m remeasurement loss.
+  source: 1201_TAKWEEN/2026_Q3_filed2026-11-08.pdf p.5, p.12, p.17
+- date: "2026-05-20"
+  category: event
+  text: >-
+    Judgment against the company in a claim by Bawabat Al-Hijaz, a former manpower supplier; SAR 49.5m provided, with a
+    reconsideration petition filed and an indemnity from a major shareholder.
+  source: 1201_TAKWEEN/2026_Q3_filed2026-11-08.pdf p.18, p.21-p.22
+- date: "2026-07-12"
+  category: financing
+  text: >-
+    Board appointed Albilad Capital for a proposed capital reduction followed by a SAR 400m rights issue; the reduction had not
+    yet been filed with the CMA at 30 September 2026. Borrowings were partly restructured (Tawarruq facility) and the FY2025
+    covenant breach was waived.
+  source: 1201_TAKWEEN/2026_Q3_filed2026-11-08.pdf p.14, p.15
+what_it_means:
+  improved: >-
+    Gross profit recovered from SAR 0.9m in FY2023 to about SAR 71m in FY2024-FY2025 and EBITDA turned positive (SAR 47.2m in
+    FY2025); SAAF lifted 9M 2026 revenue by SAR 167m and operating cash flow was SAR 95.9m.
+  weakened: >-
+    Losses continued in every period, equity fell to SAR 65.0m at 30 September 2026 and accumulated losses to SAR 624m; net debt
+    rose to SAR 717m, and the FY2025 audit report and 2026 Q3 review both flag a material uncertainty over going concern.
+  why: >-
+    Revenue fell by 42% between FY2022 and FY2025 as exports collapsed and plants closed, while finance costs of SAR 55-67m a
+    year, impairments (SAR 50.0m, SAR 42.1m and SAR 115m) and the SAAF associate losses kept the bottom line negative; 9M 2026
+    added a SAR 49.5m legal provision.
+  uncertain: >-
+    Whether the proposed capital reduction and SAR 400m rights issue go ahead, the outcome of the legal claim and the indemnity,
+    and whether SAAF and the turnaround plan can make the group profitable.
+confidence_overall: Medium
+data_notes:
+- >-
+  Going concern: note-level material uncertainty in FY2022 (no auditor paragraph); auditor material-uncertainty paragraphs in the
+  FY2025 annual (net loss SAR 202.03m, accumulated losses SAR 500.38m above 50% of capital, net current liabilities SAR 268.61m)
+  and the 2026 Q3 review (accumulated losses SAR 624.25m, net current liabilities SAR 492.77m). Capital was reduced by SAR 485m in
+  2023 and raised by SAR 300m in 2024; a further reduction and a SAR 400m rights issue are proposed.
+- >-
+  Operating cash flow basis: FY2022 (SAR 71.5m) is after interest paid (SAR 36.0m in operating). FY2023 is SAR -12.9m as
+  re-presented in the FY2024 annual, which moved finance charges paid (SAR 62.1m) to financing (SAR -75.0m first published);
+  FY2024 onwards are before interest paid.
+- >-
+  The 9M 2026 G&A holds a SAR 49.5m provision for legal claims, covered by a major shareholder indemnity; the interim does not
+  call it non-recurring, so it stays in EBITDA. Without it we calculate 9M 2026 EBITDA of SAR 48.2m, and SAR 42.6m also excluding
+  one-offs. The SAR 6.2m reversal of a provision for advances in 9M 2026 also stays in EBITDA.
+- >-
+  EBITDA excluding one-offs equals reported EBITDA less the one-offs listed: we calculate SAR -2.9m (FY2022), SAR -59.6m (FY2023),
+  SAR 26.6m (FY2024), SAR 52.3m (FY2025), SAR 41.3m (9M 2025) and SAR -6.9m (9M 2026), an EBITDA margin excluding one-offs of
+  -0.3%, -7.3%, 4.0%, 8.7%, 9.2% and -1.1%. Net profit is kept as reported (zakat effect not disclosed; there are no minority
+  interests).
+- >-
+  Impairments in IMPAIR_CF (outside EBITDA): PP&E on discontinued plants SAR 50.0m (FY2022) and SAR 42.1m (FY2023), goodwill SAR
+  115m (FY2025; carrying amount down to SAR 209m) and assets held for sale SAR 12.4m (9M 2026). Write-offs of plant (SAR 0.2m and
+  SAR 0.4m in FY2022-FY2023) are registered with the disposal results as one-offs.
+- >-
+  The FY2024 commodity forward on PX/MEG raw materials (with Macquarie) is hedge-accounted; the SAR 2.8m ineffectiveness loss sits
+  in administrative expenses and stays in EBITDA, as the cost movements it offsets are in EBITDA too.
+- >-
+  The share of results of SAAF (30% associate until 31 December 2025) is outside our operating income: SAR -8.5m, -6.2m, -8.4m,
+  -27.3m and -9.2m (9M 2025). FX gains and losses in other income are not split by balance type and stay in operating income.
+- >-
+  Lease liabilities rose from SAR 35.8m to SAR 114m in FY2025 after SAR 107m of new right-of-use assets; they are in net debt.
+  Advances from a related customer (SAR 99.2m at end-2025) are contract liabilities, not debt. Expected credit losses: SAR 15.5m
+  charge (FY2024), SAR 4.5m reversal (FY2025), SAR 6.7m charge (9M 2026).
+- >-
+  Net debt / EBITDA is n.m. in FY2022, FY2023 and 9M 2026 because EBITDA was negative. The FY2022 annual is scanned and was read
+  by OCR; the 9M 2026 cash-flow totals in the scanned interim do not add up exactly, so the face P&L and notes were used.
+- No volumes, prices, capacity or utilisation are printed in any filing.

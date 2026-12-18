@@ -1,0 +1,328 @@
+# Evidence from Riyadh Cement Company filings. Facts only; page = physical PDF page; amounts in SAR m (the filings print SAR).
+# Nomu years: half-yearly interims only (2022 Q2, 2023 Q2; the latter scanned). FY2025 audit report page read by OCR.
+ticker: '3092'
+company: Riyadh Cement Company
+perimeter_changes:
+- status: not found
+  period: FY2022-9M2026
+  note: Single company; no subsidiaries, associates, acquisitions, disposals or discontinued operations.
+  source: 3092_RIYADH_CEMENT/2022_Annual_filed2023-03-23.pdf
+  page: 12
+  quote: The Company is principally engaged in the production and selling of cement pursuant to Industrial License No. 494
+segments:
+- period: FY2022
+  segment: Grey cement
+  basis: product
+  revenue: 463.823
+  profit: null
+  unit: SAR m
+  source: 3092_RIYADH_CEMENT/2023_Annual_filed2024-03-25.pdf
+  page: 35
+- period: FY2022
+  segment: White cement
+  basis: product
+  revenue: 134.183
+  profit: null
+  unit: SAR m
+  source: 3092_RIYADH_CEMENT/2023_Annual_filed2024-03-25.pdf
+  page: 35
+- period: FY2023
+  segment: Grey cement
+  basis: product
+  revenue: 482.931
+  profit: null
+  unit: SAR m
+  source: 3092_RIYADH_CEMENT/2024_Annual_filed2025-03-20.pdf
+  page: 36
+- period: FY2023
+  segment: White cement
+  basis: product
+  revenue: 160.452
+  profit: null
+  unit: SAR m
+  source: 3092_RIYADH_CEMENT/2024_Annual_filed2025-03-20.pdf
+  page: 36
+- period: FY2024
+  segment: Grey cement
+  basis: product
+  revenue: 628.4
+  profit: null
+  unit: SAR m
+  source: 3092_RIYADH_CEMENT/2025_Annual_filed2026-03-15.pdf
+  page: 36
+- period: FY2024
+  segment: White cement
+  basis: product
+  revenue: 160.996
+  profit: null
+  unit: SAR m
+  source: 3092_RIYADH_CEMENT/2025_Annual_filed2026-03-15.pdf
+  page: 36
+- period: FY2025
+  segment: Grey cement
+  basis: product
+  revenue: 625.407
+  profit: null
+  unit: SAR m
+  source: 3092_RIYADH_CEMENT/2025_Annual_filed2026-03-15.pdf
+  page: 36
+- period: FY2025
+  segment: White cement
+  basis: product
+  revenue: 162.219
+  profit: null
+  unit: SAR m
+  source: 3092_RIYADH_CEMENT/2025_Annual_filed2026-03-15.pdf
+  page: 36
+- period: 9M2025
+  segment: Grey cement
+  basis: product
+  revenue: 443.295
+  profit: null
+  unit: SAR m
+  source: 3092_RIYADH_CEMENT/2026_Q3_filed2026-11-10.pdf
+  page: 14
+- period: 9M2025
+  segment: White cement
+  basis: product
+  revenue: 121.566
+  profit: null
+  unit: SAR m
+  source: 3092_RIYADH_CEMENT/2026_Q3_filed2026-11-10.pdf
+  page: 14
+- period: 9M2026
+  segment: Grey cement
+  basis: product
+  revenue: 429.733
+  profit: null
+  unit: SAR m
+  source: 3092_RIYADH_CEMENT/2026_Q3_filed2026-11-10.pdf
+  page: 14
+- period: 9M2026
+  segment: White cement
+  basis: product
+  revenue: 132.164
+  profit: null
+  unit: SAR m
+  source: 3092_RIYADH_CEMENT/2026_Q3_filed2026-11-10.pdf
+  page: 14
+revenue_drivers:
+- period: FY2025
+  driver: Two major customers (SAR 282.9m and 112.9m in FY2024)
+  value: 391.6
+  unit: SAR m
+  source: 3092_RIYADH_CEMENT/2025_Annual_filed2026-03-15.pdf
+  page: 36
+  quote: Revenue from two major customers amounted to SR 298.8 million and SR 92.8 million, respectively.
+- period: 9M2026
+  driver: 'Two major customers (three in 9M2025: SAR 209.7m, 69.3m, 55.9m)'
+  value: 288.0
+  unit: SAR m
+  source: 3092_RIYADH_CEMENT/2026_Q3_filed2026-11-10.pdf
+  page: 15
+  quote: Revenue from two major customers for the nine-month period ended 30 September 2026 amounted to SR 210.9 million and SR 77.1 million
+- period: FY2025
+  driver: Revenue from Alrashed Cement Company (common ownership); FY2024 SAR 112.9m
+  value: 92.858
+  unit: SAR m
+  source: 3092_RIYADH_CEMENT/2025_Annual_filed2026-03-15.pdf
+  page: 38
+  quote: Alrashed Cement Company (common ownership) Revenue 92,858,395 112,892,513
+- period: FY2025
+  driver: Industrial Sector Competitiveness Program grant credited to cost of sales and inventory (SAR 30.56m in FY2024)
+  value: 45.4
+  unit: SAR m
+  source: 3092_RIYADH_CEMENT/2025_Annual_filed2026-03-15.pdf
+  page: 30
+  quote: The purpose of the program is to reduce production cost of the Company which was affected by increase in fuel prices.
+- period: FY2024
+  driver: Saudi Aramco fuel price rise from 1 January 2024, estimated +24.7% on production cost
+  value: 24.7
+  unit: '%'
+  source: 3092_RIYADH_CEMENT/2023_Annual_filed2024-03-25.pdf
+  page: 46
+  quote: the expected financial impact of the increase in fuel price is approximately 24.7% increase in production cost
+- period: FY2025
+  driver: Saudi Aramco fuel price rise from 1 January 2025, estimated +9.6% on production cost
+  value: 9.6
+  unit: '%'
+  source: 3092_RIYADH_CEMENT/2024_Annual_filed2025-03-20.pdf
+  page: 47
+  quote: the expected financial impact of the increase in fuel price is approximately 9.6% increase in production cost.
+- period: FY2025
+  driver: Raw materials consumed (SAR 154.2m in FY2024)
+  value: 207.916
+  unit: SAR m
+  source: 3092_RIYADH_CEMENT/2025_Annual_filed2026-03-15.pdf
+  page: 36
+  quote: Raw materials consumed 207,915,792 154,210,390
+- period: 9M2026
+  driver: Revenue outside Saudi Arabia (SAR 1.9m in 9M2025)
+  value: 5.933
+  unit: SAR m
+  source: 3092_RIYADH_CEMENT/2026_Q3_filed2026-11-10.pdf
+  page: 15
+  quote: Outside Kingdom of Saudi Arabia 1,773,033 580,212 5,932,640 1,881,606
+one_offs:
+- period: FY2024
+  item: Gain on disposal of property, plant and equipment
+  amount: 0.318
+  unit: SAR m
+  pnl_line: Inside other income, net (note 24)
+  recurring: false
+  source: 3092_RIYADH_CEMENT/2025_Annual_filed2026-03-15.pdf
+  page: 37
+  quote: Gain on disposal of property, plant and equipment - 317,798
+- period: FY2025
+  item: Refund of withholding tax (final credit for 2006-2010 withholding tax, prior-year tax item)
+  amount: 2.043
+  unit: SAR m
+  pnl_line: Inside other income, net (note 24)
+  recurring: false
+  source: 3092_RIYADH_CEMENT/2025_Annual_filed2026-03-15.pdf
+  page: 37
+  quote: Refund of withholding tax 19 2,043,066 -
+- period: 9M2025
+  item: Refund of withholding tax (prior-year tax item)
+  amount: 2.043
+  unit: SAR m
+  pnl_line: Inside other income (expense), net (note 13)
+  recurring: false
+  source: 3092_RIYADH_CEMENT/2026_Q3_filed2026-11-10.pdf
+  page: 15
+  quote: Refund of withholding tax - - 75,154 2,043,066
+- period: 9M2026
+  item: Refund of withholding tax (prior-year tax item)
+  amount: 0.075
+  unit: SAR m
+  pnl_line: Inside other income (expense), net (note 13)
+  recurring: false
+  source: 3092_RIYADH_CEMENT/2026_Q3_filed2026-11-10.pdf
+  page: 15
+  quote: Refund of withholding tax - - 75,154 2,043,066
+restatements:
+- period_restated: FY2021
+  item: Total equity (31 December 2021)
+  from: 1671.187
+  to: 1662.08
+  unit: SAR m
+  reason: 'Note 26, prior periods adjustments (IAS 8): depreciation, right-of-use assets, asset retirement obligation, inventory, employee benefits, accruals'
+  source: 3092_RIYADH_CEMENT/2022_Annual_filed2023-03-23.pdf
+  page: 44
+  quote: During the year 2022, the Company became aware of an several errors as explained in the notes below.
+significant_events:
+- date: '2020-09-02'
+  event: Listed on the parallel market (Nomu)
+  financial_effect: null
+  source: 3092_RIYADH_CEMENT/2022_Annual_filed2023-03-23.pdf
+  page: 12
+  quote: The Company became listed on the parallel market “Nomu” on September 2, 2020.
+- date: '2023-12-05'
+  event: Transferred from Nomu to the Main Market (TASI)
+  financial_effect: null
+  source: 3092_RIYADH_CEMENT/2024_Annual_filed2025-03-20.pdf
+  page: 11
+  quote: The Company transferred from parallel market (“Nomu”) and became listed on the main market (“Tasi”) on December 5, 2023.
+- date: '2024-07-22'
+  event: ZATCA credits SAR 25.0m of 2006-2010 withholding tax; used to settle VAT (SAR 10.5m) and zakat for 2015-2020 (SAR 14.6m)
+  financial_effect: FY2024 zakat credit of SAR 11.2m (zakat line); remaining SAR 2.0m recorded in other income in FY2025
+  source: 3092_RIYADH_CEMENT/2025_Annual_filed2026-03-15.pdf
+  page: 35
+  quote: On 13 February 2025, the Company has received statement of account from ZATCA reflecting the credit of the remaining amount of SR 2,043,066.
+- date: '2024'
+  event: Low-quality white clinker written off
+  financial_effect: SAR 12.7m in cost of revenue (FY2024)
+  source: 3092_RIYADH_CEMENT/2025_Annual_filed2026-03-15.pdf
+  page: 36
+  quote: Write-off of Inventory represents low quality white clinker written off during the year ended 31 December 2024.
+- date: '2026'
+  event: Contract of SAR 59.34m to convert to natural gas (Liquid Fuel Displacement Program), signed after FY2025
+  financial_effect: capital commitment
+  source: 3092_RIYADH_CEMENT/2025_Annual_filed2026-03-15.pdf
+  page: 46
+  quote: the Company has entered into a contract of SR 59.34 million with a foreign engineering, procurement and construction company for the conversion to natural
+    gas
+- date: '2026-04-20'
+  event: General assembly transfers the SAR 360m statutory reserve to retained earnings
+  financial_effect: none on total equity
+  source: 3092_RIYADH_CEMENT/2026_Q3_filed2026-11-10.pdf
+  page: 13
+  quote: approved to transfer the full amount of reserve to retained earnings.
+- date: 2026-09
+  event: Islamic commodity financing of SAR 20m from Arab National Bank, payable 27 October 2026
+  financial_effect: DEBT SAR 20.0m at 30 September 2026
+  source: 3092_RIYADH_CEMENT/2026_Q3_filed2026-11-10.pdf
+  page: 13
+  quote: During September 2026, the Company obtained Islamic financing of SR 20 million from Arab National Bank under a commodity financing arrangement.
+audit_opinion:
+- period: FY2022
+  opinion: Unmodified (Ernst & Young); other-matter paragraph on the predecessor auditor of FY2021
+  emphasis_of_matter: null
+  source: 3092_RIYADH_CEMENT/2022_Annual_filed2023-03-23.pdf
+  page: 3
+- period: FY2023
+  opinion: Unmodified (PricewaterhouseCoopers)
+  emphasis_of_matter: null
+  source: 3092_RIYADH_CEMENT/2023_Annual_filed2024-03-25.pdf
+  page: 3
+- period: FY2024
+  opinion: Unmodified (PricewaterhouseCoopers)
+  emphasis_of_matter: null
+  source: 3092_RIYADH_CEMENT/2024_Annual_filed2025-03-20.pdf
+  page: 3
+- period: FY2025
+  opinion: 'Unmodified (Ernst & Young); other-matter paragraph: FY2024 audited by another auditor'
+  emphasis_of_matter: null
+  source: 3092_RIYADH_CEMENT/2025_Annual_filed2026-03-15.pdf
+  page: 3
+- period: 9M2026
+  opinion: Review conclusion unmodified (Ernst & Young)
+  emphasis_of_matter: null
+  source: 3092_RIYADH_CEMENT/2026_Q3_filed2026-11-10.pdf
+  page: 3
+kpis_in_filings:
+- period: FY2025
+  kpi: Revenue discounts deducted from gross revenue (SAR 55.1m in FY2024)
+  value: 51.2
+  unit: SAR m
+  source: 3092_RIYADH_CEMENT/2025_Annual_filed2026-03-15.pdf
+  page: 35
+- period: FY2025
+  kpi: Quarry extraction fees in cost of revenue (SAR 27.6m in FY2024)
+  value: 34.956
+  unit: SAR m
+  source: 3092_RIYADH_CEMENT/2025_Annual_filed2026-03-15.pdf
+  page: 36
+- period: FY2025
+  kpi: Charge for slow-moving inventories (reversal SAR 0.2m in FY2024)
+  value: 11.199
+  unit: SAR m
+  source: 3092_RIYADH_CEMENT/2025_Annual_filed2026-03-15.pdf
+  page: 36
+- period: 9M2026
+  kpi: Receivable from the Industrial Competitiveness Program
+  value: 18.531
+  unit: SAR m
+  source: 3092_RIYADH_CEMENT/2026_Q3_filed2026-11-10.pdf
+  page: 12
+special_extractions:
+- item: Other income, net breakdown
+  period: FY2025
+  amount: 0.846
+  unit: SAR m
+  source: 3092_RIYADH_CEMENT/2025_Annual_filed2026-03-15.pdf
+  page: 37
+  quote: (Loss) / gain on foreign exchange translation (1,321,698) 1,652,538
+  note: 'FY2025: WHT refund 2.043, FX loss (1.322), other 0.125. FY2024: FX gain 1.653, scrap 1.862, disposal gain 0.318, other 0.018.'
+- item: Other income (expense), net breakdown
+  period: 9M2026
+  amount: 3.769
+  unit: SAR m
+  source: 3092_RIYADH_CEMENT/2026_Q3_filed2026-11-10.pdf
+  page: 15
+  quote: Foreign exchange gain / (loss) (485,641) (261,608) 1,039,486 (915,036)
+  note: '9M2026: scrap 2.295, FX gain 1.039, WHT refund 0.075, others 0.360. 9M2025: FX loss (0.915), WHT refund 2.043, others 0.112.'
+open_questions:
+- The ISCP grant credited to cost of sales in 9M2026 is not disclosed (receivable SAR 18.5m at 30 September 2026).
+- Why depreciation rose to SAR 93.5m in 9M2026 (SAR 82.9m in 9M2025); no new asset is described.
+- When the gas conversion will be completed and what it saves; not printed.

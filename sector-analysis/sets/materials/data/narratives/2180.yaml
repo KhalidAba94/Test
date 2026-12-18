@@ -1,0 +1,331 @@
+ticker: "2180"
+headline: >-
+  FIPCO, a Riyadh maker of plastic packaging and technical textiles, went from a net profit of SAR 12.0m in FY2023 to a net loss
+  of SAR 19.1m in FY2025: textiles fell into a gross loss, selling and administrative costs rose and a SAR 13.1m credit-loss
+  charge hit FY2025, so EBITDA fell from SAR 29.1m to SAR 0.9m. In 9M 2026 revenue rose 24.1% to SAR 227m, led by textiles and
+  exports, the gross margin reached 21.6% and net profit was SAR 8.7m (a SAR 17.9m loss in 9M 2025). The company has agreed to buy
+  Benaa Industrial Investments Holding, a related party, for about SAR 372m in new shares; the deal still awaits approvals.
+lfl_basis:
+  definition_used: >-
+    Standard bridge on IFRS revenue as reported. There were no acquisitions or disposals in the window: Zilal Al Dana, a
+    subsidiary from January 2025, was already a branch of the group, and the Benaa Holding deal had not completed by September
+    2026. All companies are Saudi, so FX and hyperinflation steps are none identified. The one step is accounting: the FY2024
+    annual re-presented FY2023 revenue to include SAR 20.2m of raw-material sales previously netted in other income, while FY2022
+    was not re-presented. We calculate that on a like basis revenue fell 8.7% in FY2023 (SAR 261m to SAR 238m), not 0.9%. New
+    capacity is not determinable: no new line or its revenue is reported.
+  perimeter_changes:
+  - event: Zilal Al Dana Tents branch converted into a wholly owned LLC (already consolidated)
+    date: "2025-01-11"
+    effect: none identified
+    source: 2180_FIPCO/2025_Annual_filed2026-04-07.pdf p.12
+  - event: >-
+      Benaa Industrial Investments Holding acquisition signed (about SAR 372m in new shares), pending approvals
+    date: "2025-12-22"
+    effect: not completed by 30 September 2026; no effect in the window
+    source: 2180_FIPCO/2026_Q3_filed2026-11-15.pdf p.9, p.10
+  capacity_changes: []
+  fx_exposure: >-
+    No foreign operations. Revenue outside Saudi Arabia, sold from Saudi plants, was SAR 79.6m (FY2022), SAR 84.8m (FY2023), SAR
+    83.2m (FY2024) and SAR 104m (FY2025, 41.4% of revenue), and SAR 92.8m in 9M 2026. Invoice currencies are not given; FX
+    differences in other income were small.
+  price_volume_support: >-
+    Not determinable. No volumes, prices, capacity or utilisation are printed; the filings give revenue by segment (packaging,
+    technical textiles) and by Saudi and export markets, and the cost of raw materials.
+  confidence: >-
+    High for the perimeter, FX and hyperinflation steps; Medium for the FY2023 accounting step (FY2022 raw-material sales are not
+    given); new capacity is not determinable.
+  uncertain: >-
+    How much of the FY2025 export growth and the 9M 2026 textiles growth is price rather than volume, and how large FY2022
+    raw-material sales were.
+price_volume:
+- period: FY2023 vs FY2022
+  text: >-
+    Revenue fell 0.9% to SAR 258m as re-presented; on the FY2023 annual basis it fell 8.7% to SAR 238m. Packaging fell to SAR 165m
+    first published (SAR 185m re-presented) from SAR 202m, while technical textiles rose 25.0% to SAR 72.9m. Exports rose to SAR
+    84.8m (SAR 79.6m). No volumes or prices are given.
+  basis: disclosed (segments, geography); price/volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: >-
+    2180_FIPCO/2023_Annual_filed2024-03-25.pdf p.36, p.39; 2180_FIPCO/2024_Annual_filed2025-03-27.pdf p.36, p.39
+  refs:
+  - 2180-FY2023-REV
+  - 2180-FY2022-REV
+- period: FY2024 vs FY2023
+  text: >-
+    Revenue fell 4.8% to SAR 246m: technical textiles fell 24.2% to SAR 55.2m while packaging rose 3.2% to SAR 191m. Saudi sales
+    fell to SAR 162m (SAR 173m) and exports to SAR 83.2m (SAR 84.8m). No volumes or prices are given.
+  basis: disclosed (segments, geography); price/volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 2180_FIPCO/2024_Annual_filed2025-03-27.pdf p.36, p.39
+  refs:
+  - 2180-FY2024-REV
+  - 2180-FY2023-REV
+- period: FY2025 vs FY2024
+  text: >-
+    Revenue rose 2.4% to SAR 252m: packaging rose 2.1% to SAR 195m and textiles 3.0% to SAR 56.9m. Exports rose 25.2% to SAR 104m
+    while Saudi sales fell 9.2% to SAR 147m. No volumes or prices are given.
+  basis: disclosed (segments, geography); price/volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 2180_FIPCO/2025_Annual_filed2026-04-07.pdf p.35, p.38
+  refs:
+  - 2180-FY2025-REV
+  - 2180-FY2024-REV
+- period: 9M2026 vs 9M2025
+  text: >-
+    Revenue rose 24.1% to SAR 227m: technical textiles rose 63.4% to SAR 58.6m and packaging 14.2% to SAR 168m. Sales to other
+    countries rose 30.3% to SAR 92.8m and Saudi sales 20.1% to SAR 134m. Third-quarter revenue was SAR 82.6m (SAR 62.9m). No
+    volumes or prices are given.
+  basis: disclosed (segments, geography); price/volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 2180_FIPCO/2026_Q3_filed2026-11-15.pdf p.5, p.20, p.21
+  refs:
+  - 2180-9M2026-REV
+  - 2180-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: >-
+      Revenue was SAR 258m as re-presented (down 8.7% on the old basis). Gross profit rose 19.3% to SAR 50.3m and the gross margin
+      to 19.5% (16.2%), mostly in technical textiles, whose gross profit rose to SAR 11.0m (SAR 3.8m); the FY2023 cost of revenue
+      also absorbs SAR 2.6m of HRDF support that FY2022 shows in other income. Selling costs fell to SAR 11.7m (SAR 14.3m) as
+      transport fell, while G&A rose to SAR 23.3m (SAR 19.9m). One-offs were smaller: a SAR 2.8m gain on remeasuring the
+      contingent liability for the 2020 minority purchase, a SAR 0.7m VAT refund and small FVTPL and disposal gains, against SAR
+      7.5m in FY2022. EBITDA rose 6.7% to SAR 29.1m, EBITDA margin 11.3%; excluding one-offs we calculate a 29.7% rise. Our
+      operating income was SAR 20.1m (operating margin 7.8%). Net profit was SAR 12.0m (SAR 9.8m); net margin 4.6%; ROE 8.7%. Debt
+      fell to SAR 52.6m and net debt / EBITDA to 1.6x.
+    source: >-
+      2180_FIPCO/2024_Annual_filed2025-03-27.pdf p.8 (P&L), p.10 (cash flow), p.36-p.39 (revenue, costs, segments);
+      2180_FIPCO/2023_Annual_filed2024-03-25.pdf p.8, p.36-p.39 (first published)
+    refs:
+    - 2180-FY2023-REV
+    - 2180-FY2023-GP
+    - 2180-FY2022-GP
+    - 2180-FY2023-EBITDA_C
+    - 2180-FY2022-EBITDA_C
+    - 2180-FY2023-OPINC
+    - 2180-FY2023-NI_ATTR
+    - 2180-FY2022-NI_ATTR
+    - 2180-FY2023-DEBT
+    - 2180-FY2023-NET_DEBT
+  - period: FY2024
+    driver: >-
+      Revenue fell 4.8% to SAR 246m and gross profit 14.8% to SAR 42.9m (gross margin 17.5%): technical textiles gross profit fell
+      to SAR 5.1m (SAR 11.0m) and depreciation in cost of revenue rose to SAR 11.5m (SAR 8.3m). Selling costs rose to SAR 16.0m
+      (SAR 11.7m), with salaries of SAR 7.5m and transport of SAR 6.2m; credit-loss charges were SAR 2.7m including SAR 0.6m on
+      advances. The only one-off was a SAR 4.3m gain on the contingent liability. EBITDA fell 31.1% to SAR 20.0m, EBITDA margin
+      8.1%; excluding one-offs we calculate a 38.5% fall. Our operating income fell 62.0% to SAR 7.6m (operating margin 3.1%).
+      Finance cost was SAR 5.6m. Net profit fell to SAR 0.9m; net margin 0.4%; ROE 0.6%. Operating cash flow fell to SAR 7.6m (SAR
+      24.3m) as inventory rose SAR 9.8m; net debt / EBITDA was 2.1x.
+    source: >-
+      2180_FIPCO/2024_Annual_filed2025-03-27.pdf p.8 (P&L), p.10 (cash flow), p.36-p.37 (revenue, costs, other income), p.39
+      (segments)
+    refs:
+    - 2180-FY2024-REV
+    - 2180-FY2024-GP
+    - 2180-FY2024-EBITDA_C
+    - 2180-FY2024-OPINC
+    - 2180-FY2024-FIN_COST
+    - 2180-FY2024-NI_ATTR
+    - 2180-FY2024-CFO
+    - 2180-FY2023-CFO
+    - 2180-FY2024-NET_DEBT
+  - period: FY2025
+    driver: >-
+      Revenue rose 2.4% to SAR 252m, but gross profit fell 11.8% to SAR 37.8m (gross margin 15.0%): technical textiles made a
+      gross loss of SAR 1.7m (a SAR 5.1m profit), while packaging gross profit rose to SAR 39.3m; cost of revenue includes a SAR
+      2.9m slow-moving inventory allowance. Selling costs rose to SAR 18.8m and G&A to SAR 29.1m (SAR 22.5m; salaries SAR 18.7m,
+      professional fees SAR 3.3m), and credit losses on receivables jumped to SAR 13.1m (SAR 2.1m). Other income rose to SAR 5.8m
+      with SAR 2.8m of human-resources support and SAR 1.2m of technical-support income, both kept in EBITDA. The one-off was a
+      SAR 5.6m contingent-liability gain. EBITDA fell 95.7% to SAR 0.9m, EBITDA margin 0.3%; we calculate a loss of SAR 4.7m
+      excluding one-offs. Our operating loss was SAR 11.9m (operating margin -4.7%). Finance cost rose to SAR 6.7m. The net loss
+      was SAR 19.1m; net margin -7.6%; ROE -14.1%. Operating cash flow was -SAR 19.3m as payables fell SAR 11.4m; short-term loans
+      rose to SAR 70.4m, debt to SAR 80.1m and net debt to SAR 70.5m; net debt / EBITDA is n.m. because EBITDA was close to zero.
+    source: >-
+      2180_FIPCO/2025_Annual_filed2026-04-07.pdf p.7 (balance sheet), p.8 (P&L), p.10 (cash flow), p.35-p.38 (revenue, costs,
+      other income, finance, segments)
+    refs:
+    - 2180-FY2025-REV
+    - 2180-FY2025-GP
+    - 2180-FY2025-EBITDA_C
+    - 2180-FY2025-OPINC
+    - 2180-FY2025-FIN_COST
+    - 2180-FY2025-NI_ATTR
+    - 2180-FY2025-CFO
+    - 2180-FY2025-DEBT
+    - 2180-FY2025-NET_DEBT
+  - period: 9M2026
+    driver: >-
+      Revenue rose 24.1% to SAR 227m and gross profit 74.7% to SAR 48.9m; the gross margin rose to 21.6% (15.3%), with technical
+      textiles back to a gross profit of SAR 8.5m (a SAR 0.6m loss) and packaging up to SAR 40.2m (SAR 28.3m). Selling costs rose
+      to SAR 17.0m (SAR 12.7m), G&A fell to SAR 18.9m (SAR 20.7m) and credit losses fell to SAR 2.8m (SAR 8.0m). Other income was
+      SAR 4.6m (SAR 1.1m), including SAR 1.7m of export-development support, SAR 1.3m of bad debts recovered and SAR 0.9m of
+      consulting income, all kept in EBITDA; there was no contingent-liability remeasurement and no one-off in either nine months.
+      EBITDA was SAR 24.6m (a SAR 4.3m loss), EBITDA margin 10.9%; our operating income was SAR 14.7m (operating margin 6.5%). Net
+      profit was SAR 8.7m (a SAR 17.9m loss); net margin 3.8%; annualised ROE 8.9%. Operating cash flow was SAR 19.2m (-SAR 14.6m)
+      as payables rose SAR 22.1m, offsetting a SAR 20.6m rise in receivables; net debt fell to SAR 55.0m, 1.7x annualised EBITDA.
+    source: >-
+      2180_FIPCO/2026_Q3_filed2026-11-15.pdf p.4 (balance sheet), p.5 (P&L), p.7 (cash flow), p.19 (other income), p.20-p.21
+      (segments, revenue)
+    refs:
+    - 2180-9M2026-REV
+    - 2180-9M2025-REV
+    - 2180-9M2026-GP
+    - 2180-9M2025-GP
+    - 2180-9M2026-EBITDA_C
+    - 2180-9M2025-EBITDA_C
+    - 2180-9M2026-OPINC
+    - 2180-9M2026-NI_ATTR
+    - 2180-9M2025-NI_ATTR
+    - 2180-9M2026-CFO
+    - 2180-9M2025-CFO
+    - 2180-9M2026-NET_DEBT
+  one_offs:
+  - item: >-
+      Gain on remeasuring the contingent liability for the 2020 purchase of the 20% minority in FPC Industrial
+    period: FY2022
+    amount_sar_m: 5.376
+    line: Change in the contingency to acquire the non-controlling interest
+    source: 2180_FIPCO/2023_Annual_filed2024-03-25.pdf p.8, 10
+    tax_nci: >-
+      Zakat effect not disclosed; the group has no minority interests (FPC Industrial 100% owned since 2020): not determinable,
+      profit kept as reported
+  - item: Gain on financial assets at fair value through profit or loss
+    period: FY2022
+    amount_sar_m: 2.163
+    line: Gain from financial assets held at FVTPL
+    source: 2180_FIPCO/2023_Annual_filed2024-03-25.pdf p.8, 10
+    tax_nci: >-
+      Zakat effect not disclosed; the group has no minority interests (FPC Industrial 100% owned since 2020): not determinable,
+      profit kept as reported
+  - item: Gain on remeasuring the contingent liability for the 2020 minority purchase
+    period: FY2023
+    amount_sar_m: 2.785
+    line: Change in the contingency to acquire the non-controlling interest
+    source: 2180_FIPCO/2024_Annual_filed2025-03-27.pdf p.8
+    tax_nci: >-
+      Zakat effect not disclosed; the group has no minority interests (FPC Industrial 100% owned since 2020): not determinable,
+      profit kept as reported
+  - item: Gain on financial assets at fair value through profit or loss (investments sold in 2023)
+    period: FY2023
+    amount_sar_m: 0.017
+    line: Gain from financial assets held at FVTPL
+    source: 2180_FIPCO/2024_Annual_filed2025-03-27.pdf p.8
+    tax_nci: >-
+      Zakat effect not disclosed; the group has no minority interests (FPC Industrial 100% owned since 2020): not determinable,
+      profit kept as reported
+  - item: Gain on disposal of property, plant and equipment
+    period: FY2023
+    amount_sar_m: 0.007
+    line: Other income, net
+    source: 2180_FIPCO/2024_Annual_filed2025-03-27.pdf p.37
+    tax_nci: >-
+      Zakat effect not disclosed; the group has no minority interests (FPC Industrial 100% owned since 2020): not determinable,
+      profit kept as reported
+  - item: VAT refund on receivables written off in FY2022
+    period: FY2023
+    amount_sar_m: 0.716
+    line: Other income, net
+    source: 2180_FIPCO/2024_Annual_filed2025-03-27.pdf p.37
+    tax_nci: >-
+      Zakat effect not disclosed; the group has no minority interests (FPC Industrial 100% owned since 2020): not determinable,
+      profit kept as reported
+  - item: Gain on remeasuring the contingent liability for the 2020 minority purchase
+    period: FY2024
+    amount_sar_m: 4.32
+    line: Change in the contingency to acquire the non-controlling interest
+    source: 2180_FIPCO/2025_Annual_filed2026-04-07.pdf p.8, 32
+    tax_nci: >-
+      Zakat effect not disclosed; the group has no minority interests (FPC Industrial 100% owned since 2020): not determinable,
+      profit kept as reported
+  - item: Gain on remeasuring the contingent liability for the 2020 minority purchase
+    period: FY2025
+    amount_sar_m: 5.575
+    line: Change in the contingency to acquire the non-controlling interest
+    source: 2180_FIPCO/2025_Annual_filed2026-04-07.pdf p.8, 32
+    tax_nci: >-
+      Zakat effect not disclosed; the group has no minority interests (FPC Industrial 100% owned since 2020): not determinable,
+      profit kept as reported
+  - item: Gain on disposal of property, plant and equipment
+    period: FY2025
+    amount_sar_m: 0.003
+    line: Other income, net
+    source: 2180_FIPCO/2025_Annual_filed2026-04-07.pdf p.37, 10
+    tax_nci: >-
+      Zakat effect not disclosed; the group has no minority interests (FPC Industrial 100% owned since 2020): not determinable,
+      profit kept as reported
+developments:
+- date: "2025-01-11"
+  category: restructuring
+  text: >-
+    The Zilal Al Dana Tents branch of FPC Industrial became a separate LLC wholly owned by FIPCO; no change to what the group
+    consolidates.
+  source: 2180_FIPCO/2025_Annual_filed2026-04-07.pdf p.12
+- date: "2025-05-29"
+  category: acquisition
+  text: >-
+    Non-binding memorandum of understanding to buy all of Benaa Industrial Investments Holding, a related party through a common
+    board member.
+  source: 2180_FIPCO/2025_Annual_filed2026-04-07.pdf p.12
+- date: "2025-12-22"
+  category: acquisition
+  text: >-
+    Acquisition agreement signed for Benaa Holding, valued at about SAR 372m (30-day average share price before 8 December 2025)
+    and paid in new FIPCO shares; it needs CMA, Tadawul and extraordinary general assembly approval.
+  source: 2180_FIPCO/2025_Annual_filed2026-04-07.pdf p.13; 2180_FIPCO/2026_Q3_filed2026-11-15.pdf p.9
+- date: "2026-09-09"
+  category: acquisition
+  text: >-
+    An addendum extended the deadline to complete the Benaa acquisition by 270 days, to 540 days in total; not completed at 30
+    September 2026.
+  source: 2180_FIPCO/2026_Q3_filed2026-11-15.pdf p.10
+what_it_means:
+  improved: >-
+    In 9M 2026 revenue rose 24.1%, textiles returned to a gross profit, credit losses fell and the company earned SAR 8.7m;
+    operating cash flow turned positive at SAR 19.2m and net debt fell to SAR 55.0m.
+  weakened: >-
+    From FY2023 to FY2025 gross profit fell from SAR 50.3m to SAR 37.8m and EBITDA from SAR 29.1m to SAR 0.9m, ending in a SAR
+    19.1m net loss; FY2025 operating cash flow was negative and debt rose to SAR 80.1m.
+  why: >-
+    Technical textiles lost its FY2023 gross profit, depreciation, selling and administrative costs rose, and FY2025 carried SAR
+    13.1m of credit losses; contingent-liability gains of SAR 2.8m to SAR 5.6m a year propped up profit in FY2023-FY2025 but
+    stopped in 2026.
+  uncertain: >-
+    Whether the Benaa Holding acquisition completes and how it changes the group; whether the 9M 2026 textiles and export growth
+    holds; no volumes or prices are given to tell price from volume.
+confidence_overall: Medium
+data_notes:
+- >-
+  The FY2022 annual is a 72-ppi image scan (no text layer), read by OCR and by eye; FY2022 figures in the dataset come from the
+  FY2023 annual comparatives, which re-presented a few lines: the FVTPL gain from 2,542,961 to 2,163,171 (379,790 moved into other
+  income, 4,485,290 to 4,865,080), and 18,770 moved from finance charges (5,771,188 to 5,752,418) to G&A (19,922,544 to
+  19,941,314). The FY2022 auditor was Al-Kharashi & Co. (unmodified).
+- >-
+  Revenue basis break: the FY2024 annual re-presented FY2023 to gross up raw-material sales previously netted in other income
+  (revenue 238.0 to 258.2, cost of revenue 190.2 to 207.9, gross profit 47.8 to 50.3) and moved HRDF support of 2.6 from other
+  income into cost of revenue; the reason is only in the 2025 Q1 interim note 20. FY2022 was not re-presented, so FY2023/FY2022
+  revenue growth (-0.9%) and gross margins are on mixed bases; on the old basis revenue fell 8.7% and the FY2023 gross margin was
+  20.1% (we calculate).
+- >-
+  Operating cash flow basis: FY2022 (SAR 27.2m) is after finance charges paid as re-presented in the FY2023 annual (SAR 30.4m
+  first published, before them); all later periods are after finance charges paid.
+- >-
+  FIN_INC is the Murabaha deposit income inside other income (SAR 0.6m FY2023, 0.3m FY2024, 0.03m FY2025, 0.007m 9M 2025, 0.02m 9M
+  2026); none in FY2022. FX differences in other income are not split by balance type and stay in operating income.
+- >-
+  The contingent liability for the 2020 purchase of the 20% minority in FPC Industrial (20% of the subsidiary's profit until 2029)
+  is outside DEBT (SAR 11.2m end-2024, 6.8m end-2025, 7.3m at 30 September 2026); its unwinding (SAR 1.2m in FY2025) is in finance
+  cost and its remeasurement gains are one-offs. Unpaid accrued dividends of SAR 5.1m are also outside DEBT. FIPCO has no NCI.
+- >-
+  Expected credit losses on trade receivables: SAR 1.7m (FY2022), 0.5m (FY2023), 2.1m plus 0.6m on advances (FY2024), 13.1m
+  (FY2025), 8.0m (9M 2025) and 2.8m (9M 2026). Excluding one-offs and the FY2025 charge we calculate FY2025 EBITDA of SAR 8.4m.
+  Bad debts recovered (SAR 1.3m, 9M 2026) stay in EBITDA. IMPAIR_CF is nil: the old values were credit losses.
+- >-
+  EBITDA excluding one-offs, we calculate: SAR 19.7m (FY2022), 25.5m (FY2023), 15.7m (FY2024), -4.7m (FY2025), -4.3m (9M 2025) and
+  24.6m (9M 2026), an EBITDA margin excluding one-offs of 7.6%, 9.9%, 6.4%, -1.9%, -2.4% and 10.9%. Net profit is kept as reported
+  (zakat effect not disclosed; no minority interests).
+- >-
+  Recurring government and other support kept in EBITDA: HRDF / human-resources support (SAR 1.4m FY2022, 2.6m FY2023 in cost of
+  revenue after re-presentation, 2.8m FY2025), Higher Institute of Plastics support, export-development support (SAR 1.7m in 9M
+  2026), technical-support and consulting income (SAR 1.2m FY2025, 0.9m 9M 2026). Government grants on the SIDF loan are amortised
+  (SAR 0.6m in FY2025).
+- No volumes, prices, capacity, utilisation or customer concentration are printed in any filing.

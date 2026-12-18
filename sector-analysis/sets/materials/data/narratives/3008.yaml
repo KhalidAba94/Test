@@ -1,0 +1,244 @@
+ticker: '3008'
+headline: 'Al Kathiri''s going concern is in doubt: at 30 September 2026 accumulated losses were 100.9% of capital, and the 2026 Q3 review conclusion is
+  qualified (the SAR 100m sukuk breached its covenants and should be current; the reviewer questions Alian''s impairment test) with a material-uncertainty
+  paragraph. Revenue grew from SAR 129m (FY2022) to SAR 274m (FY2025) on contracting and gravel, then fell 58.8% to SAR 77.7m in 9M 2026. Losses deepened
+  every year from FY2023; the board proposes a 91.5% capital cut and an SAR 150m rights issue.'
+lfl_basis:
+  definition_used: 'Standard bridge on IFRS revenue (concrete, cement, panels, gravel and sand, and contracting, all in Saudi Arabia). No acquisitions or
+    disposals; FX and hyperinflation none identified. Accounting: revenue was overstated by IFRS 15 errors that the company corrected later (FY2025 annual
+    note 28 for 2023; 2026 Q3 note 31 for 2024-2025). FY2023 and FY2024 are not determinable; for FY2025 we estimate the error added SAR 4.8m to growth;
+    9M 2025 is restated, so 9M 2026 compares like with like. Organic growth was -0.1% (FY2023) and +42.3% (FY2024) before the accounting effects we cannot
+    remove, about +47.2% (FY2025) and -58.8% (9M 2026), we calculate.'
+  perimeter_changes:
+  - event: Luxury Yacht company (plant in Rabigh under construction)
+    date: '2023-10-28'
+    effect: no revenue
+    source: 3008_ALKATHIRI/2025_Annual_filed2026-04-08.pdf p.12; 3008_ALKATHIRI/2026_Q3_filed2026-11-18.pdf p.17
+  - event: Msandh Contracting Qatar; Terrace Town; Saraya AlDiyar
+    date: 2024-2025
+    effect: no operations
+    source: 3008_ALKATHIRI/2026_Q3_filed2026-11-18.pdf p.10
+  capacity_changes:
+  - event: Yacht plant, CWIP SAR 13.0m
+    date: expected H1 2027
+    effect: none yet
+    source: 3008_ALKATHIRI/2026_Q3_filed2026-11-18.pdf p.17
+  fx_exposure: 'None identified: all assets and liabilities are in Saudi Arabia (FY2025 annual note 35); exports were SAR 1.5m in FY2025.'
+  price_volume_support: Not determinable. Revenue is given by product and by subsidiary, but no volumes, prices or capacity.
+  confidence: High for perimeter and FX; Low for the FY2025 accounting estimate; FY2023 and FY2024 accounting effects not determinable.
+  uncertain: How much of the FY2023 and FY2024 revenue was overstated, and whether the restated 9M 2025 and the as-issued FY2025 imply a reliable Q4 2025.
+price_volume:
+- period: FY2025 vs FY2024
+  text: Contracting revenue rose to SAR 97.6m (SAR 30.6m) and gravel and sand to SAR 26.8m (SAR 0.04m); concrete was SAR 112m (SAR 114m) and cement SAR
+    26.7m (SAR 29.4m). No volumes or prices are given.
+  basis: disclosed amounts; split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 3008_ALKATHIRI/2025_Annual_filed2026-04-08.pdf p.32
+  refs:
+  - 3008-FY2025-REV
+  - 3008-FY2024-REV
+- period: 9M2026 vs 9M2025
+  text: Contracting fell to SAR 12.3m (SAR 78.3m), concrete to SAR 48.3m (SAR 79.2m) and cement to SAR 11.1m (SAR 20.8m). By subsidiary, Alian had SAR 53.4m
+    (SAR 89.3m) and Msandh Alemdad SAR 24.3m (SAR 99.5m).
+  basis: disclosed amounts; split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 3008_ALKATHIRI/2026_Q3_filed2026-11-18.pdf p.25, p.31
+  refs:
+  - 3008-9M2026-REV
+  - 3008-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: 'Revenue was flat at SAR 129m (-0.1%): concrete fell to SAR 91.6m (SAR 97.5m) and cement to SAR 9.9m (SAR 20.1m), offset by new contracting
+      revenue of SAR 11.3m (part of it, on the Asar project, was later found to be recognised too early) and sand of SAR 6.7m. Raw materials fell to SAR
+      66.6m (SAR 81.6m), so gross profit rose 51.0% to SAR 22.8m, gross margin 17.6% (11.6%). An ECL charge of SAR 3.3m replaced a SAR 3.8m reversal in
+      FY2022, so our operating income fell to SAR 3.4m, operating margin 2.6%; EBITDA was SAR 17.1m (-10.4%), EBITDA margin 13.3%. Finance cost rose to
+      SAR 9.8m (SAR 3.3m) after the SAR 100m sukuk, partly offset by deposit returns of SAR 3.2m. The attributable loss was SAR 4.1m, net margin -3.2%,
+      ROE -3.1%. Operating cash flow was -SAR 9.6m (receivables and inventory up SAR 32.6m), capex SAR 3.2m; net debt rose to SAR 65.9m, net debt / EBITDA
+      3.8x.'
+    source: 3008_ALKATHIRI/2023_Annual_filed2024-03-31.pdf p.8, p.10, p.26 (scanned, OCR); 3008_ALKATHIRI/2025_Annual_filed2026-04-08.pdf p.37
+    refs:
+    - 3008-FY2023-REV
+    - 3008-FY2023-GP
+    - 3008-FY2022-GP
+    - 3008-FY2023-OPINC
+    - 3008-FY2023-EBITDA_C
+    - 3008-FY2023-FIN_COST
+    - 3008-FY2023-FIN_INC
+    - 3008-FY2023-NI_ATTR
+    - 3008-FY2023-CFO
+    - 3008-FY2023-CAPEX
+    - 3008-FY2023-NET_DEBT
+  - period: FY2024
+    driver: 'Revenue rose 42.3% to SAR 184m: contracting SAR 30.6m (SAR 11.3m), cement SAR 29.4m (SAR 9.9m) and concrete SAR 114m (SAR 91.6m). Raw materials
+      rose to SAR 116m (SAR 66.6m) and gross profit fell 8.5% to SAR 20.8m, gross margin 11.3%. The ECL charge rose to SAR 8.7m, so our operating loss was
+      SAR 9.0m, operating margin -4.9%; EBITDA fell 71.6% to SAR 4.9m, EBITDA margin 2.6%. Finance cost was SAR 11.5m (sukuk SAR 8.8m) against deposit returns
+      of SAR 1.5m. The attributable loss was SAR 19.0m, net margin -10.3%, ROE -15.8%. Operating cash flow was -SAR 8.2m and capex SAR 15.0m (mostly the
+      yacht plant); cash fell to SAR 33.4m and net debt rose to SAR 101m (net debt / EBITDA n.m.: EBITDA too small to be meaningful).'
+    source: 3008_ALKATHIRI/2024_Annual_filed2025-04-10.pdf p.26 (revenue, cost); 3008_ALKATHIRI/2025_Annual_filed2026-04-08.pdf p.8, p.10, p.24, p.34 (comparatives)
+    refs:
+    - 3008-FY2024-REV
+    - 3008-FY2024-GP
+    - 3008-FY2024-OPINC
+    - 3008-FY2024-EBITDA_C
+    - 3008-FY2024-FIN_COST
+    - 3008-FY2024-FIN_INC
+    - 3008-FY2024-NI_ATTR
+    - 3008-FY2024-CFO
+    - 3008-FY2024-CAPEX
+    - 3008-FY2024-CASH
+    - 3008-FY2024-NET_DEBT
+  - period: FY2025
+    driver: 'Revenue rose 49.0% to SAR 274m: contracting SAR 97.6m (SAR 30.6m) and gravel and sand SAR 26.8m (SAR 0.04m, mostly an October 2025 supply contract
+      still unbilled at year end); concrete and cement were slightly lower. Raw materials rose to SAR 198m (SAR 116m) and gross profit fell 37.1% to SAR
+      13.1m, gross margin 4.8%. Below gross profit came an inventory write-down of SAR 7.5m, an impairment of Alian''s plant of SAR 5.0m (outside EBITDA)
+      and ECL of SAR 2.0m (SAR 8.7m); the SAR 0.28m disposal gain is a one-off. Our operating loss was SAR 23.9m, operating margin -8.7%; EBITDA was -SAR
+      4.1m, EBITDA margin -1.5%. Finance cost rose to SAR 12.9m and zakat was SAR 4.5m, including SAR 2.5m for the 2023 assessment. The attributable loss
+      was SAR 40.8m, net margin -14.9%, ROE -45.4%. Operating cash flow was SAR 1.2m, capex SAR 9.5m; cash fell to SAR 2.9m and net debt rose to SAR 137m.
+      The 2026 Q3 interim later cut 31 December 2025 equity by SAR 14.7m for revenue and ECL errors; FY2025 is shown as issued.'
+    source: 3008_ALKATHIRI/2025_Annual_filed2026-04-08.pdf p.8 (P&L), p.10 (cash flow), p.22, p.27, p.32-34; 3008_ALKATHIRI/2026_Q3_filed2026-11-18.pdf
+      p.33
+    refs:
+    - 3008-FY2025-REV
+    - 3008-FY2025-GP
+    - 3008-FY2025-IMPAIR_CF
+    - 3008-FY2025-OPINC
+    - 3008-FY2025-EBITDA_C
+    - 3008-FY2025-FIN_COST
+    - 3008-FY2025-ZAKAT_TAX
+    - 3008-FY2025-NI_ATTR
+    - 3008-FY2025-CFO
+    - 3008-FY2025-CAPEX
+    - 3008-FY2025-CASH
+    - 3008-FY2025-NET_DEBT
+  - period: 9M2026
+    driver: 'Revenue fell 58.8% to SAR 77.7m: contracting SAR 12.3m (SAR 78.3m), concrete SAR 48.3m (SAR 79.2m), cement SAR 11.1m (SAR 20.8m). Raw materials
+      fell to SAR 46.8m (SAR 138m), but wages and depreciation did not, so the gross result turned to a loss of SAR 12.5m, gross margin -16.0% (3.5% restated).
+      ECL of SAR 3.7m (nil) and a SAR 0.75m slow-moving inventory provision followed. Our operating loss was SAR 31.4m, operating margin -40.3%; EBITDA
+      was -SAR 19.1m, EBITDA margin -24.6%. Finance cost was SAR 9.0m (SAR 8.2m) and zakat SAR 3.8m, including SAR 2.9m for the 2024 assessment. The attributable
+      loss was SAR 43.9m, net margin -56.5%, ROE -143.4% annualised, and equity attributable fell to SAR 11.5m. Operating cash flow was SAR 0.3m (-SAR 13.1m)
+      as contract assets and prepayments unwound; capex was SAR 1.1m, cash SAR 5.4m and net debt SAR 148m.'
+    source: 3008_ALKATHIRI/2026_Q3_filed2026-11-18.pdf p.6 (P&L), p.7 (equity), p.8 (cash flow), p.25-26, p.31
+    refs:
+    - 3008-9M2026-REV
+    - 3008-9M2025-REV
+    - 3008-9M2026-GP
+    - 3008-9M2025-GP
+    - 3008-9M2026-OPINC
+    - 3008-9M2026-EBITDA_C
+    - 3008-9M2026-FIN_COST
+    - 3008-9M2026-ZAKAT_TAX
+    - 3008-9M2026-NI_ATTR
+    - 3008-9M2026-EQ_ATTR
+    - 3008-9M2026-CFO
+    - 3008-9M2025-CFO
+    - 3008-9M2026-CAPEX
+    - 3008-9M2026-CASH
+    - 3008-9M2026-NET_DEBT
+  one_offs:
+  - item: Loss on disposal of fixed assets
+    period: FY2022
+    amount_sar_m: 0.5
+    line: Capital losses (separate line below operating profit)
+    source: 3008_ALKATHIRI/2023_Annual_filed2024-03-31.pdf p.10, 8
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of property, plant and equipment
+    period: FY2025
+    amount_sar_m: 0.280804
+    line: Separate line below operating loss
+    source: 3008_ALKATHIRI/2025_Annual_filed2026-04-08.pdf p.8, 10
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Loss on disposal of property, plant and equipment
+    period: 9M2025
+    amount_sar_m: 0.001238
+    line: Inside other income, net (cash-flow adjustment)
+    source: 3008_ALKATHIRI/2026_Q3_filed2026-11-18.pdf p.8
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Loss on disposal of property, plant and equipment
+    period: 9M2026
+    amount_sar_m: 0.0024
+    line: Inside other income, net (cash-flow adjustment)
+    source: 3008_ALKATHIRI/2026_Q3_filed2026-11-18.pdf p.8
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+developments:
+- date: '2023-03-30'
+  category: financing
+  text: Issued an SAR 100m five-year sukuk at 8.5% a year through Al Kathiri Sukuk Establishment.
+  source: 3008_ALKATHIRI/2026_Q3_filed2026-11-18.pdf p.22
+- date: '2023-10-28'
+  category: investment
+  text: Set up the Luxury Yacht company (SAR 10m capital); its plant in Rabigh (CWIP SAR 13.0m) is now expected in the first half of 2027, later than the
+    2026 date in the FY2025 annual.
+  source: 3008_ALKATHIRI/2025_Annual_filed2026-04-08.pdf p.12, p.24; 3008_ALKATHIRI/2026_Q3_filed2026-11-18.pdf p.17
+- date: 2024-2025
+  category: operations
+  text: Msandh Alemdad's contracting revenue grew from SAR 11.3m (FY2023) to SAR 97.6m (FY2025) and gravel sales to SAR 26.8m in FY2025; both fell back
+    in 9M 2026 (SAR 12.3m and SAR 1.5m).
+  source: 3008_ALKATHIRI/2025_Annual_filed2026-04-08.pdf p.32; 3008_ALKATHIRI/2026_Q3_filed2026-11-18.pdf p.25
+- date: '2025'
+  category: financing
+  text: 'Covenant breaches: the SIDF loan was made current in FY2025; the SAR 100m sukuk breached its covenants at end-2025 and 30 September 2026 but is
+    still shown as non-current.'
+  source: 3008_ALKATHIRI/2025_Annual_filed2026-04-08.pdf p.29; 3008_ALKATHIRI/2026_Q3_filed2026-11-18.pdf p.22
+- date: '2026-04-08'
+  category: audit
+  text: 'FY2025 audit (Professional Consultants Company): unmodified opinion with a going-concern material uncertainty.'
+  source: 3008_ALKATHIRI/2025_Annual_filed2026-04-08.pdf p.3, p.6
+- date: '2026-07-02'
+  category: capital
+  text: The board proposed a capital cut to SAR 43.8m, then on 6 September 2026 to SAR 9.65m (-91.5%), which the CMA approved on 21 October 2026 subject
+    to the EGM, to be followed by an SAR 150m rights issue. On 26 August 2026 the managing director undertook to fund up to SAR 15m.
+  source: 3008_ALKATHIRI/2026_Q3_filed2026-11-18.pdf p.15
+- date: '2026-09-06'
+  category: financing
+  text: Msandh Alemdad took an SAR 7.5m five-year Tawarruq loan from Al Rajhi Bank.
+  source: 3008_ALKATHIRI/2026_Q3_filed2026-11-18.pdf p.24
+- date: '2026-11-18'
+  category: audit
+  text: New reviewer (Alzoman, Alfahad & Alhajjaj) qualified the 2026 Q3 conclusion on Alian's impairment test and the sukuk classification, and restated
+    2025 (note 31) for revenue and ECL errors.
+  source: 3008_ALKATHIRI/2026_Q3_filed2026-11-18.pdf p.3-4, p.32-34
+what_it_means:
+  improved: Little. Operating cash flow was slightly positive in 9M 2026 (SAR 0.3m against -SAR 13.1m) as contract assets and prepayments unwound.
+  weakened: Revenue fell 58.8% in 9M 2026 as contracting work dried up, the gross margin turned negative (-16.0%), equity attributable fell to SAR 11.5m
+    and net debt reached SAR 148m with negative EBITDA.
+  why: Raw-material and input costs squeezed margins (the company's explanation), contracting revenue proved volatile and was partly overstated (later restatements),
+    and ECL, inventory and impairment charges added to losses. Sukuk and loan costs of about SAR 12m a year exceed EBITDA.
+  uncertain: 'Going concern depends on the 91.5% capital cut, the SAR 150m rights issue and the managing director''s SAR 15m undertaking. If the sukuk were
+    classified as current, as the reviewer says, net debt would not change but current liabilities would rise by SAR 100m: we calculate the current ratio
+    at 30 September 2026 would fall from 0.85x to 0.49x. The reviewer also could not confirm Alian''s asset values.'
+confidence_overall: Low
+data_notes:
+- 'Going concern: the FY2025 audit has a material-uncertainty paragraph (accumulated losses SAR 55.4m, 49% of capital). The 2026 Q3 review conclusion is
+  qualified (value-in-use assumptions for Alian''s SAR 4.96m impairment; the SAR 100m sukuk should be current after covenant breaches) with a material-uncertainty
+  paragraph: accumulated losses SAR 114m (100.9% of capital) and current liabilities SAR 20.37m above current assets.'
+- 'Decision 6: the 2026 Q3 interim (note 31) restates 31 December 2025 for IFRS 15 and IFRS 9 errors (contract assets -SAR 10.49m, receivables ECL -SAR
+  4.17m): total assets SAR 308m to SAR 293m, equity attributable SAR 70.1m to SAR 55.4m. We keep FY2025 as issued. The implied FY2025 profit overstatement
+  is about SAR 11.8m (14.67 less the 2.86 already at 1 January 2025), we calculate.'
+- 9M 2025 is restated (revenue -SAR 9.42m; net loss SAR 8.1m to SAR 17.5m) while FY2025 is as issued, so the two are on different bases and any Q4 2025
+  figure implied by them is unreliable.
+- The 30 September 2025 total assets (SAR 324m) come from the 2026 Q3 XBRL only; no PDF prints that balance sheet. Equity at that date (SAR 89.4m attributable)
+  is printed in the restated equity statement.
+- 'Opening balances: the FY2025 annual note 28 restated 31 December 2023 for the Asar project error (equity attributable SAR 131m to SAR 129m, total assets
+  SAR 301m to SAR 299m). FY2023 is kept as reported (decision 1); the 2023 profit effect is about -SAR 2.5m (equity effect), we calculate. FY2024 balance-sheet
+  figures are the restated ones.'
+- 'FY2022 figures are as re-presented in the FY2023 annual: all depreciation moved into cost of revenue (gross profit SAR 28.3m to SAR 15.1m) and the cash
+  flow was re-presented (CFO -SAR 9.3m in the PDF to SAR 5.9m). The FY2022 and FY2023 annual statements are scanned and were read by OCR.'
+- 'The FY2025 income statement swaps two labels: ''impairment provision for assets'' (SAR 7.53m) is the inventory write-down and ''provision for inventory
+  write-down loss'' (SAR 4.96m) is the PP&E impairment; the cash flow and notes show the reverse. IMPAIR_CF is SAR 4.96m. The FY2025 notes also contain
+  a sustainability paragraph naming another company (Takween) and note pages headed 2024: presentation quality is weak.'
+- 'Not one-offs: the FY2025 inventory write-down (SAR 7.53m; EBITDA without it would be SAR 3.4m, we calculate), ECL (reversal SAR 3.78m in FY2022, which
+  the XBRL had tagged as finance income; charges SAR 3.34m, SAR 8.69m, SAR 1.97m and SAR 3.71m in 9M 2026) and the 9M 2026 slow-moving provision (SAR 0.75m).'
+- EBITDA excluding one-offs we calculate as SAR 19.6m (FY2022), SAR 17.1m (FY2023), SAR 4.9m (FY2024), -SAR 4.4m (FY2025), SAR 1.3m (9M 2025) and -SAR 19.1m
+  (9M 2026).
+- 'FIN_INC is the ''deposits returns'' line: SAR 3.16m (FY2023), SAR 1.54m (FY2024), SAR 0.22m (FY2025 and 9M 2025); none in FY2022 or 9M 2026.'
+- 'Zakat includes prior-year assessments: SAR 2.49m for 2023 in FY2025 and SAR 2.95m for 2024 in 9M 2026.'
+- Net debt / EBITDA is n.m. from FY2024 (EBITDA small or negative). 9M 2026 ROE is annualised on the as-issued 31 December 2025 equity; on the restated
+  SAR 55.4m the loss would look larger still.
+- 'Current ratio, we calculate: 0.85x at 30 September 2026 (0.49x with the sukuk current) and 1.22x at 31 December 2025 as issued (0.69x with the sukuk
+  current).'
+- The gravel income accrued at end-2025 (SAR 25.67m) is described as billed in December 2025 (FY2025 annual) and in March 2026 (2026 Q3 interim).
+- Sukuk profit paid fell to SAR 4.27m in 9M 2026 from SAR 8.61m; accrued returns to sukuk holders were SAR 4.35m at 30 September 2026 (SAR 2.17m).
+- 'Auditors: Al Kharashi & Co. (Mazars) for FY2022-FY2023, Al-Kharashi Co. for FY2024, Professional Consultants Company for FY2025 (same partner), Alzoman,
+  Alfahad & Alhajjaj from the 2026 Q3 review.'
+- 'Listing history before the window: Nomu listing approved in 2017 (26.1% offered), moved to the Main Market in October 2019.'

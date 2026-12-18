@@ -1,0 +1,275 @@
+# Evidence from Najran Cement Company filings. Facts only; page = physical PDF page; amounts in SAR m (the filings print SR '000).
+# There is no usable XBRL: every figure is read from the PDFs; the FY2022 and FY2023 annuals and the 2025 Q3 interim are scanned (OCR).
+ticker: '3002'
+company: Najran Cement Company
+perimeter_changes:
+- event: No acquisition, disposal, deconsolidation or discontinued operation in FY2022-9M2026. The group is the company and one wholly owned
+    transport subsidiary, Wasl Al Janub Land Transportation (established 8 August 2020, transport licence 15 March 2023).
+  type: new_subsidiary
+  date: '2020-08-08'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: 8.943
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 3002_NAJRAN_CEMENT/2025_Annual_filed2026-04-06.pdf
+  page: 13
+  quote: These consolidated financial statements comprise the Company and its wholly owned subsidiary, Wasl Al Janub Land Transportation Company
+  note: The subsidiary's operating profit before intercompany eliminations was 8.943 (FY2025) and 13.755 (FY2024) (p.28); its revenue is not
+    disclosed. It transports the group's cement; no non-controlling interests, associates or other cement holdings.
+segments:
+- {period: FY2022, segment: Local, basis: geographic, revenue: 483.349, profit: null, unit: SAR m, source: 3002_NAJRAN_CEMENT/2023_Annual_filed2024-05-13.pdf,
+  page: 37}
+- {period: FY2022, segment: Export (Yemen), basis: geographic, revenue: 52.337, profit: null, unit: SAR m, source: 3002_NAJRAN_CEMENT/2023_Annual_filed2024-05-13.pdf,
+  page: 37}
+- {period: FY2023, segment: Local, basis: geographic, revenue: 424.653, profit: null, unit: SAR m, source: 3002_NAJRAN_CEMENT/2024_Annual_filed2025-03-24.pdf,
+  page: 44}
+- {period: FY2023, segment: Export, basis: geographic, revenue: 60.998, profit: null, unit: SAR m, source: 3002_NAJRAN_CEMENT/2024_Annual_filed2025-03-24.pdf,
+  page: 44}
+- {period: FY2024, segment: Local, basis: geographic, revenue: 500.193, profit: null, unit: SAR m, source: 3002_NAJRAN_CEMENT/2025_Annual_filed2026-04-06.pdf,
+  page: 35}
+- {period: FY2024, segment: Export, basis: geographic, revenue: 34.312, profit: null, unit: SAR m, source: 3002_NAJRAN_CEMENT/2025_Annual_filed2026-04-06.pdf,
+  page: 35}
+- {period: FY2025, segment: Local, basis: geographic, revenue: 478.25, profit: null, unit: SAR m, source: 3002_NAJRAN_CEMENT/2025_Annual_filed2026-04-06.pdf,
+  page: 35}
+- {period: FY2025, segment: Export, basis: geographic, revenue: 37.875, profit: null, unit: SAR m, source: 3002_NAJRAN_CEMENT/2025_Annual_filed2026-04-06.pdf,
+  page: 35}
+- {period: 9M2025, segment: Local, basis: geographic, revenue: 357.001, profit: null, unit: SAR m, source: 3002_NAJRAN_CEMENT/2026_Q3_filed2026-11-19.pdf,
+  page: 16}
+- {period: 9M2025, segment: Export, basis: geographic, revenue: 25.608, profit: null, unit: SAR m, source: 3002_NAJRAN_CEMENT/2026_Q3_filed2026-11-19.pdf,
+  page: 16}
+- {period: 9M2026, segment: Local, basis: geographic, revenue: 328.912, profit: null, unit: SAR m, source: 3002_NAJRAN_CEMENT/2026_Q3_filed2026-11-19.pdf,
+  page: 16}
+- {period: 9M2026, segment: Export, basis: geographic, revenue: 28.588, profit: null, unit: SAR m, source: 3002_NAJRAN_CEMENT/2026_Q3_filed2026-11-19.pdf,
+  page: 16}
+revenue_drivers:
+- period: FY2025
+  driver: One operating segment (cement); all revenue from corporate customers. The group reports local and export sales only.
+  value: 516.125
+  unit: SAR m
+  source: 3002_NAJRAN_CEMENT/2025_Annual_filed2026-04-06.pdf
+  page: 35
+  quote: Corporate customers 516,125 534,505
+- period: FY2023
+  driver: Exports go to Yemen (FY2023 annual label); no customer above 10% of sales
+  value: 60.998
+  unit: SAR m
+  source: 3002_NAJRAN_CEMENT/2023_Annual_filed2024-05-13.pdf
+  page: 37
+  quote: Export - Yemen 60,998 52,337
+- period: FY2023
+  driver: Fuel and power in cost of sales (FY2022 74.5)
+  value: 79.031
+  unit: SAR m
+  source: 3002_NAJRAN_CEMENT/2023_Annual_filed2024-05-13.pdf
+  page: 37
+  quote: Fuel and power 79,031 74,544
+- period: FY2024
+  driver: Fuel and power in cost of sales
+  value: 80.322
+  unit: SAR m
+  source: 3002_NAJRAN_CEMENT/2024_Annual_filed2025-03-24.pdf
+  page: 44
+  quote: Fuel and power 80,322 79,031
+- period: FY2025
+  driver: Fuel and power in cost of sales, up 45.0% on FY2024 (we calculate); depreciation in cost of sales 96.5 (94.8)
+  value: 116.446
+  unit: SAR m
+  source: 3002_NAJRAN_CEMENT/2025_Annual_filed2026-04-06.pdf
+  page: 37
+  quote: Fuel and power 116,446 80,322
+- period: FY2025
+  driver: Currency of transactions (SAR and USD; euro transactions immaterial)
+  value: null
+  unit: SAR m
+  source: 3002_NAJRAN_CEMENT/2025_Annual_filed2026-04-06.pdf
+  page: 40
+  quote: transactions denominated in Euro, however, they are not material.
+- period: 9M2026
+  driver: Work in progress (mainly clinker) rose to 430.4 from 345.0 at end-2025; inventories absorbed 100.6 of cash in 9M2026 (50.0 in 9M2025)
+  value: 430.432
+  unit: SAR m
+  source: 3002_NAJRAN_CEMENT/2026_Q3_filed2026-11-19.pdf
+  page: 14
+  quote: Work in progress 430,432 344,996
+one_offs:
+- period: FY2022
+  item: Loss on sale of property, plant and equipment
+  amount: -0.443
+  unit: SAR m
+  pnl_line: Other income, net (note 25)
+  recurring: false
+  source: 3002_NAJRAN_CEMENT/2023_Annual_filed2024-05-13.pdf
+  page: 39
+  quote: Gain/(loss) on sale of property, plant, and equipment 98 (443)
+- period: FY2023
+  item: Gain on sale of property, plant and equipment
+  amount: 0.098
+  unit: SAR m
+  pnl_line: Other income, net (note 25)
+  recurring: false
+  source: 3002_NAJRAN_CEMENT/2023_Annual_filed2024-05-13.pdf
+  page: 39
+  quote: Gain/(loss) on sale of property, plant, and equipment 98 (443)
+- period: FY2024
+  item: Loss on sale of property, plant and equipment
+  amount: -0.032
+  unit: SAR m
+  pnl_line: Other income, net (note 27)
+  recurring: false
+  source: 3002_NAJRAN_CEMENT/2025_Annual_filed2026-04-06.pdf
+  page: 38
+  quote: Loss on sale of property, plant, and equipment (14) (32)
+- period: FY2025
+  item: Loss on sale of property, plant and equipment
+  amount: -0.014
+  unit: SAR m
+  pnl_line: Other income, net (note 27)
+  recurring: false
+  source: 3002_NAJRAN_CEMENT/2025_Annual_filed2026-04-06.pdf
+  page: 38
+  quote: Loss on sale of property, plant, and equipment (14) (32)
+restatements:
+- period_restated: FY2022
+  item: Net profit (software amortisation, mining licence removed from IFRS 16 with a quarry rehabilitation provision, spare parts moved to PP&E)
+  from: 113.749
+  to: 112.809
+  unit: SAR m
+  reason: FY2023 annual note 32 (prior years restatement); COGS 364.0 to 364.9, TA 2,423.7 to 2,405.6, TE 1,993.3 to 1,975.8, CFO 92.7 to 96.6
+  source: 3002_NAJRAN_CEMENT/2023_Annual_filed2024-05-13.pdf
+  page: 46
+  quote: Net profit for the year 113,749 - (940) 112,809
+- period_restated: FY2023
+  item: Net profit (depreciation changed from declining balance to straight line, retrospectively)
+  from: 69.434
+  to: 55.162
+  unit: SAR m
+  reason: FY2024 annual note 32; COGS 343.2 to 357.5, D&A 81.2 to 91.6, CFO 110.1 to 115.4, TA 2,505.7 to 2,478.0, TE 2,001.8 to 1,974.1. The 1 January 2023
+    balance sheet was re-restated (TA 2,392.1, TE 1,962.4); FY2022 is kept as in the FY2023 annual.
+  source: 3002_NAJRAN_CEMENT/2024_Annual_filed2025-03-24.pdf
+  page: 48
+  quote: Net profit for the year 69,434 - (14,272) 55,162
+- period_restated: FY2023
+  item: Reason for the depreciation restatement
+  from: null
+  to: null
+  unit: SAR m
+  reason: Management judged declining balance not aligned with industry practice in Saudi Arabia and changed to straight line retrospectively
+  source: 3002_NAJRAN_CEMENT/2024_Annual_filed2025-03-24.pdf
+  page: 47
+  quote: Consequently, management changed the depreciation method to the straight-line method retrospectively
+significant_events:
+- date: '2022'
+  event: Tawarruq facility of 278.5 drawn, repayable over seven years from May 2023; in 2026 the bank extended the term by two and a half years
+    (balance 192.8 at 30 September 2026)
+  financial_effect: Borrowings 280.1 at end-2022; next instalment 1 December 2026
+  source: 3002_NAJRAN_CEMENT/2026_Q3_filed2026-11-19.pdf
+  page: 15
+  quote: During the period, the Parent Company obtained the bank's approval to extend the loan term by an additional two and a half years.
+- date: '2023'
+  event: Transport subsidiary financed by an 80 Tawarruq facility; vehicles of 104.3 added to PP&E in 2023 (total additions 148.4)
+  financial_effect: Capex 154.2 in FY2023; subsidiary facility balance 40 at 30 September 2026
+  source: 3002_NAJRAN_CEMENT/2023_Annual_filed2024-05-13.pdf
+  page: 28
+  quote: Additions - - 60 40,666 104,302 246 2,348 790 - 148,412
+- date: '2024-09-25'
+  event: Board approved buying up to 17 million own shares as treasury shares because of the decline in the share price; 5.24 million shares
+    bought in 2025 for 43.8
+  financial_effect: Treasury share purchases 43.8 in FY2025 financing cash flow
+  source: 3002_NAJRAN_CEMENT/2025_Annual_filed2026-04-06.pdf
+  page: 34
+  quote: due to the decline in the Group's share price in the market.
+- date: '2025-06-25'
+  event: Agreement with the National Electricity Transmission Company for a substation supplying the Sultana plant under the Liquid Fuel Displacement
+    Program; grid-connection contract with Sinoma of 49 (dated 5 March 2026 in the annual, 27 February 2026 in the 2026 Q3 interim)
+  financial_effect: Project cost included in the Liquid Fuel Displacement Program; no revenue or cost effect yet disclosed
+  source: 3002_NAJRAN_CEMENT/2025_Annual_filed2026-04-06.pdf
+  page: 43
+  quote: to implement a power transmission substation project aimed at supplying electricity to the Group's plant located in Sultana - Najran
+- date: '2026-01-15'
+  event: New Tawarruq facility of 50 to finance the expansion of the subsidiary (36.6 drawn at 30 September 2026)
+  financial_effect: Debt 304.4 at 30 September 2026 (260.7 at end-2025)
+  source: 3002_NAJRAN_CEMENT/2026_Q3_filed2026-11-19.pdf
+  page: 15
+  quote: signed new bank facilities agreement (Tawarruq) with a local bank to finance the expansion of its subsidiary, amounting to 50 million.
+- date: '2026-03-26'
+  event: Tawarruq facility of 49 for the electrical grid connection project (9.9 drawn at 30 September 2026)
+  financial_effect: Repayable over two years
+  source: 3002_NAJRAN_CEMENT/2026_Q3_filed2026-11-19.pdf
+  page: 15
+  quote: finance the electrical grid connection project, amounting to 49 million note (15).
+- date: '2025-12-31'
+  event: Going-concern note relies on management's plan, positive operating cash flow, no covenant breaches and financing obtained after year end;
+    no material uncertainty is stated
+  financial_effect: null
+  source: 3002_NAJRAN_CEMENT/2025_Annual_filed2026-04-06.pdf
+  page: 13
+  quote: The Group has existing financing obligations, with no breaches of debt covenants
+- date: '2026-09-30'
+  event: 9M2026 net loss of 2.4 (9M2025 profit 24.8); Q3 2026 alone a net loss of 14.4 with gross profit of 3.1
+  financial_effect: NI_ATTR 9M2026 -2.402
+  source: 3002_NAJRAN_CEMENT/2026_Q3_filed2026-11-19.pdf
+  page: 5
+  quote: Gross profit 3,068 21,399 49,636 76,707
+audit_opinion:
+- period: FY2022
+  opinion: Unmodified (BDO Dr. Mohamed Al-Amri & Co.)
+  emphasis_of_matter: null
+  source: 3002_NAJRAN_CEMENT/2022_Annual_filed2023-03-13.pdf
+  page: 3
+- period: FY2023
+  opinion: 'Qualified: the auditor judged that the declining-balance depreciation method was applied incorrectly (corrected by restatement in the
+    FY2024 annual) and could not verify slow-moving consumable spare parts with a gross carrying value of SR 118 million'
+  emphasis_of_matter: null
+  source: 3002_NAJRAN_CEMENT/2023_Annual_filed2024-05-13.pdf
+  page: 3
+- period: FY2024
+  opinion: Unmodified (BDO Dr. Mohamed Al-Amri & Co.)
+  emphasis_of_matter: null
+  source: 3002_NAJRAN_CEMENT/2024_Annual_filed2025-03-24.pdf
+  page: 3
+- period: FY2025
+  opinion: 'Qualified (BDO): the auditor could not assess the key assumptions of the PP&E impairment test (no impairment booked), prompted by lower
+    profits and the underutilisation of the main production lines. Key audit matters: revenue and existence of inventories.'
+  emphasis_of_matter: null
+  source: 3002_NAJRAN_CEMENT/2025_Annual_filed2026-04-06.pdf
+  page: 3
+- period: 9M2026
+  opinion: Unmodified review conclusion (new auditor); other matter notes the modified FY2025 opinion by the previous auditor
+  emphasis_of_matter: null
+  source: 3002_NAJRAN_CEMENT/2026_Q3_filed2026-11-19.pdf
+  page: 3
+kpis_in_filings:
+- period: FY2022-9M2026
+  kpi: Production and sales volumes (tonnes of clinker and cement), capacity, utilisation and average selling prices
+  value: null
+  unit: count
+  source: 3002_NAJRAN_CEMENT/2025_Annual_filed2026-04-06.pdf
+  page: null
+  status: not found
+  note: The statements give local and export sales, fuel and power cost and inventory balances only. The FY2025 audit report mentions
+    underutilisation of the main production lines without a figure.
+special_extractions:
+- item: Finance income (FIN_INC)
+  source: 3002_NAJRAN_CEMENT/2023_Annual_filed2024-05-13.pdf p.39; 3002_NAJRAN_CEMENT/2024_Annual_filed2025-03-24.pdf p.45
+  note: Murabaha deposit income sits in other income, net (0.473 FY2022, 0.652 FY2023, none later) and is taken out as FIN_INC. Saudization
+    compensation (1.480 FY2022, 1.780 FY2023) and scrap sales (1.387 FY2022, 0.043 FY2024, 1.605 FY2025) stay in operating income.
+- item: Borrowings note missing from the FY2025 PDF
+  source: 3002_NAJRAN_CEMENT/2025_Annual_filed2026-04-06.pdf p.8, p.36
+  note: Note 19 (borrowings) is not in the FY2025 PDF (p.36 repeats p.35); FY2025 debt (260.7) is from the face of the balance sheet and agrees
+    with the 2026 Q3 note 11 (long-term 250.7 and short-term 10.0 at 31 December 2025).
+- item: Items in operating income that are not one-offs
+  source: 3002_NAJRAN_CEMENT/2025_Annual_filed2026-04-06.pdf p.12, p.38
+  note: 'FY2025: impairment of an advance to a supplier 1.537 (a provision on advances, not IMPAIR_CF), expected credit loss 0.087, slow-moving inventory
+    provision 0.249. FY2024: an unexplained non-cash "transfer of property, plant and equipment" of 2.947 added back in the cash flow (no note).'
+- item: Cash flow basis
+  source: 3002_NAJRAN_CEMENT/2025_Annual_filed2026-04-06.pdf p.12
+  note: Operating cash flow is after finance costs paid (19.4 in FY2025, 24.2 in FY2024) and zakat paid.
+open_questions:
+- The FY2025 opinion is qualified because the auditor could not assess the PP&E impairment test (PP&E 1,944 at end-2025); any impairment would fall
+  outside EBITDA but would cut equity and profit. The 2026 Q3 interim again reports no impairment.
+- The nature of the FY2024 non-cash "transfer of property, plant and equipment" (2.947) is not explained.
+- The revenue earned by the transport subsidiary (external or intra-group) is not disclosed, so its effect on growth since 2023 is not determinable.
+- No volumes, prices or utilisation are given, so the 2025-2026 fall in gross margin cannot be split between price, volume and fuel cost beyond the
+  fuel and power line.

@@ -1,0 +1,235 @@
+# Evidence from Al Masane Al Kobra Mining Company (AMAK) filings. Facts only; page = physical PDF page; amounts in SAR m (the filings print SAR).
+ticker: '1322'
+company: Al Masane Al Kobra Mining Company (AMAK)
+perimeter_changes:
+- event: New wholly owned subsidiary, Advance Drilling Company, registered; the statements become consolidated from 2026
+  type: new_subsidiary
+  date: '2026-05-21'
+  consideration: 23.0
+  revenue_contribution: 0.0
+  profit_contribution: -2.88
+  pro_forma_revenue: null
+  period: 9M2026
+  unit: SAR m
+  source: 1322_AMAK/2026_Q3_filed2026-11-05.pdf
+  page: 8
+  quote: 'The Group registered a new wholly owned subsidiary, Advance Drilling Company (the “subsidiary"), a simplified joint stock'
+  note: >-
+    Start-up, not an acquisition. Capital SAR 23m. The segment note (p.13-14) shows only inter-segment revenue (drilling services
+    to the mines), cost SAR 2.14m and a loss of SAR 2.88m, so no external revenue entered the group.
+- event: New joint venture, Sanam Mining Company, approved (SAR 200m paid-up capital, subject to approvals)
+  type: new_subsidiary
+  date: '2026'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: 9M2026
+  unit: SAR m
+  source: 1322_AMAK/2026_Q3_filed2026-11-05.pdf
+  page: 8
+  quote: 'The Group has approved establishment of a new Joint Venture, Sanam Mining Company, a closed joint stock company.'
+  note: Not yet funded at 30 September 2026; a joint venture would be equity-accounted, so no revenue effect.
+segments:
+- {period: FY2022, segment: Al Masane mine, basis: operating, revenue: 407.772, profit: null, unit: SAR m, source: 1322_AMAK/2023_Annual_filed2024-03-12.pdf, page: 46}
+- {period: FY2022, segment: Mount Guyan mine, basis: operating, revenue: 174.996, profit: null, unit: SAR m, source: 1322_AMAK/2023_Annual_filed2024-03-12.pdf, page: 46}
+- {period: FY2023, segment: Al Masane mine, basis: operating, revenue: 327.930, profit: null, unit: SAR m, source: 1322_AMAK/2024_Annual_filed2025-03-05.pdf, page: 48}
+- {period: FY2023, segment: Mount Guyan mine, basis: operating, revenue: 159.965, profit: null, unit: SAR m, source: 1322_AMAK/2024_Annual_filed2025-03-05.pdf, page: 48}
+- {period: FY2023, segment: Moyeath mine, basis: operating, revenue: 0.0, profit: null, unit: SAR m, source: 1322_AMAK/2024_Annual_filed2025-03-05.pdf, page: 48}
+- {period: FY2024, segment: Al Masane mine, basis: operating, revenue: 364.952, profit: null, unit: SAR m, source: 1322_AMAK/2025_Annual_filed2026-03-06.pdf, page: 47}
+- {period: FY2024, segment: Mount Guyan mine, basis: operating, revenue: 226.738, profit: null, unit: SAR m, source: 1322_AMAK/2025_Annual_filed2026-03-06.pdf, page: 47}
+- {period: FY2024, segment: Moyeath mine, basis: operating, revenue: 188.959, profit: null, unit: SAR m, source: 1322_AMAK/2025_Annual_filed2026-03-06.pdf, page: 47}
+- {period: FY2025, segment: Al Masane mine, basis: operating, revenue: 259.057, profit: -2.98, unit: SAR m, source: 1322_AMAK/2025_Annual_filed2026-03-06.pdf, page: 46, note: profit is profit before zakat, income tax and severance fees}
+- {period: FY2025, segment: Mount Guyan mine, basis: operating, revenue: 490.028, profit: 308.7, unit: SAR m, source: 1322_AMAK/2025_Annual_filed2026-03-06.pdf, page: 46, note: gold 475.6m of the revenue}
+- {period: FY2025, segment: Moyeath mine, basis: operating, revenue: 276.998, profit: 113.6, unit: SAR m, source: 1322_AMAK/2025_Annual_filed2026-03-06.pdf, page: 46, note: copper 141.1m and zinc 142.9m before provisional pricing}
+- {period: 9M2025, segment: Al Masane mine, basis: operating, revenue: 199.583, profit: null, unit: SAR m, source: 1322_AMAK/2026_Q3_filed2026-11-05.pdf, page: 14}
+- {period: 9M2025, segment: Mount Guyan mine, basis: operating, revenue: 341.850, profit: null, unit: SAR m, source: 1322_AMAK/2026_Q3_filed2026-11-05.pdf, page: 14}
+- {period: 9M2025, segment: Moyeath mine, basis: operating, revenue: 207.959, profit: null, unit: SAR m, source: 1322_AMAK/2026_Q3_filed2026-11-05.pdf, page: 14}
+- {period: 9M2026, segment: Al Masane mine, basis: operating, revenue: 173.571, profit: null, unit: SAR m, source: 1322_AMAK/2026_Q3_filed2026-11-05.pdf, page: 13}
+- {period: 9M2026, segment: Mount Guyan mine, basis: operating, revenue: 258.711, profit: null, unit: SAR m, source: 1322_AMAK/2026_Q3_filed2026-11-05.pdf, page: 13, note: gold 252.7m (333.2m in 9M2025)}
+- {period: 9M2026, segment: Moyeath mine, basis: operating, revenue: 310.817, profit: null, unit: SAR m, source: 1322_AMAK/2026_Q3_filed2026-11-05.pdf, page: 13}
+- {period: 9M2026, segment: Advance Drilling Company, basis: operating, revenue: 0.0, profit: -2.88, unit: SAR m, source: 1322_AMAK/2026_Q3_filed2026-11-05.pdf, page: 13, note: inter-segment revenue only}
+revenue_drivers:
+- period: FY2022
+  driver: 'Revenue by product - copper concentrate 187.0, zinc concentrate 188.1, precious metals 215.0, provisional pricing -7.3'
+  value: 582.769
+  unit: SAR m
+  source: 1322_AMAK/2023_Annual_filed2024-03-12.pdf
+  page: 44
+  quote: 'Copper concentrate 159,476,103 187,036,042'
+- period: FY2023
+  driver: 'Revenue by product - copper concentrate 159.5, zinc concentrate 137.5, precious metals 196.1, provisional pricing -5.1'
+  value: 487.895
+  unit: SAR m
+  source: 1322_AMAK/2023_Annual_filed2024-03-12.pdf
+  page: 44
+  quote: 'Zinc concentrate 137,504,147 188,072,494'
+- period: FY2024
+  driver: 'Revenue by product - copper 256.5, zinc 260.7, precious metals 259.4, provisional pricing +4.1; includes Moyeath test-run proceeds'
+  value: 780.648
+  unit: SAR m
+  source: 1322_AMAK/2024_Annual_filed2025-03-05.pdf
+  page: 44
+  quote: 'The revenue for the year ended 31 December 2024 includes test run proceeds from the sale of zinc and copper concentrates'
+- period: FY2025
+  driver: 'Revenue by product - copper 294.2, zinc 215.8, precious metals 512.5, provisional pricing +3.5'
+  value: 1026.083
+  unit: SAR m
+  source: 1322_AMAK/2025_Annual_filed2026-03-06.pdf
+  page: 44
+  quote: 'Precious metals 512,509,950 259,352,298'
+- period: 9M2026
+  driver: 'Revenue by product - copper 247.2 (214.4), zinc 205.3 (177.1), precious metals 279.5 (361.2), provisional pricing +11.0 (-3.3)'
+  value: 743.099
+  unit: SAR m
+  source: 1322_AMAK/2026_Q3_filed2026-11-05.pdf
+  page: 22
+  quote: null
+  note: Table only; figures from the revenue note.
+- period: FY2024
+  driver: 'Moyeath concentrate revenue in its first year of production'
+  value: 189.0
+  unit: SAR m
+  source: 1322_AMAK/2024_Annual_filed2025-03-05.pdf
+  page: 46
+  quote: 'of the concentrates of Moyeath Orebody Project during the year ended 31 December 2024 amounted to SR 189 million, direct'
+- period: FY2025
+  driver: 'Fuel-price support from the Industrial Sector Competitiveness Program, credited to cost of revenue'
+  value: 13.0
+  unit: SAR m
+  source: 1322_AMAK/2025_Annual_filed2026-03-06.pdf
+  page: 44
+  quote: 'The Company received Saudi Riyal 13 million for year 2025 from the Industrial Sector Competitiveness Program (the'
+- period: FY2023
+  driver: 'Ore reserves for units-of-production depreciation revised from 1 January 2023 (Al Masane 7.04 million tonnes from 8.2; Mount Guyan 3.6 from 4.1)'
+  value: null
+  unit: count
+  source: 1322_AMAK/2023_Annual_filed2024-03-12.pdf
+  page: 20
+  quote: '(UOP) have been revised from 1 January 2023 for Al Masane Mine to 7.04 million metric tonnes (1 January 2022: 8.2 million'
+one_offs:
+- period: FY2023
+  item: 'Loss on derecognition of property, plant and equipment (proceeds SAR 0.31m)'
+  amount: -0.390
+  unit: SAR m
+  pnl_line: Other income, net
+  recurring: false
+  source: 1322_AMAK/2023_Annual_filed2024-03-12.pdf
+  page: 10
+  quote: 'Loss from derecognition of property, plant and equipment 389,757 -'
+- period: FY2024
+  item: 'Gain on derecognition of property, plant and equipment (proceeds SAR 12,087)'
+  amount: 0.012
+  unit: SAR m
+  pnl_line: Other income, net
+  recurring: false
+  source: 1322_AMAK/2025_Annual_filed2026-03-06.pdf
+  page: 10
+  quote: 'Loss/(gain) from derecognition of property, plant and equipment 1,892,364 (12,085)'
+- period: FY2025
+  item: 'Loss on derecognition of property, plant and equipment (Moyeath segment)'
+  amount: -1.892
+  unit: SAR m
+  pnl_line: Other (loss) / income, net
+  recurring: false
+  source: 1322_AMAK/2025_Annual_filed2026-03-06.pdf
+  page: 8
+  quote: 'Other (loss) / income, net (1,892,364) 588,170'
+restatements:
+- period_restated: FY2023
+  item: 'PBT (profit before zakat, income tax and severance fees)'
+  from: 60.457
+  to: 68.001
+  unit: SAR m
+  reason: 'FY2024 annual note 35 moved the IAS 12 severance fee (SAR 7.54m) from direct costs to its own line below profit before zakat; no effect on net profit or equity'
+  source: 1322_AMAK/2024_Annual_filed2025-03-05.pdf
+  page: 55
+  quote: 'prior year severance fees amounting to SAR 7.5 million has been reclassified from direct costs to severance fees caption'
+significant_events:
+- date: '2022-03-29'
+  event: 'Initial public offering and listing on the Main Market; capital raised to SAR 660m'
+  financial_effect: 'IPO proceeds SAR 609.3m (FY2022 annual note on share capital, p.38); cash flow shows share capital 96.7m plus share premium 508.6m'
+  source: 1322_AMAK/2022_Annual_filed2023-03-14.pdf
+  page: 11
+  quote: 'March 2022 (corresponding to 26 Sha’ban 1443H), the Company’s shares became listed on the Saudi Stock Exchange'
+- date: '2023-08-01'
+  event: 'Bonus issue (one share for every 2.75 held) raising share capital from SAR 660m to SAR 900m out of share premium'
+  financial_effect: 'None on equity; the rest of the share premium (SAR 268.6m) went to the statutory reserve'
+  source: 1322_AMAK/2023_Annual_filed2024-03-12.pdf
+  page: 37
+  quote: 'increase in the Company’s share capital from SR 660,000,000 to SR 900,000,000 by granting one bonus share for every'
+- date: '2024'
+  event: 'Moyeath orebody project (an expansion of the Al Masane mine) completed; commercial production started during 2024'
+  financial_effect: 'Moyeath revenue SAR 189m in FY2024, direct cost SAR 87.65m; SAR 416.6m capitalised from mine development'
+  source: 1322_AMAK/2024_Annual_filed2025-03-05.pdf
+  page: 46
+  quote: 'The development of the Moyeath Orebody Project has been completed and the commercial production has started during'
+- date: '2025-11-12'
+  event: 'Mining licence for gold ore at the Kutainah site (10 years); listed as the fourth operational mine in 2026'
+  financial_effect: 'Kutainah revenue not disclosed separately'
+  source: 1322_AMAK/2026_Q3_filed2026-11-05.pdf
+  page: 8
+  quote: 'of Industry and Mineral Resources for the exploitation of gold ore from Kutainah site.'
+- date: '2026'
+  event: 'Agreement under the Liquid Fuel Displacement Program for a grid connection project (estimated SAR 87m); SAR 46.1m grant received'
+  financial_effect: 'Deferred government grant of SAR 46.1m at 30 September 2026; capital spending is shown gross'
+  source: 1322_AMAK/2026_Q3_filed2026-11-05.pdf
+  page: 19
+  quote: 'The total estimated cost of the project is approximately SR 87 million.'
+- date: '2026-10-05'
+  event: 'Proposed rights issue with gross proceeds of about SAR 680m, approved by the CMA, pending the general assembly'
+  financial_effect: 'None yet'
+  source: 1322_AMAK/2026_Q3_filed2026-11-05.pdf
+  page: 18
+  quote: 'an increase in the Group’s share capital by way of a rights issue with intended gross proceeds of'
+- date: '2026'
+  event: 'Chief Executive Officer resigned; share-based compensation expense reversed (SAR 1.48m)'
+  financial_effect: 'Lower G&A by SAR 1.48m in 9M2026'
+  source: 1322_AMAK/2026_Q3_filed2026-11-05.pdf
+  page: 18
+  quote: 'During the period ended 30 September 2026 Chief Executive Officer resigned and the share based compensation expense'
+audit_opinion:
+- {period: FY2022, opinion: unmodified (Ernst & Young), emphasis_of_matter: none, source: 1322_AMAK/2022_Annual_filed2023-03-14.pdf, page: 3}
+- {period: FY2023, opinion: unmodified (Ernst & Young), emphasis_of_matter: none, source: 1322_AMAK/2023_Annual_filed2024-03-12.pdf, page: 3}
+- {period: FY2024, opinion: unmodified (Ernst & Young), emphasis_of_matter: none, source: 1322_AMAK/2024_Annual_filed2025-03-05.pdf, page: 3}
+- {period: FY2025, opinion: 'unmodified (Ernst & Young, Hussain Saleh Asiri, licence 414, signed 5 March 2026); key audit matters: revenue recognition with provisional pricing, depreciation and ore reserves', emphasis_of_matter: none, source: 1322_AMAK/2025_Annual_filed2026-03-06.pdf, page: 3}
+- {period: 9M2026, opinion: unmodified review conclusion (Ernst & Young), emphasis_of_matter: none, source: 1322_AMAK/2026_Q3_filed2026-11-05.pdf, page: 3}
+kpis_in_filings:
+- {period: FY2025, kpi: 'Operational mines (Al Masane underground, Moyeath underground, Mount Guyan)', value: 3, unit: count, source: 1322_AMAK/2025_Annual_filed2026-03-06.pdf, page: 11}
+- {period: 9M2026, kpi: 'Operational mines (adds Kutainah)', value: 4, unit: count, source: 1322_AMAK/2026_Q3_filed2026-11-05.pdf, page: 8}
+- {period: FY2025, kpi: Effective income tax rate, value: 3.46, unit: '%', source: 1322_AMAK/2025_Annual_filed2026-03-06.pdf, page: 43}
+- {period: FY2025, kpi: Saudi shareholding not subject to income tax, value: 80.98, unit: '%', source: 1322_AMAK/2025_Annual_filed2026-03-06.pdf, page: 43}
+- {period: FY2025, kpi: 'Severance fees (IAS 12 component, below profit before zakat)', value: 64.974, unit: SAR m, source: 1322_AMAK/2025_Annual_filed2026-03-06.pdf, page: 44}
+- {period: FY2025, kpi: Severance fees classified in cost of revenue, value: 9.068, unit: SAR m, source: 1322_AMAK/2025_Annual_filed2026-03-06.pdf, page: 44}
+- {period: FY2024, kpi: 'Severance fees (IAS 12 component, below profit before zakat)', value: 28.534, unit: SAR m, source: 1322_AMAK/2025_Annual_filed2026-03-06.pdf, page: 44}
+- {period: FY2024, kpi: Severance fees classified in cost of revenue, value: 7.745, unit: SAR m, source: 1322_AMAK/2025_Annual_filed2026-03-06.pdf, page: 44}
+- {period: FY2023, kpi: 'Severance fees (IAS 12 component, restated)', value: 7.544, unit: SAR m, source: 1322_AMAK/2024_Annual_filed2025-03-05.pdf, page: 44}
+- {period: FY2022, kpi: Severance fees provision (all in cost of revenue), value: 24.189, unit: SAR m, source: 1322_AMAK/2023_Annual_filed2024-03-12.pdf, page: 10}
+- {period: 9M2026, kpi: Severance fees (IAS 12 component), value: 20.332, unit: SAR m, source: 1322_AMAK/2026_Q3_filed2026-11-05.pdf, page: 22}
+- {period: 9M2025, kpi: Severance fees (IAS 12 component), value: 37.758, unit: SAR m, source: 1322_AMAK/2026_Q3_filed2026-11-05.pdf, page: 22}
+special_extractions:
+- item: IPO cash flows FY2022 - issuance of share capital 96.711 plus share premium 508.590
+  period: FY2022
+  amount: 605.301
+  unit: SAR m
+  source: 1322_AMAK/2023_Annual_filed2024-03-12.pdf
+  page: 10
+  note: The FY2022 annual (note on share capital, p.38) gives IPO proceeds of SAR 609,281,505, with capital raised to SAR 660m.
+- item: Deposit income inside other income (FIN_INC not printed) - other income in total
+  period: FY2022-FY2024
+  amount: null
+  unit: SAR m
+  source: 1322_AMAK/2023_Annual_filed2024-03-12.pdf
+  page: 8
+  note: Other income 10.705 (FY2022), 11.801 (FY2023, 2024 annual p.48), 0.588 (FY2024, 2025 annual p.8); the interest on short-term deposits (SAR 250m at end-2022, SAR 100m at end-2023) is not split out, so FIN_INC is blank.
+- item: Capital spending split - mine properties and PP&E
+  period: FY2022-9M2026
+  amount: null
+  unit: SAR m
+  source: 1322_AMAK/2025_Annual_filed2026-03-06.pdf
+  page: 10
+  note: Mine properties 121.3 / 362.1 / 180.3 / 168.1 and PP&E 24.7 / 36.6 / 34.9 / 58.6 (FY2022-FY2025; FY2022-FY2023 from the 2023 annual p.10); 9M2026 mine properties 102.4 and PP&E 79.4 (2026 Q3 p.7). CAPEX includes mine-property additions; the SAR 46.1m grant received in 2026 is not netted.
+open_questions:
+- Kutainah mine revenue is not disclosed separately in 9M2026 (four operational mines, three revenue segments).
+- The interest on short-term deposits for FY2022-FY2024 sits inside other income and is not split out; our operating income therefore includes it (other income 10.7, 11.8 and 0.6).
+- The FY2025 loss on derecognition (SAR 1.89m) is the only item in "Other (loss)/income"; the note does not say which Moyeath assets were derecognised.

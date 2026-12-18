@@ -1,0 +1,370 @@
+ticker: '6015'
+headline: >-
+  Americana runs KFC, Pizza Hut, Hardee's, Krispy Kreme and other brands in the Gulf, North Africa and Kazakhstan, with 2,769
+  restaurants at 30 September 2026. Reported revenue went from SAR 8,920m in FY2022 to SAR 9,408m in FY2025 (1.8% a year) after a
+  9.0% fall in FY2024 that hit Egypt, the lower Gulf and the smaller markets hardest, then rose 14.2% in FY2025 and 12.9% in 9M 2026.
+  Gross margin widened every year, from 51.7% to 55.9%, and EBITDA rose 26.3% to SAR 1,955m in 9M 2026. The business funds itself:
+  operating cash flow of SAR 2,209m in FY2025 covered capex of SAR 402m and dividends, and net debt is almost all lease liabilities.
+lfl_basis:
+  definition_used: >-
+    Standard bridge on reported IFRS revenue, converted from US dollars at the 3.75 peg, each year from the latest filing that
+    presents it. Two steps are quantified, both small: the IAS 29 hyperinflation adjustment for Lebanon (calculated from the
+    printed revenue effect: SAR +4.7m in FY2023, SAR -18.0m in FY2024 and SAR +0.8m in FY2025; not printed for 9M 2026). There was no
+    perimeter change in FY2022-FY2024. The FY2025 acquisition of Pizza Hut Oman (SAR 40.0m, just under the 0.5% threshold of SAR
+    41.2m) and the 2026 acquisitions of Malak Al Tawouk in the UAE (SAR 72.4m) and Saudi Arabia (SAR 3.4m) have no disclosed revenue,
+    so the perimeter step is not determinable for FY2025 and 9M 2026. Currency effects in Egypt, Kuwait, Morocco and Kazakhstan and the
+    revenue of new restaurants are not quantified. Excluding the hyperinflation step, growth was +1.4% in FY2023 and -8.8% in FY2024
+    (we calculate), before currency effects that cannot be measured.
+  perimeter_changes:
+  - event: No business combination or disposal in FY2022-FY2024; FY2022 is carve-out financial information of the same restaurants
+    date: FY2022-FY2024
+    effect: none
+    source: 6015_AMERICANA/2023_Annual_filed2024-02-14.pdf p.4, p.16-17
+  - event: Pizza Hut business in Oman acquired for USD 10.7m (SAR 40.0m)
+    date: '2025-01-23'
+    effect: not determinable (revenue not disclosed; consideration just under the 0.5% threshold)
+    source: 6015_AMERICANA/2025_Annual_filed2026-02-08.pdf p.59-60
+  - event: Malak Al Tawouk UAE (Americana Arabic Cuisine) acquired for USD 19.3m (SAR 72.4m)
+    date: '2026-02-26'
+    effect: not determinable (revenue not disclosed; above the threshold of SAR 34.5m)
+    source: 6015_AMERICANA/2026_Q3_filed2026-10-27.pdf p.36
+  - event: Malak Al Tawouk KSA (Rock Star International Restaurants) acquired for USD 0.9m, with a bargain purchase gain of USD 0.9m
+    date: '2026-07-08'
+    effect: not determinable (small; revenue not disclosed)
+    source: 6015_AMERICANA/2026_Q3_filed2026-10-27.pdf p.37
+  capacity_changes:
+  - event: Restaurants operated rose from 2,183 (end-2022) to 2,435 (end-2023), 2,590 (end-2024) and 2,749 (end-2025), and from 2,657 to 2,769 in the twelve months to 30 September 2026
+    date: FY2023-9M2026
+    effect: not determinable (revenue of new restaurants not printed)
+    source: 6015_AMERICANA/2025_Annual_filed2026-02-08.pdf p.3; 6015_AMERICANA/2026_Q3_filed2026-10-27.pdf p.3
+  fx_exposure: >-
+    The company reports in US dollars; the riyal, dirham, Qatari riyal, Omani rial and Bahraini dinar are pegged to the dollar, so
+    most revenue carries no currency effect. Unpegged exposures are the Kuwaiti dinar (Kuwait USD 347.0m of revenue in FY2025), the
+    Egyptian pound (Egypt USD 172.6m, down from USD 258.4m in FY2022), and the Moroccan dirham, Kazakh tenge and Iraqi dinar inside
+    North Africa and Others. No constant-currency figures are printed, so the FX step is not determinable; the company gives a profit
+    sensitivity of USD 0.8m for a 10% move in the Egyptian pound.
+  price_volume_support: >-
+    Partial. Restaurant counts are printed at each year end and quarter end (not by brand or country), and revenue is split by
+    segment and for four large countries. Prices, orders and same-store sales are not printed. We calculate revenue per average
+    restaurant to separate unit growth from sales per restaurant.
+  confidence: >-
+    Medium: the quantified steps are small and calculated from printed figures, but the acquisitions in 2025-2026, currency effects
+    and new restaurants are not determinable.
+  uncertain: >-
+    Revenue of Pizza Hut Oman and Malak Al Tawouk, the currency effect in Egypt and Kuwait, and how much of growth comes from new
+    restaurants.
+price_volume:
+- period: FY2023 vs FY2022
+  text: >-
+    Revenue rose 1.5% to SAR 9,049m while restaurants rose 11.5% to 2,435, so sales per restaurant fell. Major GCC (Saudi Arabia,
+    Kuwait, UAE) grew 5.0% and Others 14.5%, but North Africa fell 19.3% and Lower Gulf 7.8%; Egypt revenue fell 24.5% in dollars
+    and Kuwait 9.1%. Prices and order numbers are not printed.
+  basis: disclosed (segments, countries, restaurant counts); price/volume split not determinable
+  confidence: Medium
+  source: 6015_AMERICANA/2024_Annual_filed2025-02-12.pdf p.61-62; 6015_AMERICANA/2023_Annual_filed2024-02-14.pdf p.3, p.59
+  refs:
+  - 6015-FY2023-REV
+  - 6015-FY2022-REV
+- period: FY2024 vs FY2023
+  text: >-
+    Revenue fell 9.0% to SAR 8,238m although restaurants rose 6.4% to 2,590: revenue per average restaurant fell 16.3% to SAR 3.3m
+    (we calculate). Every segment fell: Major GCC -2.8%, Lower Gulf -29.6%, North Africa -26.5% and Others -14.0%; Egypt fell 31.6%
+    in dollars, Kuwait 9.8%, Saudi Arabia 1.9% and the UAE 0.3%. The filings do not explain the fall.
+  basis: disclosed (segments, countries, restaurant counts); calculated revenue per restaurant; price/volume split not determinable
+  confidence: Medium
+  source: 6015_AMERICANA/2024_Annual_filed2025-02-12.pdf p.3, p.12, p.61-62
+  refs:
+  - 6015-FY2024-REV
+  - 6015-FY2023-REV
+- period: FY2025 vs FY2024
+  text: >-
+    Revenue rose 14.2% to SAR 9,408m with restaurants up 6.1% to 2,749 (including the acquired Pizza Hut Oman estate): revenue per
+    average restaurant recovered 7.5% to SAR 3.5m (we calculate). Lower Gulf rose 33.0%, North Africa 27.8% (Egypt +29.4% in dollars),
+    Major GCC 11.2% (UAE +12.8%, Saudi Arabia +8.0%, Kuwait +13.4%) and Others 11.1%. Home delivery and transport costs rose 35.1%,
+    which suggests delivery orders grew faster than sales; order numbers are not printed.
+  basis: disclosed (segments, countries, restaurant counts); calculated revenue per restaurant; price/volume split not determinable
+  confidence: Medium
+  source: 6015_AMERICANA/2025_Annual_filed2026-02-08.pdf p.3, p.10, p.50, p.57-58
+  refs:
+  - 6015-FY2025-REV
+  - 6015-FY2024-REV
+- period: 9M2026 vs 9M2025
+  text: >-
+    Revenue rose 12.9% to SAR 7,788m with restaurants up 4.2% year on year to 2,769, including the Malak Al Tawouk restaurants bought
+    in 2026: revenue per average restaurant rose 7.3% (we calculate). All segments grew: Major GCC 10.9%, Lower Gulf 23.6%, North
+    Africa 16.7% and Others 14.2%. The revenue of the acquired restaurants is not disclosed.
+  basis: disclosed (segments, restaurant counts); calculated revenue per restaurant; perimeter effect not determinable
+  confidence: Medium
+  source: 6015_AMERICANA/2026_Q3_filed2026-10-27.pdf p.3, p.6, p.33, p.36-37
+  refs:
+  - 6015-9M2026-REV
+  - 6015-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: >-
+      Gross profit rose 2.6% to SAR 4,731m; gross margin 52.3% (51.7%). Operating income was flat at SAR 1,092m (operating margin
+      12.1%), after a SAR 42.5m loss writing the REEF cloud-kitchen option to nil and a SAR 28.2m release of the related deferred
+      gain (both one-offs); FY2022 had carried a SAR 84.5m non-recurring indirect-tax settlement. Depreciation and amortisation rose
+      14.9% to SAR 947m as the estate grew, so EBITDA rose 6.2% to SAR 2,041m; EBITDA margin 22.6% (21.5%). Finance income rose to
+      SAR 57.4m (SAR 13.7m) on deposits. Attributable profit was flat at SAR 973m; net margin 10.8%; ROE 71.7% on equity rebuilt after
+      the 2022 carve-out. Operating cash flow rose 18.9% to SAR 2,024m.
+    source: >-
+      6015_AMERICANA/2023_Annual_filed2024-02-14.pdf p.12 (income statement), p.15 (cash flow), p.43 (REEF), p.48-49 (note 16)
+    refs:
+    - 6015-FY2023-GP
+    - 6015-FY2023-OPINC
+    - 6015-FY2023-DA_CF
+    - 6015-FY2023-EBITDA_C
+    - 6015-FY2023-FIN_INC
+    - 6015-FY2023-NI_ATTR
+    - 6015-FY2023-CFO
+  - period: FY2024
+    driver: >-
+      Revenue fell 9.0% while selling and marketing expenses rose 0.9%, to 35.7% of revenue (32.2%), and depreciation and
+      amortisation rose 10.2% to SAR 1,043m with more restaurants. Gross profit fell 7.5% to SAR 4,378m, though gross margin improved
+      to 53.1%. Impairment of restaurant assets rose to SAR 47.4m (SAR 2.4m). Operating income fell 34.1% to SAR 719m (operating
+      margin 8.7%) and EBITDA 11.3% to SAR 1,810m (EBITDA margin 22.0%). Attributable profit fell 38.8% to SAR 595m; net margin 7.2%;
+      ROE 38.1%. Operating cash flow fell 19.8% to SAR 1,623m; dividends paid were SAR 673m and SAR 62.8m went on treasury shares for
+      the incentive plan.
+    source: >-
+      6015_AMERICANA/2024_Annual_filed2025-02-12.pdf p.12 (income statement), p.15 (cash flow); 6015_AMERICANA/2025_Annual_filed2026-02-08.pdf p.13, p.59
+    refs:
+    - 6015-FY2024-REV
+    - 6015-FY2024-GP
+    - 6015-FY2024-DA_CF
+    - 6015-FY2024-IMPAIR_CF
+    - 6015-FY2024-OPINC
+    - 6015-FY2024-EBITDA_C
+    - 6015-FY2024-NI_ATTR
+    - 6015-FY2024-CFO
+  - period: FY2025
+    driver: >-
+      Gross profit rose 16.9% to SAR 5,118m; gross margin 54.4% (53.1%). Selling and marketing expenses rose 12.9%, with home
+      delivery costs up 35.1%, and general and administrative expenses 9.6%. Operating income rose 47.4% to SAR 1,060m (operating
+      margin 11.3%) and EBITDA 23.4% to SAR 2,233m (EBITDA margin 23.7%); impairment fell to SAR 20.9m. The tax charge rose to SAR
+      134m (SAR 77.7m), including SAR 52.7m of the new Domestic Minimum Top-up Tax in five Gulf countries. Attributable profit rose
+      38.0% to SAR 822m; net margin 8.7%; ROE 49.6%. Operating cash flow rose 36.1% to SAR 2,209m against capex of SAR 402m; net debt
+      of SAR 1,267m is net debt / EBITDA 0.6x and consists of lease liabilities (SAR 2,390m) less cash and deposits.
+    source: >-
+      6015_AMERICANA/2025_Annual_filed2026-02-08.pdf p.10 (income statement), p.13 (cash flow), p.50-52 (notes 22-30)
+    refs:
+    - 6015-FY2025-GP
+    - 6015-FY2025-OPINC
+    - 6015-FY2025-EBITDA_C
+    - 6015-FY2025-IMPAIR_CF
+    - 6015-FY2025-ZAKAT_TAX
+    - 6015-FY2025-NI_ATTR
+    - 6015-FY2025-CFO
+    - 6015-FY2025-CAPEX
+    - 6015-FY2025-NET_DEBT
+    - 6015-FY2025-LEASE_LIAB
+  - period: 9M2026
+    driver: >-
+      Gross profit rose 17.5% to SAR 4,351m and gross margin reached 55.9% (53.7%). Selling and marketing expenses rose 11.0% and
+      general and administrative expenses 9.8%, slower than revenue, so operating income rose 52.5% to SAR 1,032m (operating margin
+      13.3% against 9.8%) and EBITDA 26.3% to SAR 1,955m (EBITDA margin 25.1% against 22.4%). Attributable profit rose 60.4% to SAR
+      814m; net margin 10.5% (7.4%); annualised ROE 64.8%. Operating cash flow rose 37.0% to SAR 1,941m; dividends paid were SAR 1,134m
+      (the FY2025 final and a first interim dividend), and net debt was SAR 1,274m, net debt / EBITDA 0.5x annualised.
+    source: >-
+      6015_AMERICANA/2026_Q3_filed2026-10-27.pdf p.6 (income statement), p.9 (cash flow), p.35 (dividends)
+    refs:
+    - 6015-9M2026-GP
+    - 6015-9M2026-OPINC
+    - 6015-9M2026-EBITDA_C
+    - 6015-9M2025-EBITDA_C
+    - 6015-9M2026-NI_ATTR
+    - 6015-9M2025-NI_ATTR
+    - 6015-9M2026-CFO
+    - 6015-9M2026-NET_DEBT
+  one_offs:
+  - item: Tax claim charges - non-recurring provision to settle an indirect (sales) tax claim for 2000-2017
+    period: FY2022
+    amount_sar_m: 84.503
+    line: Fair value losses and tax claims (loss)
+    source: 6015_AMERICANA/2023_Annual_filed2024-02-14.pdf p.48-49
+    tax_nci: 'Tax effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Fair-value gain on the REEF derivative financial instrument (not a hedge)
+    period: FY2022
+    amount_sar_m: 7.279
+    line: Fair value losses and tax claims (gain)
+    source: 6015_AMERICANA/2023_Annual_filed2024-02-14.pdf p.48
+    tax_nci: 'Not determinable, profit kept as reported'
+  - item: Release of deferred gain on the REEF derivative
+    period: FY2022
+    amount_sar_m: 7.043
+    line: Other income (gain)
+    source: 6015_AMERICANA/2023_Annual_filed2024-02-14.pdf p.15
+    tax_nci: 'Not determinable, profit kept as reported'
+  - item: Loss on disposal of property and equipment and intangible assets
+    period: FY2022
+    amount_sar_m: 16.665
+    line: Inside operating profit, line not stated (loss)
+    source: 6015_AMERICANA/2023_Annual_filed2024-02-14.pdf p.15
+    tax_nci: 'Not determinable, profit kept as reported'
+  - item: Legal-case provisions, net reversal
+    period: FY2022
+    amount_sar_m: 2.018
+    line: General and administrative expenses (gain)
+    source: 6015_AMERICANA/2023_Annual_filed2024-02-14.pdf p.48
+    tax_nci: 'Not determinable, profit kept as reported'
+  - item: REEF derivative revalued to nil
+    period: FY2023
+    amount_sar_m: 42.491
+    line: Fair value losses and tax claims (loss)
+    source: 6015_AMERICANA/2023_Annual_filed2024-02-14.pdf p.43
+    tax_nci: 'Not determinable, profit kept as reported'
+  - item: Release of the remaining deferred gain on the REEF derivative
+    period: FY2023
+    amount_sar_m: 28.17
+    line: Other income (gain)
+    source: 6015_AMERICANA/2023_Annual_filed2024-02-14.pdf p.43
+    tax_nci: 'Not determinable, profit kept as reported'
+  - item: Loss on disposal of property and equipment and intangible assets
+    period: FY2023
+    amount_sar_m: 5.906
+    line: Inside operating profit, line not stated (loss)
+    source: 6015_AMERICANA/2023_Annual_filed2024-02-14.pdf p.15
+    tax_nci: 'Not determinable, profit kept as reported'
+  - item: Legal-case provisions, net charge
+    period: FY2023
+    amount_sar_m: 6.165
+    line: General and administrative expenses (loss)
+    source: 6015_AMERICANA/2023_Annual_filed2024-02-14.pdf p.48
+    tax_nci: 'Not determinable, profit kept as reported'
+  - item: Loss on disposal of property and equipment and intangible assets
+    period: FY2024
+    amount_sar_m: 6.983
+    line: Inside operating profit, line not stated (loss)
+    source: 6015_AMERICANA/2025_Annual_filed2026-02-08.pdf p.13
+    tax_nci: 'Not determinable, profit kept as reported'
+  - item: Legal-case provisions, net charge
+    period: FY2024
+    amount_sar_m: 5.513
+    line: General and administrative expenses (loss)
+    source: 6015_AMERICANA/2024_Annual_filed2025-02-12.pdf p.49
+    tax_nci: 'Not determinable, profit kept as reported'
+  - item: Loss on disposal of property and equipment and intangible assets
+    period: FY2025
+    amount_sar_m: 9.716
+    line: Inside operating profit, line not stated (loss)
+    source: 6015_AMERICANA/2025_Annual_filed2026-02-08.pdf p.13
+    tax_nci: 'Not determinable, profit kept as reported'
+  - item: Loss on disposal of property and equipment and intangible assets
+    period: 9M2025
+    amount_sar_m: 4.98
+    line: Inside operating profit, line not stated (loss)
+    source: 6015_AMERICANA/2026_Q3_filed2026-10-27.pdf p.9
+    tax_nci: 'Not determinable, profit kept as reported'
+  - item: Loss on disposal of property and equipment and intangible assets
+    period: 9M2026
+    amount_sar_m: 8.235
+    line: Inside operating profit, line not stated (loss)
+    source: 6015_AMERICANA/2026_Q3_filed2026-10-27.pdf p.9
+    tax_nci: 'Not determinable, profit kept as reported'
+  - item: Gain on bargain purchase (Malak Al Tawouk KSA)
+    period: 9M2026
+    amount_sar_m: 3.416
+    line: Other income (gain)
+    source: 6015_AMERICANA/2026_Q3_filed2026-10-27.pdf p.37
+    tax_nci: 'Not determinable, profit kept as reported'
+developments:
+- date: '2022-08'
+  category: regulation
+  text: >-
+    The group settled an indirect (sales) tax claim for 2005-2017 with the tax authorities and booked a non-recurring charge of USD
+    22.5m (SAR 84.5m) in FY2022.
+  source: 6015_AMERICANA/2023_Annual_filed2024-02-14.pdf p.48-49
+- date: '2022-12-12'
+  category: financing
+  text: >-
+    Shares began trading on the Abu Dhabi Securities Exchange and the Saudi Exchange. Adeptio AD Investments owns 66.03%, and the
+    group is jointly controlled by a government entity through a subsidiary of the Public Investment Fund.
+  source: 6015_AMERICANA/2025_Annual_filed2026-02-08.pdf p.14, p.49
+- date: '2023'
+  category: strategy
+  text: >-
+    Management decided to exit the REEF cloud-kitchen arrangement (a 25% stake in REEF Technology Middle East taken in 2021 for
+    non-recourse loan notes): the option was written to nil (loss of USD 11.3m), the remaining deferred gain of USD 7.5m was released
+    and a USD 1.0m loan was impaired.
+  source: 6015_AMERICANA/2023_Annual_filed2024-02-14.pdf p.43
+- date: '2024-04-24'
+  category: financing
+  text: Shareholders approved buying 25,000,000 treasury shares for a long-term incentive plan; they cost USD 16.7m.
+  source: 6015_AMERICANA/2025_Annual_filed2026-02-08.pdf p.59
+- date: '2025-01-23'
+  category: M&A
+  text: The group bought the Pizza Hut business in Oman for USD 10.7m.
+  source: 6015_AMERICANA/2025_Annual_filed2026-02-08.pdf p.59-60
+- date: '2025'
+  category: regulation
+  text: >-
+    The Domestic Minimum Top-up Tax (Pillar Two) took effect in the UAE, Kuwait, Qatar, Bahrain and Oman, adding USD 14.0m (SAR
+    52.7m) of current tax; the effective tax rate rose to 14% from 11%.
+  source: 6015_AMERICANA/2025_Annual_filed2026-02-08.pdf p.51-52
+- date: '2026-02'
+  category: M&A
+  text: >-
+    The group bought Malak Al Tawouk in the UAE on 26 February 2026 (USD 19.3m) and in Saudi Arabia on 8 July 2026 (USD 0.9m, with a
+    bargain purchase gain of USD 0.9m), taking the portfolio to 14 brands.
+  source: 6015_AMERICANA/2026_Q3_filed2026-10-27.pdf p.3, p.36-37
+- date: '2026-07-28'
+  category: financing
+  text: >-
+    After the FY2025 dividend of USD 201.6m, the board approved a first interim dividend of USD 100.8m for the half year to June 2026;
+    dividends paid in 9M 2026 were USD 302.4m (SAR 1,134m).
+  source: 6015_AMERICANA/2026_Q3_filed2026-10-27.pdf p.9, p.35
+- date: '2026'
+  category: event
+  text: >-
+    The 2026 interims note escalating geopolitical tensions in the Middle East after a regional conflict, with heightened risks to
+    logistics, energy supply and insurance; no major disruption is reported to 30 September 2026.
+  source: 6015_AMERICANA/2026_Q3_filed2026-10-27.pdf p.38
+what_it_means:
+  improved: >-
+    Margins: gross margin rose from 51.7% in FY2022 to 54.4% in FY2025 and 55.9% in 9M 2026, and EBITDA reached SAR 2,233m in FY2025
+    and SAR 1,955m in 9M 2026 (+26.3%). Revenue per restaurant recovered in FY2025 and 9M 2026 after the FY2024 fall, and every
+    segment grew. Operating cash flow of SAR 2,209m in FY2025 comfortably covered capex and dividends.
+  weakened: >-
+    FY2024 showed how sensitive the business is to demand: revenue fell 9.0%, with Egypt down 31.6% in dollars, and attributable
+    profit fell 38.8% as costs and depreciation kept rising with a larger estate. The tax charge rose from FY2025 under the new
+    minimum top-up tax, and the 2026 payouts (SAR 1,134m in nine months) took 69.3% of free cash flow, which is measured before lease payments.
+  why: >-
+    The estate keeps growing (about 150-250 restaurants a year), so revenue depends on both openings and sales per restaurant;
+    rents, staff and depreciation are largely fixed, which is why profit swings more than revenue. Equity is small after the 2022
+    carve-out and large dividends, which keeps ROE high.
+  uncertain: >-
+    The revenue added by the 2025-2026 acquisitions, the currency effect of the Egyptian pound and Kuwaiti dinar, and the effect of
+    regional tensions on demand.
+confidence_overall: Medium
+data_notes:
+- >-
+  Americana reports in US dollars; all SAR figures are converted at 3.75. FY2022 is carve-out financial information of the restaurant
+  business before the December 2022 reorganisation and listing (auditor's emphasis of matter), with equity partly 'net parent
+  investment', so FY2022 ROE (125.5%) is not comparable with later years. The FY2022 annual is scanned and was read by OCR.
+- >-
+  DEBT is the 'Bank facilities' line (overdrafts: SAR 26.5m at end-2021, SAR 69.7m at end-2022, SAR 16.4m at end-2023, nil at
+  end-2024 and end-2025, SAR 0.7m at 30 September 2025); the company counts it in its net debt, while the cash-flow statement nets it
+  against cash.
+- >-
+  NET_DEBT deducts cash and short-term deposits (3-12 months) but not long-term bank deposits of USD 117.8m (SAR 441.9m) at end-2025,
+  which the company deducts in its own net debt. NET_DEBT is almost entirely lease liabilities (SAR 2,390m at end-2025).
+- >-
+  Rent outside IFRS 16 (short-term, low-value and variable lease payments) stays in EBITDA: SAR 185.1m in FY2022 (9.6% of EBITDA),
+  SAR 190.1m in FY2023 (9.3%), SAR 166.0m in FY2024 (9.2%), SAR 163.5m in FY2025 (7.3%), SAR 126.4m in 9M2025 (8.2%) and SAR 125.1m
+  in 9M2026 (6.4%).
+- >-
+  EBITDA excluding one-offs (we calculate): SAR 2,006m (FY2022, margin 22.5%), SAR 2,067m (FY2023, 22.8%), SAR 1,822m (FY2024,
+  22.1%), SAR 2,242m (FY2025, 23.8%), SAR 1,553m (9M2025, 22.5%) and SAR 1,960m (9M2026, 25.2%). The FY2022 indirect-tax settlement
+  (SAR 84.5m) is the only large item.
+- >-
+  Not treated as one-offs: the FY2022 COVID rent-concession gain (USD 0.7m), IAS 29 monetary results for Lebanon (USD -4.4m to
+  +0.5m a year), impairment of restaurant assets (IMPAIR_CF), credit losses, closure and tax provisions, and foreign-exchange results
+  in other income (trade balances; exchange differences on borrowings go to finance costs; unallocated FX losses were USD 4.2m in
+  FY2024 and USD 1.2m in FY2025). Legal-case provision movements are not disclosed for FY2025 and the interims, and gains or losses on
+  lease derecognition are not shown separately.
+- >-
+  Dividends declared: USD 180.4m for FY2023 (paid in 2024), USD 127.0m for FY2024 (paid in 2025), USD 201.6m for FY2025 and an
+  interim USD 100.8m for 2026 (both paid in 9M2026). Minority interests are small (SAR -27.6m to +14.0m of profit a year).
+- >-
+  FY2025 IP_CAPEX (USD 59k, SAR 0.22m) is kept as printed. Capex is property and equipment plus intangible assets; key money paid (USD 1.7m in FY2025) is not included.

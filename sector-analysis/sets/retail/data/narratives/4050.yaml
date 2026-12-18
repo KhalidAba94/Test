@@ -1,0 +1,518 @@
+ticker: '4050'
+headline: >-
+  Revenue rose from SAR 7,852m (FY2022) to SAR 11,804m (FY2025), 14.6% a year, almost all fuel sold at regulated pump prices,
+  with Naft (bought in April 2022) in the group for a full year from FY2023 and Tadbeer (recruitment) from October 2025. Profit did
+  not follow: gross profit fell from SAR 301m (FY2023) to SAR 280m (FY2025) because station costs grew faster than the fuel margin, and
+  attributable profit moved with one-offs, from SAR 115m (FY2023) to SAR 44.2m (FY2024) and SAR 64.3m (FY2025), when SAR 54.1m came
+  from fair-value gains on investments, mostly a stake in a partnership investing in X.AI Corp. In 9M 2026 revenue rose 10.7% to
+  SAR 9,631m but gross profit fell 32.5% to SAR 149m; the company reports that a change in diesel prices cut volumes. A SAR 62.4m
+  fair-value gain kept attributable profit positive at SAR 12.3m (-71.0%), and the third quarter alone was a loss. Net debt including
+  leases was SAR 4,533m, 6.5x EBITDA.
+lfl_basis:
+  definition_used: >-
+    Standard bridge on IFRS revenue as reported. Perimeter: FY2023 has Naft for a full year against about nine months in FY2022
+    (bought 7 April 2022 for SAR 1,100m); the filings give no Naft revenue before or after the purchase, so the step and organic growth
+    for FY2023 (reported +16.1%) are not determinable. FY2024 has no perimeter change (two branches became subsidiaries), so organic
+    growth equals reported growth, +11.8%. FY2025 includes Tadbeer from 9 October 2025 (SAR 9.7m, disclosed): organic growth +15.8%
+    against +15.9% reported (we calculate). 9M 2026 includes Tadbeer's SAR 31.6m (segment revenue, disclosed): organic growth +10.3%
+    against +10.7% reported (we calculate). FX and hyperinflation are none identified (all revenue is in Saudi Arabia) and accounting
+    changes none identified (the restatements changed cost of revenue, not revenue). New capacity is not determinable in every period:
+    the filings give no station counts and no revenue from new stations, so like-for-like growth is not determinable.
+  perimeter_changes:
+  - event: Naft Services Company Limited (fuel stations), 80%, SAR 1,100m
+    date: '2022-04-07'
+    effect: full year in FY2023 against about nine months in FY2022; revenue before and after the purchase not disclosed (not determinable)
+    source: 4050_SASCO/2022_Annual_filed2023-03-15.pdf p.19-20
+  - event: A business within Naft sold (gain SAR 5.2m)
+    date: '2022'
+    effect: revenue of the business not disclosed (not determinable)
+    source: 4050_SASCO/2022_Annual_filed2023-03-15.pdf p.51
+  - event: Tadbeer Recruitment Company, 70%, SAR 85m
+    date: '2025-10-09'
+    effect: revenue SAR 9.7m in FY2025 and SAR 31.6m in 9M 2026 (disclosed); pro forma 2025 revenue SAR 31.5m
+    source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf p.63-64; 4050_SASCO/2026_Q3_filed2026-11-12.pdf p.25
+  - event: Three station sites under expropriation and one station to be sold (assets held for sale SAR 127m)
+    date: 9M2026
+    effect: assets, not a discontinued business; their revenue is not disclosed
+    source: 4050_SASCO/2026_Q3_filed2026-11-12.pdf p.16
+  capacity_changes:
+  - event: Additions to projects in progress (station construction) SAR 118m (FY2022), 182m (FY2023), 311m (FY2024), 217m (FY2025), 185m
+      (9M 2025), 71.6m (9M 2026)
+    date: FY2022-9M2026
+    effect: station openings and revenue from new stations not disclosed (not determinable)
+    source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf p.13; 4050_SASCO/2026_Q3_filed2026-11-12.pdf p.7
+  fx_exposure: >-
+    None. The FY2025 annual states that all revenue is generated in Saudi Arabia, and all subsidiaries are Saudi companies.
+  price_volume_support: >-
+    Not determinable. The statements give revenue by type (fuel, catering, leasing, other) and by segment, but no litres sold, pump
+    prices or station counts. The 2026 Q3 interim says a change in diesel prices reduced diesel volumes, without amounts.
+  confidence: >-
+    Medium (FY2025 and 9M 2026 perimeter disclosed; FY2023 perimeter and new capacity not determinable)
+  uncertain: >-
+    Naft's revenue for January to early April 2022; how much of each year's fuel growth came from prices, volumes or new stations.
+price_volume:
+- period: FY2023 vs FY2022
+  text: >-
+    Revenue rose SAR 1,261m (+16.1%), with Naft for a full year. Fuel revenue rose 16.9% to SAR 8,497m (93.2% of revenue), leasing
+    21.5% to SAR 286m and catering 8.0% to SAR 246m; other revenue fell to SAR 84.5m. No volumes or prices are given.
+  basis: disclosed (revenue by type); price and volume not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 4050_SASCO/2023_Annual_filed2024-03-28.pdf p.47
+  refs:
+  - 4050-FY2023-REV
+  - 4050-FY2022-REV
+- period: FY2024 vs FY2023
+  text: >-
+    Revenue rose SAR 1,074m (+11.8%) with no perimeter change. Fuel revenue rose 10.8% to SAR 9,413m, catering 44.7% to SAR 356m
+    (SASCO Palm segment revenue SAR 359m against SAR 246m) and leasing 6.8% to SAR 305m.
+  basis: disclosed (revenue by type and segment); price and volume not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 4050_SASCO/2024_Annual_filed2025-03-27.pdf p.52, p.56
+  refs:
+  - 4050-FY2024-REV
+  - 4050-FY2023-REV
+- period: FY2025 vs FY2024
+  text: >-
+    Revenue rose SAR 1,617m (+15.9%), of which Tadbeer SAR 9.7m. Fuel revenue rose 14.9% to SAR 10,814m, catering 52.7% to SAR 544m
+    and rental income 5.8% to SAR 322m. Fuel was 91.6% of revenue.
+  basis: disclosed (revenue by type and acquisition note); price and volume not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf p.51, p.64
+  refs:
+  - 4050-FY2025-REV
+  - 4050-FY2024-REV
+- period: 9M 2026 vs 9M 2025
+  text: >-
+    Revenue rose SAR 931m (+10.7%), of which Tadbeer SAR 31.6m. Fuel revenue rose 10.2% to SAR 8,790m, catering 23.9% to SAR 486m
+    and leasing 5.7% to SAR 256m. The company reports that a change in diesel prices reduced diesel volumes; it gives no litres or
+    prices, so the rise in fuel revenue cannot be split.
+  basis: disclosed (revenue by type and segment); price and volume not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 4050_SASCO/2026_Q3_filed2026-11-12.pdf p.13, p.22, p.25
+  refs:
+  - 4050-9M2026-REV
+  - 4050-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: >-
+      Revenue +16.1% to SAR 9,113m, with Naft for a full year. Gross profit rose 16.2% to SAR 301m (as restated in the FY2024 annual);
+      gross margin 3.3%, flat. Our operating income rose 38.1% to SAR 273m, helped by a SAR 70.3m fair-value gain on investment
+      property (inside operating income but outside EBITDA) and by the absence of FY2022's SAR 79.5m of Naft acquisition costs, which
+      more than offset the absence of FY2022's SAR 95.1m sale-and-leaseback gain; operating margin 3.0%. EBITDA rose 12.4% to SAR
+      542m; EBITDA margin 5.9% (6.1%). One-offs were small (net gain SAR 10.1m from lease disposals and modifications, a swap and an
+      asset sale), so EBITDA excluding one-offs rose 18.7% to SAR 532m, 5.8% of revenue (we calculate); the FY2022 base is lowered by
+      the Naft costs. Expected credit losses were SAR 9.1m and slow-moving inventory provisions SAR 18.4m. Finance costs rose 36.3% to
+      SAR 157m with the Naft loans and leases. Attributable profit +52.4% to SAR 115m; net margin 1.3%; ROE 13.8%; net debt to EBITDA
+      6.8x (7.2x).
+    source: 4050_SASCO/2024_Annual_filed2025-03-27.pdf p.13 (P&L), p.52-54 (revenue, costs, other income), p.68 (restatement);
+      4050_SASCO/2023_Annual_filed2024-03-28.pdf p.47-48
+    refs:
+    - 4050-FY2023-REV
+    - 4050-FY2023-GP
+    - 4050-FY2023-FV_IP
+    - 4050-FY2023-OPINC
+    - 4050-FY2023-EBITDA_C
+    - 4050-FY2022-EBITDA_C
+    - 4050-FY2023-FIN_COST
+    - 4050-FY2023-NI_ATTR
+    - 4050-FY2023-NET_DEBT
+  - period: FY2024
+    driver: >-
+      Revenue +11.8% to SAR 10,187m with no perimeter change. Revenue less direct materials rose 9.0% to SAR 1,110m, but the other
+      costs of running the stations (depreciation, staff, rent, bank charges) rose 14.3% to SAR 820m (we calculate), so gross profit
+      fell 3.7% to SAR 290m; gross margin 2.8% (3.3%). The retail and operations segment's gross profit fell to SAR 243m (SAR 269m).
+      Investment property lost SAR 21.3m of fair value against a SAR 70.3m gain, and our operating income fell 25.7% to SAR 203m;
+      operating margin 2.0%. EBITDA, which adds back depreciation and leaves out investment-property revaluations, rose 13.1% to SAR
+      613m; EBITDA margin 6.0%. One-offs added SAR 25.5m net: a SAR 19.8m fair-value gain on investments, SAR 8.3m of compensation for
+      lost sales and SAR 7.4m of lease and asset disposal gains, less an SAR 8.2m receivable written off after a court ruling and a
+      SAR 1.8m swap loss. EBITDA excluding one-offs rose 10.4% to SAR 587m (we calculate). Discounts agreed with lessors (SAR 9.8m)
+      and a grant (SAR 2.4m) stay in EBITDA. Finance costs rose 15.6% to SAR 181m. Attributable profit fell 61.4% to SAR 44.2m; net
+      margin 0.4%; ROE 5.2%; net debt to EBITDA 6.8x.
+    source: 4050_SASCO/2024_Annual_filed2025-03-27.pdf p.13 (P&L), p.52-53 (revenue, cost of revenue, other income), p.56 (segments);
+      4050_SASCO/2025_Annual_filed2026-03-31.pdf p.11, p.52
+    refs:
+    - 4050-FY2024-REV
+    - 4050-FY2024-COGS
+    - 4050-FY2024-GP
+    - 4050-FY2024-FV_IP
+    - 4050-FY2024-OPINC
+    - 4050-FY2024-EBITDA_C
+    - 4050-FY2024-FIN_COST
+    - 4050-FY2024-NI_ATTR
+  - period: FY2025
+    driver: >-
+      Revenue +15.9% to SAR 11,804m, of which Tadbeer SAR 9.7m. Revenue less direct materials rose 9.7% to SAR 1,218m, while other
+      cost of revenue rose 14.3% to SAR 937m (we calculate): right-of-use depreciation +SAR 36.5m, staff +SAR 24.5m and station rent
+      outside IFRS 16 +SAR 16.3m to SAR 66.9m. Gross profit fell 3.2% to SAR 280m; gross margin 2.4%. The retail and operations
+      segment earned SAR 223m of gross profit, 2.0% of segment revenue. Expected credit losses rose to SAR 13.9m (SAR 3.9m) and
+      slow-moving inventory provisions were SAR 23.7m. Our operating income rose 23.3% to SAR 250m, but SAR 54.1m of it was the
+      fair-value gain on investments, mainly SAR 60.4m on a USD 8m stake in a partnership investing in X.AI Corp; dividends added
+      SAR 17.1m. Operating margin 2.1%. EBITDA rose 13.6% to SAR 696m; EBITDA margin 5.9%. Excluding one-offs (net gain SAR 59.8m),
+      EBITDA rose 8.4% to SAR 636m, 5.4% of revenue (we calculate). Discounts agreed with lessors (SAR 15.1m) are treated as normal
+      operations. Finance costs rose 18.7% to SAR 215m, and zakat was a SAR 1.2m credit. Attributable profit rose 45.4% to SAR 64.3m;
+      net margin 0.5%; ROE 7.4%; net debt to EBITDA 6.5x.
+    source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf p.11 (P&L), p.42 (investments), p.51-52 (revenue, costs, other gains), p.55
+      (segments), p.64 (Tadbeer)
+    refs:
+    - 4050-FY2025-REV
+    - 4050-FY2025-COGS
+    - 4050-FY2025-GP
+    - 4050-FY2025-OPINC
+    - 4050-FY2025-EBITDA_C
+    - 4050-FY2025-EBITDA_U
+    - 4050-FY2025-FIN_COST
+    - 4050-FY2025-ZAKAT_TAX
+    - 4050-FY2025-NI_ATTR
+  - period: 9M2026
+    driver: >-
+      Revenue +10.7% to SAR 9,631m, of which Tadbeer SAR 31.6m. The company reports that a change in diesel prices cut diesel volumes
+      and hurt revenue and gross profit, without amounts. Revenue less direct materials rose 8.4% to SAR 974m, but other cost of
+      revenue rose 21.6% to SAR 825m (we calculate): staff +SAR 59.7m (+29.7%), station and office rent +SAR 24.6m to SAR 69.1m and
+      right-of-use depreciation +SAR 25.5m. Gross profit fell 32.5% to SAR 149m; gross margin 1.5% (2.5%). Retail and operations earned
+      SAR 123m of gross profit (SAR 177m) and SASCO Palm lost SAR 13.4m (profit SAR 9.4m). Slow-moving inventory provisions were SAR
+      18.5m (SAR 0.7m) and expected credit losses SAR 7.4m (SAR 3.2m). Our operating income fell 14.4% to SAR 159m, held up by SAR
+      67.4m of gains on investments (SAR 62.4m fair value, SAR 5.0m on a sale); operating margin 1.6% (2.1%). EBITDA rose 2.4% to SAR
+      527m; EBITDA margin 5.5% (5.9%). Excluding one-offs, EBITDA fell 6.2% to SAR 458m, 4.8% of revenue (we calculate). Finance costs
+      rose 2.3% to SAR 165m. Attributable profit fell 71.0% to SAR 12.3m, with a loss of SAR 20.8m in the third quarter; net margin
+      0.1%; ROE 1.8% annualised; net debt to EBITDA 6.5x.
+    source: 4050_SASCO/2026_Q3_filed2026-11-12.pdf p.5 (P&L), p.7 (cash flow), p.13 (diesel prices), p.22 (revenue, cost of revenue,
+      other gains), p.25 (segments)
+    refs:
+    - 4050-9M2026-REV
+    - 4050-9M2026-COGS
+    - 4050-9M2026-GP
+    - 4050-9M2026-OPINC
+    - 4050-9M2026-EBITDA_C
+    - 4050-9M2025-EBITDA_C
+    - 4050-9M2026-EBITDA_U
+    - 4050-9M2026-FIN_COST
+    - 4050-9M2026-NI_ATTR
+    - 4050-9M2026-NET_DEBT
+  one_offs:
+  - item: 'Gain on sale and leaseback of nine fuel stations'
+    period: FY2022
+    amount_sar_m: 95.058
+    direction: gain
+    line: 'Other income, net (note 33)'
+    source: 4050_SASCO/2023_Annual_filed2024-03-28.pdf p.48, p.49, p.12
+    tax_nci: 'Booked by the parent company (no minority share); zakat effect not disclosed; not determinable, profit kept as reported'
+  - item: 'Gain on sale of property, plant and equipment'
+    period: FY2022
+    amount_sar_m: 6.643
+    direction: gain
+    line: 'Other income, net (note 33)'
+    source: 4050_SASCO/2023_Annual_filed2024-03-28.pdf p.48
+    tax_nci: 'Zakat effect and minority share not disclosed; not determinable, profit kept as reported'
+  - item: 'Gain on sale of a business within Naft'
+    period: FY2022
+    amount_sar_m: 5.187
+    direction: gain
+    line: 'Other income, net (note 33)'
+    source: 4050_SASCO/2023_Annual_filed2024-03-28.pdf p.48
+    tax_nci: 'Booked within Naft (20% minority), but the zakat effect and the minority share are not disclosed; not determinable, profit kept as reported'
+  - item: 'Gain on disposal of lease contracts'
+    period: FY2022
+    amount_sar_m: 4.841
+    direction: gain
+    line: 'Not named (non-cash add-back in the cash-flow statement)'
+    source: 4050_SASCO/2023_Annual_filed2024-03-28.pdf p.12
+    tax_nci: 'Zakat effect and minority share not disclosed; not determinable, profit kept as reported'
+  - item: 'Net gain on investments at fair value through profit or loss'
+    period: FY2022
+    amount_sar_m: 1.972
+    direction: gain
+    line: 'Separate line in the income statement'
+    source: 4050_SASCO/2023_Annual_filed2024-03-28.pdf p.10
+    tax_nci: 'Zakat effect and minority share not disclosed; not determinable, profit kept as reported'
+  - item: 'Commissions and real-estate consultation fees for the Naft acquisition'
+    period: FY2022
+    amount_sar_m: 55.000
+    direction: loss
+    line: 'General and administrative expenses'
+    source: 4050_SASCO/2023_Annual_filed2024-03-28.pdf p.48
+    tax_nci: 'Booked by the parent company (no minority share); zakat effect not disclosed; not determinable, profit kept as reported'
+  - item: 'Key management benefits and remuneration relating to the Naft acquisition'
+    period: FY2022
+    amount_sar_m: 24.500
+    direction: loss
+    line: 'General and administrative expenses'
+    source: 4050_SASCO/2023_Annual_filed2024-03-28.pdf p.48, p.47
+    tax_nci: 'Booked by the parent company (no minority share); zakat effect not disclosed; not determinable, profit kept as reported'
+  - item: 'Gains on disposal of leases (stations returned before the end of the lease)'
+    period: FY2023
+    amount_sar_m: 5.550
+    direction: gain
+    line: 'Other gains / (losses) - net (FY2023 restated)'
+    source: 4050_SASCO/2024_Annual_filed2025-03-27.pdf p.53, p.15
+    tax_nci: 'Zakat effect and minority share not disclosed; not determinable, profit kept as reported'
+  - item: 'Gains on lease modifications'
+    period: FY2023
+    amount_sar_m: 1.804
+    direction: gain
+    line: 'Not named (cash-flow add-back added by the FY2024 annual''s note 42)'
+    source: 4050_SASCO/2024_Annual_filed2025-03-27.pdf p.15, p.66, p.46
+    tax_nci: 'Zakat effect and minority share not disclosed; not determinable, profit kept as reported'
+  - item: 'Profit on financial derivatives (interest rate swap, no hedge accounting)'
+    period: FY2023
+    amount_sar_m: 2.488
+    direction: gain
+    line: 'Other gains / (losses) - net'
+    source: 4050_SASCO/2024_Annual_filed2025-03-27.pdf p.53
+    tax_nci: 'Zakat effect and minority share not disclosed; not determinable, profit kept as reported'
+  - item: 'Gain on sale of property and equipment'
+    period: FY2023
+    amount_sar_m: 0.218
+    direction: gain
+    line: 'Other gains / (losses) - net'
+    source: 4050_SASCO/2024_Annual_filed2025-03-27.pdf p.53
+    tax_nci: 'Zakat effect and minority share not disclosed; not determinable, profit kept as reported'
+  - item: 'Compensation against encroachment from the Ministry of Transport'
+    period: FY2024
+    amount_sar_m: 8.295
+    direction: gain
+    line: 'Other income'
+    source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf p.52
+    tax_nci: 'Zakat effect and minority share not disclosed; not determinable, profit kept as reported'
+  - item: 'Write-off of other receivable after a court ruling (Ministry of Housing land claim)'
+    period: FY2024
+    amount_sar_m: 8.216
+    direction: loss
+    line: 'Other gains / (losses) - net'
+    source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf p.52
+    tax_nci: 'Zakat effect and minority share not disclosed; not determinable, profit kept as reported'
+  - item: 'Gains on disposal of leases (stations returned before the end of the lease)'
+    period: FY2024
+    amount_sar_m: 3.182
+    direction: gain
+    line: 'Other gains / (losses) - net'
+    source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf p.52
+    tax_nci: 'Zakat effect and minority share not disclosed; not determinable, profit kept as reported'
+  - item: 'Gain on sale of property and equipment'
+    period: FY2024
+    amount_sar_m: 4.235
+    direction: gain
+    line: 'Other gains / (losses) - net'
+    source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf p.52
+    tax_nci: 'Zakat effect and minority share not disclosed; not determinable, profit kept as reported'
+  - item: 'Loss on financial derivatives (interest rate swap, no hedge accounting)'
+    period: FY2024
+    amount_sar_m: 1.757
+    direction: loss
+    line: 'Other gains / (losses) - net'
+    source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf p.52
+    tax_nci: 'Zakat effect and minority share not disclosed; not determinable, profit kept as reported'
+  - item: 'Change in fair value of financial assets held at FVTPL'
+    period: FY2024
+    amount_sar_m: 19.756
+    direction: gain
+    line: 'Separate line in the income statement (below SASCO''s operating income, inside ours)'
+    source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf p.11
+    tax_nci: 'Zakat effect and minority share not disclosed; not determinable, profit kept as reported'
+  - item: 'Gains on disposal of leases (stations returned before the end of the lease)'
+    period: FY2025
+    amount_sar_m: 5.092
+    direction: gain
+    line: 'Other gains / (losses) - net'
+    source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf p.52
+    tax_nci: 'Zakat effect and minority share not disclosed; not determinable, profit kept as reported'
+  - item: 'Gain on sale of property and equipment'
+    period: FY2025
+    amount_sar_m: 1.277
+    direction: gain
+    line: 'Other gains / (losses) - net'
+    source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf p.52
+    tax_nci: 'Zakat effect and minority share not disclosed; not determinable, profit kept as reported'
+  - item: 'Loss on financial derivatives (interest rate swap, no hedge accounting)'
+    period: FY2025
+    amount_sar_m: 0.685
+    direction: loss
+    line: 'Other gains / (losses) - net'
+    source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf p.52
+    tax_nci: 'Zakat effect and minority share not disclosed; not determinable, profit kept as reported'
+  - item: 'Change in fair value of financial assets held at FVTPL'
+    period: FY2025
+    amount_sar_m: 54.084
+    direction: gain
+    line: 'Separate line in the income statement (below SASCO''s operating income, inside ours)'
+    source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf p.11
+    tax_nci: 'Zakat effect and minority share not disclosed; not determinable, profit kept as reported'
+  - item: 'Change in fair value of financial assets held at FVTPL'
+    period: 9M2025
+    amount_sar_m: 23.045
+    direction: gain
+    line: 'Separate line in the income statement'
+    source: 4050_SASCO/2026_Q3_filed2026-11-12.pdf p.5
+    tax_nci: 'Zakat effect and minority share not disclosed; not determinable, profit kept as reported'
+  - item: 'Gain on termination of lease contracts'
+    period: 9M2025
+    amount_sar_m: 3.470
+    direction: gain
+    line: 'Other gains / (losses) - net'
+    source: 4050_SASCO/2026_Q3_filed2026-11-12.pdf p.22
+    tax_nci: 'Zakat effect and minority share not disclosed; not determinable, profit kept as reported'
+  - item: 'Loss on sale of property and equipment'
+    period: 9M2025
+    amount_sar_m: 0.181
+    direction: loss
+    line: 'Other gains / (losses) - net'
+    source: 4050_SASCO/2026_Q3_filed2026-11-12.pdf p.22
+    tax_nci: 'Zakat effect and minority share not disclosed; not determinable, profit kept as reported'
+  - item: 'Loss on financial derivatives (interest rate swap)'
+    period: 9M2025
+    amount_sar_m: 0.576
+    direction: loss
+    line: 'Other gains / (losses) - net'
+    source: 4050_SASCO/2026_Q3_filed2026-11-12.pdf p.22
+    tax_nci: 'Zakat effect and minority share not disclosed; not determinable, profit kept as reported'
+  - item: 'Change in fair value of financial assets held at FVTPL'
+    period: 9M2026
+    amount_sar_m: 62.429
+    direction: gain
+    line: 'Separate line in the income statement'
+    source: 4050_SASCO/2026_Q3_filed2026-11-12.pdf p.5
+    tax_nci: 'Zakat effect and minority share not disclosed; not determinable, profit kept as reported'
+  - item: 'Gain on disposal of financial assets held at FVTPL'
+    period: 9M2026
+    amount_sar_m: 4.959
+    direction: gain
+    line: 'Separate line in the income statement'
+    source: 4050_SASCO/2026_Q3_filed2026-11-12.pdf p.5, p.7
+    tax_nci: 'Zakat effect and minority share not disclosed; not determinable, profit kept as reported'
+  - item: 'Gain on termination of lease contracts'
+    period: 9M2026
+    amount_sar_m: 4.118
+    direction: gain
+    line: 'Other gains / (losses) - net'
+    source: 4050_SASCO/2026_Q3_filed2026-11-12.pdf p.22
+    tax_nci: 'Zakat effect and minority share not disclosed; not determinable, profit kept as reported'
+  - item: 'Loss on sale of property and equipment'
+    period: 9M2026
+    amount_sar_m: 2.995
+    direction: loss
+    line: 'Other gains / (losses) - net'
+    source: 4050_SASCO/2026_Q3_filed2026-11-12.pdf p.22
+    tax_nci: 'Zakat effect and minority share not disclosed; not determinable, profit kept as reported'
+  - item: 'Loss on financial derivatives (interest rate swap)'
+    period: 9M2026
+    amount_sar_m: 0.046
+    direction: loss
+    line: 'Other gains / (losses) - net'
+    source: 4050_SASCO/2026_Q3_filed2026-11-12.pdf p.22
+    tax_nci: 'Zakat effect and minority share not disclosed; not determinable, profit kept as reported'
+developments:
+- date: '2022-04-07'
+  category: M&A
+  text: Bought 80% of Naft Services Company (fuel stations) for SAR 1,100m, paid with long-term loans and the sale and leaseback of
+    nine stations (proceeds SAR 382m, gain SAR 95.1m).
+  source: 4050_SASCO/2022_Annual_filed2023-03-15.pdf p.19, p.54
+- date: '2023-11'
+  category: accounting
+  text: After a SOCPA clarification, stopped capitalising depreciation of leased land into stations under construction and restated
+    FY2022 (cost of revenue +SAR 13.4m).
+  source: 4050_SASCO/2023_Annual_filed2024-03-28.pdf p.52
+- date: '2024'
+  category: capital
+  text: Issued SAR 100m of bonus shares, funded from the statutory reserve and retained earnings; share capital rose
+    from SAR 600m to SAR 700m.
+  source: 4050_SASCO/2024_Annual_filed2025-03-27.pdf p.18
+- date: '2024'
+  category: investment
+  text: Invested SAR 30m (USD 8m) in a Delaware partnership formed to invest in X.AI Corp; its fair value was SAR 108m at end-2025
+    and SAR 171m at 30 September 2026.
+  source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf p.42; 4050_SASCO/2026_Q3_filed2026-11-12.pdf p.4
+- date: FY2024
+  category: governance
+  text: Auditor changed from EY (FY2022-FY2023) to PwC (FY2024 onwards); all opinions unmodified. The FY2024 annual restated FY2023 in
+    14 adjustments (note 42), including operating cash flow from SAR 618m to SAR 503m.
+  source: 4050_SASCO/2024_Annual_filed2025-03-27.pdf p.3, p.63-71
+- date: '2025-10-09'
+  category: M&A
+  text: Took control of 70% of Tadbeer Recruitment Company (SAR 85m) once it obtained a category A recruitment licence; it is a
+    separate segment from 2026.
+  source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf p.63-64
+- date: '2025-12-31'
+  category: financing
+  text: Breached loan covenants on tangible net worth and leverage during 2025; the banks gave a written waiver before the year end.
+    Net current liabilities were SAR 1,147m, with an undrawn Murabaha facility of SAR 1.5bn.
+  source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf p.19, p.46
+- date: 9M2026
+  category: other
+  text: Received expropriation notices for three station sites, including a hotel under construction, and committed to sell one more
+    station; SAR 127m of assets moved to held for sale, with no impairment.
+  source: 4050_SASCO/2026_Q3_filed2026-11-12.pdf p.4, p.16
+what_it_means:
+  improved: >-
+    Scale: revenue grew 14.6% a year from FY2022 to FY2025, with Naft, catering (SASCO Palm, SAR 550m in FY2025) and Tadbeer. EBITDA
+    rose from SAR 482m to SAR 696m. Operating cash flow was steady at SAR 619m (FY2022) and SAR 623m (FY2025), and rose 8.7% to SAR
+    495m in 9M 2026, while capex fell to SAR 104m.
+  weakened: >-
+    Gross profit and profit quality. The gross margin fell from 3.3% (FY2023) to 2.4% (FY2025) and 1.5% in 9M 2026. Fair-value gains
+    on investments were 84% of attributable profit in FY2025 and five times it in 9M 2026. Net debt including leases rose from SAR
+    3,451m (FY2022) to SAR 4,533m (September 2026), 6.5x EBITDA, with net current liabilities of SAR 1.1bn and a covenant breach
+    waived in 2025.
+  why: >-
+    Fuel is sold at regulated prices, so revenue follows pump prices and volumes while the margin over the cost of fuel is thin;
+    station costs (staff, rent, depreciation of leased sites) grew faster than that margin. Finance costs on the Naft loans and the
+    leases (SAR 215m in FY2025) take most of our operating income.
+  uncertain: >-
+    The filings give no station counts, litres or prices, so price, volume and new stations cannot be separated; the diesel price
+    effect in 2026 is not quantified. The X.AI partnership is valued with unobservable inputs and its gains are unrealised. The
+    compensation for the expropriated sites is not disclosed.
+confidence_overall: Medium
+data_notes:
+- >-
+  Operating income basis: our operating income is profit before zakat plus finance costs less finance income (no associates). It
+  therefore includes fair-value and sale results on investments and dividends that SASCO shows below its own operating income (FY2025:
+  SASCO SAR 178.6m, ours SAR 249.6m). Investment property is carried at fair value; its revaluations are inside our operating income but
+  outside EBITDA by the formula (FY2023 +SAR 70.3m, FY2024 -21.3m, FY2025 +0.6m, 9M 2025 +0.4m, 9M 2026 +0.7m), so they are not
+  registered as one-offs.
+- >-
+  Gross profit is after depreciation of right-of-use assets and stations (FY2025 SAR 298.0m and 136.7m), station staff, rent and bank
+  charges (FY2025 SAR 31.2m), all in cost of revenue. Finance costs are lease and loan interest only; some borrowing cost is
+  capitalised into projects. Finance income is interest on sukuk at amortised cost and deposits; investment results and dividends are
+  outside it.
+- >-
+  Rent outside IFRS 16 (short-term and variable station leases) is in cost of revenue and inside EBITDA: FY2022 SAR 34.0m (7.1% of
+  EBITDA), FY2023 53.9m restated (9.9%), FY2024 50.6m (8.3%), FY2025 66.9m (9.6%), 9M 2025 44.5m, 9M 2026 69.1m (13.1%) (we
+  calculate). EBITDA is after this rent, so it is not like-for-like with peers whose leases are all on the balance sheet.
+- >-
+  Cash flow basis: operating cash flow excludes interest paid and lease payments (both in financing; lease principal paid SAR 279m in
+  FY2025), and finance income received is in investing from FY2023 (restated). Free cash flow (operating cash flow less capex) is
+  therefore before lease payments. Capex is property and equipment, projects in progress (station construction) and intangibles.
+  There is no separate cash-flow line for investment property in any period: the investment property came with Naft (SAR 89.5m at
+  acquisition) and has had only fair-value changes since, so no IP_CAPEX is recorded and capex is unchanged.
+- >-
+  Restatements: the FY2023 annual (note 39) restated FY2022 for land right-of-use depreciation no longer capitalised (cost of revenue
+  +SAR 13.4m; equity -SAR 19.4m) and moved SAR 1.1m of FY2022 profit from the parent to minorities without explanation. The FY2024
+  annual (note 42) restated FY2023 in 14 adjustments: profit before zakat SAR 136.4m to 146.7m (lease derecognition and station
+  impairment), total equity SAR 1,001m to 966m, total assets SAR 5,964m to 5,869m, lease liabilities SAR 2,441m to 2,416m, loans +SAR
+  24.9m of accrued interest and operating cash flow SAR 618m to 503m. The third balance sheets (1 January 2022 restated: total assets
+  SAR 3,251.5m, equity 806.0m; 1 January 2023 restated: equity 931.1m) are kept as reported in the earlier year.
+- >-
+  XBRL issues corrected from the PDF statements: FY2021 cash is SAR 96.5m (bank balances SAR 154.7m less SAR 58.2m held for dividends, the basis
+  later used for restricted balances); the FY2023 loans figure in the XBRL was the current portion only (DEBT is SAR 1,415.0m as
+  restated); capex adds projects in progress. 9M 2025 is as reported in the 2025 Q3 interim and the 2026 Q3 interim restates nothing.
+- >-
+  Not one-offs, kept in EBITDA: discounts agreed with lessors on lease payments (FY2024 SAR 9.8m, FY2025 15.1m, 9M 2025 12.7m, 9M 2026
+  12.3m), dividends (FY2025 SAR 17.1m), a grant (FY2024 SAR 2.4m), reversals of provisions, Tadbeer acquisition costs (SAR 1.2m, below
+  5% of attributable profit), expected credit losses (FY2022 reversal of SAR 4.1m, FY2023 9.1m, FY2024 3.9m, FY2025 13.9m, 9M 2025
+  3.2m, 9M 2026 7.4m) and slow-moving inventory provisions (FY2023 SAR 18.4m, FY2024 17.9m, FY2025 23.7m, 9M 2025 0.7m, 9M 2026 18.5m).
+  Without the 9M 2026 inventory provision, EBITDA excluding one-offs would be SAR 476.7m against SAR 489.0m in 9M 2025 (we calculate).
+  The FY2025 income statement also shows a SAR 0.125m realised loss on investments at fair value through other comprehensive income;
+  it is treated as OCI and not registered.
+- >-
+  One-offs and EBITDA excluding one-offs (we calculate): FY2022 SAR 447.9m (net one-off gains +34.2m: sale and leaseback +95.1m, Naft
+  costs -79.5m), FY2023 531.6m (+10.1m), FY2024 587.1m (+25.5m), FY2025 636.4m (+59.8m), 9M 2025 488.3m (+25.8m), 9M 2026 458.2m
+  (+68.5m). The zakat effect and the minority share of each one-off are not disclosed, so profit is kept as reported. Minorities are
+  20% of Naft and 30% of Tadbeer (profit to minorities FY2023 SAR 25.9m, FY2025 3.9m).
+- >-
+  Going concern: net current liabilities of SAR 904m (FY2023), 1,064m (FY2024), 1,147m (FY2025) and 1,140m (September 2026), against
+  undrawn Murabaha facilities of SAR 2.4bn, 1.5bn and 1.23bn. The directors conclude the going-concern basis is appropriate; the
+  auditors' reports have no material-uncertainty or emphasis-of-matter paragraph. The 2025 covenant breach was waived before the year
+  end.
+- >-
+  Face statements of the FY2022, FY2023 and FY2025 annuals were read from OCR text. Digit errors were corrected against totals
+  (FY2025 G&A SAR 105.3m, FY2024 investment gain SAR 19.8m, FY2023 lease-modification gain SAR 1.8m, 9M 2026 finance costs SAR 164.5m,
+  9M 2026 intangible additions SAR 1.4m). The FY2022 segment table in the FY2023 annual still adds to the pre-restatement gross profit
+  (SAR 272.2m against SAR 258.7m restated). SASCO Palm is a separate segment from the FY2024 annual, with FY2023 re-presented.

@@ -1,0 +1,425 @@
+ticker: '2320'
+headline: >-
+  Al-Babtain's revenue grew 9.2% a year from SAR 2,197m (FY2022) to SAR 2,857m (FY2025) and 12.0% in 9M 2026, but profit grew much
+  faster: the gross margin rose from 12.2% to 24.3% (25.3% in 9M 2026) and attributable profit from SAR 52.6m to SAR 453m, as towers
+  and metal structures grew and low-margin solar work shrank. One-offs were large only in FY2023 (a SAR 33.1m provision for prior-year
+  zakat inside operating income) and FY2024 (a SAR 47.7m land-sale gain); excluding them we calculate EBITDA rose from SAR 184m to SAR
+  616m. Net debt fell from 6.3x EBITDA (FY2022) to 1.0x (FY2025).
+lfl_basis:
+  definition_used: >-
+    Standard bridge on IFRS revenue as reported, with FY2022 on the restated basis of the FY2023 annual (note 41: warranty provision no
+    longer deducted from revenue, waste sales moved out). Perimeter is none identified in every comparison: Al-Babtain bought and sold no
+    consolidated business; the Petitjean France stakes sold in 2023 and 2025 were equity-accounted, and the December 2025 purchase of
+    the Metalogalva minority (SAR 8.52m) did not change control. FX is not determinable: three Egyptian subsidiaries report in Egyptian
+    pounds (Egypt 6.1%-11.2% of revenue; the pound was floated on 6 March 2024), but no FX effect on revenue is disclosed; UAE and Qatar
+    currencies are pegged. No IAS 29 is applied and there is no accounting change in revenue. New capacity is not determinable: no new
+    plant is described and no tonnes are given. Organic growth therefore equals reported growth (+13.4%, +12.9%, +1.6%, +12.0%), with
+    an unquantified Egyptian currency effect. Steel and zinc prices are part of like-for-like growth, but the filings give no prices
+    or volumes.
+  perimeter_changes:
+  - event: 26% of Petitjean France (associate) sold for EUR 941,000; the last 25% sold for EUR 1 in October 2025
+    date: 2023-02-28 / 2025-10-03
+    effect: equity-accounted, no revenue; gain SAR 1.55m in FY2023 (one-off)
+    source: 2320_ALBABTAIN/2025_Annual_filed2026-03-16.pdf p.46
+  - event: Remaining 40% of Al-Babtain Metalogalva bought for SAR 8.52m (60% to 100%)
+    date: '2025-12-23'
+    effect: already consolidated; no revenue effect; minority share of profit falls to nil in 9M 2026
+    source: 2320_ALBABTAIN/2025_Annual_filed2026-03-16.pdf p.12, p.39
+  capacity_changes:
+  - event: No new plant or line described; capex SAR 41.2m (FY2022), 44.6m, 14.8m, 99.3m (FY2025) and 55.1m (9M 2026)
+    date: FY2022-9M2026
+    effect: not determinable
+    source: 2320_ALBABTAIN/2025_Annual_filed2026-03-16.pdf p.12; 2320_ALBABTAIN/2026_Q3_filed2026-11-13.pdf p.8
+  fx_exposure: >-
+    Egyptian revenue was SAR 246m (FY2022, 11.2% of revenue), SAR 153m (FY2023, 6.1%), SAR 170m (FY2024, 6.1%), SAR 201m (FY2025, 7.0%)
+    and SAR 210m in 9M 2026 (8.9%). The pound was floated on 6 March 2024; FX losses in profit or loss were SAR 11.6m, 3.3m, 9.6m and 1.1m
+    (FY2022-FY2025), not split between trade and financing balances. UAE and other GCC revenue (SAR 181m in FY2025) is in currencies pegged
+    to the US dollar.
+  price_volume_support: >-
+    Not determinable. No tonnes, capacity, order backlog or steel prices are printed. The statements give revenue by segment (towers and
+    metal structures, poles and lighting, design-supply-installation, solar), by geography and by timing, and segment gross profit and
+    profit before zakat in the interims.
+  confidence: >-
+    High for perimeter and accounting steps (none identified); FX, new capacity and the price/volume split are not determinable.
+  uncertain: >-
+    How much of the margin rise came from steel prices, product mix or volume; the currency effect on Egyptian revenue.
+price_volume:
+- period: FY2023 vs FY2022
+  text: >-
+    Revenue rose SAR 293m (+13.4%). Towers rose from SAR 692m to SAR 953m, design-supply-installation from SAR 396m to SAR 470m and solar
+    from SAR 213m to SAR 290m, while poles fell from SAR 896m to SAR 777m. Saudi revenue rose to SAR 2,185m (SAR 1,820m) and Egypt fell to
+    SAR 153m (SAR 246m). No volumes or prices are given.
+  basis: disclosed (segments and geography); price/volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 2320_ALBABTAIN/2023_Annual_filed2024-04-04.pdf p.55-56
+  refs:
+  - 2320-FY2023-REV
+  - 2320-FY2022-REV
+- period: FY2024 vs FY2023
+  text: >-
+    Revenue rose SAR 322m (+12.9%). Solar more than doubled to SAR 638m and towers rose to SAR 1,132m, while poles fell to SAR 617m and
+    design-supply-installation to SAR 426m. Saudi revenue rose to SAR 2,493m and Egypt to SAR 170m.
+  basis: disclosed (segments and geography); split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 2320_ALBABTAIN/2025_Annual_filed2026-03-16.pdf p.44
+  refs:
+  - 2320-FY2024-REV
+  - 2320-FY2023-REV
+- period: FY2025 vs FY2024
+  text: >-
+    Revenue rose SAR 45m (+1.6%). Towers rose 36.7% to SAR 1,547m, while solar halved to SAR 317m and poles fell to SAR 555m. Saudi
+    revenue was flat at SAR 2,475m; other GCC rose to SAR 181m and Egypt to SAR 201m.
+  basis: disclosed (segments and geography); split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 2320_ALBABTAIN/2025_Annual_filed2026-03-16.pdf p.44
+  refs:
+  - 2320-FY2025-REV
+  - 2320-FY2024-REV
+- period: 9M2026 vs 9M2025
+  text: >-
+    Revenue rose SAR 251m (+12.0%). Towers rose 36.1% to SAR 1,484m and poles to SAR 446m, while solar fell to SAR 78.0m (SAR 267m).
+    Saudi revenue rose to SAR 1,986m, other GCC to SAR 150m and Egypt to SAR 210m.
+  basis: disclosed (segments and geography); split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 2320_ALBABTAIN/2026_Q3_filed2026-11-13.pdf p.22-23
+  refs:
+  - 2320-9M2026-REV
+  - 2320-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: >-
+      Revenue +13.4% to SAR 2,490m: towers +37.8%, design-supply-installation +18.8% and solar +36.5%, while poles fell 13.3% and Egyptian
+      revenue fell to SAR 153m (SAR 246m). Gross profit +47.9% to SAR 397m; gross margin 16.0% (12.2%); the filings do not explain the
+      margin rise and give no steel prices or volumes. Credit losses fell to SAR 1.5m (SAR 16.0m) and FX losses to SAR 3.3m (SAR 11.6m),
+      but formed provisions rose to SAR 43.5m, of which SAR 33.1m provides for the 2015-2018 zakat assessment (one-off). Our operating
+      income rose 70.2% to SAR 270m and EBITDA 58.6% to SAR 305m; EBITDA margin 12.2%. One-offs were a net SAR 39.5m charge (also an
+      SAR 11.0m swap loss) against a net SAR 8.0m gain in FY2022 (a SAR 20.3m swap gain less a SAR 12.6m loss on the Petitjean France
+      stake); excluding them we calculate EBITDA rose 87.0% to SAR 344m. Finance costs rose to SAR 91.2m (SAR 69.7m). Attributable
+      profit +168.8% to SAR 141m; net margin 5.7%; ROE 16.4%.
+    source: 2320_ALBABTAIN/2024_Annual_filed2025-03-27.pdf p.10 (P&L), p.13 (cash flow), p.49 (provisions), p.61 (note 40);
+      2320_ALBABTAIN/2023_Annual_filed2024-04-04.pdf p.10, p.50-51 (zakat), p.55-56 (segments)
+    refs:
+    - 2320-FY2023-REV
+    - 2320-FY2022-REV
+    - 2320-FY2023-GP
+    - 2320-FY2023-OPINC
+    - 2320-FY2023-EBITDA_C
+    - 2320-FY2022-EBITDA_C
+    - 2320-FY2023-FIN_COST
+    - 2320-FY2023-NI_ATTR
+  - period: FY2024
+    driver: >-
+      Revenue +12.9% to SAR 2,812m: solar more than doubled to SAR 638m and towers rose 18.8%, while poles fell 20.6% and
+      design-supply-installation 9.6%. Gross profit +15.5% to SAR 459m; gross margin 16.3%. General and administrative expenses rose to SAR
+      101m (SAR 91.9m), including SAR 3.0m of zakat differences (one-off), and FX losses rose to SAR 9.6m after the Egyptian pound was
+      floated. Formed provisions fell to SAR 14.1m, of which SAR 4.1m covers 2019-2022 zakat differences (one-off). A SAR 47.7m gain on
+      selling 30,800 sqm of unused land (one-off) lifted our operating income 46.2% to SAR 394m and EBITDA 40.4% to SAR 428m; EBITDA
+      margin 15.2%. Excluding one-offs (a net SAR 38.1m gain) we calculate EBITDA rose 13.2% to SAR 390m. Finance costs were SAR 89.6m.
+      Attributable profit +87.8% to SAR 266m; net margin 9.4%; ROE 26.9%. Operating cash flow rose to SAR 485m (SAR 260m) as payables rose
+      SAR 190m, and borrowings fell to SAR 929m (SAR 1,264m).
+    source: 2320_ALBABTAIN/2024_Annual_filed2025-03-27.pdf p.10 (P&L), p.13 (cash flow), p.49 (provisions), p.51 (zakat), p.52 (G&A);
+      2320_ALBABTAIN/2025_Annual_filed2026-03-16.pdf p.44 (segments); 2320_ALBABTAIN/2023_Annual_filed2024-04-04.pdf p.64 (land sale)
+    refs:
+    - 2320-FY2024-REV
+    - 2320-FY2024-GP
+    - 2320-FY2024-OPINC
+    - 2320-FY2024-EBITDA_C
+    - 2320-FY2024-FIN_COST
+    - 2320-FY2024-NI_ATTR
+    - 2320-FY2024-CFO
+    - 2320-FY2024-DEBT
+    - 2320-FY2023-DEBT
+  - period: FY2025
+    driver: >-
+      Revenue +1.6% to SAR 2,857m: towers rose 36.7% to SAR 1,547m while solar halved to SAR 317m and poles fell 10.1%. Gross profit rose
+      51.1% to SAR 693m; gross margin 24.3% (16.3%). Raw materials in cost of revenue fell to SAR 1,633m (SAR 1,930m) while salaries rose to
+      SAR 171m (SAR 131m) and inventory write-downs to SAR 15.0m (SAR 3.7m); with no steel prices or volumes disclosed, price and mix
+      effects cannot be separated. Credit losses rose to SAR 9.8m (SAR 2.0m). Our operating income rose 45.2% to SAR 573m and EBITDA 42.2%
+      to SAR 608m; EBITDA margin 21.3%. Excluding one-offs (swap and FVTPL losses of SAR 7.7m and small disposal results) we calculate
+      EBITDA rose 58.1% to SAR 616m. Dividends received were SAR 8.4m (SAR 4.7m), kept in operating income. Finance costs fell to SAR
+      77.6m. Attributable profit +70.5% to SAR 453m; net margin 15.9%; ROE 38.0%. Net debt to EBITDA 1.0x.
+    source: 2320_ALBABTAIN/2025_Annual_filed2026-03-16.pdf p.9 (P&L), p.12 (cash flow), p.35-36 (inventories, swaps), p.44-46 (revenue,
+      cost of revenue, other income)
+    refs:
+    - 2320-FY2025-REV
+    - 2320-FY2025-GP
+    - 2320-FY2025-COGS
+    - 2320-FY2025-OPINC
+    - 2320-FY2025-EBITDA_C
+    - 2320-FY2025-FIN_COST
+    - 2320-FY2025-NI_ATTR
+    - 2320-FY2025-NET_DEBT
+  - period: 9M2026
+    driver: >-
+      Revenue +12.0% to SAR 2,346m: towers rose 36.1% to SAR 1,484m while solar fell 70.8% to SAR 78.0m; Egypt rose to SAR 210m (SAR
+      170m). Gross profit +19.9% to SAR 594m; gross margin 25.3% (23.6%), with towers gross profit up to SAR 410m (SAR 320m). Credit
+      losses rose to SAR 8.5m (SAR 0.9m) and inventory impairments were SAR 9.6m (SAR 11.4m); provisions released SAR 4.4m against a SAR
+      5.4m charge and waste sales rose to SAR 49.9m (SAR 33.6m). Our operating income rose 30.3% to SAR 536m and EBITDA 28.9% to SAR 565m;
+      EBITDA margin 24.1% (20.9%). One-offs were small (a net SAR 0.1m gain against a SAR 5.7m loss); excluding them we calculate EBITDA
+      rose 27.2% to SAR 564m. Finance costs fell to SAR 57.5m (SAR 62.3m). Attributable profit +41.5% to SAR 443m; net margin 18.9%; ROE
+      39.6% annualised. Operating cash flow fell 71.9% to SAR 132m because inventories rose SAR 318m to SAR 986m; borrowings were SAR 782m.
+    source: 2320_ALBABTAIN/2026_Q3_filed2026-11-13.pdf p.4 (balance sheet), p.5 (P&L), p.8 (cash flow), p.22-23 (segments)
+    refs:
+    - 2320-9M2026-REV
+    - 2320-9M2026-GP
+    - 2320-9M2026-OPINC
+    - 2320-9M2026-EBITDA_C
+    - 2320-9M2025-EBITDA_C
+    - 2320-9M2026-FIN_COST
+    - 2320-9M2026-NI_ATTR
+    - 2320-9M2026-CFO
+    - 2320-9M2026-DEBT
+  one_offs:
+  - item: Gain from derivatives at fair value through profit or loss (Murabaha rate swaps, no hedge accounting)
+    period: FY2022
+    amount_sar_m: 20.305
+    line: Separate line above profit before zakat
+    source: 2320_ALBABTAIN/2023_Annual_filed2024-04-04.pdf p.10
+    tax_nci: 'Zakat effect not disclosed (parent-company swaps, no minority share): not determinable, profit kept as reported'
+  - item: Net result on FVTPL investments (realised gain SAR 2.824m, unrealised loss SAR 2.538m)
+    period: FY2022
+    amount_sar_m: 0.286
+    line: Separate lines above profit before zakat
+    source: 2320_ALBABTAIN/2023_Annual_filed2024-04-04.pdf p.13
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Loss on sale of investment in associate, Petitjean France 49% stake reassessed to EUR 1 (loss)
+    period: FY2022
+    amount_sar_m: 12.616
+    line: Separate line above profit before zakat (restated)
+    source: 2320_ALBABTAIN/2023_Annual_filed2024-04-04.pdf p.63-64
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Loss on disposal of property, plant and equipment (loss)
+    period: FY2022
+    amount_sar_m: 0.002
+    line: Other income (cash-flow adjustment)
+    source: 2320_ALBABTAIN/2023_Annual_filed2024-04-04.pdf p.13
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Losses from derivatives at fair value through profit or loss (loss)
+    period: FY2023
+    amount_sar_m: 11.014
+    line: Separate line above profit before zakat
+    source: 2320_ALBABTAIN/2024_Annual_filed2025-03-27.pdf p.10
+    tax_nci: 'Zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Gains from financial assets at fair value through profit or loss
+    period: FY2023
+    amount_sar_m: 2.896
+    line: Separate line above profit before zakat
+    source: 2320_ALBABTAIN/2024_Annual_filed2025-03-27.pdf p.10
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Gain on sale of 26% of Petitjean France (associate)
+    period: FY2023
+    amount_sar_m: 1.551
+    line: Separate line above profit before zakat
+    source: 2320_ALBABTAIN/2024_Annual_filed2025-03-27.pdf p.10
+    tax_nci: 'Zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of property, plant and equipment
+    period: FY2023
+    amount_sar_m: 0.152
+    line: Other income, net (cash-flow adjustment)
+    source: 2320_ALBABTAIN/2024_Annual_filed2025-03-27.pdf p.13
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Claims provision for zakat assessment differences 2015-2018, prior-year zakat inside operating income (loss)
+    period: FY2023
+    amount_sar_m: 33.051
+    line: Formed provisions, above profit before zakat (SAR 32.04m for 2015-2018 plus SAR 1.01m moved from the zakat charge by FY2024 note 40)
+    source: 2320_ALBABTAIN/2024_Annual_filed2025-03-27.pdf p.49, p.61; 2320_ALBABTAIN/2023_Annual_filed2024-04-04.pdf p.50-51
+    tax_nci: 'Parent-company zakat item; zakat effect of the provision not disclosed: not determinable, profit kept as reported'
+  - item: Zakat differences in general and administrative expenses (loss)
+    period: FY2023
+    amount_sar_m: 0.055
+    line: General and administrative expenses
+    source: 2320_ALBABTAIN/2024_Annual_filed2025-03-27.pdf p.52
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Gain on sale of investment properties (30,800 sqm of unused land; price SAR 50.82m, book value SAR 3.08m)
+    period: FY2024
+    amount_sar_m: 47.74
+    line: Separate line above profit before zakat
+    source: 2320_ALBABTAIN/2024_Annual_filed2025-03-27.pdf p.10; 2320_ALBABTAIN/2023_Annual_filed2024-04-04.pdf p.64
+    tax_nci: 'Parent-company land, so no minority share, but the zakat effect is not disclosed: not determinable, profit kept as reported'
+  - item: Revaluation losses of derivatives at fair value through profit or loss (loss)
+    period: FY2024
+    amount_sar_m: 4.265
+    line: Separate line above profit before zakat
+    source: 2320_ALBABTAIN/2024_Annual_filed2025-03-27.pdf p.10
+    tax_nci: 'Zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Gains from financial assets at fair value through profit or loss
+    period: FY2024
+    amount_sar_m: 2.346
+    line: Separate line above profit before zakat
+    source: 2320_ALBABTAIN/2024_Annual_filed2025-03-27.pdf p.10
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Loss on disposal of property, plant and equipment (loss)
+    period: FY2024
+    amount_sar_m: 0.594
+    line: Other income, net
+    source: 2320_ALBABTAIN/2024_Annual_filed2025-03-27.pdf p.13
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of right-of-use assets
+    period: FY2024
+    amount_sar_m: 0.031
+    line: Other income (cash-flow adjustment)
+    source: 2320_ALBABTAIN/2024_Annual_filed2025-03-27.pdf p.13
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Claims provision for zakat assessment differences 2019-2022, prior-year zakat (loss)
+    period: FY2024
+    amount_sar_m: 4.083
+    line: Formed provisions, above profit before zakat (part of SAR 5.874m formed)
+    source: 2320_ALBABTAIN/2024_Annual_filed2025-03-27.pdf p.49, p.51
+    tax_nci: 'Zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Zakat differences in general and administrative expenses (loss)
+    period: FY2024
+    amount_sar_m: 3.047
+    line: General and administrative expenses
+    source: 2320_ALBABTAIN/2024_Annual_filed2025-03-27.pdf p.52
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Losses on financial assets at fair value through profit or loss (loss)
+    period: FY2025
+    amount_sar_m: 3.926
+    line: Separate line above profit before zakat
+    source: 2320_ALBABTAIN/2025_Annual_filed2026-03-16.pdf p.9
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Losses from revaluation of derivatives at fair value through profit or loss (loss)
+    period: FY2025
+    amount_sar_m: 3.8
+    line: Separate line above profit before zakat
+    source: 2320_ALBABTAIN/2025_Annual_filed2026-03-16.pdf p.36
+    tax_nci: 'Zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Loss on sale of property, plant and equipment (loss)
+    period: FY2025
+    amount_sar_m: 0.104
+    line: Other income/(expense), net
+    source: 2320_ALBABTAIN/2025_Annual_filed2026-03-16.pdf p.46
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of right-of-use assets
+    period: FY2025
+    amount_sar_m: 0.012
+    line: Other income (cash-flow adjustment)
+    source: 2320_ALBABTAIN/2025_Annual_filed2026-03-16.pdf p.12
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Losses on financial assets at fair value through profit or loss (loss)
+    period: 9M2025
+    amount_sar_m: 2.3
+    line: Separate line above profit before zakat
+    source: 2320_ALBABTAIN/2026_Q3_filed2026-11-13.pdf p.5, p.8
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Losses on derivatives at fair value (loss)
+    period: 9M2025
+    amount_sar_m: 3.084
+    line: Separate line above profit before zakat
+    source: 2320_ALBABTAIN/2026_Q3_filed2026-11-13.pdf p.5, p.8
+    tax_nci: 'Zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Loss on disposal of property, plant and equipment (loss)
+    period: 9M2025
+    amount_sar_m: 0.289
+    line: Other income (cash-flow adjustment)
+    source: 2320_ALBABTAIN/2026_Q3_filed2026-11-13.pdf p.8
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Losses on financial assets at fair value through profit or loss (loss)
+    period: 9M2026
+    amount_sar_m: 0.319
+    line: Separate line above profit before zakat
+    source: 2320_ALBABTAIN/2026_Q3_filed2026-11-13.pdf p.5, p.8
+    tax_nci: 'No minority interests left after December 2025, but the zakat effect is not disclosed: not determinable, profit kept as reported'
+  - item: Losses on derivatives at fair value (loss)
+    period: 9M2026
+    amount_sar_m: 0.531
+    line: Separate line above profit before zakat
+    source: 2320_ALBABTAIN/2026_Q3_filed2026-11-13.pdf p.5, p.8
+    tax_nci: 'No minority interests left after December 2025, but the zakat effect is not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of property, plant and equipment
+    period: 9M2026
+    amount_sar_m: 0.986
+    line: Other income (cash-flow adjustment)
+    source: 2320_ALBABTAIN/2026_Q3_filed2026-11-13.pdf p.8
+    tax_nci: 'No minority interests left after December 2025, but the zakat effect is not disclosed: not determinable, profit kept as reported'
+developments:
+- date: '2023-02-28'
+  category: M&A
+  text: Sold 26% of the Petitjean France associate to Metalogalva Irmaos Silva for EUR 941,000 (gain SAR 1.55m); the remaining 25% went
+    for EUR 1 in October 2025. The 2019 sale of 49% had been reassessed to EUR 1 in 2022 (loss SAR 12.6m, restated).
+  source: 2320_ALBABTAIN/2025_Annual_filed2026-03-16.pdf p.46; 2320_ALBABTAIN/2023_Annual_filed2024-04-04.pdf p.64
+- date: '2023'
+  category: regulation
+  text: ZATCA's amended zakat assessment for 2015-2018 gave differences of SAR 32.0m (the company's request for reconsideration was
+    rejected); with SAR 4.1m for 2019-2022, both were paid in 2024. The company provided for them through formed provisions, inside
+    operating profit.
+  source: 2320_ALBABTAIN/2023_Annual_filed2024-04-04.pdf p.50-51; 2320_ALBABTAIN/2024_Annual_filed2025-03-27.pdf p.49, p.51
+- date: '2024-03-06'
+  category: event
+  text: The Central Bank of Egypt floated the Egyptian pound; FX losses rose to SAR 9.6m in FY2024 and the translation effect on cash was
+    -SAR 35.5m.
+  source: 2320_ALBABTAIN/2023_Annual_filed2024-04-04.pdf p.64; 2320_ALBABTAIN/2024_Annual_filed2025-03-27.pdf p.10, p.13
+- date: '2024-03-31'
+  category: operations
+  text: Sold 30,800 sqm of unused land for SAR 50.8m (book value SAR 3.1m; gain SAR 47.7m). Two other plots (SAR 20.2m) were moved to
+    investment property and SAR 64.7m was spent on investment property additions in FY2024.
+  source: 2320_ALBABTAIN/2023_Annual_filed2024-04-04.pdf p.64; 2320_ALBABTAIN/2024_Annual_filed2025-03-27.pdf p.13, p.36
+- date: '2025-12-23'
+  category: M&A
+  text: Bought the remaining 40% of Al-Babtain Metalogalva for SAR 8.52m, taking it to 100%.
+  source: 2320_ALBABTAIN/2025_Annual_filed2026-03-16.pdf p.12, p.39
+- date: 2025 / 2026
+  category: financing
+  text: Dividends paid rose to SAR 191.8m in FY2025 (SAR 95.9m in FY2024); 9M 2026 dividends paid were SAR 63.9m (SAR 141.2m in 9M
+    2025, including SAR 13.3m to the minority).
+  source: 2320_ALBABTAIN/2025_Annual_filed2026-03-16.pdf p.12; 2320_ALBABTAIN/2026_Q3_filed2026-11-13.pdf p.7-8
+what_it_means:
+  improved: >-
+    Profitability and debt: the gross margin rose from 12.2% (FY2022) to 24.3% (FY2025) and 25.3% in 9M 2026, EBITDA excluding one-offs
+    rose from SAR 184m to SAR 616m (we calculate), and borrowings fell from SAR 1,355m (FY2022) to SAR 751m (FY2025), so net debt to EBITDA
+    fell from 6.3x to 1.0x.
+  weakened: >-
+    Cash conversion in 9M 2026: operating cash flow fell to SAR 132m (SAR 469m) as inventories rose SAR 318m, and credit losses rose to
+    SAR 8.5m. Solar revenue fell from SAR 638m (FY2024) to SAR 78.0m in 9M 2026.
+  why: >-
+    Revenue moved towards towers and metal structures (SAR 692m in FY2022, SAR 1,547m in FY2025), the segment with the highest profit,
+    and away from solar trackers, which earned little; the company does not disclose steel prices or volumes, so the price and mix
+    effects behind the margin rise cannot be separated.
+  uncertain: >-
+    Whether the FY2025-9M 2026 margins reflect prices that may not last; the FX effect of the Egyptian pound on revenue; the purpose of
+    the 9M 2026 inventory build.
+confidence_overall: Medium
+data_notes:
+- >-
+  Restatements: FY2022 and the 1 January 2022 balance sheet were restated in the FY2023 annual (note 41): goodwill of SAR 20.3m on buying
+  minority stakes written off against retained earnings; the Petitjean France disposal reassessed (loss SAR 4.8m below PBT became SAR 12.6m
+  above it); the warranty provision (SAR 33.5m) no longer deducted from revenue; waste sales (SAR 42.2m) and dividends (SAR 7.7m) moved out
+  of revenue; short-term loans reclassified to trade payables (SAR 180.8m at 1 Jan 2022, SAR 202.1m at 31 Dec 2022). FY2022 PBT fell from
+  SAR 96.9m to SAR 84.3m, equity attributable from SAR 851.2m to SAR 823.2m, DEBT from SAR 1,557.6m to SAR 1,355.5m and CFO rose from
+  -SAR 142.2m to -SAR 106.1m. Because FY2022 profit was restated too, FY2021 uses the restated 1 January 2022 balance sheet (total assets
+  SAR 2,441.0m, equity attributable SAR 815.0m, DEBT SAR 1,086.2m). FY2023 was re-presented in the FY2024 annual (note 40): SAR 1.0m moved
+  from the zakat charge to formed provisions (PBT SAR 178.7m to SAR 177.6m) and CFO SAR 254.2m to SAR 260.5m. Restatements sheet gives each
+  figure.
+- >-
+  EBITDA excluding one-offs (we calculate): FY2022 SAR 184.1m (8.4% of revenue), FY2023 SAR 344.2m (13.8%), FY2024 SAR 389.8m (13.9%),
+  FY2025 SAR 616.3m (21.6%), 9M 2025 SAR 443.7m (21.2%), 9M 2026 SAR 564.4m (24.1%). Removed: fair-value results on the Murabaha rate
+  swaps (not hedge-accounted) and FVTPL shares, disposal results on associates, land, PP&E and right-of-use assets, and prior-year zakat
+  booked above PBT (the SAR 33.1m and SAR 4.1m claims provisions and the zakat differences in G&A). Net profit is not adjusted because
+  the zakat effect is not disclosed. The swaps are Murabaha profit-rate swaps (pay fixed, receive SIBOR) on SAR 675m of long-term loans
+  with Al Rajhi Bank and Banque Saudi Fransi (FY2025 annual p.36), so they are financial derivatives and stay one-offs; the filings show
+  no metal or other commodity derivatives in cost of sales.
+- >-
+  Prior-year zakat inside operating income: the provisions note links the "claims provision" to the zakat note (28/2).
+  FY2023 formed provisions (SAR 43.5m restated) include SAR 33.1m for the 2015-2018 assessment, and FY2024 formed provisions (SAR 14.1m)
+  include SAR 5.9m of claims provision, of which only the SAR 4.1m identified as 2019-2022 zakat differences is registered; the remaining
+  SAR 1.8m and the FY2025 claims provision (SAR 5.4m, no zakat link) stay in operating income.
+- >-
+  Kept in operating income (not one-offs): dividends received (SAR 7.7m, 2.8m, 4.7m, 8.4m in FY2022-FY2025; SAR 4.5m and 2.4m in 9M 2025
+  and 9M 2026); FX differences, which the filings do not split between trade and financing balances (-SAR 11.6m, -3.3m, -9.6m, -1.1m;
+  -SAR 1.8m and -0.1m); expected credit losses (SAR 16.0m, 1.5m, 2.0m, 9.8m; SAR 0.9m and 8.5m); inventory write-downs (SAR 2.6m, 8.1m,
+  3.7m, 15.0m; SAR 11.4m and 9.6m); warranty provisions; HRDF support (SAR 0.7m-1.4m a year); and "compensation and others" (SAR 0.5m
+  FY2024, SAR 0.9m FY2025), which is not split. The FY2025 write-off of projects in progress (SAR 1.8m) is in IMPAIR_CF.
+- >-
+  Waste (scrap) sales are a separate line inside operating profit but outside revenue: SAR 42.2m (FY2022), 43.0m, 45.8m, 46.3m (FY2025),
+  33.6m (9M 2025) and 49.9m (9M 2026). Gross profit and the gross margin exclude them; EBITDA includes them.
+- >-
+  FIN_INC (finance income inside other income: SAR 0.73m, 0.88m, 0.69m, 0.22m in FY2022-FY2025) is not given in the interims, so 9M
+  operating income includes any finance income. Operating cash flow is before interest paid, which is in financing (SAR 124.0m FY2023,
+  SAR 88.4m FY2024, SAR 75.7m FY2025).
+- >-
+  Scanned and image pages: the FY2022 annual is a scanned PDF (OCR); the FY2025 income-statement and cash-flow pages are images whose
+  text layer lacks the numbers, so those figures were read from the images and tied to totals.
+- >-
+  Minority interests: Al-Babtain Metalogalva was 60% owned until 23 December 2025 (minority share of profit SAR 6.3m FY2024, SAR 4.5m
+  FY2025); after the buy-out the 9M 2026 minority share is nil.

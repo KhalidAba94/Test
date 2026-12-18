@@ -1,0 +1,396 @@
+ticker: '1302'
+headline: >-
+  Revenue fell from SAR 3,364m (FY2022) to SAR 3,020m (FY2024) as metal and wood sales shrank, then rose 34.7% to SAR 4,070m in
+  FY2025, almost entirely from Petronash (80%, oil and gas process equipment, consolidated from 13 February 2025, SAR 1,002m);
+  without it revenue rose 1.6% (we calculate). FY2025 EBITDA (SAR 575m, +155.4%) and attributable profit (SAR 218m, +105.9%) include
+  a SAR 126m bargain-purchase gain on Petronash; excluding one-offs we calculate EBITDA rose 101.2% to SAR 443m, and by 12.5% to SAR
+  360m in 9M 2026, when reported EBITDA fell 19.7% against a 9M 2025 that holds the gain. Net debt rose to SAR 1,293m at end-2025
+  (2.2x EBITDA), and SAR 271m more was owed to the Petronash seller outside debt.
+lfl_basis:
+  definition_used: >-
+    Standard bridge on IFRS revenue. FY2023/FY2022: Bina Holding (sold with effect from 1 July 2023) is a discontinued operation and
+    FY2022 was re-presented without it, so both years hold the same businesses and the perimeter step is none identified. FY2024/FY2023:
+    the extra 4.5% of Utec and USSG was an equity transaction, so none identified. FY2025/FY2024: Petronash revenue since consolidation
+    (SAR 1,002m, disclosed) is the perimeter step; organic growth was 1.6% (we calculate). 9M 2026/9M 2025: 9M 2025 holds Petronash
+    only from 13 February, and the revenue of the missing weeks is not disclosed, so the perimeter step is not determinable. FX is none
+    identified (riyal businesses; Petronash reports in US dollars, which are pegged), there is no hyperinflation, and no restatement
+    changed revenue. New capacity is not determinable: no plant, line or contract revenue is quantified.
+  perimeter_changes:
+  - event: Bina Holding for Industrial Investments sold for SAR 76.7m (discontinued operation)
+    date: '2023-07-01'
+    effect: FY2022 re-presented without Bina (revenue SAR 268m removed); no step needed
+    source: 1302_BAWAN/2023_Annual_filed2024-03-07.pdf p.46-47
+  - event: Additional 4.5% of Utec-Saudi and USSG for SAR 20m
+    date: '2024-01-01'
+    effect: equity transaction; both already consolidated
+    source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf p.18
+  - event: Petronash Holding (80%) acquired for SAR 510m (upfront SAR 300m plus earn-outs)
+    date: '2025-02-12'
+    effect: perimeter +SAR 1,002m in FY2025 (disclosed); 9M 2026 extra weeks not determinable
+    source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf p.65, p.67, p.74-75; 1302_BAWAN/2026_Q3_filed2026-11-09.pdf p.13, p.21
+  capacity_changes:
+  - event: No new plants or lines quantified; revenue recognised over time rose to SAR 604m in 9M 2026 (SAR 327m)
+    date: FY2023-9M2026
+    effect: not determinable
+    source: 1302_BAWAN/2026_Q3_filed2026-11-09.pdf p.20
+  fx_exposure: >-
+    Until 2025 all subsidiaries were Saudi. Petronash's holding company reports in US dollars and it sells in the UAE (SAR 123m in
+    FY2025), Saudi Arabia and other countries (SAR 49.2m). The company states its transactions are principally in riyals and US dollars,
+    which are pegged; FY2025 other comprehensive income holds a SAR 2.6m translation loss. FX steps are none identified.
+  price_volume_support: >-
+    Not determinable. No tonnes, prices, capacity or order backlog are printed; the filings give revenue and profit by segment (metal
+    and wood, electrical, plastic, and oil and gas equipment from 2025), geography and timing of revenue.
+  confidence: >-
+    High for the Petronash perimeter step (disclosed); medium for the none-identified FX steps; the 9M 2026 perimeter step and new
+    capacity are not determinable.
+  uncertain: >-
+    Petronash revenue for 1 January-12 February 2026 is not disclosed, so organic growth in 9M 2026 cannot be measured.
+price_volume:
+- period: FY2023 vs FY2022
+  text: >-
+    Continuing revenue fell SAR 12m (-0.4%). Metal and wood eased to SAR 2,367m (SAR 2,389m) and plastic to SAR 347m (SAR 366m), while
+    electrical rose to SAR 638m (SAR 609m). No volumes or prices are given.
+  basis: disclosed (segments); price/volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 1302_BAWAN/2024_Annual_filed2025-04-15.pdf p.46; 1302_BAWAN/2023_Annual_filed2024-03-07.pdf p.44
+  refs:
+  - 1302-FY2023-REV
+  - 1302-FY2022-REV
+- period: FY2024 vs FY2023
+  text: >-
+    Revenue fell SAR 332m (-9.9%). Metal and wood fell 15.7% to SAR 1,995m; electrical rose to SAR 647m and plastic to SAR 378m. No
+    volumes or prices are given.
+  basis: disclosed (segments); split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf p.66; 1302_BAWAN/2024_Annual_filed2025-04-15.pdf p.46
+  refs:
+  - 1302-FY2024-REV
+  - 1302-FY2023-REV
+- period: FY2025 vs FY2024
+  text: >-
+    Revenue rose SAR 1,049m (+34.7%), of which Petronash SAR 1,002m. In the existing businesses electrical rose 32.0% to SAR 854m and
+    plastic 7.1% to SAR 404m, while metal and wood fell 9.3% to SAR 1,809m. By geography, Saudi customers were SAR 3,897m, the UAE SAR
+    123m and other countries SAR 49.2m (all oil and gas).
+  basis: disclosed (segments and geography); split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf p.65-66
+  refs:
+  - 1302-FY2025-REV
+  - 1302-FY2024-REV
+- period: 9M 2026 vs 9M 2025
+  text: >-
+    Revenue fell SAR 91m (-3.1%). Oil and gas rose to SAR 965m (SAR 655m, which covers only about seven and a half months), plastic
+    rose 20.2% to SAR 368m, while electrical fell 36.8% to SAR 414m and metal and wood 16.4% to SAR 1,128m. UAE revenue rose to SAR
+    223m (SAR 41.3m).
+  basis: disclosed (segments and geography); split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 1302_BAWAN/2026_Q3_filed2026-11-09.pdf p.21-22
+  refs:
+  - 1302-9M2026-REV
+  - 1302-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: >-
+      Continuing revenue -0.4% to SAR 3,352m (Bina, sold with effect from 1 July 2023, is in discontinued operations and was taken out
+      of FY2022 too). Gross profit fell 4.5% to SAR 386m; gross margin 11.5% (12.0%). By segment, profit for the year fell in metal and
+      wood to SAR 75.0m (SAR 135m) and rose in electrical to SAR 58.0m (SAR 27.4m). Our operating income fell 6.6% to SAR 197m and
+      EBITDA 6.2% to SAR 271m; EBITDA margin 8.1%. Both include gains on the share portfolio (FVTPL) of SAR 10.4m (a net SAR 3.5m in
+      FY2022), which are one-offs; excluding them we calculate EBITDA fell 8.8% to SAR 260m. Finance costs rose to SAR 38.9m (SAR 29.4m).
+      Attributable profit fell 16.5% to SAR 136m, partly because discontinued operations swung from a SAR 16.2m profit to a SAR 2.5m
+      loss (Bina's first-half loss of SAR 5.4m less a SAR 2.9m gain on sale); net margin 4.1%; ROE 15.3%. Operating cash flow of SAR
+      287m cut net debt to SAR 415m (SAR 582m).
+    source: 1302_BAWAN/2023_Annual_filed2024-03-07.pdf p.8 (P&L), p.44 (segments), p.46-47 (Bina); 1302_BAWAN/2024_Annual_filed2025-04-15.pdf
+      p.11 (cash flow), p.46
+    refs:
+    - 1302-FY2023-REV
+    - 1302-FY2022-REV
+    - 1302-FY2023-GP
+    - 1302-FY2023-OPINC
+    - 1302-FY2023-EBITDA_C
+    - 1302-FY2023-FIN_COST
+    - 1302-FY2023-NI_ATTR
+    - 1302-FY2023-CFO
+    - 1302-FY2023-NET_DEBT
+  - period: FY2024
+    driver: >-
+      Revenue -9.9% to SAR 3,020m, all from metal and wood (-15.7% to SAR 1,995m); electrical and plastic grew. Gross profit fell 13.4%
+      to SAR 334m; gross margin 11.1%. Part of the fall is presentation: the FY2025 annual moved SAR 35.1m of FY2024 transport costs into
+      cost of revenue but did not restate FY2023 (the FY2024 annual had shown gross profit of SAR 369m). Metal and wood profit fell to
+      SAR 55.6m (SAR 75.0m). General and administrative costs include SAR 3.9m of Petronash acquisition costs. Our operating income fell
+      18.0% to SAR 162m and EBITDA 16.7% to SAR 225m; EBITDA margin 7.5%. One-offs were small (FVTPL gains SAR 3.5m, equipment and lease
+      gains SAR 1.5m); excluding them we calculate EBITDA fell 15.3% to SAR 220m. Attributable profit fell 22.1% to SAR 106m; net margin
+      3.5%; ROE 11.5%. Operating cash flow fell 52.9% to SAR 135m. The Petronash acquisition loan was drawn and SAR 394m was held in
+      escrow at year-end, so debt rose to SAR 887m and cash to SAR 425m; net debt SAR 484m.
+    source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf p.12 (P&L), p.15 (cash flow), p.55 (escrow), p.66 (segments), p.75 (acquisition
+      costs), p.82 (reclassification)
+    refs:
+    - 1302-FY2024-REV
+    - 1302-FY2024-GP
+    - 1302-FY2024-OPINC
+    - 1302-FY2024-EBITDA_C
+    - 1302-FY2024-NI_ATTR
+    - 1302-FY2024-CFO
+    - 1302-FY2024-DEBT
+    - 1302-FY2024-CASH
+    - 1302-FY2024-NET_DEBT
+  - period: FY2025
+    driver: >-
+      Revenue +34.7% to SAR 4,070m: Petronash added SAR 1,002m and the existing businesses grew 1.6% (we calculate), with electrical up
+      32.0% and metal and wood down 9.3%. Gross profit rose 66.0% to SAR 554m; gross margin 13.6% (11.1%), helped by oil and gas
+      equipment (segment profit SAR 159m before the purchase-price amortisation, which sits in Other). General and administrative costs
+      almost doubled to SAR 215m (SAR 109m) with Petronash's costs, SAR 22.5m of legal and professional fees and SAR 22.1m of
+      amortisation; credit losses rose to SAR 13.7m (SAR 1.6m). Our operating income rose 126.1% to SAR 366m and EBITDA 155.4% to SAR
+      575m; EBITDA margin 14.1%. They include the SAR 126m bargain-purchase gain and SAR 5.8m of other one-off gains; excluding them we
+      calculate EBITDA rose 101.2% to SAR 443m. The company reports EBITDA of SAR 449m without the bargain gain. Depreciation and
+      amortisation rose to SAR 210m (SAR 63.5m), including SAR 116m of amortisation of Petronash's customer relationships, backlog and
+      trade name, which our EBITDA excludes but operating income bears. Finance costs tripled to SAR 113m (SAR 37.3m) on the acquisition
+      loan, Petronash's own borrowings and the unwinding of the earn-out payable. Attributable profit rose 105.9% to SAR 218m, above
+      group profit of SAR 206m because Petronash's 20% minority took a SAR 19.7m share of losses; net margin 5.4%; ROE 21.6%. Net debt
+      rose to SAR 1,293m, 2.2x EBITDA.
+    source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf p.12 (P&L), p.15 (cash flow), p.65-67 (segments, minority), p.72 (notes 28-30),
+      p.74-75 (Petronash)
+    refs:
+    - 1302-FY2025-REV
+    - 1302-FY2024-REV
+    - 1302-FY2025-GP
+    - 1302-FY2025-OPINC
+    - 1302-FY2025-EBITDA_C
+    - 1302-FY2025-DA_CF
+    - 1302-FY2025-FIN_COST
+    - 1302-FY2025-NI
+    - 1302-FY2025-NI_ATTR
+    - 1302-FY2025-NI_NCI
+    - 1302-FY2025-NET_DEBT
+  - period: 9M2026
+    driver: >-
+      Revenue -3.1% to SAR 2,875m. Oil and gas rose to SAR 965m (SAR 655m, partly because 9M 2025 holds Petronash only from 13
+      February); electrical fell 36.8% to SAR 414m and its segment swung to a SAR 0.9m loss (profit SAR 56.7m); metal and wood fell 16.4%.
+      Gross profit rose 10.7% to SAR 440m; gross margin 15.3% (13.4%). Credit losses were SAR 11.4m (a SAR 2.0m reversal) and general and
+      administrative costs rose to SAR 173m (SAR 156m). Our operating income fell 36.0% to SAR 199m and EBITDA 19.7% to SAR 363m
+      (EBITDA margin 12.6%), because the restated 9M 2025 holds the SAR 126m bargain-purchase gain; excluding one-offs we calculate
+      EBITDA rose 12.5% to SAR 360m. The company reports EBITDA of SAR 363m (SAR 325m). Finance costs fell to SAR 67.4m (SAR 77.5m).
+      Attributable profit fell 41.1% to SAR 121m, with a SAR 16.9m minority loss; net margin 4.2%; ROE 14.3% (annualised). Operating
+      cash flow rose to SAR 443m (SAR 168m) and net debt fell to SAR 1,006m; net debt to EBITDA 2.1x (annualised).
+    source: 1302_BAWAN/2026_Q3_filed2026-11-09.pdf p.5-6 (balance sheet, P&L), p.8 (cash flow), p.21-22 (segments), p.27 (restatement)
+    refs:
+    - 1302-9M2026-REV
+    - 1302-9M2025-REV
+    - 1302-9M2026-GP
+    - 1302-9M2026-OPINC
+    - 1302-9M2025-OPINC
+    - 1302-9M2026-EBITDA_C
+    - 1302-9M2025-EBITDA_C
+    - 1302-9M2026-FIN_COST
+    - 1302-9M2026-NI_ATTR
+    - 1302-9M2026-NI_NCI
+    - 1302-9M2026-CFO
+    - 1302-9M2026-NET_DEBT
+  one_offs:
+  - item: Gain on disposal of financial assets at FVTPL
+    period: FY2022
+    amount_sar_m: 5.724
+    line: Face line above profit before zakat (continuing operations)
+    source: 1302_BAWAN/2023_Annual_filed2024-03-07.pdf p.8
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Fair-value loss on financial assets at FVTPL (loss)
+    period: FY2022
+    amount_sar_m: 2.266
+    line: Face line above profit before zakat
+    source: 1302_BAWAN/2023_Annual_filed2024-03-07.pdf p.8
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of financial assets at FVTPL
+    period: FY2023
+    amount_sar_m: 10.396
+    line: Face line above profit before zakat
+    source: 1302_BAWAN/2023_Annual_filed2024-03-07.pdf p.8
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Fair-value gain on financial assets at FVTPL
+    period: FY2023
+    amount_sar_m: 0.044
+    line: Face line above profit before zakat
+    source: 1302_BAWAN/2023_Annual_filed2024-03-07.pdf p.8
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of financial assets at FVTPL
+    period: FY2024
+    amount_sar_m: 3.486
+    line: Face line above profit before zakat
+    source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf p.12
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Fair-value gain on financial assets at FVTPL
+    period: FY2024
+    amount_sar_m: 0.002
+    line: Face line above profit before zakat
+    source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf p.12
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of property and equipment
+    period: FY2024
+    amount_sar_m: 1.268
+    line: Other income (cash-flow adjustment)
+    source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf p.15
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Gain on derecognition of right-of-use assets and lease liabilities
+    period: FY2024
+    amount_sar_m: 0.258
+    line: Other income (cash-flow adjustment)
+    source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf p.15
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Bargain purchase gain on the acquisition of 80% of Petronash Holding
+    period: FY2025
+    amount_sar_m: 126.452
+    line: Face line above profit before zakat (note 32.3)
+    source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf p.12, p.75
+    tax_nci: >-
+      Calculated on Bawan's 80% share of Petronash's net assets, so no minority share, but the zakat effect is not disclosed: not
+      determinable, profit kept as reported
+  - item: Gain on disposal of financial assets at FVTPL
+    period: FY2025
+    amount_sar_m: 2.233
+    line: Face line above profit before zakat
+    source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf p.12
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of property and equipment
+    period: FY2025
+    amount_sar_m: 2.792
+    line: Other income (cash-flow adjustment)
+    source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf p.15
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Gain on derecognition and remeasurement of right-of-use assets
+    period: FY2025
+    amount_sar_m: 0.795
+    line: Other income (cash-flow adjustment)
+    source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf p.15
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Bargain purchase gain on the acquisition of 80% of Petronash Holding (restated 9M 2025)
+    period: 9M2025
+    amount_sar_m: 126.452
+    line: Face line above profit before zakat (2026 Q3 note 17)
+    source: 1302_BAWAN/2026_Q3_filed2026-11-09.pdf p.6, p.27
+    tax_nci: >-
+      Calculated on Bawan's 80% share, so no minority share, but the zakat effect is not disclosed: not determinable, profit kept as
+      reported
+  - item: Gain on disposal of financial assets at FVTPL
+    period: 9M2025
+    amount_sar_m: 2.218
+    line: Face line above profit before zakat
+    source: 1302_BAWAN/2026_Q3_filed2026-11-09.pdf p.6
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Gain on derecognition of right-of-use assets
+    period: 9M2025
+    amount_sar_m: 0.232
+    line: Other income (cash-flow adjustment)
+    source: 1302_BAWAN/2026_Q3_filed2026-11-09.pdf p.8
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of property and equipment
+    period: 9M2025
+    amount_sar_m: 2.666
+    line: Other income (cash-flow adjustment)
+    source: 1302_BAWAN/2026_Q3_filed2026-11-09.pdf p.8
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of financial assets at FVTPL
+    period: 9M2026
+    amount_sar_m: 0.107
+    line: Face line above profit before zakat
+    source: 1302_BAWAN/2026_Q3_filed2026-11-09.pdf p.6
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of property and equipment
+    period: 9M2026
+    amount_sar_m: 2.621
+    line: Other income (cash-flow adjustment)
+    source: 1302_BAWAN/2026_Q3_filed2026-11-09.pdf p.8
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+developments:
+- date: '2023-07-01'
+  category: M&A
+  text: >-
+    Sold Bina Holding for Industrial Investments for SAR 76.7m (effective date; agreement signed 25 September 2023), with a gain of
+    SAR 2.9m in discontinued operations. Bawan Electric, in liquidation since 2021, was liquidated in 2023.
+  source: 1302_BAWAN/2023_Annual_filed2024-03-07.pdf p.14, p.46-47
+- date: '2024-01-01'
+  category: M&A
+  text: Bought a further 4.5% of Utec-Saudi and USSG for SAR 20m, lifting the stake to 90%.
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf p.18
+- date: '2024-10-27'
+  category: M&A
+  text: >-
+    Signed the share purchase agreement for 80% of Petronash (the whole company valued at USD 175m; for 80%, USD 80m upfront plus
+    earn-outs of up to USD 60m over 2024-2026). An acquisition loan funded SAR 394m held in escrow at end-2024; acquisition costs of SAR 3.9m were expensed in FY2024.
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf p.55, p.74-75
+- date: '2025-02-12'
+  category: M&A
+  text: >-
+    Took control of Petronash (consolidated from 13 February 2025). Consideration SAR 510m (upfront SAR 300m and earn-outs valued at
+    SAR 209m); a bargain-purchase gain of SAR 126m resulted. The seller holds a put on the remaining 20% after the FY2027 accounts and
+    Bawan must buy it after FY2028. Earn-outs of SAR 75m were paid in 2025 and again in 9M 2026.
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf p.15, p.69, p.74-75; 1302_BAWAN/2026_Q3_filed2026-11-09.pdf p.8
+- date: '2026-04-16'
+  category: event
+  text: >-
+    FY2025 accounts audited by Ernst & Young (unmodified; PKF Al-Bassam audited FY2022-FY2024). At end-2025 Petronash breached
+    covenants on some short-term loans; the bank waived them after year-end.
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf p.3-8, p.59
+- date: '2026-11-09'
+  category: event
+  text: >-
+    The 2026 Q3 interim restated 9M 2025 for the final Petronash purchase price allocation (IFRS 3 measurement-period adjustment):
+    profit +SAR 50.6m and equity +SAR 139m, with the bargain-purchase gain replacing provisional goodwill of SAR 228m.
+  source: 1302_BAWAN/2026_Q3_filed2026-11-09.pdf p.26-28
+what_it_means:
+  improved: >-
+    Scale and mix: Petronash added SAR 1,002m of revenue in FY2025 at a higher margin, the gross margin rose to 13.6% in FY2025 and
+    15.3% in 9M 2026, and excluding one-offs we calculate EBITDA rose 101.2% in FY2025 and 12.5% in 9M 2026. Operating cash flow
+    recovered to SAR 443m in 9M 2026.
+  weakened: >-
+    The legacy metal and wood business shrank every year (SAR 2,389m in FY2022 to SAR 1,809m in FY2025, and -16.4% in 9M 2026) and
+    electrical revenue fell 36.8% in 9M 2026. Debt rose to fund the acquisition: net debt went from SAR 415m (FY2023) to SAR 1,293m
+    (FY2025), finance costs tripled, and SAR 208m was still owed to the seller at 30 September 2026.
+  why: >-
+    Growth is bought rather than organic: without Petronash revenue rose 1.6% in FY2025. Reported FY2025 and 9M 2025 profit were
+    lifted by the SAR 126m bargain-purchase gain, while the amortisation of the acquired intangibles (SAR 116m in FY2025) weighs on
+    operating income and profit in later periods.
+  uncertain: >-
+    The revenue of the weeks of Petronash missing from 9M 2025, the zakat effect of the bargain gain, and the final cost of the earn-outs
+    and of the 20% put.
+confidence_overall: Medium
+data_notes:
+- >-
+  EBITDA excluding one-offs (we calculate): FY2022 SAR 285.1m (8.5% of revenue), FY2023 SAR 260.1m (7.8%), FY2024 SAR 220.2m (7.3%),
+  FY2025 SAR 443.1m (10.9%), 9M 2025 SAR 320.1m (10.8%), 9M 2026 SAR 360.1m (12.5%). Removed: the bargain-purchase gain (SAR 126.5m in
+  FY2025 and in the restated 9M 2025), gains and fair-value results on the share portfolio (FVTPL) every period, and gains on equipment
+  disposals and lease derecognitions. Net profit is not adjusted because the zakat effect is not disclosed.
+- >-
+  Not registered as one-offs: FY2022 and FY2023 gains on property and equipment (SAR 0.97m and SAR 0.39m) and the FY2023 loss on
+  right-of-use derecognition (SAR 0.15m), because the cash-flow figures include the discontinued Bina and the split is not given.
+  The FY2024 acquisition costs (SAR 3.9m) stay in operating income: they are below
+  5% of attributable profit and the filing does not call them non-recurring.
+- >-
+  Alternative net debt (we calculate): the consideration payable and the put liability to the Petronash seller are outside DEBT.
+  Including them, net debt was SAR 1,564.1m at end-2025 (SAR 1,292.9m + SAR 271.3m; 2.7x EBITDA), SAR 1,516.4m at 30 September 2025
+  (SAR 1,249.3m + SAR 267.1m, provisional figures) and SAR 1,213.4m at 30 September 2026 (SAR 1,005.6m + SAR 207.8m; 2.5x annualised
+  EBITDA). On EBITDA excluding one-offs, end-2025 net debt is 2.9x and 3.5x including the payables.
+- >-
+  FY2024 cash of SAR 424.9m includes SAR 394.4m held in escrow for the Petronash purchase (restricted; cash and equivalents in the cash
+  flow statement are SAR 30.5m). Without the escrow we calculate net debt of SAR 878.7m (3.9x EBITDA). SAR 94m of the escrow was lent
+  to a related party; SAR 68.1m was still due at end-2025, outside cash.
+- >-
+  Restatements and re-presentations: FY2022 re-presented for the discontinued Bina Holding (revenue SAR 3,631.9m to SAR 3,364.3m,
+  FY2023 annual note 23); FY2023 operating cash flow and capex each cut by SAR 2.4m of capitalised interest (FY2024 annual note 36.1);
+  FY2024 gross profit cut by SAR 35.1m of transport costs moved from selling expenses (FY2025 annual note 38; FY2023 not restated, so
+  FY2024 and FY2023 gross margins are on different bases); 9M 2025 restated for the final Petronash purchase price allocation (2026 Q3
+  note 17). The restated 9M 2025 total assets (SAR 3,732.6m), equity and lease liabilities (SAR 70.7m, SAR 69.0m as first reported) come from the
+  2026 Q3 interim.
+- >-
+  Operating income and EBITDA include the bargain-purchase gain (a separate face line) and FVTPL results, and are after credit losses
+  (SAR 1.6m FY2024, SAR 13.7m FY2025, a SAR 2.0m reversal in 9M 2025, SAR 11.4m in 9M 2026). FIN_INC is interest on the Bina sale
+  receivable inside other income (SAR 2.1m FY2023, SAR 3.0m FY2024, SAR 0.4m FY2025).
+- >-
+  Finance costs include letter-of-credit and guarantee charges (SAR 7.3m in FY2025), the unwinding of the earn-out payable (SAR 5.0m)
+  and of a related-party financial asset (SAR 6.9m). Operating cash flow is after finance costs paid (SAR 107.3m FY2025, SAR 64.2m 9M
+  2026). 9M ROE and net debt to EBITDA are annualised.
+- >-
+  Minority interests: Utec and USSG (10%), Bawan Wood and United Wood and Metal (5%) and Petronash (20%). Under the partial-recognition
+  approach the Petronash minority is carried at nil and the put is a liability; the minority's share of FY2025 results was a SAR 19.7m
+  loss, mostly from the purchase-price amortisation.
+- >-
+  The company's own EBITDA (segment note) excludes the bargain gain: SAR 228.2m FY2024, SAR 449.2m FY2025, SAR 325.2m 9M 2025, SAR
+  362.8m 9M 2026.
