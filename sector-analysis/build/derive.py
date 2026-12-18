@@ -11,6 +11,7 @@ Order:
 from __future__ import annotations
 
 import csv
+from datetime import date, timedelta
 import os
 import re
 
@@ -253,6 +254,14 @@ def main(sector, facts_csv, overrides_csv, out_csv):
             for k, r in facts.items():
                 if k[0] == t and k[1] == per:
                     r["period_months"] = mo
+        # a year-to-date that ends on another month (config "ytd_end"): override rows inherit the period end of the
+        # XBRL value they replace (e.g. a six-month figure to 30 September), so set the true end of the 9M slots
+        ye = str(c.get("ytd_end") or "09")
+        if ye != "09":
+            for k, r in facts.items():
+                if k[0] == t and k[1] in ("9M2025", "9M2026") and r.get("period_end", "") not in ("",):
+                    y, mth = int(k[1][2:]), int(ye)
+                    r["period_end"] = (date(y + (mth == 12), mth % 12 + 1, 1) - timedelta(days=1)).isoformat()
     # Sets that use FY2021 as opening balances only (config "fy2021_balance_only") drop FY2021 flows, which are not
     # part of any published comparison and were not checked against the PDFs
     cfgs = sectors.raw(root).get(sector, {})
