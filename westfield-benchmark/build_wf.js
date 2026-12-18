@@ -123,7 +123,7 @@ function numbered(s, items, x, y, w, gap) {
     ['Partners multiplied reach', 'Cenomi co-posts, tenants, creators (one disclosed paid) and press each carried the visit details.', 'Line up co-posts with Hasbro, Warner Bros. Discovery, Qiddiya and sister parks before announcing.'],
     ['Practical details shaped the experience', 'Event page and social gave different start dates and hours. Comments asked about dates, tenants, hours and prayer rooms; no replies were visible.', 'One source of truth for date, hours, prices and facilities, and a reply desk from the first teaser.'],
     ['A moving date became the conversation', 'Riyadh’s target moved from 2025 to September 2026, then Q4. Posts said “coming soon” while the site said “preview”.', 'Sell the experience until the date is certain, and keep every channel on the same status.'],
-    ['The group already has a proven playbook', 'Six Flags Qiddiya City published its date, prices and booking six weeks out. Aquarabia soft-opened at Eid, with preview tickets for Six Flags guests.', 'Open AlHamra with booking live at the announcement and cross-promotion across Qiddiya destinations.'],
+    ['The group already has a proven playbook', 'Six Flags Qiddiya City announced its date, launch prices and booking 46 days before opening. Aquarabia soft-opened at Eid, with preview tickets for Six Flags guests.', 'Open AlHamra with booking live at the announcement and cross-promotion across Qiddiya destinations.'],
   ];
   const y0 = 1.68, rh = 0.84;
   T(s, 'WHAT WESTFIELD SHOWED', { x: X0, y: y0 - 0.02, w: 7.2, h: 0.22, fontSize: 9.5, bold: true, color: K.muted });
@@ -145,16 +145,17 @@ function numbered(s, items, x, y, w, gap) {
 {
   const s = slide(null, 'Context', 'Two Riyadh openings: different propositions, different sides of the city',
     'SEVEN AlHamra and Westfield Riyadh are both preparing to open. They compete less for location than for the same families’ attention.',
-    'Sources: Arab News, 19 Dec 2025 (SEVEN AlHamra); Destination KSA (AlHamra location); Argaam and Saudi Exchange, 17 Dec 2026 (Westfield Riyadh); Westfield benchmark appendix; SEVEN tracker, 3 Dec; account scan, 18 Dec.',
-    'Location: SEVEN AlHamra is at the junction of the Eastern Ring Road and King Khalid Branch Road (Exit 10), east Riyadh. Westfield Riyadh is on King Khalid Road in west Riyadh. Westfield Riyadh secured occupancy and Civil Defense certificates on 17 Dec and has not announced an opening date. SEVEN AlHamra’s public target has been the second half of 2026; the date has not been announced publicly.');
+    'Sources: SEVEN announcement (AlHamra location); PIF (Transformers); Arab News, 19 Dec 2025 (zones, attractions, cost, H2 2026 target); Cenomi filing on Saudi Exchange, 17 Dec 2026 (Westfield Riyadh); Westfield benchmark appendix; SEVEN tracker, 3 Dec; account scan, 18 Dec.',
+    'Location: SEVEN AlHamra is on the Eastern Ring Road at King Abdullah Road (Exit 10), east Riyadh, per SEVEN’s own announcement. Westfield Riyadh is on King Khalid Road in west Riyadh. Cenomi’s 17 Dec filing confirms occupancy and Civil Defense certificates, not a grand-opening date. AlHamra’s opening date is not publicly confirmed: SEVEN targeted H2 2026 in Dec 2025 (Arab News’ own introduction said mid-2026), and a Sep 2026 SEVEN interview did not commit to dates. Entertainment line-ups are the announced mix; not all are trading.');
   table(s, [
     ['', 'SEVEN AlHamra', 'Westfield Riyadh', 'Westfield Jeddah'],
-    ['Where', 'East Riyadh: Eastern Ring Road at King Khalid Branch Road (Exit 10)', 'West Riyadh: King Khalid Road', 'North Jeddah: Al Basateen'],
-    ['Proposition', 'Entertainment-led: 10 zones incl. world-first Transformers attraction (Hasbro), Warner Bros. Discovery adventures, indoor surf, skydiving, karting', 'Retail-led with entertainment: 300+ stores, 60+ luxury, 80+ dining; Mattel Playland, Sportzlab, Billy Beez, Muvi', 'Retail-led: 300+ stores, 90+ luxury, 73 dining concepts; AlJawhara, Play-O-City, Muvi, Billy Beez'],
-    ['Scale', '168,000 sqm of activity space; SAR 3.6bn', '>220,000 sqm GLA; 95% core mall pre-leased', 'About 96% pre-leased at operational transition'],
-    ['Status, 18 Dec', 'H2 2026 target (Dec 2025 statement); date not yet announced', 'Certificates 17 Dec; preview stage; date pending', 'Operating since 30 Jul; celebrations 10–19 Dec'],
+    ['Where', 'East Riyadh: Eastern Ring Road at King Abdullah Road (Exit 10)', 'West Riyadh: King Khalid Road', 'North Jeddah: Al Basateen'],
+    ['Proposition', 'Entertainment-led: 10 zones incl. a world-first Transformers indoor entertainment centre (Hasbro), Warner Bros. Discovery adventures, indoor surf, indoor skydiving, Formula E karting simulators', 'Retail-led: 300+ stores, 60+ luxury, 80+ dining. Announced entertainment*: Mattel Playland, Sportzlab, Billy Beez, Muvi', 'Retail-led: 300+ stores, 90+ luxury; 73 restaurants and cafés reported across three zones, phased opening. Announced entertainment*: AlJawhara, Play-O-City, Muvi, Billy Beez'],
+    ['Scale', '168,000 sqm of activity space (as reported); estimated SAR 3.6bn', '>220,000 sqm GLA; 95% core mall pre-leased, including agreed heads of terms and/or signed leases', 'About 96% pre-leased at operational transition'],
+    ['Status, 18 Dec', 'Opening date not publicly confirmed. SEVEN previously targeted H2 2026 (Dec 2025)', 'Occupancy and Civil Defense certificates 17 Dec; preview stage; grand-opening date not announced', 'Transitioned to operational phase 30 Jul; celebrations 10–19 Dec'],
     ['Social start', 'SEVEN brand: Instagram 85.5K, TikTok 13.4K, X 46.7K', 'City accounts: Instagram 17K, TikTok 380', 'City accounts: Instagram 18K, TikTok 413'],
-  ], { x: X0, y: 1.68, w: W, colW: [1.55, 3.6, 3.45, 3.43], fontSize: 11, rowH: [0.34, 0.6, 0.86, 0.5, 0.5, 0.5], hlCol: 1 });
+  ], { x: X0, y: 1.68, w: W, colW: [1.55, 3.6, 3.45, 3.43], fontSize: 11, rowH: [0.34, 0.46, 1.12, 0.72, 0.62, 0.46], hlCol: 1 });
+  T(s, '* Announced mix, not all trading. Scale figures for Westfield Riyadh are from Cenomi’s 17 Dec filing.', { x: X0, y: 5.5, w: W, h: 0.3, fontSize: 10.5, color: K.muted });
   SO(s, 'Different catchments and offers, but possibly the same launch window and the same family audience. Lead with what only AlHamra has: entertainment and world-first IP.');
 }
 // ───────────────────────── 4 Contents
@@ -176,9 +177,9 @@ function numbered(s, items, x, y, w, gap) {
 // ───────────────────────── 5 Launch stages
 {
   const s = slide('1 · Context', '1 · Context  |  Launch stages', 'Jeddah’s celebration came months after its doors opened',
-    'Jeddah opened operationally in July and celebrated in December. Riyadh is still in preview, with certificates newly in hand.',
+    'Jeddah transitioned to its operational phase on 30 Jul and celebrated in December. Riyadh is still in preview, with certificates newly in hand.',
     'Sources: URW partnership release, May 2025; Cenomi operational filing, Jul 2026; Westfield city sites; Saudi Exchange, 17 Dec 2026.',
-    'The benchmark is not like-for-like: Jeddah’s celebration came about four months after doors opened, once enough tenants were trading. That separation between “operational” and “celebration” is itself a learning.');
+    'The benchmark is not like-for-like: Jeddah’s celebration came about four months after doors opened (Cenomi says August; 30 Jul was the operational-phase filing milestone), once more tenants were trading. That separation between “operational” and “celebration” is itself a learning.');
   table(s, [
     ['Stage', 'Jeddah', 'Riyadh'],
     ['Brand arrival', 'Cenomi and URW partnership announced May 2025.', 'Same partnership; a separate local brand rollout.'],
@@ -327,7 +328,7 @@ function numbered(s, items, x, y, w, gap) {
 {
   const s = slide(null, '4 · Social footprint  |  Cadence and engagement', 'Jeddah posted daily; Riyadh’s big TikTok number drew little response',
     'Instagram feed posts per day, 10–17 Dec (Jeddah a minimum). TikTok counts from one October 2025 rebrand clip per city.',
-    'Sources: Westfield Jeddah and Riyadh Instagram, captured 10–17 Dec; TikTok public counts, 18 Dec 2026 (benchmark and our scan agree: Riyadh 9.3M plays, 6,749 likes).',
+    'Sources: Westfield Jeddah and Riyadh Instagram, captured 10–17 Dec; TikTok public counts, 18 Dec 2026 (source benchmark; our scan matched Riyadh’s 9.3M plays). Interactions = likes + comments + shares + saves.',
     'Interactions per 100 plays = (likes + comments + shares + saves) ÷ plays × 100. Riyadh’s 9.3M plays with about 0.08 interactions per 100 is the same pattern we flag on SEVEN’s own ad-served videos: large reach, little response. Judge it on bookings, not plays.');
   s.addChart(pres.charts.BAR, [
     { name: 'Jeddah (minimum)', labels: ['10', '11', '12', '13', '14', '15', '16', '17'], values: [4, 3, 7, 2, 3, 8, 5, 6] },
@@ -338,8 +339,8 @@ function numbered(s, items, x, y, w, gap) {
       showLegend: true, legendPos: 'b', legendFontSize: 11, legendColor: K.body, legendFontFace: '+mn-lt', showTitle: true, title: 'Instagram feed posts per day, December',
       titleFontSize: 12, titleColor: K.navy, titleFontFace: '+mn-lt', barGapWidthPct: 60, altText: 'Clustered column chart of Instagram posts per day from 10 to 17 Dec: Jeddah 2 to 8 a day, Riyadh 0 then 1 a day from 14 Dec.' });
   card(s, 7.8, 1.72, 4.88, 2.05, 'Instagram, 10–17 Dec', ['Jeddah: 38+ posts, at least 4.75 a day.', 'Riyadh: 4 posts, daily from 14 Dec after four quiet days.'], { bodySize: 12.5 });
-  table(s, [['TikTok rebrand clip', 'Jeddah', 'Riyadh'], ['Plays', '5,083', '9.3M'], ['Likes', '121', '6,748'], ['Per 100 plays', '3.66', '~0.08']],
-    { x: 7.8, y: 3.95, w: 4.88, colW: [2.0, 1.44, 1.44], fontSize: 12, rowH: 0.42 });
+  table(s, [['TikTok rebrand clip', 'Jeddah', 'Riyadh'], ['Plays', '5,083', '9.3M'], ['Likes', '121', '6,748'], ['Comments', '19', '54'], ['Shares / saves', '18 / 28', '281 / 401'], ['Interactions / 100 plays', '3.66', '~0.08']],
+    { x: 7.8, y: 3.9, w: 4.88, colW: [2.3, 1.29, 1.29], fontSize: 11.5, rowH: 0.36 });
   SO(s, 'Post daily through launch week and recap the same night. Judge big view counts by response and bookings.');
 }
 // ───────────────────────── 16 Messaging discipline
@@ -366,26 +367,26 @@ function numbered(s, items, x, y, w, gap) {
 {
   const s = slide('5 · Closer to home', '5 · Closer to home  |  Qiddiya launches', 'The Qiddiya parks opened with dates, prices and booking together',
     'SEVEN’s sister destinations give a ticketed playbook that fits AlHamra better than a mall’s free-entry model.',
-    'Sources: Qiddiya City release and Al Arabiya, 15–16 Nov 2025; Saudi Gazette; Qiddiya press room, 21 Mar and 21 Apr 2026; Arab News; SEVEN / Scene tracker, Oct–Dec 2026.',
-    'These are facts from the public record, presented as a family playbook rather than a comparison. The tracker also shows Six Flags QC reaching 8.7–11.5% of its X followers per post and running dated 50%-off offers pointing to a link in bio.');
+    'Sources: SPA and Qiddiya City release, 15 Nov 2025; Al Arabiya, 16 Nov 2025; Saudi Gazette; Qiddiya press room, 21 Mar and 21 Apr 2026; Arab News; SEVEN / Scene tracker, Oct–Dec 2026.',
+    'These are facts from the public record, presented as a family playbook rather than a comparison. The tracker also shows views per sampled Six Flags QC X post at 8.7–11.5% of its follower count (views are not unique or follower-only) and dated 50%-off offers pointing to a link in bio.');
   card(s, X0, 1.7, 5.9, 3.0, 'Six Flags Qiddiya City', [
-    'Date, prices and booking announced together on 15 Nov 2025, about six weeks before opening.',
-    'Booking exclusively on the official website; adults SAR 325, children SAR 275, infants free.',
+    'Date, prices and booking announced together on 15 Nov 2025, 46 days before opening.',
+    'Booking exclusively on the official website; launch tickets from SAR 325 for adults and SAR 275 for children; under-4s free.',
     'Inaugurated 29 Dec under the patronage of the Governor of Riyadh; open to the public 31 Dec.'], { kicker: 'OPENED 31 DEC 2025', bodySize: 12.5 });
   card(s, X0 + 6.13, 1.7, 5.9, 3.0, 'Aquarabia Qiddiya City', [
     'Soft opening from 20 Mar 2026 over Eid al-Fitr.',
     'Six Flags guests during Eid were entered into a raffle for Aquarabia preview tickets.',
-    'Full public opening 23 Apr; 15% off for booking five or more days ahead.'], { kicker: 'OPENED 23 APR 2026', bodySize: 12.5 });
-  band(s, 'IN SEVEN’S TRACKER', 'Six Flags QC: 81.1K Instagram followers, 8.7–11.5% of X followers reached per post, dated offers pointing to a booking link.', { y: 4.9, h: 0.52 });
+    'Full public opening 23 Apr; the launch announcement offered 15% off for booking five or more days ahead.'], { kicker: 'OPENED 23 APR 2026', bodySize: 12.5 });
+  band(s, 'IN SEVEN’S TRACKER', 'Six Flags QC: 81.1K Instagram followers; views per sampled X post were 8.7–11.5% of follower count (Oct–Dec); dated offers pointed to a booking link.', { y: 4.9, h: 0.52 });
   SO(s, 'For a ticketed destination, the announcement is the moment to open booking. Cross-promotion with Six Flags QC and Aquarabia guests is a ready audience.');
 }
 // ───────────────────────── 18 Riyadh window
 {
   const s = slide(null, '5 · Closer to home  |  The Riyadh window', 'AlHamra will open into a crowded Riyadh calendar',
     'Family entertainment peaks around school breaks and Eid; Ramadan shifts visits to the evening. Westfield Riyadh may announce its date in the same window.',
-    'Sources: GEA via Saudi Gazette and Gulf News (Riyadh Season 2026); event listings (Six Kings Slam); King Abdulaziz University 2026–27 calendar (indicative only); Saudi Exchange, 17 Dec 2026. Ramadan and Eid dates are astronomical estimates.',
-    'Dates marked “expected” are estimates and must be checked against official calendars before planning. The mid-year break date comes from a university calendar and is indicative for schools only.');
-  const ev = [['21 Oct 2026', 'Riyadh Season opened', '10-week programme announced'], ['27–30 Dec', 'Six Kings Slam', 'Major Riyadh Season event'], ['Early Jan 2027', 'Mid-year break', 'Indicative; confirm with MoE'],
+    'Sources: GEA via Saudi Gazette and Gulf News (Riyadh Season 2026); GEA (Six Kings Slam match days); Ministry of Education 2026–27 calendar (mid-year break); Saudi Exchange, 17 Dec 2026. Ramadan and Eid dates are astronomical estimates.',
+    'Dates marked “expected” (Ramadan, Eid) are estimates and must be checked against official announcements before planning. The mid-year break and Six Kings Slam dates are from the Ministry of Education and GEA.');
+  const ev = [['21 Oct 2026', 'Riyadh Season opened', '10-week programme announced'], ['27, 28 and 30 Dec', 'Six Kings Slam', 'Match days, Riyadh Season'], ['8–16 Jan 2027', 'Mid-year break', 'Classes resume 17 Jan (MoE)'],
     ['~8 Feb 2027', 'Ramadan expected', 'Evening-led visits'], ['~10 Mar 2027', 'Eid al-Fitr expected', 'Peak family holiday']];
   s.addShape(pres.shapes.LINE, { x: X0, y: 2.55, w: W, h: 0, line: { color: K.blue, width: 2.5 }, objectName: 'calendar line' });
   ev.forEach((e, i) => {
@@ -396,8 +397,8 @@ function numbered(s, items, x, y, w, gap) {
     T(s, e[1], { x: x + 0.12, y: 2.93, w: 1.96, h: 0.34, fontSize: 12.5, bold: true, color: K.blue, align: 'center' });
     T(s, e[2], { x: x + 0.12, y: 3.3, w: 1.96, h: 0.5, fontSize: 10.5, color: K.body, align: 'center' });
   });
-  card(s, X0, 4.15, 5.9, 1.9, 'Westfield Riyadh', 'Certificates on 17 Dec; opening date pending. West Riyadh, King Khalid Road; retail-led.', { bodySize: 12.5, accentColor: K.navy });
-  card(s, X0 + 6.13, 4.15, 5.9, 1.9, 'SEVEN AlHamra', 'East Riyadh, Eastern Ring Road (Exit 10); entertainment-led, with world-first IP.', { bodySize: 12.5, accentColor: K.gold });
+  card(s, X0, 4.15, 5.9, 1.9, 'Westfield Riyadh', 'Occupancy and Civil Defense certificates 17 Dec; grand-opening date not announced. West Riyadh, King Khalid Road; retail-led.', { bodySize: 12.5, accentColor: K.navy });
+  card(s, X0 + 6.13, 4.15, 5.9, 1.9, 'SEVEN AlHamra', 'East Riyadh, Eastern Ring Road at King Abdullah Road (Exit 10); entertainment-led, with world-first IP.', { bodySize: 12.5, accentColor: K.gold });
   SO(s, 'Choose the window deliberately: a school break or Eid for families, and ideally not the same week as Westfield Riyadh’s announcement.');
 }
 // ───────────────────────── 19 Adopt / adapt / avoid
@@ -423,7 +424,7 @@ function numbered(s, items, x, y, w, gap) {
   const s = slide(null, '6 · So what for SEVEN AlHamra  |  Launch arc', 'A proposed launch arc for SEVEN AlHamra',
     'Relative to opening day (T). Built from Jeddah’s sequence and the Qiddiya ticketed model; to be adapted once the date is fixed.',
     'Proposed for discussion. Timings are relative and illustrative; they are not commitments.',
-    'Six Flags QC’s six-week gap between announcement and opening is the reference for “announce + book”. Jeddah’s 48-hour paid lead and daily recaps are the reference for the launch week itself.');
+    'Six Flags QC’s 46-day gap between announcement and opening is the reference for “announce + book”. Jeddah’s 48-hour paid lead and daily recaps are the reference for the launch week itself.');
   const ph = [['T−8 to −6 wks', 'Lock and prepare', 'Date, prices and booking page fixed; partners briefed; handles secured; FAQ written.'],
     ['T−6 wks', 'Announce and book', 'Date, prices and booking live together; partner co-posts; creator preview invites.'],
     ['T−2 wks', 'One zone a day', 'Teasers for each of the 10 zones and IP partners; reply desk live.'],
@@ -444,11 +445,11 @@ function numbered(s, items, x, y, w, gap) {
 {
   const s = slide(null, '6 · So what for SEVEN AlHamra  |  Readiness', 'Seven checks before the AlHamra date goes public',
     'Each addresses a gap seen in the Westfield record. Suggested owners in brackets, for confirmation.',
-    'Handle check: Instagram embeds read signed out, 18 Dec 2026; ownership of existing handles not verified.',
-    'On handles: @sevenalhamra did not resolve to a profile on Instagram on 18 Dec, so it appears available; @seven_alhamra exists with no posts and one follower, owner unknown. Worth confirming and securing the preferred variants on every platform before any announcement.');
+    'Handle check: Instagram profiles read signed out, 18 Dec 2026. A signed-out check cannot establish that a handle is claimable.',
+    'On handles: @sevenalhamra showed no visible public profile on Instagram on 18 Dec; availability has to be confirmed in Instagram itself, since a signed-out check cannot establish that a handle is claimable. @seven_alhamra is taken, with no posts visible when checked. Worth confirming and securing the preferred variants on every platform before any announcement.');
   const ck = [['One source of truth', 'Date, hours, prices, age and height rules, prayer rooms, parking and access on one page (Digital).'],
     ['Booking at announcement', 'Tracked links per channel and partner from the first post (Digital, Performance).'],
-    ['Account plan', 'SEVEN accounts, AlHamra handles or both; secure handles: @sevenalhamra appears free, @seven_alhamra is held by an inactive account (Marketing).'],
+    ['Account plan', 'SEVEN accounts, AlHamra handles or both. @sevenalhamra has no visible public profile (confirm availability in Instagram); @seven_alhamra is taken, no posts visible (Marketing).'],
     ['Reply desk', 'Arabic and English, comments and DMs, from the first teaser; FAQ from Westfield’s questions (Marketing, Guest experience).'],
     ['Content bank', 'Real footage of each zone; renders and generative content labelled (Brand, Production).'],
     ['Partner calendar', 'Hasbro, Warner Bros. Discovery, Qiddiya and sister parks; creator briefs with disclosure (Partnerships).'],
@@ -471,7 +472,7 @@ function numbered(s, items, x, y, w, gap) {
     'Kept from the source benchmark for reference.');
   table(s, [['Dimension', 'Jeddah', 'Riyadh'],
     ['Scale and leasing', 'Nearly 96% pre-leased at operational transition; press reported 300+ stores and 90+ luxury brands.', 'Issuer: >220,000 sqm GLA, 300+ stores, 60+ luxury brands, 95% core-mall pre-leasing (incl. heads of terms).'],
-    ['Dining', 'Press: 73 concepts in three zones; Al Mamsha promenade and first-in-city brands; Parker’s, Public and Chipotle at launch.', 'Press: 75 planned concepts in four zones; a later filing says over 80 restaurants and cafés.'],
+    ['Dining', 'Press: 73 restaurants and cafés reported across three zones, opening in phases; Al Mamsha promenade and first-in-city brands; Parker’s, Public and Chipotle at launch.', 'Press: 75 planned concepts in four zones; a later filing says over 80 restaurants and cafés.'],
     ['Entertainment', 'AlJawhara immersive experience; Play-O-City, Muvi and Billy Beez promoted or listed.', 'Announced: Mattel Playland, Sportzlab, AlJawhara, Billy Beez, an adventure park, competitive socialising and Muvi.']],
     { x: X0, y: 1.7, w: W, colW: [2.2, 4.9, 4.93], fontSize: 12.5, rowH: [0.4, 0.95, 0.95, 0.95] });
   band(s, 'TENANT STATUS', 'Leasing figures and tenant announcements do not confirm trading or opening hours.');
@@ -496,9 +497,9 @@ function numbered(s, items, x, y, w, gap) {
   const s = slide(null, 'Appendix  |  Sources and limits', 'What this rests on, and what public data cannot say',
     'The source benchmark links every finding to first-party posts, filings, directories and press. Our additions are listed on the right.',
     'Westfield benchmark source links are preserved in the original document (18 Dec 2026).',
-    'Our additional checks used signed-out public pages only. Several news sites could not be opened from our environment, so their facts are taken from search summaries and cross-checked where possible; treat single-source items (for example AlHamra’s exit number) as indicative.');
+    'Our additional checks used signed-out public pages only. Several news sites could not be opened from our environment, so their facts are taken from search summaries and cross-checked where possible; AlHamra’s location is from SEVEN’s own announcement.');
   card(s, X0, 1.7, 3.88, 3.35, 'Source benchmark', ['City sites, profile metadata, Facebook Page Transparency.', 'First-party posts, dated captures, issuer filings, Arabic and English press.', 'Meta Ad Library and Google Ads Transparency.'], { bodySize: 12 });
-  card(s, X0 + 4.08, 1.7, 3.88, 3.35, 'Our additions, 18 Dec', ['Westfield Instagram, TikTok and Snapchat profiles, and the latest Instagram captions.', 'Arab News, Argaam, Destination KSA, Retail Insight Network (AlHamra and Westfield Riyadh).', 'Qiddiya releases (Six Flags QC, Aquarabia); Riyadh Season and calendar sources.', 'SEVEN / Scene weekly tracker, 3 Dec.'], { bodySize: 12, accentColor: K.gold });
+  card(s, X0 + 4.08, 1.7, 3.88, 3.35, 'Our additions, 18 Dec', ['Westfield Instagram, TikTok and Snapchat profiles, and the latest Instagram captions.', 'SEVEN and PIF announcements; Arab News; Cenomi’s 17 Dec filing; Argaam; Retail Insight Network.', 'Qiddiya releases and SPA (Six Flags QC, Aquarabia); GEA and MoE calendars.', 'SEVEN / Scene weekly tracker, 3 Dec.'], { bodySize: 12, accentColor: K.gold });
   card(s, X0 + 8.16, 1.7, 3.87, 3.35, 'Not knowable from public data', ['Spend, targeting and unique reach.', 'Visits, sales, bookings and redemptions.', 'Reply performance and DMs.', 'Westfield Riyadh’s opening date; AlHamra’s internal plan.'], { bodySize: 12, accentColor: K.red });
   band(s, 'AT THE CUTOFF', 'Jeddah’s final weekend (to 19 Dec) was still ahead. Westfield Riyadh had certificates but no announced date.');
 }
