@@ -1,0 +1,407 @@
+ticker: '4320'
+headline: >-
+  Alandalus leases out malls, office towers and one hotel in Jeddah and Riyadh, mostly through Al-Ahli REIT Fund 1, which it owns 68.7%
+  of and consolidates. Revenue was flat at about SAR 216m in FY2022 and FY2023, rose to SAR 236m in FY2024 when a new Riyadh office tower
+  was let, and grew 24.4% to SAR 212m in 9M 2026 with better occupancy. Profit went the other way: net profit attributable to shareholders
+  of SAR 66.8m in FY2022 became losses of SAR 31.6m in FY2024 and SAR 18.3m in FY2025, as West Jeddah Hospital, a 50% associate, lost
+  money and finance costs doubled. In 9M 2026 it returned to a profit of SAR 27.2m. Net debt was SAR 874m at end-2025, 8.2x calculated
+  EBITDA.
+lfl_basis:
+  definition_used: >-
+    Standard bridge on reported IFRS revenue: mall rents, office rents and hotel income. All of it is earned in Saudi Arabia, so there
+    is no currency or hyperinflation step. The perimeter step is known for FY2025 (the sale of Manafea Al-Andalus, SAR 9.8m of revenue
+    in FY2024). It is open for FY2024, because the first rent of Yassmin Al-Andalus Tower is printed for nine months only. The step for
+    new properties is open in FY2024 and FY2025, because the revenue of the Alandalus Mall expansion is not given.
+  perimeter_changes:
+  - event: Yassmin Al-Andalus Tower, offices in Riyadh, bought
+    date: 2023-Q3
+    effect: No revenue in 2023; let from April 2024, SAR 9.2m in the first nine months of 2024
+    source: 4320_ALANDALUS/2023_Q3_filed2023-11-09.pdf p.12; 4320_ALANDALUS/2024_Q3_filed2024-11-04.pdf p.11
+  - event: Mawared Al-Tamayuz bought for SAR 23.0m, an asset purchase (land lease in Riyadh)
+    date: '2024'
+    effect: No revenue; the Malqa Al-Andalus Tower is being built on the land
+    source: 4320_ALANDALUS/2025_Annual_filed2026-03-12.pdf p.51; 4320_ALANDALUS/2026_Q3_filed2026-11-04.pdf p.9
+  - event: 70% stake in Manafea Al-Andalus (Al Marwah Plaza) sold for SAR 15.0m
+    date: '2025-01-01'
+    effect: Removes SAR 9.8m of FY2024 revenue
+    source: 4320_ALANDALUS/2025_Annual_filed2026-03-12.pdf p.37, p.50
+  capacity_changes:
+  - event: Expansion of Alandalus Mall, Jeddah, completed (SAR 152.5m)
+    date: '2024'
+    effect: Revenue not given
+    source: 4320_ALANDALUS/2024_Annual_filed2025-03-23.pdf p.28
+  - event: Malqa Al-Andalus Tower and a school in Al-Naseem, Riyadh, under construction
+    date: 2025-2026
+    effect: None yet
+    source: 4320_ALANDALUS/2026_Q3_filed2026-11-04.pdf p.9, p.16
+  fx_exposure: >-
+    None. The company reports that all its segments operate in Saudi Arabia; its transactions are mainly in riyals and US dollars.
+  price_volume_support: >-
+    Not determinable. The filings give revenue by segment but no leasable area, rent per square metre, visitor numbers or hotel occupancy.
+    Occupancy is given only as an input to the year-end property valuations of 2024 and 2025.
+  confidence: >-
+    Medium-High for FY2023, FY2025 and 9M 2026; Medium for FY2024, where one quarter of the tower's rent is missing.
+  uncertain: How much of growth since 2024 comes from the mall expansion, and how much from occupancy or rents.
+price_volume:
+- period: FY2023 vs FY2022
+  text: >-
+    Revenue slipped 0.4% to SAR 215m. Malls fell 1.4% to SAR 154m, the hotel rose 8.4% to SAR 15.6m and offices were unchanged at SAR
+    45.8m. The filings give no occupancy or rents and no reason for the changes.
+  basis: disclosed (revenue by segment); growth rates calculated
+  confidence: High for the amounts; no price or volume split
+  source: 4320_ALANDALUS/2023_Annual_filed2024-03-10.pdf p.41-42
+  refs:
+  - 4320-FY2023-REV
+  - 4320-FY2022-REV
+- period: FY2024 vs FY2023
+  text: >-
+    Revenue rose 9.6% to SAR 236m. Offices rose 26.0% to SAR 57.7m: Yassmin Al-Andalus Tower was let from April 2024 on a five-year lease
+    and earned SAR 9.2m by September. The hotel rose 22.8% to SAR 19.1m and malls 3.4% to SAR 159m. The occupancy used to value Alandalus
+    Mall was 87% at end-2024, the year its expansion was completed. Rent due under signed leases was SAR 468m at end-2024 (SAR 433m a
+    year earlier).
+  basis: disclosed (revenue by segment, tower rent for nine months); growth rates calculated
+  confidence: High for the amounts
+  source: >-
+    4320_ALANDALUS/2024_Annual_filed2025-03-23.pdf p.28-29, p.31, p.41; 4320_ALANDALUS/2024_Q3_filed2024-11-04.pdf p.11
+  refs:
+  - 4320-FY2024-REV
+  - 4320-FY2023-REV
+- period: FY2025 vs FY2024
+  text: >-
+    Revenue rose 0.5% to SAR 237m, or 4.9% leaving Manafea out of FY2024 (SAR 226m, we calculate). Malls rose 0.7% to SAR 160m, and 7.4%
+    without Manafea, as the occupancy used to value Alandalus Mall rose to 99% from 87%. Offices rose 6.7% to SAR 61.6m with a full year
+    of Yassmin Al-Andalus Tower. The hotel fell 19.9% to SAR 15.3m; the company points to lower occupancy during renovation.
+  basis: disclosed (revenue by segment, Manafea revenue, occupancy inputs); growth rates calculated
+  confidence: High
+  source: >-
+    4320_ALANDALUS/2025_Annual_filed2026-03-12.pdf p.31, p.37, p.42-43; FY2025 results announcement (Saudi Exchange, 12 March 2026, as
+    republished by Argaam)
+  refs:
+  - 4320-FY2025-REV
+  - 4320-FY2024-REV
+- period: 9M2026 vs 9M2025
+  text: >-
+    Revenue rose 24.4% to SAR 212m: malls 18.5% to SAR 137m, offices 30.6% to SAR 58.1m and the hotel 62.3% to SAR 17.3m. For the first
+    half the company names higher occupancy at Alandalus Mall and Salama Tower, a revised lease for QBIC Plaza and better occupancy at
+    the renovated hotel. It gives no amounts for each.
+  basis: disclosed (revenue by segment); growth rates calculated
+  confidence: High for the amounts; reasons from the announcement only
+  source: >-
+    4320_ALANDALUS/2026_Q3_filed2026-11-04.pdf p.18-19; H1 2026 results announcement (Saudi Exchange, 6 August 2026, as republished by
+    Argaam)
+  refs:
+  - 4320-9M2026-REV
+  - 4320-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: >-
+      Revenue slipped 0.4% while costs rose. Cost of revenue grew 5.1% to SAR 77.5m with higher staff costs, taking the gross margin to
+      64.0% (65.9%). General and administrative expenses rose 15.7% to SAR 48.2m (staff SAR 23.4m against SAR 19.1m) and expected credit
+      losses on rent receivables more than doubled to SAR 11.0m (SAR 4.9m). We calculate operating income down 16.2% to SAR 81.5m (operating
+      margin 37.9%) and EBITDA down 10.0% to SAR 116m (EBITDA margin 53.8%); excluding one-offs EBITDA fell 14.0%. Finance cost rose 59.1%
+      to SAR 52.2m: the company cites higher interest rates, and it borrowed SAR 214m in the year, SAR 143m of it for Yassmin Al-Andalus
+      Tower. The tower earned nothing in 2023. The share of associates' profit was SAR 24.1m (SAR 25.8m). Net profit attributable to shareholders
+      fell 45.5% to SAR 36.4m (ROE 3.4%).
+    source: >-
+      4320_ALANDALUS/2023_Annual_filed2024-03-10.pdf p.9, p.11, p.35, p.38-41; 4320_ALANDALUS/2026_Q3_filed2026-11-04.pdf p.16 (loan amount);
+      4320_ALANDALUS/2024_Q1_filed2024-05-19.pdf p.12
+    refs:
+    - 4320-FY2023-REV
+    - 4320-FY2023-COGS
+    - 4320-FY2023-GP
+    - 4320-FY2023-OPINC
+    - 4320-FY2023-EBITDA_C
+    - 4320-FY2023-FIN_COST
+    - 4320-FY2022-FIN_COST
+    - 4320-FY2023-SHARE_JV
+    - 4320-FY2022-SHARE_JV
+    - 4320-FY2023-NI_ATTR
+  - period: FY2024
+    driver: >-
+      Revenue rose 9.6%, but cost of revenue rose 17.2% to SAR 90.7m: depreciation SAR 40.0m (SAR 33.7m) with a full year of the tower
+      and the finished mall expansion, and services SAR 28.1m (SAR 21.3m). Gross margin fell to 61.5% (64.0%). General and administrative
+      expenses rose 18.9% to SAR 57.3m with staff costs up 37.4%, while expected credit losses fell to SAR 1.9m (SAR 11.0m). The hotel
+      was written down by SAR 8.0m. We calculate operating income down 4.5% to SAR 77.8m (operating margin 33.0%), after that impairment,
+      and EBITDA up 9.2% to SAR 126m (EBITDA margin 53.6%); excluding one-offs EBITDA rose 12.0%. Finance cost rose 30.8% to SAR 68.2m.
+      The larger change was in associates: a loss of SAR 33.9m against a profit of SAR 24.1m. West Jeddah Hospital, in its first year
+      of operation, cost SAR 48.2m and Al-Jawhra Al-Kubra SAR 11.1m; the company attributes the group's loss mainly to them. Shareholders
+      bore a net loss of SAR 31.6m (profit of SAR 36.4m).
+    source: >-
+      4320_ALANDALUS/2024_Annual_filed2025-03-23.pdf p.8, p.10, p.27-28, p.33, p.39; 4320_ALANDALUS/2025_Annual_filed2026-03-12.pdf p.35;
+      FY2024 results announcement (Saudi Exchange, 23 March 2025, as republished by Argaam)
+    refs:
+    - 4320-FY2024-REV
+    - 4320-FY2024-COGS
+    - 4320-FY2024-GP
+    - 4320-FY2024-OPINC
+    - 4320-FY2024-IMPAIR_CF
+    - 4320-FY2024-EBITDA_C
+    - 4320-FY2024-FIN_COST
+    - 4320-FY2024-SHARE_JV
+    - 4320-FY2023-SHARE_JV
+    - 4320-FY2024-NI_ATTR
+    - 4320-FY2023-NI_ATTR
+  - period: FY2025
+    driver: >-
+      Revenue rose 0.5% (4.9% without Manafea) while overheads and credit losses rose. Gross margin was 60.3% (61.5%); the company points
+      to higher costs in the office segment, where cost of revenue rose 24.6% to SAR 20.8m. General and administrative expenses rose 17.8%
+      to SAR 67.5m (staff SAR 38.7m against SAR 32.1m) and expected credit losses to SAR 9.8m (SAR 1.9m). A further SAR 3.0m was written
+      off the hotel, and the sale of Manafea gave a gain of SAR 4.0m. We calculate operating income down 17.2% to SAR 64.5m (operating
+      margin 27.2%) and EBITDA down 15.8% to SAR 106m (EBITDA margin 44.9%); excluding one-offs EBITDA fell 16.5%. Finance cost eased
+      2.2% to SAR 66.7m: lease interest fell to SAR 7.9m (SAR 13.5m) when Manafea's lease left, while borrowing cost rose to SAR 58.8m
+      (SAR 54.8m). Associates lost SAR 11.5m (SAR 33.9m), with West Jeddah Hospital at SAR 29.9m (SAR 48.2m). The net loss attributable
+      to shareholders narrowed to SAR 18.3m.
+    source: >-
+      4320_ALANDALUS/2025_Annual_filed2026-03-12.pdf p.10, p.29, p.34-35, p.40, p.42-43, p.50; FY2025 results announcement (Saudi Exchange,
+      12 March 2026, as republished by Argaam)
+    refs:
+    - 4320-FY2025-REV
+    - 4320-FY2025-GP
+    - 4320-FY2025-OPINC
+    - 4320-FY2025-IMPAIR_CF
+    - 4320-FY2025-EBITDA_C
+    - 4320-FY2025-FIN_COST
+    - 4320-FY2024-FIN_COST
+    - 4320-FY2025-SHARE_JV
+    - 4320-FY2024-SHARE_JV
+    - 4320-FY2025-NI_ATTR
+  - period: 9M2026
+    driver: >-
+      Revenue rose 24.4% and cost of revenue only 6.2% to SAR 72.9m, so gross margin rose to 65.7% (59.8%). General and administrative
+      expenses rose 17.1% to SAR 55.2m and expected credit losses were SAR 5.2m (SAR 4.8m). We calculate operating income up 43.1% to
+      SAR 77.6m (operating margin 36.6%) and EBITDA up 29.5% to SAR 108m (EBITDA margin 50.7%); excluding one-offs, mainly last year's
+      SAR 4.0m gain on Manafea, EBITDA rose 36.0%. The company's own operating profit, which includes associates, rose 117.9% to SAR 90.9m.
+      Associates gave SAR 13.3m (a loss of SAR 8.5m): the loss at West Jeddah Hospital fell to SAR 7.1m (SAR 27.0m) and Hayat Real Estate
+      earned SAR 15.0m (SAR 13.2m). Finance cost fell 7.9% to SAR 46.2m. Net profit attributable to shareholders was SAR 27.2m (a loss
+      of SAR 10.4m). Operating cash flow rose 51.2% to SAR 167m, including SAR 30.6m of dividends from associates (SAR 14.3m).
+    source: >-
+      4320_ALANDALUS/2026_Q3_filed2026-11-04.pdf p.5, p.7, p.14, p.18-19; 9M 2026 results announcement (Saudi Exchange, 3 November 2026,
+      as republished by Argaam)
+    refs:
+    - 4320-9M2026-REV
+    - 4320-9M2026-COGS
+    - 4320-9M2026-GP
+    - 4320-9M2026-OPINC
+    - 4320-9M2026-EBITDA_C
+    - 4320-9M2026-FIN_COST
+    - 4320-9M2026-SHARE_JV
+    - 4320-9M2025-SHARE_JV
+    - 4320-9M2026-NI_ATTR
+    - 4320-9M2025-NI_ATTR
+    - 4320-9M2026-CFO
+    - 4320-9M2025-CFO
+  one_offs:
+  - item: Gain on money-market fund units
+    period: FY2022
+    amount_sar_m: 1.130559
+    line: Other income
+    source: 4320_ALANDALUS/2023_Annual_filed2024-03-10.pdf p.11, 39
+    tax_nci: 'The filings give neither the zakat effect nor the minority share: not determinable, profit kept as reported'
+  - item: Gain on money-market fund units
+    period: FY2023
+    amount_sar_m: 3.751187
+    line: Other income
+    source: 4320_ALANDALUS/2023_Annual_filed2024-03-10.pdf p.11, 35, 39
+    tax_nci: 'The filings give neither the zakat effect nor the minority share: not determinable, profit kept as reported'
+  - item: Release of provisions no longer required
+    period: FY2023
+    amount_sar_m: 2.329847
+    line: Other income
+    source: 4320_ALANDALUS/2023_Annual_filed2024-03-10.pdf p.39
+    tax_nci: 'The filings give neither the zakat effect nor the minority share: not determinable, profit kept as reported'
+  - item: Gain on money-market fund units
+    period: FY2024
+    amount_sar_m: 0.925075
+    line: Other income
+    source: 4320_ALANDALUS/2025_Annual_filed2026-03-12.pdf p.12, 40
+    tax_nci: 'The filings give neither the zakat effect nor the minority share: not determinable, profit kept as reported'
+  - item: Release of provisions no longer required
+    period: FY2024
+    amount_sar_m: 2.704392
+    line: Other income
+    source: 4320_ALANDALUS/2025_Annual_filed2026-03-12.pdf p.40
+    tax_nci: 'The filings give neither the zakat effect nor the minority share: not determinable, profit kept as reported'
+  - item: Gain on selling the 70% stake in Manafea Al-Andalus (Al Marwah Plaza)
+    period: FY2025
+    amount_sar_m: 3.956055
+    line: Gain on disposal of a subsidiary (own line below finance cost)
+    source: 4320_ALANDALUS/2025_Annual_filed2026-03-12.pdf p.10, 50
+    tax_nci: >-
+      The company sold its own 70% stake, so the gain belongs to its shareholders; the zakat effect is not given: not determinable, profit
+      kept as reported
+  - item: Gain on money-market fund units
+    period: FY2025
+    amount_sar_m: 0.018295
+    line: Other income
+    source: 4320_ALANDALUS/2026_Q3_filed2026-11-04.pdf p.15
+    tax_nci: 'The filings give neither the zakat effect nor the minority share: not determinable, profit kept as reported'
+  - item: Gain on selling the 70% stake in Manafea Al-Andalus (Al Marwah Plaza)
+    period: 9M2025
+    amount_sar_m: 3.956055
+    line: Gain on disposal of a subsidiary (own line below finance cost)
+    source: 4320_ALANDALUS/2026_Q3_filed2026-11-04.pdf p.5, 21
+    tax_nci: >-
+      The company sold its own 70% stake, so the gain belongs to its shareholders; the zakat effect is not given: not determinable, profit
+      kept as reported
+  - item: Gain on money-market fund units
+    period: 9M2026
+    amount_sar_m: 0.221846
+    line: Other income
+    source: 4320_ALANDALUS/2026_Q3_filed2026-11-04.pdf p.7, 15
+    tax_nci: 'The filings give neither the zakat effect nor the minority share: not determinable, profit kept as reported'
+  - item: Loss on disposal of property and equipment
+    period: 9M2026
+    amount_sar_m: 0.253119
+    line: Operating costs (line not stated)
+    source: 4320_ALANDALUS/2026_Q3_filed2026-11-04.pdf p.7
+    tax_nci: 'The filings give neither the zakat effect nor the minority share: not determinable, profit kept as reported'
+developments:
+- date: 2023-Q3
+  category: M&A
+  text: >-
+    Bought Yassmin Al-Andalus Tower, an office building in Riyadh (carried at SAR 204m), with a seven-year loan of SAR 143m from Saudi
+    Awwal Bank. It was let from April 2024 on a five-year lease worth SAR 114m including value added tax.
+  source: >-
+    4320_ALANDALUS/2023_Q3_filed2023-11-09.pdf p.12; 4320_ALANDALUS/2024_Q3_filed2024-11-04.pdf p.11; 4320_ALANDALUS/2023_Annual_filed2024-03-10.pdf
+    p.38; 4320_ALANDALUS/2026_Q3_filed2026-11-04.pdf p.16
+- date: '2024'
+  category: event
+  text: >-
+    West Jeddah Hospital, a 50% associate, opened at the end of the first quarter. The company put in SAR 102m of extra capital and guaranteed
+    up to SAR 767m of its bank loans, 81% of the company's own equity at end-2025.
+  source: >-
+    4320_ALANDALUS/2024_Annual_filed2025-03-23.pdf p.32; 4320_ALANDALUS/2025_Annual_filed2026-03-12.pdf p.33; 9M 2024 results announcement
+    (Saudi Exchange, 4 November 2024, as republished by Argaam)
+- date: '2024'
+  category: capacity
+  text: Completed the expansion of Alandalus Mall in Jeddah (SAR 153m).
+  source: 4320_ALANDALUS/2024_Annual_filed2025-03-23.pdf p.28
+- date: '2024'
+  category: M&A
+  text: >-
+    Bought Mawared Al-Tamayuz for SAR 23.0m to secure leases on six plots in Riyadh; the Malqa Al-Andalus Tower is being built there.
+  source: >-
+    4320_ALANDALUS/2024_Annual_filed2025-03-23.pdf p.28; 4320_ALANDALUS/2025_Annual_filed2026-03-12.pdf p.51; 4320_ALANDALUS/2026_Q3_filed2026-11-04.pdf
+    p.9
+- date: '2025-02-27'
+  category: M&A
+  text: >-
+    Sold its 70% stake in Manafea Al-Andalus (Al Marwah Plaza) to Saudi Tourism Development Company, which already owned the rest, for
+    SAR 15.0m with effect from 1 January 2025.
+  source: >-
+    4320_ALANDALUS/2025_Annual_filed2026-03-12.pdf p.50; company announcement, as republished by Argaam (29 June 2025)
+- date: '2025'
+  category: capacity
+  text: >-
+    Renovated the Alandalus Mall hotel, now DoubleTree by Hilton: SAR 28.4m of work in progress at end-2025. Hotel revenue fell 19.9%
+    in FY2025 and rose 62.3% in 9M 2026.
+  source: >-
+    4320_ALANDALUS/2025_Annual_filed2026-03-12.pdf p.29, p.42-43; 4320_ALANDALUS/2026_Q3_filed2026-11-04.pdf p.9, p.18-19; FY2025 results
+    announcement (Saudi Exchange, 12 March 2026, as republished by Argaam)
+- date: '2025'
+  category: financing
+  text: Extended the main mall and hotel loan, due in July 2026, to July 2029. Its limit is SAR 760m.
+  source: 4320_ALANDALUS/2024_Annual_filed2025-03-23.pdf p.38; 4320_ALANDALUS/2025_Annual_filed2026-03-12.pdf p.39
+- date: '2026-07-05'
+  category: capacity
+  text: >-
+    Bought land in Al-Naseem, Riyadh, for SAR 23.7m to build a school leased to Ajyal Private Schools, with an eight-year loan of up to
+    SAR 48.0m (SAR 18.9m drawn at 30 September 2026).
+  source: 4320_ALANDALUS/2026_Q2_filed2026-08-06.pdf p.22; 4320_ALANDALUS/2026_Q3_filed2026-11-04.pdf p.16
+- date: '2026'
+  category: financing
+  text: >-
+    Took a one-year credit line of SAR 35.0m, secured by giving up cash dividends up to the amount of the line. No dividend was paid to
+    the company's shareholders in 9M 2026 (SAR 46.7m in 9M 2025).
+  source: 4320_ALANDALUS/2026_Q3_filed2026-11-04.pdf p.7, p.16, p.22
+- date: '2026-10-19'
+  category: M&A
+  text: >-
+    After the period end, a subsidiary bought logistics land in Al Mashael, Riyadh, for SAR 83.8m, with SAR 71.3m of short-term borrowing.
+  source: 4320_ALANDALUS/2026_Q3_filed2026-11-04.pdf p.22
+what_it_means:
+  improved: >-
+    In 9M 2026 all three segments grew and calculated EBITDA excluding one-offs rose 36.0%. The loss at West Jeddah Hospital fell to SAR
+    7.1m from SAR 27.0m, and associates as a whole returned to profit. Offices, which made losses in the segment note from FY2023 to FY2025
+    after finance costs, earned SAR 11.4m.
+  weakened: >-
+    Overheads have grown faster than revenue: general and administrative expenses rose 62.2% from FY2022 to FY2025 against revenue growth
+    of 9.7%. Finance costs doubled over the same time. Net debt / EBITDA rose from 4.4x in FY2022 to 8.2x in FY2025.
+  why: >-
+    Interest used up the whole operating result in FY2025: finance cost was SAR 66.7m against calculated operating income of SAR 64.5m.
+    Results also move with associates the company does not control, above all one hospital whose loans it guarantees.
+  uncertain: >-
+    Whether the hospital's losses keep shrinking is not known. The FY2024 and FY2025 annuals and the 2026 interim describe the loan covenants
+    but do not say whether they were met. The company gives no breakdown of the nine-month growth between occupancy, rents and the new
+    mall space.
+confidence_overall: Medium-High
+data_notes:
+- >-
+  Al-Ahli REIT Fund 1 is a listed fund, 68.73% owned and fully consolidated. It owns Alandalus Mall, the hotel, Salama Tower and QBIC
+  Plaza, and had SAR 197m of revenue in FY2025, 83.0% of the group's (FY2025 annual p.15, p.37). It is also a listed REIT in its own right,
+  so figures for this sector and for listed REITs must not be added together. Since Manafea left, the whole minority share of profit belongs
+  to the fund's other unitholders.
+- >-
+  Property spending, impairments, finance income and some borrowing and lease balances were read from the PDF statements, because the
+  exchange's data file has no value or only part of the balance.
+- >-
+  Associates: the company's own operating profit includes its share of associates and leaves out the gain on selling Manafea. Ours is
+  the other way round, so the two differ: SAR 64.5m against SAR 51.9m in FY2025, and SAR 77.8m against SAR 47.5m in FY2024. Finance income
+  is also outside ours in the full years.
+- >-
+  Share of associates by company, FY2024, FY2025 and 9M 2026: West Jeddah Hospital SAR -48.2m, -29.9m and -7.1m; Hayat Real Estate SAR
+  20.8m, 16.5m and 15.0m; Al Aswaq Al Mutatawerah SAR 4.9m, 9.3m and 6.6m; Al-Jawhra Al-Kubra SAR -11.1m, -6.6m and -0.9m; others below
+  SAR 1m each.
+- >-
+  Guarantee: the associates note says the group guaranteed up to SAR 767m of West Jeddah Hospital's bank facilities (FY2025 annual p.33).
+  The commitments note says there are no contingent liabilities (p.51). We report both; the guarantee is not in net debt.
+- >-
+  Yassmin Al-Andalus Tower: the 2024 interims print its rent, SAR 9.2m for April to September 2024 and nothing before April (2024 third-quarter
+  interim p.11). The annuals do not give a figure. Office revenue was SAR 45.8m in 2021, 2022 and 2023, the same to the riyal.
+- >-
+  Calculated EBITDA excluding one-offs (we calculate): SAR 127m (FY2022), 110m (FY2023), 123m (FY2024), 102m (FY2025), 79.2m (9M 2025)
+  and 108m (9M 2026). Impairments are outside calculated EBITDA: a reversal of SAR 1.8m in FY2022 and charges on the hotel of SAR 8.0m
+  in FY2024 and SAR 3.0m in FY2025. They are inside calculated operating income.
+- >-
+  Expected credit losses on rent receivables stay in calculated EBITDA: SAR 4.9m, 11.0m, 1.9m and 9.8m in FY2022 to FY2025, and SAR 4.8m
+  and 5.2m in 9M 2025 and 9M 2026.
+- >-
+  The interims do not print finance income. Other income was SAR 2.6m in 9M 2025 and SAR 2.0m in 9M 2026 in total, so nine-month operating
+  income and EBITDA may be up to that much higher than on the full-year basis. FY2025 other income also holds SAR 1.3m that is not explained
+  and stays in operating income.
+- >-
+  All finance costs paid are in financing cash flow. Free cash flow (operating cash flow less capex, before deducting lease cash flows
+  classified in financing) is therefore before interest: SAR 67.4m, -122m, 78.8m, 101m, 80.4m and 84.2m in FY2022, FY2023, FY2024, FY2025,
+  9M 2025 and 9M 2026. Free cash flow after deducting lease cash flows classified in financing was SAR 45.5m, -138m, 60.2m, 90.8m, 73.1m
+  and 75.7m. After also deducting interest paid on borrowings (SAR 20.9m, 40.2m, 59.2m, 59.4m, 48.5m and 45.5m) we calculate SAR 24.6m,
+  -178m, 1.0m, 31.4m, 24.7m and 30.2m.
+- >-
+  Lease payments of SAR 21.9m, 16.2m, 18.6m and 10.6m in FY2022 to FY2025 include lease interest of SAR 12.0m, 11.6m, 11.8m and 5.5m,
+  also in financing cash flow.
+- >-
+  Property spending in FY2024 is SAR 63.3m: SAR 40.3m of additions to investment property and SAR 23.0m paid for Mawared Al-Tamayuz, which
+  the cash flow statement shows as an addition to right-of-use assets. FY2023 (SAR 273m) is mainly the tower and the mall expansion. The
+  spending is in investing cash flow and is deducted in free cash flow.
+- >-
+  Dividends received from associates are inside operating cash flow: SAR 31.8m, 25.0m, 24.3m and 29.3m in FY2022 to FY2025, SAR 14.3m
+  in 9M 2025 and SAR 30.6m in 9M 2026.
+- >-
+  Borrowing costs of SAR 2.4m, 8.2m and 6.1m were capitalised on the mall expansion in 2022, 2023 and 2024, and none in 2025.
+- >-
+  Investment property is carried at cost. Disclosed fair value was SAR 1,900m, 2,330m, 2,371m and 2,346m at the ends of 2022 to 2025,
+  against carrying amounts of SAR 1,003m, 1,324m, 1,374m and 1,322m. From 2023 both include leased land, and the fair values include the
+  lease liability (SAR 56.3m in 2025). The FY2023 annual first gave SAR 2,200m for 2023 and a carrying amount of SAR 1,253m without leased
+  land. The fund's properties are counted in full, before the minority share.
+- >-
+  Borrowings at end-2025: SAR 63.2m falls due within a year and SAR 987m in one to five years, before discounting. A rise of one percentage
+  point in interest rates would cost SAR 8.8m a year (FY2025 annual p.46, p.48). The company said it met its covenants in 2023.
+- >-
+  Short-term deposits at end-2024 are SAR 40.3m of Murabaha deposits, which matured in 2025. Money-market fund units are not counted in
+  net debt: SAR 40.0m at end-2021, SAR 81.1m at end-2022 and SAR 10.0m at 30 September 2026. With them, net debt at end-2022 would be
+  SAR 489m, 3.8x calculated EBITDA instead of 4.4x (we calculate).
+- >-
+  FY2023 fund gains of SAR 3.8m follow the cash flow statement; the notes say SAR 1.6m of that came from Murabaha deposits. The auditor
+  changed from KPMG to EY for FY2025; all opinions are unmodified. The filings show no restatement of a headline figure. The company says
+  none of its land in Riyadh is subject to white land fees (9M 2025 results announcement, Saudi Exchange, 6 November 2025, as republished
+  by Argaam).
