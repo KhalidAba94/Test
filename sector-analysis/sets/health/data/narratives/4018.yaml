@@ -1,0 +1,403 @@
+ticker: '4018'
+headline: Almoosa Health, which runs a hospital, a rehabilitation centre and pharmacies in Al-Ahsa and listed in January 2025, grew revenue 20.2% a year from SAR 816m in FY2022 to SAR 1,416m in FY2025 and
+  12.6% in 9M 2026, with rehabilitation revenue rising from SAR 56.8m in FY2023 to SAR 181m in FY2025; fair-value changes on interest-rate derivatives (a SAR 45.1m loss in FY2024, a SAR 36.2m gain in FY2025
+  and a SAR 104m loss in 9M 2026) drive the swings in profit, and spending on two new hospitals took debt back to SAR 1,518m by September 2026.
+lfl_basis:
+  definition_used: 'Standard bridge on IFRS revenue. Almoosa is a single Saudi company with branches and no consolidated subsidiaries, so reported growth is organic: there is no perimeter, FX or hyperinflation
+    step in any comparison. FY2022 comes from the FY2023 annual comparatives (scanned; the archive has no FY2022 annual). The derivative restatement (FY2025 annual note 35, 2026 Q3 note 20) changed profit
+    and equity but not revenue. New capacity: the rehabilitation centre (branch registered 31 August 2022; revenue 56.8 in FY2023, 118.5 in FY2024, 180.9 in FY2025) and clinics opened in leased buildings
+    in Al Khobar and Al Hufuf in 2025; the filings give no opening dates, so the new_capacity steps are not determinable and the rehabilitation segment is shown as a sensitivity.'
+  perimeter_changes:
+  - event: Oryx Isotopes Company, 25% associate (7.8 transferred from property and equipment)
+    date: '2024'
+    effect: 'none: equity-accounted, no revenue consolidated'
+    source: 4018_ALMOOSA/2024_Annual_filed2025-03-02.pdf p.40
+  - event: Specialised Eye Company, 100% subsidiary incorporated 9 April 2026; not consolidated (investment 0.1; management says not material)
+    date: '2026-04-09'
+    effect: none identified
+    source: 4018_ALMOOSA/2026_Q3_filed2026-11-10.pdf p.10
+  capacity_changes:
+  - event: Rehabilitation and long-term care centre, Al-Ahsa (branch registered 31 August 2022; built with a 480 loan signed in 2022)
+    date: 2022-2023
+    effect: 'Segment revenue 56.8 (FY2023), 118.5 (FY2024), 180.9 (FY2025); 123.0 (9M2025), 162.1 (9M2026). Opening date and beds not given: new_capacity not determinable. Excluding the segment, growth
+      was 17.5% (FY2024), 14.0% (FY2025) and 9.9% (9M2026), and 13.0% in FY2023 if FY2022 rehabilitation revenue was nil (we calculate).'
+    source: 4018_ALMOOSA/2023_Annual_filed2025-01-08.pdf p.11, p.32; 4018_ALMOOSA/2024_Annual_filed2025-03-02.pdf p.50; 4018_ALMOOSA/2025_Annual_filed2026-03-31.pdf p.47; 4018_ALMOOSA/2026_Q3_filed2026-11-10.pdf
+      p.16
+  - event: Clinics in leased buildings in Al Khobar and Al Hufuf
+    date: '2025'
+    effect: Right-of-use additions 80.4; revenue not given
+    source: 4018_ALMOOSA/2025_Annual_filed2026-03-31.pdf p.11, p.35
+  - event: Al Hofuf hospital (completion expected 2027) and Al Khobar hospital (2028) under construction
+    date: '2026'
+    effect: No revenue yet; capital work in progress 1,421.7 at 30 September 2026
+    source: 4018_ALMOOSA/2026_Q3_filed2026-11-10.pdf p.13
+  fx_exposure: 'None: all revenue is generated in Saudi Arabia and all operating assets are there.'
+  price_volume_support: Not determinable. The filings give revenue by service line (medical services, pharmaceuticals, rehabilitation), by segment (hospital, rehabilitation centre, pharmacy) and volume
+    discounts to insurers (refund liability additions), but no beds, visits, admissions or occupancy; the impairment-test note mentions capacity and occupancy without figures.
+  confidence: 'Medium: no perimeter changes, but the rehabilitation centre and new clinics cannot be separated from like-for-like growth.'
+  uncertain: When the rehabilitation centre opened and its beds; revenue of the new clinics; how much of the pharmacy growth reflects price rather than volume.
+price_volume:
+- period: FY2023 vs FY2022
+  text: Revenue rose SAR 163m (20.0%) to SAR 979m. The company reports medical services revenue of SAR 792m (SAR 661m) and pharmaceuticals SAR 187m (SAR 155m). The FY2024 annual shows rehabilitation centre
+    revenue of SAR 56.8m in FY2023; no FY2022 figure is given. Volume discounts to insurers added to the refund liability were SAR 31.0m (SAR 21.5m).
+  basis: disclosed (service lines); price/volume split not determinable
+  confidence: High for the amounts (scanned pages, OCR); the split is not determinable
+  source: 4018_ALMOOSA/2023_Annual_filed2025-01-08.pdf p.37; 4018_ALMOOSA/2024_Annual_filed2025-03-02.pdf p.50
+  refs:
+  - 4018-FY2023-REV
+  - 4018-FY2022-REV
+- period: FY2024 vs FY2023
+  text: 'Revenue rose SAR 223m (22.8%) to SAR 1,202m: hospital SAR 826m (SAR 735m), rehabilitation centre SAR 119m (SAR 56.8m) and pharmacy SAR 258m (SAR 187m). The company reports that 98% of receivables
+    are due from government and insurance entities.'
+  basis: disclosed (segments); split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 4018_ALMOOSA/2024_Annual_filed2025-03-02.pdf p.32, p.50
+  refs:
+  - 4018-FY2024-REV
+  - 4018-FY2023-REV
+- period: FY2025 vs FY2024
+  text: 'Revenue rose SAR 214m (17.8%) to SAR 1,416m: hospital SAR 918m (SAR 826m), rehabilitation centre SAR 181m (SAR 119m) and pharmacy SAR 318m (SAR 258m). Volume discounts added to the refund liability
+    rose to SAR 55.0m (SAR 39.2m).'
+  basis: disclosed (segments); split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 4018_ALMOOSA/2025_Annual_filed2026-03-31.pdf p.37, p.47
+  refs:
+  - 4018-FY2025-REV
+  - 4018-FY2024-REV
+- period: 9M2026 vs 9M2025
+  text: 'Revenue rose SAR 129m (12.6%) to SAR 1,157m: medical services SAR 737m (SAR 675m), rehabilitation SAR 162m (SAR 123m) and pharmaceuticals SAR 259m (SAR 231m).'
+  basis: disclosed (service lines and segments); split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 4018_ALMOOSA/2026_Q3_filed2026-11-10.pdf p.16, p.21-22
+  refs:
+  - 4018-9M2026-REV
+  - 4018-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: Revenue rose 20.0% to SAR 979m, with SAR 56.8m from the rehabilitation centre. Cost of revenue rose 16.5%, so gross profit rose 28.4% to SAR 307m; gross margin 31.4% (29.3%). Human Resources
+      Development Fund support was SAR 8.8m (SAR 11.4m) and expected credit losses SAR 3.9m (a release of SAR 0.2m). Our operating income rose 80.7% to SAR 128m; operating margin 13.1% (8.7%). Calculated
+      EBITDA rose 50.3% to SAR 194m, EBITDA margin 19.8% (15.8%); excluding one-offs (a SAR 1.9m swap loss inside FY2022 operating profit and small disposal gains) we calculate a rise of 47.9%. Finance
+      cost rose to SAR 26.4m (SAR 15.4m) while SAR 51.7m (SAR 14.9m) of borrowing costs were capitalised into the rehabilitation centre. Profit rose 92.4% to SAR 98.1m; net margin 10.0%; ROE 15.1%. Operating
+      cash flow was SAR 40.1m and capital spending SAR 417m, so free cash flow was -SAR 377m; debt rose to SAR 1,213m and net debt to SAR 1,203m, 6.2x EBITDA. The company also paid a SAR 60.1m advance for
+      land, then distributed to shareholders within a SAR 93.5m non-cash dividend.
+    source: 4018_ALMOOSA/2023_Annual_filed2025-01-08.pdf p.8-10, p.26, p.37-38 (scanned, OCR); 4018_ALMOOSA/2024_Annual_filed2025-03-02.pdf p.9, p.50
+    refs:
+    - 4018-FY2023-REV
+    - 4018-FY2023-COGS
+    - 4018-FY2023-GP
+    - 4018-FY2023-OPINC
+    - 4018-FY2023-EBITDA_C
+    - 4018-FY2023-EBITDA_U
+    - 4018-FY2023-FIN_COST
+    - 4018-FY2023-NI_ATTR
+    - 4018-FY2023-CFO
+    - 4018-FY2023-CAPEX
+    - 4018-FY2023-FCF
+    - 4018-FY2023-DEBT
+    - 4018-FY2023-NET_DEBT
+    - 4018-FY2022-GP
+    - 4018-FY2022-OPINC
+    - 4018-FY2022-EBITDA_C
+  - period: FY2024
+    driver: Figures are as restated in the FY2025 annual. Revenue rose 22.8% to SAR 1,202m, with the rehabilitation centre doubling to SAR 119m. Cost of revenue rose 23.6%, so gross profit rose 21.1% to
+      SAR 372m; gross margin 30.9% (31.4%). Segment gross profit fell at the rehabilitation centre to SAR 29.5m (SAR 36.0m) and at the pharmacy to SAR 28.6m (SAR 30.7m), and rose at the hospital to SAR
+      314m (SAR 240m). HRDF support was SAR 12.7m and expected credit losses SAR 4.4m. Our operating income rose 10.7% to SAR 142m; operating margin 11.8%, after the restated SAR 45.1m fair-value loss on
+      swaps and collars, which the company shows below its operating profit of SAR 187m. Calculated EBITDA rose 16.0% to SAR 225m, EBITDA margin 18.7% (19.8%); excluding one-offs, mainly that derivative
+      loss, we calculate SAR 271m, up 39.5%. Finance cost rose to SAR 85.3m (SAR 26.4m); capitalised borrowing costs fell to SAR 21m (SAR 51.7m), and the company reports finance charges of SAR 39.7m (SAR
+      1.4m) in the rehabilitation segment, which lost SAR 38.1m before zakat. Profit fell 49.7% to SAR 49.4m (SAR 94.4m as first reported); net margin 4.1%; ROE 7.7%. Operating cash flow was SAR 140m and
+      capital spending SAR 220m (both restated), so free cash flow was -SAR 80m; net debt was SAR 1,315m, 5.8x EBITDA.
+    source: 4018_ALMOOSA/2025_Annual_filed2026-03-31.pdf p.8, p.10, p.47-49; 4018_ALMOOSA/2024_Annual_filed2025-03-02.pdf p.9, p.11, p.29, p.50
+    refs:
+    - 4018-FY2024-REV
+    - 4018-FY2024-COGS
+    - 4018-FY2024-GP
+    - 4018-FY2024-OPINC
+    - 4018-FY2024-EBITDA_C
+    - 4018-FY2024-EBITDA_U
+    - 4018-FY2024-FIN_COST
+    - 4018-FY2024-SHARE_JV
+    - 4018-FY2024-NI_ATTR
+    - 4018-FY2024-CFO
+    - 4018-FY2024-CAPEX
+    - 4018-FY2024-FCF
+    - 4018-FY2024-NET_DEBT
+    - 4018-FY2023-GP
+    - 4018-FY2023-EBITDA_C
+  - period: FY2025
+    driver: 'Revenue rose 17.8% to SAR 1,416m: hospital +11.1%, rehabilitation centre +52.6% and pharmacy +23.1% (we calculate). Gross profit rose 20.7% to SAR 449m; gross margin 31.7% (30.9%), as pharmacy
+      gross profit rose to SAR 92.9m (SAR 28.6m) and rehabilitation to SAR 49.5m (SAR 29.5m) while the hospital''s fell to SAR 306m (SAR 314m). HRDF support rose to SAR 16.6m and expected credit losses
+      to SAR 6.8m. Our operating income rose 80.1% to SAR 256m; operating margin 18.0%. It includes a SAR 36.2m derivative gain, a SAR 6.4m loss on fund investments and SAR 1.1m of IPO costs. Calculated
+      EBITDA rose 56.2% to SAR 352m, EBITDA margin 24.8% (18.7%); excluding one-offs we calculate SAR 323m, up 19.4%. Finance cost fell to SAR 24.0m (SAR 85.3m) after the company repaid SAR 737m of loans;
+      SAR 31m of borrowing costs were capitalised. Finance income from deposits and sukuk was SAR 8.6m, and zakat of SAR 4.2m was after a SAR 3.8m credit for prior years. Profit rose 379.3% to SAR 237m;
+      net margin 16.7%; ROE 18.5%. The January 2025 IPO raised SAR 1,182m, lifting equity to SAR 1,924m. Operating cash flow was SAR 181m and capital spending SAR 531m, so free cash flow was -SAR 350m;
+      dividends paid were SAR 86.4m. Debt fell to SAR 726m and net debt to SAR 774m, 2.2x EBITDA.'
+    source: 4018_ALMOOSA/2025_Annual_filed2026-03-31.pdf p.8-11, p.28, p.31-32, p.35, p.37-39, p.46-47
+    refs:
+    - 4018-FY2025-REV
+    - 4018-FY2025-COGS
+    - 4018-FY2025-GP
+    - 4018-FY2025-OPINC
+    - 4018-FY2025-EBITDA_C
+    - 4018-FY2025-EBITDA_U
+    - 4018-FY2025-FIN_COST
+    - 4018-FY2025-FIN_INC
+    - 4018-FY2025-ZAKAT_TAX
+    - 4018-FY2025-NI_ATTR
+    - 4018-FY2025-TE
+    - 4018-FY2025-CFO
+    - 4018-FY2025-CAPEX
+    - 4018-FY2025-FCF
+    - 4018-FY2025-DEBT
+    - 4018-FY2025-NET_DEBT
+    - 4018-FY2024-GP
+    - 4018-FY2024-EBITDA_C
+    - 4018-FY2024-NI_ATTR
+  - period: 9M2026
+    driver: Comparisons are with the restated 9M2025. Revenue rose 12.6% to SAR 1,157m, with rehabilitation up to SAR 162m (SAR 123m). Cost of revenue rose 14.6%, so gross profit rose 8.1% to SAR 355m;
+      gross margin 30.7% (31.9%). G&A expenses rose to SAR 182m (SAR 152m), expected credit losses to SAR 10.3m (SAR 2.7m), and HRDF support fell to SAR 7.4m (SAR 9.6m). The company reports operating profit
+      of SAR 157m (SAR 163m); the rehabilitation segment earned SAR 12.5m against a loss of SAR 7.9m. Our operating income fell 76.4% to SAR 49.2m; operating margin 4.2% (20.2%). It includes a SAR 104m
+      loss on derivatives against a SAR 46.5m gain in 9M2025. Calculated EBITDA fell 53.1% to SAR 130m, EBITDA margin 11.2% (27.0%); excluding one-offs we calculate SAR 236m against SAR 234m, up 1.0%. Finance
+      cost was SAR 19.8m (SAR 16.4m) after capitalising SAR 40.9m (SAR 19.7m) of borrowing costs; finance income was SAR 4.5m (SAR 7.8m). Profit fell 84.9% to SAR 30.3m; net margin 2.6%; ROE 2.1% (annualised).
+      Operating cash flow fell to SAR 67.4m (SAR 133m) and capital spending doubled to SAR 844m (SAR 423m), mainly the Al Khobar and Al Hofuf hospitals, so free cash flow was -SAR 776m. New loans of SAR
+      851m took debt to SAR 1,518m and net debt to SAR 1,562m, 9.0x annualised calculated EBITDA.
+    source: 4018_ALMOOSA/2026_Q3_filed2026-11-10.pdf p.6, p.8 (scanned, OCR), p.13, p.16-17, p.21-23
+    refs:
+    - 4018-9M2026-REV
+    - 4018-9M2026-COGS
+    - 4018-9M2026-GP
+    - 4018-9M2026-OPINC
+    - 4018-9M2026-EBITDA_C
+    - 4018-9M2026-EBITDA_U
+    - 4018-9M2026-FIN_COST
+    - 4018-9M2026-FIN_INC
+    - 4018-9M2026-NI_ATTR
+    - 4018-9M2026-CFO
+    - 4018-9M2026-CAPEX
+    - 4018-9M2026-FCF
+    - 4018-9M2026-DEBT
+    - 4018-9M2026-NET_DEBT
+    - 4018-9M2025-GP
+    - 4018-9M2025-OPINC
+    - 4018-9M2025-EBITDA_C
+    - 4018-9M2025-NI_ATTR
+    - 4018-9M2025-CFO
+    - 4018-9M2025-CAPEX
+  one_offs:
+  - item: Loss on derivative financial instruments (interest rate swaps, fair-value change)
+    period: FY2022
+    amount_sar_m: 1.909508
+    direction: loss
+    line: Inside the company's operating profit (FY2023 annual); inside our operating income
+    source: 4018_ALMOOSA/2023_Annual_filed2025-01-08.pdf p.8, 35
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: Gain on disposal of property and equipment
+    period: FY2022
+    amount_sar_m: 0.0275
+    direction: gain
+    line: Other income; inside our operating income
+    source: 4018_ALMOOSA/2023_Annual_filed2025-01-08.pdf p.38
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: Gain on disposal of property and equipment
+    period: FY2023
+    amount_sar_m: 0.328448
+    direction: gain
+    line: Other income; inside our operating income
+    source: 4018_ALMOOSA/2023_Annual_filed2025-01-08.pdf p.38, 10
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: Loss on derivative financial instruments (fair-value change, restated)
+    period: FY2024
+    amount_sar_m: 45.070604
+    direction: loss
+    line: Separate line below the company's operating profit and above profit before zakat; inside our operating income
+    source: 4018_ALMOOSA/2025_Annual_filed2026-03-31.pdf p.8, 48-49
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: Gain on disposal of property and equipment
+    period: FY2024
+    amount_sar_m: 0.110054
+    direction: gain
+    line: Other income; inside our operating income
+    source: 4018_ALMOOSA/2025_Annual_filed2026-03-31.pdf p.38
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: Loss on derecognition of lease agreement (right-of-use asset and lease liability)
+    period: FY2024
+    amount_sar_m: 0.300086
+    direction: loss
+    line: Line not named; cash-flow add-back above profit before zakat; inside our operating income
+    source: 4018_ALMOOSA/2024_Annual_filed2025-03-02.pdf p.11, 49
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: Gain on derivative financial instruments (fair-value change)
+    period: FY2025
+    amount_sar_m: 36.200903
+    direction: gain
+    line: Separate line below the company's operating profit and above profit before zakat; inside our operating income
+    source: 4018_ALMOOSA/2025_Annual_filed2026-03-31.pdf p.8
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: Loss on investments (mutual and murabaha funds at FVTPL)
+    period: FY2025
+    amount_sar_m: 6.361936
+    direction: loss
+    line: Other expenses - loss on investments, below the company's operating profit; inside our operating income
+    source: 4018_ALMOOSA/2025_Annual_filed2026-03-31.pdf p.8, 38
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: IPO related cost charged to profit or loss
+    period: FY2025
+    amount_sar_m: 1.141419
+    direction: loss
+    line: Other expenses - IPO related cost, inside the company's operating profit; inside our operating income
+    source: 4018_ALMOOSA/2025_Annual_filed2026-03-31.pdf p.8, 38
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: Gain on disposal of property and equipment
+    period: FY2025
+    amount_sar_m: 0.215464
+    direction: gain
+    line: Other income; inside our operating income
+    source: 4018_ALMOOSA/2025_Annual_filed2026-03-31.pdf p.38
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: Gain on derivative financial instruments (fair-value change, restated)
+    period: 9M2025
+    amount_sar_m: 46.497458
+    direction: gain
+    line: Separate line below the company's operating profit and above profit before zakat; inside our operating income
+    source: 4018_ALMOOSA/2026_Q3_filed2026-11-10.pdf p.6, 23
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: Loss on investments (funds at FVTPL)
+    period: 9M2025
+    amount_sar_m: 1.808836
+    direction: loss
+    line: Other expenses - loss on investments, below the company's operating profit; inside our operating income
+    source: 4018_ALMOOSA/2026_Q3_filed2026-11-10.pdf p.6, 14
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: IPO related cost charged to profit or loss
+    period: 9M2025
+    amount_sar_m: 1.141632
+    direction: loss
+    line: Other expenses - IPO related cost, inside the company's operating profit; inside our operating income
+    source: 4018_ALMOOSA/2026_Q3_filed2026-11-10.pdf p.6
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: Gain on disposal of property and equipment
+    period: 9M2025
+    amount_sar_m: 0.04576
+    direction: gain
+    line: Other income; inside our operating income
+    source: 4018_ALMOOSA/2026_Q3_filed2026-11-10.pdf p.17
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: Loss on derivative financial instruments (fair-value change)
+    period: 9M2026
+    amount_sar_m: 104.204121
+    direction: loss
+    line: Separate line below the company's operating profit and above profit before zakat; inside our operating income
+    source: 4018_ALMOOSA/2026_Q3_filed2026-11-10.pdf p.6, 15
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: Loss on investments (unrealised loss on mutual funds at FVTPL)
+    period: 9M2026
+    amount_sar_m: 3.464529
+    direction: loss
+    line: Other expenses - loss on investments, below the company's operating profit; inside our operating income
+    source: 4018_ALMOOSA/2026_Q3_filed2026-11-10.pdf p.6, 14
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: Loss on sale of sukuk investment
+    period: 9M2026
+    amount_sar_m: 0.2
+    direction: loss
+    line: Line not named; cash-flow add-back above profit before zakat; inside our operating income
+    source: 4018_ALMOOSA/2026_Q3_filed2026-11-10.pdf p.8, 14
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: Gain on disposal of property and equipment
+    period: 9M2026
+    amount_sar_m: 1.70533
+    direction: gain
+    line: Other income; inside our operating income
+    source: 4018_ALMOOSA/2026_Q3_filed2026-11-10.pdf p.17
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+developments:
+- date: '2022-08-31'
+  category: capacity
+  text: Registered the rehabilitation and long-term care branch in Al-Ahsa; a 480 loan signed in 2022 and a 350 loan in 2023 financed the medical tower and rehabilitation centre. The opening date and beds
+    are not given.
+  source: 4018_ALMOOSA/2023_Annual_filed2025-01-08.pdf p.11, p.32 (scanned, OCR)
+- date: '2023-12-24'
+  category: financing
+  text: Share capital raised from 1 to 350 by capitalising a 349 shareholder contribution (approved by the Ministry of Commerce on 10 January 2024); a non-cash dividend of 93.5 in 2023 included the 60.05
+    land advance; 2024 dividends were 22.9 in kind (land) and 14.0 in cash.
+  source: 4018_ALMOOSA/2023_Annual_filed2025-01-08.pdf p.9-10, p.30 (OCR); 4018_ALMOOSA/2024_Annual_filed2025-03-02.pdf p.11, p.43
+- date: '2024'
+  category: M&A
+  text: Took a 25% stake in Oryx Isotopes Company (radio-isotopes and pharmaceuticals, Dammam), equity-accounted; share of profit 1.2 (FY2024) and 0.5 (FY2025).
+  source: 4018_ALMOOSA/2024_Annual_filed2025-03-02.pdf p.40; 4018_ALMOOSA/2025_Annual_filed2026-03-31.pdf p.8
+- date: '2025-01-07'
+  category: financing
+  text: Listed on Tadawul after issuing 9,303,580 new shares at SAR 127 (SAR 117 premium); proceeds 1,181.6, with 40.4 of issue costs charged to equity and 1.1 to profit or loss. Loans of 736.6 were repaid
+    in 2025; the filings do not state the use of the proceeds.
+  source: 4018_ALMOOSA/2024_Annual_filed2025-03-02.pdf p.51; 4018_ALMOOSA/2025_Annual_filed2026-03-31.pdf p.8-10, p.30-32
+- date: '2025'
+  category: capacity
+  text: Leased buildings to open clinics in Al Khobar and Al Hufuf (right-of-use additions 80.4).
+  source: 4018_ALMOOSA/2025_Annual_filed2026-03-31.pdf p.11, p.35
+- date: '2026-03-31'
+  category: event
+  text: 'The FY2025 annual restated FY2024 to carry interest-rate swaps and collars at fair value through profit or loss (IAS 8 error correction): FY2024 profit 94.4 became 49.4 and equity 717.7 became
+    626.3. The 2026 Q3 interim restated 9M2025 profit from 154.5 to 201.0.'
+  source: 4018_ALMOOSA/2025_Annual_filed2026-03-31.pdf p.48-49; 4018_ALMOOSA/2026_Q3_filed2026-11-10.pdf p.23
+- date: '2026-04-09'
+  category: strategy
+  text: Incorporated Specialised Eye Company (eyewear manufacturing and optical retail), 100% owned, held at cost and not consolidated.
+  source: 4018_ALMOOSA/2026_Q3_filed2026-11-10.pdf p.10
+- date: '2026-09-30'
+  category: capacity
+  text: 'Building the Al Hofuf hospital (completion expected 2027) and the Al Khobar hospital (2028) and medical centres: capital work in progress 1,421.7, capital commitments 2,053.9, new loans 851.0 in
+    9M2026. Beds are not given.'
+  source: 4018_ALMOOSA/2026_Q3_filed2026-11-10.pdf p.8 (OCR), p.13, p.17
+- date: '2026-11-04'
+  category: financing
+  text: Declared a Q3 2026 dividend of 11.08 (SAR 0.25 a share) against 15.51 a year earlier; 2025 dividends paid were 86.4.
+  source: 4018_ALMOOSA/2026_Q3_filed2026-11-10.pdf p.23; 4018_ALMOOSA/2025_Annual_filed2026-03-31.pdf p.39
+what_it_means:
+  improved: Revenue grew 20.2% a year from FY2022 to FY2025 and calculated EBITDA excluding one-offs rose from SAR 131m to SAR 323m (we calculate); net debt fell from SAR 1,315m to SAR 774m in FY2025, the
+    year of the SAR 1,182m IPO.
+  weakened: 'Reported profit swings with derivative fair values: SAR 49.4m in FY2024, SAR 237m in FY2025 and SAR 30.3m in 9M 2026; in 9M 2026 calculated EBITDA excluding one-offs was flat (+1.0%) while
+    debt rose to SAR 1,518m and free cash flow was -SAR 776m.'
+  why: From FY2023 to FY2025 rehabilitation revenue rose from SAR 56.8m to SAR 181m and pharmacy revenue from SAR 187m to SAR 318m, against SAR 735m to SAR 918m at the hospital. The swaps and collars are
+    not designated as hedges, so their fair-value changes go through profit. Two hospitals under construction absorb cash, and SAR 40.9m of borrowing costs were capitalised into them in 9M 2026.
+  uncertain: Further fair-value changes on the swaps and collars (liability SAR 160m at 30 September 2026); the cost and timing of the Al Hofuf and Al Khobar hospitals; when the rehabilitation centre reached
+    full use.
+confidence_overall: Medium
+data_notes:
+- 'Listing history: shares issued to the public and listed on 7 January 2025. The archive starts with the FY2023 annual (filed 8 January 2025 with the listing, scanned: all figures from OCR and checked
+  to totals), so FY2022 comes from its comparatives. There is no FY2021 balance sheet except opening balances in the FY2023 annual statement of changes in equity and notes (equity 598.0, debt 494.7, cash
+  58.1); total assets at end-2021 are not printed.'
+- 'IAS 8 restatement (FY2025 annual note 35, p.48-49): the swaps and collars had been carried at accrued interest instead of fair value. FY2024 profit 94.4 became 49.4 (fair-value loss 45.1); equity at
+  31 December 2024 717.7 became 626.3 (retained earnings -91.5); opening equity at 1 January 2024 656.0 became 609.6 (-46.4). FY2023 profit and cash flow were not restated, so FY2023 equity is kept at 656.0
+  as reported; the -46.4 implies cumulative unrecognised fair-value losses up to end-2023 that are not in any reported year. Total assets changed by 0.1 or less.'
+- 'Restatement of 9M2025 (2026 Q3 interim note 20, p.23): profit 154.5 became 201.0 (derivative gain 46.5); equity at 30 September 2025 1,945.1 became 1,900.1. No restated balance sheet at that date was
+  published, so 9M2025 total assets stay as first reported (the derivative asset adjustment is about 0.04% of assets). 9M2026 growth is measured against the restated 9M2025. The FY2025 annual is on the
+  restated basis, so a Q4 2025 figure implied by FY2025 less restated 9M2025 is consistent.'
+- 'Cash-flow re-presentation without a note: the FY2024 column in the FY2025 annual changed the payables movement from +42.9 to -1.1 and PP&E additions from 257.3 to 213.3, so CFO and CAPEX are both 44.0
+  lower (FY2025 annual p.10 against FY2024 annual p.11); the 9M2025 column in the 2026 Q3 interim raised both by 13.6 (payables -0.3 to +13.3, additions 406.3 to 419.9). This puts capital spending on a
+  cash-paid basis. FY2022 and FY2023 CAPEX stay on the accrual basis and cannot be adjusted.'
+- 'Derivatives: callable range accrual swaps (notional 950) and interest-rate collars (144) are not designated as hedges (2026 Q3 note 9); liability 160.1 at 30 September 2026. Fair-value changes are one-offs
+  inside our operating income: FY2022 -1.9 (inside operating profit), FY2024 -45.1, FY2025 +36.2, 9M2025 +46.5, 9M2026 -104.2. The FY2023 gain of 2.0 is netted into finance cost in the FY2024 annual comparatives
+  (finance cost 26.4 against 28.3 printed in the FY2023 annual), so it is outside our operating income and not registered. Swap settlements are in finance cost (derivative-related 12.2 in FY2024 and 2.1
+  in FY2025, note 27.1.1).'
+- 'Finance income: none printed for FY2022-FY2024 (not applicable). FY2025 8.6 (term deposits 6.3, sukuk 2.3). 9M2026 4.5 includes 2.4 of income from derivatives (swap settlements, interest-type), with
+  sukuk 1.3 and deposits 0.8 (note 13, p.17); we keep it in FIN_INC.'
+- 'Our operating income differs from the company''s operating profit: it adds the derivative fair-value results, losses on fund investments and the sukuk sale loss that the company shows below operating
+  profit. Calculated EBITDA excluding one-offs (we calculate): 131.1 (FY2022), 193.9 (FY2023), 270.5 (FY2024), 322.9 (FY2025), 233.8 (9M2025), 236.3 (9M2026), or 16.1%, 19.8%, 22.5%, 22.8%, 22.7% and 20.4%
+  of revenue.'
+- 'Borrowing costs capitalised (they reduce the finance cost printed): 14.89 (FY2022) and 51.65 (FY2023) into the rehabilitation centre; 21 (FY2024), 31 (FY2025), 19.68 (9M2025) and 40.93 (9M2026) into
+  the Khobar and Al Hofuf hospitals and other projects. From FY2024 the rehabilitation segment carries finance charges in the income statement (39.7 in FY2024).'
+- 'Hospitals under construction at 30 September 2026: Al Hofuf (completion expected 2027) and Al Khobar (2028), plus medical centres; capital work in progress 1,421.66 (656.55 at end-2025); capital commitments
+  2,053.86 (849.72). Beds are not disclosed.'
+- 'Lease payments (principal and interest; interest is inside CFO) and free cash flow after principal (we calculate): FY2022 7.5 (CFO negative), FCF after -327.0; FY2023 6.4 (15.9% of CFO), -383.4; FY2024
+  8.7 (6.2%), -87.7; FY2025 12.9 (7.1%), -359.1; 9M2025 11.6 (8.8%), -299.3; 9M2026 13.3 (19.8%), -785.3. Short-term rent was 6.5 in FY2022 (5.1% of calculated EBITDA) and 5.4, 3.1 and 0.4 in FY2023-FY2025.'
+- CAPEX excludes the 60.05 advance for transfer of land paid in FY2023 (FY2023 annual p.10), which was distributed to shareholders within the 93.5 non-cash dividend; including it, FY2023 free cash flow
+  would be -437.4 (we calculate). The FY2024 dividend in kind (22.9) was also land.
+- 'Expected credit losses stay in operating income: a release of 0.2 (FY2022), charges of 3.9 (FY2023), 4.4 (FY2024), 6.8 (FY2025), 2.7 (9M2025) and 10.3 (9M2026); allowance 15.7 at 30 September 2026 (5.8
+  at end-2025). About 98% of receivables are due from government and insurance entities. Calculated EBITDA without them (we calculate): 198.2 (FY2023), 229.6, 358.7, 280.1 and 140.4.'
+- 'Government support: Human Resources Development Fund income in other income, recurring and kept in EBITDA: 11.4 (FY2022), 8.8 (FY2023), 12.7 (FY2024), 16.6 (FY2025), 9.6 (9M2025), 7.4 (9M2026). The interest-free
+  Ministry of Finance loan (42.6 from 2010, repayable to 2030) is in DEBT.'
+- 'Zakat: FY2025 zakat of 4.2 is after a 3.8 credit for prior years, booked in the zakat line, so it is below PBT and not a one-off. 9M2025 zakat was a credit of 1.2.'
+- Specialised Eye Company (incorporated 9 April 2026) is held at cost (0.1) and not consolidated because management judges it immaterial; the company also paid 2.25 on its behalf (2026 Q3 interim p.10,
+  p.18). We keep the company's treatment.
+- 'Scanned pages: the whole FY2023 annual and the 2026 Q3 interim statements (pages 1-2 and 5-9) are images; figures were read from OCR and checked to totals. Corrections to the XBRL data, from the PDFs: FY2023 finance cost
+  26.4 (FY2024 annual basis), FY2023 CAPEX 417.4 and 9M2026 D&A, CFO and CAPEX from the scanned cash flow (p.8).'

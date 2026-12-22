@@ -10,7 +10,7 @@ import csv, glob, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import sectors
 W, root = sys.argv[1], sys.argv[2]
 arch = {s["key"]: s["archive"] for s in sectors.load(root)}
-SCALE = {"actuals": 1e-6, "thousands": 1e-3, "millions": 1.0, "sar": 1e-6, "": None}
+SCALE = {"actuals": 1e-6, "thousands": 1e-3, "millions": 1.0, "sar m": 1.0, "sar millions": 1.0, "sar": 1e-6, "": None}
 checks = {}
 for f in glob.glob(os.path.join(W, "stageA", "checks_*.csv")):
     for r in csv.DictReader(open(f, encoding="utf-8")):
