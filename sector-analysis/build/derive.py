@@ -152,7 +152,7 @@ def main(sector, facts_csv, overrides_csv, out_csv):
                         # free cash flow after lease payments: only the lease payments in financing activities are
                         # deducted (lease interest already inside operating cash flow is not deducted a second time)
                         add(t, p, "FCF_AL", val(t, p, "CFO") - val(t, p, "CAPEX") - (ipc or 0.0) - lp,
-                            "CFO - capex" + (" - investment-property spend" if ipc is not None else "") + " - lease payments in financing activities",
+                            "CFO - capex" + (" - investment-property spend" if ipc is not None else "") + " - lease cash flows classified in financing",
                             [(p, "CFO"), (p, "CAPEX"), (p, "IP_CAPEX"), (p, "LEASE_PAY")])
                     if ipc is not None:
                         # owners of let property (malls): capex including investment-property spend, for capex intensity

@@ -216,9 +216,9 @@ def company_rows(sector):
         j = rows.index(("CAPEX", "Capex", "val"))
         rows[j + 1:j + 1] = [("IP_CAPEX", "Investment-property spend", "val"), ("CAPEX_TOT", "Capex incl. investment property (C)", "val")]
         k = rows.index(("FCF", "Free cash flow (C)", "val"))
-        rows[k:k + 1] = [("FCF", "Free cash flow, headline (C; before lease payments)", "val"),
-                         ("LEASE_PAY", "Lease payments in financing activities", "val"),
-                         ("FCF_AL", "Free cash flow after lease payments (C)", "val")]
+        rows[k:k + 1] = [("FCF", "Free cash flow, headline (C; before deducting lease cash flows classified in financing)", "val"),
+                         ("LEASE_PAY", "Lease cash flows classified in financing", "val"),
+                         ("FCF_AL", "Free cash flow after deducting lease cash flows classified in financing (C)", "val")]
         ratios = ratios + [("Net debt / EBITDA (x; 9M EBITDA annualised)", "NET_DEBT", "EBITDA_C", "ann")]
     else:
         rows = [("TOI", "Total operating income (TOI)", "val"), ("TOI", "  growth YoY", "growth"),
@@ -796,6 +796,20 @@ def build_company(wb, sector, t, cfg, ds, narr, adj_rows, facts_idx, sheetname, 
         ws.cell(row=r, column=2 + i, value=f'=IF(NOT(ISNUMBER({col}{org_row})),IF({col}{org_row}="n.m.","n.m.",IF(ISTEXT({col}{org_row}),"not determinable","")),IF(ISTEXT({col}{step_rows["new_capacity"]}),"not determinable",{col}{org_row}-{col}{step_rows["new_capacity"]}))').number_format = PCT
         ws.cell(row=r, column=2 + i).fill = SUB_FILL
     r += 1
+    # memo rows under the bridge (config constituents[t]["bridge_memos"]): a measure the company discloses itself (e.g. growth
+    # excluding only an acquisition, or its like-for-like store sales), shown beside the bridge and never used inside it
+    for mm in (ccfg.get("bridge_memos") or []):
+        ws.cell(row=r, column=1, value=f"  memo: {mm['label']}").font = f(italic=True, size=9)
+        for i, comp in enumerate(comps):
+            v = (mm.get("values") or {}).get(comp)
+            if v is not None:
+                c = ws.cell(row=r, column=2 + i, value=v)
+                c.font = f(italic=True, size=9)
+                c.alignment = Alignment(horizontal="right")
+        if mm.get("note"):
+            c = ws.cell(row=r, column=6, value=mm["note"])
+            c.font = f(size=8, color=GREY)
+        r += 1
     lfl = narr.get("lfl_basis", {}) or {}
     for lab, keyn in (("LFL definition used", "definition_used"), ("Price / volume split", "price_volume_support"),
                       ("FX exposure", "fx_exposure"), ("Confidence", "confidence")):
@@ -1017,9 +1031,9 @@ def build_sector(wb, sector, cfg, ds, narr, comp_sheets):
                (prof, "Net profit attributable to shareholders"), ("CFO", "Operating cash flow"), ("CAPEX", "Capex")]
         if "IP_CAPEX" in mat:
             TOT.append(("IP_CAPEX", "Investment-property spend"))
-        TOT += [("FCF", "Free cash flow (headline, before lease payments)")]
+        TOT += [("FCF", "Free cash flow (headline, before deducting lease cash flows classified in financing)")]
         if "LEASE_PAY" in mat:
-            TOT += [("LEASE_PAY", "Lease payments in financing activities"), ("FCF_AL", "Free cash flow after lease payments")]
+            TOT += [("LEASE_PAY", "Lease cash flows classified in financing"), ("FCF_AL", "Free cash flow after deducting lease cash flows classified in financing")]
         TOT += [("DEBT", "Borrowings (period-end)"), ("LEASE_LIAB", "Lease liabilities (period-end)"),
                 ("NET_DEBT", "Net debt (period-end; negative = net cash)"), ("EQ_ATTR", "Equity attributable (period-end)")]
     elif TPL.get(sector) == "reit":

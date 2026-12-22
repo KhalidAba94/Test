@@ -11,8 +11,7 @@ coverage_note: 'File-level checks (company name, period, units, assurance) were 
 group_word: sector
 overview_note: 'Notes: (1) Savola was 38.9% of FY2025 revenue and Almarai 32.9%; NADEC 5.3%, SADAFCO 4.5% and Tanmiah 4.0% came next, and the four flour millers together 5.7%. (2) FY2024 calculated EBITDA
   and profit include Savola''s SAR 11,555m gain on handing its 34.52% Almarai stake to shareholders and NADEC''s SAR 356.5m gain on Arabian Mills; both are one-offs, so use EBITDA excluding identified one-offs
-  to compare years. (3) SADAFCO''s FY2022 (year to 31 March 2023) and FY2023 (nine months) are left out of sector totals, and Entaj has no FY2022 figures. (4) Sinad consolidates Halwani, so Halwani''s figures
-  are counted twice in sector totals (Cross_holdings sheet). (5) Capex includes additions to dairy herds and flocks; Almarai was 66.0% of FY2025 capex. (6) The auditors of TADCO, Saudi Fisheries and Jazadco
+  to compare years. (3) SADAFCO''s FY2022 (year to 31 March 2023) and FY2023 (nine months) are left out of the flow totals but its balance sheets stay in the balance-sheet totals, and Entaj has no FY2022 figures, so company counts vary by metric (table 1a). (4) Sinad consolidates Halwani, so Halwani''s figures are counted twice in sector totals; table 1b shows the totals excluding Halwani (Cross_holdings sheet for the amounts). (5) Capex includes additions to dairy herds and flocks; Almarai was 66.0% of FY2025 capex. (6) The auditors of TADCO, Saudi Fisheries and Jazadco
   report material uncertainties on going concern, and Wafrah''s management reports one at 30 September 2026.'
 sections:
 - heading: 'Start here: the five rules behind every number'
@@ -23,7 +22,7 @@ sections:
     re-presentations: a smaller change is kept as disclosed (D) but still listed in the Restatements sheet, and flagged there when it moves a headline growth rate by 0.2 points or more. Using a later XBRL
     file, or the PDF statement instead of an XBRL file, for the same figure is not a restatement.'
   - 'Sector totals and ratios are built from summed company figures: a sector EBITDA margin is total EBITDA ÷ total revenue, not an average of company margins. Sector totals are sums of the listed companies''
-    reported results, not consolidated sector figures; no company in the sector consolidates another. Block 2 on the sector sheet leaves out the largest company by FY2025 revenue; it is a view without that
+    reported results, not consolidated sector figures. Sinad consolidates Halwani Bros (54.76% at end-2025), so Halwani''s revenue, EBITDA and borrowings are counted twice in the listed-company sum; table 1b on the sector sheet shows the totals excluding Halwani beside it, and the Cross_holdings sheet gives the amounts. Block 2 on the sector sheet leaves out the largest company by FY2025 revenue; it is a view without that
     company, not a consolidated figure.'
   - 'Sector growth uses a matched sample: only companies with figures in both periods. Each totals block shows how many companies the revenue total covers in each period; a comment names any left out.'
   - Like-for-like growth separates the existing business from acquisitions, disposals, currency and new capacity. Where the filings do not allow this, it says 'not determinable' instead of guessing.
@@ -36,10 +35,10 @@ sections:
     below 1% of revenue.
   - 9M ratios that divide by a balance-sheet amount (ROE) and net debt ÷ EBITDA are annualised (× 12/9; a short financial year × 12 / its months). Income figures in the tables are never annualised.
   - All companies report to 31 December; SADAFCO has done so since 2023, when it moved its year-end from 31 March to 31 December, so its FY2022 is the year to 31 March 2023 and its FY2023 the nine months
-    to 31 December 2023. Both are shown on its company page with those labels and left out of sector totals and growth. Modern Mills files no XBRL, so all its figures were read from the PDF statements.
+    to 31 December 2023. Both are shown on its company page with those labels. They are left out of the FY2022 and FY2023 flow totals and growth (revenue, profit, EBITDA, cash flow), because they do not cover the calendar year, but SADAFCO's balance sheets at 31 March 2023 and 31 December 2023 stay in the balance-sheet totals (borrowings, lease liabilities, cash, equity, net debt), which are positions at a date; table 1a on the sector sheet gives the dates. Modern Mills files no XBRL, so all its figures were read from the PDF statements.
     The reporting period of every XBRL file was read from inside the file, not from its name; files whose name and content disagree are flagged on the Sources sheet.
   - The sector is the 22 companies the Saudi Exchange classifies in Food & Beverages at the analysis date (Nofoth moved from Nomu to the Main Market in January 2026). Entaj's first filing is its FY2024
-    annual (it listed on 17 March 2025), so it has no FY2022 figures; FY2022 totals cover 20 companies and FY2023 totals 21. Savola and Almarai make up 72% of FY2025 revenue. Several companies are very
+    annual (it listed on 17 March 2025), so it has no FY2022 figures and its FY2023 figures are the comparatives in that annual. Company counts therefore vary by metric and period. The FY2022 and FY2023 flow totals cover 20 and 21 companies (no SADAFCO, and no Entaj in FY2022), the balance-sheet totals 21 and 22 (with SADAFCO), and lines that not every company reports (such as lease liabilities) fewer; table 1a on the sector sheet gives the count for each metric and period. Savola and Almarai make up 72% of FY2025 revenue. Several companies are very
     small or have stopped most activities (Ayyan, GACO, TADCO, Saudi Fisheries); they are kept in the totals, but their margins and growth rates are not meaningful.
 - heading: Numbers and labels
   lines:
@@ -70,7 +69,7 @@ sections:
   - Price, tariff and rate changes in the existing business are part of like-for-like growth. They are not treated as non-organic.
   - Growth excluding an acquisition or a new site is called organic or like-for-like only when every step of the bridge above is measured; otherwise it is labelled by what it excludes (e.g. 'excluding only
     the acquired hospital').
-  - The Saudi riyal is pegged to the US dollar, so FX is nil for SAR, USD and Gulf-currency business. It matters for Savola (Egypt, Turkey and other markets), Almarai (Egypt and other countries), SADAFCO
+  - The Saudi riyal is pegged to the US dollar, as are the UAE dirham, Qatari riyal, Omani rial and Bahraini dinar, so FX is nil for business in those currencies. The Kuwaiti dinar is linked to a basket of currencies, not pegged to the US dollar, so Kuwaiti business carries an FX effect the filings do not quantify; it is left unquantified ('not determinable'), not set to zero. FX matters for Savola (Egypt, Turkey and other markets), Almarai (Egypt and other countries), SADAFCO
     (Poland), Halwani and Sinad (Egypt) and Tanmiah's Kuwaiti restaurants. The filings give exchange rates and segment revenue but no constant-currency figures, so the FX step is 'not determinable' for
     those companies and 'none identified' for the others. Savola's Turkish business was reported under hyperinflation accounting until it became a discontinued operation.
   - Each adjustment shows its basis (disclosed, calculated, estimated, none identified, not determinable), its source page and a confidence level. 'None identified' means the filings show there was nothing
@@ -102,8 +101,7 @@ sections:
     balances, otherwise they stay in EBITDA and company pages give the amount.'
   - 'Debt: borrowings include loans from government funds (Agricultural Development Fund, SIDF), bank-funded supplier finance shown inside borrowings and letters of credit owed to banks. Supplier finance
     shown in trade payables, instalments owed to equipment suppliers and financial guarantees given for others are outside borrowings; company data notes give them.'
-  - 'Operating cash flow is as reported. Headline free cash flow is reported operating cash flow less capex (and investment-property spend), before lease payments classified as financing. Free cash flow
-    after lease payments deducts only the lease payments in financing (principal, and interest where the company classifies it there): lease interest that a company reports in operating cash flow is already
+  - 'Operating cash flow is as reported. Headline free cash flow is reported operating cash flow less capex (and investment-property spend), before deducting lease cash flows classified in financing. Free cash flow after deducting lease cash flows classified in financing deducts only those payments (principal, and interest where the company classifies it there): lease interest that a company reports in operating cash flow is already
     in the headline figure and is not deducted twice. It is shown on company sheets where lease payments are material (SAR 5m or 5% of operating cash flow) and in the sector totals; company data notes say
     where each company classifies interest paid.'
   - 'IFRS 16 and EBITDA: depreciation of right-of-use assets and interest on lease liabilities sit below EBITDA, so EBITDA is before most rent; short-term, low-value and variable rent outside lease accounting
@@ -121,8 +119,7 @@ sections:
   - 'Stage 2, automatic: every disclosed figure (2,795) was searched for on its PDF page, including the OCR text of scanned pages, and the line it was found on was compared with the figure''s label. Of
     the 962 calculated figures, 829 were recomputed from their inputs and all reproduce; the other 133 are sums of printed lines checked against the PDF page.'
   - 'Stage 3, manual: the 929 figures the search could not place, or found on a line with a different label, were matched to the stage 1 page checks: 925 confirmed and 4 accepted limitations, listed below.'
-  - 'Accepted limitations: SADAFCO''s FY2022 (year to 31 March 2023) rests on its XBRL file only, as the archive holds no PDF or audit report for that year; it is shown on the company page and left out
-    of sector totals. Almarai''s nine-month interims print only net finance cost, so its 9M finance cost and finance income are the XBRL split, which adds up to the printed net line. Wafrah''s nine-month
+  - 'Accepted limitations: SADAFCO''s FY2022 (year to 31 March 2023) rests on its XBRL file only, as the archive holds no PDF or audit report for that year; it is shown on the company page and left out of the FY2022 flow totals (its balance sheet at 31 March 2023 stays in the balance-sheet totals). Almarai''s nine-month interims print only net finance cost, so its 9M finance cost and finance income are the XBRL split, which adds up to the printed net line. Wafrah''s nine-month
     interims do not print finance income, so its 9M finance income is blank and its 9M operating income includes it. Ayyan''s and Jazadco''s depreciation for some periods includes businesses later shown
     as discontinued, which their cash flow statements do not split. Every other figure is printed in, or calculated from, a PDF statement in the archive.'
   - Calculated figures (operating income, EBITDA, free cash flow, net debt, ratios) are recomputed from their inputs; sector totals and ratios on the sector sheet are live Excel formulas over the company
