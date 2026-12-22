@@ -1,0 +1,135 @@
+{
+ "Software": {
+  "template": "corporate",
+  "top_line": "REV",
+  "top_line_name": "Revenue",
+  "profit": "NI_ATTR",
+  "table_metrics": [
+   "REV",
+   "GP",
+   "OPINC",
+   "EBITDA_C",
+   "EBITDA_U",
+   "NI_ATTR",
+   "CFO",
+   "CAPEX",
+   "FCF",
+   "LEASE_PAY",
+   "FCF_AL",
+   "DEBT",
+   "LEASE_LIAB",
+   "CASH",
+   "NET_DEBT",
+   "TA",
+   "EQ_ATTR"
+  ],
+  "ratios": {
+   "GP_M": [
+    "GP",
+    "REV_M",
+    "Gross margin"
+   ],
+   "EBITDA_M": [
+    "EBITDA_C",
+    "REV_M",
+    "EBITDA margin (calculated)"
+   ],
+   "EBITDA_M_U": [
+    "EBITDA_U",
+    "REV_M",
+    "EBITDA margin excl. identified one-offs"
+   ],
+   "OP_M": [
+    "OPINC",
+    "REV_M",
+    "Operating margin"
+   ],
+   "NET_M": [
+    "NI_ATTR",
+    "REV_M",
+    "Net margin (attributable)"
+   ],
+   "ROE": [
+    "NI_ATTR",
+    "avg:EQ_ATTR",
+    "Return on equity (attributable; YTD annualised)"
+   ],
+   "CAPEX_INT": [
+    "CAPEX",
+    "REV_M",
+    "Capex / revenue"
+   ],
+   "ND_EBITDA": [
+    "NET_DEBT",
+    "ann:EBITDA_C",
+    "Net debt / EBITDA (x; 9M EBITDA annualised)"
+   ]
+  },
+  "fy2021_balance_only": true,
+  "name": "Software & Services",
+  "slug": "software",
+  "archive": "Software",
+  "code": "SW",
+  "constituents": {
+   "7200": {
+    "name": "Al Moammar Information Systems (MIS)",
+    "sub_industry": "IT systems integration, data centres and managed services",
+    "short": "MIS",
+    "legal_name": "Al Moammar Information Systems Company"
+   },
+   "7201": {
+    "name": "Arab Sea Information System",
+    "sub_industry": "Business software (ERP) and IT services",
+    "short": "Arab Sea",
+    "legal_name": "Arab Sea Information System Company"
+   },
+   "7202": {
+    "name": "Arabian Internet and Communications Services (solutions by stc)",
+    "sub_industry": "IT and communications services (core ICT, managed and digital services)",
+    "short": "solutions",
+    "legal_name": "Arabian Internet and Communication Services Company"
+   },
+   "7203": {
+    "name": "Elm",
+    "sub_industry": "Digital government platforms, business process outsourcing and professional services",
+    "short": "Elm",
+    "legal_name": "Elm Company"
+   },
+   "7204": {
+    "name": "Perfect Presentation for Commercial Services (2P)",
+    "sub_industry": "IT operation and maintenance, software development and call centres",
+    "short": "2P",
+    "legal_name": "Perfect Presentation for Commercial Services Company"
+   },
+   "7205": {
+    "name": "Dar Al Balad Business Solutions (DBS)",
+    "sub_industry": "IT and business solutions, operation and maintenance",
+    "short": "DBS",
+    "legal_name": "Dar Al Balad Business Solutions Company"
+   },
+   "7211": {
+    "former_symbols": ["9534"],
+    "name": "Saudi Azm for Communication and Information Technology (Azm)",
+    "sub_industry": "Enterprise software, platforms and technology consulting",
+    "short": "Azm",
+    "legal_name": "Saudi AZM for Communication and Information Technology Company",
+    "fy_end": "06",
+    "period_labels": {
+     "FY2021": "30 Jun 2022",
+     "FY2022": "FY2022 (Jul 22–Jun 23)",
+     "FY2023": "FY2023 (Jul 23–Jun 24)",
+     "FY2024": "FY2024 (Jul 24–Jun 25)",
+     "FY2025": "FY2025 (Jul 25–Jun 26)",
+     "9M2025": "3M to Sep 2025",
+     "9M2026": "3M to Sep 2026"
+    },
+    "short_periods": {
+     "9M2025": 3,
+     "9M2026": 3
+    },
+    "period_note": "Financial year ends on 30 June, so each year covers six months of two calendar years. It is shown under the calendar year in which it starts: FY2022 = July 2022 to June 2023, FY2025 = July 2025 to June 2026 (the company calls that year FY2026); FY2021 opening balances are at 30 June 2022. This keeps its latest audited year in the annual columns. Its year-to-date to 30 September is three months (July to September), so it is left out of the sector's 9M totals."
+   }
+  },
+  "classification_note": "Constituents = the 7 companies the Saudi Exchange classifies in Software & Services at the analysis date, which match the archive's folders and coverage index. Six report to 31 December; Azm reports to 30 June, and each of its years is shown under the calendar year in which it starts. Azm moved from the parallel market (Nomu) to the Main Market in July 2025. DBS listed in 2026: the archive holds only its 2026 half-year and nine-month interims, so its yearly figures before 2026 are not available and it is not in the yearly totals."
+ }
+}

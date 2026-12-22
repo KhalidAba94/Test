@@ -30,7 +30,7 @@ def norm_period(p, fye_month=12):
         y, m, d = p[3:].split("-")
         y, m = int(y), int(m)
         if m == fye_month and m in (12, 3, 6, 7, 9) and d in ("31", "30"):
-            return f"FY{y if fye_month >= 6 else y - 1}"
+            return f"FY{y if fye_month > 6 else y - 1}"
         if m == 9 and d == "30":
             return f"9M{y}"
         return None

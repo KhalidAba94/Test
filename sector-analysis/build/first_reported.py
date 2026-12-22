@@ -185,7 +185,7 @@ def main(root, sector, facts_csv, cand_csv, arch, cache):
         if p.startswith("BS@"):
             y, mo, d = p[3:].split("-")
             if int(mo) == fm and d in ("30", "31"):
-                p = f"FY{int(y) if fm >= 6 else int(y) - 1}"
+                p = f"FY{int(y) if fm > 6 else int(y) - 1}"
             elif mo == "09" and d == "30":
                 p = f"9M{y}"
             else:

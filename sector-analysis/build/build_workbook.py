@@ -503,10 +503,10 @@ def build_company(wb, sector, t, cfg, ds, narr, adj_rows, facts_idx, sheetname, 
     pmon = dict(ytd_m, **{p: int(float((facts_idx.get((t, p, top)) or {}).get("period_months") or 12)) for p in ("FY2022", "FY2023", "FY2024", "FY2025")})
     MON = {"03": "31 Mar", "06": "30 Jun", "07": "31 Jul", "09": "30 Sep", "12": "31 Dec"}
     fye_txt = MON.get(fy_end[5:7], fy_end[5:])
-    ytd_txt = (f"2026 YTD column = the {ytd_m['9M2026']} months to {YTD_END[t][0]} 2026 (fiscal year ends {fye_txt}; FY columns = fiscal years shown under the calendar year holding most of their months) vs the same months a year earlier; left out of sector 9M totals" if t in YTD_END else
+    ytd_txt = (f"2026 YTD column = the {ytd_m['9M2026']} months to {YTD_END[t][0]} 2026 (fiscal year ends {fye_txt}; FY columns = fiscal years shown under the calendar year {'in which they start' if fy_end[5:7] == '06' else 'holding most of their months'}) vs the same months a year earlier; left out of sector 9M totals" if t in YTD_END else
                "2026 YTD = 9M (1 Jan–30 Sep 2026) vs 9M 2025" if ytd_m["9M2026"] == 9 else
                "2026 YTD = H1 (1 Jan–30 Jun 2026) vs H1 2025 (half-yearly fund reports)" if ytd_m["9M2026"] == 6 and yl == "H1" else
-               f"2026 YTD column = the {ytd_m['9M2026']} months to 30 Sep 2026 (fiscal year ends {fye_txt}; FY columns = fiscal years shown under the calendar year holding most of their months); left out of sector 9M totals")
+               f"2026 YTD column = the {ytd_m['9M2026']} months to 30 Sep 2026 (fiscal year ends {fye_txt}; FY columns = fiscal years shown under the calendar year {'in which they start' if fy_end[5:7] == '06' else 'holding most of their months'}); left out of sector 9M totals")
     title(ws, f'{cinfo["name"]} ({t}) · {cfg.get("name", sector)} · {cinfo["sub_industry"]}',
           f'Legal name in filings: {cinfo["legal_name"]} · Year-end {fye_txt} · SAR million unless stated · '
           f'{ytd_txt}, never compared with full years.')

@@ -32,8 +32,9 @@ def d(s):
 
 def fiscal_year(e, fye_month):
     """Calendar-year label of a fiscal year ending on date e: the year holding most of its months
-    (a June year-end goes by its end year, as the archive labels it). December year-ends -> e.year."""
-    return e.year if fye_month >= 6 else e.year - 1
+    (a June year-end, split 6/6, goes by the year it starts in, so that its year-to-date to 30 September
+    follows its last full year, as for March year-ends). December year-ends -> e.year."""
+    return e.year if fye_month > 6 else e.year - 1
 
 
 def period_label(start, end, is_balance, fye_month=12, is_annual=False):
