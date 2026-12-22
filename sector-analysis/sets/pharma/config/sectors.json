@@ -1,0 +1,95 @@
+{
+ "Pharma": {
+  "template": "corporate",
+  "top_line": "REV",
+  "top_line_name": "Revenue",
+  "profit": "NI_ATTR",
+  "table_metrics": [
+   "REV",
+   "GP",
+   "OPINC",
+   "EBITDA_C",
+   "EBITDA_U",
+   "NI_ATTR",
+   "CFO",
+   "CAPEX",
+   "FCF",
+   "LEASE_PAY",
+   "FCF_AL",
+   "DEBT",
+   "LEASE_LIAB",
+   "CASH",
+   "NET_DEBT",
+   "TA",
+   "EQ_ATTR"
+  ],
+  "ratios": {
+   "GP_M": [
+    "GP",
+    "REV_M",
+    "Gross margin"
+   ],
+   "EBITDA_M": [
+    "EBITDA_C",
+    "REV_M",
+    "EBITDA margin (calculated)"
+   ],
+   "EBITDA_M_U": [
+    "EBITDA_U",
+    "REV_M",
+    "EBITDA margin excl. identified one-offs"
+   ],
+   "OP_M": [
+    "OPINC",
+    "REV_M",
+    "Operating margin"
+   ],
+   "NET_M": [
+    "NI_ATTR",
+    "REV_M",
+    "Net margin (attributable)"
+   ],
+   "ROE": [
+    "NI_ATTR",
+    "avg:EQ_ATTR",
+    "Return on equity (attributable; YTD annualised)"
+   ],
+   "CAPEX_INT": [
+    "CAPEX",
+    "REV_M",
+    "Capex / revenue"
+   ],
+   "ND_EBITDA": [
+    "NET_DEBT",
+    "ann:EBITDA_C",
+    "Net debt / EBITDA (x; 9M EBITDA annualised)"
+   ]
+  },
+  "fy2021_balance_only": true,
+  "name": "Pharma, Biotech & Life Science",
+  "slug": "pharma",
+  "archive": "Pharma",
+  "code": "PH",
+  "constituents": {
+   "2070": {
+    "name": "Saudi Pharmaceutical Industries and Medical Appliances (SPIMACO)",
+    "sub_industry": "Pharmaceutical manufacturing and distribution",
+    "short": "SPIMACO",
+    "legal_name": "Saudi Pharmaceutical Industries and Medical Appliances Corporation"
+   },
+   "4015": {
+    "name": "Jamjoom Pharmaceuticals Factory",
+    "sub_industry": "Pharmaceutical manufacturing (Saudi Arabia and Egypt)",
+    "short": "Jamjoom Pharma",
+    "legal_name": "Jamjoom Pharmaceuticals Factory Company"
+   },
+   "4016": {
+    "name": "Middle East Pharmaceutical Industries (Avalon Pharma)",
+    "sub_industry": "Pharmaceutical and personal-care manufacturing",
+    "short": "Avalon Pharma",
+    "legal_name": "Middle East Pharmaceutical Industries Company"
+   }
+  },
+  "classification_note": "Constituents = the 3 companies the Saudi Exchange classifies in Pharma, Biotech & Life Science at the analysis date, which match the archive's folders and coverage index. All report to 31 December. Jamjoom Pharma listed in June 2023 and Avalon Pharma in February 2024; their earlier years are from the statements they filed with the exchange at or after listing."
+ }
+}
