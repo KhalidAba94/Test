@@ -1,0 +1,440 @@
+# Evidence from Tabuk Agricultural Development Company (TADCO) filings. Facts only; page = physical PDF page; amounts in SAR m unless a unit says otherwise.
+# XBRL exists only for 2022 Q1-Q3 (mislabelled); every annual and the 2025 and 2026 Q3 interims are read from the PDFs, and the 2025 Q3 interim, the 2026 Q3 interim and the FY2025 auditor's report pages are scanned (OCR).
+ticker: '6040'
+company: 'Tabuk Agricultural Development Company'
+perimeter_changes:
+- event: 'Sale of 10% of Horizon Food Company in its listing, without loss of control; SAR 19.3m taken directly to accumulated losses'
+  type: 'disposal'
+  date: '2023-03-15'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: 19.3
+  pro_forma_revenue: null
+  period: 'FY2023'
+  unit: 'SAR m'
+  source: '6040_TADCO/2023_Annual_filed2024-04-14.pdf'
+  page: 63
+  quote: 'On 15 March 2023, The Group announced that sale part of its shares in Horizon Food Company (a subsidiary'
+  note: 'An equity transaction, not a perimeter change; holding fell to 40%.'
+- event: 'Loss of control over Horizon Food Company (frozen meat); deconsolidated and equity-accounted at 40% (3.2m shares at SAR 58.5)'
+  type: 'deconsolidation'
+  date: '2023-09-03'
+  consideration: null
+  revenue_contribution: 40.161
+  profit_contribution: 146.814
+  pro_forma_revenue: null
+  period: 'FY2023'
+  unit: 'SAR m'
+  source: '6040_TADCO/2023_Annual_filed2024-04-14.pdf'
+  page: 42
+  quote: 'announced the loss of control over Horizons Food Company as a result of the loss of three members of the'
+  note: 'Consolidated to 30 September 2023 (p.43). Revenue contribution is the FY2023 frozen-meat segment (p.60); FY2022 66.653. Remeasurement gain 146.814 sits inside the share of results of equity-accounted investees (155.553), outside our operating income.'
+- event: 'Shareholders approved the exit from Masader Agricultural Feed Company (60%) by selling all shares to the minority partner for SAR 7m; presented as a discontinued operation in FY2024 and FY2025'
+  type: 'discontinued'
+  date: '2024-09-25'
+  consideration: 7.0
+  revenue_contribution: 0.213
+  profit_contribution: -4.08
+  pro_forma_revenue: null
+  period: 'FY2024'
+  unit: 'SAR m'
+  source: '6040_TADCO/2024_Annual_filed2025-04-10.pdf'
+  page: 13
+  quote: 'On 25 September 2024, Tabuk Agricultural Development Company obtained shareholder approval for the Board of'
+  note: 'Masader revenue 0.213 (0.098) and loss 4.08 (4.91) in FY2024 (FY2024 annual note 15, p.50); FY2022 sales 1.4995 (FY2022 annual p.51). The EGM of 10 December 2025 cancelled the sale (FY2025 annual p.16); the 2026 Q3 interim moved Masader back into continuing operations and restated 31 December 2025 and 9M2025 (p.23).'
+- event: 'Board decided to sell and liquidate the sheep project; presented as a discontinued operation; sold and liquidated in 2025'
+  type: 'discontinued'
+  date: '2024-09-30'
+  consideration: null
+  revenue_contribution: 2.59
+  profit_contribution: -17.62
+  pro_forma_revenue: null
+  period: 'FY2024'
+  unit: 'SAR m'
+  source: '6040_TADCO/2024_Annual_filed2025-04-10.pdf'
+  page: 48
+  quote: 'to authorize the Executive Management to obtain quotations for the sale of the sheep project.'
+  note: 'Sheep revenue 2.59 (2.69) and loss 17.62 (7.10), including fair-value losses of 18.01 (8.86) (FY2024 annual p.50). FY2022 sheep revenue is not disclosed separately.'
+- event: 'Sale of 1.3 million Horizon Food shares for SAR 45.5m (16 March to 16 August 2026); remaining 500,000 shares held for sale'
+  type: 'disposal'
+  date: '2026-08-16'
+  consideration: 45.5
+  revenue_contribution: null
+  profit_contribution: -5.251
+  pro_forma_revenue: null
+  period: '9M2026'
+  unit: 'SAR m'
+  source: '6040_TADCO/2026_Q3_filed2026-11-18.pdf'
+  page: 16
+  quote: '* During the period, the Company sold 1,300,000 shares of its investment in Horizon Food Company.'
+  note: 'Loss on sale 5.251 and fair-value loss on the 500,000 shares held for sale 2.198 (carrying 19.698) (p.6, 16). 800,000 shares are pledged against a loan. Horizon remains an associate for the rest of the stake.'
+- event: 'Liquidation of Tabuk Nurseries and Tabuk Agricultural Marketing (approved 11 October 2022) suspended by their boards'
+  type: 'new_subsidiary'
+  date: '2026-03-16'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: 'FY2025'
+  unit: 'SAR m'
+  source: '6040_TADCO/2025_Annual_filed2026-04-08.pdf'
+  page: 16
+  quote: 'Nurseries Company and Tabuk Agricultural Marketing Company resolved to suspend the liquidation process in order to'
+  note: 'Both are 100% subsidiaries; no revenue disclosed for either.'
+segments:
+- period: 'FY2022'
+  segment: 'Frozen meat (Horizon Food)'
+  basis: 'product'
+  revenue: 66.653
+  profit: 2.53
+  unit: 'SAR m'
+  source: '6040_TADCO/2023_Annual_filed2024-04-14.pdf'
+  page: 60
+  note: 'Restated FY2022 (note 33). Feeds 9.140, vegetable 1.496, fruit 15.082, grains 33.669, other products 8.330; total 134.371. Profit is segment net profit.'
+- period: 'FY2023'
+  segment: 'Frozen meat (Horizon Food)'
+  basis: 'product'
+  revenue: 40.161
+  profit: 3.85
+  unit: 'SAR m'
+  source: '6040_TADCO/2023_Annual_filed2024-04-14.pdf'
+  page: 60
+  note: 'As first reported (total 105.497 including Masader). Feeds 2.004, vegetable 2.189, fruit 19.151, grains 32.537, other products 9.456. The FY2024 annual re-presents FY2023 revenue at 102.710 without Masader and the sheep project.'
+- period: 'FY2024'
+  segment: 'Grains'
+  basis: 'product'
+  revenue: 11.246
+  profit: null
+  unit: 'SAR m'
+  source: '6040_TADCO/2025_Annual_filed2026-04-08.pdf'
+  page: 55
+  note: 'Feeds 6.537, vegetable 8.383, fruit 16.084, grains 11.246, other 5.103; total 47.354.'
+- period: 'FY2025'
+  segment: 'Grains'
+  basis: 'product'
+  revenue: 17.444
+  profit: null
+  unit: 'SAR m'
+  source: '6040_TADCO/2025_Annual_filed2026-04-08.pdf'
+  page: 55
+  note: 'Feeds 3.435, vegetable 2.946, fruit 10.208, grains 17.444, other 1.558; total 35.592.'
+- period: '9M2025'
+  segment: 'Grains'
+  basis: 'product'
+  revenue: 17.109
+  profit: -24.96
+  unit: 'SAR m'
+  source: '6040_TADCO/2026_Q3_filed2026-11-18.pdf'
+  page: 22
+  note: 'Feeds 2.929, vegetable 2.440, fruit 9.334, grains 17.109, other 1.249; total 33.062. Profit is segment loss before finance costs and zakat.'
+- period: '9M2026'
+  segment: 'Rent (operating leases)'
+  basis: 'product'
+  revenue: 1.704
+  profit: -9.74
+  unit: 'SAR m'
+  source: '6040_TADCO/2026_Q3_filed2026-11-18.pdf'
+  page: 22
+  note: 'New segment. Feeds 0.226, vegetable 1.542, fruit 0.198, grains 0.039, other 0.874; total 4.583. Rental revenue is recognised over time.'
+revenue_drivers:
+- period: 'FY2023'
+  driver: 'Wheat seed sales volume and price'
+  value: 1581
+  unit: 'tonnes'
+  source: '6040_TADCO/2023_Annual_filed2024-04-14.pdf'
+  page: 63
+  quote: '3,381,911 Saudi Riyals as of December 31, 2023. equivalent to 1,581 tons, at average selling price of 2,139'
+  prior_year_value: 11655
+  note: 'FY2022 27,374,753 for 11,655 tonnes at SAR 2,349 per tonne. The company calls this the main factor in the higher operating loss.'
+- period: 'FY2024'
+  driver: 'Wheat sales volume and price'
+  value: 21650
+  unit: 'tonnes'
+  source: '6040_TADCO/2024_Annual_filed2025-04-10.pdf'
+  page: 62
+  quote: '2024 amounted to 17,783,074 SR (2023: 34,443,344 SR), equivalent to 21,650 tons, with an average selling'
+  prior_year_value: 28208
+  note: 'Average price SAR 1,274 per tonne (FY2023 SAR 1,340 for 28,208 tonnes). Tonnes times price give 27.6 and 37.8, not the stated sales values (open question).'
+- period: 'FY2025'
+  driver: 'Contract to sell 4,000 tonnes of onions to East Asia Agricultural Development and Investment (an associate) for SAR 5.06m'
+  value: 5.06
+  unit: 'SAR m'
+  source: '6040_TADCO/2025_Annual_filed2026-04-08.pdf'
+  page: 41
+  quote: 'On 8 September 2025, the Company signed a contract for the sale and marketing of agricultural crops (4,000 tons of'
+  note: 'Shown as both a receivable from and a payable to the related party at year-end.'
+- period: 'FY2025'
+  driver: 'Impairment of crops carried at cost'
+  value: 20.096
+  unit: 'SAR m'
+  source: '6040_TADCO/2025_Annual_filed2026-04-08.pdf'
+  page: 40
+  quote: 'resulting from the absence of a defined agricultural program, ongoing'
+  note: 'Continues "drought periods, fungal disease outbreaks, and heavy pest infestations". In cost of sales; our IMPAIR_CF. FY2024 18.01 was the sheep flock (discontinued).'
+- period: '9M2026'
+  driver: 'Revenue fell about 86%; new rental income from operating leases'
+  value: 4.583
+  unit: 'SAR m'
+  source: '6040_TADCO/2026_Q3_filed2026-11-18.pdf'
+  page: 11
+  quote: 'approximately 86% from SAR 33 million in the comparative period to SAR 4.6 million in the current period'
+  prior_year_value: 33.062
+  note: 'Grape orchards of 196 hectares leased out from 1 January 2026 for 10 years for SAR 23.35m in total (FY2025 annual p.56). Management''s 2026 plan names olive-oil trading, the 2026 agricultural plan and orchard leases (p.11).'
+one_offs:
+- period: 'FY2023'
+  item: 'Legal penalties and tax (supplier court ruling about 6.6, VAT fines about 2.0) [O-6040-01]'
+  amount: 8.613792
+  unit: 'SAR m'
+  pnl_line: 'Other (expenses) income, net'
+  recurring: false
+  source: '6040_TADCO/2023_Annual_filed2024-04-14.pdf'
+  page: 55
+  quote: '6.6 million Saudi Riyals, in addition to value-added tax fines of 2 million Saudi Riyals.'
+- period: 'FY2024'
+  item: 'Capital gain on disposal of property, plant and equipment [O-6040-02]'
+  amount: 1.7294
+  unit: 'SAR m'
+  pnl_line: 'Other income, net'
+  recurring: false
+  source: '6040_TADCO/2024_Annual_filed2025-04-10.pdf'
+  page: 55
+  quote: 'Capital gain 1,729,400 --'
+- period: 'FY2024'
+  item: 'Legal penalties and tax [O-6040-03]'
+  amount: 0.042508
+  unit: 'SAR m'
+  pnl_line: 'Other income, net'
+  recurring: false
+  source: '6040_TADCO/2024_Annual_filed2025-04-10.pdf'
+  page: 55
+  quote: 'Legal Paneities and tax (42,508) (8,613,792)'
+- period: '9M2026'
+  item: 'Loss on sale of Horizon Food shares (associate) [O-6040-04]'
+  amount: 5.250966
+  unit: 'SAR m'
+  pnl_line: 'Losses on sale of investments in associates through equity method'
+  recurring: false
+  source: '6040_TADCO/2026_Q3_filed2026-11-18.pdf'
+  page: 15
+  quote: 'Losses from sale of shares (5,250,966) (5,250,966)'
+  note: 'Income statement line "Losses on sale of investments in associates through equity method" (p.6); cash-flow add-back p.8.'
+- period: '9M2026'
+  item: 'Fair-value loss on Horizon Food shares classified as held for sale [O-6040-05]'
+  amount: 2.197935
+  unit: 'SAR m'
+  pnl_line: 'Losses on remeasurement of assets held for sale'
+  recurring: false
+  source: '6040_TADCO/2026_Q3_filed2026-11-18.pdf'
+  page: 16
+  quote: 'sale amounted to SAR 2,197,935 as at 30 September 2026, and the sale is expected to be completed within the next twelve months.'
+restatements:
+- period_restated: 'FY2021'
+  item: 'Total equity at 1 January 2022 (share of an associate''s expected credit losses, note 33)'
+  from: 337.203
+  to: 321.990
+  unit: 'SAR m'
+  reason: 'FY2023 annual note 33 restated FY2022 and the opening balance sheet; equity attributable 297.69 to 282.48, total assets 485.70 to 470.48'
+  source: '6040_TADCO/2023_Annual_filed2024-04-14.pdf'
+  page: 11
+  quote: 'Balance as of 1 January after restated 391,767,000 1,858,734 479,961 -- -- (111,625,892) 282,479,803 39,509,928 321,989,731'
+- period_restated: 'FY2022'
+  item: 'Net loss for the year'
+  from: -54.788
+  to: -53.651
+  unit: 'SAR m'
+  reason: 'FY2023 annual note 33; share of results of equity-accounted investees 3.589 to 4.751, PBT -49.639 to -48.501, CFO -19.456 to -17.568'
+  source: '6040_TADCO/2023_Annual_filed2024-04-14.pdf'
+  page: 11
+  quote: 'Net loss for the year (restated) -- -- -- -- -- (51,468,608) (51,468,608) (2,182,019) (53,650,627)'
+- period_restated: 'FY2023'
+  item: 'Revenue re-presented without Masader and the sheep project (discontinued)'
+  from: 105.497
+  to: 102.710
+  unit: 'SAR m'
+  reason: 'FY2024 annual note 31; PBT 83.884 to 95.827, CFO -13.830 to -16.373, CAPEX 16.140 to 13.602'
+  source: '6040_TADCO/2024_Annual_filed2025-04-10.pdf'
+  page: 10
+  quote: 'Sales, net 28 47,353,789 102,709,702'
+- period_restated: 'FY2024'
+  item: 'Loans reclassified to include accrued finance costs'
+  from: 66.975
+  to: 67.661
+  unit: 'SAR m'
+  reason: 'FY2025 annual note 31/1 moved 685,292 of accrued finance costs into loans'
+  source: '6040_TADCO/2025_Annual_filed2026-04-08.pdf'
+  page: 57
+  quote: 'Loans 31/1 66,975,420 685,292 67,660,712'
+- period_restated: 'FY2025'
+  item: 'Long-term loans, current portion, at 31 December 2025 (Masader back in continuing operations)'
+  from: 68.692
+  to: 74.192
+  unit: 'SAR m'
+  reason: '2026 Q3 note 16-1 (IAS 8) adds Masader''s 5.5 SIDF loan; total loans 88.75 restated'
+  source: '6040_TADCO/2026_Q3_filed2026-11-18.pdf'
+  page: 23
+  quote: 'Long-term loans - current portion 68,692,420 5,500,000 74,192,420'
+- period_restated: '9M2025'
+  item: 'Loss before zakat re-presented with Masader in continuing operations'
+  from: -49.287
+  to: -49.355
+  unit: 'SAR m'
+  reason: '2026 Q3 note 16-2 (IFRS 5 reversal of the plan to sell Masader); revenue unchanged at 33.062'
+  source: '6040_TADCO/2026_Q3_filed2026-11-18.pdf'
+  page: 23
+  quote: 'relating to the reversal of the plan to sell Masader Agricultural Feed'
+significant_events:
+- date: '2024-12-31'
+  event: 'Impairment of the investment in Horizon Food (equity-accounted) after its share price fell from SAR 58.5 to SAR 38'
+  financial_effect: -71.491
+  source: '6040_TADCO/2024_Annual_filed2025-04-10.pdf'
+  page: 42
+  quote: '3,200,000 38 121,600,000 193,090,803 71,490,803'
+  note: 'Its own line in the income statement inside our operating income (p.10) and a cash-flow add-back (p.12): in IMPAIR_CF.'
+- date: '2025-05-22'
+  event: 'Agricultural Development Fund loans of SAR 50.5m (7 November 2023) and SAR 14.85m (22 May 2025); the below-market rate is booked as a government grant released against finance costs'
+  financial_effect: 2.064
+  source: '6040_TADCO/2025_Annual_filed2026-04-08.pdf'
+  page: 42
+  quote: 'Revenue from government grant 2,064,290 2,188,333'
+  note: 'Finance costs 3.321 (3.283) less grant release 2.064 (2.188) = net 1.257 (1.094).'
+- date: '2025-09-30'
+  event: 'Enforcement judgments seized the company''s bank accounts; SAR 6.69m of cash restricted'
+  financial_effect: -6.69
+  source: '6040_TADCO/2025_Q3_filed2025-11-19.pdf'
+  page: 16
+  quote: 'Less: cash restricted at banks pursuant to enforcement judgments (6,689,897)'
+  note: 'Court judgments of about SAR 25m, of which about SAR 8m settled and the rest in liabilities (FY2025 annual p.57).'
+- date: '2025-12-10'
+  event: 'Extraordinary General Assembly cancelled the 2024 approval to sell Masader'
+  financial_effect: null
+  source: '6040_TADCO/2025_Annual_filed2026-04-08.pdf'
+  page: 16
+  quote: 'Pursuant to the resolution of the Extraordinary General Assembly held on 10 December 2025, approval was obtained to'
+- date: '2025-12-31'
+  event: 'Accumulated losses 303.28 = 77% of capital (2024 207.41 = 53%); current liabilities exceed current assets by 176.93'
+  financial_effect: -303.28
+  source: '6040_TADCO/2025_Annual_filed2026-04-08.pdf'
+  page: 56
+  quote: 'representing 77% of its capital (2024'
+  note: '41.6% at end-2022, 16.1% at end-2023 (after the Horizon gain), 65.5% at 30 September 2025 (2025 Q3 p.3). Management''s plan names a 2026 agricultural plan (onions 210 ha, fodder corn 1,750 ha), trading and the grape-orchard lease.'
+- date: '2026-01-01'
+  event: 'Grape orchards of 196 hectares leased out for 10 years for SAR 23.35m in total'
+  financial_effect: 23.35
+  source: '6040_TADCO/2025_Annual_filed2026-04-08.pdf'
+  page: 56
+  quote: 'On January 1, 2026, the Company entered into an investment agreement for grape orchards covering an area of 196'
+- date: '2026-09-27'
+  event: 'Extraordinary General Assembly approved the capital reduction from SAR 391.767m to SAR 76.5246m (31,524,240 shares cancelled) to absorb accumulated losses'
+  financial_effect: -315.242
+  source: '6040_TADCO/2026_Q3_filed2026-11-18.pdf'
+  page: 12
+  quote: 'capital from SAR 391,767,000 divided into 39,176,700 ordinary shares with a nominal value of SAR 10 per share to SAR 76,524,600'
+  note: 'Board recommendation 1 April 2026 (to 88.48), amended 12 May 2026; non-cash 315,242,400 (p.22). No profit effect.'
+- date: '2026-09-30'
+  event: 'Loans of SAR 88.4m all current, including SAR 52.2m overdue to the Agricultural Development Fund (rescheduling requested, not yet approved)'
+  financial_effect: 88.4
+  source: '6040_TADCO/2026_Q3_filed2026-11-18.pdf'
+  page: 11
+  quote: 'to the Agricultural Development Fund of SAR 52.2 million, for which the Group has applied for rescheduling; formal approval had'
+audit_opinion:
+- period: 'FY2022'
+  opinion: 'Qualified (Ibrahim Ahmed Al-Bassam & Co., PKF): no signed financial statements for the East Asia associate; no share of its results recorded'
+  emphasis_of_matter: 'Going concern and impairment matters (note 33)'
+  source: '6040_TADCO/2022_Annual_filed2023-04-05.pdf'
+  page: 3
+- period: 'FY2023'
+  opinion: 'Unmodified (PKF Al-Bassam)'
+  emphasis_of_matter: 'Masader assets not transferred to the subsidiary; going concern (accumulated losses 16.1% of capital, working-capital deficit 80.9, negative CFO)'
+  source: '6040_TADCO/2023_Annual_filed2024-04-14.pdf'
+  page: 3
+- period: 'FY2024'
+  opinion: 'Unmodified (PKF Al-Bassam)'
+  emphasis_of_matter: 'Material uncertainty on going concern (accumulated losses 53% of capital, working-capital deficit 115.4, CFO -48.8); Masader assets not transferred'
+  source: '6040_TADCO/2024_Annual_filed2025-04-10.pdf'
+  page: 3
+- period: 'FY2025'
+  opinion: 'Qualified (Alzoman, Alfahad & Alhajjaj): no audited statements of Masader for 2024 and 2025; Masader still shown as discontinued after the sale was cancelled'
+  emphasis_of_matter: 'Material uncertainty on going concern (accumulated losses 77% of capital, working-capital deficit 176.9); key audit matter on the 14.68 PP&E impairment'
+  source: '6040_TADCO/2025_Annual_filed2026-04-08.pdf'
+  page: 3
+- period: '9M2025'
+  opinion: 'Unmodified review conclusion (Alzoman, Alfahad & Alhajjaj)'
+  emphasis_of_matter: 'Material uncertainty on going concern (accumulated losses 65.5% of capital; enforcement judgments seized bank accounts)'
+  source: '6040_TADCO/2025_Q3_filed2025-11-19.pdf'
+  page: 3
+- period: '9M2026'
+  opinion: 'Qualified review conclusion (RSM Allied): no financial statements of a subsidiary (Masader) for FY2025'
+  emphasis_of_matter: 'Material uncertainty on going concern (working-capital deficit 154, CFO -45.2); emphasis on the reclassification of Masader to continuing operations'
+  source: '6040_TADCO/2026_Q3_filed2026-11-18.pdf'
+  page: 3
+kpis_in_filings:
+- period: 'FY2023'
+  kpi: 'Wheat seed sold'
+  value: 1581
+  unit: 'tonnes'
+  source: '6040_TADCO/2023_Annual_filed2024-04-14.pdf'
+  page: 63
+  note: '11,655 tonnes in FY2022; average price SAR 2,139 (2,349) per tonne.'
+- period: 'FY2024'
+  kpi: 'Wheat sold'
+  value: 21650
+  unit: 'tonnes'
+  source: '6040_TADCO/2024_Annual_filed2025-04-10.pdf'
+  page: 62
+  note: '28,208 tonnes in FY2023; average price SAR 1,274 (1,340) per tonne. Not given for FY2025 or 9M2026.'
+- period: 'FY2025'
+  kpi: 'Planned 2026 crop area (onions 210 ha, fodder corn 1,750 ha)'
+  value: 1960
+  unit: 'count'
+  source: '6040_TADCO/2025_Annual_filed2026-04-08.pdf'
+  page: 56
+  note: 'Hectares in management''s plan, not output.'
+special_extractions:
+- item: 'Share of results of equity-accounted investees FY2023 split (Horizon remeasurement gain)'
+  period: 'FY2023'
+  amount: 155.553
+  unit: 'SAR m'
+  source: '6040_TADCO/2023_Annual_filed2024-04-14.pdf'
+  page: 43
+  quote: 'Valuation gains on the investment at the date of loss of control 146,814,490'
+  note: 'Horizon share to 30 September 1.626 (not in the printed line, which uses Oct-Dec), Horizon October-December 2.182, Rakhaa 4.93 and others; underlying share excluding the gain 8.739 (we calculate 155.553 - 146.814). Note 32 gives the fair-value difference as 148.44 (= 146.814 + 1.626).'
+- item: 'Write-off of unmatured olive-tree costs in other expenses (FY2022)'
+  period: 'FY2022'
+  amount: 1.356284
+  unit: 'SAR m'
+  source: '6040_TADCO/2022_Annual_filed2023-04-05.pdf'
+  page: 45
+  quote: 'Write off the costs of unmatured olive trees 1,356,284 --'
+  note: 'Stage B override puts it in IMPAIR_CF (5.3% of calculated EBITDA, above the 0.5% write-off level).'
+- item: 'Inventory write-downs and slow-moving provisions (cost of sales)'
+  period: 'FY2022-9M2026'
+  amount: null
+  unit: 'SAR m'
+  source: '6040_TADCO/2025_Annual_filed2026-04-08.pdf'
+  page: 48
+  quote: null
+  note: 'Impairment of inventory 2.54 FY2022, 3.38 FY2023, 11.14 FY2024 (plus slow-moving 0.30), 3.59 FY2025 (slow-moving reversal 0.47); 9M2025 slow-moving 3.84, 9M2026 reversal 0.83 (FY2023 annual p.12; FY2024 annual p.12; FY2025 annual p.48; 2026 Q3 p.8). Not one-offs.'
+- item: 'Fees and penalties in G&A (not explained)'
+  period: 'FY2025'
+  amount: 2.936255
+  unit: 'SAR m'
+  source: '6040_TADCO/2025_Annual_filed2026-04-08.pdf'
+  page: 49
+  quote: 'Fees and penalties 2,936,255 -'
+  note: 'Not split between government fines and other fees, so not registered as a one-off (open question).'
+open_questions:
+- question: 'FY2024 wheat sales are given as SAR 17.78m for 21,650 tonnes at SAR 1,274 per tonne (and SAR 34.44m for 28,208 tonnes at SAR 1,340 in FY2023); tonnes times price do not equal the stated values.'
+  source: '6040_TADCO/2024_Annual_filed2025-04-10.pdf'
+  page: 62
+- question: 'FY2025 G&A includes fees and penalties of 2.94 with no breakdown; part may be government penalties (a settlement-type one-off). Not registered.'
+  source: '6040_TADCO/2025_Annual_filed2026-04-08.pdf'
+  page: 49
+- question: 'The sheep project''s FY2022 revenue is not disclosed, so the FY2023/FY2022 perimeter step omits it (FY2023 2.69).'
+  source: '6040_TADCO/2024_Annual_filed2025-04-10.pdf'
+  page: 50
+- question: '9M2026 other income of 3.74 is not broken down in the interim.'
+  source: '6040_TADCO/2026_Q3_filed2026-11-18.pdf'
+  page: 6
+- question: 'The 2026 Q3 Rent segment (1.70) is not tied explicitly to the grape-orchard lease; it may include other leases.'
+  source: '6040_TADCO/2026_Q3_filed2026-11-18.pdf'
+  page: 22

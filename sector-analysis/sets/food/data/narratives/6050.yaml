@@ -1,0 +1,440 @@
+ticker: '6050'
+headline: >-
+  Saudi Fisheries farmed fish and shrimp at its Al-Hraidah project in Asir and sold seafood wholesale and through its own retail shops. It stopped harvesting
+  in June 2024, left wholesale the same year and closed retail by the end of 2025, so revenue fell from SAR 52.2m in FY2023 to SAR 4.1m in FY2025 and
+  nothing in 9M 2026. Calculated EBITDA was negative in every period: -SAR 69m in FY2023, -SAR 10m in FY2025 and -SAR 6.7m in 9M 2026. The capital was
+  cut from SAR 400m to SAR 67m in 2025 to absorb losses, the SAR 335m rights issue meant to fund a new dates business was rejected by shareholders on 27
+  September 2026, and 51% of the Al-Hraidah farm is being sold to National Sara Trading for SAR 33.15m. The auditors have reported a material uncertainty
+  on going concern every year.
+lfl_basis:
+  definition_used: >-
+    Standard bridge on IFRS revenue (seafood sales: farm, wholesale and retail; rental income is in other income, not revenue). FY2023/FY2022: no step
+    identified (all three activities traded in both years; the FY2023 annual restatement did not change revenue), so like-for-like growth equals reported
+    growth of +6.9%. FY2024/FY2023: perimeter calculated at -SAR 26.8m: farming stopped in June 2024 and wholesale during 2024, not presented as discontinued
+    operations; farm plus wholesale revenue fell from SAR 40.1m to SAR 13.2m, and retail, the activity that continued, fell 52.1% (we calculate). FY2025/FY2024:
+    perimeter calculated at -SAR 13.2m (no farm or wholesale revenue in FY2025); retail fell 29.7%. 9M 2026/9M 2025: perimeter disclosed at -SAR 3.2m (retail,
+    the only revenue in 9M 2025, stopped by the end of 2025; the Al-Hraidah farm is discontinued in both periods); revenue was nil, so growth is n.m. FX,
+    hyperinflation, accounting changes and new capacity: none identified in any comparison.
+  perimeter_changes:
+  - event: Exit from fish and shrimp farming (harvesting ceased June 2024) and from wholesale during 2024; not presented as discontinued operations
+    date: '2024-06-30'
+    effect: 'farm plus wholesale revenue: FY2023 40.1, FY2024 13.2, FY2025 nil; steps -26.8 (FY2024) and -13.2 (FY2025), calculated'
+    source: >-
+      6050_SFICO/2024_Annual_filed2025-04-10.pdf p.49, p.52; 6050_SFICO/2025_Annual_filed2026-03-02.pdf p.46-47, p.49
+  - event: Retail, the last activity with revenue, stopped by the end of 2025
+    date: '2025-12-31'
+    effect: 9M 2025 retail revenue 3.2, none in 9M 2026; step -3.2, disclosed
+    source: 6050_SFICO/2025_Annual_filed2026-03-02.pdf p.46; 6050_SFICO/2026_Q3_filed2026-11-19.pdf p.21
+  - event: 51% of National Al-Hraidah Aquaculture Company (the Al-Hraidah farm project) to be sold to National Sara Trading; held for sale and discontinued
+    date: '2025-11-30'
+    effect: >-
+      no revenue in either nine-month period; 9M 2025 re-presented (farm G&A of 6.7 moved to discontinued operations); sale not completed at 30 September
+      2026
+    source: 6050_SFICO/2026_Q3_filed2026-11-19.pdf p.12-13, p.15, p.23
+  - event: National Dates Company and National Al-Hraidah Aquaculture Company formed (100%), not yet operating
+    date: '2025'
+    effect: no revenue; no step
+    source: 6050_SFICO/2025_Annual_filed2026-03-02.pdf p.12, p.14
+  capacity_changes:
+  - event: No new farm, plant or shop in any period; capacity only shrank as farming, wholesale and retail stopped (covered in perimeter_changes)
+    date: FY2022 to 9M2026
+    effect: none identified; the new_capacity step is nil in every comparison (capital spending SAR 3.8m in FY2022, nil in 9M 2026)
+    source: 6050_SFICO/2023_Annual_filed2024-05-14.pdf p.12; 6050_SFICO/2026_Q3_filed2026-11-19.pdf p.8
+  fx_exposure: None for revenue (Saudi operations only, SAR functional currency).
+  price_volume_support: >-
+    None. The filings give revenue by segment (farm, retail, wholesale) but no volumes, tonnage, prices or outlet numbers, so price and volume cannot be
+    separated in any period.
+  confidence: 'Medium: the exits are clear from the segment note, but none was presented as a discontinued operation and FY2024 had no re-presentation.'
+  uncertain: >-
+    The exact dates on which wholesale and retail stopped; the FY2024 sales note (wholesale 15.0, retail 6.4) does not agree with total revenue or the
+    segment note.
+price_volume:
+- period: FY2023 vs FY2022
+  text: >-
+    Revenue rose SAR 3.4m (6.9%) to SAR 52.2m. Wholesale rose to SAR 30.3m (SAR 3.8m) while farm sales fell to SAR 9.8m (SAR 21.7m) and retail to SAR 12.1m
+    (SAR 23.3m). The FY2023 going-concern note describes a trade partnership with National Aquaculture Group (Naqua) and seafood import deals (p.14) but
+    does not link them to the year's revenue. No volumes or prices are given.
+  basis: disclosed (segments); price/volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 6050_SFICO/2024_Annual_filed2025-04-10.pdf p.52; 6050_SFICO/2023_Annual_filed2024-05-14.pdf p.14, p.50-51
+  refs:
+  - 6050-FY2023-REV
+  - 6050-FY2022-REV
+- period: FY2024 vs FY2023
+  text: >-
+    Revenue fell SAR 33.2m (63.5%) to SAR 19.0m. The company states that harvesting stopped from June 2024 because there were no farming operations, and
+    that farm and wholesale revenue was discontinued during 2024: farm sales SAR 4.6m (SAR 9.8m), wholesale SAR 8.7m (SAR 30.3m). Retail fell to SAR 5.8m
+    (SAR 12.1m); the filings give no reason for that fall.
+  basis: disclosed (segments; exits stated); price/volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 6050_SFICO/2024_Annual_filed2025-04-10.pdf p.49, p.52; 6050_SFICO/2025_Annual_filed2026-03-02.pdf p.46
+  refs:
+  - 6050-FY2024-REV
+  - 6050-FY2023-REV
+- period: FY2025 vs FY2024
+  text: >-
+    Revenue fell to SAR 4.1m (SAR 19.0m), all from retail, which made a segment operating profit of SAR 2.0m; retail revenue was also discontinued by the
+    end of the year. No volumes or prices are given.
+  basis: disclosed (segments); price/volume split not determinable
+  confidence: High for the amounts
+  source: 6050_SFICO/2025_Annual_filed2026-03-02.pdf p.46, p.49
+  refs:
+  - 6050-FY2025-REV
+  - 6050-FY2024-REV
+- period: 9M2026 vs 9M2025
+  text: >-
+    There was no revenue in 9M 2026 (SAR 3.2m of retail sales in 9M 2025). The company states that its commercial activity is halted because of its restructuring
+    and the sale of the fish business's operating assets; growth is n.m.
+  basis: disclosed
+  confidence: High
+  source: 6050_SFICO/2026_Q3_filed2026-11-19.pdf p.6, p.12, p.21
+  refs:
+  - 6050-9M2026-REV
+  - 6050-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: >-
+      Gross profit was -SAR 44.0m (gross margin -84.2%) after a SAR 33.8m fair-value loss on fish and shrimp; the filings give no reason for the loss beyond
+      the valuation inputs. Selling and distribution expenses were SAR 20.1m and administrative expenses SAR 20.5m. Impairments of SAR 36.0m (property,
+      plant and equipment SAR 21.8m, projects under construction SAR 12.2m, right-of-use assets SAR 2.1m) include SAR 28.5m added when the FY2024 annual
+      restated FY2023 on an external impairment exercise; the FY2023 auditor (Crowe) had qualified its opinion over the impairment assumptions. Other income of SAR 15.9m included SAR 9.0m of compensation
+      for the Jeddah building expropriated by the government and a SAR 1.8m Ministry of Environment, Water and Agriculture grant. A SAR 2.6m loss on selling
+      Riyadh investment-property land (a one-off) and a SAR 5.8m fair-value gain on investment property are also inside our operating income; the revaluation
+      gain is taken out of calculated EBITDA. Calculated EBITDA was -SAR 68.7m (EBITDA margin -131.6%); excluding one-offs, mainly the Jeddah compensation,
+      we calculate -SAR 74.3m. Zakat of SAR 8.3m included SAR 6.0m for prior years
+      (FY2024 annual p.47). The net loss was SAR 120.0m restated (SAR 91.4m as first reported); net margin -229.8%; ROE -68.1%. Operating cash flow was
+      -SAR 39.8m and borrowings rose to SAR 44.5m.
+    source: >-
+      6050_SFICO/2024_Annual_filed2025-04-10.pdf p.9, p.11, p.47, p.50, p.58; 6050_SFICO/2023_Annual_filed2024-05-14.pdf p.10, p.38
+    refs:
+    - 6050-FY2023-GP
+    - 6050-FY2023-IMPAIR_CF
+    - 6050-FY2023-EBITDA_C
+    - 6050-FY2023-ZAKAT_TAX
+    - 6050-FY2023-NI
+    - 6050-FY2023-CFO
+    - 6050-FY2023-DEBT
+  - period: FY2024
+    driver: >-
+      With farming and wholesale stopped during the year, gross profit was -SAR 6.0m (gross margin -31.2%), including a SAR 0.8m fair-value loss on fish.
+      Selling expenses fell to SAR 11.0m (SAR 20.1m) and administrative expenses rose to SAR 26.2m (SAR 20.5m), including SAR 8.0m of professional services
+      and SAR 3.2m of overheads of the idle farm. Management's impairment tests gave a net reversal of SAR 7.6m, which we take out of calculated EBITDA with
+      the other impairments. Provisions for advances to suppliers (SAR 3.2m), receivables (SAR 2.9m) and obsolete inventory (SAR 2.2m) stay in it. Other
+      income of SAR 8.6m included a SAR 4.3m gain on selling property and equipment for SAR 13.4m, rent of SAR 1.5m and a SAR 0.9m farming grant. A SAR 1.4m
+      fair-value gain on investment property is taken out of calculated EBITDA, which was -SAR 33.9m (EBITDA margin -177.8%); excluding one-offs we calculate
+      -SAR 38.1m. Finance cost was SAR 4.6m (SAR 3.7m). The net loss was
+      SAR 41.0m; net margin -215.3%; ROE -42.7%. Operating cash flow was -SAR 26.9m; SAR 44.3m of deposits were redeemed and SAR 40.0m of loans repaid, while a
+      new SAR 19.0m loan was drawn.
+    source: >-
+      6050_SFICO/2025_Annual_filed2026-03-02.pdf p.9, p.11, p.47-49; 6050_SFICO/2024_Annual_filed2025-04-10.pdf p.34, p.49-50
+    refs:
+    - 6050-FY2024-GP
+    - 6050-FY2024-IMPAIR_CF
+    - 6050-FY2024-EBITDA_C
+    - 6050-FY2024-FIN_COST
+    - 6050-FY2024-NI
+    - 6050-FY2024-CFO
+  - period: FY2025
+    driver: >-
+      Gross profit was SAR 2.0m on retail sales of SAR 4.1m. Selling expenses fell to SAR 4.0m and administrative expenses to SAR 21.1m, which include SAR
+      5.6m of depreciation and SAR 1.6m of overheads of the idle farm and salaries of SAR 7.5m. Impairments were SAR 7.6m (property, plant and equipment
+      SAR 5.8m and projects under construction SAR 3.8m, less a SAR 2.1m reversal on right-of-use assets). Other income of SAR 7.6m included one-offs of SAR
+      5.0m: a SAR 3.5m disposal gain, a SAR 1.0m gain when the Al-Hraidah land lease was reassessed and SAR 0.5m on SIDC rights shares bought and sold. Calculated EBITDA,
+      which excludes a SAR 0.4m fair-value gain on investment property, was -SAR 10.4m, and excluding one-offs -SAR 15.4m (we calculate); margins are n.m.
+      on revenue of SAR 4.1m. Finance cost fell to SAR 1.1m and borrowings
+      to SAR 15.2m. The net loss was SAR 25.4m; ROE -40.3%. Operating cash flow of SAR 12.8m includes the SAR 36.3m of compensation received in 2025 for
+      the Jeddah land and building; lease payments were SAR 5.0m, including SAR 4.5m of arrears from earlier years.
+    source: >-
+      6050_SFICO/2025_Annual_filed2026-03-02.pdf p.9, p.11, p.36, p.39-40, p.47-49
+    refs:
+    - 6050-FY2025-REV
+    - 6050-FY2025-GP
+    - 6050-FY2025-IMPAIR_CF
+    - 6050-FY2025-EBITDA_C
+    - 6050-FY2025-FIN_COST
+    - 6050-FY2025-DEBT
+    - 6050-FY2025-NI
+    - 6050-FY2025-CFO
+  - period: 9M2026
+    driver: >-
+      There was no revenue or gross profit. Administrative expenses were SAR 9.1m (SAR 10.4m), including SAR 3.2m of rights-issue costs written off after
+      the EGM rejected the capital increase; the filing does not call them non-recurring, so they stay in calculated EBITDA. Expected credit losses reversed
+      by SAR 1.0m and impairments were SAR 0.6m (SAR 2.6m). Other income included a SAR 1.4m refund of finance charges that Riyad Bank had withheld, received
+      after a final ruling of the Committee for Banking Disputes, and a SAR 1.8m loss on disposals. A SAR 0.3m fair-value gain on investment property (nil
+      in 9M 2025) is taken out of calculated EBITDA, which was -SAR 6.7m (-SAR 1.8m, when other income held a SAR 3.5m disposal gain); excluding one-offs
+      we calculate -SAR 6.3m (-SAR 5.4m). The discontinued farm lost SAR 0.5m (SAR 6.7m). The net
+      loss was SAR 8.1m (SAR 18.5m); annualised ROE -15.7%. Operating cash flow was -SAR 8.8m (SAR 21.4m, which included the Jeddah compensation); with SAR
+      8.3m of advance from National Sara Trading and SAR 9.0m of loan repayments, cash fell to SAR 5.2m.
+    source: >-
+      6050_SFICO/2026_Q3_filed2026-11-19.pdf p.6, p.8, p.12, p.15, p.19
+    refs:
+    - 6050-9M2026-REV
+    - 6050-9M2026-EBITDA_C
+    - 6050-9M2025-EBITDA_C
+    - 6050-9M2026-IMPAIR_CF
+    - 6050-9M2026-NI
+    - 6050-9M2026-CFO
+    - 6050-9M2026-CASH
+  one_offs:
+  - item: Loss on disposal of property, plant and equipment
+    period: FY2022
+    amount_sar_m: 0.691317
+    line: Other income, net; inside our operating income
+    source: 6050_SFICO/2023_Annual_filed2024-05-14.pdf p.12, p.49
+    tax_nci: >-
+      Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported
+  - item: Gain on derecognition of lease liability
+    period: FY2022
+    amount_sar_m: 0.01098
+    line: Not named in the income statement (cash-flow adjustment); inside our operating income
+    source: 6050_SFICO/2023_Annual_filed2024-05-14.pdf p.12
+    tax_nci: >-
+      Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported
+  - item: Reimbursement of Jeddah building (compensation receivable from the government for the expropriated building)
+    period: FY2023
+    amount_sar_m: 8.971782
+    line: Other income; inside our operating income
+    source: 6050_SFICO/2024_Annual_filed2025-04-10.pdf p.50
+    tax_nci: >-
+      Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported
+  - item: Loss on disposal of investment property (Riyadh land sold for SAR 3.30m)
+    period: FY2023
+    amount_sar_m: 2.646235
+    line: Loss on disposal of investment property; inside our operating income
+    source: 6050_SFICO/2024_Annual_filed2025-04-10.pdf p.9, p.11
+    tax_nci: >-
+      Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported
+  - item: Loss on disposal of property, plant and equipment
+    period: FY2023
+    amount_sar_m: 0.751321
+    line: Other income; inside our operating income
+    source: 6050_SFICO/2024_Annual_filed2025-04-10.pdf p.11, p.50
+    tax_nci: >-
+      Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported
+  - item: Loss on derecognition of lease liability
+    period: FY2023
+    amount_sar_m: 0.002709
+    line: Not named in the income statement (cash-flow adjustment); inside our operating income
+    source: 6050_SFICO/2024_Annual_filed2025-04-10.pdf p.11
+    tax_nci: >-
+      Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported
+  - item: Gain on disposal of property, plant and equipment
+    period: FY2024
+    amount_sar_m: 4.295061
+    line: Other income; inside our operating income
+    source: 6050_SFICO/2024_Annual_filed2025-04-10.pdf p.11, p.50
+    tax_nci: >-
+      Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported
+  - item: Loss on derecognition of lease liability
+    period: FY2024
+    amount_sar_m: 0.038676
+    line: Not named in the income statement (cash-flow adjustment); inside our operating income
+    source: 6050_SFICO/2024_Annual_filed2025-04-10.pdf p.11
+    tax_nci: >-
+      Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported
+  - item: Gain on disposal of property, plant and equipment
+    period: FY2025
+    amount_sar_m: 3.506504
+    line: Other income; inside our operating income
+    source: 6050_SFICO/2025_Annual_filed2026-03-02.pdf p.11, p.47
+    tax_nci: >-
+      Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported
+  - item: Gain on reassessment of lease
+    period: FY2025
+    amount_sar_m: 1.001494
+    line: Other income; inside our operating income
+    source: 6050_SFICO/2025_Annual_filed2026-03-02.pdf p.36, p.47
+    tax_nci: >-
+      Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported
+  - item: Gain on investments at FVTPL (unsubscribed SIDC rights shares bought and sold)
+    period: FY2025
+    amount_sar_m: 0.49346
+    line: Other income; inside our operating income
+    source: 6050_SFICO/2025_Annual_filed2026-03-02.pdf p.47
+    tax_nci: >-
+      Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported
+  - item: Gain on derecognition of lease liability
+    period: FY2025
+    amount_sar_m: 0.03373
+    line: Not named in the income statement (cash-flow adjustment); inside our operating income
+    source: 6050_SFICO/2025_Annual_filed2026-03-02.pdf p.11
+    tax_nci: >-
+      Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported
+  - item: Gain on disposal of property and equipment
+    period: 9M2025
+    amount_sar_m: 3.501176
+    line: Other income; inside our operating income
+    source: 6050_SFICO/2026_Q3_filed2026-11-19.pdf p.8, p.19
+    tax_nci: >-
+      Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported
+  - item: Gain on revaluation of financial assets at FVTPL
+    period: 9M2025
+    amount_sar_m: 0.024412
+    line: Gain / (loss) on revaluation of financial assets at FVTPL; inside our operating income
+    source: 6050_SFICO/2026_Q3_filed2026-11-19.pdf p.6, p.8
+    tax_nci: >-
+      Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported
+  - item: Refund of finance charges withheld by Riyad Bank, received after a final ruling of the Committee for Banking Disputes
+    period: 9M2026
+    amount_sar_m: 1.425
+    line: Other income; inside our operating income
+    source: 6050_SFICO/2026_Q3_filed2026-11-19.pdf p.19
+    tax_nci: >-
+      Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported
+  - item: Loss on disposal of property and equipment
+    period: 9M2026
+    amount_sar_m: 1.776772
+    line: Other income; inside our operating income
+    source: 6050_SFICO/2026_Q3_filed2026-11-19.pdf p.8, p.19
+    tax_nci: >-
+      Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported
+  - item: Loss on revaluation of financial assets at FVTPL
+    period: 9M2026
+    amount_sar_m: 0.039059
+    line: Gain / (loss) on revaluation of financial assets at FVTPL; inside our operating income
+    source: 6050_SFICO/2026_Q3_filed2026-11-19.pdf p.6, p.8
+    tax_nci: >-
+      Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported
+developments:
+- date: '2023'
+  category: event
+  text: >-
+    Sold Riyadh land held as investment property for SAR 3.3m, at a loss of SAR 2.6m. The government expropriated the Jeddah land and building for the
+    Jeddah development; SAR 9.0m of compensation for the building was booked in FY2023 other income.
+  source: 6050_SFICO/2023_Annual_filed2024-05-14.pdf p.38; 6050_SFICO/2024_Annual_filed2025-04-10.pdf p.50, p.59
+- date: '2024-06-30'
+  category: operations
+  text: >-
+    Harvesting stopped from June 2024 because there were no farming operations, and wholesale ended during 2024; idle-farm costs and depreciation are
+    in administrative expenses from then on.
+  source: 6050_SFICO/2024_Annual_filed2025-04-10.pdf p.49; 6050_SFICO/2025_Annual_filed2026-03-02.pdf p.46-47
+- date: '2025-01-26'
+  category: financing
+  text: >-
+    The EGM approved cutting the capital from SAR 400m to SAR 67.0m (CMA approval 18 December 2024) to absorb accumulated losses of SAR 333.0m; the reduction
+    was completed on 2 March 2025. Accumulated losses had been 41% of capital at end-2022 and 71.14% at end-2023 (restated; 49.4% and 64.01% as first reported)
+    and 81.38% at end-2024; after the reduction they were SAR 17.9m at end-2025 and SAR 24.8m at 30 September 2026 (27% and 37% of the new capital, we calculate).
+  source: >-
+    6050_SFICO/2025_Annual_filed2026-03-02.pdf p.40; 6050_SFICO/2024_Annual_filed2025-04-10.pdf p.3, p.13; 6050_SFICO/2026_Q3_filed2026-11-19.pdf p.16
+- date: '2025'
+  category: financing
+  text: >-
+    SALIC, as guarantor, repaid the SAR 19m Riyad Bank loan, and SFICO now repays SALIC (SAR 11.45m at end-2025, SAR 2.5m at 30 September 2026), secured
+    on the Riyadh head office. An Agricultural Development Fund zero-interest loan of SAR 3.78m has an instalment of SAR 2.4m in default.
+  source: 6050_SFICO/2025_Annual_filed2026-03-02.pdf p.40-41
+- date: '2025'
+  category: event
+  text: >-
+    Received SAR 36.3m from the State Real Estate Authority for the expropriated Jeddah land and building: SAR 27.4m for the land, which is to go to capital
+    in favour of the state, and SAR 9.0m for the building.
+  source: 6050_SFICO/2025_Annual_filed2026-03-02.pdf p.39-40; 6050_SFICO/2026_Q3_filed2026-11-19.pdf p.16
+- date: '2025-11-30'
+  category: M&A
+  text: >-
+    The board resolved to sell 51% of National Al-Hraidah Aquaculture Company, which holds the Al-Hraidah farm project, to National Sara Trading for SAR
+    33.15m on a project value of SAR 65m (agreement of 29 October 2025); SAR 8.3m has been received, and Addendum 2 of 22 October 2026 reschedules the
+    remaining SAR 24.86m into four instalments from November 2027 to May 2029. The sale awaits transfer of the licences and land lease.
+  source: 6050_SFICO/2026_Q3_filed2026-11-19.pdf p.12-13; 6050_SFICO/2025_Annual_filed2026-03-02.pdf p.14
+- date: '2026-09-27'
+  category: financing
+  text: >-
+    The EGM did not approve the SAR 334.93m rights issue (72.36% in favour, below the required majority), filed with the CMA on 2 July 2025; the proceeds
+    were meant for working capital, debts and the new National Dates Company. SAR 3.2m of costs were written off.
+  source: 6050_SFICO/2026_Q3_filed2026-11-19.pdf p.9, p.15; 6050_SFICO/2025_Annual_filed2026-03-02.pdf p.13
+- date: '2026-10-04'
+  category: strategy
+  text: >-
+    The board resolved to sell the Riyadh head-office land and building (valued at SAR 17.6m and mortgaged), which management calls a key part of its
+    plan to meet obligations, expecting the sale in the fourth quarter of 2026.
+  source: 6050_SFICO/2026_Q3_filed2026-11-19.pdf p.13
+- date: '2026-11-19'
+  category: event
+  text: >-
+    Auditors' words: the FY2022 opinion (PKF Al-Bassam) was qualified because fish stocks of SAR 12.9m were not counted, and the FY2023 opinion (Crowe)
+    over impairment assumptions; FY2024 and FY2025 (PKF Al-Bassam) and the 2026 Q3 review (Baker Tilly) are unmodified. Every report has a material uncertainty
+    on going concern; for 9M 2026 the review cites no revenue, losses of SAR 8.1m and a working-capital deficit of SAR 46.8m excluding held-for-sale assets.
+  source: >-
+    6050_SFICO/2022_Annual_filed2023-04-05.pdf p.3; 6050_SFICO/2023_Annual_filed2024-05-14.pdf p.3; 6050_SFICO/2024_Annual_filed2025-04-10.pdf p.3; 6050_SFICO/2025_Annual_filed2026-03-02.pdf
+    p.3; 6050_SFICO/2026_Q3_filed2026-11-19.pdf p.3
+what_it_means:
+  improved: >-
+    Losses have narrowed as the business shrank: calculated EBITDA went from -SAR 69m in FY2023 to -SAR 10m in FY2025, borrowings fell from SAR 44.5m to
+    SAR 6.2m at 30 September 2026, the 2025 capital reduction removed most accumulated losses, and the Jeddah compensation and the farm sale bring cash.
+  weakened: >-
+    The company has no revenue-earning business: farming, wholesale and retail have all stopped, the rights issue meant to fund dates was rejected, and
+    cash was SAR 5.2m at 30 September 2026 against a working-capital deficit of SAR 46.8m excluding held-for-sale assets.
+  why: >-
+    The company names the end of farming operations (June 2024), the discontinuation of wholesale (2024) and retail (2025), and its restructuring and the
+    sale of the fish business's operating assets for the absence of revenue in 9M 2026. Large fair-value losses on fish (FY2023) and impairments of the farm
+    assets drove the FY2023 loss.
+  uncertain: >-
+    Going concern. Auditors' words: material uncertainty in every year, and qualified opinions for FY2022 and FY2023. Management's words: the plan depends
+    on completing the Al-Hraidah sale (remaining SAR 24.86m due 2027-2029) and selling the Riyadh head office (valued at SAR 17.6m) to meet obligations; no
+    new revenue source is funded after the rights issue was rejected.
+confidence_overall: Low
+data_notes:
+- >-
+  Revenue is seafood sales (farm, wholesale and retail); rent from investment property (SAR 1.5m in FY2024, SAR 0.7m in FY2025) is in other income, inside
+  our operating income and calculated EBITDA. 9M 2025 is as re-presented in the 2026 Q3 interim for the discontinued Al-Hraidah farm: G&A of SAR 6.7m moved to discontinued
+  operations, continuing loss before zakat -SAR 10.8m (-SAR 17.4m first reported), net loss unchanged at -SAR 18.5m; revenue unchanged. Margins for FY2025
+  and the nine-month periods are n.m. (revenue below SAR 10m).
+- >-
+  Restated FY2021 and FY2022 (FY2023 annual note 36: investment property moved from cost to fair value, lease and right-of-use corrections). FY2021: total
+  assets SAR 376.3m (SAR 341.3m first reported), total equity SAR 298.7m (SAR 271.3m). FY2022: total assets SAR 344.3m (SAR 311.1m), total equity SAR 235.8m
+  (SAR 203.0m), net loss -SAR 63.4m (-SAR 68.8m), operating cash flow -SAR 47.7m (-SAR 47.8m). The restatement moved term deposits to non-current, so ST_DEP
+  is not applicable for FY2021 and FY2022; the SAR 11.1m left in current assets at end-2022 is a restricted deposit pledged against the bank loan. As first
+  reported, short-term deposits were SAR 95.1m (FY2021) and SAR 44.4m (FY2022): on that basis net debt would be about -SAR 80.1m and SAR 6.3m instead of
+  SAR 15.0m and SAR 50.7m (we calculate). FY2023 was restated in the FY2024 annual (note 37): SAR 28.5m more impairment, net loss -SAR 120.0m (-SAR 91.4m),
+  total equity SAR 116.3m (SAR 144.8m).
+- >-
+  Equity break (2026 Q3 note 20): the interim recognised a SAR 44.94m "proposed capital increase" (Riyadh land SAR 17.58m in property and equipment and
+  the Jeddah land compensation SAR 27.36m moved from other payables) at 1 January 2025 and 31 December 2025. Our FY2024, FY2025 and 30 September 2025 balance
+  sheets stay as first reported (FY2025 total assets SAR 143.8m, equity SAR 50.3m); the restated alternatives are total equity SAR 120.5m at 1 January 2025,
+  total assets SAR 161.4m and equity SAR 95.2m at 31 December 2025, and equity SAR 102.0m at 30 September 2025. The 30 September 2026 balance sheet (equity
+  SAR 87.1m) includes the SAR 44.94m, so equity is not comparable between FY2025 and 9M 2026: on the first-reported basis it would be about SAR 42.2m (we
+  calculate), and the 9M 2026 ROE of -15.7% mixes the two bases (about -23% on the first-reported basis, we calculate).
+- >-
+  Impairments (IMPAIR_CF): FY2022 is the restated SAR 1.19m (projects under construction); the original FY2022 annual also showed a SAR 1.97m impairment
+  of fish, then carried at cost, which the restated cash flow folds into working capital: a biological-asset loss, not IMPAIR_CF. FY2023 SAR 36.0m; FY2024
+  a net reversal of SAR 7.6m (with a minus sign); FY2025 SAR 7.6m; 9M 2025 SAR 2.6m; 9M 2026 SAR 0.6m. Fair-value losses on fish and shrimp stay inside
+  gross profit and calculated EBITDA: SAR 3.6m (FY2022), SAR 33.8m (FY2023), SAR 0.8m (FY2024).
+- >-
+  Investment property is carried at fair value (the FY2023 annual moved it from the cost model and restated FY2022, note 36), so its unrealised revaluation
+  gains are excluded from calculated EBITDA (FV_IP, as the metric definition requires): SAR 6.0m (FY2022), SAR 5.8m (FY2023), SAR 1.4m (FY2024), SAR 0.4m
+  (FY2025), nil (9M 2025) and SAR 0.3m (9M 2026) (FY2023 annual p.10; FY2024 annual p.9; FY2025 annual p.9; 2026 Q3 p.6). Calculated EBITDA on this basis
+  is -SAR 53.4m, -SAR 68.7m, -SAR 33.9m, -SAR 10.4m, -SAR 1.8m and -SAR 6.7m; including the gains it would have been -SAR 47.4m, -SAR 62.9m, -SAR 32.5m,
+  -SAR 10.0m, -SAR 1.8m and -SAR 6.4m. The FY2023 loss of SAR 2.6m on selling Riyadh investment-property land is a disposal result and stays a one-off
+  (O-6050-04). EBITDA excluding one-offs (we calculate): -SAR 52.8m (FY2022), -SAR 74.3m (FY2023), -SAR 38.1m (FY2024), -SAR 15.4m (FY2025), -SAR 5.4m
+  (9M 2025) and -SAR 6.3m (9M 2026). The 9M 2026 capital-increase costs of SAR 3.2m are not called non-recurring and stay in calculated EBITDA: without
+  them it would be -SAR 3.5m (-SAR 6.7m + SAR 3.2m, we calculate). Ministry of Environment, Water and Agriculture farming grants in other income: SAR 2.2m, SAR 1.8m, SAR 0.9m and SAR 0.1m (FY2022-FY2025).
+- >-
+  Cash flow: FY2025 operating cash flow of SAR 12.8m includes the SAR 36.3m Jeddah compensation (the land part sat in other payables and the building receivable
+  was collected); without it operating cash flow would be about -SAR 23.6m (we calculate, assuming the whole amount is in operating cash flow, as the
+  working-capital lines suggest). The same receipt is in 9M 2025 operating cash flow (SAR 21.4m; about -SAR 14.9m without it). Lease payments (principal
+  and interest): SAR 1.3m (FY2022), SAR 1.3m (FY2023), SAR 1.2m (FY2024), SAR 5.0m (FY2025, 39% of operating cash flow) and SAR 0.6m (9M 2025); none in
+  9M 2026. Free cash flow after lease payments, we calculate: -SAR 52.8m, -SAR 43.1m, -SAR 28.2m, SAR 7.7m and SAR 20.8m. In FY2025 the Al-Hraidah land lease was
+  reassessed and limited to its original contractual period because its transfer to the subsidiary was highly likely, cutting lease liabilities by SAR
+  10.4m and right-of-use assets by SAR 9.4m; the FY2025 payments included SAR 4.5m of arrears from earlier years, and lease liabilities were SAR 1.1m at
+  end-2025 (FY2025 annual p.36-37).
+- >-
+  Debt: DEBT is the full SALIC murabaha and Agricultural Development Fund balances (SAR 15.2m at end-2025, SAR 6.2m at 30 September 2026). The 9M 2026 finance
+  cost of SAR 0.02m excludes the SAR 1.4m refund from Riyad Bank, which is in other income. The SAR 13.4m liability for shareholders' compensation and priority-right
+  shares is not debt. The FY2022 restated cash flow adds back finance cost of SAR 1.85m against SAR 1.96m in the income statement
+  (the SAR 0.11m difference is employee-benefit interest).
+- >-
+  Going concern and capital. Accumulated losses: SAR 164.6m at end-2022 (41% of capital, restated; SAR 197.4m and 49.4% first reported), SAR 284.5m at
+  end-2023 (71.14% restated; SAR 256.0m and 64.01% first reported) and SAR 325.5m at end-2024 (81.38%). The capital was SAR 400m until the reduction to
+  SAR 66.99m approved on 26 January 2025 (an earlier board proposal to cut it to SAR 188.4m was superseded); accumulated losses were then SAR 17.9m at end-2025
+  and SAR 24.8m at 30 September 2026 (27% and 37%, we calculate). The SAR 334.93m rights issue was rejected on 27 September 2026. Working-capital deficit:
+  SAR 44m (FY2023), SAR 60.4m (FY2024), SAR 71.6m (30 September 2025), SAR 13.5m (FY2025) and SAR 46.8m excluding held-for-sale assets at 30 September 2026
+  (SAR 38.7m at end-2025 on that basis). Auditors' words: material uncertainty on going concern in every annual report and in the 2026 Q3 review; FY2022
+  and FY2023 opinions qualified. Management's words: the plan rests on the Al-Hraidah sale and the sale of the Riyadh head office (2026 Q3 p.12-13).
+- >-
+  Zakat: FY2023 zakat of SAR 8.3m includes SAR 6.0m of prior-year adjustments; zakat assessments for 2011-2018 (SAR 11.2m) are under objection and fully
+  provided; the zakat certificate had expired at the FY2024 report date (FY2024 annual p.47-48). Zakat is below PBT, so none of it is a one-off.
+- >-
+  Sources: FY2022 figures are from the OCR of the scanned FY2023 annual (every page is an image) and of the FY2022 annual statement pages, checked against
+  subtotals; the OCR of the FY2022 income statement reads a fish fair-value loss of 3.39, but gross profit of -21.26 and the segment note give 3.59. The 2025
+  Q3 interim and the first pages of the 2026 Q3 interim are also scanned. FIN_INC is deposit income inside other income. SFICO holds no shares in another
+  company of this sector (FVTPL listed shares of SAR 0.08m).

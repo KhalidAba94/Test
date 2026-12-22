@@ -1,0 +1,213 @@
+ticker: '2100'
+headline: Wafrah makes frozen vegetables, pastries, meat products and breakfast cereals in Saudi Arabia. Revenue peaked at SAR 162m in FY2023 and fell to SAR 123m in FY2025 and SAR 84m in 9M 2026 (-9.6%). We calculate EBITDA of SAR 29.4m in FY2023 (SAR 14.4m excluding a SAR 15.0m fair-value gain), -SAR 32.9m in FY2025 and -SAR 26.4m in 9M 2026. At 30 September 2026 management states a material uncertainty about going concern; accumulated losses reached SAR 78.8m and cash SAR 2.4m.
+lfl_basis:
+  definition_used: Standard bridge on IFRS revenue (net sales of the vegetables, pastry, meat and breakfast-cereal factories after returns and discounts). FY2022 is the restated figure of the FY2023 annual; FY2024 and 9M2025 are the re-presented figures with cash discounts deducted from revenue. FY2023 was not re-presented, so the FY2024/FY2023 comparison carries an accounting step.
+  perimeter_changes:
+  - event: 'None: no subsidiaries; minority stakes held at FVTPL'
+    date: null
+    effect: no perimeter step
+    source: 2100_WAFRAH/2025_Annual_filed2026-04-07.pdf p.26-27
+  capacity_changes:
+  - event: New production lines (capital work in progress 75.5 at end-2023, 88.39 commissioned in 2025)
+    date: '2025'
+    effect: not quantified by the company
+    source: 2100_WAFRAH/2023_Annual_filed2024-04-04.pdf p.33; 2100_WAFRAH/2025_Annual_filed2026-04-07.pdf p.25
+  - event: Potato crop grown in 2024 only
+    date: '2024'
+    effect: sales not disclosed
+    source: 2100_WAFRAH/2025_Annual_filed2026-04-07.pdf p.29
+  - event: Meat factory stopped April to mid-June 2026 (SFDA requirements)
+    date: '2026'
+    effect: not quantified
+    source: 2100_WAFRAH/2026_Q3_filed2026-11-16.pdf p.22
+  fx_exposure: 'None in revenue: all operations in Saudi Arabia. The only foreign exposure is the FVTPL stake in Rakhaa (Egypt) and a former Egyptian-pound balance due from it.'
+  price_volume_support: 'Not determinable: no volumes, prices or capacity utilisation are disclosed. The filings give gross sales by factory, returns and discounts, and (in 2026) idle-capacity charges.'
+  confidence: High for the bridge steps; the cause of the sales decline is not stated in the filings.
+  uncertain: Why vegetable sales fell from SAR 95.7m to SAR 59.0m gross in FY2025; how much revenue the lines commissioned in 2025 add.
+price_volume:
+- period: FY2023 vs FY2022
+  text: Revenue rose SAR 31.1m (23.8%) to SAR 161.6m. Gross sales of vegetables rose to SAR 112.7m (SAR 82.9m), pastry to SAR 50.1m (SAR 44.8m) and meat to SAR 10.5m (SAR 8.9m), while returns rose to SAR 14.0m (SAR 3.4m). No volumes or prices are disclosed.
+  basis: disclosed (gross sales by factory); price/volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 2100_WAFRAH/2023_Annual_filed2024-04-04.pdf p.39
+  refs:
+  - 2100-FY2023-REV
+  - 2100-FY2022-REV
+- period: FY2024 vs FY2023
+  text: Revenue fell SAR 4.7m (2.9%) to SAR 157.0m, but SAR 4.7m of that is the reclassification of cash discounts into revenue in the restated FY2024 figure; on the old basis revenue was flat. Sales returns rose to SAR 23.0m (SAR 13.6m) on the original FY2024 basis. No volumes or prices are disclosed.
+  basis: disclosed (reclassification and gross sales); price/volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 2100_WAFRAH/2025_Annual_filed2026-04-07.pdf p.37; 2100_WAFRAH/2024_Annual_filed2025-03-27.pdf p.33
+  refs:
+  - 2100-FY2024-REV
+  - 2100-FY2023-REV
+- period: FY2025 vs FY2024
+  text: Revenue fell SAR 33.8m (21.5%) to SAR 123.2m. Gross vegetable sales fell to SAR 59.0m (SAR 95.7m) and pastry to SAR 43.6m (SAR 50.6m), while meat rose to SAR 31.4m (SAR 13.1m); discounts allowed doubled to SAR 9.4m (SAR 4.3m). The filings give no reason and no volumes or prices.
+  basis: disclosed (gross sales by factory); price/volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 2100_WAFRAH/2025_Annual_filed2026-04-07.pdf p.34
+  refs:
+  - 2100-FY2025-REV
+  - 2100-FY2024-REV
+- period: 9M2026 vs 9M2025
+  text: 'Revenue fell SAR 8.9m (9.6%) to SAR 84.3m: pastries SAR 17.4m (SAR 22.3m), vegetables SAR 41.4m (SAR 46.6m), meat SAR 21.4m (SAR 20.8m) despite a two-month factory stoppage, and cereals SAR 4.0m (SAR 3.6m). No volumes or prices are disclosed.'
+  basis: disclosed (segment revenue); price/volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 2100_WAFRAH/2026_Q3_filed2026-11-16.pdf p.19-20, p.22
+  refs:
+  - 2100-9M2026-REV
+  - 2100-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: Revenue rose 23.8% to SAR 162m; gross margin fell to 31.1% (33.7%), and the company booked impairments of other receivables of SAR 2.7m and slow-moving inventory of SAR 1.8m. We calculate EBITDA of SAR 29.4m (+26.2%), a calculated EBITDA margin of 18.2%, but it includes a one-off fair-value gain of SAR 15.0m on the Rakhaa stake; excluding one-offs, calculated EBITDA fell from SAR 23.3m to SAR 14.4m (-38.3%). Net profit rose 51.7% to SAR 21.0m, also helped by Murabaha deposit returns of SAR 4.5m (SAR 1.4m); net margin 13.0%.
+    source: 2100_WAFRAH/2024_Annual_filed2025-03-27.pdf p.7 (comparative); 2100_WAFRAH/2023_Annual_filed2024-04-04.pdf p.7, p.9, p.32, p.39-40
+    refs:
+    - 2100-FY2023-REV
+    - 2100-FY2022-REV
+    - 2100-FY2023-GP
+    - 2100-FY2023-EBITDA_C
+    - 2100-FY2022-EBITDA_C
+    - 2100-FY2023-NI_ATTR
+    - 2100-FY2023-FIN_INC
+  - period: FY2024
+    driver: Revenue fell 2.9% to SAR 157m (flat before the cash-discount reclassification). Gross margin was 29.4%. Expected credit losses rose to SAR 2.2m (SAR 0.7m). We calculate EBITDA of SAR 16.9m (-42.3%), a calculated EBITDA margin of 10.8%. One-offs were a net gain of SAR 0.7m (fair-value gains of SAR 1.3m less an FX loss of SAR 0.6m on the Rakhaa balance); excluding one-offs, calculated EBITDA rose from SAR 14.4m to SAR 16.2m (+13.1%), so the fall in calculated EBITDA comes from the FY2023 one-off gain. Murabaha returns fell to SAR 1.0m and net profit fell 77.5% to SAR 4.7m (restated for IFRS 16 leases); net margin 3.0%.
+    source: 2100_WAFRAH/2025_Annual_filed2026-04-07.pdf p.8, p.36-37 (restated comparatives); 2100_WAFRAH/2024_Annual_filed2025-03-27.pdf p.7, p.25-26, p.33
+    refs:
+    - 2100-FY2024-REV
+    - 2100-FY2024-GP
+    - 2100-FY2024-EBITDA_C
+    - 2100-FY2023-EBITDA_C
+    - 2100-FY2024-NI_ATTR
+    - 2100-FY2024-FIN_INC
+  - period: FY2025
+    driver: 'Revenue fell 21.5% to SAR 123m and gross margin collapsed to 7.7% (29.4%): cost of revenue rose to SAR 113.6m (SAR 110.8m), with depreciation of SAR 7.8m (SAR 6.6m) after SAR 88.4m of new lines were commissioned, fuel and power SAR 9.0m (SAR 7.7m) and short-term leases SAR 2.8m (SAR 1.1m). The vegetables and meat segments made gross losses (SAR 1.9m and SAR 3.9m). Below gross profit came expected credit losses of SAR 8.3m (SAR 2.2m), inventory impairment of SAR 3.4m, impairment of other receivables of SAR 1.0m and a SAR 2.4m fair-value loss on biological assets. The filings give no reason for the sales decline. We calculate EBITDA of -SAR 32.9m against SAR 16.9m; excluding one-offs (fair-value gains SAR 3.5m and a PP&E disposal gain of SAR 1.0m) it was -SAR 37.4m against SAR 16.2m. Net loss SAR 46.8m; net margin -38.0%; ROE -21.8%.'
+    source: 2100_WAFRAH/2025_Annual_filed2026-04-07.pdf p.8, p.10, p.34, p.38
+    refs:
+    - 2100-FY2025-REV
+    - 2100-FY2025-GP
+    - 2100-FY2025-EBITDA_C
+    - 2100-FY2024-EBITDA_C
+    - 2100-FY2025-NI_ATTR
+    - 2100-FY2025-COGS
+    - 2100-FY2025-DA_CF
+  - period: 9M2026
+    driver: Revenue fell 9.6% to SAR 84m. Gross margin was 10.7% (13.3%); cost of revenue includes idle-capacity charges of SAR 8.9m (SAR 10.7m), which the company attributes to production below normal capacity, and depreciation of SAR 5.6m (SAR 3.3m). Expected credit losses rose to SAR 6.5m (SAR 2.5m), other receivables were impaired by SAR 2.1m, inventory by SAR 2.0m and capital work in progress by SAR 0.5m. We calculate EBITDA of -SAR 26.4m against -SAR 11.8m, including a fair-value loss of SAR 9.7m (mainly Rakhaa) against a SAR 4.8m gain; excluding one-offs it was -SAR 16.7m against -SAR 16.8m. Net loss SAR 39.2m (SAR 20.1m); net margin -46.5%. Finance income is not printed in the interims, so 9M operating income includes it.
+    source: 2100_WAFRAH/2026_Q3_filed2026-11-16.pdf p.5, p.7, p.14-15, p.18-20
+    refs:
+    - 2100-9M2026-REV
+    - 2100-9M2025-REV
+    - 2100-9M2026-GP
+    - 2100-9M2026-EBITDA_C
+    - 2100-9M2025-EBITDA_C
+    - 2100-9M2026-NI_ATTR
+    - 2100-9M2026-IMPAIR_CF
+  one_offs:
+  - item: Fair-value gain on the investment in Rakhaa Agricultural Investment and Development Company (8.628%, FVTPL)
+    period: FY2023
+    amount_sar_m: 15.018528
+    line: Inside our operating income
+    source: 2100_WAFRAH/2023_Annual_filed2024-04-04.pdf p.7; 32
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported.'
+  - item: Net fair-value gain on FVTPL investments (East Asia +2.840, Rakhaa -1.521)
+    period: FY2024
+    amount_sar_m: 1.318812
+    line: Inside our operating income
+    source: 2100_WAFRAH/2024_Annual_filed2025-03-27.pdf p.7; 26
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported.'
+  - item: Foreign exchange loss on the balance due from Rakhaa (related-party funding)
+    period: FY2024
+    amount_sar_m: -0.621683
+    line: Inside our operating income
+    source: 2100_WAFRAH/2024_Annual_filed2025-03-27.pdf p.7; 28
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported.'
+  - item: Net fair-value gain on FVTPL investments (East Asia +2.838, Rakhaa +0.681)
+    period: FY2025
+    amount_sar_m: 3.519442
+    line: Inside our operating income
+    source: 2100_WAFRAH/2025_Annual_filed2026-04-07.pdf p.8; 27-28
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported.'
+  - item: Gain on disposal of property, plant and equipment
+    period: FY2025
+    amount_sar_m: 0.982585
+    line: Inside our operating income
+    source: 2100_WAFRAH/2025_Annual_filed2026-04-07.pdf p.8; 10
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported.'
+  - item: Fair-value gain on FVTPL investments (Rakhaa +1.967, East Asia +2.838)
+    period: 9M2025
+    amount_sar_m: 4.805917
+    line: Inside our operating income
+    source: 2100_WAFRAH/2026_Q3_filed2026-11-16.pdf p.5; 15
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported.'
+  - item: Gain on disposal of property, plant and equipment
+    period: 9M2025
+    amount_sar_m: 0.173912
+    line: Inside our operating income
+    source: 2100_WAFRAH/2026_Q3_filed2026-11-16.pdf p.7
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported.'
+  - item: Fair-value loss on FVTPL investments (Rakhaa -9.152, East Asia -0.512)
+    period: 9M2026
+    amount_sar_m: -9.664112
+    line: Inside our operating income
+    source: 2100_WAFRAH/2026_Q3_filed2026-11-16.pdf p.5; 14-15
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported.'
+  - item: Gain on disposal of property, plant and equipment
+    period: 9M2026
+    amount_sar_m: 0.00269
+    line: Inside our operating income
+    source: 2100_WAFRAH/2026_Q3_filed2026-11-16.pdf p.7
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported.'
+  - item: Loss on disposal of right-of-use assets
+    period: 9M2026
+    amount_sar_m: -0.056648
+    line: Inside our operating income
+    source: 2100_WAFRAH/2026_Q3_filed2026-11-16.pdf p.7
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported.'
+developments:
+- date: '2022-08-09'
+  category: Capital
+  text: Completed a SAR 154.3m rights issue, raising capital from SAR 77.2m to SAR 231.5m to expand operations and upgrade production lines; shareholders' accruals of SAR 25.7m, which include compensation for unused priority rights, were still payable at 30 September 2026.
+  source: 2100_WAFRAH/2023_Annual_filed2024-04-04.pdf p.35-36; 2100_WAFRAH/2025_Annual_filed2026-04-07.pdf p.31; 2100_WAFRAH/2026_Q3_filed2026-11-16.pdf p.4
+- date: 2023-2025
+  category: Capacity
+  text: Bought new production lines (SAR 75.5m in 2023); SAR 88.4m of capital work in progress was commissioned in 2025.
+  source: 2100_WAFRAH/2023_Annual_filed2024-04-04.pdf p.33; 2100_WAFRAH/2025_Annual_filed2026-04-07.pdf p.25
+- date: '2024-12-30'
+  category: Debt
+  text: The guarantee of Rakhaa's Saudi Development Fund loan became a direct debt-transfer obligation of SAR 7.0m, due on 1 January 2027.
+  source: 2100_WAFRAH/2025_Annual_filed2026-04-07.pdf p.27-28; 2100_WAFRAH/2026_Q3_filed2026-11-16.pdf p.16
+- date: '2025'
+  category: Restatement
+  text: FY2024 was restated for IFRS 16 leases (lease liabilities +SAR 6.5m, net profit -SAR 0.3m) and cash discounts were moved into revenue; FY2022 had been restated in the FY2023 annual (customer refunds, leases, board pay).
+  source: 2100_WAFRAH/2025_Annual_filed2026-04-07.pdf p.36-37; 2100_WAFRAH/2023_Annual_filed2024-04-04.pdf p.47-48
+- date: '2025-12-25'
+  category: Investments
+  text: Received SAR 3.7m from East Asia Agricultural's capital reduction (return of capital).
+  source: 2100_WAFRAH/2026_Q3_filed2026-11-16.pdf p.14
+- date: 2026-04
+  category: Operations
+  text: The meat factory stopped production from April to mid-June 2026 to meet Saudi Food and Drug Authority requirements.
+  source: 2100_WAFRAH/2026_Q3_filed2026-11-16.pdf p.22
+- date: '2026-09-30'
+  category: Going concern
+  text: Management states a material uncertainty about going concern (9M net loss SAR 39.2m, accumulated losses SAR 78.8m, negative cash flows SAR 27.9m) and lists sales, distribution and cost initiatives. At 31 December 2025 management had concluded that no material uncertainty existed. The auditor's review conclusion on the 2026 Q3 interim (RSM) is unmodified and contains no going-concern paragraph.
+  source: 2100_WAFRAH/2026_Q3_filed2026-11-16.pdf p.3, p.10; 2100_WAFRAH/2025_Annual_filed2026-04-07.pdf p.12
+what_it_means:
+  improved: 'Little: excluding one-offs, calculated EBITDA in 9M 2026 (-SAR 16.7m) was no worse than in 9M 2025 (-SAR 16.8m), and bank borrowings were cut to SAR 0.3m.'
+  weakened: Revenue fell from SAR 162m (FY2023) to SAR 123m (FY2025) and kept falling in 2026; gross margin dropped from 31.1% in FY2023 to 10.7% in 9M 2026; equity fell from SAR 238.6m (FY2024) to SAR 151.9m. Cash was SAR 2.4m at 30 September 2026 against current liabilities of SAR 112.0m, which include the SAR 7.0m debt-transfer obligation due in January 2027.
+  why: 'Lower vegetable and pastry sales, larger discounts and returns, under-used new lines (idle-capacity charges) and higher credit losses on old receivables (SAR 35.6m gross more than 360 days old at 30 September 2026). Fair-value swings on the Rakhaa stake add volatility: +SAR 15.0m in FY2023, -SAR 9.2m in 9M 2026.'
+  uncertain: 'Going concern: management now states a material uncertainty and relies on its budget and sales and cost initiatives; the auditor''s review conclusion is unmodified and does not refer to it. Also uncertain are the recovery of overdue receivables, the use of the new lines and the payment of the SAR 7.0m obligation in January 2027.'
+confidence_overall: Medium
+data_notes:
+- 'FY2021 balance sheet: the dataset uses the restated 1 January 2022 balances of the FY2023 annual note 36 (total assets 142.2, equity 49.2, lease liabilities 3.4, cash 9.3, SIDF debt 25.5). This was patched in stage B; FY2022 ratios that use opening balances (e.g. ROE) change when the dataset is rebuilt, so FY2022 ROE is not quoted here.'
+- 'FY2022 figures are as restated in the FY2023 annual (note 36: customer refunds -4.5 off sales, depreciation of buildings on leased land, IFRS 16 leases, board remuneration; note 38: the SAR 120m Murabaha deposit moved out of cash).'
+- FY2024 figures are as restated in the FY2025 annual note 31 (IFRS 16 correction; cash discounts of 4.7 deducted from revenue). The note's "before" total-assets column prints 329,609,058, the 2025 figure; the FY2024 annual showed 336,705,555.
+- The 30 September 2025 lease liabilities (3.8) were not restated for the IFRS 16 correction, so 9M2025 net debt is probably understated by about 6.5.
+- DEBT includes the debt-transfer obligation to the Saudi Development Fund (7.03) from FY2024 onwards, besides bank and SIDF borrowings.
+- 'CAPEX includes expenditure on capital work in progress; crop costs (biological assets) are in operating cash flow. Free cash flow is before lease payments (0.8, 0.8, 1.3, 2.6; 9M 0.7 and 2.0), which exceed 5% of the absolute CFO in FY2024 (7%), FY2025, 9M2025 and 9M2026 (below 5% in FY2022 and FY2023); FCF after lease payments: -42.6 (FY2022), -62.8, -33.2, -8.0, -5.7 (9M2025), -13.0 (9M2026), we calculate.'
+- 'Short-term lease expense outside IFRS 16 is material: 1.9 (FY2022), 3.0 (FY2023, about 10% of calculated EBITDA), 3.3 (FY2024, about 19%) and 4.8 (FY2025).'
+- 'FIN_INC (Murabaha returns) is not printed in the 9M interims: 9M operating income includes it, so 9M and annual figures are not on the same basis. FIN_INC is left blank for 9M2025 and 9M2026.'
+- 'One-offs: FVTPL results on East Asia, Rakhaa and Jannat (+15.0 FY2023, +1.3 FY2024, +3.5 FY2025, +4.8 9M2025, -9.7 9M2026), PP&E and right-of-use disposal results, and the FY2024 FX loss of 0.6 on the balance due from Rakhaa. The FY2022 reversal of the loan-guarantee provision (0.48, 3.5% of net profit, not called non-recurring) and the PP&E impairment reversal (0.44, in IMPAIR_CF) are not one-offs.'
+- The biological-asset fair-value loss (2.4, FY2025 and 9M2025), idle-capacity charges, expected credit losses and inventory and receivable impairments are kept in EBITDA as drivers. The 9M2026 CWIP impairment (0.46) is in IMPAIR_CF and added back.
+- 'Accumulated losses: 27.4 at 1 January 2022 (35.5% of the then capital of 77.2), 39.6 at end-2025 (17.1% of 231.5) and 78.8 at 30 September 2026 (34.0%). The filings mention no Companies Law steps.'
+- 'Auditors: Al-Kharashi & Co. / Mazars (FY2022), Al-Bassam & Co. / PKF (FY2023; noted that 10% of profit was not transferred to the statutory reserve for 2022 and 2023), Moore El Sayed El Ayouty & Co. (FY2024, FY2025), RSM Allied Accountants (2026 Q3 review). All opinions and the review conclusion are unmodified with no emphasis of matter.'
