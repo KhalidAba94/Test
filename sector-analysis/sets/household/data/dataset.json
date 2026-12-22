@@ -13,7 +13,17 @@
      "name": "Almajed Oud",
      "sub_industry": "Perfumes, oud and incense (manufacturing and retail)",
      "short": "Almajed Oud",
-     "legal_name": "Almajed Oud Company"
+     "legal_name": "Almajed Oud Company",
+     "ratio_labels": {
+      "GP_M": "Gross margin (\u2016 9M columns on the 2026 cost basis: break, see note)"
+     },
+     "ratio_notes": {
+      "GP_M": "Basis break: the 2026 Q3 interim moved SAR 26.473m of 9M 2025 operating costs from cost of revenue to selling and marketing, so 9M 2025 and 9M 2026 gross margins (69.0%) are on a new basis and are not comparable with FY2022\u2013FY2025 (65.5% in FY2025). The transfer did not change net profit or cash flow."
+     },
+     "cell_notes": {
+      "GP_M|9M2025": "Basis break: the 2026 Q3 interim moved SAR 26.473m of 9M 2025 operating costs from cost of revenue to selling and marketing, so 9M 2025 and 9M 2026 gross margins (69.0%) are on a new basis and are not comparable with FY2022\u2013FY2025 (65.5% in FY2025). The transfer did not change net profit or cash flow.",
+      "GP_M|9M2026": "Basis break: the 2026 Q3 interim moved SAR 26.473m of 9M 2025 operating costs from cost of revenue to selling and marketing, so 9M 2025 and 9M 2026 gross margins (69.0%) are on a new basis and are not comparable with FY2022\u2013FY2025 (65.5% in FY2025). The transfer did not change net profit or cash flow."
+     }
     }
    },
    "table_metrics": [
@@ -26,6 +36,8 @@
     "CFO",
     "CAPEX",
     "FCF",
+    "LEASE_PAY",
+    "FCF_AL",
     "DEBT",
     "LEASE_LIAB",
     "CASH",
@@ -77,7 +89,14 @@
    },
    "classification_note": "Constituents = the one company the Saudi Exchange classifies in Household & Personal Products at the analysis date, which matches the archive's folder and coverage index. Almajed Oud reports to 31 December. With one company, sector totals are that company's figures.",
    "code": "HPP",
-   "fy2021_balance_only": true
+   "fy2021_balance_only": true,
+   "ratio_labels": {
+    "GP_M": "Gross margin (\u2016 9M columns on the 2026 cost basis: break, see note)"
+   },
+   "cell_notes": {
+    "GP_M|9M2025": "Basis break: the 2026 Q3 interim moved SAR 26.473m of 9M 2025 operating costs from cost of revenue to selling and marketing, so 9M 2025 and 9M 2026 gross margins (69.0%) are on a new basis and are not comparable with FY2022\u2013FY2025 (65.5% in FY2025). The transfer did not change net profit or cash flow.",
+    "GP_M|9M2026": "Basis break: the 2026 Q3 interim moved SAR 26.473m of 9M 2025 operating costs from cost of revenue to selling and marketing, so 9M 2025 and 9M 2026 gross margins (69.0%) are on a new basis and are not comparable with FY2022\u2013FY2025 (65.5% in FY2025). The transfer did not change net profit or cash flow."
+   }
   },
   "tickers": [
    "4165"
@@ -88,86 +107,6 @@
     "sub_industry": "Perfumes, oud and incense (manufacturing and retail)",
     "legal_name": "Almajed Oud Company",
     "series": {
-     "NI_ATTR": {
-      "FY2022": {
-       "v": 125.346716,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
-       "loc": "PDF p.6,34",
-       "pdf": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
-       "pages": "6,34",
-       "label": "Net profit for the year; note 25 (EPS): profit for the year attributable to the shareholders of the company 125,346,716",
-       "orig": null,
-       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds FY2022 (the FY2022 and FY2023 annuals and the 2024 Q1 interim were filed as PDF only with the October 2024 listing; the first XBRL file is the 2024 Q2 interim). Read from the FY2022 comparative column of the FY2023 annual PDF, the latest filing presenting FY2022. Stand-alone company with no subsidiaries: all profit is attributable to shareholders.",
-       "trace": "pdf_override_confirmed",
-       "review": ""
-      },
-      "FY2023": {
-       "v": 148.6773,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-13.xls",
-       "loc": "XBRL xls section 300400, row(s) 134",
-       "pdf": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
-       "pages": "9,46",
-       "label": "Profit (loss), attributable to equity holders of parent company",
-       "orig": 148.6773,
-       "note": "",
-       "trace": "ocr_other",
-       "review": "confirmed (p.9,46 of 2024_Annual_filed2025-03-18.pdf)"
-      },
-      "FY2024": {
-       "v": 156.9585,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
-       "loc": "XBRL xls section 300400, row(s) 132",
-       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
-       "pages": "9,47",
-       "label": "Profit (loss), attributable to equity holders of parent company",
-       "orig": 156.9585,
-       "note": "",
-       "trace": "text_statement",
-       "review": "confirmed (p.9,47 of 2025_Annual_filed2026-02-11.pdf)"
-      },
-      "FY2025": {
-       "v": 217.6055,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
-       "loc": "XBRL xls section 300400, row(s) 132",
-       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
-       "pages": "9,47",
-       "label": "Profit (loss), attributable to equity holders of parent company",
-       "orig": 217.6055,
-       "note": "",
-       "trace": "text_statement",
-       "review": "confirmed (p.9,47 of 2025_Annual_filed2026-02-11.pdf)"
-      },
-      "9M2025": {
-       "v": 175.3378,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
-       "loc": "XBRL xls section 300400, row(s) 129",
-       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
-       "pages": "5,17",
-       "label": "Profit (loss), attributable to equity holders of parent company",
-       "orig": 175.3378,
-       "note": "",
-       "trace": "text_statement",
-       "review": "confirmed (p.5,17 of 2026_Q3_filed2026-11-07.pdf)"
-      },
-      "9M2026": {
-       "v": 182.2048,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
-       "loc": "XBRL xls section 300400, row(s) 129",
-       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
-       "pages": "5,17",
-       "label": "Profit (loss), attributable to equity holders of parent company",
-       "orig": 182.2048,
-       "note": "",
-       "trace": "text_statement",
-       "review": "confirmed (p.5,17 of 2026_Q3_filed2026-11-07.pdf)"
-      }
-     },
      "OPINC": {
       "FY2022": {
        "v": 140.577253,
@@ -248,179 +187,6 @@
        "review": ""
       }
      },
-     "CAPEX": {
-      "FY2022": {
-       "v": 59.523456,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
-       "loc": "PDF p.8",
-       "pdf": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
-       "pages": "8",
-       "label": "Additions to property and equipment 58,959,232 + Additions to intangible assets 564,224",
-       "orig": null,
-       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds FY2022 (the FY2022 and FY2023 annuals and the 2024 Q1 interim were filed as PDF only with the October 2024 listing; the first XBRL file is the 2024 Q2 interim). Read from the FY2022 comparative column of the FY2023 annual PDF, the latest filing presenting FY2022. Cash purchases of PP&E and intangibles; non-cash PP&E additions of 9,056,401 (bought from the affiliate Khalta for Perfumes via the related-party account) are excluded, as in the statement.",
-       "trace": "pdf_override_page",
-       "review": "confirmed_components (p.8 of 2023_Annual_filed2024-10-01.pdf)"
-      },
-      "FY2023": {
-       "v": 58.1934,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-13.xls",
-       "loc": "XBRL xls section 300700, row(s) 228,233",
-       "pdf": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
-       "pages": "11",
-       "label": "Purchase of property, plant and equipment + Expenditure on other intangible assets",
-       "orig": 58.1934,
-       "note": "",
-       "trace": "components_found",
-       "review": "confirmed (p.11 of 2024_Annual_filed2025-03-18.pdf)"
-      },
-      "FY2024": {
-       "v": 42.981,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
-       "loc": "XBRL xls section 300700, row(s) 227,232",
-       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
-       "pages": "11",
-       "label": "Purchase of property, plant and equipment + Expenditure on other intangible assets",
-       "orig": 42.981,
-       "note": "",
-       "trace": "components_found",
-       "review": "confirmed (p.11 of 2025_Annual_filed2026-02-11.pdf)"
-      },
-      "FY2025": {
-       "v": 34.6187,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
-       "loc": "XBRL xls section 300700, row(s) 227,232",
-       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
-       "pages": "11",
-       "label": "Purchase of property, plant and equipment + Expenditure on other intangible assets",
-       "orig": 34.6187,
-       "note": "",
-       "trace": "components_found",
-       "review": "confirmed (p.11 of 2025_Annual_filed2026-02-11.pdf)"
-      },
-      "9M2025": {
-       "v": 25.6436,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
-       "loc": "XBRL xls section 300700, row(s) 207,208",
-       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
-       "pages": "8",
-       "label": "Purchase of property, plant and equipment + Expenditure on other intangible assets",
-       "orig": 25.6436,
-       "note": "",
-       "trace": "components_found",
-       "review": "confirmed (p.8 of 2026_Q3_filed2026-11-07.pdf)"
-      },
-      "9M2026": {
-       "v": 32.2671,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
-       "loc": "XBRL xls section 300700, row(s) 207",
-       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
-       "pages": "8",
-       "label": "Purchase of property, plant and equipment",
-       "orig": 32.2671,
-       "note": "",
-       "trace": "text_statement",
-       "review": "confirmed (p.8 of 2026_Q3_filed2026-11-07.pdf)"
-      }
-     },
-     "TA": {
-      "FY2021": {
-       "v": 498.805882,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2022_Annual_filed2024-10-01.pdf",
-       "loc": "PDF p.5",
-       "pdf": "4165_ALMAJED_OUD/2022_Annual_filed2024-10-01.pdf",
-       "pages": "5",
-       "label": "Total Assets",
-       "orig": null,
-       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds 31 Dec 2021 (opening balance sheet). Read from the 2021 comparative column of the FY2022 annual PDF (latest filing presenting it; the FY2021 annual itself is not in the archive).",
-       "trace": "pdf_override_confirmed",
-       "review": ""
-      },
-      "FY2022": {
-       "v": 633.029253,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
-       "loc": "PDF p.5",
-       "pdf": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
-       "pages": "5",
-       "label": "Total Assets",
-       "orig": null,
-       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds FY2022 (the FY2022 and FY2023 annuals and the 2024 Q1 interim were filed as PDF only with the October 2024 listing; the first XBRL file is the 2024 Q2 interim). Read from the FY2022 comparative column of the FY2023 annual PDF, the latest filing presenting FY2022.",
-       "trace": "pdf_override_confirmed",
-       "review": ""
-      },
-      "FY2023": {
-       "v": 769.8126,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-13.xls",
-       "loc": "XBRL xls section 300200, row(s) 76",
-       "pdf": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
-       "pages": "8,53",
-       "label": "Total assets",
-       "orig": 769.8126,
-       "note": "",
-       "trace": "later_filing",
-       "review": "confirmed (p.8,53 of 2024_Annual_filed2025-03-18.pdf)"
-      },
-      "FY2024": {
-       "v": 793.7335,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
-       "loc": "XBRL xls section 300200, row(s) 77",
-       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
-       "pages": "8",
-       "label": "Total assets",
-       "orig": 793.7335,
-       "note": "",
-       "trace": "text_statement",
-       "review": "confirmed (p.8 of 2025_Annual_filed2026-02-11.pdf)"
-      },
-      "FY2025": {
-       "v": 905.9235,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
-       "loc": "XBRL xls section 300200, row(s) 74",
-       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
-       "pages": "8",
-       "label": "Total assets",
-       "orig": 905.9235,
-       "note": "",
-       "trace": "text_statement",
-       "review": "confirmed (p.8 of 2025_Annual_filed2026-02-11.pdf)"
-      },
-      "9M2025": {
-       "v": 899.0498,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
-       "loc": "XBRL xls section 300200, row(s) 74",
-       "pdf": "4165_ALMAJED_OUD/2025_Q3_filed2025-11-02.pdf",
-       "pages": "4",
-       "label": "Total assets",
-       "orig": 899.0498,
-       "note": "",
-       "trace": "text_statement",
-       "review": "confirmed (p.4 of 2025_Q3_filed2025-11-02.pdf)"
-      },
-      "9M2026": {
-       "v": 1150.0609,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
-       "loc": "XBRL xls section 300200, row(s) 74",
-       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
-       "pages": "4",
-       "label": "Total assets",
-       "orig": 1150.0609,
-       "note": "",
-       "trace": "text_statement",
-       "review": "confirmed (p.4 of 2026_Q3_filed2026-11-07.pdf)"
-      }
-     },
      "DEBT": {
       "FY2021": {
        "v": 0.0,
@@ -443,7 +209,7 @@
        "pdf": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
        "pages": "5,8,35",
        "label": "No borrowings on the statement of financial position at 31 Dec 2022",
-       "orig": null,
+       "orig": 0.0,
        "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds FY2022 (the FY2022 and FY2023 annuals and the 2024 Q1 interim were filed as PDF only with the October 2024 listing; the first XBRL file is the 2024 Q2 interim). Read from the FY2022 comparative column of the FY2023 annual PDF, the latest filing presenting FY2022. No loans line at 31 Dec 2022; the 49,000,000 short-term loan drawn in 2022 was repaid within the year (cash flow p8) and the liquidity table (note 27, p35) lists no loans. Due to related parties 27,667,849 (Khalta for Perfumes, an affiliate; unsecured, non-interest-bearing, settled through operating cash flow in 2023) is not a borrowing.",
        "trace": "pdf_override_page",
        "review": "confirmed (p.5,8,35 of 2023_Annual_filed2024-10-01.pdf)"
@@ -482,7 +248,7 @@
        "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
        "pages": "8,12",
        "label": "No borrowings on the statement of financial position (no loans line at 31 Dec 2025)",
-       "orig": null,
+       "orig": 0.0,
        "note": "OVERRIDE: DEBT missing in facts.csv. No loan or Murabaha borrowing line on the balance sheet and no drawings or repayments in 2025 (financing cash flow p12); borrowings are nil. A SAR 200m Sharia-compliant facility approved on 16 Oct 2025 was undrawn (2025 Q3 interim note 22).",
        "trace": "pdf_override_page",
        "review": "confirmed (p.8,12 of 2025_Annual_filed2026-02-11.pdf)"
@@ -495,7 +261,7 @@
        "pdf": "4165_ALMAJED_OUD/2025_Q3_filed2025-11-02.pdf",
        "pages": "4,8",
        "label": "No borrowings on the statement of financial position (no loans line at 30 Sep 2025)",
-       "orig": null,
+       "orig": 0.0,
        "note": "OVERRIDE: DEBT missing in facts.csv. No loan or Murabaha borrowing line on the 30 Sep 2025 balance sheet and no drawings or repayments in the nine months (financing cash flow p8); borrowings are nil.",
        "trace": "pdf_override_page",
        "review": "confirmed (p.4,8 of 2025_Q3_filed2025-11-02.pdf)"
@@ -508,583 +274,10 @@
        "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
        "pages": "4,8",
        "label": "No borrowings on the statement of financial position (no loans line at 30 Sep 2026)",
-       "orig": null,
+       "orig": 0.0,
        "note": "OVERRIDE: DEBT missing in facts.csv. No loan or Murabaha borrowing line on the 30 Sep 2026 balance sheet and no drawings or repayments in the nine months (financing cash flow p8: lease payments and dividends only); borrowings are nil.",
        "trace": "pdf_override_page",
        "review": "confirmed (p.4,8 of 2026_Q3_filed2026-11-07.pdf)"
-      }
-     },
-     "EBITDA_C": {
-      "FY2022": {
-       "v": 225.248453,
-       "prov": "C",
-       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
-       "loc": "OPINC + D&A (cash-flow) + impairment add-backs (cash-flow)",
-       "pdf": "",
-       "pages": "",
-       "label": "",
-       "orig": null,
-       "note": "",
-       "trace": "calculated_ok",
-       "review": ""
-      },
-      "FY2023": {
-       "v": 275.671096,
-       "prov": "C",
-       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-13.xls | 4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
-       "loc": "OPINC + D&A (cash-flow) + impairment add-backs (cash-flow)",
-       "pdf": "",
-       "pages": "",
-       "label": "",
-       "orig": null,
-       "note": "",
-       "trace": "calculated_ok",
-       "review": ""
-      },
-      "FY2024": {
-       "v": 299.47316,
-       "prov": "C",
-       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf | 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
-       "loc": "OPINC + D&A (cash-flow) + impairment add-backs (cash-flow)",
-       "pdf": "",
-       "pages": "",
-       "label": "",
-       "orig": null,
-       "note": "",
-       "trace": "calculated_ok",
-       "review": ""
-      },
-      "FY2025": {
-       "v": 372.598238,
-       "prov": "C",
-       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf | 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
-       "loc": "OPINC + D&A (cash-flow) + impairment add-backs (cash-flow)",
-       "pdf": "",
-       "pages": "",
-       "label": "",
-       "orig": null,
-       "note": "",
-       "trace": "calculated_ok",
-       "review": ""
-      },
-      "9M2025": {
-       "v": 293.036619,
-       "prov": "C",
-       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf | 4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
-       "loc": "OPINC + D&A (cash-flow) + impairment add-backs (cash-flow)",
-       "pdf": "",
-       "pages": "",
-       "label": "",
-       "orig": null,
-       "note": "",
-       "trace": "calculated_ok",
-       "review": ""
-      },
-      "9M2026": {
-       "v": 310.490169,
-       "prov": "C",
-       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf | 4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
-       "loc": "OPINC + D&A (cash-flow) + impairment add-backs (cash-flow)",
-       "pdf": "",
-       "pages": "",
-       "label": "",
-       "orig": null,
-       "note": "",
-       "trace": "calculated_ok",
-       "review": ""
-      }
-     },
-     "DA_CF": {
-      "FY2022": {
-       "v": 84.6712,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
-       "loc": "PDF p.8",
-       "pdf": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
-       "pages": "8",
-       "label": "Depreciation of property and equipment 23,210,027 + Amortization of Right-of-use Assets 60,739,893 + Amortization of intangible assets 721,280",
-       "orig": null,
-       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds FY2022 (the FY2022 and FY2023 annuals and the 2024 Q1 interim were filed as PDF only with the October 2024 listing; the first XBRL file is the 2024 Q2 interim). Read from the FY2022 comparative column of the FY2023 annual PDF, the latest filing presenting FY2022. All depreciation and amortisation add-backs, including right-of-use assets.",
-       "trace": "pdf_override_page",
-       "review": "confirmed_components (p.8 of 2023_Annual_filed2024-10-01.pdf)"
-      },
-      "FY2023": {
-       "v": 106.510196,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
-       "loc": "PDF p.11",
-       "pdf": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
-       "pages": "11",
-       "label": "Depreciation of Property, Plant and Equipment 28,360,967 + Amortization of Right-of-use Assets 77,287,771 + Amortization of intangible assets 861,458",
-       "orig": 29.2224,
-       "note": "OVERRIDE: XBRL value 29.2224 held only PP&E depreciation and intangible amortisation and missed the right-of-use amortisation (77,287,771). Same three lines in the FY2023 annual p8. FY2024 annual is scanned: value read from the OCR cache and checked on the page image and against the printed totals. (XBRL value was 29.2224)",
-       "trace": "pdf_override_page",
-       "review": "confirmed_components (p.11 of 2024_Annual_filed2025-03-18.pdf)"
-      },
-      "FY2024": {
-       "v": 120.013635,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
-       "loc": "PDF p.11",
-       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
-       "pages": "11",
-       "label": "Depreciation of Property, Plant and Equipment 33,513,732 + Amortization of Right-of-use Assets 86,074,146 + Amortization of intangible assets 425,757",
-       "orig": 33.9395,
-       "note": "OVERRIDE: XBRL value 33.9395 held only PP&E depreciation and intangible amortisation and missed the right-of-use amortisation (86,074,146). (XBRL value was 33.9395)",
-       "trace": "pdf_override_page",
-       "review": "confirmed_components (p.11 of 2025_Annual_filed2026-02-11.pdf)"
-      },
-      "FY2025": {
-       "v": 131.78451,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
-       "loc": "PDF p.11",
-       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
-       "pages": "11",
-       "label": "Depreciation of Property, Plant and Equipment 33,582,391 + Depreciation of Investment properties 9,835 + Amortization of Right-of-use Assets 97,863,099 + Amortization of intangible assets 329,185",
-       "orig": 33.9116,
-       "note": "OVERRIDE: XBRL value 33.9116 held only PP&E depreciation and intangible amortisation and missed the right-of-use amortisation (97,863,099) and investment-property depreciation (9,835). (XBRL value was 33.9116)",
-       "trace": "pdf_override_page",
-       "review": "confirmed_components (p.11 of 2025_Annual_filed2026-02-11.pdf)"
-      },
-      "9M2025": {
-       "v": 98.566786,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
-       "loc": "PDF p.7",
-       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
-       "pages": "7",
-       "label": "Depreciation of property, plant and equipment 25,282,967 + Depreciation of investment properties 4,918 + Amortization of right-of-use assets 73,031,941 + Amortization of intangible Assets 246,960",
-       "orig": 25.5299,
-       "note": "OVERRIDE: XBRL value 25.5299 held only PP&E depreciation and intangible amortisation and missed the right-of-use amortisation (73,031,941) and investment-property depreciation (4,918). Same lines in the 2025 Q3 interim p7. (XBRL value was 25.5299)",
-       "trace": "pdf_override_page",
-       "review": "confirmed_components (p.7 of 2026_Q3_filed2026-11-07.pdf)"
-      },
-      "9M2026": {
-       "v": 113.434499,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
-       "loc": "PDF p.7",
-       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
-       "pages": "7",
-       "label": "Depreciation of property, plant and equipment 25,984,085 + Depreciation of investment properties 14,752 + Amortization of right-of-use assets 87,197,207 + Amortization of intangible Assets 238,455",
-       "orig": 26.2225,
-       "note": "OVERRIDE: XBRL value 26.2225 held only PP&E depreciation and intangible amortisation and missed the right-of-use amortisation (87,197,207) and investment-property depreciation (14,752). (XBRL value was 26.2225)",
-       "trace": "pdf_override_page",
-       "review": "confirmed_components (p.7 of 2026_Q3_filed2026-11-07.pdf)"
-      }
-     },
-     "GP": {
-      "FY2022": {
-       "v": 377.425398,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
-       "loc": "PDF p.6",
-       "pdf": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
-       "pages": "6",
-       "label": "Gross Profit",
-       "orig": null,
-       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds FY2022 (the FY2022 and FY2023 annuals and the 2024 Q1 interim were filed as PDF only with the October 2024 listing; the first XBRL file is the 2024 Q2 interim). Read from the FY2022 comparative column of the FY2023 annual PDF, the latest filing presenting FY2022.",
-       "trace": "pdf_override_confirmed",
-       "review": ""
-      },
-      "FY2023": {
-       "v": 512.8673,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-13.xls",
-       "loc": "XBRL xls section 300400, row(s) 119",
-       "pdf": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
-       "pages": "9,54",
-       "label": "Gross profit (loss)",
-       "orig": 512.8673,
-       "note": "",
-       "trace": "not_found",
-       "review": "confirmed (p.9,54 of 2024_Annual_filed2025-03-18.pdf)"
-      },
-      "FY2024": {
-       "v": 609.6955,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
-       "loc": "XBRL xls section 300400, row(s) 117",
-       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
-       "pages": "9",
-       "label": "Gross profit (loss)",
-       "orig": 609.6955,
-       "note": "",
-       "trace": "text_statement",
-       "review": "confirmed (p.9 of 2025_Annual_filed2026-02-11.pdf)"
-      },
-      "FY2025": {
-       "v": 723.2519,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
-       "loc": "XBRL xls section 300400, row(s) 117",
-       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
-       "pages": "9",
-       "label": "Gross profit (loss)",
-       "orig": 723.2519,
-       "note": "",
-       "trace": "text_statement",
-       "review": "confirmed (p.9 of 2025_Annual_filed2026-02-11.pdf)"
-      },
-      "9M2025": {
-       "v": 587.4928,
-       "prov": "R",
-       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
-       "loc": "XBRL xls section 300400, row(s) 114",
-       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
-       "pages": "5,19",
-       "label": "Gross profit (loss)",
-       "orig": 561.0199,
-       "note": "Restatement/reclassification note: Reclassified in the 2026 Q3 interim (note 22, reclassification of comparative figures): the group reassessed 'certain costs related to operating activities' and moved 26,472,903 of them from cost of revenue to selling and marketing expenses for the nine months to 30 September 2025 (third quarter 2025: 10,284,373), to improve presentation and match the presentation of the current period. Cost of revenue falls from 290,252,049 to 263,779,146 and selling and marketing rises from 328,967,494 to 355,440,397; gross profit therefore rises from 561,019,856 to 587,492,759 (gross margin 65.9% to 69.0%); no effect on net profit, total equity or cash flows. FY2022-FY2025 annual figures are not re-presented. [4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf p.19]",
-       "trace": "text_statement",
-       "review": "confirmed (p.5,19 of 2026_Q3_filed2026-11-07.pdf)"
-      },
-      "9M2026": {
-       "v": 654.2511,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
-       "loc": "XBRL xls section 300400, row(s) 114",
-       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
-       "pages": "5",
-       "label": "Gross profit (loss)",
-       "orig": 654.2511,
-       "note": "",
-       "trace": "text_statement",
-       "review": "confirmed (p.5 of 2026_Q3_filed2026-11-07.pdf)"
-      }
-     },
-     "CASH": {
-      "FY2021": {
-       "v": 6.98947,
-       "prov": "R",
-       "src": "4165_ALMAJED_OUD/2022_Annual_filed2024-10-01.pdf",
-       "loc": "PDF p.5,8,35",
-       "pdf": "4165_ALMAJED_OUD/2022_Annual_filed2024-10-01.pdf",
-       "pages": "5,8,35",
-       "label": "Cash at banks (= cash and cash equivalents at the end of the year in the cash flow statement)",
-       "orig": null,
-       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds 31 Dec 2021 (opening balance sheet). Read from the 2021 comparative column of the FY2022 annual PDF (latest filing presenting it; the FY2021 annual itself is not in the archive). Reclassified in the FY2022 annual (note 28, p35): cash at banks as previously reported 7,385,930, less 396,460 reclassified (to prepayments and payables); -5.4%, so R.",
-       "trace": "pdf_override_confirmed",
-       "review": ""
-      },
-      "FY2022": {
-       "v": 22.757685,
-       "prov": "R",
-       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
-       "loc": "PDF p.5,29,37",
-       "pdf": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
-       "pages": "5,29,37",
-       "label": "Cash and Cash Equivalents (note 13: cash in branches 3,500,138 + cash at banks 19,257,547)",
-       "orig": null,
-       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds FY2022 (the FY2022 and FY2023 annuals and the 2024 Q1 interim were filed as PDF only with the October 2024 listing; the first XBRL file is the 2024 Q2 interim). Read from the FY2022 comparative column of the FY2023 annual PDF, the latest filing presenting FY2022. Reclassified in the FY2023 annual (note 32, p37): 877,968 moved from prepayments into cash; originally 'Cash at banks' 21,879,717 (FY2022 annual p5); +4.0%, so R.",
-       "trace": "pdf_override_confirmed",
-       "review": ""
-      },
-      "FY2023": {
-       "v": 54.0698,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-13.xls",
-       "loc": "XBRL xls section 300200, row(s) 63",
-       "pdf": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
-       "pages": "8,41",
-       "label": "Bank balances and cash",
-       "orig": 54.0698,
-       "note": "",
-       "trace": "ocr_statement",
-       "review": "confirmed (p.8,41 of 2024_Annual_filed2025-03-18.pdf)"
-      },
-      "FY2024": {
-       "v": 29.6491,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
-       "loc": "XBRL xls section 300200, row(s) 64",
-       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
-       "pages": "8,42",
-       "label": "Bank balances and cash",
-       "orig": 29.6491,
-       "note": "",
-       "trace": "text_statement",
-       "review": "confirmed (p.8,42 of 2025_Annual_filed2026-02-11.pdf)"
-      },
-      "FY2025": {
-       "v": 233.7549,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
-       "loc": "XBRL xls section 300200, row(s) 61",
-       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
-       "pages": "8,42",
-       "label": "Bank balances and cash",
-       "orig": 233.7549,
-       "note": "",
-       "trace": "text_statement",
-       "review": "confirmed (p.8,42 of 2025_Annual_filed2026-02-11.pdf)"
-      },
-      "9M2025": {
-       "v": 196.9493,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
-       "loc": "XBRL xls section 300200, row(s) 61",
-       "pdf": "4165_ALMAJED_OUD/2025_Q3_filed2025-11-02.pdf",
-       "pages": "4,14",
-       "label": "Bank balances and cash",
-       "orig": 196.9493,
-       "note": "",
-       "trace": "text_statement",
-       "review": "confirmed (p.4,14 of 2025_Q3_filed2025-11-02.pdf)"
-      },
-      "9M2026": {
-       "v": 385.0913,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
-       "loc": "XBRL xls section 300200, row(s) 61",
-       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
-       "pages": "4,14",
-       "label": "Bank balances and cash",
-       "orig": 385.0913,
-       "note": "",
-       "trace": "text_statement",
-       "review": "confirmed (p.4,14 of 2026_Q3_filed2026-11-07.pdf)"
-      }
-     },
-     "NI": {
-      "FY2022": {
-       "v": 125.346716,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
-       "loc": "PDF p.6",
-       "pdf": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
-       "pages": "6",
-       "label": "Net profit for the year",
-       "orig": null,
-       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds FY2022 (the FY2022 and FY2023 annuals and the 2024 Q1 interim were filed as PDF only with the October 2024 listing; the first XBRL file is the 2024 Q2 interim). Read from the FY2022 comparative column of the FY2023 annual PDF, the latest filing presenting FY2022.",
-       "trace": "pdf_override_confirmed",
-       "review": ""
-      },
-      "FY2023": {
-       "v": 148.6773,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-13.xls",
-       "loc": "XBRL xls section 300400, row(s) 132",
-       "pdf": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
-       "pages": "9",
-       "label": "Profit (loss) for period",
-       "orig": 148.6773,
-       "note": "",
-       "trace": "ocr_other",
-       "review": "confirmed (p.9 of 2024_Annual_filed2025-03-18.pdf)"
-      },
-      "FY2024": {
-       "v": 156.9585,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
-       "loc": "XBRL xls section 300400, row(s) 130",
-       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
-       "pages": "9",
-       "label": "Profit (loss) for period",
-       "orig": 156.9585,
-       "note": "",
-       "trace": "text_statement",
-       "review": "confirmed (p.9 of 2025_Annual_filed2026-02-11.pdf)"
-      },
-      "FY2025": {
-       "v": 217.6055,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
-       "loc": "XBRL xls section 300400, row(s) 130",
-       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
-       "pages": "9",
-       "label": "Profit (loss) for period",
-       "orig": 217.6055,
-       "note": "",
-       "trace": "text_statement",
-       "review": "confirmed (p.9 of 2025_Annual_filed2026-02-11.pdf)"
-      },
-      "9M2025": {
-       "v": 175.3378,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
-       "loc": "XBRL xls section 300400, row(s) 127",
-       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
-       "pages": "5",
-       "label": "Profit (loss) for period",
-       "orig": 175.3378,
-       "note": "",
-       "trace": "text_statement",
-       "review": "confirmed (p.5 of 2026_Q3_filed2026-11-07.pdf)"
-      },
-      "9M2026": {
-       "v": 182.2048,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
-       "loc": "XBRL xls section 300400, row(s) 127",
-       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
-       "pages": "5",
-       "label": "Profit (loss) for period",
-       "orig": 182.2048,
-       "note": "",
-       "trace": "text_statement",
-       "review": "confirmed (p.5 of 2026_Q3_filed2026-11-07.pdf)"
-      }
-     },
-     "EQ_ATTR": {
-      "FY2021": {
-       "v": 289.977699,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2022_Annual_filed2024-10-01.pdf",
-       "loc": "PDF p.5,7",
-       "pdf": "4165_ALMAJED_OUD/2022_Annual_filed2024-10-01.pdf",
-       "pages": "5,7",
-       "label": "Total Equity (no non-controlling interests; the company had no subsidiaries)",
-       "orig": null,
-       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds 31 Dec 2021 (opening balance sheet). Read from the 2021 comparative column of the FY2022 annual PDF (latest filing presenting it; the FY2021 annual itself is not in the archive).",
-       "trace": "pdf_override_confirmed",
-       "review": ""
-      },
-      "FY2022": {
-       "v": 317.756888,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
-       "loc": "PDF p.5,7",
-       "pdf": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
-       "pages": "5,7",
-       "label": "Total Equity (no non-controlling interests)",
-       "orig": null,
-       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds FY2022 (the FY2022 and FY2023 annuals and the 2024 Q1 interim were filed as PDF only with the October 2024 listing; the first XBRL file is the 2024 Q2 interim). Read from the FY2022 comparative column of the FY2023 annual PDF, the latest filing presenting FY2022.",
-       "trace": "pdf_override_confirmed",
-       "review": ""
-      },
-      "FY2023": {
-       "v": 377.260776,
-       "prov": "R",
-       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
-       "loc": "PDF p.8,53",
-       "pdf": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
-       "pages": "8,53",
-       "label": "Total Equity (31 December 2023, Restated; no non-controlling interests)",
-       "orig": 377.2608,
-       "note": "OVERRIDE: Value already right but flagged D in facts.csv: restated in the FY2024 annual (note 34, p53) for the SAR 50,000,000 dividend approved on 28 Dec 2023; originally 427,260,776 (FY2023 annual p5); -11.7%, so R. FY2024 annual is scanned: value read from the OCR cache and checked on the page image and against the printed totals. (XBRL value was 377.2608)",
-       "trace": "pdf_override_page",
-       "review": "confirmed (p.8,53 of 2024_Annual_filed2025-03-18.pdf)"
-      },
-      "FY2024": {
-       "v": 468.1885,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
-       "loc": "XBRL xls section 300200, row(s) 103",
-       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
-       "pages": "8",
-       "label": "Equity attributable to owners of parent",
-       "orig": 468.1885,
-       "note": "",
-       "trace": "text_statement",
-       "review": "confirmed (p.8 of 2025_Annual_filed2026-02-11.pdf)"
-      },
-      "FY2025": {
-       "v": 584.254,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
-       "loc": "XBRL xls section 300200, row(s) 100",
-       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
-       "pages": "8",
-       "label": "Equity attributable to owners of parent",
-       "orig": 584.254,
-       "note": "",
-       "trace": "text_statement",
-       "review": "confirmed (p.8 of 2025_Annual_filed2026-02-11.pdf)"
-      },
-      "9M2025": {
-       "v": 541.9205,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
-       "loc": "XBRL xls section 300200, row(s) 100",
-       "pdf": "4165_ALMAJED_OUD/2025_Q3_filed2025-11-02.pdf",
-       "pages": "4",
-       "label": "Equity attributable to owners of parent",
-       "orig": 541.9205,
-       "note": "",
-       "trace": "text_statement",
-       "review": "confirmed (p.4 of 2025_Q3_filed2025-11-02.pdf)"
-      },
-      "9M2026": {
-       "v": 663.5573,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
-       "loc": "XBRL xls section 300200, row(s) 100",
-       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
-       "pages": "4",
-       "label": "Equity attributable to owners of parent",
-       "orig": 663.5573,
-       "note": "",
-       "trace": "text_statement",
-       "review": "confirmed (p.4 of 2026_Q3_filed2026-11-07.pdf)"
-      }
-     },
-     "IMPAIR_CF": {
-      "FY2023": {
-       "v": 0.0,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
-       "loc": "PDF p.11",
-       "pdf": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
-       "pages": "11",
-       "label": "No impairment of non-financial assets in the cash-flow statement",
-       "orig": 0.1111,
-       "note": "OVERRIDE: XBRL value 0.1111 is the expected-credit-loss charge on trade receivables (111,100), which is excluded from IMPAIR_CF; no impairment of PP&E, right-of-use assets or intangibles is printed. FY2024 annual is scanned: value read from the OCR cache and checked on the page image and against the printed totals. (XBRL value was 0.1111)",
-       "trace": "pdf_override_page",
-       "review": "confirmed (p.11 of 2024_Annual_filed2025-03-18.pdf)"
-      },
-      "FY2024": {
-       "v": 0.0,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
-       "loc": "PDF p.11",
-       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
-       "pages": "11",
-       "label": "No impairment of non-financial assets in the cash-flow statement",
-       "orig": -0.1348,
-       "note": "OVERRIDE: XBRL value -0.1348 is the expected-credit-loss lines on trade receivables (-162,779) and related parties (+27,938), which are excluded from IMPAIR_CF; no impairment of PP&E, right-of-use assets or intangibles is printed. (XBRL value was -0.1348)",
-       "trace": "pdf_override_page",
-       "review": "confirmed (p.11 of 2025_Annual_filed2026-02-11.pdf)"
-      },
-      "FY2025": {
-       "v": 0.0,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
-       "loc": "PDF p.11",
-       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
-       "pages": "11",
-       "label": "No impairment of non-financial assets in the cash-flow statement",
-       "orig": 0.1279,
-       "note": "OVERRIDE: XBRL value 0.1279 is the expected-credit-loss lines on trade receivables (155,830) and related parties (-27,938), which are excluded from IMPAIR_CF; no impairment of PP&E, right-of-use assets or intangibles is printed. (XBRL value was 0.1279)",
-       "trace": "pdf_override_page",
-       "review": "confirmed (p.11 of 2025_Annual_filed2026-02-11.pdf)"
-      },
-      "9M2025": {
-       "v": 0.0,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
-       "loc": "PDF p.7",
-       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
-       "pages": "7",
-       "label": "No impairment of non-financial assets in the cash-flow statement",
-       "orig": 0.2441,
-       "note": "OVERRIDE: XBRL value 0.2441 is the expected-credit-loss lines on trade receivables (215,568) and related parties (28,525), which are excluded from IMPAIR_CF; no impairment of PP&E, right-of-use assets or intangibles is printed. (XBRL value was 0.2441)",
-       "trace": "pdf_override_page",
-       "review": "confirmed (p.7 of 2026_Q3_filed2026-11-07.pdf)"
-      },
-      "9M2026": {
-       "v": 0.0,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
-       "loc": "PDF p.7",
-       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
-       "pages": "7",
-       "label": "No impairment of non-financial assets in the cash-flow statement",
-       "orig": 0.7368,
-       "note": "OVERRIDE: XBRL value 0.7368 is the expected-credit-loss allowance on trade receivables (736,818), which is excluded from IMPAIR_CF; no impairment of PP&E, right-of-use assets or intangibles is printed. (XBRL value was 0.7368)",
-       "trace": "pdf_override_page",
-       "review": "confirmed (p.7 of 2026_Q3_filed2026-11-07.pdf)"
       }
      },
      "EBITDA_U": {
@@ -1167,323 +360,416 @@
        "review": ""
       }
      },
-     "CFO": {
+     "EBITDA_C": {
       "FY2022": {
-       "v": 236.8223,
+       "v": 225.248453,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "loc": "OPINC + D&A (cash-flow) + impairment add-backs (cash-flow)",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      },
+      "FY2023": {
+       "v": 275.671096,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-13.xls | 4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "loc": "OPINC + D&A (cash-flow) + impairment add-backs (cash-flow)",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      },
+      "FY2024": {
+       "v": 299.47316,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf | 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "OPINC + D&A (cash-flow) + impairment add-backs (cash-flow)",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      },
+      "FY2025": {
+       "v": 372.598238,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf | 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "OPINC + D&A (cash-flow) + impairment add-backs (cash-flow)",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      },
+      "9M2025": {
+       "v": 293.036619,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf | 4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "OPINC + D&A (cash-flow) + impairment add-backs (cash-flow)",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      },
+      "9M2026": {
+       "v": 310.490169,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf | 4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "OPINC + D&A (cash-flow) + impairment add-backs (cash-flow)",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      }
+     },
+     "EQ_ATTR": {
+      "FY2021": {
+       "v": 289.977699,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2022_Annual_filed2024-10-01.pdf",
+       "loc": "PDF p.5,7",
+       "pdf": "4165_ALMAJED_OUD/2022_Annual_filed2024-10-01.pdf",
+       "pages": "5,7",
+       "label": "Total Equity (no non-controlling interests; the company had no subsidiaries)",
+       "orig": null,
+       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds 31 Dec 2021 (opening balance sheet). Read from the 2021 comparative column of the FY2022 annual PDF (latest filing presenting it; the FY2021 annual itself is not in the archive).",
+       "trace": "pdf_override_confirmed",
+       "review": ""
+      },
+      "FY2022": {
+       "v": 317.756888,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "loc": "PDF p.5,7",
+       "pdf": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "pages": "5,7",
+       "label": "Total Equity (no non-controlling interests)",
+       "orig": 317.756888,
+       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds FY2022 (the FY2022 and FY2023 annuals and the 2024 Q1 interim were filed as PDF only with the October 2024 listing; the first XBRL file is the 2024 Q2 interim). Read from the FY2022 comparative column of the FY2023 annual PDF, the latest filing presenting FY2022.",
+       "trace": "pdf_override_confirmed",
+       "review": ""
+      },
+      "FY2023": {
+       "v": 377.260776,
+       "prov": "R",
+       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "loc": "PDF p.8,53",
+       "pdf": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "pages": "8,53",
+       "label": "Total Equity (31 December 2023, Restated; no non-controlling interests)",
+       "orig": 427.260776,
+       "note": "OVERRIDE: Value already right but flagged D in facts.csv: restated in the FY2024 annual (note 34, p53) for the SAR 50,000,000 dividend approved on 28 Dec 2023; originally 427,260,776 (FY2023 annual p5); -11.7%, so R. FY2024 annual is scanned: value read from the OCR cache and checked on the page image and against the printed totals. (XBRL value was 377.2608)",
+       "trace": "pdf_override_page",
+       "review": "confirmed (p.8,53 of 2024_Annual_filed2025-03-18.pdf)"
+      },
+      "FY2024": {
+       "v": 468.1885,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "XBRL xls section 300200, row(s) 103",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "8",
+       "label": "Equity attributable to owners of parent",
+       "orig": 468.1885,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.8 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "FY2025": {
+       "v": 584.254,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300200, row(s) 100",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "8",
+       "label": "Equity attributable to owners of parent",
+       "orig": 584.254,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.8 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "9M2025": {
+       "v": 541.9205,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300200, row(s) 100",
+       "pdf": "4165_ALMAJED_OUD/2025_Q3_filed2025-11-02.pdf",
+       "pages": "4",
+       "label": "Equity attributable to owners of parent",
+       "orig": 541.9205,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.4 of 2025_Q3_filed2025-11-02.pdf)"
+      },
+      "9M2026": {
+       "v": 663.5573,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300200, row(s) 100",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "4",
+       "label": "Equity attributable to owners of parent",
+       "orig": 663.5573,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.4 of 2026_Q3_filed2026-11-07.pdf)"
+      }
+     },
+     "LEASE_PAY": {
+      "FY2022": {
+       "v": 63.372,
        "prov": "D",
        "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
        "loc": "PDF p.8",
        "pdf": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
        "pages": "8",
-       "label": "Net cash flows generated from operating activities",
-       "orig": null,
-       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds FY2022 (the FY2022 and FY2023 annuals and the 2024 Q1 interim were filed as PDF only with the October 2024 listing; the first XBRL file is the 2024 Q2 interim). Read from the FY2022 comparative column of the FY2023 annual PDF, the latest filing presenting FY2022. Re-presented in the FY2023 annual: originally 236,121,805 (FY2022 annual p8); +700,495 (+0.30%) = cash reclassified from prepayments 877,968 (FY2023 annual note 32, p37) less FVOCI dividends 177,473 moved to investing; below the 0.5% threshold, so D.",
-       "trace": "pdf_override_confirmed",
-       "review": ""
+       "label": "Lease liabilities paid (63,372,144)",
+       "orig": 63.372,
+       "note": "OVERRIDE: Lease payments in financing activities read from the cash-flow statement: Lease liabilities paid (63,372,144). Lease interest is inside the financing lease line, not in operating cash flow, so it is deducted once here. 2022 comparative column in SAR, financing total ties; there is no interest paid line in operating, and the lease line is the full payment including interest as in later notes 6.2.",
+       "trace": "pdf_override_page",
+       "review": "confirmed (p.8 of 2023_Annual_filed2024-10-01.pdf)"
       },
       "FY2023": {
-       "v": 169.2774,
+       "v": 83.924,
        "prov": "D",
-       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-13.xls",
-       "loc": "XBRL xls section 300700, row(s) 226",
+       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "loc": "PDF p.11",
        "pdf": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
        "pages": "11",
-       "label": "Net cash flows from (used in) operating activities",
-       "orig": 169.2774,
-       "note": "",
-       "trace": "later_filing",
+       "label": "Lease liabilities paid (83,923,506)",
+       "orig": 83.924,
+       "note": "OVERRIDE: Lease payments in financing activities read from the cash-flow statement: Lease liabilities paid (83,923,506). Lease interest is inside the financing lease line, not in operating cash flow, so it is deducted once here. 2023 comparative column in SAR from OCR, financing total ties; the lease line is the full payment including interest, with no interest paid line in operating. (XBRL value was 83.9235)",
+       "trace": "pdf_override_page",
        "review": "confirmed (p.11 of 2024_Annual_filed2025-03-18.pdf)"
       },
       "FY2024": {
-       "v": 220.6299,
+       "v": 95.959,
        "prov": "D",
-       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
-       "loc": "XBRL xls section 300700, row(s) 225",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "loc": "PDF p.11",
        "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
        "pages": "11",
-       "label": "Net cash flows from (used in) operating activities",
-       "orig": 220.6299,
-       "note": "",
-       "trace": "text_statement",
+       "label": "Lease liabilities paid (95,958,563)",
+       "orig": 95.959,
+       "note": "OVERRIDE: Lease payments in financing activities read from the cash-flow statement: Lease liabilities paid (95,958,563). Lease interest is inside the financing lease line, not in operating cash flow, so it is deducted once here. 2024 comparative column in SAR; note 6.2 shows this equals total lease payments including lease interest of 12,016,803, and no interest is paid in operating. (XBRL value was 95.9586)",
+       "trace": "pdf_override_page",
        "review": "confirmed (p.11 of 2025_Annual_filed2026-02-11.pdf)"
       },
       "FY2025": {
-       "v": 438.5593,
+       "v": 103.903,
        "prov": "D",
-       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
-       "loc": "XBRL xls section 300700, row(s) 225",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "loc": "PDF p.11",
        "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
        "pages": "11",
-       "label": "Net cash flows from (used in) operating activities",
-       "orig": 438.5593,
-       "note": "",
-       "trace": "text_statement",
+       "label": "Lease liabilities paid (103,903,243)",
+       "orig": 103.903,
+       "note": "OVERRIDE: Lease payments in financing activities read from the cash-flow statement: Lease liabilities paid (103,903,243). Lease interest is inside the financing lease line, not in operating cash flow, so it is deducted once here. Statement in SAR, financing total ties; note 6.2 shows this equals total lease payments including lease interest of 13,865,211, and no interest is paid in operating. (XBRL value was 103.9032)",
+       "trace": "pdf_override_page",
        "review": "confirmed (p.11 of 2025_Annual_filed2026-02-11.pdf)"
       },
       "9M2025": {
-       "v": 374.1515,
+       "v": 82.6287,
        "prov": "D",
        "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
-       "loc": "XBRL xls section 300700, row(s) 204",
+       "loc": "XBRL xls section 300700, row(s) 212",
        "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
-       "pages": "7",
-       "label": "Net cash flows from (used in) operating activities",
-       "orig": 374.1515,
+       "pages": "8",
+       "label": "Repayments of finance lease liabilities",
+       "orig": 82.6287,
        "note": "",
        "trace": "text_statement",
-       "review": "confirmed (p.7 of 2026_Q3_filed2026-11-07.pdf)"
+       "review": ""
       },
       "9M2026": {
-       "v": 379.3829,
+       "v": 103.9413,
        "prov": "D",
        "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
-       "loc": "XBRL xls section 300700, row(s) 204",
+       "loc": "XBRL xls section 300700, row(s) 212",
        "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
-       "pages": "7",
-       "label": "Net cash flows from (used in) operating activities",
-       "orig": 379.3829,
+       "pages": "8",
+       "label": "Repayments of finance lease liabilities",
+       "orig": 103.9413,
        "note": "",
        "trace": "text_statement",
-       "review": "confirmed (p.7 of 2026_Q3_filed2026-11-07.pdf)"
+       "review": ""
       }
      },
-     "PBT": {
+     "GP": {
       "FY2022": {
-       "v": 132.942979,
+       "v": 377.425398,
        "prov": "D",
        "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
        "loc": "PDF p.6",
        "pdf": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
        "pages": "6",
-       "label": "Profit for the year before Zakat",
-       "orig": null,
+       "label": "Gross Profit",
+       "orig": 377.425398,
        "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds FY2022 (the FY2022 and FY2023 annuals and the 2024 Q1 interim were filed as PDF only with the October 2024 listing; the first XBRL file is the 2024 Q2 interim). Read from the FY2022 comparative column of the FY2023 annual PDF, the latest filing presenting FY2022.",
        "trace": "pdf_override_confirmed",
        "review": ""
       },
       "FY2023": {
-       "v": 156.9093,
+       "v": 512.8673,
        "prov": "D",
        "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-13.xls",
-       "loc": "XBRL xls section 300400, row(s) 128",
-       "pdf": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
-       "pages": "9",
-       "label": "Profit (loss) before zakat and income tax from continuing operations",
-       "orig": 156.9093,
-       "note": "",
-       "trace": "later_filing",
-       "review": "confirmed (p.9 of 2024_Annual_filed2025-03-18.pdf)"
-      },
-      "FY2024": {
-       "v": 165.9208,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
-       "loc": "XBRL xls section 300400, row(s) 126",
-       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
-       "pages": "9",
-       "label": "Profit (loss) before zakat and income tax from continuing operations",
-       "orig": 165.9208,
-       "note": "",
-       "trace": "text_statement",
-       "review": "confirmed (p.9 of 2025_Annual_filed2026-02-11.pdf)"
-      },
-      "FY2025": {
-       "v": 231.0379,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
-       "loc": "XBRL xls section 300400, row(s) 126",
-       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
-       "pages": "9",
-       "label": "Profit (loss) before zakat and income tax from continuing operations",
-       "orig": 231.0379,
-       "note": "",
-       "trace": "text_statement",
-       "review": "confirmed (p.9 of 2025_Annual_filed2026-02-11.pdf)"
-      },
-      "9M2025": {
-       "v": 185.9701,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
-       "loc": "XBRL xls section 300400, row(s) 123",
-       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
-       "pages": "5",
-       "label": "Profit (loss) before zakat and income tax from continuing operations",
-       "orig": 185.9701,
-       "note": "",
-       "trace": "text_statement",
-       "review": "confirmed (p.5 of 2026_Q3_filed2026-11-07.pdf)"
-      },
-      "9M2026": {
-       "v": 194.1621,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
-       "loc": "XBRL xls section 300400, row(s) 123",
-       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
-       "pages": "5",
-       "label": "Profit (loss) before zakat and income tax from continuing operations",
-       "orig": 194.1621,
-       "note": "",
-       "trace": "text_statement",
-       "review": "confirmed (p.5 of 2026_Q3_filed2026-11-07.pdf)"
-      }
-     },
-     "REV": {
-      "FY2022": {
-       "v": 588.38274,
-       "prov": "D",
-       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
-       "loc": "PDF p.6,36",
-       "pdf": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
-       "pages": "6,36",
-       "label": "Revenue (total; segment note 31: domestic 562,759,519 + GCC 25,623,221)",
-       "orig": null,
-       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds FY2022 (the FY2022 and FY2023 annuals and the 2024 Q1 interim were filed as PDF only with the October 2024 listing; the first XBRL file is the 2024 Q2 interim). Read from the FY2022 comparative column of the FY2023 annual PDF, the latest filing presenting FY2022.",
-       "trace": "pdf_override_confirmed",
-       "review": ""
-      },
-      "FY2023": {
-       "v": 772.457166,
-       "prov": "R",
-       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
-       "loc": "PDF p.9,53,54",
+       "loc": "XBRL xls section 300400, row(s) 119",
        "pdf": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
        "pages": "9,54",
-       "label": "Revenue (Reclassified; note 33 segment: KSA 692,254,651 + GCC 80,202,515)",
-       "orig": 772.4572,
-       "note": "OVERRIDE: Value already right but flagged D in facts.csv: the FY2024 annual reclassified FY2023 (note 35, p54): revenue previously 767,023,097 (FY2023 annual p6) + 5,434,069 ('revenue from operating for others', earlier in other income, moved into revenue); +0.71%, so R. FY2024 annual is scanned: value read from the OCR cache and checked on the page image and against the printed totals. (XBRL value was 772.4572)",
-       "trace": "pdf_override_page",
+       "label": "Gross profit (loss)",
+       "orig": 510.63952,
+       "note": "",
+       "trace": "not_found",
        "review": "confirmed (p.9,54 of 2024_Annual_filed2025-03-18.pdf)"
       },
       "FY2024": {
-       "v": 926.002,
+       "v": 609.6955,
        "prov": "D",
        "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
-       "loc": "XBRL xls section 300400, row(s) 115",
+       "loc": "XBRL xls section 300400, row(s) 117",
        "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
-       "pages": "9,45",
-       "label": "Revenue",
-       "orig": 926.002,
+       "pages": "9",
+       "label": "Gross profit (loss)",
+       "orig": 609.6955,
        "note": "",
        "trace": "text_statement",
-       "review": "confirmed (p.9,45 of 2025_Annual_filed2026-02-11.pdf)"
+       "review": "confirmed (p.9 of 2025_Annual_filed2026-02-11.pdf)"
       },
       "FY2025": {
-       "v": 1103.5022,
+       "v": 723.2519,
        "prov": "D",
        "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
-       "loc": "XBRL xls section 300400, row(s) 115",
+       "loc": "XBRL xls section 300400, row(s) 117",
        "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
-       "pages": "9,45",
-       "label": "Revenue",
-       "orig": 1103.5022,
+       "pages": "9",
+       "label": "Gross profit (loss)",
+       "orig": 723.2519,
        "note": "",
        "trace": "text_statement",
-       "review": "confirmed (p.9,45 of 2025_Annual_filed2026-02-11.pdf)"
+       "review": "confirmed (p.9 of 2025_Annual_filed2026-02-11.pdf)"
       },
       "9M2025": {
-       "v": 851.2719,
-       "prov": "D",
+       "v": 587.4928,
+       "prov": "R",
        "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
-       "loc": "XBRL xls section 300400, row(s) 112",
+       "loc": "XBRL xls section 300400, row(s) 114",
        "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
-       "pages": "5,17",
-       "label": "Revenue",
-       "orig": 851.2719,
-       "note": "",
+       "pages": "5,19",
+       "label": "Gross profit (loss)",
+       "orig": 561.019856,
+       "note": "Restatement/reclassification note: Reclassified in the 2026 Q3 interim (note 22, reclassification of comparative figures): the group reassessed 'certain costs related to operating activities' and moved 26,472,903 of them from cost of revenue to selling and marketing expenses for the nine months to 30 September 2025 (third quarter 2025: 10,284,373), to improve presentation and match the presentation of the current period. Cost of revenue falls from 290,252,049 to 263,779,146 and selling and marketing rises from 328,967,494 to 355,440,397; gross profit therefore rises from 561,019,856 to 587,492,759 (gross margin 65.9% to 69.0%); no effect on net profit, total equity or cash flows. FY2022-FY2025 annual figures are not re-presented. [4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf p.19]",
        "trace": "text_statement",
-       "review": "confirmed (p.5,17 of 2026_Q3_filed2026-11-07.pdf)"
+       "review": "confirmed (p.5,19 of 2026_Q3_filed2026-11-07.pdf)"
       },
       "9M2026": {
-       "v": 948.5993,
+       "v": 654.2511,
        "prov": "D",
        "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
-       "loc": "XBRL xls section 300400, row(s) 112",
+       "loc": "XBRL xls section 300400, row(s) 114",
        "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
-       "pages": "5,17",
-       "label": "Revenue",
-       "orig": 948.5993,
+       "pages": "5",
+       "label": "Gross profit (loss)",
+       "orig": 654.2511,
        "note": "",
        "trace": "text_statement",
-       "review": "confirmed (p.5,17 of 2026_Q3_filed2026-11-07.pdf)"
+       "review": "confirmed (p.5 of 2026_Q3_filed2026-11-07.pdf)"
       }
      },
-     "FCF": {
+     "FCF_AL": {
       "FY2022": {
-       "v": 177.298844,
+       "v": 113.926844,
        "prov": "C",
        "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
-       "loc": "CFO - capex",
+       "loc": "CFO - capex - lease payments in financing activities",
        "pdf": "",
        "pages": "",
        "label": "",
        "orig": null,
        "note": "",
-       "trace": "calculated_ok",
+       "trace": "calculated_rule",
        "review": ""
       },
       "FY2023": {
-       "v": 111.084,
+       "v": 27.16,
        "prov": "C",
-       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-13.xls",
-       "loc": "CFO - capex",
+       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-13.xls | 4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "loc": "CFO - capex - lease payments in financing activities",
        "pdf": "",
        "pages": "",
        "label": "",
        "orig": null,
        "note": "",
-       "trace": "calculated_ok",
+       "trace": "calculated_rule",
        "review": ""
       },
       "FY2024": {
-       "v": 177.6489,
+       "v": 81.6899,
        "prov": "C",
-       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
-       "loc": "CFO - capex",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf | 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "CFO - capex - lease payments in financing activities",
        "pdf": "",
        "pages": "",
        "label": "",
        "orig": null,
        "note": "",
-       "trace": "calculated_ok",
+       "trace": "calculated_rule",
        "review": ""
       },
       "FY2025": {
-       "v": 403.9406,
+       "v": 300.0376,
        "prov": "C",
-       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
-       "loc": "CFO - capex",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf | 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "CFO - capex - lease payments in financing activities",
        "pdf": "",
        "pages": "",
        "label": "",
        "orig": null,
        "note": "",
-       "trace": "calculated_ok",
+       "trace": "calculated_rule",
        "review": ""
       },
       "9M2025": {
-       "v": 348.5079,
+       "v": 265.8792,
        "prov": "C",
        "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
-       "loc": "CFO - capex",
+       "loc": "CFO - capex - lease payments in financing activities",
        "pdf": "",
        "pages": "",
        "label": "",
        "orig": null,
        "note": "",
-       "trace": "calculated_ok",
+       "trace": "calculated_rule",
        "review": ""
       },
       "9M2026": {
-       "v": 347.1158,
+       "v": 243.1745,
        "prov": "C",
        "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
-       "loc": "CFO - capex",
+       "loc": "CFO - capex - lease payments in financing activities",
        "pdf": "",
        "pages": "",
        "label": "",
        "orig": null,
        "note": "",
-       "trace": "calculated_ok",
+       "trace": "calculated_rule",
        "review": ""
       }
      },
@@ -1509,7 +795,7 @@
        "pdf": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
        "pages": "5,35",
        "label": "Lease Liabilities (non-current) 159,962,290 + Current portion of lease liabilities 67,659,711",
-       "orig": null,
+       "orig": 227.622001,
        "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds FY2022 (the FY2022 and FY2023 annuals and the 2024 Q1 interim were filed as PDF only with the October 2024 listing; the first XBRL file is the 2024 Q2 interim). Read from the FY2022 comparative column of the FY2023 annual PDF, the latest filing presenting FY2022.",
        "trace": "pdf_override_confirmed",
        "review": ""
@@ -1578,6 +864,86 @@
        "note": "",
        "trace": "components_found",
        "review": "confirmed (p.4 of 2026_Q3_filed2026-11-07.pdf)"
+      }
+     },
+     "NI_ATTR": {
+      "FY2022": {
+       "v": 125.346716,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "loc": "PDF p.6,34",
+       "pdf": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "pages": "6,34",
+       "label": "Net profit for the year; note 25 (EPS): profit for the year attributable to the shareholders of the company 125,346,716",
+       "orig": 125.346716,
+       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds FY2022 (the FY2022 and FY2023 annuals and the 2024 Q1 interim were filed as PDF only with the October 2024 listing; the first XBRL file is the 2024 Q2 interim). Read from the FY2022 comparative column of the FY2023 annual PDF, the latest filing presenting FY2022. Stand-alone company with no subsidiaries: all profit is attributable to shareholders.",
+       "trace": "pdf_override_confirmed",
+       "review": ""
+      },
+      "FY2023": {
+       "v": 148.6773,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-13.xls",
+       "loc": "XBRL xls section 300400, row(s) 134",
+       "pdf": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "pages": "9,46",
+       "label": "Profit (loss), attributable to equity holders of parent company",
+       "orig": 148.6773,
+       "note": "",
+       "trace": "ocr_other",
+       "review": "confirmed (p.9,46 of 2024_Annual_filed2025-03-18.pdf)"
+      },
+      "FY2024": {
+       "v": 156.9585,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "XBRL xls section 300400, row(s) 132",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "9,47",
+       "label": "Profit (loss), attributable to equity holders of parent company",
+       "orig": 156.9585,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.9,47 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "FY2025": {
+       "v": 217.6055,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "XBRL xls section 300400, row(s) 132",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "9,47",
+       "label": "Profit (loss), attributable to equity holders of parent company",
+       "orig": 217.6055,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.9,47 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "9M2025": {
+       "v": 175.3378,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300400, row(s) 129",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "5,17",
+       "label": "Profit (loss), attributable to equity holders of parent company",
+       "orig": 175.3378,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.5,17 of 2026_Q3_filed2026-11-07.pdf)"
+      },
+      "9M2026": {
+       "v": 182.2048,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300400, row(s) 129",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "5,17",
+       "label": "Profit (loss), attributable to equity holders of parent company",
+       "orig": 182.2048,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.5,17 of 2026_Q3_filed2026-11-07.pdf)"
       }
      },
      "NET_DEBT": {
@@ -1672,6 +1038,819 @@
        "trace": "calculated_ok",
        "review": ""
       }
+     },
+     "IMPAIR_CF": {
+      "FY2023": {
+       "v": 0.0,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "loc": "PDF p.11",
+       "pdf": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "pages": "11",
+       "label": "No impairment of non-financial assets in the cash-flow statement",
+       "orig": 0.0,
+       "note": "OVERRIDE: XBRL value 0.1111 is the expected-credit-loss charge on trade receivables (111,100), which is excluded from IMPAIR_CF; no impairment of PP&E, right-of-use assets or intangibles is printed. FY2024 annual is scanned: value read from the OCR cache and checked on the page image and against the printed totals. (XBRL value was 0.1111)",
+       "trace": "pdf_override_page",
+       "review": "confirmed (p.11 of 2024_Annual_filed2025-03-18.pdf)"
+      },
+      "FY2024": {
+       "v": 0.0,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "loc": "PDF p.11",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "11",
+       "label": "No impairment of non-financial assets in the cash-flow statement",
+       "orig": 0.0,
+       "note": "OVERRIDE: XBRL value -0.1348 is the expected-credit-loss lines on trade receivables (-162,779) and related parties (+27,938), which are excluded from IMPAIR_CF; no impairment of PP&E, right-of-use assets or intangibles is printed. (XBRL value was -0.1348)",
+       "trace": "pdf_override_page",
+       "review": "confirmed (p.11 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "FY2025": {
+       "v": 0.0,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "loc": "PDF p.11",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "11",
+       "label": "No impairment of non-financial assets in the cash-flow statement",
+       "orig": 0.0,
+       "note": "OVERRIDE: XBRL value 0.1279 is the expected-credit-loss lines on trade receivables (155,830) and related parties (-27,938), which are excluded from IMPAIR_CF; no impairment of PP&E, right-of-use assets or intangibles is printed. (XBRL value was 0.1279)",
+       "trace": "pdf_override_page",
+       "review": "confirmed (p.11 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "9M2025": {
+       "v": 0.0,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "loc": "PDF p.7",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "7",
+       "label": "No impairment of non-financial assets in the cash-flow statement",
+       "orig": 0.0,
+       "note": "OVERRIDE: XBRL value 0.2441 is the expected-credit-loss lines on trade receivables (215,568) and related parties (28,525), which are excluded from IMPAIR_CF; no impairment of PP&E, right-of-use assets or intangibles is printed. (XBRL value was 0.2441)",
+       "trace": "pdf_override_page",
+       "review": "confirmed (p.7 of 2026_Q3_filed2026-11-07.pdf)"
+      },
+      "9M2026": {
+       "v": 0.0,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "loc": "PDF p.7",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "7",
+       "label": "No impairment of non-financial assets in the cash-flow statement",
+       "orig": 0.0,
+       "note": "OVERRIDE: XBRL value 0.7368 is the expected-credit-loss allowance on trade receivables (736,818), which is excluded from IMPAIR_CF; no impairment of PP&E, right-of-use assets or intangibles is printed. (XBRL value was 0.7368)",
+       "trace": "pdf_override_page",
+       "review": "confirmed (p.7 of 2026_Q3_filed2026-11-07.pdf)"
+      }
+     },
+     "REV": {
+      "FY2022": {
+       "v": 588.38274,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "loc": "PDF p.6,36",
+       "pdf": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "pages": "6,36",
+       "label": "Revenue (total; segment note 31: domestic 562,759,519 + GCC 25,623,221)",
+       "orig": 588.38274,
+       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds FY2022 (the FY2022 and FY2023 annuals and the 2024 Q1 interim were filed as PDF only with the October 2024 listing; the first XBRL file is the 2024 Q2 interim). Read from the FY2022 comparative column of the FY2023 annual PDF, the latest filing presenting FY2022.",
+       "trace": "pdf_override_confirmed",
+       "review": ""
+      },
+      "FY2023": {
+       "v": 772.457166,
+       "prov": "R",
+       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "loc": "PDF p.9,53,54",
+       "pdf": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "pages": "9,54",
+       "label": "Revenue (Reclassified; note 33 segment: KSA 692,254,651 + GCC 80,202,515)",
+       "orig": 767.023097,
+       "note": "OVERRIDE: Value already right but flagged D in facts.csv: the FY2024 annual reclassified FY2023 (note 35, p54): revenue previously 767,023,097 (FY2023 annual p6) + 5,434,069 ('revenue from operating for others', earlier in other income, moved into revenue); +0.71%, so R. FY2024 annual is scanned: value read from the OCR cache and checked on the page image and against the printed totals. (XBRL value was 772.4572)",
+       "trace": "pdf_override_page",
+       "review": "confirmed (p.9,54 of 2024_Annual_filed2025-03-18.pdf)"
+      },
+      "FY2024": {
+       "v": 926.002,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "XBRL xls section 300400, row(s) 115",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "9,45",
+       "label": "Revenue",
+       "orig": 926.002,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.9,45 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "FY2025": {
+       "v": 1103.5022,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "XBRL xls section 300400, row(s) 115",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "9,45",
+       "label": "Revenue",
+       "orig": 1103.5022,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.9,45 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "9M2025": {
+       "v": 851.2719,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300400, row(s) 112",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "5,17",
+       "label": "Revenue",
+       "orig": 851.2719,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.5,17 of 2026_Q3_filed2026-11-07.pdf)"
+      },
+      "9M2026": {
+       "v": 948.5993,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300400, row(s) 112",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "5,17",
+       "label": "Revenue",
+       "orig": 948.5993,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.5,17 of 2026_Q3_filed2026-11-07.pdf)"
+      }
+     },
+     "TA": {
+      "FY2021": {
+       "v": 498.805882,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2022_Annual_filed2024-10-01.pdf",
+       "loc": "PDF p.5",
+       "pdf": "4165_ALMAJED_OUD/2022_Annual_filed2024-10-01.pdf",
+       "pages": "5",
+       "label": "Total Assets",
+       "orig": null,
+       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds 31 Dec 2021 (opening balance sheet). Read from the 2021 comparative column of the FY2022 annual PDF (latest filing presenting it; the FY2021 annual itself is not in the archive).",
+       "trace": "pdf_override_confirmed",
+       "review": ""
+      },
+      "FY2022": {
+       "v": 633.029253,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "loc": "PDF p.5",
+       "pdf": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "pages": "5",
+       "label": "Total Assets",
+       "orig": 633.029253,
+       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds FY2022 (the FY2022 and FY2023 annuals and the 2024 Q1 interim were filed as PDF only with the October 2024 listing; the first XBRL file is the 2024 Q2 interim). Read from the FY2022 comparative column of the FY2023 annual PDF, the latest filing presenting FY2022.",
+       "trace": "pdf_override_confirmed",
+       "review": ""
+      },
+      "FY2023": {
+       "v": 769.8126,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-13.xls",
+       "loc": "XBRL xls section 300200, row(s) 76",
+       "pdf": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "pages": "8,53",
+       "label": "Total assets",
+       "orig": 771.754191,
+       "note": "",
+       "trace": "later_filing",
+       "review": "confirmed (p.8,53 of 2024_Annual_filed2025-03-18.pdf)"
+      },
+      "FY2024": {
+       "v": 793.7335,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "XBRL xls section 300200, row(s) 77",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "8",
+       "label": "Total assets",
+       "orig": 793.7335,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.8 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "FY2025": {
+       "v": 905.9235,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300200, row(s) 74",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "8",
+       "label": "Total assets",
+       "orig": 905.9235,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.8 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "9M2025": {
+       "v": 899.0498,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300200, row(s) 74",
+       "pdf": "4165_ALMAJED_OUD/2025_Q3_filed2025-11-02.pdf",
+       "pages": "4",
+       "label": "Total assets",
+       "orig": 899.0498,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.4 of 2025_Q3_filed2025-11-02.pdf)"
+      },
+      "9M2026": {
+       "v": 1150.0609,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300200, row(s) 74",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "4",
+       "label": "Total assets",
+       "orig": 1150.0609,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.4 of 2026_Q3_filed2026-11-07.pdf)"
+      }
+     },
+     "CASH": {
+      "FY2021": {
+       "v": 6.98947,
+       "prov": "R",
+       "src": "4165_ALMAJED_OUD/2022_Annual_filed2024-10-01.pdf",
+       "loc": "PDF p.5,8,35",
+       "pdf": "4165_ALMAJED_OUD/2022_Annual_filed2024-10-01.pdf",
+       "pages": "5,8,35",
+       "label": "Cash at banks (= cash and cash equivalents at the end of the year in the cash flow statement)",
+       "orig": null,
+       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds 31 Dec 2021 (opening balance sheet). Read from the 2021 comparative column of the FY2022 annual PDF (latest filing presenting it; the FY2021 annual itself is not in the archive). Reclassified in the FY2022 annual (note 28, p35): cash at banks as previously reported 7,385,930, less 396,460 reclassified (to prepayments and payables); -5.4%, so R.",
+       "trace": "pdf_override_confirmed",
+       "review": ""
+      },
+      "FY2022": {
+       "v": 22.757685,
+       "prov": "R",
+       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "loc": "PDF p.5,29,37",
+       "pdf": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "pages": "5,29,37",
+       "label": "Cash and Cash Equivalents (note 13: cash in branches 3,500,138 + cash at banks 19,257,547)",
+       "orig": 21.879717,
+       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds FY2022 (the FY2022 and FY2023 annuals and the 2024 Q1 interim were filed as PDF only with the October 2024 listing; the first XBRL file is the 2024 Q2 interim). Read from the FY2022 comparative column of the FY2023 annual PDF, the latest filing presenting FY2022. Reclassified in the FY2023 annual (note 32, p37): 877,968 moved from prepayments into cash; originally 'Cash at banks' 21,879,717 (FY2022 annual p5); +4.0%, so R.",
+       "trace": "pdf_override_confirmed",
+       "review": ""
+      },
+      "FY2023": {
+       "v": 54.0698,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-13.xls",
+       "loc": "XBRL xls section 300200, row(s) 63",
+       "pdf": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "pages": "8,41",
+       "label": "Bank balances and cash",
+       "orig": 54.0698,
+       "note": "",
+       "trace": "ocr_statement",
+       "review": "confirmed (p.8,41 of 2024_Annual_filed2025-03-18.pdf)"
+      },
+      "FY2024": {
+       "v": 29.6491,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "XBRL xls section 300200, row(s) 64",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "8,42",
+       "label": "Bank balances and cash",
+       "orig": 29.6491,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.8,42 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "FY2025": {
+       "v": 233.7549,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300200, row(s) 61",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "8,42",
+       "label": "Bank balances and cash",
+       "orig": 233.7549,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.8,42 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "9M2025": {
+       "v": 196.9493,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300200, row(s) 61",
+       "pdf": "4165_ALMAJED_OUD/2025_Q3_filed2025-11-02.pdf",
+       "pages": "4,14",
+       "label": "Bank balances and cash",
+       "orig": 196.9493,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.4,14 of 2025_Q3_filed2025-11-02.pdf)"
+      },
+      "9M2026": {
+       "v": 385.0913,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300200, row(s) 61",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "4,14",
+       "label": "Bank balances and cash",
+       "orig": 385.0913,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.4,14 of 2026_Q3_filed2026-11-07.pdf)"
+      }
+     },
+     "PBT": {
+      "FY2022": {
+       "v": 132.942979,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "loc": "PDF p.6",
+       "pdf": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "pages": "6",
+       "label": "Profit for the year before Zakat",
+       "orig": 132.942979,
+       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds FY2022 (the FY2022 and FY2023 annuals and the 2024 Q1 interim were filed as PDF only with the October 2024 listing; the first XBRL file is the 2024 Q2 interim). Read from the FY2022 comparative column of the FY2023 annual PDF, the latest filing presenting FY2022.",
+       "trace": "pdf_override_confirmed",
+       "review": ""
+      },
+      "FY2023": {
+       "v": 156.9093,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-13.xls",
+       "loc": "XBRL xls section 300400, row(s) 128",
+       "pdf": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "pages": "9",
+       "label": "Profit (loss) before zakat and income tax from continuing operations",
+       "orig": 156.9093,
+       "note": "",
+       "trace": "later_filing",
+       "review": "confirmed (p.9 of 2024_Annual_filed2025-03-18.pdf)"
+      },
+      "FY2024": {
+       "v": 165.9208,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "XBRL xls section 300400, row(s) 126",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "9",
+       "label": "Profit (loss) before zakat and income tax from continuing operations",
+       "orig": 165.9208,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.9 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "FY2025": {
+       "v": 231.0379,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "XBRL xls section 300400, row(s) 126",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "9",
+       "label": "Profit (loss) before zakat and income tax from continuing operations",
+       "orig": 231.0379,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.9 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "9M2025": {
+       "v": 185.9701,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300400, row(s) 123",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "5",
+       "label": "Profit (loss) before zakat and income tax from continuing operations",
+       "orig": 185.9701,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.5 of 2026_Q3_filed2026-11-07.pdf)"
+      },
+      "9M2026": {
+       "v": 194.1621,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300400, row(s) 123",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "5",
+       "label": "Profit (loss) before zakat and income tax from continuing operations",
+       "orig": 194.1621,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.5 of 2026_Q3_filed2026-11-07.pdf)"
+      }
+     },
+     "CAPEX": {
+      "FY2022": {
+       "v": 59.523456,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "loc": "PDF p.8",
+       "pdf": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "pages": "8",
+       "label": "Additions to property and equipment 58,959,232 + Additions to intangible assets 564,224",
+       "orig": 59.523456,
+       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds FY2022 (the FY2022 and FY2023 annuals and the 2024 Q1 interim were filed as PDF only with the October 2024 listing; the first XBRL file is the 2024 Q2 interim). Read from the FY2022 comparative column of the FY2023 annual PDF, the latest filing presenting FY2022. Cash purchases of PP&E and intangibles; non-cash PP&E additions of 9,056,401 (bought from the affiliate Khalta for Perfumes via the related-party account) are excluded, as in the statement.",
+       "trace": "pdf_override_page",
+       "review": "confirmed_components (p.8 of 2023_Annual_filed2024-10-01.pdf)"
+      },
+      "FY2023": {
+       "v": 58.1934,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-13.xls",
+       "loc": "XBRL xls section 300700, row(s) 228,233",
+       "pdf": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "pages": "11",
+       "label": "Purchase of property, plant and equipment + Expenditure on other intangible assets",
+       "orig": 58.1934,
+       "note": "",
+       "trace": "components_found",
+       "review": "confirmed (p.11 of 2024_Annual_filed2025-03-18.pdf)"
+      },
+      "FY2024": {
+       "v": 42.981,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "XBRL xls section 300700, row(s) 227,232",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "11",
+       "label": "Purchase of property, plant and equipment + Expenditure on other intangible assets",
+       "orig": 42.981,
+       "note": "",
+       "trace": "components_found",
+       "review": "confirmed (p.11 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "FY2025": {
+       "v": 34.6187,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "XBRL xls section 300700, row(s) 227,232",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "11",
+       "label": "Purchase of property, plant and equipment + Expenditure on other intangible assets",
+       "orig": 34.6187,
+       "note": "",
+       "trace": "components_found",
+       "review": "confirmed (p.11 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "9M2025": {
+       "v": 25.6436,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300700, row(s) 207,208",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "8",
+       "label": "Purchase of property, plant and equipment + Expenditure on other intangible assets",
+       "orig": 25.6436,
+       "note": "",
+       "trace": "components_found",
+       "review": "confirmed (p.8 of 2026_Q3_filed2026-11-07.pdf)"
+      },
+      "9M2026": {
+       "v": 32.2671,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300700, row(s) 207",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "8",
+       "label": "Purchase of property, plant and equipment",
+       "orig": 32.2671,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.8 of 2026_Q3_filed2026-11-07.pdf)"
+      }
+     },
+     "NI": {
+      "FY2022": {
+       "v": 125.346716,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "loc": "PDF p.6",
+       "pdf": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "pages": "6",
+       "label": "Net profit for the year",
+       "orig": 125.346716,
+       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds FY2022 (the FY2022 and FY2023 annuals and the 2024 Q1 interim were filed as PDF only with the October 2024 listing; the first XBRL file is the 2024 Q2 interim). Read from the FY2022 comparative column of the FY2023 annual PDF, the latest filing presenting FY2022.",
+       "trace": "pdf_override_confirmed",
+       "review": ""
+      },
+      "FY2023": {
+       "v": 148.6773,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-13.xls",
+       "loc": "XBRL xls section 300400, row(s) 132",
+       "pdf": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "pages": "9",
+       "label": "Profit (loss) for period",
+       "orig": 148.6773,
+       "note": "",
+       "trace": "ocr_other",
+       "review": "confirmed (p.9 of 2024_Annual_filed2025-03-18.pdf)"
+      },
+      "FY2024": {
+       "v": 156.9585,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "XBRL xls section 300400, row(s) 130",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "9",
+       "label": "Profit (loss) for period",
+       "orig": 156.9585,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.9 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "FY2025": {
+       "v": 217.6055,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "XBRL xls section 300400, row(s) 130",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "9",
+       "label": "Profit (loss) for period",
+       "orig": 217.6055,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.9 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "9M2025": {
+       "v": 175.3378,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300400, row(s) 127",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "5",
+       "label": "Profit (loss) for period",
+       "orig": 175.3378,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.5 of 2026_Q3_filed2026-11-07.pdf)"
+      },
+      "9M2026": {
+       "v": 182.2048,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300400, row(s) 127",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "5",
+       "label": "Profit (loss) for period",
+       "orig": 182.2048,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.5 of 2026_Q3_filed2026-11-07.pdf)"
+      }
+     },
+     "FCF": {
+      "FY2022": {
+       "v": 177.298844,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "loc": "CFO - capex",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      },
+      "FY2023": {
+       "v": 111.084,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-13.xls",
+       "loc": "CFO - capex",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      },
+      "FY2024": {
+       "v": 177.6489,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "CFO - capex",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      },
+      "FY2025": {
+       "v": 403.9406,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "CFO - capex",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      },
+      "9M2025": {
+       "v": 348.5079,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "CFO - capex",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      },
+      "9M2026": {
+       "v": 347.1158,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "CFO - capex",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      }
+     },
+     "DA_CF": {
+      "FY2022": {
+       "v": 84.6712,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "loc": "PDF p.8",
+       "pdf": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "pages": "8",
+       "label": "Depreciation of property and equipment 23,210,027 + Amortization of Right-of-use Assets 60,739,893 + Amortization of intangible assets 721,280",
+       "orig": 84.6712,
+       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds FY2022 (the FY2022 and FY2023 annuals and the 2024 Q1 interim were filed as PDF only with the October 2024 listing; the first XBRL file is the 2024 Q2 interim). Read from the FY2022 comparative column of the FY2023 annual PDF, the latest filing presenting FY2022. All depreciation and amortisation add-backs, including right-of-use assets.",
+       "trace": "pdf_override_page",
+       "review": "confirmed_components (p.8 of 2023_Annual_filed2024-10-01.pdf)"
+      },
+      "FY2023": {
+       "v": 106.510196,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "loc": "PDF p.11",
+       "pdf": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "pages": "11",
+       "label": "Depreciation of Property, Plant and Equipment 28,360,967 + Amortization of Right-of-use Assets 77,287,771 + Amortization of intangible assets 861,458",
+       "orig": 106.510196,
+       "note": "OVERRIDE: XBRL value 29.2224 held only PP&E depreciation and intangible amortisation and missed the right-of-use amortisation (77,287,771). Same three lines in the FY2023 annual p8. FY2024 annual is scanned: value read from the OCR cache and checked on the page image and against the printed totals. (XBRL value was 29.2224)",
+       "trace": "pdf_override_page",
+       "review": "confirmed_components (p.11 of 2024_Annual_filed2025-03-18.pdf)"
+      },
+      "FY2024": {
+       "v": 120.013635,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "loc": "PDF p.11",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "11",
+       "label": "Depreciation of Property, Plant and Equipment 33,513,732 + Amortization of Right-of-use Assets 86,074,146 + Amortization of intangible assets 425,757",
+       "orig": 120.013635,
+       "note": "OVERRIDE: XBRL value 33.9395 held only PP&E depreciation and intangible amortisation and missed the right-of-use amortisation (86,074,146). (XBRL value was 33.9395)",
+       "trace": "pdf_override_page",
+       "review": "confirmed_components (p.11 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "FY2025": {
+       "v": 131.78451,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "loc": "PDF p.11",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "11",
+       "label": "Depreciation of Property, Plant and Equipment 33,582,391 + Depreciation of Investment properties 9,835 + Amortization of Right-of-use Assets 97,863,099 + Amortization of intangible assets 329,185",
+       "orig": 131.78451,
+       "note": "OVERRIDE: XBRL value 33.9116 held only PP&E depreciation and intangible amortisation and missed the right-of-use amortisation (97,863,099) and investment-property depreciation (9,835). (XBRL value was 33.9116)",
+       "trace": "pdf_override_page",
+       "review": "confirmed_components (p.11 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "9M2025": {
+       "v": 98.566786,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "loc": "PDF p.7",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "7",
+       "label": "Depreciation of property, plant and equipment 25,282,967 + Depreciation of investment properties 4,918 + Amortization of right-of-use assets 73,031,941 + Amortization of intangible Assets 246,960",
+       "orig": 98.566786,
+       "note": "OVERRIDE: XBRL value 25.5299 held only PP&E depreciation and intangible amortisation and missed the right-of-use amortisation (73,031,941) and investment-property depreciation (4,918). Same lines in the 2025 Q3 interim p7. (XBRL value was 25.5299)",
+       "trace": "pdf_override_page",
+       "review": "confirmed_components (p.7 of 2026_Q3_filed2026-11-07.pdf)"
+      },
+      "9M2026": {
+       "v": 113.434499,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "loc": "PDF p.7",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "7",
+       "label": "Depreciation of property, plant and equipment 25,984,085 + Depreciation of investment properties 14,752 + Amortization of right-of-use assets 87,197,207 + Amortization of intangible Assets 238,455",
+       "orig": 113.434499,
+       "note": "OVERRIDE: XBRL value 26.2225 held only PP&E depreciation and intangible amortisation and missed the right-of-use amortisation (87,197,207) and investment-property depreciation (14,752). (XBRL value was 26.2225)",
+       "trace": "pdf_override_page",
+       "review": "confirmed_components (p.7 of 2026_Q3_filed2026-11-07.pdf)"
+      }
+     },
+     "CFO": {
+      "FY2022": {
+       "v": 236.8223,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "loc": "PDF p.8",
+       "pdf": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "pages": "8",
+       "label": "Net cash flows generated from operating activities",
+       "orig": 236.121805,
+       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds FY2022 (the FY2022 and FY2023 annuals and the 2024 Q1 interim were filed as PDF only with the October 2024 listing; the first XBRL file is the 2024 Q2 interim). Read from the FY2022 comparative column of the FY2023 annual PDF, the latest filing presenting FY2022. Re-presented in the FY2023 annual: originally 236,121,805 (FY2022 annual p8); +700,495 (+0.30%) = cash reclassified from prepayments 877,968 (FY2023 annual note 32, p37) less FVOCI dividends 177,473 moved to investing; below the 0.5% threshold, so D.",
+       "trace": "pdf_override_confirmed",
+       "review": ""
+      },
+      "FY2023": {
+       "v": 169.2774,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-13.xls",
+       "loc": "XBRL xls section 300700, row(s) 226",
+       "pdf": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "pages": "11",
+       "label": "Net cash flows from (used in) operating activities",
+       "orig": 169.2774,
+       "note": "",
+       "trace": "later_filing",
+       "review": "confirmed (p.11 of 2024_Annual_filed2025-03-18.pdf)"
+      },
+      "FY2024": {
+       "v": 220.6299,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "XBRL xls section 300700, row(s) 225",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "11",
+       "label": "Net cash flows from (used in) operating activities",
+       "orig": 220.6299,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.11 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "FY2025": {
+       "v": 438.5593,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "XBRL xls section 300700, row(s) 225",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "11",
+       "label": "Net cash flows from (used in) operating activities",
+       "orig": 438.5593,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.11 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "9M2025": {
+       "v": 374.1515,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300700, row(s) 204",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "7",
+       "label": "Net cash flows from (used in) operating activities",
+       "orig": 374.1515,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.7 of 2026_Q3_filed2026-11-07.pdf)"
+      },
+      "9M2026": {
+       "v": 379.3829,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300700, row(s) 204",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "7",
+       "label": "Net cash flows from (used in) operating activities",
+       "orig": 379.3829,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.7 of 2026_Q3_filed2026-11-07.pdf)"
+      }
      }
     },
     "growth": {
@@ -1737,6 +1916,20 @@
       "FY2025/FY2024": 1.2738142482165666,
       "9M2026/9M2025": -0.00399445751444949,
       "CAGR_2022_2025": 0.3158423726890407
+     },
+     "LEASE_PAY": {
+      "FY2023/FY2022": 0.3243072650381873,
+      "FY2024/FY2023": 0.14340355559792184,
+      "FY2025/FY2024": 0.08278535624589667,
+      "9M2026/9M2025": 0.25793217126736834,
+      "CAGR_2022_2025": 0.17917127532636146
+     },
+     "FCF_AL": {
+      "FY2023/FY2022": -0.7616014009832486,
+      "FY2024/FY2023": 2.0077282768777613,
+      "FY2025/FY2024": 2.672884897643405,
+      "9M2026/9M2025": -0.08539479583209231,
+      "CAGR_2022_2025": 0.3809666970103196
      },
      "DEBT": {
       "FY2023/FY2022": "n.m.",
@@ -2657,6 +2850,186 @@
       },
       "CAGR_2022_2025": {
        "cagr": 0.3158423726890407,
+       "sample": [
+        "4165"
+       ]
+      }
+     }
+    },
+    "LEASE_PAY": {
+     "totals": {
+      "FY2022": {
+       "v": 63.372,
+       "n": 1,
+       "missing": []
+      },
+      "FY2023": {
+       "v": 83.924,
+       "n": 1,
+       "missing": []
+      },
+      "FY2024": {
+       "v": 95.959,
+       "n": 1,
+       "missing": []
+      },
+      "FY2025": {
+       "v": 103.903,
+       "n": 1,
+       "missing": []
+      },
+      "9M2025": {
+       "v": 82.6287,
+       "n": 1,
+       "missing": []
+      },
+      "9M2026": {
+       "v": 103.9413,
+       "n": 1,
+       "missing": []
+      }
+     },
+     "growth": {
+      "FY2023/FY2022": {
+       "growth": 0.3243072650381873,
+       "cur": 83.924,
+       "prior": 63.372,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.3243072650381873
+       }
+      },
+      "FY2024/FY2023": {
+       "growth": 0.14340355559792184,
+       "cur": 95.959,
+       "prior": 83.924,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.14340355559792187
+       }
+      },
+      "FY2025/FY2024": {
+       "growth": 0.08278535624589667,
+       "cur": 103.903,
+       "prior": 95.959,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.08278535624589671
+       }
+      },
+      "9M2026/9M2025": {
+       "growth": 0.25793217126736834,
+       "cur": 103.9413,
+       "prior": 82.6287,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.2579321712673684
+       }
+      },
+      "CAGR_2022_2025": {
+       "cagr": 0.17917127532636146,
+       "sample": [
+        "4165"
+       ]
+      }
+     }
+    },
+    "FCF_AL": {
+     "totals": {
+      "FY2022": {
+       "v": 113.926844,
+       "n": 1,
+       "missing": []
+      },
+      "FY2023": {
+       "v": 27.16,
+       "n": 1,
+       "missing": []
+      },
+      "FY2024": {
+       "v": 81.6899,
+       "n": 1,
+       "missing": []
+      },
+      "FY2025": {
+       "v": 300.0376,
+       "n": 1,
+       "missing": []
+      },
+      "9M2025": {
+       "v": 265.8792,
+       "n": 1,
+       "missing": []
+      },
+      "9M2026": {
+       "v": 243.1745,
+       "n": 1,
+       "missing": []
+      }
+     },
+     "growth": {
+      "FY2023/FY2022": {
+       "growth": -0.7616014009832486,
+       "cur": 27.16,
+       "prior": 113.926844,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": -0.7616014009832486
+       }
+      },
+      "FY2024/FY2023": {
+       "growth": 2.0077282768777613,
+       "cur": 81.6899,
+       "prior": 27.16,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 2.0077282768777613
+       }
+      },
+      "FY2025/FY2024": {
+       "growth": 2.672884897643405,
+       "cur": 300.0376,
+       "prior": 81.6899,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 2.672884897643405
+       }
+      },
+      "9M2026/9M2025": {
+       "growth": -0.08539479583209231,
+       "cur": 243.1745,
+       "prior": 265.8792,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": -0.08539479583209228
+       }
+      },
+      "CAGR_2022_2025": {
+       "cagr": 0.3809666970103196,
        "sample": [
         "4165"
        ]
@@ -3774,6 +4147,150 @@
      }
     },
     "FCF": {
+     "totals": {
+      "FY2022": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2023": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2024": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2025": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "9M2025": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "9M2026": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      }
+     },
+     "growth": {
+      "FY2023/FY2022": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "FY2024/FY2023": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "FY2025/FY2024": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "9M2026/9M2025": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "CAGR_2022_2025": {
+       "cagr": null,
+       "sample": []
+      }
+     }
+    },
+    "LEASE_PAY": {
+     "totals": {
+      "FY2022": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2023": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2024": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2025": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "9M2025": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "9M2026": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      }
+     },
+     "growth": {
+      "FY2023/FY2022": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "FY2024/FY2023": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "FY2025/FY2024": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "9M2026/9M2025": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "CAGR_2022_2025": {
+       "cagr": null,
+       "sample": []
+      }
+     }
+    },
+    "FCF_AL": {
      "totals": {
       "FY2022": {
        "v": null,

@@ -24,7 +24,11 @@
     "name": "Ayyan Investment",
     "sub_industry": "Investment holding (dates and other investments)",
     "short": "Ayyan",
-    "legal_name": "Ayyan Investment Company"
+    "legal_name": "Ayyan Investment Company",
+    "row_labels": {
+     "REV": "Revenue (operating revenue only; excludes investment income)",
+     "GP": "Gross profit (operating revenue only)"
+    }
    },
    "2270": {
     "name": "Saudia Dairy and Foodstuff (SADAFCO)",
@@ -95,7 +99,13 @@
     "name": "Entaj (Arabian Agricultural and Industrial Investment)",
     "sub_industry": "Poultry",
     "short": "Entaj",
-    "legal_name": "Arabian Company for Agricultural and Industrial Investment"
+    "legal_name": "Arabian Company for Agricultural and Industrial Investment",
+    "period_labels": {
+     "FY2023": "FY2023 (comparatives in the FY2024 annual)"
+    },
+    "no_standalone_filing": {
+     "FY2023": "comparative data: Entaj filed no FY2023 statements (it listed in March 2025); its FY2023 figures are the comparatives in its FY2024 annual"
+    }
    },
    "2288": {
     "name": "Nofoth Food Products",
@@ -107,7 +117,10 @@
     "name": "Sinad Holding",
     "sub_industry": "Diversified holding (food and other investments)",
     "short": "Sinad",
-    "legal_name": "Sinad Holding Company"
+    "legal_name": "Sinad Holding Company",
+    "row_labels": {
+     "GP": "Gross profit (before investment results)"
+    }
    },
    "6001": {
     "name": "Halwani Bros",
@@ -168,6 +181,8 @@
    "CFO",
    "CAPEX",
    "FCF",
+   "LEASE_PAY",
+   "FCF_AL",
    "DEBT",
    "LEASE_LIAB",
    "CASH",
@@ -215,10 +230,43 @@
     "NET_DEBT",
     "ann:EBITDA_C",
     "Net debt / EBITDA (x; 9M EBITDA annualised)"
+   ],
+   "ND_EBITDA_U": [
+    "NET_DEBT",
+    "ann:EBITDA_U",
+    "Net debt / EBITDA excl. identified one-offs (x; 9M annualised)"
    ]
   },
   "classification_note": "Constituents = the 22 companies the Saudi Exchange classifies in Food & Beverages at the analysis date, which matches the archive's folder and coverage index. All report to 31 December, except SADAFCO, which moved from 31 March to 31 December in 2023 (a nine-month FY2023). Nofoth moved from Nomu to the Main Market in January 2026.",
   "code": "FNB",
-  "fy2021_balance_only": true
+  "fy2021_balance_only": true,
+  "coverage_table": true,
+  "coverage_dates": {
+   "FY2022": "Year to 31 Dec 2022; balances at 31 Dec 2022. SADAFCO: balance sheet at 31 Mar 2023 included; its year to 31 Mar 2023 is left out of flow totals.",
+   "FY2023": "Year to 31 Dec 2023; balances at 31 Dec 2023. SADAFCO: nine months Apr–Dec 2023 left out of flow totals; balance sheet included. Entaj: comparative figures in its FY2024 annual.",
+   "FY2024": "Year to 31 Dec 2024; balances at 31 Dec 2024.",
+   "FY2025": "Year to 31 Dec 2025; balances at 31 Dec 2025.",
+   "9M2025": "Nine months to 30 Sep 2025; balances at 30 Sep 2025.",
+   "9M2026": "Nine months to 30 Sep 2026; balances at 30 Sep 2026."
+  },
+  "coverage_notes": [
+   "Why SADAFCO is out of the FY2022 and FY2023 flow totals but in the balance-sheet totals: it moved its year-end from 31 March to 31 December, so its FY2022 revenue, profit and cash flow cover April 2022 to March 2023 and its FY2023 flows only nine months (April to December 2023). Adding them to calendar-year totals would distort the totals and growth, so they are left out. A balance sheet is a position on one date, so its balances at 31 March 2023 and 31 December 2023 are added to the FY2022 and FY2023 balance-sheet totals; the 31 March 2023 balance is three months later than the other companies' 31 December 2022.",
+   "Entaj has no FY2022 figures, and its FY2023 figures are the comparatives in its FY2024 annual, its first filing; they are not from a standalone FY2023 filing.",
+   "Counts are the companies with a figure in each total; a company is missing where the period falls before its first filing or is a short or non-calendar year."
+  ],
+  "sensitivities": [
+   {
+    "exclude": "6001",
+    "title": "1b. Sensitivity beside the listed-company sum: excluding Halwani Bros, which Sinad consolidates",
+    "metrics": [
+     "REV",
+     "EBITDA_C",
+     "EBITDA_U",
+     "DEBT",
+     "NET_DEBT"
+    ],
+    "note": "Sinad consolidates Halwani Bros (54.76% at end-2025) in every period shown, so the listed-company sum counts Halwani's revenue (SAR 904m in FY2025), EBITDA and borrowings twice: once in Halwani's own figures and once inside Sinad's. These rows remove Halwani's own figures once. Attributable profit is not adjusted here, because Sinad's attributable profit holds only its share of Halwani's profit. The headline totals in table 1 remain the listed-company sum. The equity-accounting overlaps (Savola's share of Almarai until December 2024, NADEC's share of Arabian Mills) are described in the notes and the Cross_holdings sheet."
+   }
+  ]
  }
 }

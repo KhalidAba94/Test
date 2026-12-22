@@ -135,10 +135,14 @@ def growth_formula(cur, pri):
 def build_data(wb, facts):
     ws = wb.create_sheet("Data")
     title(ws, "Data: every figure used, with its source", "One row per company x period x metric. Values in SAR million. "
-          "Provenance: D = disclosed, R = restated comparative used, C = calculated (formula in 'Location'). Blue = input.")
+          "Provenance: D = disclosed, R = restated (the figure used differs by more than 0.5% from the first-reported figure), "
+          "C = calculated (formula in 'Location'). 'First reported' = the amount in the filing where the period was first reported "
+          "(the FY annual, or the Q3 interim for nine months), read from that filing's PDF; changes of 0.5% or less stay D but are listed "
+          "in Restatements. Blue = input.")
     cols = ["fact_id", UNIT[0], "ticker", "company", "period", "metric_code", "value_sar_m", "provenance",
             "source_id (archive file)", "location (XBRL row / PDF page / formula)", "PDF checked", "PDF match status",
-            "PDF page(s)", "line item label", "originally reported (SAR m)", "original source", "assurance", "note",
+            "PDF page(s)", "line item label", "first reported (SAR m)", "first reported in (filing, page)",
+            "change vs first reported", "how the first-reported figure was found", "assurance", "note",
             "how traced to the PDF (full trace)", "manual check against the PDF"]
     header_row(ws, 5, cols)
     r = 6
@@ -149,7 +153,9 @@ def build_data(wb, facts):
                 float(x["value_sar_m"]) if x["value_sar_m"] not in ("", None) else None, x["provenance"],
                 x["source_id"], x["location"], x.get("pdf_file", ""), x.get("pdf_status", ""), x.get("pdf_pages", ""),
                 x.get("line_item_label", ""), float(x["original_value"]) if x.get("original_value") not in ("", None) else None,
-                x.get("original_source", ""), x.get("assurance", ""), client_text(x.get("note", "")),
+                (x.get("original_source", "") + (f', p.{x["original_page"]}' if x.get("original_page") else "")) if x.get("original_source") else "",
+                float(x["revision_pct"]) if x.get("revision_pct") not in ("", None) else None,
+                client_text(x.get("original_status", "")), x.get("assurance", ""), client_text(x.get("note", "")),
                 x.get("trace_status", ""), x.get("review", "")]
         for i, v in enumerate(vals, start=1):
             if isinstance(v, str) and v.startswith("="):
@@ -158,8 +164,10 @@ def build_data(wb, facts):
             c.font = f(color=BLUE if i == 7 else BLACK, size=9)
             if i in (7, 15):
                 c.number_format = NUM1
+            if i == 17:
+                c.number_format = "+0.00%;-0.00%;0.00%"
         r += 1
-    widths = [22, 8, 7, 28, 9, 12, 13, 6, 44, 40, 34, 14, 10, 40, 13, 40, 9, 40, 20, 30]
+    widths = [22, 8, 7, 28, 9, 12, 13, 6, 44, 40, 34, 14, 10, 40, 13, 44, 10, 34, 9, 40, 20, 30]
     for i, w in enumerate(widths, start=1):
         ws.column_dimensions[get_column_letter(i)].width = w
     ws.freeze_panes = "A6"
@@ -207,6 +215,10 @@ def company_rows(sector):
                      ("ST_DEP", "Short-term bank deposits (period-end; blank = none held)", "val"), ("NET_DEBT", "Net debt (C; negative = net cash)", "val")]
         j = rows.index(("CAPEX", "Capex", "val"))
         rows[j + 1:j + 1] = [("IP_CAPEX", "Investment-property spend", "val"), ("CAPEX_TOT", "Capex incl. investment property (C)", "val")]
+        k = rows.index(("FCF", "Free cash flow (C)", "val"))
+        rows[k:k + 1] = [("FCF", "Free cash flow, headline (C; before lease payments)", "val"),
+                         ("LEASE_PAY", "Lease payments in financing activities", "val"),
+                         ("FCF_AL", "Free cash flow after lease payments (C)", "val")]
         ratios = ratios + [("Net debt / EBITDA (x; 9M EBITDA annualised)", "NET_DEBT", "EBITDA_C", "ann")]
     else:
         rows = [("TOI", "Total operating income (TOI)", "val"), ("TOI", "  growth YoY", "growth"),
@@ -546,8 +558,17 @@ def build_company(wb, sector, t, cfg, ds, narr, adj_rows, facts_idx, sheetname, 
     for code, label, kind in rows:
         has = any((t, p, code) in facts_idx for p in PCOL)
         if not has and code in ("OIRS", "REV_M", "GP", "T1_COST", "T1_SUKUK", "DEBT", "LEASE_LIAB", "CASH", "NET_DEBT", "FFO", "DIST", "NAV_FV",
-                                "ST_DEP", "IP_CAPEX", "CAPEX_TOT"):
+                                "ST_DEP", "IP_CAPEX", "CAPEX_TOT", "LEASE_PAY", "FCF_AL"):
             continue
+        if code in ("LEASE_PAY", "FCF_AL"):
+            # after-lease free cash flow is shown where lease payments are material: SAR 5m or more, or 5% of operating
+            # cash flow, in any period shown
+            lpv = [(float(facts_idx[(t, p, "LEASE_PAY")]["value_sar_m"]), abs(float(facts_idx[(t, p, "CFO")]["value_sar_m"])) if (t, p, "CFO") in facts_idx and facts_idx[(t, p, "CFO")]["value_sar_m"] not in ("", None) else 0.0)
+                   for p in PCOL if (t, p, "LEASE_PAY") in facts_idx and facts_idx[(t, p, "LEASE_PAY")]["value_sar_m"] not in ("", None)]
+            if not any(v >= 5 or (c and v >= 0.05 * c) for v, c in lpv):
+                continue
+        if kind == "val" and (ccfg.get("row_labels") or {}).get(code):
+            label = ccfg["row_labels"][code]   # a company-specific basis, e.g. revenue from operations only
         ws.cell(row=r, column=1, value=label).font = f(kind == "val" and not label.startswith("  "), size=9)
         if kind == "val":
             rowmap[code] = r
@@ -640,7 +661,12 @@ def build_company(wb, sector, t, cfg, ds, narr, adj_rows, facts_idx, sheetname, 
         if den not in rowmap:
             continue
         # a short year-to-date is annualised from its own months: say so in the label (e.g. "6M EBITDA annualised")
-        ws.cell(row=r, column=1, value=label.replace("9M", f"{SHORT_YTD[t]}M") if t in SHORT_YTD else label).font = f(size=9)
+        rk_here = RK_OF.get(label, "")
+        shown = (ccfg.get("ratio_labels") or {}).get(rk_here, label)   # a visible mark, e.g. a basis break in the 9M columns
+        ws.cell(row=r, column=1, value=shown.replace("9M", f"{SHORT_YTD[t]}M") if t in SHORT_YTD else shown).font = f(size=9)
+        if (ccfg.get("ratio_notes") or {}).get(rk_here):
+            ws[f"L{r}"] = ccfg["ratio_notes"][rk_here]
+            ws[f"L{r}"].font = f(color=GREY, size=8)
         # ratio key for the Overview links: the config ratio with the same numerator and denominator (bank pages use their own labels)
         pair = {(sp[0], sp[1].replace("avg:", "").replace("ann:", "")): k0 for k0, sp in (cfg.get("ratios") or {}).items()}
         ratmap[RK_OF.get(label) or pair.get((num, den), label)] = r
@@ -876,7 +902,7 @@ def build_sector(wb, sector, cfg, ds, narr, comp_sheets):
         for part in (spec[0], spec[1].replace("avg:", "").replace("ann:", "")):
             for m in part.split("-"):
                 needed.add(m)
-    needed |= ({"EBITDA_C", "EBITDA_U", "OPINC", "CAPEX", "FCF", "REV_M", "CFO", "NET_DEBT", "DEBT", "LEASE_LIAB", "EQ_ATTR"} if TPL.get(sector) == "corporate" else
+    needed |= ({"EBITDA_C", "EBITDA_U", "OPINC", "CAPEX", "FCF", "LEASE_PAY", "FCF_AL", "REV_M", "CFO", "NET_DEBT", "DEBT", "LEASE_LIAB", "EQ_ATTR"} if TPL.get(sector) == "corporate" else
                {"FFO", "DIST", "REV_M", "NET_DEBT", "DEBT", "NAV_FV"} if TPL.get(sector) == "reit" else {"NSCI", "FEES_NET", "OPEX_PRE", "IMPAIR_TOTAL", "PPOP"})
     if TPL.get(sector) == "corporate" and "IP_CAPEX" in cfg.get("table_metrics", []):
         needed |= {"IP_CAPEX"}
@@ -991,7 +1017,10 @@ def build_sector(wb, sector, cfg, ds, narr, comp_sheets):
                (prof, "Net profit attributable to shareholders"), ("CFO", "Operating cash flow"), ("CAPEX", "Capex")]
         if "IP_CAPEX" in mat:
             TOT.append(("IP_CAPEX", "Investment-property spend"))
-        TOT += [("FCF", "Free cash flow"), ("DEBT", "Borrowings (period-end)"), ("LEASE_LIAB", "Lease liabilities (period-end)"),
+        TOT += [("FCF", "Free cash flow (headline, before lease payments)")]
+        if "LEASE_PAY" in mat:
+            TOT += [("LEASE_PAY", "Lease payments in financing activities"), ("FCF_AL", "Free cash flow after lease payments")]
+        TOT += [("DEBT", "Borrowings (period-end)"), ("LEASE_LIAB", "Lease liabilities (period-end)"),
                 ("NET_DEBT", "Net debt (period-end; negative = net cash)"), ("EQ_ATTR", "Equity attributable (period-end)")]
     elif TPL.get(sector) == "reit":
         TOT = [(top, cfg["top_line_name"]), (prof, "Net profit attributable to shareholders"), ("FFO", "Funds from operations (FFO)"),
@@ -1109,7 +1138,7 @@ def build_sector(wb, sector, cfg, ds, narr, comp_sheets):
         r += 1
         # ratios from totals
         for rk, spec in cfg["ratios"].items():
-            ws.cell(row=r, column=1, value=spec[2]).font = f(size=9)
+            ws.cell(row=r, column=1, value=(cfg.get("ratio_labels") or {}).get(rk, spec[2])).font = f(size=9)
             for p, col in cols.items():
                 nparts = spec[0].split("-")
                 dm = spec[1].replace("avg:", "").replace("ann:", "")
@@ -1173,6 +1202,72 @@ def build_sector(wb, sector, cfg, ds, narr, comp_sheets):
         r -= 1
         for n in cfg["totals_notes"]:
             r = para(ws, r, "Note: " + n, color=GREY)
+        r += 1
+    tcols = {"FY2022": "B", "FY2023": "C", "FY2024": "D", "FY2025": "E", "9M2025": "H", "9M2026": "I"}
+    # what the totals cover: companies counted in each metric and period, and the dates the totals refer to
+    if cfg.get("coverage_table") and len(tickers) > 1:
+        r = section(ws, r, "1a. What the totals cover: companies included in each total, and the dates they refer to")
+        header_row(ws, r, ["", "FY2022", "FY2023", "FY2024", "FY2025", "", "", f"{yl} 2025", f"{yl} 2026"])
+        r += 1
+        dates = cfg.get("coverage_dates") or {}
+        ws.cell(row=r, column=1, value="Period covered / balance-sheet date").font = f(True, size=9)
+        for p, col in tcols.items():
+            c = ws[f"{col}{r}"]
+            c.value = client_text(dates.get(p, ""))
+            c.alignment = Alignment(wrap_text=True, vertical="top")
+            c.font = f(size=8)
+        ws.row_dimensions[r].height = 60 if dates else 15
+        r += 1
+        for m, lab in TOT:
+            ws.cell(row=r, column=1, value=f"  {lab}: companies included (of {len(tickers)})").font = f(size=9)
+            for p, col in tcols.items():
+                ws[f"{col}{r}"] = f"=SUMPRODUCT(--ISNUMBER({rng(m, p)}))"
+                ws[f"{col}{r}"].font = f(size=9)
+                if p.startswith("9M"):
+                    ws[f"{col}{r}"].fill = YTD_FILL
+            r += 1
+        for n in cfg.get("coverage_notes") or []:
+            r = para(ws, r, n, color=GREY)
+        r += 1
+    # sensitivity beside the listed-company sum: the sum less one company another listed company consolidates
+    for sv in cfg.get("sensitivities") or []:
+        xt = sv["exclude"]
+        if xt not in tickers:
+            continue
+        r = section(ws, r, sv["title"])
+        header_row(ws, r, ["", "FY2022", "FY2023", "FY2024", "FY2025", "", "", f"{yl} 2025", f"{yl} 2026"])
+        r += 1
+        srow = {}
+        for m in sv["metrics"]:
+            if m not in sec_rows or m not in mat:
+                continue
+            lab = dict(TOT).get(m, m)
+            ws.cell(row=r, column=1, value=f"{lab}: listed-company sum").font = f(size=9)
+            ws.cell(row=r + 1, column=1, value=f"  excluding {ds['companies'][xt]['name']}").font = f(True, size=9)
+            for p, col in tcols.items():
+                ws[f"{col}{r}"] = f"={col}{sec_rows[m]}"
+                ws[f"{col}{r + 1}"] = f'=IF(ISNUMBER({col}{sec_rows[m]}),{col}{sec_rows[m]}-N({pc[p]}{row_of(m, xt)}),"")'
+                for rr in (r, r + 1):
+                    ws[f"{col}{rr}"].number_format = NUM
+                    ws[f"{col}{rr}"].font = f(size=9, bold=(rr == r + 1))
+                    if p.startswith("9M"):
+                        ws[f"{col}{rr}"].fill = YTD_FILL
+            srow[m] = r + 1
+            r += 2
+        for dm, dlab in (("EBITDA_C", "EBITDA"), ("EBITDA_U", "EBITDA excl. identified one-offs")):
+            if "NET_DEBT" not in srow or dm not in srow:
+                continue
+            # same matched basis as table 1's ratio: only companies with both net debt and EBITDA in the period
+            ws.cell(row=r, column=1, value=f"  Net debt / {dlab}, excluding it (x; 9M annualised)").font = f(size=9)
+            for p, col in tcols.items():
+                ann = f"*12/{ym}" if p.startswith("9M") else ""
+                mk = f"--ISNUMBER({rng('NET_DEBT', p)}),--ISNUMBER({rng(dm, p)}),--(ROW({rng('NET_DEBT', p)})<>{row_of('NET_DEBT', xt)})"
+                ws[f"{col}{r}"] = f'=IFERROR(SUMPRODUCT({mk},{rng("NET_DEBT", p)})/(SUMPRODUCT({mk},{rng(dm, p)}){ann}),"")'
+                ws[f"{col}{r}"].number_format = XF
+                ws[f"{col}{r}"].font = f(size=9)
+            r += 1
+        if sv.get("note"):
+            r = para(ws, r, sv["note"], color=GREY)
         r += 1
     lname = ds["companies"][largest]["name"]
     if len(tickers) > 1:   # a one-company group has no "excluding the largest" view
@@ -1324,7 +1419,7 @@ def _fix_chart(ch):
 
 
 TEXTCOLS = {"notes", "note", "method", "assumptions", "item", "reason", "flags", "status_reason", "read_note", "label", "definition", "relationship"}
-NUMCOLS = {"amount_sar_m", "stake", "value_sar_m", "value used (SAR m)", "originally reported (SAR m)", "original_value"}
+NUMCOLS = {"amount_sar_m", "stake", "value_sar_m", "value used (SAR m)", "originally reported (SAR m)", "first reported (SAR m)", "original_value"}
 
 
 def simple_table(wb, name, heading, sub, rows, cols, widths=None, index=None, blue_cols=()):
@@ -1448,21 +1543,59 @@ def main(root, out):
             rows = [dict(x, period=pdisp(x["ticker"], x["period"])) for x in rows]
         if rows:
             simple_table(wb, name, heading, sub, rows, list(rows[0].keys()), [12] + [28] * (len(rows[0]) - 1))
-    # restatements register: every figure used from a later filing that changed it (provenance R), with the reason
+    # restatements register: every figure that differs from its first-reported amount, with the size of the change,
+    # whether it passes the 0.5% threshold, and whether a smaller change alters a headline growth rate
+    HEAD = {"REV": "revenue", "EBITDA_C": "EBITDA", "NI_ATTR": "net profit attributable", "CFO": "operating cash flow",
+            "GP": "gross profit", "PBT": "profit before zakat and tax", "NI": "net profit", "CAPEX": "capex", "EQ_ATTR": "equity attributable"}
+    NEXT = {"FY2022": "FY2023", "FY2023": "FY2024", "FY2024": "FY2025", "9M2025": "9M2026"}
     rst = []
     for x in facts:
-        if x.get("provenance") != "R":
+        rp = x.get("revision_pct")
+        if x.get("provenance") != "R" and rp in ("", None):
             continue
-        rst.append({"ticker": x["ticker"], "company": ds[x["sector"]]["companies"].get(x["ticker"], {}).get("name", x.get("company", "")),
-                    "period": pdisp(x["ticker"], x["period"]), "metric_code": x["metric_code"], "value used (SAR m)": x["value_sar_m"],
-                    "originally reported (SAR m)": x.get("original_value", "") if orig_shown(x) else "",
-                    "first reported in": x.get("original_source", "") if orig_shown(x) else "",
+        cname = ds[x["sector"]]["companies"].get(x["ticker"], {}).get("name", x.get("company", ""))
+        head = ""
+        if rp not in ("", None) and abs(float(rp)) <= 0.005 and x["metric_code"] in HEAD and x["period"] in NEXT:
+            nx = facts_idx.get((x["ticker"], NEXT[x["period"]], x["metric_code"]))
+            if nx and nx.get("value_sar_m") not in ("", None):
+                cur, used, first = float(nx["value_sar_m"]), float(x["value_sar_m"]), float(x["original_value"])
+                if used > 0 and first > 0 and cur >= 0:
+                    g1, g0 = cur / used - 1, cur / first - 1
+                    if abs(g1 - g0) >= 0.002:
+                        head = (f"Yes: {HEAD[x['metric_code']]} growth {pdisp(x['ticker'], x['period'])}–{pdisp(x['ticker'], NEXT[x['period']])} is "
+                                f"{g1:+.1%} on the revised base and would be {g0:+.1%} on the first-reported base")
+        rst.append({"ticker": x["ticker"], "company": cname, "period": pdisp(x["ticker"], x["period"]), "metric_code": x["metric_code"],
+                    "value used (SAR m)": x["value_sar_m"],
+                    "first reported (SAR m)": x.get("original_value", ""),
+                    "change": float(rp) if rp not in ("", None) else "",
+                    "above the 0.5% threshold": ("yes: restated (R)" if x.get("provenance") == "R" else "no: shown as disclosed (D)") if rp not in ("", None)
+                                                else ("R from the later filing's restatement note; " + (
+                                                    "the first filing is not in the archive (the amount previously reported, where the note prints it, is in the reason)"
+                                                    if "not in the archive" in (x.get("original_status") or "") else
+                                                    "the first filing does not print the line" if (x.get("original_status") or "").startswith("not printed") else
+                                                    "the first filing is on a different basis")),
+                    "changes a headline growth rate": head,
+                    "first reported in": (x.get("original_source", "") + (f', p.{x["original_page"]}' if x.get("original_page") else "")) if x.get("original_value") not in ("", None) else "",
                     "figure used from": x.get("source_id", ""), "reason": client_text(x.get("note", ""))})
     if rst:
-        simple_table(wb, "Restatements", "Restatements and re-presentations: every figure taken from a later filing that changed it",
-                     f"{len(rst)} figures (provenance R). The figure used is the comparative in the latest filing that shows the period. "
-                     "The originally reported value is shown where the archive holds the earlier filing's figure; otherwise the reason describes the change.",
-                     rst, list(rst[0].keys()), [7, 24, 9, 11, 12, 12, 36, 36, 90])
+        rst.sort(key=lambda r: (r["ticker"], r["period"], r["metric_code"]))
+        nR = sum(1 for r in rst if r["above the 0.5% threshold"].startswith("yes"))
+        nS = sum(1 for r in rst if r["above the 0.5% threshold"].startswith("no"))
+        nH = sum(1 for r in rst if r["changes a headline growth rate"])
+        simple_table(wb, "Restatements", "Restatements and re-presentations: every figure that differs from its first-reported amount",
+                     f"{len(rst)} figures. The figure used is the comparative in the latest filing that shows the period; 'first reported' is the amount "
+                     "in the filing where the period was first reported, read from its PDF. Threshold: a change of more than 0.5% marks the figure R "
+                     f"(restated; {nR} figures); smaller changes ({nS}) usually reflect rounding or minor reclassifications and stay D, but are listed "
+                     f"here, and flagged where they move a headline growth rate by 0.2 percentage points or more ({nH}). A figure taken from a later "
+                     "filing because the XBRL file was wrong or missing is not a restatement and is not listed.",
+                     rst, list(rst[0].keys()), [7, 24, 9, 11, 12, 12, 9, 26, 40, 40, 36, 90])
+        ws_r = wb["Restatements"]
+        hc = [c.column for c in ws_r[5] if c.value == "change"]
+        for col in hc:
+            for row in ws_r.iter_rows(min_row=6, min_col=col, max_col=col):
+                for c in row:
+                    if isinstance(c.value, (int, float)):
+                        c.number_format = "+0.00%;-0.00%;0.00%"
     met = load_csv(os.path.join(root, "config", "metrics.csv"))
     simple_table(wb, "Definitions", "Metric definitions", f"All {UNIT[0]}s use these definitions; {UNIT[0]} ratios are ratios of totals.",
                  met, list(met[0].keys()), [14, 18, 36, 14, 9, 14, 90, 30], index=1)

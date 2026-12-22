@@ -9,6 +9,11 @@ FACTS=()
 while read -r S s; do
   [ -f "$WORK/parsed/${s}_facts_located.csv" ] || { echo "skip $S (not built yet)"; continue; }
   python3 "$HERE/derive.py" "$S" "$WORK/parsed/${s}_facts_located.csv" "$ROOT/data/overrides.csv" "$ROOT/data/$s/facts.csv"
+  # first-reported figure of every disclosed fact, read from the filing where the period was first reported
+  A=$(python3 "$HERE/sectors.py" "$ROOT" archive | awk -v k="$S" '$1==k{print $2}')
+  if [ -f "$WORK/parsed/${s}_candidates.csv" ] && [ -d "$WORK/archive/$A" ]; then
+    python3 "$HERE/first_reported.py" "$ROOT" "$S" "$ROOT/data/$s/facts.csv" "$WORK/parsed/${s}_candidates.csv" "$WORK/archive/$A" "${SA_OCR:-$(dirname "$WORK")/ocr_cache}" | grep -v "^  UNRESOLVED" | tail -2
+  fi
   FACTS+=("$ROOT/data/$s/facts.csv")
 done < <(python3 "$HERE/sectors.py" "$ROOT" slug)
 (cd "$HERE" && python3 analyze.py "$ROOT/config/sectors.json" "$ROOT/data/dataset.json" "${FACTS[@]}")

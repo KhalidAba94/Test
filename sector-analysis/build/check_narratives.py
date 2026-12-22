@@ -122,7 +122,7 @@ def main(root):
         if not comp:
             continue
         vals = {k: [v for v in comp["ratios"].get(k, {}).values() if isinstance(v, (int, float))] for k in
-                ("EBITDA_M", "EBITDA_M_U", "NET_M", "OP_M", "CI", "ROE", "COR", "GP_M", "FFO_M", "LTV", "PAYOUT", "ND_EBITDA")}
+                ("EBITDA_M", "EBITDA_M_U", "NET_M", "OP_M", "CI", "ROE", "COR", "GP_M", "FFO_M", "LTV", "PAYOUT", "ND_EBITDA", "ND_EBITDA_U")}
         for path, text in walk(y):
             if not isinstance(text, str) or ".data_notes" in path or "lfl_basis" in path:
                 continue
@@ -134,7 +134,7 @@ def main(root):
                         bp = keys == ["COR_BP"]
                         mult = keys == ["ND_EBITDA_X"]   # multiples are quoted as 2.3x, not percentages
                         x = float(g) if mult else float(g) / (10000 if bp else 100)
-                        cands = [v for k in (["COR"] if bp else ["ND_EBITDA"] if mult else keys) for v in vals.get(k, [])]
+                        cands = [v for k in (["COR"] if bp else ["ND_EBITDA", "ND_EBITDA_U"] if mult else keys) for v in vals.get(k, [])]
                         # bp quotes are whole numbers: allow rounding (0.5 bp)
                         tol = 0.0000501 if bp else (0.06 if mult else (0.00006 if keys == ["COR"] else 0.0015))
                         if cands and not any(abs(x - v) <= tol for v in cands):

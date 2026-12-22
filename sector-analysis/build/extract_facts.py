@@ -120,8 +120,13 @@ def main(long_csv, meta_csv, mapping_json, out_csv):
                     if plabel is None:
                         continue
                     found, labels_used, rows_used = [], [], []
+                    # optional "after_label": only lines below that line count (e.g. lease payments in financing
+                    # activities, below net cash from operating activities)
+                    anchor = idx.get((comp, f, sec, spec["after_label"], col)) if spec.get("after_label") else None
                     for lab in spec["labels"]:
                         v = idx.get((comp, f, sec, lab, col))
+                        if v is not None and anchor is not None and int(v[1]) <= int(anchor[1]):
+                            v = None
                         if v is not None:
                             found.append(v[0]); labels_used.append(lab); rows_used.append(v[1])
                             if not spec.get("sum"):
