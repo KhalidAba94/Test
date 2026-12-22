@@ -19,7 +19,7 @@ done < <(python3 "$HERE/sectors.py" "$ROOT" slug)
 (cd "$HERE" && python3 analyze.py "$ROOT/config/sectors.json" "$ROOT/data/dataset.json" "${FACTS[@]}")
 python3 "$HERE/coverage.py" "$ROOT"
 (cd "$HERE" && python3 build_workbook.py "$ROOT" "$ROOT/output/$WB")
-python3 "$RECALC" "$ROOT/output/$WB" 300 | head -5
+python3 "$RECALC" "$ROOT/output/$WB" 300 | sed -n 1,5p
 python3 "$HERE/clean_props.py" "$ROOT/output/$WB"
 python3 "$HERE/check_workbook.py" "$ROOT" "$ROOT/output/$WB" | tail -3
 python3 "$HERE/review_log.py" "$ROOT" | tail -1
