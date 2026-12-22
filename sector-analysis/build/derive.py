@@ -254,6 +254,12 @@ def main(sector, facts_csv, overrides_csv, out_csv):
             for k, r in facts.items():
                 if k[0] == t and k[1] == per:
                     r["period_months"] = mo
+        # true period ends where the XBRL file tagged another date (config "period_ends" = {period: "YYYY-MM-DD"}),
+        # e.g. a year to 31 March that a later filing's comparative column tagged as a calendar year
+        for per, pe in (c.get("period_ends") or {}).items():
+            for k, r in facts.items():
+                if k[0] == t and k[1] == per:
+                    r["period_end"] = pe
         # a year-to-date that ends on another month (config "ytd_end"): override rows inherit the period end of the
         # XBRL value they replace (e.g. a six-month figure to 30 September), so set the true end of the 9M slots
         ye = str(c.get("ytd_end") or "09")

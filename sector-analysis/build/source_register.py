@@ -160,6 +160,8 @@ def main(src_dir, sector, meta_csv, out_sources, out_cov):
                           "pages": n_pages, "name_found_in_text": name_ok, "period_end_found_in_text": date_ok,
                           "status": "used" if not note else "used-with-flag", "status_reason": note,
                           "checks_done": "company name and period-end date searched in text of first 4 pages; page count"})
+                if n_pages is None:   # pdfinfo cannot open the file (damaged): nothing in it can be read or cited
+                    r["status"], r["status_reason"] = "unreadable", "PDF could not be opened (damaged file); the XBRL file for the same period is used where one exists"
             rows.append(r)
     snotes = {}
     sn_path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(out_sources))), "source_notes.csv")
