@@ -25,7 +25,7 @@ oc = collections.Counter(r["outcome"] for r in exc)
 p = f"{root}/data/narratives/guide.yaml"; g = yaml.safe_load(open(p))
 sec = [s for s in g["sections"] if s["heading"].startswith("How")][0]
 sec["lines"][0] = (f"Stage 1, by analysts: every core figure of every company and period was compared with the audited or reviewed PDF statements, page by page "
-                   f"({tot:,} checks, about {round(tot / max(ncomp, 1), -1):.0f} per company). Scanned pages were read by OCR and checked against printed subtotals or by eye. "
+                   f"({tot:,} checks" + (f", about {round(tot / max(ncomp, 1), -1):.0f} per company" if ncomp > 1 else "") + "). Scanned pages were read by OCR and checked against printed subtotals or by eye. "
                    f"{chk['ok']:,} matched as they were, {chk['corrected']:,} were corrected and {chk['added']:,} added where the exchange's XBRL file was wrong or missing, "
                    f"and {chk['not applicable'] + chk['not printed']:,} were 'not applicable' or 'not printed' for that company (e.g. no gross profit line). Each correction cites its file and page (Data sheet).")
 sec["lines"][1] = (f"Stage 2, automatic: every disclosed figure ({disc:,}) was searched for on its PDF page, including the OCR text of scanned pages, and the line it was found on was "

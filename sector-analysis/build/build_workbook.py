@@ -863,7 +863,7 @@ def build_sector(wb, sector, cfg, ds, narr, comp_sheets):
           f"SAR million. {UNIT[0].capitalize()} totals are sums of the listed companies' reported results, not consolidated {UNIT[0]} figures. "
           f"{UNIT[0].capitalize()} ratios are calculated from summed numerators and denominators, never averaged. "
           f"{UNIT[0].capitalize()} growth uses a matched sample (companies with data in both periods). 9M columns are partial-year and "
-          f"compared only with {yl} 2025. Constituents: {len(tickers)} companies. {cfg.get('classification_note', '')}")
+          f"compared only with {yl} 2025. Constituents: {len(tickers)} compan{'y' if len(tickers) == 1 else 'ies'}. {cfg.get('classification_note', '')}")
     ws.column_dimensions["A"].width = 42
     for col in "BCDEFGHIJKL":
         ws.column_dimensions[col].width = 12
