@@ -1,0 +1,437 @@
+ticker: '4162'
+headline: >-
+  Almunajem's revenue rose 11.3% to SAR 3,314m in FY2023, was flat at SAR 3,347m and SAR 3,341m in FY2024 and FY2025, and fell 2.0%
+  to SAR 2,464m in 9M 2026. Net profit fell from SAR 290m in FY2022 to SAR 160m in FY2025 as the gross margin slid from 19.6% to 15.9%
+  and costs, interest and the associate's results worsened; it then more than doubled to SAR 213m in 9M 2026 when the gross margin
+  jumped to 19.9%, all in the first half, for which the filings give no reason. With no debt at the end of 2023, the company then borrowed for a 40%
+  stake in Balady Poultry (SAR 316m), a food factory in Jeddah and the Doux and Supreme trademarks; net debt including leases was SAR
+  453m at 30 September 2026.
+lfl_basis:
+  definition_used: >-
+    Standard bridge on reported IFRS revenue. Almunajem sells only in Saudi Arabia, so there is no FX or hyperinflation step. No business
+    was bought or sold in FY2022-9M2026: Balady Poultry (40% from 2024) is equity-accounted, the logistics subsidiary formed in 2024 is
+    a start-up, and the Doux and Supreme trademarks (2026) and the Al-Jouf shares are asset purchases, so no perimeter step. Revenue
+    presentation did not change (the FY2023 reclassification of storage costs touched cost of revenue only). Reported growth is
+    therefore the like-for-like growth, including food price and mix changes; new warehouses and the factory are not separately
+    quantified (new capacity not determinable).
+  perimeter_changes:
+  - event: 40% of Balady Poultry Trading Company bought for SAR 316m (17% in March, 23% in August 2024)
+    date: 2024-08-22
+    effect: associate under the equity method; no revenue effect (share of results SAR 22.2m in FY2024)
+    source: 4162_ALMUNAJEM/2025_Annual_filed2026-03-29.pdf p.35
+  - event: The Optimal Solution Company for Logistics Services set up (100%, capital SAR 1m)
+    date: 2024-09-29
+    effect: new subsidiary, not an acquisition; its revenue is not disclosed
+    source: 4162_ALMUNAJEM/2025_Annual_filed2026-03-29.pdf p.13
+  - event: Doux and Supreme trademarks bought from France Poultry (related party), SAR 90.8m including costs
+    date: 2026-03-11
+    effect: intangible-asset purchase, not a business; no perimeter step
+    source: 4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf p.16
+  capacity_changes:
+  - event: New leased warehouses at Agility Logistics Park, Jeddah (lease values SAR 33.3m and SAR 59.3m)
+    date: '2026'
+    effect: revenue of new capacity not disclosed (not determinable)
+    source: 4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf p.16
+  - event: Jeddah food factory under construction (work in progress SAR 167.5m at 30 September 2026)
+    date: 2025-2026
+    effect: not yet producing; no revenue
+    source: 4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf p.15
+  fx_exposure: >-
+    All revenue is generated in Saudi Arabia. Imports bought in foreign currencies give exchange gains and losses on trade balances,
+    booked in other income (+3.2m FY2022, -1.3m FY2023, +3.8m FY2024, -4.3m FY2025, -4.5m 9M2025, +0.1m 9M2026); they stay in
+    operating income and do not affect revenue.
+  price_volume_support: >-
+    Partial. Revenue and cost of revenue are given by type (non-retail, retail, storage rent) and by region, so gross profit by type can
+    be calculated; no volumes, prices, customer numbers or warehouse capacity are given, so a price/volume split is not determinable.
+  confidence: >-
+    High for the bridge (no perimeter, FX or accounting step); the drivers of the margin changes are not explained in the filings.
+  uncertain: >-
+    Why the gross margin fell from FY2022 to FY2025 and jumped in the first half of 2026; the revenue of new warehouses and of the
+    logistics subsidiary.
+price_volume:
+- period: FY2023 vs FY2022
+  text: >-
+    Revenue rose SAR 336m (+11.3%) to SAR 3,314m. Non-retail (wholesale and food service) revenue rose 13.1% to SAR 1,978m and retail
+    8.6% to SAR 1,323m; storage rent was SAR 13.4m (SAR 12.0m). By region, Western & Southern rose to SAR 1,253m (SAR 1,064m), Central
+    to SAR 1,389m (SAR 1,300m) and Eastern & Northern to SAR 672m (SAR 614m). No volumes or prices are given.
+  basis: disclosed (segment note); price/volume split not determinable
+  confidence: High for the amounts
+  source: 4162_ALMUNAJEM/2023_Annual_filed2024-03-20.pdf p.32, p.42-43
+  refs:
+  - 4162-FY2023-REV
+  - 4162-FY2022-REV
+- period: FY2024 vs FY2023
+  text: >-
+    Revenue rose SAR 33m (+1.0%) to SAR 3,347m: non-retail fell 1.7% to SAR 1,945m and retail rose 5.1% to SAR 1,390m; storage rent SAR
+    12.0m. All three regions were within 1.5% of FY2023. No volumes or prices are given.
+  basis: disclosed (segment note)
+  confidence: High for the amounts
+  source: 4162_ALMUNAJEM/2025_Annual_filed2026-03-29.pdf p.52-53; 4162_ALMUNAJEM/2023_Annual_filed2024-03-20.pdf p.43
+  refs:
+  - 4162-FY2024-REV
+  - 4162-FY2023-REV
+- period: FY2025 vs FY2024
+  text: >-
+    Revenue fell SAR 5.8m (-0.2%) to SAR 3,341m: non-retail fell 2.6% to SAR 1,895m, retail rose 2.7% to SAR 1,427m and storage rent
+    rose to SAR 19.2m (SAR 12.0m). Regions: Central SAR 1,403m (SAR 1,397m), Eastern & Northern SAR 670m (SAR 678m), Western & Southern
+    SAR 1,268m (SAR 1,272m). No volumes or prices are given.
+  basis: disclosed (revenue and segment notes)
+  confidence: High for the amounts
+  source: 4162_ALMUNAJEM/2025_Annual_filed2026-03-29.pdf p.46, p.52-53
+  refs:
+  - 4162-FY2025-REV
+  - 4162-FY2024-REV
+- period: 9M2026 vs 9M2025
+  text: >-
+    Revenue fell SAR 51m (-2.0%) to SAR 2,464m: non-retail fell 2.5% to SAR 1,380m and retail 2.2% to SAR 1,062m, while storage rent
+    rose to SAR 21.7m (SAR 13.1m). Eastern & Northern fell to SAR 473m (SAR 500m) and Western & Southern to SAR 942m (SAR 972m); Central
+    was SAR 1,049m (SAR 1,042m). Third-quarter revenue fell 3.2% to SAR 790m. No volumes or prices are given.
+  basis: disclosed (revenue and segment notes)
+  confidence: High for the amounts
+  source: 4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf p.5, p.25, p.27-29
+  refs:
+  - 4162-9M2026-REV
+  - 4162-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: >-
+      Revenue rose 11.3% but gross profit was flat at SAR 582m (-0.2%); gross margin 17.6% (19.6%). We calculate from the segment note
+      that non-retail gross profit rose to SAR 332m (SAR 324m) while retail gross profit fell to SAR 244m (SAR 252m); supplier volume
+      rebates credited to cost of revenue rose to SAR 14.6m (SAR 8.0m). The filings give no reason for the margin fall. Selling and
+      distribution expenses rose to SAR 261m (SAR 253m after the reclassification of SAR 4.8m of storage costs to cost of revenue) and
+      general and administrative expenses to SAR 26.7m (SAR 25.4m); credit losses fell to SAR 1.3m (SAR 2.7m). Other income was SAR
+      8.0m (SAR 9.1m): a SAR 8.3m disposal gain that includes SAR 5.5m of insured government compensation for an expropriated Jeddah
+      building (one-offs) and an FX loss of SAR 1.3m (a SAR 3.2m gain in FY2022, which also held a SAR 2.5m excise-tax refund, a
+      one-off). We calculate operating income fell 3.1% to SAR 302m, operating margin 9.1% (10.4%), and EBITDA fell 3.5% to SAR 338m,
+      EBITDA margin 10.2% (11.8%); excluding one-offs we calculate EBITDA fell 4.5% to SAR 330m. Deposit income of SAR 7.0m matched
+      finance cost of SAR 7.0m. Net profit fell 2.8% to SAR 282m; net margin 8.5% (9.7%); ROE 30.9%. Operating cash flow rose 75.4% to
+      SAR 423m as inventories fell SAR 91.7m (they rose SAR 175.7m in FY2022); capital spending SAR 24.8m; dividends SAR 255m; no debt
+      and cash of SAR 249m at the year-end.
+    source: >-
+      4162_ALMUNAJEM/2023_Annual_filed2024-03-20.pdf p.9 (income statement), p.11 (cash flow), p.27, p.32, p.36-37, p.42-43 (notes);
+      4162_ALMUNAJEM/2022_Annual_filed2023-03-26.pdf p.38
+    refs:
+    - 4162-FY2023-REV
+    - 4162-FY2023-GP
+    - 4162-FY2023-OPINC
+    - 4162-FY2023-EBITDA_C
+    - 4162-FY2023-EBITDA_U
+    - 4162-FY2022-EBITDA_U
+    - 4162-FY2023-FIN_COST
+    - 4162-FY2023-FIN_INC
+    - 4162-FY2023-NI_ATTR
+    - 4162-FY2023-CFO
+    - 4162-FY2023-CAPEX
+    - 4162-FY2023-CASH
+  - period: FY2024
+    driver: >-
+      Revenue rose 1.0% and gross profit fell 2.7% to SAR 566m; gross margin 16.9% (17.6%). We calculate that non-retail gross profit
+      fell to SAR 295m (SAR 332m) while retail rose to SAR 266m (SAR 244m); supplier rebates rose to SAR 24.2m (SAR 14.6m). The filings
+      give no reason. Other income rose to SAR 14.4m (SAR 8.0m), with a SAR 9.8m disposal gain (a one-off) and an FX gain of SAR 3.8m.
+      Selling and distribution expenses rose to SAR 271m (SAR 261m), with employee costs SAR 125m (SAR 119m), and general and
+      administrative expenses to SAR 30.6m (SAR 26.7m). We calculate operating income fell 7.8% to SAR 278m, operating margin 8.3%
+      (9.1%), and EBITDA fell 6.1% to SAR 317m, EBITDA margin 9.5% (10.2%); excluding one-offs we calculate EBITDA fell 6.7% to SAR
+      307m. Finance cost rose to SAR 13.0m (SAR 7.0m), with interest on the new short-term loans of SAR 8.3m (SAR 1.5m), and deposit
+      income fell to SAR 3.3m (SAR 7.0m). The new 40% stake in Balady Poultry added SAR 22.2m and zakat fell to SAR 11.8m (SAR 19.4m),
+      including a SAR 0.5m prior-year release. Net profit fell 1.3% to SAR 279m; net margin 8.3% (8.5%); ROE 28.8%. Operating cash flow
+      fell 37.8% to SAR 263m as inventories rose SAR 141.3m; capital spending SAR 51.7m; the Balady stake cost SAR 316m and dividends
+      SAR 195m, so the company borrowed SAR 92.0m and cash fell to SAR 42.6m.
+    source: >-
+      4162_ALMUNAJEM/2024_Annual_filed2025-03-23.pdf p.8 (income statement), p.10 (cash flow), p.32, p.35-37 (notes);
+      4162_ALMUNAJEM/2025_Annual_filed2026-03-29.pdf p.11-12, p.35, p.53
+    refs:
+    - 4162-FY2024-REV
+    - 4162-FY2024-GP
+    - 4162-FY2024-OPINC
+    - 4162-FY2024-EBITDA_C
+    - 4162-FY2024-EBITDA_U
+    - 4162-FY2024-FIN_COST
+    - 4162-FY2024-SHARE_JV
+    - 4162-FY2024-ZAKAT_TAX
+    - 4162-FY2024-NI_ATTR
+    - 4162-FY2024-CFO
+    - 4162-FY2024-CAPEX
+    - 4162-FY2024-DEBT
+    - 4162-FY2024-CASH
+  - period: FY2025
+    driver: >-
+      Revenue was flat (-0.2%) and gross profit fell 6.3% to SAR 531m; gross margin 15.9% (16.9%). The company gives no reason for the
+      fall in its filings. Line by line (we calculate from the statements and notes), profit before zakat fell SAR 117.1m to SAR 173m:
+      gross profit -35.5 (non-retail -16.5, retail -16.2, storage -2.8; supplier rebates SAR 22.6m against SAR 24.2m, and right-of-use
+      depreciation charged to cost of revenue SAR 5.6m against SAR 0.5m); other income -19.0 (a SAR 1.2m disposal loss against a SAR
+      9.8m gain, -11.0, and an FX loss of SAR 4.3m against a gain of SAR 3.8m, -8.1); selling and distribution expenses +27.6 to SAR 298m
+      (employee costs +10.7, short-term rent +5.1, maintenance and car running +3.9); general and administrative expenses +11.9 to SAR
+      42.5m (professional fees SAR 9.7m against SAR 1.4m); credit losses +3.5 to SAR 4.9m; net finance cost +9.7 to SAR 19.4m (interest
+      on short-term loans SAR 17.9m against SAR 8.3m); and the Balady Poultry share -9.9 to SAR 12.3m (Balady's own net profit fell to
+      SAR 34.2m from SAR 118.1m). We calculate operating income fell 35.1% to SAR 180m, operating margin 5.4% (8.3%), and EBITDA fell
+      27.4% to SAR 230m, EBITDA margin 6.9% (9.5%); excluding one-offs we calculate EBITDA fell 24.7% to SAR 231m. Net profit fell 42.6%
+      to SAR 160m; net margin 4.8% (8.3%); ROE 15.6%. Operating cash flow fell 51.7% to SAR 127m as payables fell SAR 113.7m; capital
+      spending rose to SAR 132m, with work in progress on the Jeddah factory at SAR 94.1m at the year-end; SAR 100m was placed in a
+      short-term Murabaha deposit; dividends SAR 120m; borrowings rose to SAR 336m.
+    source: >-
+      4162_ALMUNAJEM/2025_Annual_filed2026-03-29.pdf p.9 (income statement), p.11-12 (cash flow), p.32, p.35, p.42, p.46-47 (notes
+      24-28), p.53 (segments)
+    refs:
+    - 4162-FY2025-REV
+    - 4162-FY2025-GP
+    - 4162-FY2025-PBT
+    - 4162-FY2024-PBT
+    - 4162-FY2025-OPINC
+    - 4162-FY2025-EBITDA_C
+    - 4162-FY2025-EBITDA_U
+    - 4162-FY2025-FIN_COST
+    - 4162-FY2025-SHARE_JV
+    - 4162-FY2025-NI_ATTR
+    - 4162-FY2025-CFO
+    - 4162-FY2025-CAPEX
+    - 4162-FY2025-DEBT
+  - period: 9M2026
+    driver: >-
+      Revenue fell 2.0% but gross profit rose 28.8% to SAR 491m; gross margin 19.9% (15.2%). The rise came in the first half: gross
+      profit was SAR 185m (SAR 133m) in the first quarter, SAR 181m (SAR 122m) in the second and SAR 124m (SAR 124m) in the third. We
+      calculate from the segment note that non-retail gross profit rose to SAR 242m (SAR 200m) and retail to SAR 245m (SAR 180m), while
+      supplier rebates fell to SAR 7.8m (SAR 13.3m). The filings, including the segment note, give no reason. A seven-year profit-sharing
+      agreement to market Balady Poultry's products started in January 2026 (purchases SAR 200.9m), but the company does not link it to
+      the margin, and the flat third quarter means the nine-month rate should not be read as a full-year one. Selling and distribution
+      expenses were SAR 228m (SAR 228m), general and administrative expenses rose to SAR 35.7m (SAR 29.7m) and credit losses to SAR 3.5m
+      (SAR 1.95m); other income was SAR 4.0m against a SAR 3.3m expense, with a SAR 3.3m disposal gain (a one-off) and an FX gain of
+      SAR 0.1m (a SAR 4.5m loss); a dividend of SAR 0.9m came from the Al-Jouf shares. We calculate operating income rose 93.3% to
+      SAR 229m, operating margin 9.3% (4.7%), and EBITDA rose 80.5% to SAR 279m, EBITDA margin 11.3% (6.1%); excluding one-offs we
+      calculate EBITDA rose 79.3% to SAR 275m. Finance cost rose to SAR 16.9m (SAR 14.4m), with lease interest SAR 6.5m (SAR 1.3m) and
+      bank interest SAR 10.3m (SAR 13.1m), after SAR 7.3m of borrowing costs was capitalised on the factory; Balady Poultry contributed
+      SAR 9.0m (SAR 9.2m) and zakat fell to SAR 8.5m (SAR 11.2m). Net profit rose 107.6% to SAR 213m; net margin 8.7% (4.1%); annualised
+      ROE 25.6%. Operating cash flow rose to SAR 340m (SAR 57.9m), helped by SAR 139.6m from prepayments as the SAR 146.9m advance to
+      France Poultry was used up; without that inflow we calculate SAR 200m. Capital spending was SAR 229m, of which SAR 90.8m for the
+      Doux and Supreme trademarks and SAR 136m for property and equipment, while factory work in progress rose to SAR 167.5m from SAR
+      94.1m; SAR 106.5m more went into Al-Jouf shares.
+      Net debt including leases was SAR 453m.
+    source: >-
+      4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf p.4-5 (balance sheet, income statement), p.7 (cash flow), p.15-17, p.19-22, p.25-29
+      (notes); 4162_ALMUNAJEM/2026_Q1_filed2026-05-12.pdf p.5; 4162_ALMUNAJEM/2026_Q2_filed2026-08-11.pdf p.5
+    refs:
+    - 4162-9M2026-REV
+    - 4162-9M2026-GP
+    - 4162-9M2025-GP
+    - 4162-9M2026-OPINC
+    - 4162-9M2026-EBITDA_C
+    - 4162-9M2026-EBITDA_U
+    - 4162-9M2025-EBITDA_U
+    - 4162-9M2026-FIN_COST
+    - 4162-9M2026-SHARE_JV
+    - 4162-9M2026-ZAKAT_TAX
+    - 4162-9M2026-NI_ATTR
+    - 4162-9M2026-CFO
+    - 4162-9M2026-CAPEX
+    - 4162-9M2026-NET_DEBT
+  one_offs:
+  - item: Gain on disposal of property, plant and equipment
+    period: FY2022
+    amount_sar_m: 2.161016
+    line: Other income (note 23)
+    source: 4162_ALMUNAJEM/2023_Annual_filed2024-03-20.pdf p.37
+    tax_nci: 'No minorities (all profit attributable to shareholders); zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Refund of excise tax paid in 2020, received in 2022
+    period: FY2022
+    amount_sar_m: 2.5
+    line: Other income (note 23)
+    source: 4162_ALMUNAJEM/2022_Annual_filed2023-03-26.pdf p.38
+    tax_nci: 'No minorities; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of property, plant and equipment, including a SAR 5.5m net gain on insured government compensation for an expropriated Jeddah building
+    period: FY2023
+    amount_sar_m: 8.25574
+    line: Other income (note 23)
+    source: 4162_ALMUNAJEM/2023_Annual_filed2024-03-20.pdf p.37
+    tax_nci: 'No minorities; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of property, plant and equipment
+    period: FY2024
+    amount_sar_m: 9.826465
+    line: Other income (note 24)
+    source: 4162_ALMUNAJEM/2024_Annual_filed2025-03-23.pdf p.36
+    tax_nci: 'No minorities; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Loss on disposal of property, plant and equipment
+    period: FY2025
+    amount_sar_m: 1.159572
+    line: Other (loss) income, net (note 27)
+    source: 4162_ALMUNAJEM/2025_Annual_filed2026-03-29.pdf p.47
+    tax_nci: 'No minorities; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Unrealised gain on short-term investments at fair value through profit or loss (Al-Jouf shares)
+    period: FY2025
+    amount_sar_m: 0.114552
+    line: Other (loss) income, net (note 27)
+    source: 4162_ALMUNAJEM/2025_Annual_filed2026-03-29.pdf p.47
+    tax_nci: 'No minorities; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of property, plant and equipment
+    period: 9M2025
+    amount_sar_m: 0.801954
+    line: Other income (expenses), net (note 23)
+    source: 4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf p.26
+    tax_nci: 'No minorities; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of property, plant and equipment
+    period: 9M2026
+    amount_sar_m: 3.29435
+    line: Other income (expenses), net (note 23)
+    source: 4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf p.26, p.7
+    tax_nci: 'No minorities; zakat effect not disclosed: not determinable, profit kept as reported'
+developments:
+- date: 2021-12-20
+  category: financing
+  text: >-
+    30% of the shares listed on the Main Market (IPO); Abdullah Al Ali Almunajem Sons Group keeps 69.3% and AlKafaa Real Estate 0.7%.
+    Share capital SAR 600m throughout; dividends paid SAR 195m (2022), SAR 255m (2023), SAR 195m (2024), SAR 120m (2025) and SAR 60m (9M
+    2026).
+  source: >-
+    4162_ALMUNAJEM/2025_Annual_filed2026-03-29.pdf p.12-13; 4162_ALMUNAJEM/2024_Annual_filed2025-03-23.pdf p.10;
+    4162_ALMUNAJEM/2023_Annual_filed2024-03-20.pdf p.11; 4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf p.7
+- date: '2023'
+  category: event
+  text: >-
+    A company building in Jeddah (net book value SAR 2.7m) was expropriated; the company booked a SAR 5.5m net gain on the insured
+    government compensation and collected SAR 11.1m in April 2024.
+  source: 4162_ALMUNAJEM/2023_Annual_filed2024-03-20.pdf p.37; 4162_ALMUNAJEM/2024_Annual_filed2025-03-23.pdf p.36
+- date: 2024-08
+  category: M&A
+  text: >-
+    40% of Balady Poultry Trading Company bought for SAR 316m (17% in March, 23% completed 22 August 2024), partly with bank loans;
+    SAR 209.8m was paid above the share of net assets. Balady's own net profit fell to SAR 34.2m in 2025 from SAR 118.1m.
+  source: 4162_ALMUNAJEM/2025_Annual_filed2026-03-29.pdf p.35
+- date: 2024-09
+  category: strategy
+  text: The Optimal Solution Company for Logistics Services (third-party logistics) set up as a 100% subsidiary with capital of SAR 1m.
+  source: 4162_ALMUNAJEM/2025_Annual_filed2026-03-29.pdf p.13
+- date: '2024'
+  category: financing
+  text: >-
+    First Murabaha short-term loans (SAR 92m at end-2024, SAR 325m at end-2025, SAR 273m at 30 September 2026; facilities SAR 1,070m),
+    used for working capital, the associate purchase and the factory; bank supplier-finance balances inside trade payables reached SAR
+    169.7m at end-2024.
+  source: 4162_ALMUNAJEM/2025_Annual_filed2026-03-29.pdf p.44; 4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf p.24
+- date: '2025'
+  category: governance
+  text: >-
+    Auditor changed from KPMG (FY2022-FY2024) to Ernst & Young (from FY2025); all opinions unmodified, with revenue recognition as the
+    key audit matter.
+  source: 4162_ALMUNAJEM/2025_Annual_filed2026-03-29.pdf p.3-4; 4162_ALMUNAJEM/2024_Annual_filed2025-03-23.pdf p.3
+- date: 2025-09-08
+  category: capacity
+  text: >-
+    SAR 97.3m Saudi Industrial Development Fund loan signed for a food factory on leased industrial land in Jeddah; SAR 36.1m drawn by
+    30 September 2026, when work in progress on the factory was SAR 167.5m and capital commitments SAR 38.1m.
+  source: 4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf p.15, p.23, p.30
+- date: 2026-01-15
+  category: strategy
+  text: >-
+    Seven-year profit-sharing agreement with the associate Balady Poultry to market and distribute its poultry products inside and
+    outside Saudi Arabia under both parties' brands; purchases under it were SAR 200.9m in 9M 2026.
+  source: 4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf p.20
+- date: 2026-03-11
+  category: M&A
+  text: >-
+    Binding agreement to buy the Doux and Supreme trademarks for Saudi Arabia, the GCC and Yemen from France Poultry, a subsidiary of
+    the parent, for EUR 20.5m (SAR 89.8m) plus SAR 1.0m of costs, valued by two independent firms; recorded as an intangible asset and
+    inside 9M 2026 capital spending.
+  source: 4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf p.16, p.19; 4162_ALMUNAJEM/2025_Annual_filed2026-03-29.pdf p.55
+- date: 2026-07-26
+  category: M&A
+  text: >-
+    After buying 8.3% of Al-Jouf Agricultural Development (SAR 8.0m in 2025 and SAR 106.5m in 2026; fair value SAR 90.3m at 30
+    September 2026), the board approved a binding subscription for 4.5 million new shares at SAR 52.5 (SAR 236.3m), which would raise
+    the stake to up to 20.29%, subject to approvals.
+  source: 4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf p.22
+- date: '2026'
+  category: capacity
+  text: >-
+    New warehouse leases at Agility Logistics Park in Jeddah (lease values SAR 33.3m over five years and SAR 59.3m over ten years from
+    1 June 2026) and new vehicle leases; lease liabilities rose to SAR 169.7m from SAR 86.8m.
+  source: 4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf p.15-16
+- date: '2026'
+  category: event
+  text: >-
+    The company reports escalating regional geopolitical tensions but no material impact identified on its operations, supply chains
+    or financial position.
+  source: 4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf p.8
+what_it_means:
+  improved: >-
+    In 9M 2026 net profit doubled to SAR 213m and calculated EBITDA rose 80.5%, on a gross margin of 19.9% against 15.2%, and
+    operating cash flow rose to SAR 340m.
+  weakened: >-
+    From FY2022 to FY2025 revenue barely grew after FY2023 while net profit fell from SAR 290m to SAR 160m; the EBITDA margin went from
+    11.8% to 6.9% and ROE from 34.0% to 15.6%. A net cash position of SAR 203m at end-2023 became net debt of SAR 453m at 30 September
+    2026.
+  why: >-
+    The gross margin fell each year to FY2025 while selling, administrative and interest costs rose and the Balady Poultry associate
+    earned less; borrowing funded the associate, the factory, the trademarks and the Al-Jouf shares. The first-half 2026 recovery came
+    from the gross margin, for which the filings give no reason, and the third quarter was flat on the year.
+  uncertain: >-
+    Whether the first-half 2026 margin lasts (the reason is not disclosed); when the Jeddah factory starts and what it earns; how the
+    SAR 236.3m Al-Jouf subscription will be paid for; and the supplier-finance balances (SAR 121.9m) that sit outside debt.
+confidence_overall: Medium
+data_notes:
+- >-
+  FY2022 cost of revenue restated (latest-restated rule): the FY2023 annual moved SAR 4.8m of storage costs from selling and
+  distribution expenses to cost of revenue (note 31, p.43). Cost of revenue SAR 2,390.5m to SAR 2,395.3m and gross profit SAR 588.1m
+  to SAR 583.3m; gross margin 19.7% first reported against 19.6% (we calculate). Revenue, operating profit and net profit unchanged.
+- >-
+  FY2024 operating cash flow re-presented in the FY2025 annual: lease interest paid of SAR 1.8m moved from finance costs paid in
+  operating activities to payments of lease liabilities in financing, so FY2024 CFO is SAR 262.8m against SAR 261.0m first reported
+  (FY2024 annual p.10 against FY2025 annual p.11-12; note 35 p.54 lists only the balance-sheet reclassifications). In FY2022, FY2023
+  and the interims lease interest paid is inside CFO; in FY2024 (re-presented) and FY2025 it is in financing.
+- >-
+  The 2026 Q3 interim re-presented the 31 December 2025 balance sheet: the Al-Jouf shares moved from fair value through profit or loss
+  to fair value through other comprehensive income, and the SAR 0.11m FY2025 unrealised gain moved from retained earnings (SAR 359.4m
+  to SAR 359.3m) to a fair-value reserve (p.6, p.22). No metric changes; FY2025 profit is kept as filed and the 0.11m gain is a
+  registered one-off. 9M2025 is not restated.
+- >-
+  Corrections to the exchange data, not restatements: finance cost and finance income are shown gross (the data first held only the net figure
+  for FY2022-FY2023, which the face shows as separate lines; the interims' face shows only the net figure, so the 9M split is from
+  note 24); DA_CF now includes right-of-use depreciation, which the XBRL left out
+  (SAR 9.0m, 8.1m, 10.0m, 16.8m in FY2022-FY2025); 9M2025 DEBT is SAR 280.0m (the SAR 33.1m first taken was VAT payable). DEBT is nil
+  at FY2021-FY2023, SAR 92.0m at FY2024, SAR 336.3m at FY2025 (Murabaha SAR 325.0m plus the SIDF loan at its present value of SAR
+  11.3m) and SAR 305.6m at 30 September 2026 (SAR 273.0m plus SAR 32.6m). Borrowing costs of SAR 2.0m (FY2025) and SAR 7.3m (9M2026)
+  were capitalised on the factory, outside finance cost.
+- >-
+  Supplier finance (outside DEBT): trade payables include bank supply-chain finance of SAR 128.4m (end-2023), SAR 169.7m (end-2024),
+  SAR 214.8m (30 September 2025), SAR 71.5m (end-2025) and SAR 121.9m (30 September 2026); the company bears the bank's interest of
+  about SAR 7m (FY2024), SAR 10m (FY2025), SAR 7.9m (9M2025) and SAR 4.7m (9M2026), in a P&L line it does not name. Net debt including
+  these balances (we calculate): net cash SAR 74.9m (FY2023), net debt SAR 318.3m (FY2024), SAR 454.8m (9M2025), SAR 372.4m (FY2025)
+  and SAR 575.0m (9M2026).
+- >-
+  Leases (warehouses, cold stores, land, vehicles): lease payments (we calculate from the lease notes and cash flows) were SAR 9.7m
+  (FY2022; the note's split of SAR 8.6m principal and SAR 1.3m interest adds to SAR 9.9m), SAR 10.1m (FY2023), SAR 11.9m (FY2024),
+  SAR 21.2m (FY2025), SAR 16.1m (9M2025) and SAR 26.5m (9M2026). Free cash flow after the lease cash shown in financing (we
+  calculate): SAR 218.1m (FY2022), SAR 389.5m (FY2023), SAR 199.2m (FY2024), SAR -26.4m (FY2025), SAR -20.2m (9M2025) and SAR 90.2m
+  (9M2026). Short-term rent outside IFRS 16 was SAR 1.4m, 3.2m, 3.1m and 8.3m in FY2022-FY2025, under 5% of calculated EBITDA. Lease
+  remeasurements and terminations in 2025-2026 had no profit effect.
+- >-
+  9M2026 cash flow: CAPEX of SAR 228.8m includes SAR 90.8m for the Doux and Supreme trademarks bought from France Poultry (kept in
+  CAPEX as an intangible-asset purchase). Free cash flow without the trademarks is SAR 201.8m, and SAR 181.0m after lease cash in
+  financing (we calculate). CFO includes a SAR 139.6m inflow from prepayments as the SAR 146.9m advance to France Poultry was used;
+  without both items free cash flow would be SAR 62.2m (we calculate). FY2025 free cash flow (SAR -5.2m) is after SAR 131.6m spent on
+  property and equipment (factory work in progress SAR 94.1m at end-2025).
+- >-
+  The SAR 0.875m dividend from the Al-Jouf shares (9M2026, its own face line) is inside our operating income (SAR 228.7m against the
+  printed operating income of SAR 227.8m); it is not finance income and not a one-off. FX gains and losses in other income are on
+  trade balances and stay in operating income.
+- >-
+  EBITDA excluding one-offs (we calculate): SAR 345.4m (FY2022), SAR 329.7m (FY2023), SAR 307.5m (FY2024), SAR 231.5m (FY2025), SAR
+  153.6m (9M2025) and SAR 275.5m (9M2026); margins 11.6%, 9.9%, 9.2%, 6.9%, 6.1% and 11.2%. The 9M2026 gross margin rose in the first
+  half only (quarterly gross profit SAR 185.4m, 181.1m and 124.3m against SAR 133.3m, 122.2m and 124.1m); we do not extrapolate it to
+  the full year.
+- >-
+  Supplier income: suppliers' volume rebates are credited to cost of revenue (SAR 8.0m FY2022, 14.6m FY2023, 24.2m FY2024, 22.6m
+  FY2025, 13.3m 9M2025, 7.8m 9M2026); no promotional or listing income is disclosed. Customer volume rebates are deducted from
+  revenue. Storage rent revenue (SAR 12.0m to SAR 21.7m a period) is inside REV.
+- >-
+  Credit losses and inventory provisions stay in EBITDA: expected credit losses SAR 2.7m (FY2022), 1.3m, 1.4m, 4.9m (FY2025), 1.95m
+  (9M2025) and 3.5m (9M2026); inventory provision charges SAR 0.5m, 0.8m, 0.3m, 0.6m, 0.3m (9M2025) and 0.04m (9M2026). No
+  impairment of non-financial assets. Prior-year zakat items (+0.19m FY2022, -0.12m FY2023, -0.50m FY2024) are in the zakat line,
+  below operating income.
+- >-
+  Segments are three Saudi regions, with revenue and cost of revenue also by type (non-retail, retail, storage rent); gross profit by
+  type is our calculation. The 16 branches listed in note 1 of the 2026 Q3 interim are commercial registrations, not a store or
+  warehouse count; the filings print no store, warehouse, volume or like-for-like figures.
+- >-
+  The primary statements of every filing are scanned and were read by OCR, checked against printed totals and notes (one OCR slip:
+  the 30 September 2026 current lease liability is SAR 25.8m, not SAR 5.8m). The 2026 Q2 and Q3 interims have no XBRL file. Listed
+  20 December 2021 (formerly Almunajem Cold Stores Company); no minorities; no going-concern doubt. Balady Poultry and Al-Jouf are
+  outside this sector (no cross-holdings); Balady's results enter our figures only through SHARE_JV, below operating income.

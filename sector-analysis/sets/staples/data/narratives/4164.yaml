@@ -1,0 +1,409 @@
+ticker: '4164'
+headline: >-
+  Nahdi's revenue rose from SAR 8,616m in FY2022 to SAR 10,213m in FY2025 (5.8% a year) and by 7.0% to SAR 8,161m in 9M 2026, led
+  by pharma sales and Nahdi Care clinics while front-shop sales fell in FY2023 and FY2024. The gross margin fell from 41.1% to 37.3%
+  and profit from SAR 888m to SAR 831m (FY2022 to FY2025); in 9M 2026 profit fell 4.9% to SAR 623m. Nahdi has no bank debt: its net
+  debt of SAR 1,633m at 30 September 2026 is lease liabilities less cash, after SAR 542m went into a money-market fund and bank
+  sukuk.
+lfl_basis:
+  definition_used: >-
+    Standard bridge on reported IFRS revenue, each year taken from the latest filing that presents it. No bridge step is quantified.
+    There is no perimeter change: Nahdi made no acquisitions or disposals, and its two new subsidiaries (Al Sakhaa Integrated
+    Solutions in Egypt, an IT company formed in September 2022, and Rawa Alsihha in Saudi Arabia, a supply-chain company formed in
+    July 2026) were set up, not bought. FX is not determinable: the UAE pharmacies (dirham, pegged) are described as relatively
+    insignificant and the Egyptian company works in Egyptian pounds, but no exchange-rate effect is given. No hyperinflation step.
+    No accounting step on revenue: the two re-presentations (supplier income moved into cost of revenue for FY2022, and
+    medical-services depreciation moved into cost of revenue for FY2024) change gross profit, not revenue. New capacity is not
+    determinable: pharmacy and clinic counts are not printed.
+  perimeter_changes:
+  - event: No acquisition or disposal of a business in FY2022-9M2026
+    date: FY2022-9M2026
+    effect: none
+    source: 4164_NAHDI/2025_Annual_filed2026-03-16.pdf p.12; 4164_NAHDI/2026_Q3_filed2026-10-29.pdf p.11
+  - event: Al Sakhaa Integrated Solutions (Egypt, IT consulting) formed on 28 September 2022
+    date: '2022-09-28'
+    effect: new subsidiary, not acquired; revenue not given
+    source: 4164_NAHDI/2022_Annual_filed2023-03-19.pdf p.13
+  - event: Rawa Alsihha Company (Saudi Arabia, supply chain, logistics and delivery) established with capital of SAR 0.1m
+    date: '2026-07-16'
+    effect: new subsidiary, not acquired
+    source: 4164_NAHDI/2026_Q3_filed2026-10-29.pdf p.11
+  capacity_changes:
+  - event: Pharmacy and clinic counts and the revenue of new outlets are not printed in the financial statements
+    date: FY2022-9M2026
+    effect: not determinable
+    source: 4164_NAHDI/2025_Annual_filed2026-03-16.pdf p.36
+  - event: >-
+      New leases (right-of-use additions) SAR 410m (FY2022), SAR 611m (FY2023), SAR 804m (FY2024), SAR 757m (FY2025) and SAR 362m
+      (9M 2026, against SAR 618m); pharmacy leases terminated early 39 (FY2024), 49 (FY2025) and 17 (9M 2026)
+    date: FY2022-9M2026
+    effect: indicator only; revenue effect not disclosed
+    source: 4164_NAHDI/2023_Annual_filed2024-03-18.pdf p.33; 4164_NAHDI/2025_Annual_filed2026-03-16.pdf p.35-36; 4164_NAHDI/2026_Q3_filed2026-10-29.pdf p.9, p.18
+  - event: >-
+      'Others' revenue, mainly services of the Nahdi Care clinics, grew from SAR 74.6m (0.9% of revenue) in FY2022 to SAR 578m (5.7%)
+      in FY2025 and SAR 564m (6.9%) in 9M 2026 (shares we calculate)
+    date: FY2022-9M2026
+    effect: part of reported growth; new-clinic revenue not separable
+    source: 4164_NAHDI/2023_Annual_filed2024-03-18.pdf p.46; 4164_NAHDI/2025_Annual_filed2026-03-16.pdf p.45; 4164_NAHDI/2026_Q3_filed2026-10-29.pdf p.25
+  fx_exposure: >-
+    The riyal is pegged to the US dollar. More than 90% of operations are in Saudi Arabia; the UAE operations (dirham, also pegged) are
+    described as relatively insignificant. The Egyptian IT subsidiary works in Egyptian pounds (its tax charge was SAR 0.15m in 2024).
+    Translation differences in other comprehensive income are small: SAR -0.2m (FY2022), -0.5m (FY2023), +0.8m (FY2024), +0.2m
+    (FY2025) and +0.1m (9M 2026). The effect on revenue is not given, so the FX step is not determinable.
+  price_volume_support: >-
+    Partial. Revenue is split into front shop (non-pharma), pharma and others (mainly clinics) in every period; there are no volumes,
+    prices, basket sizes, pharmacy counts or like-for-like sales.
+  confidence: >-
+    Medium-High: no step appears material (no acquisitions, pegged currencies), but new pharmacies and clinics cannot be separated.
+  uncertain: >-
+    The revenue of new pharmacies and clinics; the size of the UAE and Egyptian operations.
+price_volume:
+- period: FY2023 vs FY2022
+  text: >-
+    Revenue rose SAR 97m (+1.1%) to SAR 8,714m. The company reports front-shop revenue down 3.5% to SAR 4,130m, pharma up 3.5% to SAR
+    4,412m and others (services of the parent, the clinics and the UAE pharmacy) up to SAR 172m (SAR 74.6m). No volumes or prices are
+    given.
+  basis: disclosed (revenue split); price/volume split not determinable
+  confidence: High for the amounts
+  source: 4164_NAHDI/2023_Annual_filed2024-03-18.pdf p.46
+  refs:
+  - 4164-FY2023-REV
+  - 4164-FY2022-REV
+- period: FY2024 vs FY2023
+  text: >-
+    Revenue rose SAR 733m (+8.4%) to SAR 9,446m. Pharma rose 17.5% to SAR 5,183m (54.9% of revenue against 50.6%, we calculate),
+    front shop fell 5.4% to SAR 3,907m and others rose to SAR 356m (SAR 172m). No volumes or prices are given.
+  basis: disclosed (revenue split)
+  confidence: High for the amounts
+  source: 4164_NAHDI/2024_Annual_filed2025-03-12.pdf p.43
+  refs:
+  - 4164-FY2024-REV
+  - 4164-FY2023-REV
+- period: FY2025 vs FY2024
+  text: >-
+    Revenue rose SAR 767m (+8.1%) to SAR 10,213m. Front shop rose 7.4% to SAR 4,195m, pharma 5.0% to SAR 5,440m and others, mainly
+    the Nahdi Care clinics, 62.3% to SAR 578m. No volumes or prices are given.
+  basis: disclosed (revenue split)
+  confidence: High for the amounts
+  source: 4164_NAHDI/2025_Annual_filed2026-03-16.pdf p.45
+  refs:
+  - 4164-FY2025-REV
+  - 4164-FY2024-REV
+- period: 9M2026 vs 9M2025
+  text: >-
+    Revenue rose SAR 537m (+7.0%) to SAR 8,161m. Pharma rose 8.6% to SAR 4,324m, front shop 1.3% to SAR 3,272m and others, mainly the
+    clinics, 36.4% to SAR 564m. No volumes or prices are given.
+  basis: disclosed (revenue split)
+  confidence: High for the amounts
+  source: 4164_NAHDI/2026_Q3_filed2026-10-29.pdf p.25
+  refs:
+  - 4164-9M2026-REV
+  - 4164-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: >-
+      Revenue rose 1.1% but gross profit fell 0.7% to SAR 3,522m; gross margin 40.4% (41.1%), although the inventory provision was a
+      SAR 12.0m reversal against a SAR 60.7m charge and a SAR 16.8m write-off in FY2022. Selling and distribution expenses were SAR
+      2,249m (SAR 2,239m) and general and administrative expenses SAR 337m (SAR 331m). We calculate operating income fell 4.2% to SAR
+      963m, operating margin 11.0% (11.7%), and EBITDA fell 1.4% to SAR 1,580m, EBITDA margin 18.1% (18.6%); excluding one-offs
+      (mainly a SAR 29.2m gain on lease terminations in FY2023 and SAR 10.5m of net disposal and termination losses in FY2022) we calculate EBITDA fell
+      3.8% to SAR 1,551m. Finance income rose to SAR 64.7m (SAR 13.9m), mostly from term deposits (SAR 56.8m). Net profit rose 0.5% to
+      SAR 893m; net margin 10.2%; ROE 37.9%. Operating cash flow fell 21.1% to SAR 1,316m: inventories absorbed SAR 215m (SAR 127m),
+      and interest received (SAR 52.7m) is shown in investing from FY2023. Capital spending rose to SAR 385m (SAR 275m).
+    source: >-
+      4164_NAHDI/2023_Annual_filed2024-03-18.pdf p.8 (income statement), p.10 (cash flow), p.40-41 (notes);
+      4164_NAHDI/2024_Annual_filed2025-03-12.pdf p.10
+    refs:
+    - 4164-FY2023-REV
+    - 4164-FY2023-GP
+    - 4164-FY2023-OPINC
+    - 4164-FY2023-EBITDA_C
+    - 4164-FY2023-EBITDA_U
+    - 4164-FY2022-EBITDA_U
+    - 4164-FY2023-FIN_INC
+    - 4164-FY2022-FIN_INC
+    - 4164-FY2023-NI_ATTR
+    - 4164-FY2023-CFO
+    - 4164-FY2023-CAPEX
+  - period: FY2024
+    driver: >-
+      Revenue rose 8.4% but gross profit fell 0.3% to SAR 3,512m; gross margin 37.2% (40.4%). In the cost of revenue note, cost of
+      goods sold rose 11.5% to SAR 5,717m, the inventory provision was a SAR 32.3m charge (a SAR 12.0m reversal in FY2023) and
+      employee costs rose to SAR 90.1m (SAR 41.4m); the filings give no reason for the lower margin, while pharma rose to 54.9% of
+      revenue. Selling and distribution expenses were SAR 2,322m and general and administrative expenses SAR 347m (SAR 337m). Other
+      operating income of SAR 29.4m includes a SAR 14.1m reversal of accrued expenses (SAR 17.9m), and a separate other income line of
+      SAR 16.5m (SAR 1.1m) is not described; neither is called non-recurring. We calculate operating income fell 7.4% to SAR 891m,
+      operating margin 9.4%, and EBITDA rose 0.8% to SAR 1,593m, EBITDA margin 16.9%; excluding one-offs we calculate EBITDA rose 2.6%
+      to SAR 1,591m. Finance costs rose to SAR 116m (SAR 83.0m) as lease interest rose to SAR 73.7m (SAR 50.5m) and bank charges to
+      SAR 42.1m (SAR 32.6m). Zakat fell to SAR 13.8m (SAR 51.6m); the zakat note describes the unified return filed for the Saudi
+      companies from 2023 but does not explain the lower charge. Net profit fell 8.1% to SAR 821m; net margin 8.7%; ROE 32.5%.
+      Operating cash flow rose 13.3% to SAR 1,491m as payables rose SAR 354m.
+    source: >-
+      4164_NAHDI/2024_Annual_filed2025-03-12.pdf p.8 (income statement), p.10 (cash flow), p.41 (zakat), p.43-44 (notes);
+      4164_NAHDI/2025_Annual_filed2026-03-16.pdf p.8, p.46, p.52-53 (note 33)
+    refs:
+    - 4164-FY2024-REV
+    - 4164-FY2024-COGS
+    - 4164-FY2024-GP
+    - 4164-FY2024-OPINC
+    - 4164-FY2024-EBITDA_C
+    - 4164-FY2024-EBITDA_U
+    - 4164-FY2024-FIN_COST
+    - 4164-FY2023-FIN_COST
+    - 4164-FY2024-ZAKAT_TAX
+    - 4164-FY2023-ZAKAT_TAX
+    - 4164-FY2024-NI_ATTR
+    - 4164-FY2024-CFO
+  - period: FY2025
+    driver: >-
+      Revenue rose 8.1% and gross profit 8.3% to SAR 3,806m; gross margin 37.3% (37.2%), with the inventory provision up to SAR 61.3m
+      (SAR 32.3m) and employee costs in cost of revenue at SAR 151m (SAR 90.1m). Selling and distribution expenses rose 8.6% to SAR
+      2,521m: employee costs SAR 1,336m (SAR 1,263m) and right-of-use amortisation SAR 457m (SAR 393m). General and administrative
+      expenses rose to SAR 378m (SAR 347m), and other operating income fell to SAR 20.3m (SAR 29.4m), with no reversal of accrued
+      expenses. We calculate operating income rose 4.0% to SAR 927m, operating margin 9.1%, and EBITDA rose 8.0% to SAR 1,721m, EBITDA
+      margin 16.9%; excluding one-offs we calculate EBITDA rose 8.3% to SAR 1,723m. Finance costs rose to SAR 142m: lease interest SAR
+      88.0m and bank charges SAR 53.8m. Net profit rose 1.2% to SAR 831m; net margin 8.1%; ROE 31.2%. Operating cash flow fell 24.0%
+      to SAR 1,134m as inventories absorbed SAR 628m (SAR 334m) and receivables SAR 129m; capital spending SAR 418m, so free cash flow
+      fell 35.3% to SAR 716m, and cash fell to SAR 554m after SAR 728m of dividends.
+    source: >-
+      4164_NAHDI/2025_Annual_filed2026-03-16.pdf p.8 (income statement), p.10 (cash flow), p.45-47 (notes)
+    refs:
+    - 4164-FY2025-REV
+    - 4164-FY2025-GP
+    - 4164-FY2025-OPINC
+    - 4164-FY2025-EBITDA_C
+    - 4164-FY2025-EBITDA_U
+    - 4164-FY2025-FIN_COST
+    - 4164-FY2025-NI_ATTR
+    - 4164-FY2025-CFO
+    - 4164-FY2025-CAPEX
+    - 4164-FY2025-FCF
+    - 4164-FY2025-CASH
+  - period: 9M2026
+    driver: >-
+      Revenue rose 7.0% and gross profit 3.6% to SAR 2,952m; gross margin 36.2% (37.4%), with the inventory provision at SAR 32.0m
+      (SAR 30.9m). Selling and distribution expenses rose 5.2% to SAR 1,970m and general and administrative expenses to SAR 296m (SAR
+      282m); other operating income fell to SAR 14.9m (SAR 23.1m). The company's operating profit fell to SAR 701m (SAR 718m). Our
+      operating income also holds an unrealised SAR 12.5m gain on a money-market fund bought in 2026 (a one-off): we calculate it fell
+      0.5% to SAR 715m, operating margin 8.8% (9.4%), and EBITDA rose 1.5% to SAR 1,326m, EBITDA margin 16.2% (17.1%); excluding
+      one-offs we calculate EBITDA rose 0.2% to SAR 1,310m. Finance income fell to SAR 27.1m (SAR 49.9m): Murabaha deposit income SAR
+      15.4m (SAR 39.2m) and SAR 4.7m from Alinma Bank AT1 sukuk. Zakat was SAR 10.7m (SAR 2.7m), net of a SAR 3.9m release. Net profit
+      fell 4.9% to SAR 623m; net margin 7.6% (8.6%); annualised ROE 30.5%. Operating cash flow rose 39.3% to SAR 1,402m as inventories
+      released SAR 104m (they absorbed SAR 528m in 9M 2025); SAR 342m went into the fund and SAR 200m into the sukuk, and cash fell to
+      SAR 159m.
+    source: >-
+      4164_NAHDI/2026_Q3_filed2026-10-29.pdf p.6 (income statement), p.8 (cash flow), p.19, p.21, p.23
+    refs:
+    - 4164-9M2026-REV
+    - 4164-9M2026-GP
+    - 4164-9M2026-OPINC
+    - 4164-9M2025-OPINC
+    - 4164-9M2026-EBITDA_C
+    - 4164-9M2026-EBITDA_U
+    - 4164-9M2026-FIN_INC
+    - 4164-9M2025-FIN_INC
+    - 4164-9M2026-ZAKAT_TAX
+    - 4164-9M2026-NI_ATTR
+    - 4164-9M2026-CFO
+    - 4164-9M2026-CASH
+  one_offs:
+  - item: Gain on disposal of property and equipment (the cash-flow line 'loss on disposal' of SAR 17.368m is write-offs at net book value of SAR 17.443m, counted in impairments, less this gain)
+    period: FY2022
+    amount_sar_m: 0.075
+    line: Not stated (inside the cash-flow adjustment)
+    source: 4164_NAHDI/2022_Annual_filed2023-03-19.pdf p.11, p.35
+    tax_nci: 'No minorities (all profit attributable to shareholders); zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Loss on disposal of intangible assets
+    period: FY2022
+    amount_sar_m: 0.049
+    line: Not stated (cash-flow adjustment)
+    source: 4164_NAHDI/2022_Annual_filed2023-03-19.pdf p.11
+    tax_nci: 'No minorities; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Loss on termination of right-of-use assets
+    period: FY2022
+    amount_sar_m: 3.483
+    line: Not stated (cash-flow adjustment)
+    source: 4164_NAHDI/2022_Annual_filed2023-03-19.pdf p.11
+    tax_nci: 'No minorities; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Loss on derecognition of investment properties
+    period: FY2022
+    amount_sar_m: 7.062
+    line: Face line above profit before zakat (note 7)
+    source: 4164_NAHDI/2022_Annual_filed2023-03-19.pdf p.9
+    tax_nci: 'No minorities; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Gain on termination of right-of-use assets
+    period: FY2023
+    amount_sar_m: 29.243
+    line: Not stated (cash-flow adjustment)
+    source: 4164_NAHDI/2023_Annual_filed2024-03-18.pdf p.10
+    tax_nci: 'No minorities; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Gain from disposal of property and equipment
+    period: FY2023
+    amount_sar_m: 0.217
+    line: Other operating income, net (note 20)
+    source: 4164_NAHDI/2023_Annual_filed2024-03-18.pdf p.40
+    tax_nci: 'No minorities; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Gain on termination of leases
+    period: FY2024
+    amount_sar_m: 1.008
+    line: Not stated (cash-flow adjustment)
+    source: 4164_NAHDI/2025_Annual_filed2026-03-16.pdf p.10
+    tax_nci: 'No minorities; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Gain from disposal of property and equipment
+    period: FY2024
+    amount_sar_m: 1.537
+    line: Other operating income (note 21)
+    source: 4164_NAHDI/2025_Annual_filed2026-03-16.pdf p.45
+    tax_nci: 'No minorities; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Loss on termination of leases
+    period: FY2025
+    amount_sar_m: 1.743
+    line: Not stated (cash-flow adjustment)
+    source: 4164_NAHDI/2025_Annual_filed2026-03-16.pdf p.10
+    tax_nci: 'No minorities; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Gain from disposal of property and equipment
+    period: FY2025
+    amount_sar_m: 0.486
+    line: Other operating income (note 21)
+    source: 4164_NAHDI/2025_Annual_filed2026-03-16.pdf p.45
+    tax_nci: 'No minorities; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Loss on termination of leases
+    period: 9M2025
+    amount_sar_m: 1.428
+    line: Not stated (cash-flow adjustment)
+    source: 4164_NAHDI/2026_Q3_filed2026-10-29.pdf p.8
+    tax_nci: 'No minorities; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of property and equipment
+    period: 9M2025
+    amount_sar_m: 0.075
+    line: Not stated (cash-flow adjustment)
+    source: 4164_NAHDI/2026_Q3_filed2026-10-29.pdf p.8
+    tax_nci: 'No minorities; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Gain on termination of leases
+    period: 9M2026
+    amount_sar_m: 2.166
+    line: Not stated (cash-flow adjustment)
+    source: 4164_NAHDI/2026_Q3_filed2026-10-29.pdf p.8
+    tax_nci: 'No minorities; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of property and equipment
+    period: 9M2026
+    amount_sar_m: 0.448
+    line: Not stated (cash-flow adjustment)
+    source: 4164_NAHDI/2026_Q3_filed2026-10-29.pdf p.8
+    tax_nci: 'No minorities; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Unrealised gain on a money-market fund measured at fair value through profit or loss
+    period: 9M2026
+    amount_sar_m: 12.522
+    line: Unrealized gain on financial assets measured at FVTPL (face line above profit before zakat)
+    source: 4164_NAHDI/2026_Q3_filed2026-10-29.pdf p.6, p.21
+    tax_nci: 'No minorities; zakat effect not disclosed: not determinable, profit kept as reported'
+developments:
+- date: '2022-03-22'
+  category: financing
+  text: >-
+    Shares listed on Tadawul after the CMA approved the offer of 39 million shares (30%) on 29 December 2021.
+  source: 4164_NAHDI/2022_Annual_filed2023-03-19.pdf p.12
+- date: '2022'
+  category: operations
+  text: >-
+    The old distribution centre was written off (SAR 6.95m) and investment properties were derecognised (loss SAR 7.06m), while
+    impairments of investment properties of SAR 14.5m were reversed.
+  source: 4164_NAHDI/2022_Annual_filed2023-03-19.pdf p.9
+- date: '2024'
+  category: governance
+  text: >-
+    Auditor changed from Ernst & Young (FY2022-FY2023) to KPMG (FY2024-FY2025 and the 2025 and 2026 Q3 interim reviews); all opinions
+    and review conclusions unmodified. Nahdi moved from two reported segments (front shop and pharma) to one retail segment in FY2024.
+  source: 4164_NAHDI/2024_Annual_filed2025-03-12.pdf p.3, p.50; 4164_NAHDI/2022_Annual_filed2023-03-19.pdf p.53
+- date: '2025'
+  category: financing
+  text: >-
+    Dividends paid SAR 728m in 2025 (SAR 715m in 2023 and 2024, SAR 300m in 2022); a SAR 390m final dividend for the second half of
+    2025 was announced on 8 March 2026 and a SAR 338m interim dividend in June 2026.
+  source: 4164_NAHDI/2025_Annual_filed2026-03-16.pdf p.10, p.53; 4164_NAHDI/2026_Q3_filed2026-10-29.pdf p.8, p.21
+- date: '2026-05-06'
+  category: financing
+  text: >-
+    Bought SAR 200m of Alinma Bank Additional Tier 1 sukuk (6.5%, perpetual, first call after five years), measured as an equity
+    investment at fair value through other comprehensive income, and put SAR 342m into a money-market fund held for trading (SAR 354m
+    at 30 September 2026).
+  source: 4164_NAHDI/2026_Q3_filed2026-10-29.pdf p.8, p.19, p.21
+- date: '2026-07-16'
+  category: capacity
+  text: >-
+    Set up Rawa Alsihha Company to support supply chain, logistics, distribution and delivery.
+  source: 4164_NAHDI/2026_Q3_filed2026-10-29.pdf p.11
+- date: '2026'
+  category: event
+  text: >-
+    The company reports rapid geopolitical and security developments in the Middle East after the year end, treated as non-adjusting
+    events, with possible effects on supply chains; it concludes the going-concern basis is unaffected.
+  source: 4164_NAHDI/2025_Annual_filed2026-03-16.pdf p.53; 4164_NAHDI/2026_Q3_filed2026-10-29.pdf p.28
+what_it_means:
+  improved: >-
+    Revenue grew 5.8% a year from FY2022 to FY2025 and 7.0% in 9M 2026, with pharma up from SAR 4,263m to SAR 5,440m and clinics and
+    other services from SAR 74.6m to SAR 578m; calculated EBITDA rose 8.0% in FY2025. Front-shop sales recovered in FY2025 (+7.4%),
+    and operating cash flow rose 39.3% in 9M 2026 as inventories fell.
+  weakened: >-
+    The gross margin fell from 41.1% in FY2022 to 37.2% in FY2024 and 36.2% in 9M 2026, so operating income was lower in FY2025 (SAR
+    927m) than in FY2022 (SAR 1,005m) although revenue was 18.5% higher (we calculate). Free cash flow fell 35.3% in FY2025 as
+    inventories rose, and cash fell to SAR 159m at 30 September 2026.
+  why: >-
+    The filings give no reason for the lower gross margin. Revenue moved towards pharma (53.0% of 9M 2026 revenue against 49.5% in
+    FY2022, we calculate) and front-shop sales fell in FY2023-FY2024, while lease and employee costs rose (lease interest SAR 88.0m in
+    FY2025 against SAR 50.5m in FY2022; employee costs in cost of revenue SAR 151m against SAR 44.6m). Lower zakat (SAR 15.2m in
+    FY2025 against SAR 50.1m in FY2022) and higher finance income from deposits softened the fall in profit.
+  uncertain: >-
+    Why the gross margin fell; the revenue of new pharmacies and clinics; and how the cash moved into the money-market fund and AT1
+    sukuk will be presented under IFRS 18.
+confidence_overall: Medium-High
+data_notes:
+- >-
+  FY2022 is taken as re-presented in the FY2023 annual. Supplier income of SAR 24.5m ("activities to vendors and customers") moved
+  from other operating income into cost of revenue (gross profit SAR 3,520.9m to SAR 3,545.4m, gross margin 40.9% to 41.1%, we
+  calculate). Finance costs are shown gross (lease interest SAR 50.5m plus bank charges SAR 30.7m = SAR 81.2m) and the SAR 1.8m
+  foreign-exchange gain moved to finance income (SAR 12.1m to SAR 13.9m); profit before zakat unchanged.
+- >-
+  FY2024 is taken as re-presented in the FY2025 annual (note 33): SAR 20.5m of medical-services depreciation and amortisation moved
+  from selling and distribution expenses into cost of revenue, so FY2024 gross profit is SAR 3,512.3m (SAR 3,532.9m as first
+  reported) and the gross margin 37.2% (37.4%). FY2023 was not re-presented, so part of the FY2024 fall in gross margin (40.4% to
+  37.2%) is presentation; on the first-reported basis it was 40.4% to 37.4%.
+- >-
+  Operating cash flow basis break: FY2022 operating cash flow (SAR 1,667.9m) includes interest received (about SAR 13.9m, as finance
+  income is not deducted); from FY2023 interest received is in investing (FY2023 re-presented in the FY2024 annual: SAR 1,368.7m to
+  SAR 1,316.0m, interest received SAR 52.7m). Kept as filed.
+- >-
+  Finance income is kept as filed (the face line) although it includes foreign-exchange gains: SAR 1.8m (FY2022), SAR 7.9m (FY2023),
+  SAR 8.3m (FY2024) and SAR 11.4m (FY2025); the interims do not split it. The 2026 Q3 interim's IFRS 18 note says FX gains are now in
+  finance income and some (for example on trade payables) would be operating. 9M 2026 finance income also includes SAR 4.7m from the
+  AT1 sukuk, an equity instrument at fair value through other comprehensive income.
+- >-
+  Finance costs are lease interest plus bank charges (no bank borrowings): SAR 50.5m + 30.7m (FY2022), 50.5m + 32.6m (FY2023),
+  73.7m + 42.1m (FY2024), 88.0m + 53.8m (FY2025).
+- >-
+  FY2022 impairments are SAR 0.3m: reversals of impairment of property and equipment (SAR 2.6m) and investment properties
+  (SAR 14.5m) less SAR 17.44m of property and equipment written off at net book value, which the property note calls write-offs
+  (FY2022 annual note 6, p.35), including the old distribution centre (SAR 6.95m, its own line in the income statement). The cash-flow
+  line "loss on disposal of property and equipment" (SAR 17.37m) is these write-offs less a SAR 0.08m gain on disposals; only that gain
+  is a one-off.
+- >-
+  One-offs (15 items) are disposal results, lease-termination gains and losses, the FY2022 loss on derecognised investment properties
+  and the 9M 2026 fund gain. Not one-offs: reversal of accrued expenses (SAR 11.5m FY2022, 17.9m FY2023, 14.1m FY2024, nil FY2025),
+  the undescribed other income line (SAR 2.1m, 1.1m, 16.5m, 0.01m; SAR 0.8m in 9M 2026), rental income (SAR 2.4m, 2.9m, 6.4m, 10.3m)
+  and scrap sales, all inside operating income; none is called non-recurring and each is below 5% of profit.
+- >-
+  Inventory provision (charge / reversal) in cost of revenue: SAR 60.7m plus a SAR 16.8m write-off (FY2022), SAR -12.0m (FY2023),
+  SAR 32.3m (FY2024), SAR 61.3m (FY2025), SAR 30.9m (9M 2025) and SAR 32.0m (9M 2026). We calculate EBITDA before it at SAR 1,663m,
+  1,568m, 1,625m, 1,783m, 1,337m and 1,358m. Expected credit losses are small (SAR 2.7m in FY2025).
+- >-
+  Lease cash: principal SAR 417m, 436m, 402m, 454m, 331m and 334m and interest SAR 50.5m, 50.5m, 73.7m, 88.0m, 70.1m and 66.6m
+  (FY2022-FY2025, 9M 2025, 9M 2026). Interest is inside operating cash flow, so we calculate free cash flow after lease payments (FCF
+  less principal) at SAR 976m, 496m, 705m, 262m, 357m and 847m. Short-term lease expense was SAR 42.3m in FY2025 (below 5% of
+  EBITDA).
+- >-
+  Net debt is lease liabilities less cash (no bank debt). At 30 September 2026 it is SAR 1,633m; we calculate SAR 1,079m if the
+  money-market fund (SAR 354m) and the AT1 sukuk (SAR 200m) are counted as cash-like, which the dataset does not do.
+- >-
+  The FY2025 annual is a scanned file (read from OCR); statements of the 2025 and 2026 Q3 interims were read from OCR where the text
+  layer is broken. The FY2022 listing paragraph (p.12) was OCR-ed for this stage.

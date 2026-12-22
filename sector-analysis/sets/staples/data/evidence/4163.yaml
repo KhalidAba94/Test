@@ -1,0 +1,591 @@
+# Evidence from Al-Dawaa Medical Services Company filings (financial statements only). Facts only; page = physical PDF page; amounts in SAR m (the filings print SR) unless a unit says otherwise.
+# The FY2023 annual has a font-garbled text layer: its statements and audit report were read from OCR; all other files have a text layer.
+ticker: '4163'
+company: Al-Dawaa Medical Services Company
+perimeter_changes:
+- event: Modawaa and Rieaya Medical Company (49%, with Mouwasat Medical Services), set up as a clinic company; equity-accounted associate, not yet operating
+  type: new_subsidiary
+  date: '2024'
+  consideration: 0.49
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2024
+  unit: SAR m
+  source: 4163_ALDAWAA/2024_Annual_filed2025-03-21.pdf
+  page: 13
+  quote: Modawaa is principally engaged in medical clinic activities and have not started its operations.
+  note: 'An associate, not a subsidiary: no revenue consolidated. Further 4.9 invested in 2025. Mouwasat is a Health Care company, not in this sector.'
+- event: 33.33% of National Parcel Stations Network (NPSN), equity-accounted associate
+  type: acquisition
+  date: '2025'
+  consideration: 10.0
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 4163_ALDAWAA/2025_Annual_filed2026-05-11.pdf
+  page: 14
+  quote: During the year ended 31 December 2025, the Group's has acquired 33.33% of the share capital of National Parcel
+  note: SR 10 million for 33.33% (note 10.1, p40); a further 4.9 went into Modawaa in 2025 and 5.0 into NPSN in 9M2026 (2026 Q3 p27). Associate (equity method), no revenue consolidated; NPSN revenue (100%) 4.9 in FY2025. Below the 0.5% threshold (32.3).
+- event: Logistics branch converted into the wholly owned subsidiary Solutions Systems for Logistics Services Company
+  type: new_subsidiary
+  date: '2025'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 4163_ALDAWAA/2025_Annual_filed2026-05-11.pdf
+  page: 14
+  quote: the Group's Board of Directors approved the transformation of the branch
+  note: Internal reorganisation; no change in the consolidated perimeter.
+- event: Four unconsolidated foreign subsidiaries (Glanzzen and Al-Dawaa Medical Services FZCO, UAE; Ronzac GmbH and Hollinz, Germany) written off and then liquidated
+  type: disposal
+  date: '2026-03-09'
+  consideration: null
+  revenue_contribution: 0.0
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: 9M2026
+  unit: SAR m
+  source: 4163_ALDAWAA/2026_Q3_filed2026-11-11.pdf
+  page: 10
+  quote: 'the board of directors passed a resolution dated 9 March 2026 to liquidate below subsidiaries:'
+  note: 'Held at cost (0.205) and never operated; written off in FY2025 (A25 cash flow p11). The 2026 Q3 interim (p12) says their assets, liabilities and operations are not material. No revenue: revenue_contribution 0 rests on their never having operated (FY2024 annual p13 note 1.1.1).'
+segments:
+- period: FY2022
+  segment: Retail
+  basis: operating
+  revenue: 5175.912574
+  profit: 364.46175
+  unit: SAR m
+  source: 4163_ALDAWAA/2022_Annual_filed2023-03-26.pdf
+  page: 37
+  quote: null
+  note: Profit = segment operating profit; gross profit 1,965.1. FY2023 annual and later report one segment.
+- period: FY2022
+  segment: Wholesale
+  basis: operating
+  revenue: 196.329935
+  profit: 4.577266
+  unit: SAR m
+  source: 4163_ALDAWAA/2022_Annual_filed2023-03-26.pdf
+  page: 37
+  quote: null
+  note: Gross profit 54.5.
+- period: FY2023-FY2025
+  segment: Retailing (one operating segment) with revenue split retail / wholesale and others / logistics
+  basis: product
+  revenue: null
+  profit: null
+  unit: SAR m
+  source: 4163_ALDAWAA/2025_Annual_filed2026-05-11.pdf
+  page: 56
+  quote: The management's conclusion is that the Group has one operating segment, that of retailing.
+  note: 'Revenue split (revenue note): retail 5,443.0 (FY2023), 6,081.1 (FY2024), 6,262.1 (FY2025); wholesale and others 298.4, 369.8 as first reported / 328.2 restated, 409.7; logistics 45.0 (FY2024 restated), 64.4 (FY2025). FY2024 annual p43, FY2025 annual p45.'
+- period: 9M2026
+  segment: Retail
+  basis: operating
+  revenue: 4184.485683
+  profit: 50.59676
+  unit: SAR m
+  source: 4163_ALDAWAA/2026_Q3_filed2026-11-11.pdf
+  page: 23
+  quote: null
+  note: 'Three reportable segments first presented in the 2026 Q3 interim. Profit = segment profit after finance costs. 9M2025: revenue 4,656.8, profit 196.6 (p24).'
+- period: 9M2026
+  segment: Wholesale
+  basis: operating
+  revenue: 568.859744
+  profit: 41.82056
+  unit: SAR m
+  source: 4163_ALDAWAA/2026_Q3_filed2026-11-11.pdf
+  page: 23
+  quote: null
+  note: External revenue; 9M2025 350.5, profit 48.3 (p24).
+- period: 9M2026
+  segment: Logistics
+  basis: operating
+  revenue: 60.742974
+  profit: 20.78719
+  unit: SAR m
+  source: 4163_ALDAWAA/2026_Q3_filed2026-11-11.pdf
+  page: 23
+  quote: null
+  note: External revenue; inter-segment 142.5 (84.0). 9M2025 46.0, profit 25.5 (p24).
+revenue_drivers:
+- period: FY2022
+  driver: Revenue from one customer
+  value: 756.0
+  unit: SAR m
+  source: 4163_ALDAWAA/2022_Annual_filed2023-03-26.pdf
+  page: 38
+  quote: 'Revenue from one customer amounted to SR 756 million (2021: SR 576 million), arising from sales in the retail segment.'
+  note: 14.1% of revenue (we calculate).
+- period: FY2024
+  driver: Revenue from one customer
+  value: 1663.0
+  unit: SAR m
+  source: 4163_ALDAWAA/2024_Annual_filed2025-03-21.pdf
+  page: 48
+  quote: 'Revenue from one customer amounted to SR 1,663.0 million (2023: SR 1,160.4 million), arising from sales during the'
+  note: 25.8% of FY2024 revenue; FY2023 1,160.4 = 20.2% (we calculate).
+- period: FY2025
+  driver: Revenue from one customer
+  value: 1702.0
+  unit: SAR m
+  source: 4163_ALDAWAA/2025_Annual_filed2026-05-11.pdf
+  page: 56
+  quote: 'Revenue from one customer amounted to SR 1,702 million (2024: SR 1,663 million), arising from sales during the'
+  note: 25.3% of revenue (we calculate). The customer is not named.
+- period: FY2025
+  driver: Revenue reduced by contribution to social services (voluntary CSR agreement)
+  value: 44.3
+  unit: SAR m
+  source: 4163_ALDAWAA/2025_Annual_filed2026-05-11.pdf
+  page: 45
+  quote: 'During the year ended 31 December 2025, revenue was reduced by SR 44.3 million (2024: SR 8.9 million)'
+  note: Cost of sales reduced by 10.7 (2.1) at the same time.
+- period: FY2025
+  driver: Revenue in the Kingdom of Bahrain
+  value: 1.955704
+  unit: SAR m
+  source: 4163_ALDAWAA/2025_Annual_filed2026-05-11.pdf
+  page: 45
+  quote: null
+  note: 0.48 in FY2024 (first year); 2.84 in 9M2026 against 1.42 in 9M2025 (2026 Q3 p16 revenue note).
+- period: FY2025
+  driver: Logistics services revenue
+  value: 64.408757
+  unit: SAR m
+  source: 4163_ALDAWAA/2025_Annual_filed2026-05-11.pdf
+  page: 45
+  quote: Logistics services 64,408,757 45,035,071
+  note: FY2024 restated 45.0; +43.1% (we calculate).
+- period: 9M2026
+  driver: Retail segment revenue
+  value: 4184.485683
+  unit: SAR m
+  source: 4163_ALDAWAA/2026_Q3_filed2026-11-11.pdf
+  page: 23
+  quote: null
+  note: -10.1% vs 4,656.8 (9M2025); wholesale +62.3% to 568.9. The interim gives no reason for the retail decline.
+one_offs:
+- period: FY2022
+  item: Fair value gain on swap derivatives (interest-rate swaps not designated as hedges) [O-4163-01]
+  amount: 59.265612
+  unit: SAR m
+  pnl_line: Face line, re-presented in the FY2023 annual (51.485 face line + 7.780 in other income in the FY2022 annual)
+  recurring: false
+  source: 4163_ALDAWAA/2023_Annual_filed2024-03-21.pdf
+  page: 8
+  quote: Fair value gain on swap derivatives 59,265,612
+  note: 'FY2022 annual: 51,485,244 face line (p11) and 7,780,368 gain on swap derivative instruments in note 13 (p41). Note 19.4 (p52): not designated as hedging instruments; liability nil at end-2022.'
+- period: FY2022
+  item: Gain on disposal of property and equipment [O-4163-02]
+  amount: 3.007982
+  unit: SAR m
+  pnl_line: Other income, net (note 13)
+  recurring: false
+  source: 4163_ALDAWAA/2022_Annual_filed2023-03-26.pdf
+  page: 41
+  quote: Gain on disposal of property and equipment (note 16) 3,007,982 593,372
+- period: FY2022
+  item: Gain on derecognition due to termination of leases [O-4163-03]
+  amount: 2.685482
+  unit: SAR m
+  pnl_line: Other income, net (note 13)
+  recurring: false
+  source: 4163_ALDAWAA/2022_Annual_filed2023-03-26.pdf
+  page: 41
+  quote: Gain on derecognition due to termination of leases (note 17) 2,685,482 1,263,445
+- period: FY2022
+  item: Insurance claim settlement [O-4163-04]
+  amount: 0.189969
+  unit: SAR m
+  pnl_line: Other income, net (note 13)
+  recurring: false
+  source: 4163_ALDAWAA/2022_Annual_filed2023-03-26.pdf
+  page: 41
+  quote: Insurance claim settlement 189,969 122,165
+- period: FY2023
+  item: Loss on derecognition due to termination of leases [O-4163-05]
+  amount: 4.622208
+  unit: SAR m
+  pnl_line: Other expense, net (note 27)
+  recurring: false
+  source: 4163_ALDAWAA/2024_Annual_filed2025-03-21.pdf
+  page: 45
+  quote: Loss on derecognition due to termination of leases (note 7) (780,578) (4,622,208)
+- period: FY2023
+  item: Gain on disposal of property and equipment [O-4163-06]
+  amount: 1.102683
+  unit: SAR m
+  pnl_line: Other expense, net (note 27)
+  recurring: false
+  source: 4163_ALDAWAA/2024_Annual_filed2025-03-21.pdf
+  page: 45
+  quote: Gain on disposal of property and equipment (note 6) 1,036,830 1,102,683
+- period: FY2023
+  item: Income from insurance claim settlement [O-4163-07]
+  amount: 2.375746
+  unit: SAR m
+  pnl_line: Other expense, net (note 27)
+  recurring: false
+  source: 4163_ALDAWAA/2024_Annual_filed2025-03-21.pdf
+  page: 45
+  quote: Income from insurance claim settlement - 2,375,746
+- period: FY2024
+  item: Loss on derecognition due to termination of leases [O-4163-08]
+  amount: 0.780578
+  unit: SAR m
+  pnl_line: Other expenses (note 28, restated presentation)
+  recurring: false
+  source: 4163_ALDAWAA/2025_Annual_filed2026-05-11.pdf
+  page: 47
+  quote: Loss on derecognition due to termination of leases - 780,578
+- period: FY2024
+  item: Gain on disposal of property and equipment [O-4163-09]
+  amount: 1.03683
+  unit: SAR m
+  pnl_line: Other income (note 29, restated presentation)
+  recurring: false
+  source: 4163_ALDAWAA/2025_Annual_filed2026-05-11.pdf
+  page: 47
+  quote: Gain on disposal of property and equipment 957,391 1,036,830
+- period: FY2025
+  item: Gain on derecognition due to termination of leases [O-4163-10]
+  amount: 8.664974
+  unit: SAR m
+  pnl_line: Other income (note 29)
+  recurring: false
+  source: 4163_ALDAWAA/2025_Annual_filed2026-05-11.pdf
+  page: 47
+  quote: Gain on derecognition due to termination of leases 8,664,974 -
+- period: FY2025
+  item: Gain on disposal of property and equipment [O-4163-11]
+  amount: 0.957391
+  unit: SAR m
+  pnl_line: Other income (note 29)
+  recurring: false
+  source: 4163_ALDAWAA/2025_Annual_filed2026-05-11.pdf
+  page: 47
+  quote: Gain on disposal of property and equipment 957,391 1,036,830
+- period: FY2025
+  item: Income from insurance claim settlement [O-4163-12]
+  amount: 1.09476
+  unit: SAR m
+  pnl_line: Other income (note 29)
+  recurring: false
+  source: 4163_ALDAWAA/2025_Annual_filed2026-05-11.pdf
+  page: 47
+  quote: Income from insurance claim settlement 1,094,760 -
+- period: 9M2025
+  item: Gain on derecognition due to termination of leases [O-4163-13]
+  amount: 0.611145
+  unit: SAR m
+  pnl_line: Not stated (cash-flow adjustment)
+  recurring: false
+  source: 4163_ALDAWAA/2026_Q3_filed2026-11-11.pdf
+  page: 8
+  quote: Gain on derecognition due to termination of leases (1,561,955) (611,145)
+- period: 9M2025
+  item: Loss on disposal of property and equipment [O-4163-14]
+  amount: 0.54148
+  unit: SAR m
+  pnl_line: Not stated (cash-flow adjustment)
+  recurring: false
+  source: 4163_ALDAWAA/2026_Q3_filed2026-11-11.pdf
+  page: 8
+  quote: Loss on disposal of property and equipment - 541,480
+- period: 9M2026
+  item: Gain on derecognition due to termination of leases [O-4163-15]
+  amount: 1.561955
+  unit: SAR m
+  pnl_line: Not stated (cash-flow adjustment); other income 11.1 has no breakdown
+  recurring: false
+  source: 4163_ALDAWAA/2026_Q3_filed2026-11-11.pdf
+  page: 8
+  quote: Gain on derecognition due to termination of leases (1,561,955) (611,145)
+restatements:
+- period_restated: FY2024
+  item: Revenue
+  from: 6450.9
+  to: 6454.4
+  unit: SAR m
+  reason: 'Restatement 5: logistics revenue recognised in the period the services were rendered (+3.4)'
+  source: 4163_ALDAWAA/2025_Annual_filed2026-05-11.pdf
+  page: 50
+  quote: certain revenue related to logistics services had not been recognised in the appropriate accounting period for the prior year.
+- period_restated: FY2024
+  item: Operating profit
+  from: 514.078633
+  to: 498.548306
+  unit: SAR m
+  reason: 'Restatement of comparative figures (FY2025 annual note 34, IAS 8): import purchases, end-of-service benefit attribution, bonus accrual, Iqama fees expensed, logistics revenue timing, reclassifications'
+  source: 4163_ALDAWAA/2025_Annual_filed2026-05-11.pdf
+  page: 55
+  quote: null
+  note: Employee-cost corrections -10.8 (EOSB, of which finance cost 3.2 sits below), -7.1 (bonus), -4.2 (Iqama); logistics revenue +3.4; other income and other expenses shown gross.
+- period_restated: FY2024
+  item: Finance cost
+  from: 121.824848
+  to: 124.991507
+  unit: SAR m
+  reason: 'Restatement 2: interest cost on end-of-service benefits'
+  source: 4163_ALDAWAA/2025_Annual_filed2026-05-11.pdf
+  page: 55
+  quote: null
+- period_restated: FY2024
+  item: Profit before zakat
+  from: 392.253785
+  to: 373.556799
+  unit: SAR m
+  reason: 'Restatement of comparative figures (FY2025 annual note 34, IAS 8): import purchases, end-of-service benefit attribution, bonus accrual, Iqama fees expensed, logistics revenue timing, reclassifications'
+  source: 4163_ALDAWAA/2025_Annual_filed2026-05-11.pdf
+  page: 55
+  quote: null
+- period_restated: FY2024
+  item: Profit for the year (all attributable to shareholders); EPS 4.35 to 4.13
+  from: 370.105462
+  to: 351.408476
+  unit: SAR m
+  reason: 'Restatement of comparative figures (FY2025 annual note 34, IAS 8): import purchases, end-of-service benefit attribution, bonus accrual, Iqama fees expensed, logistics revenue timing, reclassifications'
+  source: 4163_ALDAWAA/2025_Annual_filed2026-05-11.pdf
+  page: 55
+  quote: null
+- period_restated: FY2024
+  item: Total assets at 31 December 2024
+  from: 5035.74136
+  to: 5090.544353
+  unit: SAR m
+  reason: 'Restatement of comparative figures (FY2025 annual note 34, IAS 8): import purchases, end-of-service benefit attribution, bonus accrual, Iqama fees expensed, logistics revenue timing, reclassifications; mainly unrecorded import purchases +70.9 (inventories and payables)'
+  source: 4163_ALDAWAA/2025_Annual_filed2026-05-11.pdf
+  page: 53
+  quote: null
+- period_restated: FY2024
+  item: Total equity at 31 December 2024
+  from: 1456.450662
+  to: 1329.840187
+  unit: SAR m
+  reason: 'Restatement of comparative figures (FY2025 annual note 34, IAS 8): import purchases, end-of-service benefit attribution, bonus accrual, Iqama fees expensed, logistics revenue timing, reclassifications'
+  source: 4163_ALDAWAA/2025_Annual_filed2026-05-11.pdf
+  page: 54
+  quote: null
+  note: EOSB -83.4, bonus -27.1, Iqama -19.5, logistics +3.4.
+- period_restated: FY2023
+  item: Total equity at 1 January 2024 (= 31 December 2023)
+  from: 1313.004752
+  to: 1210.033163
+  unit: SAR m
+  reason: 'Restatement of comparative figures (FY2025 annual note 34, IAS 8): import purchases, end-of-service benefit attribution, bonus accrual, Iqama fees expensed, logistics revenue timing, reclassifications; the FY2023 profit and loss was not restated'
+  source: 4163_ALDAWAA/2025_Annual_filed2026-05-11.pdf
+  page: 52
+  quote: null
+  note: Total assets at 1 January 2024 4,707.5 to 4,732.7 (p51). The dataset keeps FY2023 as first reported (TE 1,313.0) because the FY2025 annual gives no restated FY2023 income statement.
+- period_restated: FY2024
+  item: Operating cash flow and purchases of property and equipment (both +8.26)
+  from: 683.330305
+  to: 691.58801
+  unit: SAR m
+  reason: Re-presentation in the FY2025 annual cash flow; the FY2024 annual showed a non-cash transfer from inventories to property and equipment of 8.26
+  source: 4163_ALDAWAA/2024_Annual_filed2025-03-21.pdf
+  page: 12
+  quote: Transfer from inventories to property and equipment 6 (8,257,705)
+  note: No note explains the change; free cash flow unchanged.
+- period_restated: 9M2025
+  item: Balance sheet at 30 September 2025 (comparative opening balances from the restated FY2025 annual)
+  from: 5174.5575
+  to: 5229.3605
+  unit: SAR m
+  reason: Opening balances taken from the restated comparatives of the FY2025 annual; 9M2025 profit and loss not restated as the impact is not material
+  source: 4163_ALDAWAA/2026_Q3_filed2026-11-11.pdf
+  page: 12
+  quote: The comparative condensed consolidated statement of profit or loss and condensed consolidated statement of comprehensive income have not been restated
+  note: Total assets 5,229.4 only in the 2026 Q3 XBRL file; equity 1,424.8 (p7) vs 1,551.4 printed in the 2025 Q3 interim (p5).
+- period_restated: FY2022
+  item: 'FY2022 re-presented in the FY2023 annual: swap result 51.49 to 59.27, other income 14.35 to 1.26; operating cash flow 778.36 to 777.51'
+  from: 51.485244
+  to: 59.265612
+  unit: SAR m
+  reason: Reclassification of the swap gain out of other income; lease closure settlement 0.84 moved into operating cash flow
+  source: 4163_ALDAWAA/2023_Annual_filed2024-03-21.pdf
+  page: 8
+  quote: Fair value gain on swap derivatives 59,265,612
+  note: Profit unchanged (305.45). FY2023 annual statements read from OCR (font-garbled text layer).
+significant_events:
+- date: '2022-03-14'
+  event: Shares listed on Tadawul (CMA approval 22 December 2021 for 25.5m shares, 30%)
+  financial_effect: null
+  source: 4163_ALDAWAA/2022_Annual_filed2023-03-26.pdf
+  page: 17
+  quote: On 14 March 2022, the Company's shares started trading in Tadawul.
+- date: '2022'
+  event: 'Lease liabilities remeasured after a change in the expected rental period of pharmacies: SR 566m added to right-of-use assets and lease liabilities'
+  financial_effect: 566.0
+  source: 4163_ALDAWAA/2022_Annual_filed2023-03-26.pdf
+  page: 46
+  quote: recognised SR 566 million as remeasurement of right-of-use assets and lease liabilities.
+  note: Lease liabilities rose from 1,039.1 to 1,577.3 at end-2022.
+- date: '2026-03-09'
+  event: Board resolution to liquidate the four unconsolidated foreign subsidiaries
+  financial_effect: null
+  source: 4163_ALDAWAA/2026_Q3_filed2026-11-11.pdf
+  page: 10
+  quote: 'the board of directors passed a resolution dated 9 March 2026 to liquidate below subsidiaries:'
+- date: '2026'
+  event: Board approved the sale of the whole portfolio of FVOCI equity investments; 58.2 sold in 9M2026
+  financial_effect: 58.200142
+  source: 4163_ALDAWAA/2026_Q3_filed2026-11-11.pdf
+  page: 18
+  quote: the plan to sell the entire portfolio of equity instruments designated at FVOCI was approved by the Board
+- date: '2026-07-01'
+  event: Useful lives of furniture and fixtures revised from 5 years to 5-10 years; Q3 2026 depreciation lower by SR 5.8m
+  financial_effect: 5.8
+  source: 4163_ALDAWAA/2026_Q3_filed2026-11-11.pdf
+  page: 18
+  quote: the depreciation charge for the three-month period ended 30 September 2026 decreased by SR 5.8
+- date: '2026'
+  event: Geopolitical tensions in the Middle East; management concluded the going-concern basis remains appropriate
+  financial_effect: null
+  source: 4163_ALDAWAA/2026_Q3_filed2026-11-11.pdf
+  page: 29
+  quote: During the period ended 30 September 2026, geopolitical tensions in certain parts of the Middle East increased.
+- date: '2026'
+  event: Initial zakat assessment for 2024 with an additional liability of SR 1,711; assessments settled up to 2023
+  financial_effect: null
+  source: 4163_ALDAWAA/2026_Q3_filed2026-11-11.pdf
+  page: 17
+  quote: Zakat assessments have been agreed and settled with the Zakat, Tax and Customs Authority ("ZATCA") up to
+- date: 2022-2026
+  event: 'Dividends paid: 105.8 (2022), 212.9 (2023), 212.9 (2024), 213.6 (2025), 160.65 (9M2026); SR 0.63 per share each quarter'
+  financial_effect: null
+  source: 4163_ALDAWAA/2026_Q3_filed2026-11-11.pdf
+  page: 21
+  quote: null
+audit_opinion:
+- period: FY2022
+  opinion: Unmodified (Ernst & Young)
+  emphasis_of_matter: none
+  source: 4163_ALDAWAA/2022_Annual_filed2023-03-26.pdf
+  page: 3
+- period: FY2023
+  opinion: Unmodified (KPMG); key audit matter inventories
+  emphasis_of_matter: none
+  source: 4163_ALDAWAA/2023_Annual_filed2024-03-21.pdf
+  page: 3
+  note: Read from OCR.
+- period: FY2024
+  opinion: Unmodified (KPMG)
+  emphasis_of_matter: none
+  source: 4163_ALDAWAA/2024_Annual_filed2025-03-21.pdf
+  page: 3
+- period: FY2025
+  opinion: Unmodified (KPMG); key audit matter existence of inventories
+  emphasis_of_matter: none
+  source: 4163_ALDAWAA/2025_Annual_filed2026-05-11.pdf
+  page: 3
+- period: 9M2025
+  opinion: Review conclusion unmodified (KPMG)
+  emphasis_of_matter: none
+  source: 4163_ALDAWAA/2025_Q3_filed2025-11-09.pdf
+  page: 3
+- period: 9M2026
+  opinion: 'Review conclusion unmodified (Ernst & Young); other matter: prior periods audited / reviewed by another auditor'
+  emphasis_of_matter: none
+  source: 4163_ALDAWAA/2026_Q3_filed2026-11-11.pdf
+  page: 3
+kpis_in_filings:
+- period: FY2022-9M2026
+  kpi: Pharmacy count, selling area, like-for-like sales, new-store revenue
+  value: null
+  unit: count
+  source: 4163_ALDAWAA/2025_Annual_filed2026-05-11.pdf
+  page: 35
+  status: not found
+  note: The financial statements print none of these. Capital work in progress is described as costs of opening new pharmacies, without numbers.
+- period: FY2025
+  kpi: Right-of-use additions (new leases)
+  value: 502.5
+  unit: SAR m
+  source: 4163_ALDAWAA/2025_Annual_filed2026-05-11.pdf
+  page: 37
+special_extractions:
+- item: Lease cash payments (principal + interest) and free cash flow after lease payments
+  period: FY2022-9M2026
+  amount: null
+  unit: SAR m
+  source: 4163_ALDAWAA/2025_Annual_filed2026-05-11.pdf
+  page: 37
+  quote: null
+  note: 'Principal / interest: FY2022 195.31/48.69 (FY2022 annual p15, p46); FY2023 176.37/58.77; FY2024 197.57/62.12; FY2025 218.58/69.78 (FY2025 annual p12, p37); 9M2025 158.01/50.09; 9M2026 152.18/60.54 (2026 Q3 p8, p19). Interest paid is inside operating cash flow, so FCF after leases = FCF - principal: 294.6, 325.8, 257.0, 289.7, 217.1, -68.5 (we calculate).'
+- item: Property and equipment written off (cash-flow add-back; IMPAIR_CF)
+  period: FY2022-9M2026
+  amount: null
+  unit: SAR m
+  source: 4163_ALDAWAA/2025_Annual_filed2026-05-11.pdf
+  page: 11
+  quote: Write off of property and equipment 6 7,852,980 3,474,560
+  note: 7.84 (FY2022), 5.78 (FY2023), 3.47 (FY2024), 7.85 (FY2025), 1.19 (9M2025), 7.75 (9M2026). Counted in IMPAIR_CF.
+- item: Inventory allowance charged
+  period: FY2022-9M2026
+  amount: null
+  unit: SAR m
+  source: 4163_ALDAWAA/2026_Q3_filed2026-11-11.pdf
+  page: 20
+  quote: Allowance during the period / year 12,615,032 38,615,020
+  note: 5.29 (FY2022), 14.72 (FY2023), 16.99 (FY2024), 38.62 (FY2025), 8.02 (9M2025), 12.62 (9M2026). Recurring operating cost; not a one-off.
+- item: Provision for expected credit losses on trade receivables
+  period: 9M2026
+  amount: 24.440288
+  unit: SAR m
+  source: 4163_ALDAWAA/2026_Q3_filed2026-11-11.pdf
+  page: 8
+  quote: Provision for expected credit losses 24,440,288 -
+  note: Nil in 9M2025; 2.71 in FY2025. Receivables 998.4 (575.4 at end-2025), allowance 34.9 (10.5) (p20). Not a one-off.
+- item: Interest-rate swaps not designated as hedges
+  period: FY2022
+  amount: 0.0
+  unit: SAR m
+  source: 4163_ALDAWAA/2022_Annual_filed2023-03-26.pdf
+  page: 52
+  quote: The interest rate swap agreements are not designated as hedging instruments
+  note: Liability nil at end-2022 (51.5 at end-2021); FY2021 fair-value gain 63.4. Notional amounts and maturities not disclosed. No swap results after FY2022.
+- item: Short-term borrowings at 30 September 2026 (Murabaha, Tayseer, Tawarooq, overdraft)
+  period: 9M2026
+  amount: 716.5
+  unit: SAR m
+  source: 4163_ALDAWAA/2026_Q3_filed2026-11-11.pdf
+  page: 21
+  quote: null
+  note: Facility limit SR 2,632m; overdraft 25.5. Term loans nil at end-2025 (140.4 at end-2024).
+- item: 'Finance cost split: loans / leases / end-of-service benefits'
+  period: FY2022-FY2025
+  amount: null
+  unit: SAR m
+  source: 4163_ALDAWAA/2025_Annual_filed2026-05-11.pdf
+  page: 46
+  quote: null
+  note: FY2022 63.2/48.7/5.1 (FY2022 annual); FY2023 59.6/58.8/6.0 (FY2024 annual); FY2024 restated 51.4/62.1/11.4; FY2025 44.4/69.8/15.3 (FY2025 annual note 27).
+open_questions:
+- question: The swap notional amounts and maturities are not disclosed; the 59.3 FY2022 swap gain (19.4% of profit) is treated as a one-off because the swaps were not hedges and no result appears after FY2022.
+  source: 4163_ALDAWAA/2022_Annual_filed2023-03-26.pdf
+  page: 52
+- question: FY2023 cash flow shows a 4.97 settlement for termination of lease contracts paid; no profit-or-loss line is given for it.
+  source: 4163_ALDAWAA/2024_Annual_filed2025-03-21.pdf
+  page: 11
+- question: The 0.205 write-off of the investment in unconsolidated subsidiaries (FY2025) stays in operating profit, outside the share-of-results line; it is too small to change any ratio.
+  source: 4163_ALDAWAA/2025_Annual_filed2026-05-11.pdf
+  page: 11
+- question: Retail segment revenue fell 10.1% in 9M2026 while wholesale rose 62.3%; the interim gives no reason.
+  source: 4163_ALDAWAA/2026_Q3_filed2026-11-11.pdf
+  page: 23
+- question: The 9M2025 profit and loss is not restated for the FY2025 annual corrections (said not material) while the 30 September 2025 balance sheet is; the size of the 9M2025 effect is not given.
+  source: 4163_ALDAWAA/2026_Q3_filed2026-11-11.pdf
+  page: 12
+- question: Pharmacy counts are not printed, so revenue from new pharmacies cannot be separated.
+  source: 4163_ALDAWAA/2025_Annual_filed2026-05-11.pdf
+  page: 35

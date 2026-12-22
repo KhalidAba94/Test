@@ -1,0 +1,507 @@
+# Evidence from Nahdi Medical Company filings (financial statements only). Facts only; page = physical PDF page; amounts in SAR m (the filings print SR) unless a unit says otherwise.
+# The FY2025 annual is scanned (read from OCR); the 2025 and 2026 Q3 interim statements were read from OCR where the text layer is broken; FY2022 annual p12 was OCR-ed for this stage.
+ticker: '4164'
+company: Nahdi Medical Company
+perimeter_changes:
+- event: Al Sakhaa Integrated Solutions (Egypt, IT consulting) formed as a new subsidiary
+  type: new_subsidiary
+  date: '2022-09-28'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2022
+  unit: SAR m
+  source: 4164_NAHDI/2022_Annual_filed2023-03-19.pdf
+  page: 13
+  quote: null
+  note: Newly formed, not acquired. Its revenue is not given; it provides IT services within the group.
+- event: Rawa Alsihha Company (KSA) established for supply chain, logistics, distribution and delivery
+  type: new_subsidiary
+  date: '2026-07-16'
+  consideration: 0.1
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: 9M2026
+  unit: SAR m
+  source: 4164_NAHDI/2026_Q3_filed2026-10-29.pdf
+  page: 11
+  quote: the Company established Rawa Alsihha Company as a Limited Liability Company registered in the Kingdom of Saudi Arabia
+  note: Share capital 100,000 riyals; first financial year ends 31 December 2027.
+- event: Acquisitions or disposals of businesses
+  type: acquisition
+  date: null
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2022-9M2026
+  unit: SAR m
+  source: 4164_NAHDI/2025_Annual_filed2026-03-16.pdf
+  page: 12
+  quote: null
+  status: not found
+  note: No business combination note in any filing FY2022-9M2026.
+segments:
+- period: FY2022
+  segment: Front Shop
+  basis: operating
+  revenue: 4278.503386
+  profit: null
+  unit: SAR m
+  source: 4164_NAHDI/2023_Annual_filed2024-03-18.pdf
+  page: 46
+  quote: null
+  note: Two operating segments (Front Shop, Pharma) measured on revenue only; costs not allocated. FY2022 annual p53.
+- period: FY2022
+  segment: Pharma
+  basis: operating
+  revenue: 4263.058013
+  profit: null
+  unit: SAR m
+  source: 4164_NAHDI/2023_Annual_filed2024-03-18.pdf
+  page: 46
+  quote: null
+- period: FY2022
+  segment: Others
+  basis: operating
+  revenue: 74.626417
+  profit: null
+  unit: SAR m
+  source: 4164_NAHDI/2023_Annual_filed2024-03-18.pdf
+  page: 46
+  quote: null
+- period: FY2023
+  segment: Front Shop
+  basis: operating
+  revenue: 4129.870375
+  profit: null
+  unit: SAR m
+  source: 4164_NAHDI/2023_Annual_filed2024-03-18.pdf
+  page: 46
+  quote: null
+- period: FY2023
+  segment: Pharma
+  basis: operating
+  revenue: 4411.73188
+  profit: null
+  unit: SAR m
+  source: 4164_NAHDI/2023_Annual_filed2024-03-18.pdf
+  page: 46
+  quote: null
+- period: FY2023
+  segment: Others
+  basis: operating
+  revenue: 172.073735
+  profit: null
+  unit: SAR m
+  source: 4164_NAHDI/2023_Annual_filed2024-03-18.pdf
+  page: 46
+  quote: null
+- period: FY2024-9M2026
+  segment: Retailing (one operating segment); revenue split Front Shop / Pharma / Others kept in the revenue note
+  basis: product
+  revenue: null
+  profit: null
+  unit: SAR m
+  source: 4164_NAHDI/2024_Annual_filed2025-03-12.pdf
+  page: 50
+  quote: The Directors' conclusion is that the Group has one operating segment, that of retailing.
+  note: 'Front Shop / Pharma / Others: FY2024 3,907.2/5,183.2/356.1 (FY2024 annual p43); FY2025 4,195.4/5,440.0/577.8 (FY2025 annual p45); 9M2025 3,229.7/3,980.5/413.8; 9M2026 3,272.2/4,324.2/564.3 (2026 Q3 p25).'
+revenue_drivers:
+- period: FY2023
+  driver: Front Shop (non-pharma) revenue
+  value: 4129.870375
+  unit: SAR m
+  source: 4164_NAHDI/2024_Annual_filed2025-03-12.pdf
+  page: 43
+  quote: Front Shop (non-pharma) 3,907,159,466 4,129,870,375
+  prior_year_value: 4278.503386
+  note: -3.5% FY2023, -5.4% FY2024, +7.4% FY2025, +1.3% 9M2026 (we calculate).
+- period: FY2024
+  driver: Pharma revenue
+  value: 5183.203623
+  unit: SAR m
+  source: 4164_NAHDI/2024_Annual_filed2025-03-12.pdf
+  page: 43
+  quote: Pharma 5,183,203,623 4,411,731,880
+  prior_year_value: 4411.73188
+  note: +3.5% FY2023, +17.5% FY2024, +5.0% FY2025, +8.6% 9M2026 (we calculate).
+- period: FY2024
+  driver: Others revenue (services of the parent, Nahdi Care clinics and the UAE pharmacy)
+  value: 356.1
+  unit: SAR m
+  source: 4164_NAHDI/2024_Annual_filed2025-03-12.pdf
+  page: 43
+  quote: Others include revenue generated from services provided by the parent Company and Nahdi Care
+  prior_year_value: 172.073735
+  note: 74.6 (FY2022), 172.1 (FY2023), 356.1 (FY2024), 577.8 (FY2025), 564.3 (9M2026).
+- period: FY2025
+  driver: Others revenue (mainly Nahdi Care clinics)
+  value: 577.8
+  unit: SAR m
+  source: 4164_NAHDI/2025_Annual_filed2026-03-16.pdf
+  page: 45
+  quote: Others mainly include revenue generated from services provided by the clinics under Nahdi Care
+  prior_year_value: 356.1
+- period: 9M2026
+  driver: Pharma revenue
+  value: 4324.222181
+  unit: SAR m
+  source: 4164_NAHDI/2026_Q3_filed2026-10-29.pdf
+  page: 25
+  quote: Pharma 1,427,860,581 1,262,654,907 4,324,222,181 3,980,513,625
+  prior_year_value: 3980.513625
+- period: FY2022-9M2026
+  driver: Customer concentration
+  value: null
+  unit: SAR m
+  source: 4164_NAHDI/2025_Annual_filed2026-03-16.pdf
+  page: 52
+  quote: null
+  status: not found
+  note: No customer above 10% of revenue is disclosed.
+one_offs:
+- period: FY2022
+  item: Loss on disposal / write-off of property and equipment, excluding the old distribution centre write-off (6.95) counted in IMPAIR_CF [O-4164-01]
+  amount: 10.417508
+  unit: SAR m
+  pnl_line: Not stated (cash-flow adjustment 17.368)
+  recurring: false
+  source: 4164_NAHDI/2022_Annual_filed2023-03-19.pdf
+  page: 11
+  quote: Loss/(gain) on disposal of property and equipment 17,368,076 (147,566)
+  note: 17,368,076 - 6,950,568 = 10,417,508. The PP&E note (p35) shows write-offs at net book value of 17.44 and a disposal gain of 0.08.
+- period: FY2022
+  item: Loss on disposal of intangible assets [O-4164-02]
+  amount: 0.048505
+  unit: SAR m
+  pnl_line: Not stated (cash-flow adjustment)
+  recurring: false
+  source: 4164_NAHDI/2022_Annual_filed2023-03-19.pdf
+  page: 11
+  quote: Loss on disposal of intangible assets 48,505 121,081
+- period: FY2022
+  item: Loss on termination of right-of-use assets [O-4164-03]
+  amount: 3.48251
+  unit: SAR m
+  pnl_line: Not stated (cash-flow adjustment)
+  recurring: false
+  source: 4164_NAHDI/2022_Annual_filed2023-03-19.pdf
+  page: 11
+  quote: Loss on termination of right-of-use assets 9 3,482,510 1,501,373
+- period: FY2022
+  item: Loss on derecognition of investment properties [O-4164-04]
+  amount: 7.062411
+  unit: SAR m
+  pnl_line: Face line above profit before zakat (note 7)
+  recurring: false
+  source: 4164_NAHDI/2022_Annual_filed2023-03-19.pdf
+  page: 9
+  quote: Loss on derecognition of investment properties 7 (7,062,411) -
+- period: FY2023
+  item: Gain on termination of right-of-use assets [O-4164-05]
+  amount: 29.242978
+  unit: SAR m
+  pnl_line: Not stated (cash-flow adjustment)
+  recurring: false
+  source: 4164_NAHDI/2023_Annual_filed2024-03-18.pdf
+  page: 10
+  quote: Gain on termination of right-of-use assets (29,242,978) 3,482,510
+- period: FY2023
+  item: Gain from disposal of property and equipment [O-4164-06]
+  amount: 0.216523
+  unit: SAR m
+  pnl_line: Other operating income, net (note 20)
+  recurring: false
+  source: 4164_NAHDI/2023_Annual_filed2024-03-18.pdf
+  page: 40
+  quote: Gain from disposal of property and equipment 216,523 106,982
+- period: FY2024
+  item: Gain on termination of leases [O-4164-07]
+  amount: 1.007962
+  unit: SAR m
+  pnl_line: Not stated (cash-flow adjustment)
+  recurring: false
+  source: 4164_NAHDI/2025_Annual_filed2026-03-16.pdf
+  page: 10
+  quote: Loss / (gain) on termination of leases 1,743,141 (1,007,962)
+  note: Cash-flow statement of the FY2025 annual (scanned; OCR).
+- period: FY2024
+  item: Gain from disposal of property and equipment [O-4164-08]
+  amount: 1.537363
+  unit: SAR m
+  pnl_line: Other operating income (note 21)
+  recurring: false
+  source: 4164_NAHDI/2025_Annual_filed2026-03-16.pdf
+  page: 45
+  quote: Gain from disposal of property and equipment 486,119 1,537,363
+- period: FY2025
+  item: Loss on termination of leases [O-4164-09]
+  amount: 1.743141
+  unit: SAR m
+  pnl_line: Not stated (cash-flow adjustment)
+  recurring: false
+  source: 4164_NAHDI/2025_Annual_filed2026-03-16.pdf
+  page: 10
+  quote: Loss / (gain) on termination of leases 1,743,141 (1,007,962)
+- period: FY2025
+  item: Gain from disposal of property and equipment [O-4164-10]
+  amount: 0.486119
+  unit: SAR m
+  pnl_line: Other operating income (note 21)
+  recurring: false
+  source: 4164_NAHDI/2025_Annual_filed2026-03-16.pdf
+  page: 45
+  quote: Gain from disposal of property and equipment 486,119 1,537,363
+- period: 9M2025
+  item: Loss on termination of leases [O-4164-11]
+  amount: 1.428166
+  unit: SAR m
+  pnl_line: Not stated (cash-flow adjustment)
+  recurring: false
+  source: 4164_NAHDI/2026_Q3_filed2026-10-29.pdf
+  page: 8
+  quote: (Gain) / Loss on termination of leases (2,165,555) 1,428,166
+- period: 9M2025
+  item: Gain on disposal of property and equipment [O-4164-12]
+  amount: 0.074665
+  unit: SAR m
+  pnl_line: Not stated (cash-flow adjustment)
+  recurring: false
+  source: 4164_NAHDI/2026_Q3_filed2026-10-29.pdf
+  page: 8
+  quote: Gain on disposal of property and equipment (447,977) (74,665)
+- period: 9M2026
+  item: Gain on termination of leases [O-4164-13]
+  amount: 2.165555
+  unit: SAR m
+  pnl_line: Not stated (cash-flow adjustment)
+  recurring: false
+  source: 4164_NAHDI/2026_Q3_filed2026-10-29.pdf
+  page: 8
+  quote: (Gain) / Loss on termination of leases (2,165,555) 1,428,166
+- period: 9M2026
+  item: Gain on disposal of property and equipment [O-4164-14]
+  amount: 0.447977
+  unit: SAR m
+  pnl_line: Not stated (cash-flow adjustment)
+  recurring: false
+  source: 4164_NAHDI/2026_Q3_filed2026-10-29.pdf
+  page: 8
+  quote: Gain on disposal of property and equipment (447,977) (74,665)
+- period: 9M2026
+  item: Unrealized gain on financial assets measured at FVTPL (money-market fund) [O-4164-15]
+  amount: 12.522336
+  unit: SAR m
+  pnl_line: Face line above profit before zakat
+  recurring: false
+  source: 4164_NAHDI/2026_Q3_filed2026-10-29.pdf
+  page: 8
+  quote: Unrealized gain on financial assets measured at FVTPL (12,522,336)
+  note: Fund of 354 at 30 September 2026, nil at end-2025 (note 11, p21).
+restatements:
+- period_restated: FY2022
+  item: Finance costs shown gross (lease interest + bank charges); FX gain moved to finance income
+  from: 79.375137
+  to: 81.17362
+  unit: SAR m
+  reason: Re-presentation in the FY2023 annual; FX gain of 1.80 previously netted in finance costs
+  source: 4164_NAHDI/2023_Annual_filed2024-03-18.pdf
+  page: 41
+  quote: Bank charges 32,558,609 30,702,194
+  note: Profit before zakat unchanged.
+- period_restated: FY2022
+  item: Finance income including FX gain
+  from: 12.128998
+  to: 13.927481
+  unit: SAR m
+  reason: Re-presentation in the FY2023 annual (note 24)
+  source: 4164_NAHDI/2023_Annual_filed2024-03-18.pdf
+  page: 41
+  quote: Foreign exchange gain 7,909,078 1,798,483
+- period_restated: FY2022
+  item: 'Cost of revenue: supplier income (activities to vendors and customers) moved from other operating income'
+  from: 5095.2955
+  to: 5070.796608
+  unit: SAR m
+  reason: Reclassification in the FY2023 annual (note 32); gross profit 3,520.9 to 3,545.4
+  source: 4164_NAHDI/2022_Annual_filed2023-03-19.pdf
+  page: 48
+  quote: Activities to vendors and customers 24,498,892 -
+  note: FY2022 annual note 20 shows the 24.5 in other operating income; FY2023 annual p46 shows FY2022 cost of revenue 5,070.8.
+- period_restated: FY2023
+  item: 'Operating cash flow: interest received moved to investing'
+  from: 1368.728218
+  to: 1316.026804
+  unit: SAR m
+  reason: Presentation change in the FY2024 annual cash flow (interest received 52.7 shown in investing)
+  source: 4164_NAHDI/2024_Annual_filed2025-03-12.pdf
+  page: 10
+  quote: Interest received 54,917,083 52,701,414
+- period_restated: FY2024
+  item: 'Cost of revenue: medical-services depreciation and amortisation moved from selling and distribution expenses'
+  from: 5913.553658
+  to: 5934.07305
+  unit: SAR m
+  reason: Reclassification in the FY2025 annual (note 33); gross profit 3,532.9 to 3,512.3
+  source: 4164_NAHDI/2025_Annual_filed2026-03-16.pdf
+  page: 52
+  quote: have been reclassified from Selling and distribution expenses to Cost of revenue.
+  note: Scanned page (OCR).
+significant_events:
+- date: '2022-03-22'
+  event: Shares listed on Tadawul (CMA approval 29 December 2021 for 39m shares, 30%)
+  financial_effect: null
+  source: 4164_NAHDI/2022_Annual_filed2023-03-19.pdf
+  page: 12
+  quote: As at 22 March 2022 (corresponding to 27 Sha'ban 1443H), the Parent Company's shares became listed on the Saudi Stock Exchange (Tadawul)
+  note: Quote read from OCR of the page (text layer broken).
+- date: '2026-05-06'
+  event: Bought SAR 200m Additional Tier 1 sukuk of Alinma Bank (6.5%, perpetual), measured at FVOCI as an equity investment; 4.69 income in finance income
+  financial_effect: 200.0
+  source: 4164_NAHDI/2026_Q3_filed2026-10-29.pdf
+  page: 19
+  quote: the Group purchased an investment in "Additional Tier 1 Capital Sukuk" of Alinma
+- date: '2026'
+  event: Invested in a money-market fund (354 at 30 September 2026), measured at FVTPL
+  financial_effect: 354.0
+  source: 4164_NAHDI/2026_Q3_filed2026-10-29.pdf
+  page: 21
+  quote: money market fund amounting to
+- date: '2026-03-08'
+  event: Board announced 390m final dividend for H2 2025 (SR 3 per share); 338m interim dividend for H1 2026 (SR 2.60 per share)
+  financial_effect: null
+  source: 4164_NAHDI/2026_Q3_filed2026-10-29.pdf
+  page: 21
+  quote: null
+  note: 'Dividends paid: 300.3 (2022), 715 (2023), 715 (2024), 728 (2025), 728 (9M2026).'
+- date: '2026'
+  event: Zakat differences for prior years of 6.65 paid after final assessment
+  financial_effect: 6.650697
+  source: 4164_NAHDI/2026_Q3_filed2026-10-29.pdf
+  page: 23
+  quote: zakat differences amounting to
+  note: Zakat line, below profit before zakat.
+- date: '2026'
+  event: Geopolitical developments in the Middle East treated as non-adjusting events; going concern unaffected
+  financial_effect: null
+  source: 4164_NAHDI/2025_Annual_filed2026-03-16.pdf
+  page: 53
+  quote: the Middle East region witnessed rapid geopolitical and security developments
+  note: Also in the 2026 Q3 interim (p28).
+audit_opinion:
+- period: FY2022
+  opinion: Unmodified (Ernst & Young); key audit matters expected credit losses on receivables and inventories
+  emphasis_of_matter: none
+  source: 4164_NAHDI/2022_Annual_filed2023-03-19.pdf
+  page: 3
+- period: FY2023
+  opinion: Unmodified (Ernst & Young)
+  emphasis_of_matter: none
+  source: 4164_NAHDI/2023_Annual_filed2024-03-18.pdf
+  page: 3
+- period: FY2024
+  opinion: 'Unmodified (KPMG); key audit matter inventories; other matter: FY2023 audited by another auditor'
+  emphasis_of_matter: none
+  source: 4164_NAHDI/2024_Annual_filed2025-03-12.pdf
+  page: 3
+- period: FY2025
+  opinion: Unmodified (KPMG); key audit matter inventories
+  emphasis_of_matter: none
+  source: 4164_NAHDI/2025_Annual_filed2026-03-16.pdf
+  page: 3
+- period: 9M2025
+  opinion: Review conclusion unmodified (KPMG)
+  emphasis_of_matter: none
+  source: 4164_NAHDI/2025_Q3_filed2025-10-30.pdf
+  page: 3
+- period: 9M2026
+  opinion: Review conclusion unmodified (KPMG)
+  emphasis_of_matter: none
+  source: 4164_NAHDI/2026_Q3_filed2026-10-29.pdf
+  page: 3
+kpis_in_filings:
+- period: FY2022-9M2026
+  kpi: Pharmacy and clinic counts, selling area, like-for-like sales
+  value: null
+  unit: count
+  source: 4164_NAHDI/2025_Annual_filed2026-03-16.pdf
+  page: 36
+  status: not found
+  note: The financial statements print none of these. The lease note gives pharmacies with lease terminations (39 FY2024, 49 FY2025, 17 9M2026) and rent reductions (38, 63, 37).
+- period: FY2025
+  kpi: Pharmacy leases terminated before expiry
+  value: 49
+  unit: count
+  source: 4164_NAHDI/2025_Annual_filed2026-03-16.pdf
+  page: 36
+- period: 9M2026
+  kpi: Pharmacy leases terminated before expiry
+  value: 17
+  unit: count
+  source: 4164_NAHDI/2026_Q3_filed2026-10-29.pdf
+  page: 18
+special_extractions:
+- item: Lease cash payments (principal + interest) and free cash flow after lease payments
+  period: FY2022-9M2026
+  amount: null
+  unit: SAR m
+  source: 4164_NAHDI/2025_Annual_filed2026-03-16.pdf
+  page: 35
+  quote: null
+  note: 'Principal / interest: FY2022 416.96/50.47; FY2023 435.67/50.46; FY2024 401.96/73.72; FY2025 453.96/88.01; 9M2025 331.03/70.12; 9M2026 333.52/66.57. Interest is inside operating cash flow, so FCF after leases = FCF - principal: 975.7, 495.8, 704.9, 262.2, 357.0, 847.1 (we calculate).'
+- item: 'Finance cost split: lease interest / bank charges'
+  period: FY2022-FY2025
+  amount: null
+  unit: SAR m
+  source: 4164_NAHDI/2025_Annual_filed2026-03-16.pdf
+  page: 46
+  quote: Bank charges 53,849,400 42,147,857
+  note: FY2022 50.47/30.70; FY2023 50.46/32.56 (FY2023 annual p41); FY2024 73.72/42.15; FY2025 88.01/53.85.
+- item: 'Finance income split: deposits / FX gain'
+  period: FY2022-FY2025
+  amount: null
+  unit: SAR m
+  source: 4164_NAHDI/2025_Annual_filed2026-03-16.pdf
+  page: 47
+  quote: Foreign exchange gain 11,369,129 8,340,748
+  note: FY2022 12.13/1.80; FY2023 56.82/7.91; FY2024 50.80/8.34; FY2025 48.76/11.37 (+1.09 finance-lease income). 9M2026 27.08 includes 4.69 AT1 sukuk income; FX not split in the interims. The 2026 Q3 interim (IFRS 18 note, p14) says FX gains are currently presented in finance income.
+- item: Inventory provision (net charge) and inventory write-off
+  period: FY2022-9M2026
+  amount: null
+  unit: SAR m
+  source: 4164_NAHDI/2023_Annual_filed2024-03-18.pdf
+  page: 40
+  quote: Inventory write off - 16,843,657
+  note: Provision 60.66 (FY2022, plus write-off 16.84), reversal 11.95 (FY2023), 32.33 (FY2024), 61.29 (FY2025), 30.95 (9M2025), 31.98 (9M2026). Recurring; not one-offs.
+- item: Reversal of accrued expenses in other operating income
+  period: FY2022-FY2025
+  amount: null
+  unit: SAR m
+  source: 4164_NAHDI/2025_Annual_filed2026-03-16.pdf
+  page: 45
+  quote: null
+  note: '11.50 (FY2022), 17.86 (FY2023), 14.07 (FY2024), nil (FY2025). Not called non-recurring and below 5% of profit: not one-offs.'
+- item: Net debt including the money-market fund and AT1 sukuk
+  period: 9M2026
+  amount: 1078.8
+  unit: SAR m
+  source: 4164_NAHDI/2026_Q3_filed2026-10-29.pdf
+  page: 5
+  quote: null
+  note: Dataset net debt 1,633.0 (lease liabilities 1,792.1 less cash 159.1; no bank debt) less the fund (354.2) and the sukuk (200.0) on the balance sheet (we calculate).
+open_questions:
+- question: Finance income includes FX gains (1.80, 7.91, 8.34, 11.37 FY2022-FY2025; not split in the interims). Kept as filed; the 2026 Q3 IFRS 18 note says some FX differences would be operating.
+  source: 4164_NAHDI/2026_Q3_filed2026-10-29.pdf
+  page: 14
+- question: 9M2026 finance income includes 4.69 from an AT1 sukuk measured at FVOCI as equity, which resembles a dividend rather than interest; kept as filed.
+  source: 4164_NAHDI/2026_Q3_filed2026-10-29.pdf
+  page: 19
+- question: Other income of 16.48 in FY2024 (from Q1 2024) is not described.
+  source: 4164_NAHDI/2024_Annual_filed2025-03-12.pdf
+  page: 8
+- question: Pharmacy and clinic counts are not printed, so revenue from new outlets cannot be separated.
+  source: 4164_NAHDI/2025_Annual_filed2026-03-16.pdf
+  page: 36

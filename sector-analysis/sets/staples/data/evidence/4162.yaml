@@ -1,0 +1,494 @@
+# Evidence from Almunajem Foods Company filings. Facts only; page = physical PDF page; amounts in SAR m (the filings print SAR) unless a unit says otherwise.
+# The primary statements of every filing are scanned and were read from OCR (FY2022 annual almost wholly scanned); notes are text from FY2023 on. The 2026 Q2 and Q3 interims have no XBRL file.
+ticker: '4162'
+company: Almunajem Foods Company
+perimeter_changes:
+- event: No acquisition, disposal or deconsolidation of a business found in FY2022-9M2026; stand-alone company until 2024
+  type: null
+  date: null
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2022-9M2026
+  unit: SAR m
+  source: 4162_ALMUNAJEM/2025_Annual_filed2026-03-29.pdf
+  page: 13
+  quote: null
+  status: not found
+- event: The Optimal Solution Company for Logistics Services (100%, third-party logistics), set up with capital of SAR 1m
+  type: new_subsidiary
+  date: '2024-09-29'
+  consideration: 1.0
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2024
+  unit: SAR m
+  source: 4162_ALMUNAJEM/2025_Annual_filed2026-03-29.pdf
+  page: 13
+  quote: Optimal Solutions Company for logistics services is a limited liability Company registered in the Kingdom of Saudi Arabia under commercial registration number 1009107581
+  note: A start-up, not an acquisition; its revenue is not disclosed.
+- event: 40% of Balady Poultry Trading Company (17% on 6 March 2024 for 134.1; 23% completed 22 August 2024 for 181.3)
+  type: acquisition
+  date: '2024-08-22'
+  consideration: 316.13
+  revenue_contribution: 0.0
+  profit_contribution: 22.16
+  pro_forma_revenue: null
+  period: FY2024
+  unit: SAR m
+  source: 4162_ALMUNAJEM/2025_Annual_filed2026-03-29.pdf
+  page: 35
+  quote: the Company’s ownership increased from 17% to 40% of the total shares of Balady Poultry Trading Company.
+  note: Associate under the equity method (no revenue consolidated); share of results 22.16 (FY2024), 12.28 (FY2025), 9.15 (9M2025), 8.99 (9M2026). 209.8 paid above the share of net assets. Balady's own gross profit 68.5 (144.4) and net profit 34.2 (118.1) in FY2025.
+- event: Doux and Supreme trademarks (KSA, GCC and Yemen) bought from France Poultry, a subsidiary of the parent (related party)
+  type: acquisition
+  date: '2026-03-11'
+  consideration: 90.89
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: 9M2026
+  unit: SAR m
+  source: 4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf
+  page: 16
+  quote: Trademarks assets represent the “Doux” and “Supreme” trademarks, which the Group acquired from its related party, France Poultry (refer to note 12),
+  note: EUR 20.5m (SAR 89.8m) plus costs 0.99; an intangible-asset purchase, not a business, inside 9M2026 CAPEX (intangibles paid 93.27, cash flow p7).
+- event: Al-Jouf Agricultural Development Co, 8.3% held at fair value through other comprehensive income; binding plan to subscribe SAR 236.3m to reach up to 20.29%
+  type: null
+  date: '2026-07-26'
+  consideration: 114.54
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: 9M2026
+  unit: SAR m
+  source: 4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf
+  page: 22
+  quote: the Group's ownership interest in Al Jouf Agricultural is expected to increase from 8.3% to up to 20.29% of its share capital.
+  note: Cost 8.03 (2025) + 106.52 (2026); fair value 90.25 at 30 September 2026 after an unrealised loss of 24.41 in OCI. Subscription subject to approvals; not completed at 30 September 2026. A financial asset, not a perimeter change.
+segments:
+- period: FY2022
+  segment: Central / Eastern & Northern / Western & Southern regions (revenue)
+  basis: geographic
+  revenue: 2978.52
+  profit: 583.26
+  unit: SAR m
+  source: 4162_ALMUNAJEM/2023_Annual_filed2024-03-20.pdf
+  page: 42
+  note: Revenue 1,300.4 / 614.4 / 1,063.7 and segment profit before zakat 135.4 / 72.2 / 101.6 (p42); gross profit 251.5 / 122.9 / 208.8 (p43; profit column = total gross profit). By type figures below.
+- period: FY2023
+  segment: Central / Eastern & Northern / Western & Southern regions (revenue)
+  basis: geographic
+  revenue: 3314.40
+  profit: 582.31
+  unit: SAR m
+  source: 4162_ALMUNAJEM/2023_Annual_filed2024-03-20.pdf
+  page: 42
+  note: Revenue 1,388.9 / 672.2 / 1,253.3 and segment profit before zakat 116.5 / 64.5 / 120.6 (p42); gross profit 236.6 / 117.2 / 228.5 (p43).
+- period: FY2024
+  segment: Central / Eastern & Northern / Western & Southern regions (revenue)
+  basis: geographic
+  revenue: 3346.98
+  profit: 290.43
+  unit: SAR m
+  source: 4162_ALMUNAJEM/2025_Annual_filed2026-03-29.pdf
+  page: 52
+  note: Revenue 1,397.0 / 678.0 / 1,272.0; segment profit before zakat 132.0 / 53.0 / 105.4.
+- period: FY2025
+  segment: Central / Eastern & Northern / Western & Southern regions (revenue)
+  basis: geographic
+  revenue: 3341.16
+  profit: 173.35
+  unit: SAR m
+  source: 4162_ALMUNAJEM/2025_Annual_filed2026-03-29.pdf
+  page: 52
+  quote: The Group operates in three regions in the Kingdom of Saudi Arabia, which are its reportable segments.
+  note: Revenue 1,402.7 / 670.3 / 1,268.1; segment profit before zakat 62.5 / 38.6 / 72.2.
+- period: 9M2025
+  segment: Central / Eastern & Northern / Western & Southern regions (revenue)
+  basis: geographic
+  revenue: 2514.84
+  profit: 113.95
+  unit: SAR m
+  source: 4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf
+  page: 28
+  note: Revenue 1,042.2 / 500.4 / 972.2; segment profit before zakat 38.1 / 24.0 / 51.8.
+- period: 9M2026
+  segment: Central / Eastern & Northern / Western & Southern regions (revenue)
+  basis: geographic
+  revenue: 2463.91
+  profit: 221.73
+  unit: SAR m
+  source: 4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf
+  page: 27
+  note: Revenue 1,048.8 / 473.2 / 941.9; segment profit before zakat 108.2 / 45.3 / 68.2.
+- period: FY2022
+  segment: Non-retail / retail / storage rent (revenue and gross profit by type)
+  basis: product
+  revenue: 2978.52
+  profit: 583.26
+  unit: SAR m
+  source: 4162_ALMUNAJEM/2023_Annual_filed2024-03-20.pdf
+  page: 43
+  note: Revenue 1,748.9 / 1,217.5 / 12.0; gross profit 324.0 / 252.0 / 7.2 (we calculate from the printed revenue and cost lines).
+- period: FY2023
+  segment: Non-retail / retail / storage rent
+  basis: product
+  revenue: 3314.40
+  profit: 582.31
+  unit: SAR m
+  source: 4162_ALMUNAJEM/2023_Annual_filed2024-03-20.pdf
+  page: 43
+  note: Revenue 1,978.4 / 1,322.6 / 13.4; gross profit 331.6 / 244.0 / 6.7.
+- period: FY2024
+  segment: Non-retail / retail / storage rent
+  basis: product
+  revenue: 3346.98
+  profit: 566.42
+  unit: SAR m
+  source: 4162_ALMUNAJEM/2025_Annual_filed2026-03-29.pdf
+  page: 53
+  note: Revenue 1,945.4 / 1,389.6 / 12.0; gross profit 295.1 / 266.1 / 5.2.
+- period: FY2025
+  segment: Non-retail / retail / storage rent
+  basis: product
+  revenue: 3341.16
+  profit: 530.89
+  unit: SAR m
+  source: 4162_ALMUNAJEM/2025_Annual_filed2026-03-29.pdf
+  page: 53
+  note: Revenue 1,894.7 / 1,427.3 / 19.2; gross profit 278.6 / 249.9 / 2.4.
+- period: 9M2025
+  segment: Non-retail / retail / storage rent
+  basis: product
+  revenue: 2514.84
+  profit: 381.07
+  unit: SAR m
+  source: 4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf
+  page: 29
+  note: Revenue 1,415.8 / 1,086.0 / 13.1; gross profit 200.4 / 179.8 / 0.9.
+- period: 9M2026
+  segment: Non-retail / retail / storage rent
+  basis: product
+  revenue: 2463.91
+  profit: 490.70
+  unit: SAR m
+  source: 4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf
+  page: 29
+  note: Revenue 1,380.3 / 1,061.9 / 21.7; gross profit 242.0 / 245.2 / 3.5. No customer above 10% of revenue.
+revenue_drivers:
+- period: FY2022-9M2026
+  driver: Suppliers' volume rebates credited to cost of revenue
+  value: 22.616094
+  unit: SAR m
+  source: 4162_ALMUNAJEM/2025_Annual_filed2026-03-29.pdf
+  page: 42
+  quote: 'Other items included in the cost of revenue include suppliers’ volume rebates with an amount of 22,616,094 (2024: 24,216,629).'
+  note: 11.49 (FY2021), 8.02 (FY2022), 14.58 (FY2023), 24.22 (FY2024), 22.62 (FY2025), 13.3 (9M2025), 7.8 (9M2026) (FY2022 annual p33; FY2023 annual p32; 2026 Q3 p17). No promotional or listing income is disclosed.
+- period: 9M2026
+  driver: Suppliers' volume rebates (9M)
+  value: 7.8
+  unit: SAR m
+  source: 4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf
+  page: 17
+  quote: 'Other items in the cost of revenue include supplier’s volume rebates with an amount of 7.8 million (September 30, 2025: 13.3 million).'
+- period: 9M2026
+  driver: Purchases under the seven-year profit-sharing marketing and distribution agreement with Balady Poultry (from January 2026)
+  value: 200.9
+  unit: SAR m
+  source: 4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf
+  page: 20
+  quote: Almunajem Foods will market and distribute poultry products produced by Balady Poultry Company inside and outside the Kingdom of Saudi Arabia
+  note: The filing does not link the agreement to the gross margin.
+- period: 9M2026
+  driver: Gross profit by quarter (Q1 / Q2 / Q3 2026 against 2025)
+  value: 490.70
+  unit: SAR m
+  source: 4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf
+  page: 5
+  quote: null
+  note: Q1 185.4 (133.3) from the 2026 Q1 interim p5; Q2 181.1 (122.2) from the 2026 Q2 interim p5; Q3 124.3 (124.1). The filings give no reason for the first-half rise.
+- period: FY2022-9M2026
+  driver: Storage rent revenue (inside REV, recognised over time)
+  value: 19.20
+  unit: SAR m
+  source: 4162_ALMUNAJEM/2025_Annual_filed2026-03-29.pdf
+  page: 46
+  quote: Storage rent revenue 19,202,818 12,000,804
+  note: 12.0 (FY2022), 13.4 (FY2023), 12.0 (FY2024), 19.2 (FY2025), 13.1 (9M2025), 21.7 (9M2026).
+- period: FY2022-9M2026
+  driver: Lease payments (principal and interest)
+  value: 21.212511
+  unit: SAR m
+  source: 4162_ALMUNAJEM/2025_Annual_filed2026-03-29.pdf
+  page: 31
+  quote: Payments (21,212,511) (11,864,073)
+  note: 9.68 (FY2022) and 10.08 (FY2023) per the FY2023 lease note p26; 11.86 (FY2024, as re-presented in the FY2025 annual); 21.21 (FY2025); 16.12 (9M2025, 2025 Q3 p12); 26.51 (9M2026, 2026 Q3 p15). Principal in financing 8.59, 8.44, 11.86 (10.07 first reported), 21.21, 14.80, 20.80.
+- period: FY2022-FY2025
+  driver: Short-term lease expense
+  value: 8.256827
+  unit: SAR m
+  source: 4162_ALMUNAJEM/2025_Annual_filed2026-03-29.pdf
+  page: 32
+  quote: Short-term leases (note 25) 8,256,827 3,116,011
+  note: 1.42 (FY2022), 3.23 (FY2023), 3.12 (FY2024), 8.26 (FY2025); under 5% of calculated EBITDA.
+- period: FY2025
+  driver: Lease remeasurement (no gain or loss)
+  value: -15.876679
+  unit: SAR m
+  source: 4162_ALMUNAJEM/2025_Annual_filed2026-03-29.pdf
+  page: 31
+  quote: resulting in a further reduction of 21.1 million in the consolidated statement of financial position.
+  note: One contract cut from 10 to 5 years (-21.1) and two rents updated (+5.3); terminations of 31.1 with equal right-of-use and liability amounts, no profit effect.
+- period: 9M2026
+  driver: New warehouse leases at Agility Logistics Park, Jeddah
+  value: 92.6
+  unit: SAR m
+  source: 4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf
+  page: 16
+  quote: The facility is intended for the storage of food products of all types, pharmaceuticals, medical supplies, and similar items.
+  note: Lease values 33.31 (60 months) and 59.28 (120 months from 1 June 2026); right-of-use additions 103.96 in 9M2026; lease liabilities 169.7 (86.8).
+one_offs:
+- period: FY2022
+  item: Gain on disposal of property, plant and equipment [O-4162-01]
+  amount: 2.161016
+  unit: SAR m
+  pnl_line: Other income (note 23)
+  recurring: false
+  source: 4162_ALMUNAJEM/2023_Annual_filed2024-03-20.pdf
+  page: 37
+  quote: Gain on disposal of property, plant, and equipment * 8,255,740 2,161,016
+- period: FY2022
+  item: Refund of excise tax paid in 2020 [O-4162-02]
+  amount: 2.5
+  unit: SAR m
+  pnl_line: Other income (note 23)
+  recurring: false
+  source: 4162_ALMUNAJEM/2022_Annual_filed2023-03-26.pdf
+  page: 38
+  quote: the Company filed and received an amount of SAR 2.5 million which is related to the refund payment of excise tax in 2020.
+- period: FY2023
+  item: Gain on disposal of property, plant and equipment, including a net gain of SAR 5.5m on insured government compensation for an expropriated Jeddah building [O-4162-03]
+  amount: 8.25574
+  unit: SAR m
+  pnl_line: Other income (note 23)
+  recurring: false
+  source: 4162_ALMUNAJEM/2023_Annual_filed2024-03-20.pdf
+  page: 37
+  quote: the Company booked a net gain of SAR 5.5 million resulting from insured government compensation for a building owned by the Company
+  note: Net book value 2.7; compensation 8.27 (non-cash in FY2023, cash flow p11); 11.1 received in April 2024 (FY2024 annual p36).
+- period: FY2024
+  item: Gain on disposal of property, plant and equipment [O-4162-04]
+  amount: 9.826465
+  unit: SAR m
+  pnl_line: Other income (note 24)
+  recurring: false
+  source: 4162_ALMUNAJEM/2024_Annual_filed2025-03-23.pdf
+  page: 36
+  quote: Gain on disposal of property, plant and equipment * 9,826,465 8,255,740
+- period: FY2025
+  item: Loss on disposal of property, plant and equipment [O-4162-05]
+  amount: 1.159572
+  unit: SAR m
+  pnl_line: Other (loss) income, net (note 27)
+  recurring: false
+  source: 4162_ALMUNAJEM/2025_Annual_filed2026-03-29.pdf
+  page: 47
+  quote: (Loss) Gain on disposal of property, plant and equipment (1,159,572) 9,826,465
+- period: FY2025
+  item: Unrealised gain on short-term investments at fair value through profit or loss [O-4162-06]
+  amount: 0.114552
+  unit: SAR m
+  pnl_line: Other (loss) income, net (note 27)
+  recurring: false
+  source: 4162_ALMUNAJEM/2025_Annual_filed2026-03-29.pdf
+  page: 47
+  quote: Unrealized gain on short-term Investments at (FVTPL) 114,552 -
+- period: 9M2025
+  item: Gain on disposal of property, plant and equipment [O-4162-07]
+  amount: 0.801954
+  unit: SAR m
+  pnl_line: Other income / (expenses), net (note 23)
+  recurring: false
+  source: 4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf
+  page: 26
+  quote: 3,293,226 800,632 3,294,350 801,954
+- period: 9M2026
+  item: Gain on disposal of property, plant and equipment [O-4162-08]
+  amount: 3.29435
+  unit: SAR m
+  pnl_line: Other income / (expenses), net (note 23)
+  recurring: false
+  source: 4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf
+  page: 7
+  quote: Gain on disposal of property, plant, and equipment 23 (3,294,350) (801,954)
+- period: FY2022-9M2026
+  item: Foreign-exchange differences in other income (trade balances; operating, not one-offs)
+  amount: null
+  unit: SAR m
+  pnl_line: Other income
+  recurring: null
+  source: 4162_ALMUNAJEM/2025_Annual_filed2026-03-29.pdf
+  page: 47
+  quote: Foreign currencies (loss) gain (4,309,859) 3,786,265
+  note: +3.25 (FY2022), -1.34 (FY2023), +3.79 (FY2024), -4.31 (FY2025), -4.50 (9M2025), +0.14 (9M2026).
+- period: 9M2026
+  item: Dividends from the Al-Jouf investment at fair value through OCI (face line; inside our operating income; not a one-off, not finance income)
+  amount: 0.875
+  unit: SAR m
+  pnl_line: Dividends from investments at OCI
+  recurring: null
+  source: 4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf
+  page: 5
+  quote: Dividends from investments at OCI - - 875,000 -
+restatements:
+- period_restated: FY2022
+  item: Cost of revenue (and gross profit) - storage costs moved from selling and distribution expenses
+  from: 2390.458132
+  to: 2395.262627
+  unit: SAR m
+  reason: Reclassification in the FY2023 annual (note 31); selling and distribution expenses 257.94 to 253.14; revenue, operating profit and net profit unchanged
+  source: 4162_ALMUNAJEM/2023_Annual_filed2024-03-20.pdf
+  page: 43
+  quote: Increasing of the cost of sales in the Statement of profit or loss and other comprehensive income with an amount of SAR 4,804,495
+- period_restated: FY2024
+  item: Operating cash flow - lease interest paid moved to financing
+  from: 261.010179
+  to: 262.800682
+  unit: SAR m
+  reason: Finance costs paid 10.08 to 8.29 and payments of lease liabilities 10.07 to 11.86 (FY2024 annual p10 against FY2025 annual p11-12); note 35 also reclassified balance-sheet lines (related-party balances, advances to contractors)
+  source: 4162_ALMUNAJEM/2025_Annual_filed2026-03-29.pdf
+  page: 54
+  quote: Certain prior year figures have been reclassified to conform to the current presentation period.
+- period_restated: FY2025
+  item: 31 December 2025 balance sheet re-presented in the 2026 Q3 interim (Al-Jouf stake from fair value through profit or loss to FVOCI)
+  from: 359.395122
+  to: 359.28057
+  unit: SAR m
+  reason: Retained earnings at 31 December 2025 reduced by the 0.11 unrealised gain, shown instead in a fair-value reserve; no metric changes
+  source: 4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf
+  page: 22
+  quote: Based on management’s strategic intention, the related investment was reclassified from profit or loss to fair value through other comprehensive income (FVOCI).
+significant_events:
+- date: '2021-12-20'
+  event: 30% of the shares listed on the Main Market (Tadawul); parent Abdullah Al Ali Almunajem Sons Group holds 69.3%
+  financial_effect: null
+  source: 4162_ALMUNAJEM/2025_Annual_filed2026-03-29.pdf
+  page: 13
+  quote: Since 20 December 2021, 30% of the Company’s shares are listed in Saudi Stock Exchange market (Tadawul).
+- date: '2024'
+  event: First bank borrowings (Murabaha short-term loans 92.0 at end-2024, 325.0 at end-2025, 273.0 at 30 September 2026), for working capital, the associate purchase and the factory
+  financial_effect: 325.0
+  source: 4162_ALMUNAJEM/2025_Annual_filed2026-03-29.pdf
+  page: 44
+  quote: portion was used to finance the establishment of a factory the loans carry interest at commercial rates at SIBOR + 0.8%
+- date: '2025-09-08'
+  event: Saudi Industrial Development Fund loan facility of SAR 97.3m for the Jeddah food factory (36.05 drawn at 30 September 2026; carrying amount 32.59)
+  financial_effect: 32.59
+  source: 4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf
+  page: 23
+  quote: the Group signed a loan agreement with the Saudi Industrial Development Fund, where the value of credit facilities amounted to 97.3 million
+- date: '2026'
+  event: Jeddah food factory under construction; work in progress 167.5 (94.1 at end-2025) with borrowing costs capitalised of 7.3 (2.0)
+  financial_effect: 167.5
+  source: 4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf
+  page: 15
+  quote: construction works for new food factory located in Jeddah with an amount of 167.5 million
+- date: '2026-01-15'
+  event: Seven-year profit-sharing agreement to market and distribute Balady Poultry's products inside and outside Saudi Arabia
+  financial_effect: 200.9
+  source: 4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf
+  page: 20
+  quote: The agreement has a contractual term of seven years.
+- date: '2026-06-07'
+  event: Statutory reserve transferred to a general reserve (extraordinary general assembly)
+  financial_effect: null
+  source: 4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf
+  page: 24
+  quote: approved the transfer of statutory reserve to the general reserve
+- date: '2026'
+  event: Management reports regional geopolitical tensions, with no material impact identified
+  financial_effect: null
+  source: 4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf
+  page: 8
+  quote: the Group has not identified any material impact on its operations, supply chains, or financial position.
+audit_opinion:
+- period: FY2022
+  opinion: Unmodified (KPMG Professional Services); other-matter paragraph that FY2021 was audited by another auditor (unmodified)
+  emphasis_of_matter: none
+  source: 4162_ALMUNAJEM/2022_Annual_filed2023-03-26.pdf
+  page: 2
+- period: FY2023
+  opinion: Unmodified (KPMG); key audit matter revenue recognition
+  emphasis_of_matter: none
+  source: 4162_ALMUNAJEM/2023_Annual_filed2024-03-20.pdf
+  page: 3
+- period: FY2024
+  opinion: Unmodified (KPMG); key audit matter revenue recognition
+  emphasis_of_matter: none
+  source: 4162_ALMUNAJEM/2024_Annual_filed2025-03-23.pdf
+  page: 3
+- period: FY2025
+  opinion: Unmodified (Ernst & Young Professional Services, new auditor; other-matter paragraph on the predecessor's FY2024 audit); key audit matter revenue recognition
+  emphasis_of_matter: none
+  source: 4162_ALMUNAJEM/2025_Annual_filed2026-03-29.pdf
+  page: 3
+- period: 9M2025
+  opinion: Review conclusion unmodified (Ernst & Young); other-matter paragraph on the predecessor's FY2024 audit and 9M2024 review
+  emphasis_of_matter: none
+  source: 4162_ALMUNAJEM/2025_Q3_filed2025-11-09.pdf
+  page: 3
+- period: 9M2026
+  opinion: Review conclusion unmodified (Ernst & Young)
+  emphasis_of_matter: none
+  source: 4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf
+  page: 3
+kpis_in_filings:
+- period: FY2022-9M2026
+  kpi: Branches by commercial registration (legal registrations, not a store or warehouse count)
+  value: 16
+  unit: count
+  source: 4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf
+  page: 8
+  quote: The Company is engaged in wholesale and retail trading in fruits, vegetables, cold and frozen poultry and meat, bottled, food stuff, through its following branches
+  note: 16 registrations listed at 30 September 2026 (Buraydah to Sakaka; three in Riyadh, two in Jeddah); earlier filings print similar lists. No warehouse capacity, selling area, volumes or like-for-like figures are printed.
+special_extractions:
+- item: Bank supplier-finance arrangement inside trade payables (outside DEBT)
+  period: FY2023-9M2026
+  amount: 71.5
+  unit: SAR m
+  source: 4162_ALMUNAJEM/2025_Annual_filed2026-03-29.pdf
+  page: 44
+  quote: Trade Payables include supply chain agreements compatible with Islamic Sharia granted from Saudi local bank during the year ended 31 December 2025
+  note: 128.4 (FY2023, FY2024 annual p34), 169.7 (FY2024), 214.78 (30 Sep 2025, 2025 Q3 p19), 71.5 (FY2025), 121.9 (30 Sep 2026, 2026 Q3 p24). Interest borne by the group 7 (FY2024), 10 (FY2025), 7.94 (9M2025), 4.69 (9M2026); the line it is booked in is not stated.
+- item: Short-term Murabaha deposit at amortised cost (ST_DEP), outside cash
+  period: 9M2025-FY2025
+  amount: 100.0
+  unit: SAR m
+  source: 4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf
+  page: 23
+  quote: During 2025, the Group invested in short- term Murabaha deposits inside the Kingdom of Saudi Arabia with an amount of 100 million.
+  note: Matured 17 February 2026.
+- item: Advance to France Poultry (related party) for future deliveries, cleared in 2026
+  period: FY2025
+  amount: 146.933032
+  unit: SAR m
+  source: 4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf
+  page: 21
+  quote: This amount represents advance payments to France Poultry (a subsidiary to the Parent Company) for future deliveries of goods
+  note: 127.6 at end-2024. Its clearance is the main part of the 139.6 prepayments inflow in 9M2026 operating cash flow (p7).
+open_questions:
+- question: The 9M2026 gross margin rose to 19.9% from 15.2%, all in the first half; the interims (notes, segment note) give no reason. Whether the Balady Poultry agreement or lower purchase costs explain it is not stated.
+  source: 4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf
+  page: 29
+- question: The FY2025 profit fall has no narrative explanation in the annual report's notes; the breakdown in the commentary is ours, line by line.
+  source: 4162_ALMUNAJEM/2025_Annual_filed2026-03-29.pdf
+  page: 9
+- question: The P&L line holding the supplier-finance interest (7.94 in 9M2025, 4.69 in 9M2026) is not stated; it is not in the finance-cost note.
+  source: 4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf
+  page: 25
+- question: Whether the planned Al-Jouf subscription (up to 20.29%) will make Al-Jouf an associate is not yet known.
+  source: 4162_ALMUNAJEM/2026_Q3_filed2026-11-10.pdf
+  page: 22
