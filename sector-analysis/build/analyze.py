@@ -26,6 +26,13 @@ PAIRS = [("FY2023", "FY2022"), ("FY2024", "FY2023"), ("FY2025", "FY2024"), ("9M2
 REVENUE_BASES = {"REV", "REV_M", "TOI"}
 
 
+def _months(x):
+    """Length of a period in months: a whole number, or one decimal for a period that is not a whole number of months
+    (e.g. a transition period after a change from the Hijri to the Gregorian calendar)."""
+    f = float(x)
+    return int(f) if f == int(f) else round(f, 1)
+
+
 def num(x):
     return None if x in ("", None) else float(x)
 
@@ -47,7 +54,7 @@ def main(sectors_json, out_json, *facts_csvs):
         ytd_months, ytd_true = {}, {}
         for r in srows:
             if r["period"].startswith("9M") and str(r.get("period_months") or "").strip() not in ("", "0", "0.0"):
-                mo = int(float(r["period_months"]))
+                mo = _months(r["period_months"])
                 ytd_true[(r["ticker"], r["period"])] = mo
                 if mo != target:
                     ytd_months[(r["ticker"], r["period"])] = mo
@@ -60,7 +67,7 @@ def main(sectors_json, out_json, *facts_csvs):
                         ytd_months[(t0, p0)] = ytd_true[(t0, p0)]
         # short financial years after a year-end change (e.g. SADAFCO FY2023 = 9 months): kept on the company page,
         # left out of sector totals, and growth across them is not meaningful
-        short_fy = {(r["ticker"], r["period"]): int(float(r["period_months"])) for r in srows
+        short_fy = {(r["ticker"], r["period"]): _months(r["period_months"]) for r in srows
                     if r["period"].startswith("FY") and str(r.get("period_months") or "").strip() not in ("", "0", "0.0", "12", "12.0")}
         # balance-sheet amounts at the end of a short year are ordinary point-in-time balances: they stay in sector totals
         # (and serve as opening balances); only the short year's flows are left out

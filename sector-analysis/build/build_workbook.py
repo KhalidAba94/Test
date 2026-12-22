@@ -50,6 +50,13 @@ YTD_END = {}     # ticker -> (day and month, short month) when its year-to-date 
 END_TXT = {"03": ("31 March", "Mar"), "06": ("30 June", "Jun"), "07": ("31 July", "Jul"), "09": ("30 September", "Sep"), "12": ("31 December", "Dec")}
 
 
+def _months(x):
+    """Length of a period in months: a whole number, or one decimal for a period that is not a whole number of months
+    (e.g. a transition period after a change from the Hijri to the Gregorian calendar)."""
+    f = float(x)
+    return int(f) if f == int(f) else round(f, 1)
+
+
 def pdisp(t, p):
     """Period code as shown for a company: a short year-to-date slot is labelled by its true length (6M2026, not 9M2026)."""
     m = SHORT_YTD.get(t)
@@ -498,9 +505,9 @@ def build_company(wb, sector, t, cfg, ds, narr, adj_rows, facts_idx, sheetname, 
     # year-end month: from the FY2025 top-line fact; a company read only from PDFs has no period_end, so config "fy_end" (month) is used
     fy_end = ((facts_idx.get((t, "FY2025", top)) or {}).get("period_end", "")
               or ("2025-%s-31" % cfg["constituents"].get(t, {}).get("fy_end", "12")))
-    ytd_m = {p: int(float((facts_idx.get((t, p, top)) or {}).get("period_months") or 9)) for p in ("9M2025", "9M2026")}
+    ytd_m = {p: _months((facts_idx.get((t, p, top)) or {}).get("period_months") or 9) for p in ("9M2025", "9M2026")}
     # true length of every period column: 9M slots as above; a short financial year (e.g. a 9-month transition year) is annualised too
-    pmon = dict(ytd_m, **{p: int(float((facts_idx.get((t, p, top)) or {}).get("period_months") or 12)) for p in ("FY2022", "FY2023", "FY2024", "FY2025")})
+    pmon = dict(ytd_m, **{p: _months((facts_idx.get((t, p, top)) or {}).get("period_months") or 12) for p in ("FY2022", "FY2023", "FY2024", "FY2025")})
     MON = {"03": "31 Mar", "06": "30 Jun", "07": "31 Jul", "09": "30 Sep", "12": "31 Dec"}
     fye_txt = MON.get(fy_end[5:7], fy_end[5:])
     ytd_txt = (f"2026 YTD column = the {ytd_m['9M2026']} months to {YTD_END[t][0]} 2026 (fiscal year ends {fye_txt}; FY columns = fiscal years shown under the calendar year {'in which they start' if fy_end[5:7] == '06' else 'holding most of their months'}) vs the same months a year earlier; left out of sector 9M totals" if t in YTD_END else

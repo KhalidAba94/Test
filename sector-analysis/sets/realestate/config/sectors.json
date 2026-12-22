@@ -1,0 +1,196 @@
+{
+ "RealEstate": {
+  "template": "corporate",
+  "top_line": "REV",
+  "top_line_name": "Revenue",
+  "profit": "NI_ATTR",
+  "table_metrics": [
+   "REV",
+   "GP",
+   "OPINC",
+   "EBITDA_C",
+   "EBITDA_U",
+   "NI_ATTR",
+   "CFO",
+   "CAPEX",
+   "IP_CAPEX",
+   "FCF",
+   "LEASE_PAY",
+   "FCF_AL",
+   "DEBT",
+   "LEASE_LIAB",
+   "CASH",
+   "NET_DEBT",
+   "TA",
+   "EQ_ATTR"
+  ],
+  "ratios": {
+   "GP_M": [
+    "GP",
+    "REV_M",
+    "Gross margin"
+   ],
+   "EBITDA_M": [
+    "EBITDA_C",
+    "REV_M",
+    "EBITDA margin (calculated)"
+   ],
+   "EBITDA_M_U": [
+    "EBITDA_U",
+    "REV_M",
+    "EBITDA margin excl. identified one-offs"
+   ],
+   "OP_M": [
+    "OPINC",
+    "REV_M",
+    "Operating margin"
+   ],
+   "NET_M": [
+    "NI_ATTR",
+    "REV_M",
+    "Net margin (attributable)"
+   ],
+   "ROE": [
+    "NI_ATTR",
+    "avg:EQ_ATTR",
+    "Return on equity (attributable; YTD annualised)"
+   ],
+   "CAPEX_INT": [
+    "CAPEX_TOT",
+    "REV_M",
+    "Capex incl. investment property / revenue"
+   ],
+   "ND_EBITDA": [
+    "NET_DEBT",
+    "ann:EBITDA_C",
+    "Net debt / EBITDA (x; 9M EBITDA annualised)"
+   ]
+  },
+  "fy2021_balance_only": true,
+  "name": "Real Estate Management & Development",
+  "slug": "realestate",
+  "archive": "RealEstate",
+  "code": "RE",
+  "constituents": {
+   "4020": {
+    "name": "Saudi Real Estate (Al Akaria)",
+    "sub_industry": "Landlord and developer",
+    "short": "Al Akaria",
+    "legal_name": "Saudi Real Estate Company"
+   },
+   "4100": {
+    "name": "Makkah Construction and Development (MCDC)",
+    "sub_industry": "Landlord (let property and hotels)",
+    "short": "MCDC",
+    "legal_name": "Makkah Construction and Development Company",
+    "short_periods": {
+     "FY2022": 6.6
+    },
+    "period_labels": {
+     "FY2021": "13 Jun 2022",
+     "FY2022": "FY2022 (14 Jun–31 Dec 22, 6.6m)"
+    },
+    "period_note": "The company moved from a Hijri to a Gregorian financial year: its statements for 2022 cover 14 June to 31 December 2022 (201 days, 6.6 months), after a year that ended on 13 June 2022 (14 Dhu al-Qi'dah 1443H). FY2022 is that transition period; it is kept on this page and left out of the sector's full-year totals, and growth across it is not meaningful. FY2021 opening balances are at 13 June 2022."
+   },
+   "4150": {
+    "name": "Arriyadh Development (ARDCO)",
+    "sub_industry": "Landlord (centres and markets) and land developer",
+    "short": "ARDCO",
+    "legal_name": "Arriyadh Development Company"
+   },
+   "4220": {
+    "name": "Emaar The Economic City",
+    "sub_industry": "Economic-city and master developer",
+    "short": "Emaar EC",
+    "legal_name": "Emaar The Economic City"
+   },
+   "4230": {
+    "name": "Red Sea International",
+    "sub_industry": "Modular buildings and contracting",
+    "short": "Red Sea",
+    "legal_name": "Red Sea International Company"
+   },
+   "4300": {
+    "name": "Dar Al Arkan Real Estate Development",
+    "sub_industry": "Developer (land and homes for sale)",
+    "short": "Dar Al Arkan",
+    "legal_name": "Dar Al Arkan Real Estate Development Company"
+   },
+   "4310": {
+    "name": "Knowledge Economic City (KEC)",
+    "sub_industry": "Economic-city and master developer",
+    "short": "KEC",
+    "legal_name": "Knowledge Economic City Company"
+   },
+   "4320": {
+    "name": "Alandalus Property",
+    "sub_industry": "Landlord (malls and hotel)",
+    "short": "Alandalus",
+    "legal_name": "Al-Andalus Property Company"
+   },
+   "4321": {
+    "name": "Cenomi Centers",
+    "sub_industry": "Landlord (malls)",
+    "short": "Cenomi Centers",
+    "legal_name": "Arabian Centres Company",
+    "short_periods": {
+     "FY2022": 9
+    },
+    "period_labels": {
+     "FY2021": "31 Mar 2022",
+     "FY2022": "FY2022 (Apr–Dec 22, 9m)"
+    },
+    "period_note": "Year-end changed from 31 March to 31 December: FY2022 is the nine-month transition period April to December 2022, kept on this page and left out of the sector's full-year totals; growth across it is not meaningful. FY2021 opening balances are at 31 March 2022."
+   },
+   "4322": {
+    "name": "Retal Urban Development",
+    "sub_industry": "Developer (land and homes for sale)",
+    "short": "Retal",
+    "legal_name": "Retal Urban Development Company"
+   },
+   "4323": {
+    "name": "Sumou Real Estate",
+    "sub_industry": "Developer (land and homes for sale)",
+    "short": "Sumou",
+    "legal_name": "Sumou Real Estate Company",
+    "former_symbols": [
+     "9511"
+    ]
+   },
+   "4324": {
+    "name": "Banan Real Estate",
+    "sub_industry": "Landlord and developer",
+    "short": "Banan",
+    "legal_name": "Banan Real Estate Company",
+    "former_symbols": [
+     "9519"
+    ]
+   },
+   "4325": {
+    "name": "Umm Al Qura for Development and Construction (Masar)",
+    "sub_industry": "Economic-city and master developer",
+    "short": "Masar",
+    "legal_name": "Umm Al Qura for Development and Construction Company"
+   },
+   "4326": {
+    "name": "Dar Al Majed Real Estate (Almajdiah)",
+    "sub_industry": "Developer (land and homes for sale)",
+    "short": "Almajdiah",
+    "legal_name": "Dar Al Majed Real Estate Company"
+   },
+   "4327": {
+    "name": "Al Ramz Real Estate",
+    "sub_industry": "Developer (land and homes for sale)",
+    "short": "Al Ramz",
+    "legal_name": "Al Ramz Real Estate Company"
+   },
+   "4328": {
+    "name": "Ladun Investment",
+    "sub_industry": "Developer (land and homes for sale)",
+    "short": "Ladun",
+    "legal_name": "Ladun Investment Company"
+   }
+  },
+  "classification_note": "Constituents = the 16 companies the archive files under Real Estate Management & Development, as in its coverage index. Jabal Omar Development (4250) and Taiba Investments (4090) are filed under Consumer Services and are covered in that workbook."
+ }
+}
