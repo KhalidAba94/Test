@@ -374,7 +374,7 @@ confidence_overall: Medium
 data_notes:
   - >-
     Revenue is the printed revenue line (net sales plus rental income of SAR 0.8m in FY2024, SAR 0.3m in FY2025, SAR 2.0m in 9M 2025 and SAR 0.5m in 9M 2026). FY2022
-    and FY2023 have no revenue line; the XBRL had taken cowshed and tower rents (SAR 0.25m a year) as revenue, corrected to nil in stage A. Rents in other income
+    and FY2023 have no revenue line; the XBRL had taken cowshed and tower rents (SAR 0.25m a year) as revenue, corrected to nil from the PDF statements. Rents in other income
     stay outside revenue: SAR 0.25m (FY2022, FY2023), SAR 0.24m (FY2024), SAR 0.88m (FY2025) and the warehouse rent of SAR 0.6m in 9M 2026. FVOCI dividends (SAR 0.30m
     FY2022-FY2023, SAR 0.34m FY2024, SAR 0.32m FY2025) are in operating income, not SHARE_JV or FIN_INC.
   - >-
@@ -384,8 +384,8 @@ data_notes:
     returns are shifted, so the FVTPL gain of SAR 2.5m is printed against sukuk returns and the sukuk return of SAR 1.2m against a fair-value gain on investment property,
     which did not exist in 2025. The same interim's segment note prints the 9M 2025 net loss as SAR 5.2m against SAR 5.8m on the face.
   - >-
-    FV_IP: stage B added the 9M 2026 fair-value gain on investment property (SAR 0.527m; 2026 Q3 p.6, p.8, p.16) as an override, so calculated EBITDA for 9M 2026
-    is SAR 0.12m rather than the SAR 0.64m shown before the rebuild; on that basis we calculate a 9M 2026 calculated EBITDA margin of 0.1% (0.4% before the override)
+    FV_IP: we deduct the 9M 2026 fair-value gain on investment property (SAR 0.527m; 2026 Q3 p.6, p.8, p.16), so calculated EBITDA for 9M 2026
+    is SAR 0.12m rather than the SAR 0.64m before the correction; on that basis we calculate a 9M 2026 calculated EBITDA margin of 0.1% (0.4% before the correction)
     and -SAR 1.2m excluding one-offs. Investment property exists only from 2026, so there is no FV_IP in other periods.
   - >-
     Re-presentations: FY2022 CFO -SAR 4.3m first reported, -SAR 6.6m in the FY2023 annual (movement in amounts due to related parties of SAR 2.3m moved from financing

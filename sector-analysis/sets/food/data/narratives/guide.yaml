@@ -1,0 +1,138 @@
+as_of: 22 December 2026 (filings to 30 September 2026)
+workbook_title: 'Food & Beverages: financial analysis 2022–2026 (22 Saudi listed companies)'
+intro: 'Financial analysis of the 22 Saudi-listed companies in Food & Beverages, for FY2022–FY2025 and the first nine months of 2026: dairy and food (Almarai, SADAFCO, NADEC), edible oils, sugar and foods
+  with Panda supermarkets (Savola), poultry (Tanmiah, Entaj), the four flour millers (First Milling, Modern Mills, Arabian Mills, Fourth Milling), packaged and branded foods (Halwani Bros, Wafrah, Nofoth,
+  Naqi Water), agricultural companies (TADCO, Al-Jouf, Jazadco, Saudi Fisheries, GACO) and holding and investment companies with food businesses (Sinad, Ayyan, Al-Sharqiyah Development). Built from the
+  ''Tadawul Financials'' archive of Saudi Exchange filings (audited annual and reviewed interim statements, and the exchange''s XBRL renderings), with the method used for the Energy, Banks, SEVEN, Telecom,
+  Utilities, Transportation, Commercial & Professional Services, Capital Goods, Materials, Consumer Discretionary Distribution & Retail, Consumer Durables & Apparel, Consumer Services, Media & Entertainment
+  and Consumer Staples Distribution & Retail workbooks: every figure traced to its archive file and PDF page, like-for-like bridges, and one-offs with their tax status.'
+coverage_note: 'File-level checks (company name, period, units, assurance) were done inside every file - see Sources. Every core figure was compared with the PDF statements by an analyst, and every disclosed
+  figure was then searched for on its PDF page (Data sheet: PDF match status and manual check).'
+group_word: sector
+overview_note: 'Notes: (1) Savola was 38.9% of FY2025 revenue and Almarai 32.9%; NADEC 5.3%, SADAFCO 4.5% and Tanmiah 4.0% came next, and the four flour millers together 5.7%. (2) FY2024 calculated EBITDA
+  and profit include Savola''s SAR 11,555m gain on handing its 34.52% Almarai stake to shareholders and NADEC''s SAR 356.5m gain on Arabian Mills; both are one-offs, so use EBITDA excluding identified one-offs
+  to compare years. (3) SADAFCO''s FY2022 (year to 31 March 2023) and FY2023 (nine months) are left out of sector totals, and Entaj has no FY2022 figures. (4) Sinad consolidates Halwani, so Halwani''s figures
+  are counted twice in sector totals (Cross_holdings sheet). (5) Capex includes additions to dairy herds and flocks; Almarai was 66.0% of FY2025 capex. (6) The auditors of TADCO, Saudi Fisheries and Jazadco
+  report material uncertainties on going concern, and Wafrah''s management reports one at 30 September 2026.'
+sections:
+- heading: 'Start here: the five rules behind every number'
+  lines:
+  - Full years (FY2022–FY2025) and the 2026 year-to-date (9M 2026 = 1 January to 30 September) are always shown apart. 9M 2026 is compared only with 9M 2025, never with a full year.
+  - 'Each year uses the latest restated figure: the comparative in the most recent filing that shows that year. Where this differs from what was first reported, the figure is marked R (restated) in the
+    Data sheet and in a cell comment, the originally reported value is shown where the archive holds it, and the Restatements sheet gives the reason.'
+  - 'Sector totals and ratios are built from summed company figures: a sector EBITDA margin is total EBITDA ÷ total revenue, not an average of company margins. Sector totals are sums of the listed companies''
+    reported results, not consolidated sector figures; no company in the sector consolidates another. Block 2 on the sector sheet leaves out the largest company by FY2025 revenue; it is a view without that
+    company, not a consolidated figure.'
+  - 'Sector growth uses a matched sample: only companies with figures in both periods. Each totals block shows how many companies the revenue total covers in each period; a comment names any left out.'
+  - Like-for-like growth separates the existing business from acquisitions, disposals, currency and new capacity. Where the filings do not allow this, it says 'not determinable' instead of guessing.
+- heading: Periods
+  lines:
+  - Compound annual growth (CAGR) 2022–25 = (FY2025 ÷ FY2022)^(1/3) − 1, i.e. three years of compounding. The sector's CAGR uses the companies with figures in every year 2022–2025; a company whose span
+    includes a short year shows its CAGR as 'n.m.'. A 2022–26 CAGR needs full-year 2026 results (expected Feb–Apr 2027) and is not shown.
+  - Growth and CAGR are 'n.m.' (not meaningful) when the starting value is zero, negative or below SAR 10m, or when a profit turns into a loss. Margins are 'n.m.' when revenue is below SAR 10m (e.g. an
+    investment holding with almost no revenue). Return on equity is 'n.m.' when average equity is zero or negative, and net debt / EBITDA is 'n.m.' when (annualised) EBITDA is negative, below SAR 10m or
+    below 1% of revenue.
+  - 9M ratios that divide by a balance-sheet amount (ROE) and net debt ÷ EBITDA are annualised (× 12/9; a short financial year × 12 / its months). Income figures in the tables are never annualised.
+  - All companies report to 31 December; SADAFCO has done so since 2023, when it moved its year-end from 31 March to 31 December, so its FY2022 is the year to 31 March 2023 and its FY2023 the nine months
+    to 31 December 2023. Both are shown on its company page with those labels and left out of sector totals and growth. Modern Mills files no XBRL, so all its figures were read from the PDF statements.
+    The reporting period of every XBRL file was read from inside the file, not from its name; files whose name and content disagree are flagged on the Sources sheet.
+  - The sector is the 22 companies the Saudi Exchange classifies in Food & Beverages at the analysis date (Nofoth moved from Nomu to the Main Market in January 2026). Entaj's first filing is its FY2024
+    annual (it listed on 17 March 2025), so it has no FY2022 figures; FY2022 totals cover 20 companies and FY2023 totals 21. Savola and Almarai make up 72% of FY2025 revenue. Several companies are very
+    small or have stopped most activities (Ayyan, GACO, TADCO, Saudi Fisheries); they are kept in the totals, but their margins and growth rates are not meaningful.
+- heading: Numbers and labels
+  lines:
+  - 'Units: SAR million unless stated. Filings in SAR or SAR ''000 were converted using the rounding level declared in each filing, then checked against the next year''s comparatives to catch unit errors
+    (First Milling''s FY2025 annual and 2026 Q3 XBRL files were read 1,000 times too small; those figures were read from the PDF statements).'
+  - Hover over a figure with a red corner (a cell comment) to see why it is restated, how it was calculated, or which companies a total leaves out. The Data sheet lists every figure with its source file,
+    XBRL row or PDF page, provenance and the checks made against the PDF.
+  - Sector totals and ratios carry a comment naming the companies left out; the 'companies in the total' row and the 'Companies (FY2025)' column give the counts.
+  - 'Provenance (Data sheet and comments): D = disclosed as printed; R = restated comparative from a later filing (the original value is shown); C = calculated by us (formula shown). Figures taken from
+    a PDF where the XBRL file was missing, unreadable or mis-tagged carry the PDF page.'
+  - A blank cell means the figure is not available; missing figures are never filled with zeros or estimates. A true zero (e.g. no borrowings) shows as 0.0. 'n.m.' = not meaningful (see Periods); 'n.a.'
+    = a sector figure (total, growth, ratio, share or concentration) is not shown because the companies that report it make up less than 75% of the sector's FY2025 revenue; 'not determinable' = the filings
+    do not allow a like-for-like step to be measured; 'not assessed' = no bridge entry was made for that step.
+  - Amounts are shown with one decimal (SAR m); the commentary rounds amounts above SAR 100m to whole numbers.
+  - Yellow cells are partial-year (9M) figures.
+- heading: Reading the sector sheet
+  lines:
+  - '1. Totals: summed company figures for the sector, with growth on a matched sample and the 2022–25 CAGR; the ratios below are ratios of the totals.'
+  - '2. Excluding the largest company: the same block without the sector''s largest company by FY2025 revenue (named in the block''s title), so a reader can see whether one company drives the sector.'
+  - '3. Contribution: each company''s share of the sector total, and its contribution to sector growth in percentage points (its change ÷ the sector''s prior-period total); contributions add up to sector
+    growth.'
+  - 'Concentration (HHI): the sum of squared revenue shares × 10,000; above 2,500 is highly concentrated, 10,000 = one company.'
+  - 'YTD change: 9M 2026 against 9M 2025 for the same companies.'
+- heading: Reported vs like-for-like growth
+  lines:
+  - Reported growth − perimeter (acquisitions/disposals) − FX translation − hyperinflation − accounting/presentation changes = organic growth.
+  - Organic growth − revenue from new capacity added in the period = like-for-like growth of the existing business.
+  - Price, tariff and rate changes in the existing business are part of like-for-like growth. They are not treated as non-organic.
+  - The Saudi riyal is pegged to the US dollar, so FX is nil for SAR, USD and Gulf-currency business. It matters for Savola (Egypt, Turkey and other markets), Almarai (Egypt and other countries), SADAFCO
+    (Poland), Halwani and Sinad (Egypt) and Tanmiah's Kuwaiti restaurants. The filings give exchange rates and segment revenue but no constant-currency figures, so the FX step is 'not determinable' for
+    those companies and 'none identified' for the others. Savola's Turkish business was reported under hyperinflation accounting until it became a discontinued operation.
+  - Each adjustment shows its basis (disclosed, calculated, estimated, none identified, not determinable), its source page and a confidence level. 'None identified' means the filings show there was nothing
+    (e.g. a single Saudi entity has no FX step); it is never assumed.
+  - 'New capacity: revenue from new plants, farms, mills and restaurants is separated from the existing business only where the filings give it (for example Naqi''s egg sales, Ayyan''s Business Park rent
+    and Tanmiah''s Kuwaiti restaurants). Most companies print no volumes or capacity, so the step is usually ''not determinable''. Acquisitions (Almarai''s Pure Beverages, Savola''s USCE, First Milling''s
+    Al-Manar and Al-Kenan, Nofoth''s restaurant purchases) and disposals (Savola''s Iran, Sudan and Turkey businesses, Ayyan''s hospitals, TADCO''s Horizon Food) are perimeter steps.'
+- heading: Measures
+  lines:
+  - 'All 22 companies: IFRS revenue; gross profit; operating income on one definition (profit before zakat and tax + finance costs − finance income − share of associates and joint ventures); EBITDA calculated
+    the same way for every company (operating income + depreciation and amortisation including right-of-use assets and bearer biological assets + impairments and write-offs of non-financial assets, from
+    the cash-flow statement, − fair-value gains on investment property); net profit attributable; operating cash flow; capex; investment-property spend; free cash flow = operating cash flow − capex − investment-property
+    spend; borrowings, lease liabilities, cash, short-term bank deposits and net debt (borrowings + lease liabilities − cash − short-term bank deposits).'
+  - 'Biological assets: capex includes cash additions to bearer biological assets (dairy herds, breeding and laying flocks, plantations) and capital advances and long-term prepayments for capital assets
+    printed on their own investing line. Crops and broilers grown through working capital are not capex. Fair-value changes on biological assets and culling losses are part of operations and stay in calculated
+    EBITDA; where they are large, company data notes give EBITDA without them. Where the bearer-asset additions exceed 10% of capex, company data notes give free cash flow without them.'
+  - 'Regulated inputs and prices: the flour millers buy wheat from the General Food Security Authority (GFSA) at SR 180 a tonne and sell bagged flour at prices GFSA sets; poultry and dairy producers receive
+    feed subsidies. Recurring government support is treated as part of operations; one-time grants, compensation and GFSA fines are one-offs.'
+  - 'Finance income is interest-type income only: on bank deposits (term, Murabaha and call deposits), savings accounts and financial assets held at amortised cost, including interest on finance leases
+    and instalment sales. Returns on funds, fair-value results on investments and sukuk held at fair value, and dividends are not finance income; they stay in operating income, and fund and fair-value results
+    are listed as one-offs. Gains on settling put options over minority interests stay in finance income.'
+  - 'Operating income includes items some companies print below their own operating profit (fair-value results on investments, disposal gains, legal provisions). One-offs are removed in ''EBITDA excl. identified
+    one-offs'' and listed in the One_offs register. Whatever their size: disposal gains and losses on property, equipment, investments or businesses, lease terminations and modifications, fair-value results
+    on financial investments and fund units and on derivatives outside hedge relationships, gains on distributing or reclassifying investments in associates and joint ventures, compensation and insurance
+    receipts, settlements, fines and penalties (including GFSA and Competition Authority), legal provisions and their reversals, one-time government grants, and prior-year tax and zakat items booked in
+    operating income. Other items only when the filing calls them non-recurring and they exceed 5% of attributable profit. Inventory provisions and write-downs, expected credit losses (including on guarantees),
+    biological-asset fair-value changes and recurring government support are normal operations. Impairments and write-offs of non-financial assets are already outside EBITDA.'
+  - 'Foreign exchange: differences on borrowings inside finance costs stay outside operating income; differences inside operating income are one-offs only where the filing shows they arise on financing
+    balances, otherwise they stay in EBITDA and company pages give the amount.'
+  - 'Debt: borrowings include loans from government funds (Agricultural Development Fund, SIDF), bank-funded supplier finance shown inside borrowings and letters of credit owed to banks. Supplier finance
+    shown in trade payables, instalments owed to equipment suppliers and financial guarantees given for others are outside borrowings; company data notes give them.'
+  - Operating cash flow is as reported. Companies differ on whether interest paid sits in operating or financing cash flow; lease payments are financing cash flows under IFRS 16, so free cash flow is before
+    lease payments. Company data notes give lease payments and free cash flow after them where leases are large.
+  - 'Cross-holdings: sector totals are simple sums of the listed companies. Sinad consolidates Halwani (about 55%), so Halwani''s figures are counted twice; Savola equity-accounted 34.52% of Almarai until
+    December 2024, and NADEC equity-accounted part of Arabian Mills until October 2024, so their shares of profit are counted twice in attributable profit. The Cross_holdings sheet gives the amounts by
+    year.'
+  - Operating measures (tonnes milled, litres sold, herd and flock sizes, outlets) are printed by only a few companies, so price and volume cannot be separated for the sector; company pages use the segment
+    and product splits the filings give instead.
+- heading: How the figures were checked
+  lines:
+  - 'Stage 1, by analysts: every core figure of every company and period was compared with the audited or reviewed PDF statements, page by page (1,160 checks, about 140 per company). Scanned pages were
+    read by OCR and checked against printed subtotals or by eye. 697 matched as they were, 109 were corrected and 168 added where the exchange''s XBRL file was wrong or missing, and 186 were ''not applicable''
+    or ''not printed'' for that company (e.g. no gross profit line). Each correction cites its file and page (Data sheet).'
+  - 'Stage 2, automatic: every disclosed figure (986) was searched for on its PDF page, including the OCR text of scanned pages, and the line it was found on was compared with the figure''s label. Of the
+    308 calculated figures, 308 were recomputed from their inputs and all reproduce.'
+  - 'Stage 3, manual: the 423 figures the search could not place, or found on a line with a different label, were matched to the stage 1 page checks: 421 confirmed and 2 accepted limitations, listed below.'
+  - 'Accepted limitations: SADAFCO''s FY2022 (year to 31 March 2023) rests on its XBRL file only, as the archive holds no PDF or audit report for that year; it is shown on the company page and left out
+    of sector totals. Almarai''s nine-month interims print only net finance cost, so its 9M finance cost and finance income are the XBRL split, which adds up to the printed net line. Wafrah''s nine-month
+    interims do not print finance income, so its 9M finance income is blank and its 9M operating income includes it. Ayyan''s and Jazadco''s depreciation for some periods includes businesses later shown
+    as discontinued, which their cash flow statements do not split. Every other figure is printed in, or calculated from, a PDF statement in the archive.'
+  - Calculated figures (operating income, EBITDA, free cash flow, net debt, ratios) are recomputed from their inputs; sector totals and ratios on the sector sheet are live Excel formulas over the company
+    figures and were checked against an independent calculation.
+- heading: Confidence
+  lines:
+  - 'High: company-disclosed amount or simple arithmetic on audited/reviewed figures.'
+  - 'Medium: disclosed inputs combined with one stated assumption.'
+  - 'Low: proxies or management commentary without amounts.'
+  - 'Not determinable: disclosure is insufficient, so no number is shown.'
+- heading: Codes used in the Data, Sources and Coverage sheets
+  lines:
+  - 'Provenance: D = disclosed as printed in the filing used; R = restated comparative from a later filing; C = calculated by us (formula in ''location'').'
+  - 'PDF match status / how traced: text_statement or text_other = the value was found on a text page of the PDF (statement page or a note); ocr_statement or ocr_other = found on an image page by OCR; pdf_override_confirmed
+    = the value was taken from the PDF page and found there again; pdf_override_page = taken from the PDF page, not re-found by search (e.g. a sum of printed lines); components_found = a sum whose parts
+    were all found; later_filing = printed as a comparative in a later filing; calculated_ok = a calculated figure recomputed from its inputs; too_small or not_found = not placed by the search (then confirmed
+    by hand, see the next column).'
+  - 'Manual check: confirmed (p. X of file) = the value was compared with that page by an analyst; confirmed_components = the parts were compared; confirmed_nil = the page shows no such item; accepted_limitation
+    = no PDF in the archive presents the figure (XBRL only).'
+  - 'Sources status: used = the file was read and used; used-with-flag = used, with a note (e.g. scanned pages or a name not found in the text layer); flagged = the exchange''s label or symbol differs from
+    the file''s own content, explained in read_note.'

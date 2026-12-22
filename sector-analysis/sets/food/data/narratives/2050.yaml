@@ -229,7 +229,7 @@ profit_and_margin:
     period: FY2022
     amount_sar_m: 2.377
     direction: gain
-    line: Finance income as printed; moved into our operating income by override (not interest income)
+    line: Finance income as printed; moved into our operating income (not interest income)
     source: 2050_SAVOLA_GROUP/2023_Annual_filed2024-03-26.pdf p.86
     tax_nci: 'Zakat or tax effect and minority share not disclosed: not determinable, profit kept as reported'
   - item: Gain on sale of assets and liabilities classified as held for sale (Morocco subsidiary and United Edible Oils)
@@ -418,11 +418,11 @@ what_it_means:
     SAR 69.5m other income line contains; commodity-futures results that swing between years.
 confidence_overall: Medium
 data_notes:
-- 'Stage B overrides (sector rule: DA_CF and IMPAIR_CF exclude discontinued operations where the filing prints the split): FY2023 DA_CF 1,123.1 to 1,064.6
+- 'Corrections (DA_CF and IMPAIR_CF exclude discontinued operations where the filing prints the split): FY2023 DA_CF 1,123.1 to 1,064.6
   and IMPAIR_CF -111.9 to -130.2 (FY2024 annual p.10, p.93, p.97); FY2024 DA_CF 1,155.0 to 1,099.9 and IMPAIR_CF 390.4 to 386.4 (FY2025 annual p.91); FY2025
   DA_CF 1,198.4 to 1,190.0 (FY2025 annual p.90); 9M2025 DA_CF 906.5 to 899.0 (2026 Q3 p.29, read by OCR). FY2022 FIN_INC 75.2 to 72.8 (commission on deposits
   only; the 2.4 commodity-futures gain moved into operating income, FY2023 annual p.86) and FY2022 IMPAIR_CF -65.2 to -41.3 (software write-off of 23.9
-  added; FY2023 annual p.13, FY2022 annual note 35.1 p.83). Calculated EBITDA moves accordingly (FY2023 2,296 against 2,373 before the patch).'
+  added; FY2023 annual p.13, FY2022 annual note 35.1 p.83). Calculated EBITDA moves accordingly (FY2023 2,296 against 2,373 before the correction).'
 - 'Calculated EBITDA with and without one-offs (we calculate): FY2022 2,074 and 2,039; FY2023 2,296 and 2,315; FY2024 13,479 and 2,072 (the Almarai gain
   of 11,554.7 and the USCE loss of 139.0 dominate); FY2025 2,300 and 2,298; 9M2025 1,777 and 1,796; 9M2026 1,849 and 1,862. EBITDA margin excluding one-offs:
   7.3%, 9.6%, 9.0%, 8.8%, 9.2% and 9.2%.'
@@ -454,7 +454,7 @@ data_notes:
   Ministry of Finance sukuk in investments at amortised cost (665.2). FY2021 CASH 787.4 is calculated. The MOF sukuk (524.8 at FY2025) is outside CASH and
   ST_DEP.'
 - DEBT is current plus non-current loans and borrowings including overdrafts and accrued financial charges; FY2023 as restated in the FY2024 annual includes
-  56.8 of accrued financial charges. The exchange XBRL carried only the non-current line, so stage A rebuilt DEBT from the statements.
+  56.8 of accrued financial charges. The exchange XBRL carried only the non-current line, so DEBT is taken from the statements.
 - 'SHARE_JV is as printed (share of results of equity-accounted investees, net of zakat and tax): 660.6, 718.8, 808.6, 51.8; 9M 30.9 and 30.3. Almarai''s
   share of profit and total comprehensive income inside it: 439.3 (FY2022), 728.7 (FY2023), 658.0 (FY2024 to 12 December). Investments segment profit: 470.9,
   376.7, 11,593.7, 282.2; 9M 362.5 and 13.2.'
