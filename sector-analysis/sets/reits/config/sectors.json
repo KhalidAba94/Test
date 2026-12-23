@@ -83,7 +83,123 @@
     "name": "Derayah REIT",
     "sub_industry": "Diversified",
     "short": "Derayah",
-    "legal_name": "Derayah REIT Fund"
+    "legal_name": "Derayah REIT Fund",
+    "linked_tables": [
+     {
+      "title": "Distributions: from the amount recorded to cash paid (SAR m)",
+      "first": "",
+      "cols": [
+       "FY2024",
+       "H1 2025",
+       "FY2025",
+       "H1 2026"
+      ],
+      "rows": [
+       {
+        "label": "Distributions recorded in the period",
+        "cells": [
+         "={4339-FY2024-DIST_REC}",
+         "={4339-9M2025-DIST_REC}",
+         "={4339-FY2025-DIST_REC}",
+         "={4339-9M2026-DIST_REC}"
+        ],
+        "src": "Statement of changes in net assets",
+        "fmt": "num3"
+       },
+       {
+        "label": "  plus accrued dividend at the start",
+        "cells": [
+         "none printed",
+         "={4339-FY2024-DIST_PAYABLE}",
+         "={4339-FY2024-DIST_PAYABLE}",
+         "={4339-FY2025-DIST_PAYABLE}"
+        ],
+        "src": "2025_Annual_filed2026-03-30.pdf p.8, 32",
+        "fmt": "num3"
+       },
+       {
+        "label": "  less accrued dividend at the end",
+        "cells": [
+         "={4339-FY2024-DIST_PAYABLE}",
+         "={4339-9M2025-DIST_PAYABLE}",
+         "={4339-FY2025-DIST_PAYABLE}",
+         "none printed"
+        ],
+        "src": "Published_H1_2025_reviewed_statements.pdf p.4; 2025_Annual_filed2026-03-30.pdf p.8",
+        "fmt": "num3"
+       },
+       {
+        "label": "Cash paid, worked out",
+        "cells": [
+         "={r0c0}-{r2c0}",
+         "={r0c1}+{r1c1}-{r2c1}",
+         "={r0c2}+{r1c2}-{r2c2}",
+         "={r0c3}+{r1c3}"
+        ],
+        "bold": true,
+        "src": "Sum of the lines above",
+        "fmt": "num3"
+       },
+       {
+        "label": "Reported financing line",
+        "cells": [
+         "={4339-FY2024-DIST_PAID}",
+         "={4339-9M2025-DIST_PAID}",
+         "={4339-FY2025-DIST_PAID}",
+         "={4339-9M2026-DIST_PAID}"
+        ],
+        "src": "Cash flow statement: equal to the amount recorded in every period",
+        "fmt": "num3"
+       },
+       {
+        "label": "Difference, carried in operating cash flow",
+        "cells": [
+         "={r3c0}-{r4c0}",
+         "={r3c1}-{r4c1}",
+         "={r3c2}-{r4c2}",
+         "={r3c3}-{r4c3}"
+        ],
+        "bold": true,
+        "src": "Plus = paid on top of the financing line",
+        "fmt": "num3"
+       },
+       {
+        "label": "Memo: accrued expenses and other liabilities, change in operating cash flow",
+        "cells": [
+         12.215117,
+         -11.209534,
+         -12.075623,
+         1.822036
+        ],
+        "src": "2025_Annual_filed2026-03-30.pdf p.11; Published_H1_2026_reviewed_statements.pdf p.7",
+        "fmt": "num3"
+       },
+       {
+        "label": "  of which change in accrued expenses",
+        "cells": [
+         "",
+         "=5.217481-8.911642",
+         "=4.427505-8.911642",
+         ""
+        ],
+        "fmt": "num3",
+        "src": "Balance sheets: Published_H1_2025_reviewed_statements.pdf p.4; 2025_Annual_filed2026-03-30.pdf p.8"
+       },
+       {
+        "label": "  of which change in the accrued dividend",
+        "cells": [
+         "",
+         "={r2c1}-{r1c1}",
+         "={r2c2}-{r1c2}",
+         ""
+        ],
+        "fmt": "num3",
+        "src": "From the lines above"
+       }
+      ],
+      "note": "The operating line is the sum of the two balance-sheet movements in both periods, so the settlement of the accrued dividend is inside operating cash flow and not in the financing line. The financing line is therefore shown as reported and not called cash paid."
+     }
+    ]
    },
    "4340": {
     "name": "Al Rajhi REIT",
@@ -567,7 +683,7 @@
       "bold": true
      },
      {
-      "label": "Distributions paid in cash",
+      "label": "Distributions: reported financing line (cash flow statements)",
       "metric": "DIST_PAID"
      },
      {
@@ -576,7 +692,7 @@
       "bold": true
      },
      {
-      "label": "Distributions paid / cash flow after finance costs and leases",
+      "label": "Reported financing line / cash flow after finance costs and leases",
       "num": "DIST_PAID",
       "den": "CFO_AFL",
       "fmt": "pct"
@@ -590,7 +706,7 @@
       "metric": "DISP_PROC"
      }
     ],
-    "note": "Distributions paid here are the payments of the half-year, mostly for earlier quarters. Finance costs and lease payments are deducted once at every fund, wherever it shows them."
+    "note": "The distributions are the financing lines as reported, mostly for earlier quarters; they are reconciled to cash in the tables below. Finance costs and lease payments are deducted once at every fund, wherever it shows them."
    },
    {
     "title": "Borrowings, cash and net debt, the same 19 funds at every date (SAR m)",
@@ -649,11 +765,11 @@
       "bold": true
      },
      {
-      "label": "Distributions printed as paid in the cash flow statements",
+      "label": "Distributions: reported financing line (cash flow statements)",
       "metric": "DIST_PAID"
      },
      {
-      "label": "  of which not yet paid at year end (minus = earlier amounts paid)",
+      "label": "  of which added to the balance owed (minus = earlier amounts settled)",
       "metric": "DIST_OWED",
       "na": [
        "FY2022"
@@ -696,13 +812,13 @@
       "fmt": "pct"
      },
      {
-      "label": "Distributions printed as paid / cash flow after finance costs and leases",
+      "label": "Reported financing line / cash flow after finance costs and leases",
       "num": "DIST_PAID",
       "den": "CFO_AFL",
       "fmt": "pct"
      }
     ],
-    "note": "Within each year every line covers the same funds; the number of funds changes between years and is printed above. Derayah and Jadwa REIT Saudi print the distributions declared as paid and carry the unpaid part in operating cash flow; for FY2022 the unpaid part is not known, because Jadwa REIT Saudi's opening balance is not printed."
+    "note": "Within each year every line covers the same funds; the number of funds changes between years and is printed above. Derayah and Jadwa REIT Saudi print the distributions declared in this line and carry the change in the balance owed to unitholders in operating cash flow; so does Jadwa REIT Al Haramain, for small amounts. For FY2022 the balance movement is not known, because Jadwa REIT Saudi's opening balance is not printed."
    },
    {
     "title": "Half-year distributions against cash, matched funds (SAR m)",
@@ -724,7 +840,7 @@
       "bold": true
      },
      {
-      "label": "Distributions paid in cash in the half-year",
+      "label": "Distributions: reported financing line (cash flow statements)",
       "metric": "DIST_PAID"
      },
      {
@@ -762,13 +878,13 @@
       "fmt": "pct"
      },
      {
-      "label": "Distributions paid / cash flow after finance costs and leases",
+      "label": "Reported financing line / cash flow after finance costs and leases",
       "num": "DIST_PAID",
       "den": "CFO_AFL",
       "fmt": "pct"
      }
     ],
-    "note": "Aljazira pays once a year; Alistithmar had not announced an amount for H1 2026. The sector table shows all announced amounts, which are not matched (18 funds in H1 2025, 17 in H1 2026). Bonyan's amounts cover November to April, not January to June."
+    "note": "The financing line is shown as reported. It is not called cash paid, because it does not reconcile to cash at every fund: see the two reconciliation tables below. Aljazira pays once a year; Alistithmar had not announced an amount for H1 2026. The sector table shows all announced amounts, which are not matched (18 funds in H1 2025, 17 in H1 2026). Bonyan's amounts cover November to April, not January to June."
    },
    {
     "title": "Property bought with cash, and property acquired without cash (SAR m)",
@@ -828,6 +944,292 @@
    ]
   },
   "linked_tables": [
+   {
+    "title": "H1 2025: distributions recorded, cash paid and the reported financing line (SAR m)",
+    "first": "Fund",
+    "cols": [
+     "Recorded in net assets",
+     "plus owed at 31 Dec 2024",
+     "less owed at 30 Jun 2025",
+     "less set off against rent",
+     "Cash paid, worked out",
+     "Reported financing line",
+     "Difference"
+    ],
+    "rows": [
+     {
+      "label": "Derayah REIT",
+      "cells": [
+       "={4339-9M2025-DIST_REC}",
+       "={4339-FY2024-DIST_PAYABLE}",
+       "={4339-9M2025-DIST_PAYABLE}",
+       "",
+       "={r0c0}+{r0c1}-{r0c2}",
+       "={4339-9M2025-DIST_PAID}",
+       "={r0c4}-{r0c5}"
+      ],
+      "src": "DOES NOT RECONCILE. The financing line repeats the amount recorded. The fall in the accrued dividend (7.515) is inside operating cash flow: accrued expenses and other liabilities -11.210 = -3.694 of expenses and -7.515 of dividends. Published_H1_2025_reviewed_statements.pdf p.4, 6, 7",
+      "fmt": "num3"
+     },
+     {
+      "label": "Jadwa REIT Saudi",
+      "cells": [
+       "={4342-9M2025-DIST_REC}",
+       "={4342-FY2024-DIST_PAYABLE}",
+       "not printed",
+       "",
+       "not determinable",
+       "={4342-9M2025-DIST_PAID}",
+       "not determinable"
+      ],
+      "src": "The line equals the amount recorded. The balance owed at 30 June 2025 is not printed in the documents held, so cash paid cannot be worked out",
+      "fmt": "num3"
+     },
+     {
+      "label": "SEDCO Capital REIT",
+      "cells": [
+       "={4344-9M2025-DIST_REC}",
+       "={4344-FY2024-DIST_PAYABLE}",
+       "={4344-9M2025-DIST_PAYABLE}",
+       "",
+       "={r2c0}+{r2c1}-{r2c2}",
+       "={4344-9M2025-DIST_PAID}",
+       "={r2c4}-{r2c5}"
+      ],
+      "src": "Reconciles. The balance owed has its own line on the balance sheet",
+      "fmt": "num3"
+     },
+     {
+      "label": "Al Rajhi REIT",
+      "cells": [
+       "={4340-9M2025-DIST_REC}",
+       "none printed",
+       "none printed",
+       "={4340-9M2025-DIST_NONCASH}",
+       "={r3c0}-{r3c3}",
+       "={4340-9M2025-DIST_PAID}",
+       "={r3c4}-{r3c5}"
+      ],
+      "src": "Reconciles after the amount set off against rent",
+      "fmt": "num3"
+     },
+     {
+      "label": "Alkhabeer REIT",
+      "cells": [
+       "={4348-9M2025-DIST_REC}",
+       "={4348-FY2024-DIST_PAYABLE}",
+       "={4348-9M2025-DIST_PAYABLE}",
+       "={4348-9M2025-DIST_NONCASH}",
+       "={r4c0}+{r4c1}-{r4c2}-{r4c3}",
+       "={4348-9M2025-DIST_PAID}",
+       "={r4c4}-{r4c5}"
+      ],
+      "src": "Reconciles. One quarter's distribution is owed at each date",
+      "fmt": "num3"
+     },
+     {
+      "label": "Jadwa REIT Al Haramain",
+      "cells": [
+       "={4332-9M2025-DIST_REC}",
+       "={4332-FY2024-DIST_PAYABLE}",
+       "={4332-9M2025-DIST_PAYABLE}",
+       "",
+       "={r5c0}+{r5c1}-{r5c2}",
+       "={4332-9M2025-DIST_PAID}",
+       "={r5c4}-{r5c5}"
+      ],
+      "src": "Small difference: the change in the balance owed is inside operating cash flow",
+      "fmt": "num3"
+     },
+     {
+      "label": "Alinma Retail REIT",
+      "cells": [
+       "={4345-9M2025-DIST_REC}",
+       "={4345-FY2024-DIST_PAYABLE}",
+       "={4345-9M2025-DIST_PAYABLE}",
+       "",
+       "={r6c0}+{r6c1}-{r6c2}",
+       "={4345-9M2025-DIST_PAID}",
+       "={r6c4}-{r6c5}"
+      ],
+      "src": "Reconciles",
+      "fmt": "num3"
+     },
+     {
+      "label": "The other 12 funds",
+      "cells": [
+       "={4330-9M2025-DIST_REC}+{4331-9M2025-DIST_REC}+{4333-9M2025-DIST_REC}+{4334-9M2025-DIST_REC}+{4335-9M2025-DIST_REC}+{4336-9M2025-DIST_REC}+{4337-9M2025-DIST_REC}+{4338-9M2025-DIST_REC}+{4346-9M2025-DIST_REC}+{4347-9M2025-DIST_REC}+{4349-9M2025-DIST_REC}+{4350-9M2025-DIST_REC}",
+       "none printed",
+       "none printed",
+       "",
+       "={r7c0}",
+       "={4330-9M2025-DIST_PAID}+{4331-9M2025-DIST_PAID}+{4333-9M2025-DIST_PAID}+{4334-9M2025-DIST_PAID}+{4335-9M2025-DIST_PAID}+{4336-9M2025-DIST_PAID}+{4337-9M2025-DIST_PAID}+{4338-9M2025-DIST_PAID}+{4346-9M2025-DIST_PAID}+{4347-9M2025-DIST_PAID}+{4349-9M2025-DIST_PAID}+{4350-9M2025-DIST_PAID}",
+       "={r7c4}-{r7c5}"
+      ],
+      "src": "The line equals the amount recorded at each of them, and none prints a balance owed to unitholders",
+      "fmt": "num3"
+     },
+     {
+      "label": "All 19 funds",
+      "cells": [
+       "={4330-9M2025-DIST_REC}+{4331-9M2025-DIST_REC}+{4333-9M2025-DIST_REC}+{4334-9M2025-DIST_REC}+{4335-9M2025-DIST_REC}+{4336-9M2025-DIST_REC}+{4337-9M2025-DIST_REC}+{4338-9M2025-DIST_REC}+{4346-9M2025-DIST_REC}+{4347-9M2025-DIST_REC}+{4349-9M2025-DIST_REC}+{4350-9M2025-DIST_REC}+{4339-9M2025-DIST_REC}+{4342-9M2025-DIST_REC}+{4344-9M2025-DIST_REC}+{4340-9M2025-DIST_REC}+{4348-9M2025-DIST_REC}+{4332-9M2025-DIST_REC}+{4345-9M2025-DIST_REC}",
+       "",
+       "",
+       "={4340-9M2025-DIST_NONCASH}+{4348-9M2025-DIST_NONCASH}",
+       "",
+       "={4330-9M2025-DIST_PAID}+{4331-9M2025-DIST_PAID}+{4333-9M2025-DIST_PAID}+{4334-9M2025-DIST_PAID}+{4335-9M2025-DIST_PAID}+{4336-9M2025-DIST_PAID}+{4337-9M2025-DIST_PAID}+{4338-9M2025-DIST_PAID}+{4346-9M2025-DIST_PAID}+{4347-9M2025-DIST_PAID}+{4349-9M2025-DIST_PAID}+{4350-9M2025-DIST_PAID}+{4339-9M2025-DIST_PAID}+{4342-9M2025-DIST_PAID}+{4344-9M2025-DIST_PAID}+{4340-9M2025-DIST_PAID}+{4348-9M2025-DIST_PAID}+{4332-9M2025-DIST_PAID}+{4345-9M2025-DIST_PAID}",
+       ""
+      ],
+      "src": "Reported financing line. The cash paid has no sector total, because one fund does not reconcile and one cannot be worked out",
+      "fmt": "num3",
+      "bold": true
+     }
+    ],
+    "note": "Derayah: SAR 18.040m recorded + SAR 7.591m owed at end-2024 - SAR 0.076m owed at 30 June 2025 = SAR 25.555m of cash paid, SAR 7.515m more than the financing line. That amount lowered operating cash flow of the half-year, as the H1 2025 statements show to the riyal. This is why the lines above are called the reported financing line."
+   },
+   {
+    "title": "H1 2026: distributions recorded, cash paid and the reported financing line (SAR m)",
+    "first": "Fund",
+    "cols": [
+     "Recorded in net assets",
+     "plus owed at 31 Dec 2025",
+     "less owed at 30 Jun 2026",
+     "less set off against rent",
+     "Cash paid, worked out",
+     "Reported financing line",
+     "Difference"
+    ],
+    "rows": [
+     {
+      "label": "Derayah REIT",
+      "cells": [
+       "={4339-9M2026-DIST_REC}",
+       "={4339-FY2025-DIST_PAYABLE}",
+       "none printed",
+       "",
+       "={r0c0}+{r0c1}",
+       "={4339-9M2026-DIST_PAID}",
+       "={r0c4}-{r0c5}"
+      ],
+      "src": "Reconciles. The balance sheet shows no accrued dividend at either date. Published_H1_2026_reviewed_statements.pdf p.4, 6, 7",
+      "fmt": "num3"
+     },
+     {
+      "label": "Jadwa REIT Saudi",
+      "cells": [
+       "={4342-9M2026-DIST_REC}",
+       "={4342-FY2025-DIST_PAYABLE}",
+       "={4342-9M2026-DIST_PAYABLE}",
+       "",
+       "={r1c0}+{r1c1}-{r1c2}",
+       "={4342-9M2026-DIST_PAID}",
+       "={r1c4}-{r1c5}"
+      ],
+      "src": "Reconciles: the line is already the cash paid. The 0.200 added to the balance owed is printed apart as a non-cash item and is not deducted again. Published_H1_2026_reviewed_statements.pdf p.6, 7, 18",
+      "fmt": "num3"
+     },
+     {
+      "label": "SEDCO Capital REIT",
+      "cells": [
+       "={4344-9M2026-DIST_REC}",
+       "={4344-FY2025-DIST_PAYABLE}",
+       "={4344-9M2026-DIST_PAYABLE}",
+       "",
+       "={r2c0}+{r2c1}-{r2c2}",
+       "={4344-9M2026-DIST_PAID}",
+       "={r2c4}-{r2c5}"
+      ],
+      "src": "Reconciles. The balance owed has its own line on the balance sheet",
+      "fmt": "num3"
+     },
+     {
+      "label": "Al Rajhi REIT",
+      "cells": [
+       "={4340-9M2026-DIST_REC}",
+       "none printed",
+       "none printed",
+       "={4340-9M2026-DIST_NONCASH}",
+       "={r3c0}-{r3c3}",
+       "={4340-9M2026-DIST_PAID}",
+       "={r3c4}-{r3c5}"
+      ],
+      "src": "Reconciles after the amount set off against rent",
+      "fmt": "num3"
+     },
+     {
+      "label": "Alkhabeer REIT",
+      "cells": [
+       "={4348-9M2026-DIST_REC}",
+       "={4348-FY2025-DIST_PAYABLE}",
+       "={4348-9M2026-DIST_PAYABLE}",
+       "={4348-9M2026-DIST_NONCASH}",
+       "={r4c0}+{r4c1}-{r4c2}-{r4c3}",
+       "={4348-9M2026-DIST_PAID}",
+       "={r4c4}-{r4c5}"
+      ],
+      "src": "Reconciles. One quarter's distribution is owed at each date",
+      "fmt": "num3"
+     },
+     {
+      "label": "Jadwa REIT Al Haramain",
+      "cells": [
+       "={4332-9M2026-DIST_REC}",
+       "={4332-FY2025-DIST_PAYABLE}",
+       "={4332-9M2026-DIST_PAYABLE}",
+       "",
+       "={r5c0}+{r5c1}-{r5c2}",
+       "={4332-9M2026-DIST_PAID}",
+       "={r5c4}-{r5c5}"
+      ],
+      "src": "Small difference: the change in the balance owed is inside operating cash flow",
+      "fmt": "num3"
+     },
+     {
+      "label": "Alinma Retail REIT",
+      "cells": [
+       "={4345-9M2026-DIST_REC}",
+       "={4345-FY2025-DIST_PAYABLE}",
+       "not printed",
+       "",
+       "not determinable",
+       "={4345-9M2026-DIST_PAID}",
+       "not determinable"
+      ],
+      "src": "The line equals the amount recorded; the balance owed at end-2025 was only 0.055",
+      "fmt": "num3"
+     },
+     {
+      "label": "The other 12 funds",
+      "cells": [
+       "={4330-9M2026-DIST_REC}+{4331-9M2026-DIST_REC}+{4333-9M2026-DIST_REC}+{4334-9M2026-DIST_REC}+{4335-9M2026-DIST_REC}+{4336-9M2026-DIST_REC}+{4337-9M2026-DIST_REC}+{4338-9M2026-DIST_REC}+{4346-9M2026-DIST_REC}+{4347-9M2026-DIST_REC}+{4349-9M2026-DIST_REC}+{4350-9M2026-DIST_REC}",
+       "none printed",
+       "none printed",
+       "",
+       "={r7c0}",
+       "={4330-9M2026-DIST_PAID}+{4331-9M2026-DIST_PAID}+{4333-9M2026-DIST_PAID}+{4334-9M2026-DIST_PAID}+{4335-9M2026-DIST_PAID}+{4336-9M2026-DIST_PAID}+{4337-9M2026-DIST_PAID}+{4338-9M2026-DIST_PAID}+{4346-9M2026-DIST_PAID}+{4347-9M2026-DIST_PAID}+{4349-9M2026-DIST_PAID}+{4350-9M2026-DIST_PAID}",
+       "={r7c4}-{r7c5}"
+      ],
+      "src": "The line equals the amount recorded at each of them, and none prints a balance owed to unitholders",
+      "fmt": "num3"
+     },
+     {
+      "label": "All 19 funds",
+      "cells": [
+       "={4330-9M2026-DIST_REC}+{4331-9M2026-DIST_REC}+{4333-9M2026-DIST_REC}+{4334-9M2026-DIST_REC}+{4335-9M2026-DIST_REC}+{4336-9M2026-DIST_REC}+{4337-9M2026-DIST_REC}+{4338-9M2026-DIST_REC}+{4346-9M2026-DIST_REC}+{4347-9M2026-DIST_REC}+{4349-9M2026-DIST_REC}+{4350-9M2026-DIST_REC}+{4339-9M2026-DIST_REC}+{4342-9M2026-DIST_REC}+{4344-9M2026-DIST_REC}+{4340-9M2026-DIST_REC}+{4348-9M2026-DIST_REC}+{4332-9M2026-DIST_REC}+{4345-9M2026-DIST_REC}",
+       "",
+       "",
+       "={4340-9M2026-DIST_NONCASH}+{4348-9M2026-DIST_NONCASH}",
+       "",
+       "={4330-9M2026-DIST_PAID}+{4331-9M2026-DIST_PAID}+{4333-9M2026-DIST_PAID}+{4334-9M2026-DIST_PAID}+{4335-9M2026-DIST_PAID}+{4336-9M2026-DIST_PAID}+{4337-9M2026-DIST_PAID}+{4338-9M2026-DIST_PAID}+{4346-9M2026-DIST_PAID}+{4347-9M2026-DIST_PAID}+{4349-9M2026-DIST_PAID}+{4350-9M2026-DIST_PAID}+{4339-9M2026-DIST_PAID}+{4342-9M2026-DIST_PAID}+{4344-9M2026-DIST_PAID}+{4340-9M2026-DIST_PAID}+{4348-9M2026-DIST_PAID}+{4332-9M2026-DIST_PAID}+{4345-9M2026-DIST_PAID}",
+       ""
+      ],
+      "src": "Reported financing line. The cash paid has no sector total, because the balance owed at one fund is not printed",
+      "fmt": "num3",
+      "bold": true
+     }
+    ],
+    "note": "Where every balance is printed the line equals the cash paid, within SAR 0.002m. The growth of 7.47% in the matched table is a different measure: distributions attributed to the half-year, whenever paid."
+   },
    {
     "title": "Three measures of leverage by fund at 30 June 2026",
     "first": "Fund",
@@ -892,7 +1294,7 @@
        "4": "pct",
        "5": "pct2"
       },
-      "src": "Latest printed ratio in the archive: 30.32% of book total assets at 30 September 2024. 2024_Q3_filed2024-10-21.pdf p.1"
+      "src": "No fact sheet for June 2026 in the archive. Printed at other dates: 29.06% at 31 December 2025 (2025 annual report p.7) and 28.56% at 30 September 2026 (fact sheet p.1)"
      },
      {
       "label": "Taleem REIT (4333)",
