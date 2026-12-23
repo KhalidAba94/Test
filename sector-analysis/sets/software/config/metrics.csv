@@ -1,6 +1,8 @@
 metric_code,applies_to,name,category,unit,aggregation,definition,formula
 REV,All,Revenue,Income statement,SAR m,sum,"IFRS revenue, the total revenue line.",
+REV_M,All,Revenue used for margins,Income statement,SAR m,sum,"Revenue in every period that has an operating result: a link to Revenue, used as the denominator of the margins so that numerator and denominator cover the same periods.",
 GP,All,Gross profit,Income statement,SAR m,sum,"Revenue less cost of revenue, where the income statement presents gross profit; blank for nature-of-expense layouts.",
+COGS,All,Cost of revenue,Income statement,SAR m,sum,Cost of revenue (cost of sales) as printed on the income statement; used to check gross profit.,
 PBT,All,Profit before zakat and income tax,Income statement,SAR m,sum,As reported (continuing operations).,
 FIN_COST,All,Finance costs,Income statement,SAR m,sum,"Finance costs as shown on the face of the income statement (including interest on lease liabilities). Where a company shows only a net finance line, it is used as reported (noted on the company sheet).",
 FIN_INC,All,Finance income,Income statement,SAR m,sum,Finance income as shown on the face of the income statement.,

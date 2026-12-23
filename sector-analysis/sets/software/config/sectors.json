@@ -87,13 +87,193 @@
     "name": "Arabian Internet and Communications Services (solutions by stc)",
     "sub_industry": "IT and communications services (core ICT, managed and digital services)",
     "short": "solutions",
-    "legal_name": "Arabian Internet and Communication Services Company"
+    "legal_name": "Arabian Internet and Communication Services Company",
+    "no_figure_for": {
+     "9M2025": [
+      "NET_DEBT"
+     ],
+     "9M2026": [
+      "NET_DEBT"
+     ]
+    },
+    "linked_tables": [
+     {
+      "title": "Net cash before leases, and what is known about the leases (SAR m)",
+      "first": "",
+      "cols": [
+       "31 Dec 2024",
+       "30 Sep 2025",
+       "31 Dec 2025",
+       "30 Sep 2026"
+      ],
+      "rows": [
+       {
+        "label": "Borrowings",
+        "cells": [
+         "={7202-FY2024-DEBT}",
+         "={7202-9M2025-DEBT}",
+         "={7202-FY2025-DEBT}",
+         "={7202-9M2026-DEBT}"
+        ],
+        "src": "Data sheet"
+       },
+       {
+        "label": "Cash and short-term murabaha deposits",
+        "cells": [
+         "={7202-FY2024-CASH}+{7202-FY2024-ST_DEP}",
+         "={7202-9M2025-CASH}+{7202-9M2025-ST_DEP}",
+         "={7202-FY2025-CASH}+{7202-FY2025-ST_DEP}",
+         "={7202-9M2026-CASH}"
+        ],
+        "src": "Data sheet; no deposits at 30 September 2026"
+       },
+       {
+        "label": "Net debt before leases (net cash negative)",
+        "cells": [
+         "={r0c0}-{r1c0}",
+         "={r0c1}-{r1c1}",
+         "={r0c2}-{r1c2}",
+         "={r0c3}-{r1c3}"
+        ],
+        "bold": true
+       },
+       {
+        "label": "Lease liabilities, all",
+        "cells": [
+         "={7202-FY2024-LEASE_LIAB}",
+         "not printed",
+         "={7202-FY2025-LEASE_LIAB}",
+         "not printed"
+        ],
+        "bold": true,
+        "src": "7202_SOLUTIONS/2025_Annual_filed2026-02-23.pdf p.51, p.52"
+       },
+       {
+        "label": "  of which owed to stc subsidiaries",
+        "cells": [
+         "",
+         "not printed",
+         263.167,
+         194.551
+        ],
+        "src": "7202_SOLUTIONS/2026_Q3_filed2026-10-29.pdf p.17"
+       },
+       {
+        "label": "  Lease and other liabilities, non-current line",
+        "cells": [
+         "",
+         "not printed",
+         "",
+         165.61
+        ],
+        "src": "7202_SOLUTIONS/2026_Q3_filed2026-10-29.pdf p.6; includes items that are not leases, leaves out the current part"
+       },
+       {
+        "label": "Sensitivity: leases rolled forward",
+        "cells": [
+         "",
+         "={r3c0}+106.981-43.662",
+         "",
+         "={r3c2}+17.199-127.405"
+        ],
+        "src": "Opening leases + additions - payments; 7202_SOLUTIONS/2026_Q3_filed2026-10-29.pdf p.8; interest and currency effects left out"
+       },
+       {
+        "label": "Sensitivity: net debt including rolled-forward leases",
+        "cells": [
+         "={r2c0}+{r3c0}",
+         "={r2c1}+{r6c1}",
+         "={r2c2}+{r3c2}",
+         "={r2c3}+{r6c3}"
+        ],
+        "src": "Not used in any total"
+       }
+      ],
+      "note": "solutions prints its full lease liabilities only at year-end, so net debt and net debt / EBITDA are left blank at 30 September. The roll-forward is an estimate of ours; the same method gives 406.7 at end-2025 against the 416.3 printed."
+     }
+    ]
    },
    "7203": {
     "name": "Elm",
     "sub_industry": "Digital government platforms, business process outsourcing and professional services",
     "short": "Elm",
-    "legal_name": "Elm Company"
+    "legal_name": "Elm Company",
+    "linked_tables": [
+     {
+      "title": "Revenue growth excluding acquisitions (SAR m)",
+      "first": "",
+      "cols": [
+       "FY2024",
+       "FY2025",
+       "Change",
+       "9M 2025",
+       "9M 2026",
+       "Change"
+      ],
+      "rows": [
+       {
+        "label": "Revenue as reported",
+        "cells": [
+         "={7203-FY2024-REV}",
+         "={7203-FY2025-REV}",
+         "={r0c1}/{r0c0}-1",
+         "={7203-9M2025-REV}",
+         "={7203-9M2026-REV}",
+         "={r0c4}/{r0c3}-1"
+        ],
+        "bold": true,
+        "src": "Data sheet",
+        "fmts": {
+         "2": "pct",
+         "5": "pct"
+        }
+       },
+       {
+        "label": "  Thiqah (from 30 April 2025)",
+        "cells": [
+         "",
+         1088,
+         "",
+         606,
+         1100,
+         ""
+        ],
+        "src": "Elm earnings release, year 2025 (1,088: digital 505 + outsourcing 583); Elm earnings release, nine months of 2025 (606); nine months of 2026: about 1,100, rounded"
+       },
+       {
+        "label": "  Sahel Al Madar (2026)",
+        "cells": [
+         "",
+         "",
+         "",
+         "",
+         26.8,
+         ""
+        ],
+        "src": "7203_ELM/2026_Q3_filed2026-11-02.pdf p.24"
+       },
+       {
+        "label": "Revenue excluding acquisitions",
+        "cells": [
+         "={r0c0}",
+         "={r0c1}-{r1c1}",
+         "={r3c1}/{r3c0}-1",
+         "={r0c3}-{r1c3}",
+         "={r0c4}-{r1c4}-{r2c4}",
+         "={r3c4}/{r3c3}-1"
+        ],
+        "bold": true,
+        "fmts": {
+         "2": "pct",
+         "5": "pct"
+        },
+        "src": "Indicative: the 9M 2026 amount for Thiqah is rounded"
+       }
+      ],
+      "note": "Growth excluding acquisitions, not organic growth: sales between Thiqah and Elm before the purchase, and work moved between them since, are not disclosed. Thiqah is in five months of 9M 2025 and nine months of 9M 2026, and in eight months of FY2025. The amounts come from Elm's earnings releases; its financial statements print no revenue for Thiqah."
+     }
+    ],
+    "organic_label": "Growth excluding acquisitions (not organic)"
    },
    "7204": {
     "name": "Perfect Presentation for Commercial Services (2P)",
@@ -105,10 +285,115 @@
     "name": "Dar Al Balad Business Solutions (DBS)",
     "sub_industry": "IT and business solutions, operation and maintenance",
     "short": "DBS",
-    "legal_name": "Dar Al Balad Business Solutions Company"
+    "legal_name": "Dar Al Balad Business Solutions Company",
+    "linked_tables": [
+     {
+      "title": "DBS with and without GSC Solutions (SAR m)",
+      "first": "Year",
+      "cols": [
+       "2022",
+       "2023",
+       "2024",
+       "2025",
+       "9M 2025",
+       "9M 2026"
+      ],
+      "rows": [
+       {
+        "label": "Revenue as reported (without GSC until 2024)",
+        "cells": [
+         "={7205-FY2022-REV}",
+         "={7205-FY2023-REV}",
+         "={7205-FY2024-REV}",
+         "={7205-FY2025-REV}",
+         "={7205-9M2025-REV}",
+         "={7205-9M2026-REV}"
+        ],
+        "bold": true,
+        "src": "Data sheet"
+       },
+       {
+        "label": "  growth",
+        "cells": [
+         "",
+         "={r0c1}/{r0c0}-1",
+         "={r0c2}/{r0c1}-1",
+         "={r0c3}/{r0c2}-1",
+         "",
+         "={r0c5}/{r0c4}-1"
+        ],
+        "fmt": "pct"
+       },
+       {
+        "label": "Revenue with GSC in every year (pro forma)",
+        "cells": [
+         181.7192,
+         241.1882,
+         273.7645,
+         "={r0c3}",
+         "={r0c4}",
+         "={r0c5}"
+        ],
+        "bold": true,
+        "src": "7205_DBS/Published_IPO_Prospectus_2026.pdf p.248; from 2025 as reported"
+       },
+       {
+        "label": "  growth",
+        "cells": [
+         "",
+         "={r2c1}/{r2c0}-1",
+         "={r2c2}/{r2c1}-1",
+         "={r2c3}/{r2c2}-1",
+         "",
+         "={r2c5}/{r2c4}-1"
+        ],
+        "fmt": "pct"
+       },
+       {
+        "label": "Gross profit, pro forma",
+        "cells": [
+         37.9662,
+         60.4594,
+         59.4822,
+         "={7205-FY2025-GP}",
+         "={7205-9M2025-GP}",
+         "={7205-9M2026-GP}"
+        ],
+        "src": "7205_DBS/Published_IPO_Prospectus_2026.pdf p.248; from 2025 as reported"
+       },
+       {
+        "label": "Net profit, pro forma",
+        "cells": [
+         26.2608,
+         46.561,
+         48.0466,
+         "={7205-FY2025-NI}",
+         "={7205-9M2025-NI}",
+         "={7205-9M2026-NI}"
+        ],
+        "src": "7205_DBS/Published_IPO_Prospectus_2026.pdf p.248; from 2025 as reported"
+       },
+       {
+        "label": "Operating cash flow, pro forma",
+        "cells": [
+         20.9108,
+         30.9948,
+         17.9398,
+         "",
+         "={7205-9M2025-CFO}",
+         "={7205-9M2026-CFO}"
+        ],
+        "src": "7205_DBS/Published_IPO_Prospectus_2026.pdf p.256"
+       }
+      ],
+      "note": "The pro forma years combine DBS and GSC Solutions as if they had been one group since January 2022; they come from special-purpose statements in the prospectus and are not in the sector totals. The blank cell means that the figure is not in the documents we hold."
+     }
+    ]
    },
    "7211": {
-    "former_symbols": ["9534"],
+    "former_symbols": [
+     "9534"
+    ],
     "name": "Saudi Azm for Communication and Information Technology (Azm)",
     "sub_industry": "Enterprise software, platforms and technology consulting",
     "short": "Azm",
@@ -127,9 +412,507 @@
      "9M2025": 3,
      "9M2026": 3
     },
-    "period_note": "Financial year ends on 30 June, so each year covers six months of two calendar years. It is shown under the calendar year in which it starts: FY2022 = July 2022 to June 2023, FY2025 = July 2025 to June 2026 (the company calls that year FY2026); FY2021 opening balances are at 30 June 2022. This keeps its latest audited year in the annual columns. Its year-to-date to 30 September is three months (July to September), so it is left out of the sector's 9M totals."
+    "period_note": "Financial year ends on 30 June. On this page each June year is shown under the calendar year in which it starts: FY2022 = July 2022 to June 2023, FY2025 = July 2025 to June 2026 (the company calls that year FY2026); FY2021 opening balances are at 30 June 2022. Its year-to-date to 30 September is three months (July to September). The sector page and the Overview use calendar-year figures instead, added up from the annual and interim statements; the bridge is in the last table of this page.",
+    "calendar": {
+     "legs": [
+      {
+       "code": "12MJUN2022",
+       "label": "year to June 2022",
+       "months": 12,
+       "end": "2022-06-30",
+       "first": "2022_Annual"
+      },
+      {
+       "code": "12MJUN2023",
+       "label": "year to June 2023 as first reported",
+       "months": 12,
+       "end": "2023-06-30",
+       "first": "2023_Annual"
+      },
+      {
+       "code": "6MDEC2021",
+       "label": "six months to December 2021",
+       "months": 6,
+       "end": "2021-12-31",
+       "first": "2022_Q2"
+      },
+      {
+       "code": "6MDEC2022",
+       "label": "six months to December 2022",
+       "months": 6,
+       "end": "2022-12-31",
+       "first": "2023_Q2"
+      },
+      {
+       "code": "6MDEC2023",
+       "label": "six months to December 2023",
+       "months": 6,
+       "end": "2023-12-31",
+       "first": "2024_Q2"
+      },
+      {
+       "code": "6MDEC2024",
+       "label": "six months to December 2024",
+       "months": 6,
+       "end": "2024-12-31",
+       "first": "2025_Q2"
+      },
+      {
+       "code": "6MDEC2025",
+       "label": "six months to December 2025",
+       "months": 6,
+       "end": "2025-12-31",
+       "first": "2026_Q2"
+      }
+     ],
+     "labels": {
+      "FY2022": "year to June 2023",
+      "FY2023": "year to June 2024",
+      "FY2024": "year to June 2025",
+      "FY2025": "year to June 2026",
+      "9M2025": "three months to September 2025",
+      "9M2026": "three months to September 2026"
+     },
+     "periods": {
+      "FY2021": {
+       "code": "CY2021",
+       "balance": "6MDEC2021",
+       "months": 12,
+       "end": "2021-12-31"
+      },
+      "FY2022": {
+       "code": "CY2022",
+       "flows": "+12MJUN2022 -6MDEC2021 +6MDEC2022",
+       "balance": "6MDEC2022",
+       "months": 12,
+       "end": "2022-12-31"
+      },
+      "FY2023": {
+       "code": "CY2023",
+       "flows": "+12MJUN2023|FY2022 -6MDEC2022 +6MDEC2023",
+       "balance": "6MDEC2023",
+       "months": 12,
+       "end": "2023-12-31"
+      },
+      "FY2024": {
+       "code": "CY2024",
+       "flows": "+FY2023 -6MDEC2023 +6MDEC2024",
+       "balance": "6MDEC2024",
+       "months": 12,
+       "end": "2024-12-31"
+      },
+      "FY2025": {
+       "code": "CY2025",
+       "flows": "+FY2024 -6MDEC2024 +6MDEC2025",
+       "balance": "6MDEC2025",
+       "months": 12,
+       "end": "2025-12-31"
+      },
+      "9M2025": {
+       "code": "CYTD2025",
+       "flows": "+FY2024 -6MDEC2024 +9M2025",
+       "balance": "9M2025",
+       "months": 9,
+       "end": "2025-09-30"
+      },
+      "9M2026": {
+       "code": "CYTD2026",
+       "flows": "+FY2025 -6MDEC2025 +9M2026",
+       "balance": "9M2026",
+       "months": 9,
+       "end": "2026-09-30"
+      }
+     }
+    },
+    "linked_tables": [
+     {
+      "title": "Calendar-year figures used in the sector comparison (SAR m)",
+      "first": "January to December",
+      "cols": [
+       "2022",
+       "2023",
+       "2024",
+       "2025",
+       "9M 2025",
+       "9M 2026"
+      ],
+      "rows": [
+       {
+        "label": "Revenue",
+        "cells": [
+         "={7211-CY2022-REV}",
+         "={7211-CY2023-REV}",
+         "={7211-CY2024-REV}",
+         "={7211-CY2025-REV}",
+         "={7211-CYTD2025-REV}",
+         "={7211-CYTD2026-REV}"
+        ],
+        "bold": true,
+        "src": "Derived sheet"
+       },
+       {
+        "label": "Gross profit",
+        "cells": [
+         "={7211-CY2022-GP}",
+         "={7211-CY2023-GP}",
+         "={7211-CY2024-GP}",
+         "={7211-CY2025-GP}",
+         "={7211-CYTD2025-GP}",
+         "={7211-CYTD2026-GP}"
+        ],
+        "bold": false,
+        "src": "Derived sheet"
+       },
+       {
+        "label": "EBITDA (calculated)",
+        "cells": [
+         "={7211-CY2022-EBITDA_C}",
+         "={7211-CY2023-EBITDA_C}",
+         "={7211-CY2024-EBITDA_C}",
+         "={7211-CY2025-EBITDA_C}",
+         "={7211-CYTD2025-EBITDA_C}",
+         "={7211-CYTD2026-EBITDA_C}"
+        ],
+        "bold": false,
+        "src": "Derived sheet"
+       },
+       {
+        "label": "Net profit, attributable",
+        "cells": [
+         "={7211-CY2022-NI_ATTR}",
+         "={7211-CY2023-NI_ATTR}",
+         "={7211-CY2024-NI_ATTR}",
+         "={7211-CY2025-NI_ATTR}",
+         "={7211-CYTD2025-NI_ATTR}",
+         "={7211-CYTD2026-NI_ATTR}"
+        ],
+        "bold": true,
+        "src": "Derived sheet"
+       },
+       {
+        "label": "Operating cash flow",
+        "cells": [
+         "={7211-CY2022-CFO}",
+         "={7211-CY2023-CFO}",
+         "={7211-CY2024-CFO}",
+         "={7211-CY2025-CFO}",
+         "={7211-CYTD2025-CFO}",
+         "={7211-CYTD2026-CFO}"
+        ],
+        "bold": false,
+        "src": "Derived sheet"
+       },
+       {
+        "label": "Free cash flow (operating cash flow less capex)",
+        "cells": [
+         "={7211-CY2022-FCF}",
+         "={7211-CY2023-FCF}",
+         "={7211-CY2024-FCF}",
+         "={7211-CY2025-FCF}",
+         "={7211-CYTD2025-FCF}",
+         "={7211-CYTD2026-FCF}"
+        ],
+        "bold": false,
+        "src": "Derived sheet"
+       },
+       {
+        "label": "  Revenue growth",
+        "cells": [
+         "",
+         "={r0c1}/{r0c0}-1",
+         "={r0c2}/{r0c1}-1",
+         "={r0c3}/{r0c2}-1",
+         "",
+         "={r0c5}/{r0c4}-1"
+        ],
+        "fmt": "pct",
+        "src": ""
+       },
+       {
+        "label": "  How revenue adds up: June year(s)",
+        "cells": [
+         "={7211-12MJUN2022-REV}-{7211-6MDEC2021-REV}",
+         "={7211-12MJUN2023-REV}-{7211-6MDEC2022-REV}",
+         "={7211-FY2023-REV}-{7211-6MDEC2023-REV}",
+         "={7211-FY2024-REV}-{7211-6MDEC2024-REV}",
+         "={7211-FY2024-REV}-{7211-6MDEC2024-REV}",
+         "={7211-FY2025-REV}-{7211-6MDEC2025-REV}"
+        ],
+        "src": "January to June: the June year less its first half"
+       },
+       {
+        "label": "    plus the months after June",
+        "cells": [
+         "={7211-6MDEC2022-REV}",
+         "={7211-6MDEC2023-REV}",
+         "={7211-6MDEC2024-REV}",
+         "={7211-6MDEC2025-REV}",
+         "={7211-9M2025-REV}",
+         "={7211-9M2026-REV}"
+        ],
+        "src": "Interim statements (July to December, or July to September)"
+       }
+      ],
+      "note": "Our addition of printed periods, not figures the company reports. January to June 2023 uses the year to June 2023 as first reported (revenue SAR 190.4m), because the half-year to December 2022 was never re-presented after a contract was moved to net presentation; that leaves up to SAR 19.5m of gross revenue in 2022 and the first half of 2023. Gross profit, EBITDA and profit are the same on both bases. Net debt and equity use the balance sheets at 31 December and 30 September."
+     }
+    ]
    }
   },
-  "classification_note": "Constituents = the 7 companies the archive files under Software & Services. Rasan Information Technology (8313) is filed under Insurance in the archive and is not included. Six report to 31 December; Azm reports to 30 June, and each of its years is shown under the calendar year in which it starts. Azm moved from the parallel market (Nomu) to the Main Market in July 2025. DBS listed in 2026: the archive holds only its 2026 half-year and nine-month interims, so its yearly figures before 2026 are not available and it is not in the yearly totals."
+  "classification_note": "Constituents = the 7 companies the archive files under Software & Services. Rasan Information Technology (8313) is filed under Insurance in the archive and is not included. Six report to 31 December. Azm reports to 30 June: its page keeps its own June years, and the sector totals use calendar-year figures we add up from its annual and interim statements. Azm moved from the parallel market (Nomu) to the Main Market in July 2025. DBS listed on 20 May 2026: its 2022 to 2024 figures come from the signed statements in its listing prospectus and leave out GSC Solutions, which joined the group in January 2025.",
+  "split_data": true,
+  "matched_tables": [
+   {
+    "title": "Net debt before leases, same companies at every date (SAR m)",
+    "periods": [
+     "FY2024",
+     "FY2025",
+     "9M2025",
+     "9M2026"
+    ],
+    "require": [
+     "DEBT",
+     "CASH",
+     "EBITDA_U"
+    ],
+    "exclude": [],
+    "key": "ND_BL",
+    "rows": [
+     {
+      "label": "Borrowings",
+      "metric": "DEBT"
+     },
+     {
+      "label": "Cash",
+      "metric": "CASH"
+     },
+     {
+      "label": "Short-term bank deposits",
+      "metric": "ST_DEP"
+     },
+     {
+      "label": "Net debt before leases (net cash negative)",
+      "calc": "{DEBT}-{CASH}-{ST_DEP}",
+      "bold": true
+     },
+     {
+      "label": "EBITDA excluding one-offs",
+      "metric": "EBITDA_U"
+     }
+    ],
+    "note": "Leases are left out for every company, because solutions prints its full lease liabilities only at year-end."
+   },
+   {
+    "title": "Net debt including leases, same companies at every date, without solutions (SAR m)",
+    "periods": [
+     "FY2024",
+     "FY2025",
+     "9M2025",
+     "9M2026"
+    ],
+    "require": [
+     "NET_DEBT",
+     "EBITDA_U"
+    ],
+    "exclude": [
+     "7202"
+    ],
+    "key": "ND_XS",
+    "rows": [
+     {
+      "label": "Borrowings",
+      "metric": "DEBT"
+     },
+     {
+      "label": "Lease liabilities",
+      "metric": "LEASE_LIAB"
+     },
+     {
+      "label": "Net debt (net cash negative)",
+      "metric": "NET_DEBT",
+      "bold": true
+     },
+     {
+      "label": "EBITDA excluding one-offs",
+      "metric": "EBITDA_U"
+     },
+     {
+      "label": "Net debt / EBITDA excluding one-offs (9M annualised)",
+      "num": "NET_DEBT",
+      "den": "EBITDA_U",
+      "ann": true,
+      "fmt": "x"
+     }
+    ],
+    "note": "solutions is left out at every date: its lease liabilities at 30 September are not printed."
+   },
+   {
+    "title": "Cash flow, same companies in every period (SAR m)",
+    "periods": [
+     "FY2022",
+     "FY2023",
+     "FY2024",
+     "FY2025",
+     "9M2025",
+     "9M2026"
+    ],
+    "require": [
+     "CFO",
+     "FCF",
+     "EBITDA_U"
+    ],
+    "exclude": [],
+    "key": "CASHFLOW",
+    "rows": [
+     {
+      "label": "EBITDA excluding one-offs",
+      "metric": "EBITDA_U"
+     },
+     {
+      "label": "Operating cash flow",
+      "metric": "CFO"
+     },
+     {
+      "label": "Free cash flow (before lease payments)",
+      "metric": "FCF",
+      "bold": true
+     }
+    ],
+    "note": ""
+   }
+  ],
+  "matched_chart": {
+   "key": "CASHFLOW",
+   "title": "Operating and free cash flow (SAR m)",
+   "basis": "the same companies in every period",
+   "metrics": [
+    "CFO",
+    "FCF"
+   ],
+   "labels": [
+    "Operating cash flow",
+    "Free cash flow"
+   ],
+   "colors": [
+    "1F3864",
+    "F2A93B"
+   ]
+  },
+  "linked_tables": [
+   {
+    "title": "Sector revenue growth excluding acquisitions (SAR m)",
+    "first": "",
+    "cols": [
+     "FY2023",
+     "FY2024",
+     "FY2025",
+     "9M 2026"
+    ],
+    "rows": [
+     {
+      "label": "Revenue of the period, 7 companies",
+      "cells": [
+       "={TOT-REV-FY2023}",
+       "={TOT-REV-FY2024}",
+       "={TOT-REV-FY2025}",
+       "={TOT-REV-9M2026}"
+      ],
+      "bold": true,
+      "src": "Sector total above"
+     },
+     {
+      "label": "  less Giza Systems, Contact Center Company, LABS (solutions)",
+      "cells": [
+       1398,
+       208.5,
+       "",
+       ""
+      ],
+      "src": "Adjustments sheet, 7202: revenue of the months for which there is no counterpart a year earlier"
+     },
+     {
+      "label": "  less Thiqah (Elm)",
+      "cells": [
+       "",
+       "",
+       1088,
+       1100
+      ],
+      "src": "Elm earnings release, year 2025; nine months of 2026: about 1,100, rounded"
+     },
+     {
+      "label": "  less Sahel Al Madar (Elm)",
+      "cells": [
+       "",
+       "",
+       "",
+       26.8
+      ],
+      "src": "7203_ELM/2026_Q3_filed2026-11-02.pdf p.24"
+     },
+     {
+      "label": "  less GSC Solutions (DBS)",
+      "cells": [
+       "",
+       "",
+       20.9,
+       ""
+      ],
+      "src": "7205_DBS/2026_Q3_filed2026-11-10.pdf p.9; in both nine-month periods"
+     },
+     {
+      "label": "Revenue excluding acquisitions",
+      "cells": [
+       "={r0c0}-{r1c0}",
+       "={r0c1}-{r1c1}",
+       "={r0c2}-{r2c2}-{r4c2}",
+       "={r0c3}-{r2c3}-{r3c3}"
+      ],
+      "bold": true
+     },
+     {
+      "label": "Revenue a year earlier",
+      "cells": [
+       "={TOT-REV-FY2022}",
+       "={TOT-REV-FY2023}",
+       "={TOT-REV-FY2024}",
+       "={TOT-REV-9M2025}"
+      ],
+      "src": "Sector total above"
+     },
+     {
+      "label": "  less Thiqah, five months of 9M 2025",
+      "cells": [
+       "",
+       "",
+       "",
+       606
+      ],
+      "src": "Elm earnings release, nine months of 2025"
+     },
+     {
+      "label": "Growth as reported",
+      "cells": [
+       "={r0c0}/{r6c0}-1",
+       "={r0c1}/{r6c1}-1",
+       "={r0c2}/{r6c2}-1",
+       "={r0c3}/{r6c3}-1"
+      ],
+      "fmt": "pct"
+     },
+     {
+      "label": "Growth excluding acquisitions (not organic)",
+      "cells": [
+       "={r5c0}/{r6c0}-1",
+       "={r5c1}/{r6c1}-1",
+       "={r5c2}/{r6c2}-1",
+       "={r5c3}/({r6c3}-{r7c3})-1"
+      ],
+      "fmt": "pct",
+      "bold": true
+     }
+    ],
+    "note": "Indicative. Only acquisitions with a disclosed amount are taken out. The vehicle-tracking channel that solutions sold in May 2024 is not adjusted, because its revenue is not printed. Sales between the companies before the purchases, new services and currency effects are not removed, so this is not organic growth."
+   }
+  ]
  }
 }

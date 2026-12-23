@@ -148,6 +148,18 @@ def main(sectors_json, out_json, *facts_csvs):
 
         # ------------------------------------------------------------- sector
         facts_all = facts
+        # companies put on a calendar basis (config "calendar"): their calendar figures take the place of their own fiscal
+        # years in every sector total, growth rate and ratio; the fiscal years stay on the company page
+        calmap = {t0: {slot: x["code"] for slot, x in c0["calendar"]["periods"].items()} for t0, c0 in sc["constituents"].items() if c0.get("calendar")}
+        if calmap:
+            back = {(t0, cp): slot for t0, mp in calmap.items() for slot, cp in mp.items()}
+            keep = [r for r in srows if r["ticker"] not in calmap and (r["ticker"], r["period"]) not in ytd_months
+                    and not ((r["ticker"], r["period"]) in short_fy and r["metric_code"] not in STOCK)]
+            keep += [dict(r, period=back[(r["ticker"], r["period"])]) for r in srows if (r["ticker"], r["period"]) in back]
+            sfacts = calc.Facts.from_rows(keep)
+            facts_all = calc.Facts.from_rows([r for r in srows if r["ticker"] not in calmap] + [r for r in keep if r["ticker"] in calmap])
+            ytd_true = {k: x for k, x in ytd_true.items() if k[0] not in calmap}
+            short_fy = {k: x for k, x in short_fy.items() if k[0] not in calmap}
         facts = sfacts   # sector totals, growth and ratios exclude year-to-date periods that are not nine months
         top, prof = sc["top_line"], sc["profit"]
         largest = calc.largest(facts, tickers, "FY2025", top)
@@ -246,6 +258,7 @@ def main(sectors_json, out_json, *facts_csvs):
             "profit_makers_total": {p: sum(x for x in (facts.get(t, p, prof) for t in tickers) if x is not None and x > 0) for p in ALLP},
             "ytd_not_9m": {f"{t}|{p}": mo for (t, p), mo in ytd_months.items()},
             "short_fy": {f"{t}|{p}": mo for (t, p), mo in short_fy.items()},
+            **({"calendar": calmap} if calmap else {}),
         }
         out[sector] = {"config": sc, "tickers": tickers, "companies": comp, "sector": sec,
                        "periods": ALLP, "pairs": [f"{a}/{b}" for a, b in PAIRS]}

@@ -10,8 +10,7 @@ lfl_basis:
     Standard bridge on reported IFRS revenue, each year taken from the latest filing that presents it. The only quantified step is the new contract manufacturing
     segment (SAR 0.8m in Q3 2026, disclosed). There is no perimeter change: no business was bought or sold; the Algerian joint ventures (Lildawa and HUPP,
     49% each) are equity-accounted and the Turkish subsidiary, liquidated in March 2025, was never consolidated. FX is not determinable: Egypt, the only
-    consolidated foreign operation, was 7.0% of revenue in FY2022 and 4.9% in FY2025 and 9M 2026, years in which the pound was devalued sharply, and the
-    filings do not quantify the translation effect on revenue. No hyperinflation step (IAS 29 was considered for Egypt but never applied). No accounting
+    consolidated foreign operation, was 7.0% of revenue in FY2022 and 4.9% in FY2025, a period in which the pound was devalued sharply; in 9M 2026 its sales rose 5.7% to SAR 62.3m and its share was 4.9%, as in 9M 2025. The filings do not quantify the translation effect on revenue. No hyperinflation step (IAS 29 was considered for Egypt but never applied). No accounting
     step on revenue: the re-presentations of FY2022 and FY2023 change cost of revenue and cash-flow lines only. New capacity (the Egypt Main Facility lines
     in 2023, the Jeddah Sterile Facility in 2024) is not determinable. Reported growth is therefore not labelled organic or like-for-like; 9M 2026 growth
     excluding contract manufacturing is also 7.1% (we calculate).
@@ -293,7 +292,21 @@ profit_and_margin:
     - 4015-9M2025-NI_ATTR
     - 4015-9M2025-CFO
     - 4015-9M2025-FCF
-  one_offs:
+    one_offs:
+  - item: Write-down of the 49% stake in Jamjoom HUPP Pharma (Algerian joint venture, held for sale)
+    period: FY2022
+    amount_sar_m: 1.252498
+    line: Other expense; already added back in calculated EBITDA as an impairment, not adjusted again
+    source: 4015_JAMJOOM_PHARMA/2023_Annual_filed2024-03-31.pdf p.10, p.40
+    tax_nci: >-
+      Zakat effect not disclosed; no minority interests (all subsidiaries 100% owned): not determinable, profit kept as reported
+  - item: Write-down of the 49% stake in Jamjoom HUPP Pharma (Algerian joint venture, held for sale)
+    period: FY2023
+    amount_sar_m: 1.298894
+    line: Other expense; already added back in calculated EBITDA as an impairment, not adjusted again
+    source: 4015_JAMJOOM_PHARMA/2023_Annual_filed2024-03-31.pdf p.10, p.40
+    tax_nci: >-
+      Zakat effect not disclosed; no minority interests (all subsidiaries 100% owned): not determinable, profit kept as reported
   - item: Change in fair value of investments at FVTPL (gain)
     period: FY2022
     amount_sar_m: 0.009712
@@ -524,9 +537,7 @@ data_notes:
   interest from FY2024 (SAR 6.9m, 4.4m, 4.8m in 9M 2026) plus the FY2025 exchange gain. Operating cash flow is after finance costs paid and zakat in every
   year. Lease interest is in financing for FY2022 (as re-presented in the FY2023 annual) and in operating from FY2023.
 - >-
-  Re-presentations below 0.5%: FY2022 operating cash flow 229.2 to 229.3 and lease payments 0.225 to 0.347 (lease interest moved to financing; flagged R
-  because the tiny lease figure changed 54%); FY2023 gross profit 703.8 (cost of revenue less SAR 0.047m of right-of-use depreciation moved to G&A) and
-  operating cash flow 296.0 to 295.9 (lease interest moved back to operating). On first-reported figures, FY2023 operating cash flow growth would read +29.2%
+  Re-presentations, all in the Restatements sheet with their first-reported figures: FY2022 operating cash flow 229.204 to 229.326 and lease payments 0.225 to 0.347 (lease interest of 0.122 moved to financing); FY2023 operating cash flow 296.028 to 295.915 and lease payments 0.347 to 0.235 (lease interest of 0.112 moved back to operating); FY2023 gross profit 703.79 to 703.84 (SAR 0.047m of right-of-use depreciation moved to G&A). The operating cash flow and gross profit changes are below 0.5%. The two lease payment changes are above it (+54% and -32%), so those two figures are marked R; they are below SAR 0.13m each. On first-reported figures, FY2023 operating cash flow growth would read +29.2%
   instead of +29.0%. The FY2024 annual also moved other income and expense above operating profit; our operating income already included them. 9M 2025 was
   not restated in the 2026 Q3 interim, so the implied Q4 2025 (revenue SAR 305m, profit SAR 68.1m) is consistent.
 - >-
@@ -572,7 +583,7 @@ data_notes:
   measure (a management-defined performance measure in the IFRS 18 note) is earnings before zakat, finance cost including foreign exchange differences,
   tax, depreciation and amortisation; we do not use it.
 - >-
-  Impairments of non-financial assets, added back in calculated EBITDA, are the HUPP stake write-downs (SAR 1.3m in FY2022 and FY2023) and the FY2024 software
+  Impairments of non-financial assets, added back in calculated EBITDA, are the HUPP stake write-downs (SAR 1.2525m in FY2022 and SAR 1.2989m in FY2023, listed separately as one-offs in section C and in the One_offs sheet) and the FY2024 software
   write-off of SAR 0.06m, shown as a separate add-back in the cash flow (FY2025 annual p.11). Royalty income (SAR 4.1m FY2022, 1.8m FY2023) and dividends
   (SAR 0.02m in 9M 2026) are in other income and stay in operating income. Zakat includes a SAR 1.7m prior-year reversal in FY2025 (below profit before
   zakat).

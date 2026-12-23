@@ -15,7 +15,11 @@
     "name": "Riyad REIT",
     "sub_industry": "Diversified",
     "short": "Riyad",
-    "legal_name": "Riyad REIT Fund"
+    "legal_name": "Riyad REIT Fund",
+    "cell_notes": {
+     "CFO|FY2024": "Re-presented: SAR 133.8m when first reported. Dividends receivable moved to investing cash flow.",
+     "CFO|FY2023": "Re-presented: SAR 169.4m when first reported. Finance costs paid moved to financing and a transfer between property accounts taken out."
+    }
    },
    "4331": {
     "name": "Aljazira REIT",
@@ -27,7 +31,11 @@
     "name": "Jadwa REIT Al Haramain",
     "sub_industry": "Hotels and retail (holy cities)",
     "short": "Jadwa Haramain",
-    "legal_name": "Jadwa REIT Al Haramain Fund"
+    "legal_name": "Jadwa REIT Al Haramain Fund",
+    "cell_notes": {
+     "NI_ATTR|FY2024": "Worked out from the audited net assets and distributions; the published results print the same amount.",
+     "NI_ATTR|FY2025": "Worked out from the audited net assets and distributions; the published results print the same amount."
+    }
    },
    "4333": {
     "name": "Taleem REIT",
@@ -45,7 +53,10 @@
     "name": "Musharaka REIT",
     "sub_industry": "Diversified",
     "short": "Musharaka",
-    "legal_name": "Musharaka REIT Fund"
+    "legal_name": "Musharaka REIT Fund",
+    "cell_notes": {
+     "CFO|FY2024": "Re-presented: SAR 4.7m when first reported. Collections under finance leases and deposit income moved here from investing cash flow. FY2022 and FY2023 were not re-presented."
+    }
    },
    "4336": {
     "name": "Mulkia REIT",
@@ -57,7 +68,10 @@
     "name": "Al Aziziah REIT",
     "sub_industry": "Hotels (Makkah) and offices",
     "short": "Al Aziziah",
-    "legal_name": "Al Aziziah REIT Fund (formerly SICO Saudi REIT Fund)"
+    "legal_name": "Al Aziziah REIT Fund (formerly SICO Saudi REIT Fund)",
+    "cell_notes": {
+     "CFO|FY2024": "Re-presented: SAR 9.5m when first reported. Finance costs paid (SAR 12.3m) moved from financing into operating cash flow."
+    }
    },
    "4338": {
     "name": "Alahli REIT 1",
@@ -75,7 +89,48 @@
     "name": "Al Rajhi REIT",
     "sub_industry": "Diversified",
     "short": "Al Rajhi",
-    "legal_name": "Al Rajhi REIT Fund"
+    "legal_name": "Al Rajhi REIT Fund",
+    "linked_tables": [
+     {
+      "title": "Bank loan: principal and carrying amount (SAR m)",
+      "first": "",
+      "cols": [
+       "31 Dec 2025",
+       "30 Jun 2026"
+      ],
+      "rows": [
+       {
+        "label": "Loan principal (used as borrowings)",
+        "cells": [
+         "={4340-FY2025-DEBT}",
+         "={4340-9M2026-DEBT}"
+        ],
+        "fmt": "num3",
+        "src": "Drawn on the Murabaha facilities; no unamortised cost is printed"
+       },
+       {
+        "label": "Accrued finance cost",
+        "cells": [
+         6.89964,
+         7.976607
+        ],
+        "fmt": "num3",
+        "src": "Own line in the audited balance sheet; at 30 June 2026 it follows from the cost charged and paid. Published_H1_2026_reviewed_statements.pdf p.4,7,16"
+       },
+       {
+        "label": "Carrying amount on the balance sheet",
+        "cells": [
+         "={r0c0}+{r1c0}",
+         "={r0c1}+{r1c1}"
+        ],
+        "fmt": "num3",
+        "bold": true,
+        "src": "Printed: 903,299,227 and 904,376,194. Published_H1_2026_reviewed_statements.pdf p.4,16"
+       }
+      ],
+      "note": "Accrued finance cost is left out of borrowings at every fund, so the tables use the principal. The rise of SAR 1.1m in the carrying amount in H1 2026 is accrued cost, not new borrowing."
+     }
+    ]
    },
    "4342": {
     "name": "Jadwa REIT Saudi",
@@ -93,7 +148,58 @@
     "name": "Alinma Retail REIT",
     "sub_industry": "Retail",
     "short": "Alinma Retail",
-    "legal_name": "Alinma Retail REIT Fund"
+    "legal_name": "Alinma Retail REIT Fund",
+    "linked_tables": [
+     {
+      "title": "Net assets per unit at 30 September 2026: printed against calculated",
+      "first": "",
+      "cols": [
+       "30 Sep 2026"
+      ],
+      "rows": [
+       {
+        "label": "Net assets, book (SAR m)",
+        "cells": [
+         699.267744
+        ],
+        "fmt": "num3",
+        "src": "2026_Q3_filed2026-10-14.pdf p.1"
+       },
+       {
+        "label": "Units printed on the same page (million)",
+        "cells": [
+         113.91
+        ],
+        "fmt": "num3",
+        "src": "In the box on the first-half distribution; the units at 30 September are not printed. 2026_Q3_filed2026-10-14.pdf p.1"
+       },
+       {
+        "label": "Net assets per unit, calculated (SAR)",
+        "cells": [
+         "={r0c0}/{r1c0}"
+        ],
+        "fmt": "pu",
+        "bold": true
+       },
+       {
+        "label": "Net assets per unit, printed (SAR)",
+        "cells": [
+         6.47
+        ],
+        "fmt": "pu",
+        "src": "2026_Q3_filed2026-10-14.pdf p.1"
+       },
+       {
+        "label": "Units that the printed amount implies (million)",
+        "cells": [
+         "={r0c0}/{r3c0}"
+        ],
+        "fmt": "num"
+       }
+      ],
+      "note": "Not reconciled. The printed amount fits about 108 million units, the number that would remain if the approved buy-back of up to 10 million units were complete; no filing says so. Use neither per-unit figure until the fund clarifies it."
+     }
+    ]
    },
    "4346": {
     "name": "MEFIC REIT",
@@ -105,7 +211,78 @@
     "name": "Bonyan REIT",
     "sub_industry": "Diversified",
     "short": "Bonyan",
-    "legal_name": "Bonyan REIT Fund"
+    "legal_name": "Bonyan REIT Fund",
+    "linked_tables": [
+     {
+      "title": "Distribution periods against the half-year (SAR m)",
+      "first": "",
+      "cols": [
+       "H1 2025",
+       "H1 2026"
+      ],
+      "rows": [
+       {
+        "label": "Period the distribution covers",
+        "cells": [
+         "Nov 2024 to Apr 2025",
+         "Nov 2025 to Apr 2026"
+        ],
+        "src": "Published_H1_2025_reviewed_statements.pdf p.21; Published_H1_2026_reviewed_statements.pdf p.22"
+       },
+       {
+        "label": "Distribution announced for that period",
+        "cells": [
+         "={4347-9M2025-DIST}",
+         "={4347-9M2026-DIST}"
+        ],
+        "src": "Four of its six months fall in the half-year"
+       },
+       {
+        "label": "Distribution paid in January to June",
+        "cells": [
+         "={4347-9M2025-DIST_PAID}",
+         "={4347-9M2026-DIST_PAID}"
+        ],
+        "src": "Cash flow statements"
+       },
+       {
+        "label": "Net profit, January to June",
+        "cells": [
+         "={4347-9M2025-NI}",
+         "={4347-9M2026-NI}"
+        ]
+       },
+       {
+        "label": "FFO (calculated), January to June",
+        "cells": [
+         "={4347-9M2025-FFO}",
+         "={4347-9M2026-FFO}"
+        ]
+       },
+       {
+        "label": "Operating cash flow after finance costs and leases, January to June",
+        "cells": [
+         "={4347-9M2025-CFO_AFL}",
+         "={4347-9M2026-CFO_AFL}"
+        ]
+       },
+       {
+        "label": "Cash flow after finance costs and leases / distribution paid",
+        "cells": [
+         "={r5c0}/{r2c0}",
+         "={r5c1}/{r2c1}"
+        ],
+        "fmt": "x",
+        "bold": true
+       }
+      ],
+      "note": "Earnings and cash flow are for January to June and the distribution is for November to April, so the cover is indicative and not a match of the same six months."
+     }
+    ],
+    "cell_notes": {
+     "DIST|9M2025": "Covers November to April, not January to June.",
+     "DIST|9M2026": "Covers November to April, not January to June."
+    }
    },
    "4348": {
     "name": "Alkhabeer REIT",
@@ -134,7 +311,67 @@
     "period_labels": {
      "FY2024": "FY2024 (from listing, 4 Sep–Dec 24)"
     },
-    "period_note": "The fund listed on 4 September 2024, so FY2024 is its first financial period, 4 September to 31 December 2024 (119 days). Its income and costs start earlier, when the properties were taken over between about mid-June and 11 July 2024. The period is kept on this page and left out of the sector's full-year totals; growth across it is not meaningful, and the figures should not be annualised."
+    "period_note": "The fund listed on 4 September 2024, so FY2024 is its first financial period, 4 September to 31 December 2024 (119 days). Its income and costs start earlier, when the properties were taken over between about mid-June and 11 July 2024. The period is kept on this page and left out of the sector's full-year totals; growth across it is not meaningful, and the figures should not be annualised.",
+    "linked_tables": [
+     {
+      "title": "Revenue: reviewed statements against the quarterly fact sheets (SAR m)",
+      "first": "",
+      "cols": [
+       "H1 2025",
+       "H1 2026"
+      ],
+      "rows": [
+       {
+        "label": "Rental and hotel revenue, reviewed statements (used)",
+        "cells": [
+         "={4350-9M2025-REV}",
+         "={4350-9M2026-REV}"
+        ],
+        "fmt": "num3",
+        "bold": true,
+        "src": "Published_H1_2026_reviewed_statements.pdf p.4,17"
+       },
+       {
+        "label": "Revenue in the two quarterly fact sheets",
+        "cells": [
+         56.238736,
+         50.299595
+        ],
+        "fmt": "num3",
+        "src": "Unreviewed. H1 2025: 24,649,662 + 31,589,074; H1 2026: 24,028,602 + 26,270,993. 2025_Q1_filed2025-04-16.pdf p.3; 2025_Q2_filed2025-07-14.pdf p.3; 2026_Q1_filed2026-07-15.pdf p.3; 2026_Q2_filed2026-07-15.pdf p.3"
+       },
+       {
+        "label": "Difference",
+        "cells": [
+         "={r0c0}-{r1c0}",
+         "={r0c1}-{r1c1}"
+        ],
+        "fmt": "num3"
+       },
+       {
+        "label": "Guaranteed hotel income printed as transactions with Almutlaq Real Estate Investment Company",
+        "cells": [
+         9.016505,
+         22.60693
+        ],
+        "fmt": "num3",
+        "src": "H1 2025: Citadines 9,016,505. H1 2026: Citadines 12,352,544 and Somerset 10,254,386. Published_H1_2026_reviewed_statements.pdf p.16"
+       },
+       {
+        "label": "Difference not matched by the guarantees",
+        "cells": [
+         "={r2c0}-{r3c0}",
+         "={r2c1}-{r3c1}"
+        ],
+        "fmt": "num3"
+       }
+      ],
+      "note": "Proven: in H1 2026 the two printed guarantee amounts equal the difference. Not proven: that they explain it in H1 2025, which months they cover, whether they are final and whether they were received. The reviewed revenue is used without any deduction."
+     }
+    ],
+    "cell_notes": {
+     "REV|9M2026": "Reviewed statements. SAR 22.6m of it is guaranteed hotel income (table C1)."
+    }
    }
   },
   "table_metrics": [
@@ -142,10 +379,13 @@
    "FIN_COST",
    "NI_ATTR",
    "FFO",
+   "FFO_U",
    "FFO_PUB",
    "DIST",
    "CFO",
    "CFO_AF",
+   "CFO_AFL",
+   "DIST_PAID",
    "IP_CAPEX",
    "TA",
    "DEBT",
@@ -204,6 +444,11 @@
     "DIST",
     "CFO_AF",
     "Distributions / operating cash flow after finance costs paid"
+   ],
+   "PAYOUT_CFL": [
+    "DIST",
+    "CFO_AFL",
+    "Distributions / operating cash flow after finance costs and lease payments"
    ]
   },
   "classification_note": "Constituents = the 19 real estate investment traded funds on the Saudi Main Market, all filed under REITs in the archive. One more fund, Al Waha REIT, is listed on the parallel market (Nomu); it is not in the archive and not covered here.",
@@ -212,8 +457,805 @@
   "floor_bases": [
    "FFO",
    "FFO_PUB",
-   "CFO_AF"
+   "CFO_AF",
+   "CFO_AFL"
   ],
-  "profit_name": "Net profit attributable to unitholders"
+  "profit_name": "Net profit attributable to unitholders",
+  "split_data": true,
+  "matched_tables": [
+   {
+    "title": "Half-year earnings and funds from operations, the same 19 funds (SAR m)",
+    "key": "H1E",
+    "periods": [
+     "9M2025",
+     "9M2026"
+    ],
+    "require": [
+     "REV",
+     "NI_ATTR",
+     "NI",
+     "DA_CF",
+     "FFO"
+    ],
+    "rows": [
+     {
+      "label": "Revenue",
+      "metric": "REV"
+     },
+     {
+      "label": "Finance costs charged to profit",
+      "metric": "FIN_COST"
+     },
+     {
+      "label": "Net profit, 19 funds",
+      "metric": "NI",
+      "bold": true
+     },
+     {
+      "label": "  add back: depreciation and amortisation",
+      "metric": "DA_CF"
+     },
+     {
+      "label": "  add back: impairment of property, net of reversals",
+      "metric": "IMPAIR_CF"
+     },
+     {
+      "label": "  deduct: gains on property sales and similar items",
+      "metric": "GAIN_DISP"
+     },
+     {
+      "label": "  deduct: gains on financial investments and derivatives",
+      "metric": "FV_INV"
+     },
+     {
+      "label": "FFO (calculated, one definition)",
+      "metric": "FFO",
+      "bold": true
+     },
+     {
+      "label": "FFO margin, half-year",
+      "num": "FFO",
+      "den": "REV",
+      "fmt": "pct"
+     },
+     {
+      "label": "Finance costs / revenue, half-year",
+      "num": "FIN_COST",
+      "den": "REV",
+      "fmt": "pct"
+     },
+     {
+      "label": "Memo: FFO as published, on each manager's definition",
+      "metric": "FFO_PUB"
+     }
+    ],
+    "note": "From the reviewed half-year statements. The published FFO is a memo line: it is not part of the calculation above it."
+   },
+   {
+    "title": "Half-year cash flow, the same 19 funds (SAR m)",
+    "key": "H1C",
+    "periods": [
+     "9M2025",
+     "9M2026"
+    ],
+    "require": [
+     "CFO",
+     "CFO_AFL",
+     "DIST_PAID"
+    ],
+    "rows": [
+     {
+      "label": "Operating cash flow, as reported by each fund",
+      "metric": "CFO"
+     },
+     {
+      "label": "  less: finance costs paid that are shown in financing cash flow",
+      "metric": "FIN_PAID_F"
+     },
+     {
+      "label": "Operating cash flow after finance costs paid",
+      "metric": "CFO_AF",
+      "bold": true
+     },
+     {
+      "label": "  less: lease payments shown in financing cash flow",
+      "metric": "LEASE_PAY"
+     },
+     {
+      "label": "Operating cash flow after finance costs and lease payments",
+      "metric": "CFO_AFL",
+      "bold": true
+     },
+     {
+      "label": "Distributions paid in cash",
+      "metric": "DIST_PAID"
+     },
+     {
+      "label": "Left after distributions paid",
+      "calc": "{CFO_AFL}-{DIST_PAID}",
+      "bold": true
+     },
+     {
+      "label": "Distributions paid / cash flow after finance costs and leases",
+      "num": "DIST_PAID",
+      "den": "CFO_AFL",
+      "fmt": "pct"
+     },
+     {
+      "label": "Cash paid for property",
+      "metric": "IP_CAPEX"
+     },
+     {
+      "label": "Cash received for property sold",
+      "metric": "DISP_PROC"
+     }
+    ],
+    "note": "Distributions paid here are the payments of the half-year, mostly for earlier quarters. Finance costs and lease payments are deducted once at every fund, wherever it shows them."
+   },
+   {
+    "title": "Borrowings, cash and net debt, the same 19 funds at every date (SAR m)",
+    "key": "NETD",
+    "periods": [
+     "FY2025",
+     "9M2025",
+     "9M2026"
+    ],
+    "require": [
+     "DEBT",
+     "CASH",
+     "NET_DEBT"
+    ],
+    "rows": [
+     {
+      "label": "Borrowings",
+      "metric": "DEBT"
+     },
+     {
+      "label": "  less: cash and cash equivalents",
+      "metric": "CASH"
+     },
+     {
+      "label": "  less: short-term bank deposits",
+      "metric": "ST_DEP"
+     },
+     {
+      "label": "Net debt",
+      "metric": "NET_DEBT",
+      "bold": true
+     }
+    ],
+    "note": "The H1 columns are balances at 30 June. Borrowings at 30 June 2025 come from the funds' own statements and quarterly sheets; at four funds they are worked out from the audited balance and the loan movements in the reviewed cash flow. Total assets at 30 June 2025 are printed for six funds only, so no sector total or ratio is shown for that date."
+   },
+   {
+    "title": "Distributions attributed, paid and settled without cash, by year (SAR m)",
+    "key": "DISTY",
+    "periods": [
+     "FY2022",
+     "FY2023",
+     "FY2024",
+     "FY2025"
+    ],
+    "sample": "period",
+    "require": [
+     "DIST",
+     "FFO",
+     "CFO_AFL",
+     "DIST_PAID"
+    ],
+    "rows": [
+     {
+      "label": "Distributions attributed to the year",
+      "metric": "DIST",
+      "bold": true
+     },
+     {
+      "label": "Distributions printed as paid in the cash flow statements",
+      "metric": "DIST_PAID"
+     },
+     {
+      "label": "  of which not yet paid at year end (minus = earlier amounts paid)",
+      "metric": "DIST_OWED",
+      "na": [
+       "FY2022"
+      ]
+     },
+     {
+      "label": "Cash that left the bank for distributions",
+      "calc": "{DIST_PAID}-{DIST_OWED}",
+      "bold": true,
+      "na": [
+       "FY2022"
+      ]
+     },
+     {
+      "label": "Distributions settled without cash (set off against rent)",
+      "metric": "DIST_NONCASH"
+     },
+     {
+      "label": "FFO (calculated)",
+      "metric": "FFO"
+     },
+     {
+      "label": "Operating cash flow after finance costs paid",
+      "metric": "CFO_AF"
+     },
+     {
+      "label": "Operating cash flow after finance costs and lease payments",
+      "metric": "CFO_AFL"
+     },
+     {
+      "label": "Distributions attributed / cash flow after finance costs paid",
+      "num": "DIST",
+      "den": "CFO_AF",
+      "fmt": "pct"
+     },
+     {
+      "label": "Distributions attributed / cash flow after finance costs and leases",
+      "num": "DIST",
+      "den": "CFO_AFL",
+      "fmt": "pct"
+     },
+     {
+      "label": "Distributions printed as paid / cash flow after finance costs and leases",
+      "num": "DIST_PAID",
+      "den": "CFO_AFL",
+      "fmt": "pct"
+     }
+    ],
+    "note": "Within each year every line covers the same funds; the number of funds changes between years and is printed above. Derayah and Jadwa REIT Saudi print the distributions declared as paid and carry the unpaid part in operating cash flow; for FY2022 the unpaid part is not known, because Jadwa REIT Saudi's opening balance is not printed."
+   },
+   {
+    "title": "Half-year distributions against cash, matched funds (SAR m)",
+    "key": "DISTH",
+    "periods": [
+     "9M2025",
+     "9M2026"
+    ],
+    "require": [
+     "DIST",
+     "FFO",
+     "CFO_AFL",
+     "DIST_PAID"
+    ],
+    "rows": [
+     {
+      "label": "Distributions attributed to the half-year",
+      "metric": "DIST",
+      "bold": true
+     },
+     {
+      "label": "Distributions paid in cash in the half-year",
+      "metric": "DIST_PAID"
+     },
+     {
+      "label": "Distributions settled without cash (set off against rent)",
+      "metric": "DIST_NONCASH"
+     },
+     {
+      "label": "FFO (calculated)",
+      "metric": "FFO"
+     },
+     {
+      "label": "Operating cash flow after finance costs paid",
+      "metric": "CFO_AF"
+     },
+     {
+      "label": "Operating cash flow after finance costs and lease payments",
+      "metric": "CFO_AFL"
+     },
+     {
+      "label": "Distributions attributed / FFO",
+      "num": "DIST",
+      "den": "FFO",
+      "fmt": "pct"
+     },
+     {
+      "label": "Distributions attributed / cash flow after finance costs paid",
+      "num": "DIST",
+      "den": "CFO_AF",
+      "fmt": "pct"
+     },
+     {
+      "label": "Distributions attributed / cash flow after finance costs and leases",
+      "num": "DIST",
+      "den": "CFO_AFL",
+      "fmt": "pct"
+     },
+     {
+      "label": "Distributions paid / cash flow after finance costs and leases",
+      "num": "DIST_PAID",
+      "den": "CFO_AFL",
+      "fmt": "pct"
+     }
+    ],
+    "note": "Aljazira pays once a year; Alistithmar had not announced an amount for H1 2026. The sector table shows all announced amounts, which are not matched (18 funds in H1 2025, 17 in H1 2026). Bonyan's amounts cover November to April, not January to June."
+   },
+   {
+    "title": "Property bought with cash, and property acquired without cash (SAR m)",
+    "key": "PROP",
+    "periods": [
+     "FY2022",
+     "FY2023",
+     "FY2024",
+     "FY2025",
+     "9M2025",
+     "9M2026"
+    ],
+    "sample": "period",
+    "require": [
+     "IP_CAPEX"
+    ],
+    "rows": [
+     {
+      "label": "Cash paid for property",
+      "metric": "IP_CAPEX",
+      "bold": true
+     },
+     {
+      "label": "Property acquired without cash (new units or exchange)",
+      "metric": "IP_NONCASH"
+     },
+     {
+      "label": "Cash paid and non-cash acquisitions together",
+      "calc": "{IP_CAPEX}+{IP_NONCASH}"
+     },
+     {
+      "label": "Proceeds from property sales (cash)",
+      "metric": "DISP_PROC"
+     }
+    ],
+    "note": "FY2023: Alinma Hospitality's hotels, SAR 508.6m in units, and part of Mulkia's Aljada complex, SAR 23.8m. FY2024: Alinma Retail received the Jazl building for Al Khair Mall in an exchange valued at SAR 368.0m; no units were issued. Alistithmar's first period (SAR 697.4m in cash and SAR 420.0m in units) is on its own page only. 0.0 = none: checked in the statements of every fund. Purchases not yet paid at a period end are in neither line until they are paid: Mulkia SAR 121.9m at end-2022, SEDCO Capital SAR 110.0m at 30 June 2025, SAR 55.0m at end-2025 and SAR 24.8m at 30 June 2026."
+   }
+  ],
+  "matched_chart": {
+   "key": "DISTY",
+   "title": "FFO, cash flow after finance costs and leases, and distributions (SAR m)",
+   "basis": "in each year the same funds for all three series; labels print how many",
+   "metrics": [
+    "FFO",
+    "CFO_AFL",
+    "DIST"
+   ],
+   "labels": [
+    "FFO (calculated)",
+    "Cash flow after finance costs and leases",
+    "Distributions attributed to the year"
+   ],
+   "colors": [
+    "1F3864",
+    "2E75B6",
+    "F2A93B"
+   ]
+  },
+  "linked_tables": [
+   {
+    "title": "Three measures of leverage by fund at 30 June 2026",
+    "first": "Fund",
+    "cols": [
+     "Borrowings (SAR m)",
+     "Total assets, book (SAR m)",
+     "Total assets, property at fair value (SAR m)",
+     "Borrowings / book assets",
+     "Borrowings / assets at fair value",
+     "Ratio printed by the fund manager"
+    ],
+    "rows": [
+     {
+      "label": "Riyad REIT (4330)",
+      "cells": [
+       "={4330-9M2026-DEBT}",
+       "={4330-9M2026-TA}",
+       "={4330-9M2026-TA_FV}",
+       "={r0c0}/{r0c1}",
+       "={r0c0}/{r0c2}",
+       0.4567
+      ],
+      "fmt": "num",
+      "fmts": {
+       "3": "pct",
+       "4": "pct",
+       "5": "pct2"
+      },
+      "src": "No denominator given. Reproduced only on the original fund capital: loan / (loan + SAR 1,633.0m of capital). 2026_Q2_filed2026-07-14.pdf p.1"
+     },
+     {
+      "label": "Aljazira REIT (4331)",
+      "cells": [
+       "={4331-9M2026-DEBT}",
+       "={4331-9M2026-TA}",
+       "={4331-9M2026-TA_FV}",
+       "={r1c0}/{r1c1}",
+       "={r1c0}/{r1c2}",
+       0
+      ],
+      "fmt": "num",
+      "fmts": {
+       "3": "pct",
+       "4": "pct",
+       "5": "pct2"
+      },
+      "src": "No borrowings. 2026_Q2_filed2026-07-14.pdf p.1"
+     },
+     {
+      "label": "Jadwa REIT Al Haramain (4332)",
+      "cells": [
+       "={4332-9M2026-DEBT}",
+       "={4332-9M2026-TA}",
+       "={4332-9M2026-TA_FV}",
+       "={r2c0}/{r2c1}",
+       "={r2c0}/{r2c2}",
+       "not printed"
+      ],
+      "fmt": "num",
+      "fmts": {
+       "3": "pct",
+       "4": "pct",
+       "5": "pct2"
+      },
+      "src": "Latest printed ratio in the archive: 30.32% of book total assets at 30 September 2024. 2024_Q3_filed2024-10-21.pdf p.1"
+     },
+     {
+      "label": "Taleem REIT (4333)",
+      "cells": [
+       "={4333-9M2026-DEBT}",
+       "={4333-9M2026-TA}",
+       "={4333-9M2026-TA_FV}",
+       "={r3c0}/{r3c1}",
+       "={r3c0}/{r3c2}",
+       0.2762
+      ],
+      "fmt": "num",
+      "fmts": {
+       "3": "pct",
+       "4": "pct",
+       "5": "pct2"
+      },
+      "src": "Total assets with property at fair value (SAR 1,077.2m); loan with accrued finance cost. 2026_Q2_filed2026-07-13.pdf p.2"
+     },
+     {
+      "label": "Al Maather REIT (4334)",
+      "cells": [
+       "={4334-9M2026-DEBT}",
+       "={4334-9M2026-TA}",
+       "={4334-9M2026-TA_FV}",
+       "={r4c0}/{r4c1}",
+       "={r4c0}/{r4c2}",
+       0.2767
+      ],
+      "fmt": "num",
+      "fmts": {
+       "3": "pct",
+       "4": "pct",
+       "5": "pct2"
+      },
+      "src": "Total assets at cost before the review (SAR 714.9m). The amount divided is not the loan alone: it holds lease liabilities. 2026_Q2_filed2026-07-15.pdf p.2"
+     },
+     {
+      "label": "Musharaka REIT (4335)",
+      "cells": [
+       "={4335-9M2026-DEBT}",
+       "={4335-9M2026-TA}",
+       "={4335-9M2026-TA_FV}",
+       "={r5c0}/{r5c1}",
+       "={r5c0}/{r5c2}",
+       0.4791
+      ],
+      "fmt": "num",
+      "fmts": {
+       "3": "pct",
+       "4": "pct",
+       "5": "pct2"
+      },
+      "src": "Book total assets before the review; loan with accrued finance cost. 2026_Q2_filed2026-07-21.pdf p.1"
+     },
+     {
+      "label": "Mulkia REIT (4336)",
+      "cells": [
+       "={4336-9M2026-DEBT}",
+       "={4336-9M2026-TA}",
+       "={4336-9M2026-TA_FV}",
+       "={r6c0}/{r6c1}",
+       "={r6c0}/{r6c2}",
+       0.4399
+      ],
+      "fmt": "num",
+      "fmts": {
+       "3": "pct",
+       "4": "pct",
+       "5": "pct2"
+      },
+      "src": "Total assets with property at fair value (SAR 1,593.1m). 2026_Q2_filed2026-07-16.pdf p.4"
+     },
+     {
+      "label": "Al Aziziah REIT (4337)",
+      "cells": [
+       "={4337-9M2026-DEBT}",
+       "={4337-9M2026-TA}",
+       "={4337-9M2026-TA_FV}",
+       "={r7c0}/{r7c1}",
+       "={r7c0}/{r7c2}",
+       0.392
+      ],
+      "fmt": "num",
+      "fmts": {
+       "3": "pct",
+       "4": "pct",
+       "5": "pct2"
+      },
+      "src": "Book total assets. 2026_Q2_filed2026-07-13.pdf p.2"
+     },
+     {
+      "label": "Alahli REIT 1 (4338)",
+      "cells": [
+       "={4338-9M2026-DEBT}",
+       "={4338-9M2026-TA}",
+       "={4338-9M2026-TA_FV}",
+       "={r8c0}/{r8c1}",
+       "={r8c0}/{r8c2}",
+       0.3689
+      ],
+      "fmt": "num",
+      "fmts": {
+       "3": "pct",
+       "4": "pct",
+       "5": "pct2"
+      },
+      "src": "Called assets under management; the amount is unreviewed book total assets (SAR 2,014.8m). 2026_Q2_filed2026-09-13.pdf p.1"
+     },
+     {
+      "label": "Derayah REIT (4339)",
+      "cells": [
+       "={4339-9M2026-DEBT}",
+       "={4339-9M2026-TA}",
+       "={4339-9M2026-TA_FV}",
+       "={r9c0}/{r9c1}",
+       "={r9c0}/{r9c2}",
+       0.36
+      ],
+      "fmt": "num",
+      "fmts": {
+       "3": "pct",
+       "4": "pct",
+       "5": "pct2"
+      },
+      "src": "Total assets with property at fair value (SAR 1,685.8m). 2026_Q2_filed2026-07-14.pdf p.2"
+     },
+     {
+      "label": "Al Rajhi REIT (4340)",
+      "cells": [
+       "={4340-9M2026-DEBT}",
+       "={4340-9M2026-TA}",
+       "={4340-9M2026-TA_FV}",
+       "={r10c0}/{r10c1}",
+       "={r10c0}/{r10c2}",
+       "not printed"
+      ],
+      "fmt": "num",
+      "fmts": {
+       "3": "pct",
+       "4": "pct",
+       "5": "pct2"
+      },
+      "src": "Latest printed ratio: 28.15% of book total assets at 31 December 2025. 2025_Q4_filed2026-01-14.pdf p.2"
+     },
+     {
+      "label": "Jadwa REIT Saudi (4342)",
+      "cells": [
+       "={4342-9M2026-DEBT}",
+       "={4342-9M2026-TA}",
+       "={4342-9M2026-TA_FV}",
+       "={r11c0}/{r11c1}",
+       "={r11c0}/{r11c2}",
+       0.172
+      ],
+      "fmt": "num",
+      "fmts": {
+       "3": "pct",
+       "4": "pct",
+       "5": "pct2"
+      },
+      "src": "Total assets with property at the December 2025 fair value (SAR 2,689.1m); not stated next to the ratio. 2026_Q2_filed2026-09-05.pdf p.1"
+     },
+     {
+      "label": "SEDCO Capital REIT (4344)",
+      "cells": [
+       "={4344-9M2026-DEBT}",
+       "={4344-9M2026-TA}",
+       "={4344-9M2026-TA_FV}",
+       "={r12c0}/{r12c1}",
+       "={r12c0}/{r12c2}",
+       0.5
+      ],
+      "fmt": "num",
+      "fmts": {
+       "3": "pct",
+       "4": "pct",
+       "5": "pct2"
+      },
+      "src": "Total asset value. Rounded; it fits the drawn loan (SAR 1,848.7m) over assets at the June 2026 fair value, 49.9%. 2026_Q2_filed2026-07-14.pdf p.5"
+     },
+     {
+      "label": "Alinma Retail REIT (4345)",
+      "cells": [
+       "={4345-9M2026-DEBT}",
+       "={4345-9M2026-TA}",
+       "={4345-9M2026-TA_FV}",
+       "={r13c0}/{r13c1}",
+       "={r13c0}/{r13c2}",
+       0.4674
+      ],
+      "fmt": "num",
+      "fmts": {
+       "3": "pct",
+       "4": "pct",
+       "5": "pct2"
+      },
+      "src": "Book total assets (SAR 1,401.1m). 2026_Q2_filed2026-08-30.pdf p.1"
+     },
+     {
+      "label": "MEFIC REIT (4346)",
+      "cells": [
+       "={4346-9M2026-DEBT}",
+       "={4346-9M2026-TA}",
+       "={4346-9M2026-TA_FV}",
+       "={r14c0}/{r14c1}",
+       "={r14c0}/{r14c2}",
+       0.3376
+      ],
+      "fmt": "num",
+      "fmts": {
+       "3": "pct",
+       "4": "pct",
+       "5": "pct2"
+      },
+      "src": "Book total assets before the review (SAR 922.1m); loan with accrued finance cost. 2026_Q2_filed2026-07-12.pdf p.4"
+     },
+     {
+      "label": "Bonyan REIT (4347)",
+      "cells": [
+       "={4347-9M2026-DEBT}",
+       "={4347-9M2026-TA}",
+       "={4347-9M2026-TA_FV}",
+       "={r15c0}/{r15c1}",
+       "={r15c0}/{r15c2}",
+       0.22
+      ],
+      "fmt": "num",
+      "fmts": {
+       "3": "pct",
+       "4": "pct",
+       "5": "pct2"
+      },
+      "src": "Total assets with property at the December 2025 fair value (SAR 2,899.7m). 2026_Q2_filed2026-07-13.pdf p.2"
+     },
+     {
+      "label": "Alkhabeer REIT (4348)",
+      "cells": [
+       "={4348-9M2026-DEBT}",
+       "={4348-9M2026-TA}",
+       "={4348-9M2026-TA_FV}",
+       "={r16c0}/{r16c1}",
+       "={r16c0}/{r16c2}",
+       0.305
+      ],
+      "fmt": "num",
+      "fmts": {
+       "3": "pct",
+       "4": "pct",
+       "5": "pct2"
+      },
+      "src": "Total assets with property at fair value (SAR 1,926.2m). 2026_Q2_filed2026-07-14.pdf p.3"
+     },
+     {
+      "label": "Alinma Hospitality REIT (4349)",
+      "cells": [
+       "={4349-9M2026-DEBT}",
+       "={4349-9M2026-TA}",
+       "={4349-9M2026-TA_FV}",
+       "={r17c0}/{r17c1}",
+       "={r17c0}/{r17c2}",
+       "no loan"
+      ],
+      "fmt": "num",
+      "fmts": {
+       "3": "pct",
+       "4": "pct",
+       "5": "pct2"
+      },
+      "src": "Nothing drawn from its facility of SAR 1,000m. 2026_Q2_filed2026-07-14.pdf p.1"
+     },
+     {
+      "label": "Alistithmar REIT (4350)",
+      "cells": [
+       "={4350-9M2026-DEBT}",
+       "={4350-9M2026-TA}",
+       "={4350-9M2026-TA_FV}",
+       "={r18c0}/{r18c1}",
+       "={r18c0}/{r18c2}",
+       0.4576
+      ],
+      "fmt": "num",
+      "fmts": {
+       "3": "pct",
+       "4": "pct",
+       "5": "pct2"
+      },
+      "src": "Property at fair value, not stated. The amount fits the unreviewed total assets plus the December 2025 fair-value surplus. 2026_Q2_filed2026-07-15.pdf p.2"
+     },
+     {
+      "label": "All 19 funds",
+      "cells": [
+       "=SUM({r0c0}:{r18c0})",
+       "=SUM({r0c1}:{r18c1})",
+       "=SUM({r0c2}:{r18c2})",
+       "={r19c0}/{r19c1}",
+       "={r19c0}/{r19c2}",
+       ""
+      ],
+      "fmt": "num",
+      "fmts": {
+       "3": "pct",
+       "4": "pct",
+       "5": "pct2"
+      },
+      "bold": true,
+      "src": "Sums of the funds"
+     }
+    ],
+    "note": "The first two ratios are calculated in the same way for every fund from the reviewed statements. The managers' ratios use different denominators and some also count accrued finance cost, so they cannot be compared with each other. The regulations limit borrowing to 50% of total asset value; none of the three columns is a test of that limit, and no conclusion on compliance is drawn here. Musharaka itself discloses the breach of a bank covenant (its page)."
+   },
+   {
+    "title": "Cash-flow re-presentations of SAR 1m or more (operating cash flow, SAR m)",
+    "first": "Fund and year",
+    "cols": [
+     "First reported",
+     "As re-presented (used)",
+     "Change"
+    ],
+    "rows": [
+     {
+      "label": "Riyad REIT (4330), FY2023",
+      "cells": [
+       169.359196,
+       "={4330-FY2023-CFO}",
+       "={r0c1}-{r0c0}"
+      ],
+      "fmt": "num",
+      "src": "Finance costs paid moved to financing, and a transfer between property accounts taken out"
+     },
+     {
+      "label": "Riyad REIT (4330), FY2024",
+      "cells": [
+       133.802842,
+       "={4330-FY2024-CFO}",
+       "={r1c1}-{r1c0}"
+      ],
+      "fmt": "num",
+      "src": "Dividends receivable moved to investing"
+     },
+     {
+      "label": "Musharaka REIT (4335), FY2024",
+      "cells": [
+       4.703459,
+       "={4335-FY2024-CFO}",
+       "={r2c1}-{r2c0}"
+      ],
+      "fmt": "num",
+      "src": "Rent collected under finance leases (SAR 20.6m) and deposit income (SAR 2.2m) moved from investing; FY2022 and FY2023 were not changed, so they are not comparable"
+     },
+     {
+      "label": "Al Aziziah REIT (4337), FY2024",
+      "cells": [
+       9.478,
+       "={4337-FY2024-CFO}",
+       "={r3c1}-{r3c0}"
+      ],
+      "fmt": "num",
+      "src": "Finance costs paid (SAR 12.3m) moved from financing into operating"
+     }
+    ],
+    "note": "Moves between sections of the cash flow statement: total cash does not change. The Restatements sheet gives the pages and the effect on the sector total. Growth in reported operating cash flow across a re-presented year is not a change in cash earned; use the lines after finance costs."
+   }
+  ]
  }
 }

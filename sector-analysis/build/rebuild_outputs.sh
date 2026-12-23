@@ -5,6 +5,7 @@ set -euo pipefail
 WB="${SA_WORKBOOK:-Saudi_Sector_Analysis_Energy_Banks.xlsx}"   # workbook file name
 WORK="$1"; HERE="$(cd "$(dirname "$0")" && pwd)"; ROOT="${SA_ROOT:-$(dirname "$HERE")}"   # SA_ROOT: another project root, e.g. sets/seven
 python3 "$HERE/merge_parts.py" "$ROOT"
+(cd "$HERE" && python3 add_extra_sources.py "$ROOT")   # documents that are not in the archive manifest
 FACTS=()
 while read -r S s; do
   [ -f "$WORK/parsed/${s}_facts_located.csv" ] || { echo "skip $S (not built yet)"; continue; }
@@ -13,6 +14,10 @@ while read -r S s; do
   A=$(python3 "$HERE/sectors.py" "$ROOT" archive | awk -v k="$S" '$1==k{print $2}')
   if [ -f "$WORK/parsed/${s}_candidates.csv" ] && [ -d "$WORK/archive/$A" ]; then
     python3 "$HERE/first_reported.py" "$ROOT" "$S" "$ROOT/data/$s/facts.csv" "$WORK/parsed/${s}_candidates.csv" "$WORK/archive/$A" "${SA_OCR:-$(dirname "$WORK")/ocr_cache}" | grep -v "^  UNRESOLVED" | tail -2
+  fi
+  # printed amounts behind summed figures (sets whose workbook keeps published, calculated and adjusted figures apart)
+  if grep -q '"split_data": true' "$ROOT/config/sectors.json"; then
+    (cd "$HERE" && python3 parts.py "$ROOT" "$ROOT/data/$s/facts.csv" "$WORK/archive/$A" "$ROOT/data/$s/parts.csv")
   fi
   FACTS+=("$ROOT/data/$s/facts.csv")
 done < <(python3 "$HERE/sectors.py" "$ROOT" slug)

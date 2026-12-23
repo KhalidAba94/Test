@@ -165,6 +165,7 @@ def main(root, sector, facts_csv, cand_csv, arch, cache):
     fields = list(rows[0].keys())
     global NOFILE
     NOFILE = {}
+    LEGFIRST = {}   # extra printed periods of a company on a calendar basis: (ticker, period) -> filing that first reported it
     _sj = os.path.join(root, "config", "sectors.json")
     ytd_q = "Q3"   # interim filing of the year-to-date columns; sets with half-year columns (ytd_months 6): Q2
     if os.path.exists(_sj):
@@ -175,6 +176,8 @@ def main(root, sector, facts_csv, cand_csv, arch, cache):
             for _t, _c in ((_sc.get("constituents") or {}).items() if isinstance(_sc, dict) else []):
                 for _p, _txt in (_c.get("no_standalone_filing") or {}).items():
                     NOFILE[(_t, _p)] = _txt
+                for _x in (_c.get("calendar") or {}).get("legs", []):
+                    LEGFIRST[(_t, _x["code"])] = _x["first"]
     for c in ("original_page", "original_status", "revision_pct"):
         if c not in fields:
             fields.insert(fields.index("original_source") + 1 + ("original_page", "original_status", "revision_pct").index(c), c)
@@ -211,6 +214,8 @@ def main(root, sector, facts_csv, cand_csv, arch, cache):
         pdfs[k].sort(key=lambda f: re.search(r"filed(\d{4}-\d{2}-\d{2})", f).group(1) if "filed" in f else f)
 
     def first_stem(t, p):
+        if (t, p) in LEGFIRST:
+            return LEGFIRST[(t, p)]
         docs = first_doc.get((t, p))
         if docs:
             return min(docs)[1]
@@ -241,7 +246,9 @@ def main(root, sector, facts_csv, cand_csv, arch, cache):
             mm = man[r["fact_id"]]
             dec = mm.get("decision", "first_value")
             src, page = mm["pdf"], mm["page"]
-            if dec in ("not_printed", "not_comparable"):
+            if dec == "not_in_archive":
+                status = "first filing not in the archive" + (f": {mm['note']}" if mm.get("note") else "")
+            elif dec in ("not_printed", "not_comparable"):
                 status = ("not printed in the first filing" if dec == "not_printed" else "first filing not comparable") + (f": {mm['note']}" if mm.get("note") else "")
             else:
                 val = u if dec == "same_as_used" else float(mm["value_sar_m"])

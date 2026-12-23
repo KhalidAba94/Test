@@ -10,12 +10,13 @@ intro: 'Financial analysis of the 16 Saudi-listed companies filed under Real Est
 coverage_note: 'File-level checks (company name, period, units, assurance) were done inside every file - see Sources. Every core figure was compared with the PDF statements by an analyst, and every disclosed
   figure was then searched for on its PDF page (Data sheet: PDF match status and manual check).'
 group_word: sector
-overview_note: 'Notes: (1) Sector revenue, profit and cash flow for FY2022, FY2023 growth and the 2022–25 CAGR are ''n.a.'': MCDC (6.6 months) and Cenomi Centers (nine months) changed their year-end in
-  2022, and Masar''s filings start with FY2023. Sector balance sheets start at end-2022. (2) Land and property sales are normal trading here and move results from year to year; one plot can decide a period.
-  (3) Red Sea is a contractor, not a property company. It bought First Fix on 1 October 2023, which added about SAR 1,847m of revenue in FY2024 (we calculate) but little profit for its shareholders. (4)
-  Calculated EBITDA includes one-off gains of SAR 990m in 9M 2026, of which SAR 640m is a non-cash gain at Al Akaria, and SAR 779m in FY2025. (5) Attributable profit includes fair-value gains on investment
-  property at Cenomi Centers and Almajdiah only; the other companies carry property at cost. (6) Red Sea (FY2024 and FY2025) had qualified audit opinions. Emaar Economic City and Ladun have material uncertainties
-  about going concern at 30 September 2026.'
+overview_note: 'Notes: (1) FY2022 is partial: its revenue, profit and cash flow hold 14 of the 16 companies, without MCDC (201 days) and Cenomi Centers (nine months), which changed their year-end. FY2023
+  growth and the 2022–25 CAGR cover the same 14, and the revenue chart starts in FY2023. (2) Land and property sales are normal trading here and move results from year to year; one plot can decide a period.
+  A table on the sector sheet shows revenue and EBITDA without property disposals and without large plots. (3) Red Sea is a contractor, not a property company. It bought First Fix on 1 October 2023, which
+  added about SAR 1,847m of revenue in FY2024 (we calculate) but little profit for its shareholders. (4) Calculated EBITDA includes one-off gains of SAR 990m in 9M 2026, of which SAR 640m is a non-cash
+  gain at Al Akaria, and SAR 779m in FY2025. (5) Attributable profit includes fair-value gains on investment property at Cenomi Centers and Almajdiah only; the other companies carry property at cost. (6)
+  Red Sea (FY2024 and FY2025) had qualified audit opinions. Emaar Economic City and Ladun have material uncertainties about going concern at 30 September 2026. (7) Net debt / EBITDA at 30 September is compared
+  on the same 15 companies, without Ladun: 5.41x in 2025 and 5.56x in 2026. Cash in off-plan project escrow is not deducted from debt.'
 sections:
 - heading: 'Start here: the five rules behind every number'
   lines:
@@ -29,6 +30,20 @@ sections:
     company, not a consolidated figure.'
   - 'Sector growth uses a matched sample: only companies with figures in both periods. Each totals block shows how many companies the revenue total covers in each period; a comment names any left out.'
   - Like-for-like growth separates the existing business from acquisitions, disposals, currency and new capacity. Where the filings do not allow this, it says 'not determinable' instead of guessing.
+- heading: 'How the figures are linked: published, derived and analytical'
+  lines:
+  - 'Stage 1, by analysts: every core figure of every company and period was compared with the audited or reviewed PDF statements, page by page (2,847 checks, about 180 per company). Scanned pages were
+    read by OCR and checked against printed subtotals or by eye. 1,496 matched as they were, 215 were corrected and 709 added where the exchange''s XBRL file was wrong or missing, and 427 were ''not applicable''
+    or ''not printed'' for that company (e.g. no gross profit line). Each correction cites its file and page (Data sheet).'
+  - 'Stage 2, automatic: every disclosed figure (2,448) was searched for on its PDF page, including the OCR text of scanned pages, and the line it was found on was compared with the figure''s label. Of
+    the 938 calculated figures, 903 were recomputed from their inputs and all reproduce; the other 35 are sums of printed lines checked against the PDF page.'
+  - 'Stage 3, manual: the 803 figures the search could not place, or found on a line with a different label, were matched to the stage 1 page checks: 803 confirmed.'
+  - The company pages, the sector page, the Overview and the charts read from these sheets, so changing a published figure updates everything that depends on it. The commentary is text and does not change
+    by itself.
+  - An input with no published amount is left out of the formula and named beside it ('inputs without a figure'); it is not taken as zero. Where a missing input would make the result misleading, the result
+    is left blank.
+  - 'Restatements: one row for each figure that changed after it was first reported: the first-reported and the revised figure, the file and page of each, the basis used, the change, and the effect on the
+    sector total. The entries are counted by company and kind at the top. ''Logged'' entries are changes to figures that the main tables do not use.'
 - heading: Periods
   lines:
   - Compound annual growth (CAGR) 2022–25 = (FY2025 ÷ FY2022)^(1/3) − 1, i.e. three years of compounding. The sector's CAGR uses the companies with figures in every year 2022–2025; a company whose span
@@ -37,11 +52,11 @@ sections:
     investment holding with almost no revenue). Return on equity is 'n.m.' when average equity is zero or negative, and net debt / EBITDA is 'n.m.' when (annualised) EBITDA is negative, below SAR 10m or
     below 1% of revenue.
   - 9M ratios that divide by a balance-sheet amount (ROE) and net debt ÷ EBITDA are annualised (× 12/9; a short financial year × 12 / its months). Income figures in the tables are never annualised.
-  - 'Year-ends: all 16 companies now report to 31 December. Two changed their year-end, so their FY2022 column is a short period: MCDC''s holds 14 June to 31 December 2022 (6.6 months; it used the Hijri
-    calendar before) and Cenomi Centers'' holds the nine months to 31 December 2022 (its year ended on 31 March before). Growth from FY2022 to FY2023 and the 2022–25 CAGR are ''n.m.'' for both. Masar listed
-    in March 2025 and its first filing is the 2024 annual, so its income statement and cash flow start in FY2023. These three companies are too large to leave out of a sector total, so the sector''s FY2022
-    revenue, profit and cash flow, its FY2023 growth and its CAGR are shown as ''n.a.'', and sector trends start in FY2023. Sector balance sheets start at end-2022. The reporting period of every PDF was
-    read from inside the file, not from its name: two file labels differ from the content (see Sources).'
+  - 'Year-ends: all 16 companies now report to 31 December. Two changed their year-end, so their FY2022 column is a short period: MCDC''s holds 14 June to 31 December 2022 (201 days; it used the Hijri calendar
+    before, and the nearly 13 months printed as the comparative of FY2023 are not calendar 2022 either) and Cenomi Centers'' holds the nine months to 31 December 2022 (its year ended on 31 March before).
+    Growth from FY2022 to FY2023 and the 2022–25 CAGR are ''n.m.'' for both. Both are left out of the sector''s FY2022 revenue, profit and cash flow, which therefore cover 14 of 16 companies, and out of
+    the FY2023 growth and the CAGR. Masar listed in March 2025; its FY2022 comes from the audited accounts in its listing prospectus. Cenomi Centers prints a twelve-month pro forma for 2022 (revenue SAR
+    2,207m); it is shown apart on its page and enters no total. The reporting period of every PDF was read from inside the file, not from its name: two file labels differ from the content (see Sources).'
   - 'The sector is the 16 companies filed under Real Estate Management & Development in the archive. It mixes developers that sell land and homes with owners that collect rent and hotel income, and one
     contractor (Red Sea). REITs are a separate sector in the archive. Property companies such as Jabal Omar and Taiba are filed under Consumer Services and are in that workbook. Shares of FY2025 revenue:
     Dar Al Arkan 16.2%, Red Sea 14.0%, Masar (Umm Al Qura) 12.0%, Retal 10.1%, Cenomi Centers 9.5%, Al Akaria 7.8%, Almajdiah 5.1%, Al Ramz 4.9%, Ladun 4.8%, Emaar Economic City 4.7%, MCDC 4.4%, Sumou 2.2%,
@@ -54,11 +69,11 @@ sections:
     have them only for the latest filings, so their figures were read from the PDF statements. Ladun files in Arabic; labels are our translation. For the other companies, figures the XBRL file left out
     or tagged on the wrong line (for example only the current part of borrowings at Dar Al Arkan, investment property spending, right-of-use depreciation, or credit losses shown as impairments) were read
     from the PDF statement and its notes.'
-  - Hover over a figure with a red corner (a cell comment) to see why it is restated, how it was calculated, or which companies a total leaves out. The Data sheet lists every figure with its source file,
-    XBRL row or PDF page, provenance and the checks made against the PDF.
+  - Hover over a figure with a red corner (a cell comment) to see why it is restated, how it was calculated, or which companies a total leaves out. The Data sheet lists every published figure with its source
+    file, XBRL row or PDF page, provenance and the checks made against the PDF.
   - Sector totals and ratios carry a comment naming the companies left out; the 'companies in the total' row and the 'Companies (FY2025)' column give the counts.
-  - 'Provenance (Data sheet and comments): D = disclosed as printed; R = restated comparative from a later filing (the original value is shown); C = calculated by us (formula shown). Figures taken from
-    a PDF where the XBRL file was missing, unreadable or mis-tagged carry the PDF page.'
+  - 'Provenance (Data sheet and comments): D = disclosed as printed; R = restated comparative from a later filing (the original value is shown); C = calculated by us (the formula is live in the cell). Figures
+    taken from a PDF where the XBRL file was missing, unreadable or mis-tagged carry the PDF page.'
   - A blank cell means the figure is not available; missing figures are never filled with zeros or estimates. A true zero (e.g. no borrowings) shows as 0.0. 'n.m.' = not meaningful (see Periods); 'n.a.'
     = a sector figure (total, growth, ratio, share or concentration) is not shown because the companies that report it make up less than 75% of the sector's FY2025 revenue; 'not determinable' = the filings
     do not allow a like-for-like step to be measured; 'not assessed' = no bridge entry was made for that step.
@@ -79,11 +94,11 @@ sections:
   - Price, tariff and rate changes in the existing business are part of like-for-like growth. They are not treated as non-organic.
   - Growth excluding an acquisition or a new site is called organic or like-for-like only when every step of the bridge above is measured; otherwise it is labelled by what it excludes (e.g. 'excluding only
     the acquired hospital').
-  - The Saudi riyal is pegged to the US dollar. The companies earn almost all their revenue in Saudi Arabia in riyals, so the FX and hyperinflation steps are 'none identified' at every company (MCDC and
-    Masar have no comparable FY2022 base). The small exceptions are Red Sea's sales in the United Arab Emirates, whose currency is also pegged, and the businesses abroad that Dar Al Arkan has consolidated
-    (Dar Global until February 2023, Compass in the UAE since February 2024), whose revenue is not printed. Dar Global, Dar Al Arkan's international developer, is an associate, so its sales and currencies
-    are outside revenue here. No company applies hyperinflation accounting. Cenomi Centers and Dar Al Arkan have dollar sukuk, and Cenomi Centers a franchise payable in euro; exchange results outside revenue
-    are given on the company pages.
+  - The Saudi riyal is pegged to the US dollar. The companies earn almost all their revenue in Saudi Arabia in riyals, so the FX and hyperinflation steps are 'none identified' at every company (MCDC has
+    no comparable FY2022 base). The small exceptions are Red Sea's sales in the United Arab Emirates, whose currency is also pegged, and the businesses abroad that Dar Al Arkan has consolidated (Dar Global
+    until February 2023, Compass in the UAE since February 2024), whose revenue is not printed. Dar Global, Dar Al Arkan's international developer, is an associate, so its sales and currencies are outside
+    revenue here. No company applies hyperinflation accounting. Cenomi Centers and Dar Al Arkan have dollar sukuk, and Cenomi Centers a franchise payable in euro; exchange results outside revenue are given
+    on the company pages.
   - Each adjustment shows its basis (disclosed, calculated, estimated, none identified, not determinable), its source page and a confidence level. 'None identified' means the filings show there was nothing
     (e.g. a single Saudi entity has no FX step); it is never assumed.
   - 'New capacity: here this means new malls, hotels, towers and camps that earn rent or hotel income. New housing projects and land plots are the normal business of a developer and stay inside like-for-like
@@ -99,20 +114,25 @@ sections:
     of non-financial assets, from the cash-flow statement and its notes, − fair-value gains on investment property); net profit attributable; operating cash flow; capex; free cash flow = operating cash
     flow − capex − spending on investment property and long-term projects; borrowings, lease liabilities, cash, short-term bank deposits and net debt (borrowings + lease liabilities − cash − short-term
     bank deposits).'
-  - 'Sales of land and property: revenue from plots, land and buildings is normal trading at every company, whatever its size, and is never taken out of EBITDA. It is lumpy and carries high margins where
-    the land was bought long ago, so company pages split revenue by type and show large land sales by period. Gains on property sold outside revenue (in other income) are one-offs.'
+  - 'Sales of land and property: revenue from plots, land and buildings stays in reported revenue and in EBITDA at every company, whatever its size. It is lumpy and carries high margins where the land was
+    bought long ago, so company pages split revenue by type. An analytical table on the sector sheet separates two things. Property held for rent, and land outside the projects, is not ordinary trading:
+    where such a sale is booked in revenue, the table takes out its revenue and its gain. Large plots sold in the ordinary course stay in, and the table shows the effect of leaving them out as a sensitivity.
+    The Land_sales sheet lists each sale, its class, cost, buyer and page. Gains on property sold outside revenue (in other income) are one-offs.'
   - Off-plan homes are recognised as revenue by stage of completion, so revenue follows construction, not new sales. Contracted sales, units and backlog are quoted only where a filing or results announcement
     gives them, with the date.
   - 'Land and development spending: land and construction for sale are paid through operating cash flow, so operating and free cash flow swing with the development cycle: a developer building stock can
     show profit and a cash outflow. Spending that a company itself shows in investing cash flow on investment property, land or long-term projects is deducted in free cash flow and shown with capex.'
   - 'Investment property: Cenomi Centers and Almajdiah carry it at fair value; the others at cost less depreciation. Fair-value gains are outside EBITDA but inside net profit, so margins and returns of
     the two groups are not fully comparable. For companies at cost, company pages give the fair value they disclose, as context only.'
-  - 'Escrow and restricted cash: buyers'' payments for off-plan homes are held in regulated project accounts. Cash leaves these accounts out at every date (Retal, Sumou, KEC, Almajdiah, Al Ramz and Ladun),
-    also for years when the balance sheet showed one line with escrow inside. Al Akaria keeps restricted customer advances in cash. Company data notes give the balances at each date, net debt on the other
-    basis, and the effect of escrow movements on operating cash flow, which some companies moved from below to inside operating cash flow.'
+  - 'Escrow and restricted cash: buyers'' payments for off-plan homes are held in regulated project accounts. The regulator allows payments from them only for the licensed project, so they are not cash
+    available to repay the group''s debt. Cash used in net debt leaves them out at every company that prints them (Al Akaria, Emaar Economic City, KEC, Retal, Sumou, Almajdiah, Al Ramz and Ladun), also
+    for years when the balance sheet showed one line with escrow inside. The sector sheet and the company pages go from printed to available cash. This is an adjustment for net debt only: it does not say
+    that the deposits are not cash under the accounting standard, and reported cash flows are kept. Al Akaria prints the balance only at year-ends, so its September cash is before escrow; Dar Al Arkan sells
+    off-plan and prints no balance. Unknown amounts are named, not taken as nil. Company data notes give the balances at each date, net debt on the other basis, and the effect of escrow movements on operating
+    cash flow, which some companies moved from below to inside operating cash flow.'
   - Finance costs added to the cost of projects (capitalised) are not adjusted. They reach profit later, through cost of revenue or depreciation, and make finance costs jump when a project is completed
-    (Masar, KEC). Company pages give the amounts capitalised and charged. Where finance costs are paid inside financing cash flow, free cash flow is before them, and data notes give it after them where
-    it matters.
+    (Masar, KEC). Company pages give the amounts capitalised and charged. Where finance costs are paid inside financing cash flow, headline free cash flow is before them; the line after interest and lease
+    payments deducts them.
   - 'Finance income is interest-type income only: bank and Murabaha deposits, sukuk held to collect, loans to associates and realised gains on swaps that hedge the loans. Gains on funds and shares and dividends
     stay in operating income, and fund and fair-value results are listed as one-offs. Unwinding of the discount on plots sold in instalments stays in operating income. Where an interim does not print deposit
     income separately, nine-month operating income includes it and the company''s data notes say so.'
@@ -123,13 +143,15 @@ sections:
     Other items only when the filing calls them non-recurring and they exceed 5% of attributable profit. Expected credit losses, white land fees, write-downs of property for sale and contract provisions
     are normal operations. Impairments and write-offs of non-financial assets are already outside EBITDA.'
   - 'Debt: borrowings include sukuk, Murabaha and other Islamic financing, short-term loans, accrued finance costs shown with them, and loans from shareholders and the government whether or not they bear
-    interest (at Ladun, the National Housing Company''s interest-free project loan, which the company shows with payables). Instalments due on land, land contracts with the National Housing Company, contractor
-    retentions and balances due to related parties without loan terms are outside borrowings; company data notes give them. Debt turned into shares (Emaar Economic City and Red Sea in 2025) lowers net debt
-    without any cash flow.'
+    interest (at Ladun, the National Housing Company''s interest-free project loan, which the company shows with payables; its page goes from the bank borrowings it reports to the borrowings used here).
+    Loan covenants use the banks'' own definitions; the ratios here are not a test of them. Instalments due on land, land contracts with the National Housing Company, contractor retentions and balances
+    due to related parties without loan terms are outside borrowings; company data notes give them. Debt turned into shares (Emaar Economic City and Red Sea in 2025) lowers net debt without any cash flow.'
   - 'Operating cash flow is as reported. Headline free cash flow is reported operating cash flow less capex (and investment-property spend), before deducting lease cash flows classified in financing. Free
     cash flow after deducting lease cash flows classified in financing deducts only those payments (principal, and interest where the company classifies it there): lease interest that a company reports
     in operating cash flow is already in the headline figure and is not deducted twice. It is shown on company sheets where lease payments are material (SAR 5m or 5% of operating cash flow) and in the sector
-    totals; company data notes say where each company classifies interest paid.'
+    totals; company data notes say where each company classifies interest paid. Free cash flow after interest and lease payments goes one step further: it also deducts interest paid in investing or financing
+    cash flow, so every company bears interest and leases once, wherever it shows them. Where a company settles interest inside loan repayments (Ladun), the finance cost added to the loans is used. Spending
+    on investment property is shown apart from other capital spending where the filing splits it; where it does not, the cell is blank and the whole amount is in capital spending.'
   - 'IFRS 16 and EBITDA: depreciation of right-of-use assets and interest on lease liabilities sit below EBITDA, so EBITDA is before most rent; short-term, low-value and variable rent outside lease accounting
     stays in operating expenses and so inside EBITDA.'
   - 'Associates, joint ventures and funds are large in this sector. Their share of results is outside operating income and EBITDA, and their debt is outside net debt: Dar Global, for example, is 88% owned
@@ -145,10 +167,9 @@ sections:
   - 'Stage 2, automatic: every disclosed figure (2,186) was searched for on its PDF page, including the OCR text of scanned pages, and the line it was found on was compared with the figure''s label. Of
     the 784 calculated figures, 680 were recomputed from their inputs and all reproduce; the other 104 are sums of printed lines checked against the PDF page.'
   - 'Stage 3, manual: the 680 figures the search could not place, or found on a line with a different label, were matched to the stage 1 page checks: 680 confirmed.'
-  - 'Accepted limitations: Masar has no FY2022 income statement or cash flow in the archive, and Ladun has no balance sheet at 30 September 2025 because it was then on the parallel market and the archive
-    has no third-quarter report for it, so its borrowings, leases, net debt and total assets at that date are blank. Sector net debt at 30 September 2025 therefore covers 15 companies. Most annual and interim
-    statements in this sector are scanned images: they were read by text recognition, cross-added, and checked by eye where a digit was unclear. Every figure shown is printed in, or calculated from, a PDF
-    statement in the archive.'
+  - 'Accepted limitations: Ladun has no balance sheet at 30 September 2025 because it was then on the parallel market and the archive has no third-quarter report for it, so its borrowings, leases, net debt
+    and total assets at that date are blank. Sector net debt at 30 September 2025 therefore covers 15 companies. Most annual and interim statements in this sector are scanned images: they were read by text
+    recognition, cross-added, and checked by eye where a digit was unclear. Every figure shown is printed in, or calculated from, a PDF statement in the archive.'
   - Calculated figures (operating income, EBITDA, free cash flow, net debt, ratios) are recomputed from their inputs; sector totals and ratios on the sector sheet are live Excel formulas over the company
     figures and were checked against an independent calculation.
 - heading: Confidence
@@ -157,9 +178,10 @@ sections:
   - 'Medium: disclosed inputs combined with one stated assumption.'
   - 'Low: proxies or management commentary without amounts.'
   - 'Not determinable: disclosure is insufficient, so no number is shown.'
-- heading: Codes used in the Data, Sources and Coverage sheets
+- heading: Codes used in the Data, Derived, Analytical, Sources and Coverage sheets
   lines:
-  - 'Provenance: D = disclosed as printed in the filing used; R = restated comparative from a later filing; C = calculated by us (formula in ''location'').'
+  - 'Provenance: D = disclosed as printed in the filing used; R = restated comparative from a later filing; C = a sum of printed lines, or a figure calculated by us (formula shown in the Data, Derived or
+    Analytical sheet).'
   - 'PDF match status / how traced: text_statement or text_other = the value was found on a text page of the PDF (statement page or a note); ocr_statement or ocr_other = found on an image page by OCR; pdf_override_confirmed
     = the value was taken from the PDF page and found there again; pdf_override_page = taken from the PDF page, not re-found by search (e.g. a sum of printed lines); components_found = a sum whose parts
     were all found; later_filing = printed as a comparative in a later filing; calculated_ok = a calculated figure recomputed from its inputs; too_small or not_found = not placed by the search (then confirmed
@@ -168,3 +190,23 @@ sections:
     = no PDF in the archive presents the figure (XBRL only).'
   - 'Sources status: used = the file was read and used; used-with-flag = used, with a note (e.g. scanned pages or a name not found in the text layer); flagged = the exchange''s label or symbol differs from
     the file''s own content, explained in read_note.'
+extra_sheets:
+- file: land_sales.csv
+  name: Land_sales
+  heading: Land and property sales booked in revenue
+  sub: Each sale that the filings show apart. Property disposals are taken out in the analytical table of the sector sheet; ordinary large plots only in the sensitivity; the rest is listed for information.
+    Reported revenue and EBITDA are not changed. SAR m. Blank = not printed.
+  widths:
+  - 7
+  - 8
+  - 26
+  - 10
+  - 24
+  - 40
+  - 12
+  - 12
+  - 12
+  - 30
+  - 44
+  - 22
+  - 60

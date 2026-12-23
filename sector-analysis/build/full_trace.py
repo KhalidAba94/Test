@@ -298,8 +298,8 @@ def main(root, arch, parsed, cache):
         yr = int(r["period"][-4:])
         hit = None
         for cand in sorted(company_pdfs.get(r["ticker"], [])):
-            fy = int(os.path.basename(cand)[:4])
-            if fy < yr or cand == rel:
+            ym = re.search(r"(20\d\d)", os.path.basename(cand))   # added documents carry the year at the end of the name
+            if not ym or int(ym.group(1)) < yr or cand == rel:
                 continue
             st, pg = locate(arch, cache, cand, ns)
             if st:
@@ -322,16 +322,30 @@ def main(root, arch, parsed, cache):
         "CFO_AF": lambda g: g("CFO") - g("FIN_PAID_F"),   # REITs: finance costs paid deducted at every fund
         "TA_FV": lambda g: g("TA") + g("NAV_FV") - g("EQ_ATTR"),   # REITs: total assets with property at fair value
         "NET_DEBT": lambda g: g("DEBT") + (0.0 if g.reit else g("LEASE_LIAB", 0.0)) - g("CASH") - g("ST_DEP", 0.0),   # funds: lease liabilities on their own line
+        "FCF_AL": lambda g: g("CFO") - g("CAPEX") - g("IP_CAPEX", 0.0) - g("LEASE_PAY"),
+        "FCF_AI": lambda g: g("CFO") - g("CAPEX") - g("IP_CAPEX", 0.0) - g("LEASE_PAY") - g("INT_PAID_F") - g("INT_PAID_I", 0.0),
+        "CFO_AFL": lambda g: g("CFO") - g("FIN_PAID_F") - g("LEASE_PAY"),
+        "CASH": lambda g: g("CASH_REP") - g("ESC_IN_CASH", 0.0),   # available cash: cash as printed less blocked project escrow inside that line
+        "DEBT": lambda g: g("DEBT_BANK") + g("NHC_LOAN"),
         "REV_M": lambda g: g("REV") + g("OIRS", 0.0),
         "EBITDA_C": lambda g: g("OPINC") + g("DA_CF", 0.0) + g("IMPAIR_CF", 0.0) - g("FV_IP", 0.0),   # fair-value gains on investment property out
         "OPINC": lambda g: g("PBT") + g("FIN_COST", 0.0) - g("FIN_INC", 0.0) - (0.0 if g.t in HOLDING else g("SHARE_JV", 0.0)),
         "EBITDA_U": lambda g: g("EBITDA_C") - sum(float(o["amount_sar_m"]) * (1 if o["direction"] == "gain" else -1)
                                                   for o in oneoffs if o["ticker"] == g.t and o["period"] == g.p and o["in_metric"] == "OPINC"),
+        "FFO_U": lambda g: g("FFO") - sum(float(o["amount_sar_m"]) * (1 if o["direction"] == "gain" else -1)
+                                          for o in oneoffs if o["ticker"] == g.t and o["period"] == g.p and o["in_metric"] == "FFO"),
         "EQ_ATTR": lambda g: g("TE"),
         "NI_ATTR": lambda g: g("NI"),
     }
     for res in out:
         if res["trace_status"] != "calculated":
+            continue
+        src = idx.get((res["ticker"], res["period"], res["metric_code"])) or {}
+        if res["period"].startswith("CY") and src.get("calc"):   # calendar periods: recompute from the printed periods they add up
+            by_id = {f"{k[0]}-{k[1]}-{k[2]}": x for k, x in idx.items() if k[0] == res["ticker"]}
+            calc = sum((1 if q[0] == "+" else -1) * float(by_id[q[1:]]["value_sar_m"]) for q in src["calc"].split())
+            ok = abs(calc - float(res["value_sar_m"])) <= max(0.01, abs(calc) * 1e-6)
+            res["trace_status"], res["detail"] = ("calculated_ok" if ok else "calculated_diff"), f"recomputed {calc:,.3f} from the printed periods"
             continue
         fn = F.get(res["metric_code"])
         if not fn:

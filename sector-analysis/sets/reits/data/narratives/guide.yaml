@@ -3,14 +3,14 @@ workbook_title: 'REITs: financial analysis 2022–2026 (19 Saudi listed real est
 intro: 'Financial analysis of the 19 real estate investment funds (REITs) on the Saudi Main Market, for FY2022–FY2025 and the first half of 2026: Riyad REIT, Aljazira REIT, Jadwa REIT Al Haramain, Taleem
   REIT, Al Maather REIT, Musharaka REIT, Mulkia REIT, Al Aziziah REIT, Alahli REIT 1, Derayah REIT, Al Rajhi REIT, Jadwa REIT Saudi, SEDCO Capital REIT, Alinma Retail REIT, MEFIC REIT, Bonyan REIT, Alkhabeer
   REIT, Alinma Hospitality REIT, Alistithmar REIT. Built from the ''Tadawul Financials'' archive of Saudi Exchange filings (audited annual statements, annual reports and quarterly fund statements), with
-  the method used for the earlier sector workbooks: every figure traced to its file and page, like-for-like bridges, and one-off items with their tax status. The archive has no half-year statements of the
-  funds, so H1 2025 and H1 2026 come from the results the funds published, as reported by Argaam.'
+  the method used for the earlier sector workbooks: every figure traced to its file and page, like-for-like bridges, and one-off items with their tax status. H1 2026 and H1 2025 come from the funds'' reviewed
+  half-year statements, which are not in the archive and were downloaded from Argaam''s public pages.'
 coverage_note: 'File-level checks (fund name, period, page count) were done inside every file - see Sources. Every core figure of a full year was compared with the PDF statements by an analyst, and every
   disclosed figure was then searched for on its PDF page (Data sheet: PDF match status and manual check).'
 group_word: sector
-overview_note: FFO is calculated in one way for all funds; growth in H1 2026 uses the FFO each fund publishes. Distributions / FFO is 'n.m.' where FFO is negative or below SAR 5m. Alistithmar REIT shows
-  no FY2025 growth because its first period covers only four months of 2024. Jadwa REIT Al Haramain's FY2024 and FY2025 figures come from its published results. Net assets per unit use property at the valuers'
-  fair value. Fund pages explain one-off items and the difference between calculated and published FFO.
+overview_note: FFO is calculated in one way for all funds; the managers' published FFO follows their own definitions and is shown for reference. Distributions / FFO and distributions / cash flow are 'n.m.'
+  where the base is negative or below SAR 5m. Alistithmar REIT shows no FY2025 growth because its first period covers only four months of 2024. Jadwa REIT Al Haramain's FY2025 cash flow is not available.
+  Net assets per unit use property at the valuers' fair value. Fund pages explain one-off items and the difference between calculated and published FFO.
 sections:
 - heading: 'Start here: the five rules behind every number'
   lines:
@@ -22,12 +22,27 @@ sections:
     results, not consolidated sector figures. Block 2 on the sector sheet leaves out the largest fund by FY2025 revenue (Bonyan REIT).'
   - 'Sector growth uses a matched sample: only funds with figures in both periods. Each totals block shows how many funds the revenue total covers in each period; a comment names any left out.'
   - Like-for-like growth separates the existing properties from purchases, sales, currency and new capacity. Where the filings do not allow this, it says 'not determinable' instead of guessing.
+- heading: 'How the figures are linked: published, derived and analytical'
+  lines:
+  - 'Stage 1, by analysts: every core figure of every fund and year was compared with the audited PDF statements, page by page (3,319 checks, about 170 per fund). Scanned pages were read by OCR and checked
+    against printed subtotals or by eye. 1,585 agreed with a second source (the published results or another filing), 1,000 are printed only in the statements and were read from them, 18 were changed by
+    a later filing, and 716 were ''not applicable'' or ''not printed'' for that fund (e.g. no borrowings). Each figure cites its file and page (Data sheet).'
+  - 'Stage 2, automatic: of the 2,407 disclosed figures, 2,308 were searched for on their PDF page, including the OCR text of scanned pages, and 99 were compared with the published results they come from.
+    Of the 1,016 calculated figures, 740 were recomputed from their inputs and all reproduce; the other 276 are sums of printed lines checked against the PDF page.'
+  - 'Stage 3, manual: the 825 figures the search could not place, or found on a line with a different label, were matched to the stage 1 page checks: 825 confirmed.'
+  - The fund pages, the sector page, the Overview and the charts read from these sheets, so changing a published figure updates everything that depends on it. The commentary is text and does not change
+    by itself.
+  - An input with no published amount is left out of the formula and named beside it ('inputs without a figure'); it is not taken as zero. Where a missing input would make the result misleading, the result
+    is left blank.
+  - 'Restatements: one row for each figure that changed after it was first reported: the first-reported and the revised figure, the file and page of each, the basis used, the change, and the effect on the
+    sector total. The entries are counted by fund and kind at the top. ''Logged'' entries are changes to figures that the main tables do not use.'
 - heading: Periods
   lines:
   - 'Half-year, not nine months: Saudi REITs publish reviewed statements for the half-year and audited statements for the year. Their third-quarter statements are short unaudited fact sheets, so the latest
     comparable period is H1 2026. Facts from the 30 September 2026 fact sheets are in the Latest_quarter sheet and in the fund commentaries, with their date.'
-  - 'Half-year figures: revenue, net profit, the FFO the fund published, total assets, borrowings, net assets and units come from the funds'' published results as reported by Argaam; each Data row names
-    the page. Depreciation, cash flow and calculated FFO are not published for the half-years and are left blank.'
+  - 'Half-year figures: revenue, profit, depreciation, impairment, cash flow and balance sheets come from the reviewed H1 2026 statements of the 19 funds, with H1 2025 from the comparative column; each
+    Data row names the page. June 2025 balances are taken from the H1 2025 statements where they were found (six funds) and otherwise only where the H1 2026 statements print them; the rest are blank, so
+    total assets and net assets at fair value have no sector total for June 2025. Only the FFO published by the managers and distributions announced after the half-year still come from published results.'
   - Compound annual growth (CAGR) 2022–25 = (FY2025 ÷ FY2022)^(1/3) − 1. The sector's CAGR uses the funds with figures in every year 2022–2025.
   - Growth and CAGR are 'n.m.' (not meaningful) when the starting value is zero, negative or below SAR 5m, or when a profit turns into a loss. Margins and payout ratios are 'n.m.' when the amount they are
     divided by is negative or below SAR 5m. The line is lower than in the other sector workbooks (SAR 10m) because most funds are small.
@@ -35,8 +50,9 @@ sections:
   - 'All 19 funds report to 31 December. Two are younger than the period covered. Alinma Hospitality REIT started on 30 January 2023: its FY2023 column runs from that date but holds twelve months of rent
     and depreciation and about SAR 15.0m of rent for 2022, so it is kept as a year. Alistithmar REIT was listed in September 2024: its first period (4 September to 31 December 2024) is on its own page and
     is left out of full-year sector totals and growth. Its balance sheet at end-2024 is in the sector totals.'
-  - 'Jadwa REIT Al Haramain: the archive ends with the FY2023 statements and the Q3 2024 fact sheet. Its FY2024 and FY2025 headline figures come from its published results; cash flow and cash are blank
-    for those years. Al Rajhi REIT has no 2026 file and Jadwa REIT Saudi no third-quarter 2026 file in the archive.'
+  - 'Jadwa REIT Al Haramain: the archive ends with the FY2023 statements and the Q3 2024 fact sheet. Its FY2024 and FY2025 balance sheets are read from the comparatives of the reviewed half-year statements,
+    revenue and finance costs from its published results; cash flow is blank for those years. The archive has no third-quarter 2026 statement for Jadwa REIT Al Haramain, Al Rajhi REIT and Jadwa REIT Saudi,
+    so the Latest_quarter sheet shows them at 30 June 2026.'
   - 'The sector is the 19 REITs on the Main Market. Al Waha REIT, on the parallel market (Nomu), is not in the archive. Shares of FY2025 revenue: Bonyan REIT 11.6%, Riyad REIT 11.5%, Al Rajhi REIT 9.6%,
     SEDCO Capital REIT 9.0%, Alahli REIT 1 8.2%, Jadwa REIT Saudi 7.9%, Alkhabeer REIT 5.6%, Mulkia REIT 5.2%, Alistithmar REIT 4.7%, Alinma Retail REIT 4.2%, Derayah REIT 4.2%, Musharaka REIT 4.1%, Alinma
     Hospitality REIT 3.1%, Al Maather REIT 2.8%, Taleem REIT 2.8%, MEFIC REIT 2.5%, Jadwa REIT Al Haramain 1.7%, Al Aziziah REIT 0.9%, Aljazira REIT 0.3%.'
@@ -44,10 +60,10 @@ sections:
   lines:
   - 'Units: SAR million unless stated; most filings are in riyals. The archive has no XBRL files for the funds, so every full-year figure was read from the PDF statements. A few documents are in Arabic;
     their labels are our translation.'
-  - Hover over a figure with a red corner (a cell comment) to see why it is restated, how it was calculated, or which funds a total leaves out. The Data sheet lists every figure with its source file and
-    page, provenance and the checks made against the PDF.
+  - Hover over a figure with a red corner (a cell comment) to see why it is restated, how it was calculated, or which funds a total leaves out. The Data sheet lists every published figure with its source
+    file and page, provenance and the checks made against the PDF.
   - Sector totals and ratios carry a comment naming the funds left out; the 'companies in the total' row and the 'Companies (FY2025)' column give the counts.
-  - 'Provenance (Data sheet and comments): D = disclosed as printed; R = restated comparative from a later filing (the original value is shown); C = calculated by us (formula shown).'
+  - 'Provenance (Data sheet and comments): D = disclosed as printed; R = restated comparative from a later filing (the original value is shown); C = calculated by us (the formula is live in the cell).'
   - A blank cell means the figure is not available; missing figures are never filled with zeros or estimates. A true zero (e.g. no borrowings) shows as 0.0. 'n.m.' = not meaningful (see Periods); 'n.a.'
     = a sector figure is not shown because the funds that report it make up less than 75% of the sector's FY2025 revenue; 'not determinable' = the filings do not allow a like-for-like step to be measured;
     'not assessed' = no bridge entry was made for that step.
@@ -77,27 +93,31 @@ sections:
   - 'Revenue is property income only: rent, hotel revenue, service charges and finance-lease income on leased property. Deposit income, dividends, fair-value results and gains on property sales are outside
     it, also where a fund''s published ''revenue'' includes them (Taleem REIT and Bonyan REIT).'
   - 'FFO (funds from operations), calculated: net profit + depreciation and amortisation + impairment net of reversals − gains on property sales − realised and unrealised gains on fund units and other financial
-    investments − the valuation result of derivatives. It is one definition for every fund, from the audited statements. Dividends received from funds and cash received under commission-rate swaps stay
-    in it. SEDCO Capital REIT prints one line for both parts of its swap result, and that line is taken out in full (FY2022 and FY2023).'
-  - 'FFO as published is the figure in each fund''s results, on the manager''s own definition. Managers differ: some leave out deposit income, credit losses or one-off income. It is the only FFO for the
-    half-years. The two are never mixed in one growth rate or ratio, and each fund page reconciles them.'
+    investments − the valuation result of derivatives. It is one definition for every fund, from the audited statements and, for the half-years, the reviewed ones. Dividends received from funds and cash
+    received under commission-rate swaps stay in it. SEDCO Capital REIT prints one line for both parts of its swap result, and that line is taken out in full (FY2022 and FY2023).'
+  - 'FFO as published is the figure in each fund''s results, on the manager''s own definition. Managers differ: some leave out deposit income, credit losses or one-off income. The two are never mixed in
+    one growth rate or ratio, and each fund page reconciles them.'
   - The earlier workbook on 47 companies calculated FFO without taking out gains on financial investments, and included some borrowings with accrued finance cost. Figures of the REITs in that file therefore
     differ here.
-  - 'Distributions for the period belong to the earnings of that period, whenever paid: the distribution for the second half of 2025, announced in 2026, is in FY2025. The amount recorded in the audited
-    statement of changes is on its own line. Bonyan REIT''s half-years run November–April and May–October; the amounts are shown for the period that ends in the year or half-year.'
+  - 'Distributions for the period belong to the earnings of that period, whenever paid: the distribution for the second half of 2025, announced in 2026, is in FY2025. Distributions paid is the amount printed
+    in the cash flow statement of the period, whichever period it was declared for. Amounts settled without cash, set off against rent owed by tenants who hold units, have their own line. At Derayah REIT
+    and Jadwa REIT Saudi the printed amount is the distribution declared, and the unpaid part sits in operating cash flow; a line shows it. Bonyan REIT''s half-years run November–April and May–October;
+    the amounts are shown for the period that ends in the year or half-year.'
   - Operating cash flow is as reported. Some funds deduct finance costs paid inside it, others show them in financing cash flow. 'Operating cash flow after finance costs paid' deducts them once at every
-    fund and is the line used for cash cover of distributions.
+    fund. The next line also deducts lease payments shown in financing cash flow; interest already deducted is not deducted again. Both are compared with distributions. Cash spent on property leaves out
+    property acquired with new units or in an exchange, which has its own line.
   - Borrowings are bank loans, net of unamortised arrangement fees where these are printed. Accrued finance cost and lease liabilities are left out at every fund and date, because some funds add them to
-    the loan and others do not; SEDCO Capital REIT's half-years are the exception, because only the total with accrued commission is printed. Net debt = borrowings − cash − short-term bank deposits. Lease
-    liabilities have their own line.
+    the loan and others do not. Net debt = borrowings − cash − short-term bank deposits. Lease liabilities have their own line.
   - 'Borrowings / total assets is shown twice: on book assets (property at cost less depreciation and impairment) and on assets with property at the valuers'' fair value. The rules for Saudi REITs cap borrowing
-    at 50% of total asset value; the second measure is the nearer one. The workbook gives the numbers and does not judge compliance.'
+    at 50% of total asset value; the managers'' printed ratios use different denominators, not always named. The sector sheet has a table with the two calculated ratios, the printed one and its denominator
+    for each fund. The workbook draws no conclusion on compliance.'
   - Property is carried at cost at every fund, tested for impairment each half-year against the average of two valuations. Impairments and reversals move net profit strongly from year to year and are outside
     FFO. Credit losses on rent receivables are inside FFO.
-  - One-off items are listed in the One_offs register with their amounts and sources. FFO and net profit are not adjusted for them; fund pages give growth with and without a large item.
+  - One-off items are listed in the One_offs register with their amounts and sources. FFO and net profit keep them; the line 'FFO without identified one-off items' takes them out for full years (the register
+    does not cover the half-years).
   - Per-unit figures use the units in issue at the end of the period. Zakat was charged at some funds in FY2022; since 2023 the unitholders pay it and the funds do not.
-  - 'Two extra sheets: Properties lists the properties of each fund at its latest annual report, with use, tenure, value, occupancy, rent and main tenant as far as printed; Latest_quarter lists unit price,
-    net assets per unit, borrowings, occupancy and distributions from the latest quarterly fact sheet (unaudited).'
+  - 'Three extra sheets: H1_check compares the reviewed half-year figures with the published results, line by line; Properties lists the properties of each fund at its latest annual report, with use, tenure,
+    value, occupancy, rent and main tenant as far as printed; Latest_quarter lists unit price, net assets per unit, borrowings, occupancy and distributions from the latest quarterly fact sheet (unaudited).'
 - heading: How the figures were checked
   lines:
   - 'Stage 1, by analysts: every core figure of every fund and year was compared with the audited PDF statements, page by page (2,349 checks, about 120 per fund). Scanned pages were read by OCR and checked
@@ -106,9 +126,9 @@ sections:
   - 'Stage 2, automatic: of the 1,853 disclosed figures, 1,458 were searched for on their PDF page, including the OCR text of scanned pages, and 395 were compared with the published results they come from.
     Of the 651 calculated figures, 455 were recomputed from their inputs and all reproduce; the other 196 are sums of printed lines checked against the PDF page.'
   - 'Stage 3, manual: the 418 figures the search could not place, or found on a line with a different label, were matched to the stage 1 page checks: 418 confirmed.'
-  - 'Accepted limitations: the half-year figures rest on Argaam''s reports of the published results, because the archive has no half-year statements; each was compared with the quarterly fact sheets and
-    with the following year''s figures where possible. End-2021 balances, used only for averages, come from comparative columns, annual reports or our calculation from loan movements, as marked. FY2022
-    statements are missing for most funds, so FY2022 is the comparative column of the FY2023 statements and has no first-reported figure.'
+  - 'Accepted limitations: the first half-year statements for H1 2025 were found for six funds only, so for the other 13 the H1 2025 figures have no first-reported amount to compare with. Half-year statements
+    are reviewed, not audited. End-2021 balances, used only for averages, come from comparative columns, annual reports or our calculation from loan movements, as marked. FY2022 statements are missing for
+    most funds, so FY2022 is the comparative column of the FY2023 statements and has no first-reported figure.'
   - Calculated figures (FFO, net debt, ratios) are recomputed from their inputs; sector totals and ratios on the sector sheet are live Excel formulas over the fund figures and were checked against an independent
     calculation.
 - heading: Confidence
@@ -117,9 +137,10 @@ sections:
   - 'Medium: disclosed inputs combined with one stated assumption.'
   - 'Low: proxies or management commentary without amounts.'
   - 'Not determinable: disclosure is insufficient, so no number is shown.'
-- heading: Codes used in the Data, Sources and Coverage sheets
+- heading: Codes used in the Data, Derived, Analytical, Sources and Coverage sheets
   lines:
-  - 'Provenance: D = disclosed as printed in the filing used; R = restated comparative from a later filing; C = calculated by us (formula in ''location'').'
+  - 'Provenance: D = disclosed as printed in the filing used; R = restated comparative from a later filing; C = a sum of printed lines, or a figure calculated by us (formula shown in the Data, Derived or
+    Analytical sheet).'
   - 'PDF match status / how traced: text_statement or text_other = the value was found on a text page of the PDF (statement page or a note); ocr_statement or ocr_other = found on an image page by OCR; pdf_override_confirmed
     = the value was taken from the PDF page and found there again; pdf_override_page = taken from the PDF page, not re-found by search (e.g. a sum of printed lines); components_found = a sum whose parts
     were all found; later_filing = printed as a comparative in a later filing; calculated_ok = a calculated figure recomputed from its inputs; published_confirmed = the value was compared with the published
@@ -152,13 +173,14 @@ extra_sheets:
   - 60
 - file: registers/latest_quarter.csv
   name: Latest_quarter
-  heading: Latest quarterly fact sheet of each fund (unaudited)
-  sub: 'As printed in the fund''s latest quarterly statement in the archive. Funds state net assets and total assets on different bases: read the basis column. Unit prices are closing prices printed in
-    the statement.'
+  heading: 'Latest statement of each fund: third quarter of 2026, or 30 June 2026 where marked'
+  sub: 'As printed in the fund''s latest quarterly fact sheet (unaudited); for funds without one for the third quarter of 2026, the reviewed statements or fact sheet of 30 June 2026, as column D says. Funds
+    state net assets and total assets on different bases: read the basis column. Unit prices are closing prices printed in the fact sheet. Blank = not printed.'
   widths:
   - 8
   - 18
   - 13
+  - 16
   - 10
   - 12
   - 12
@@ -173,4 +195,21 @@ extra_sheets:
   - 40
   - 60
   - 28
+  - 8
+- file: registers/h1_source_check.csv
+  name: H1_check
+  heading: 'Half-year figures: reviewed statements against the published results'
+  sub: The workbook uses the reviewed statements. 'Published' is the amount in the results the funds announced, as reported by Argaam. The Explanation column says why they differ. A difference of less than
+    SAR 0.05m is shown as 0.0.
+  widths:
+  - 8
+  - 18
+  - 9
+  - 36
+  - 13
+  - 13
+  - 11
+  - 14
+  - 62
+  - 46
   - 8

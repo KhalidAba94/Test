@@ -94,9 +94,13 @@ def main(sector, facts_csv, overrides_csv, out_csv):
             }
     val = lambda t, p, m: (float(facts[(t, p, m)]["value_sar_m"]) if (t, p, m) in facts and facts[(t, p, m)]["value_sar_m"] not in ("", None) else None)
 
-    def add(t, p, m, v, formula, inputs):
-        if v is None:
+    def add(t, p, m, v, formula, inputs, layer="derived"):
+        """inputs: (period, metric, sign); an input without a value is left out of the formula (it is unknown, not zero)."""
+        if v is None or (t, p, m) in leave_out:
             return
+        terms = [(sg, m2 if p2 == "ONEOFF" else f"{t}-{p2}-{m2}") for p2, m2, sg in inputs if p2 == "ONEOFF" or val(t, p2, m2) is not None]
+        gaps = [m2 for p2, m2, _ in inputs if p2 != "ONEOFF" and val(t, p2, m2) is None]
+        inputs = [(p2, m2) for p2, m2, _ in inputs]
         # inputs that are themselves calculated carry "a | b" source lists: split them so no file is listed twice
         srcs = sorted({s for (p2, m2) in inputs if (t, p2, m2) in facts for s in str(facts[(t, p2, m2)]["source_id"]).split(" | ") if s})
         facts[(t, p, m)] = {"fact_id": f"{t}-{p}-{m}", "sector": sector, "ticker": t, "company": companies.get(t, ""),
@@ -104,19 +108,37 @@ def main(sector, facts_csv, overrides_csv, out_csv):
                             "value_sar_m": round(v, 6), "value_original": "", "unit_original": "", "currency_original": "SAR",
                             "provenance": "C", "source_id": " | ".join(srcs), "location": formula,
                             "line_item_label": "", "reported_in_filing": "", "original_value": "", "original_source": "",
-                            "assurance": "", "n_documents": "", "note": ""}
+                            "assurance": "", "n_documents": "", "note": "",
+                            "layer": layer, "calc": " ".join(f"{'+' if sg > 0 else '-'}{k}" for sg, k in terms), "no_figure": " ".join(gaps)}
 
     # half-yearly reporters (config "ytd_months": 6, e.g. REITs): the 9M slots hold January to June
     cfg_ytd6 = int(sectors.raw(root).get(sector, {}).get("ytd_months", 9)) == 6
+    split = bool(sectors.raw(root).get(sector, {}).get("split_data"))
+    # companies whose year does not end in December and that are put on a calendar basis for the sector comparison
+    # (config constituents[t]["calendar"]): "legs" = extra printed periods (half-years, first-reported years), "periods" =
+    # calendar period behind each column: its flows as a sum of printed periods and the date of its balances
+    calendar = {t: c["calendar"] for t, c in (sectors.raw(root).get(sector, {}).get("constituents", {}) or {}).items() if c.get("calendar")}
+    # calculated figures left out on purpose because a printed input is incomplete (config constituents[t]["no_figure_for"]:
+    # {period: [metric codes]}), e.g. net debt at a date for which the lease liabilities are not printed
+    leave_out = {(t, p, m) for t, c in (sectors.raw(root).get(sector, {}).get("constituents", {}) or {}).items()
+                 for p, ms in (c.get("no_figure_for") or {}).items() for m in ms}
     tickers = sorted({k[0] for k in facts})
     for t in tickers:
-        for p in PERIODS:
+        for p in PERIODS + [x["code"] for x in (calendar.get(t) or {}).get("legs", [])]:
+            if tpl == "corporate" and val(t, p, "CASH_REP") is not None:
+                # available cash = cash as printed less off-plan escrow and other blocked balances printed inside that line
+                esc = val(t, p, "ESC_IN_CASH")
+                add(t, p, "CASH", val(t, p, "CASH_REP") - (esc or 0.0), "Cash and cash equivalents as printed" + (" - restricted project escrow and blocked balances included in that line" if esc else " (no restricted balance inside the line)"),
+                    [(p, "CASH_REP", 1), (p, "ESC_IN_CASH", -1)], "analytical" if esc else "link")
+            if tpl == "corporate" and val(t, p, "DEBT_BANK") is not None and val(t, p, "NHC_LOAN") is not None:
+                add(t, p, "DEBT", val(t, p, "DEBT_BANK") + val(t, p, "NHC_LOAN"), "Bank borrowings as reported + interest-free National Housing Company loan (inside trade and other payables)",
+                    [(p, "DEBT_BANK", 1), (p, "NHC_LOAN", 1)], "analytical")
             # attributable profit fallback: no NCI line and no attributable line -> NI
             if val(t, p, "NI_ATTR") is None and val(t, p, "NI") is not None and val(t, p, "NI_NCI") is None:
-                add(t, p, "NI_ATTR", val(t, p, "NI"), "Profit for the period (no non-controlling interests reported, so all profit is attributable)", [(p, "NI")])
+                add(t, p, "NI_ATTR", val(t, p, "NI"), "Profit for the period (no non-controlling interests reported, so all profit is attributable)", [(p, "NI", 1)], "link")
                 facts[(t, p, "NI_ATTR")]["provenance"] = facts[(t, p, "NI")]["provenance"]
             if val(t, p, "EQ_ATTR") is None and val(t, p, "TE") is not None and val(t, p, "NI_NCI") is None:
-                add(t, p, "EQ_ATTR", val(t, p, "TE"), "Total equity (no non-controlling interests reported)", [(p, "TE")])
+                add(t, p, "EQ_ATTR", val(t, p, "TE"), "Total equity (no non-controlling interests reported)", [(p, "TE", 1)], "link")
             if tpl == "corporate":
                 # One operating-income definition for every company (METHODOLOGY s.6):
                 # PBT + finance costs - finance income - share of results of JVs/associates.
@@ -125,75 +147,116 @@ def main(sector, facts_csv, overrides_csv, out_csv):
                     pbt, fc, fi, jv = (val(t, p, m) or 0.0 for m in ("PBT", "FIN_COST", "FIN_INC", "SHARE_JV"))
                     if t in HOLDING:
                         add(t, p, "OPINC", pbt + fc - fi, "PBT + finance costs - finance income (investment holding: investment results kept in operating income)",
-                            [(p, "PBT"), (p, "FIN_COST"), (p, "FIN_INC")])
+                            [(p, "PBT", 1), (p, "FIN_COST", 1), (p, "FIN_INC", -1)])
                     else:
                         add(t, p, "OPINC", pbt + fc - fi - jv, "PBT + finance costs - finance income - share of results of JVs/associates",
-                            [(p, "PBT"), (p, "FIN_COST"), (p, "FIN_INC"), (p, "SHARE_JV")])
+                            [(p, "PBT", 1), (p, "FIN_COST", 1), (p, "FIN_INC", -1), (p, "SHARE_JV", -1)])
                 if val(t, p, "OPINC") is not None and val(t, p, "DA_CF") is not None:
                     fvip = val(t, p, "FV_IP")
                     ebitda = val(t, p, "OPINC") + val(t, p, "DA_CF") + (val(t, p, "IMPAIR_CF") or 0.0) - (fvip or 0.0)
                     add(t, p, "EBITDA_C", ebitda, "OPINC + D&A (cash-flow) + impairment add-backs (cash-flow)"
                         + (" - fair-value gains on investment properties" if fvip is not None else ""),
-                        [(p, "OPINC"), (p, "DA_CF"), (p, "IMPAIR_CF"), (p, "FV_IP")])
+                        [(p, "OPINC", 1), (p, "DA_CF", 1), (p, "IMPAIR_CF", 1), (p, "FV_IP", -1)])
                     adj = sum(float(o["amount_sar_m"]) * (1 if o["direction"] == "gain" else -1)
                               for o in oneoffs if o["ticker"] == t and o["period"] == p and o["in_metric"] == "OPINC")
                     ids = ", ".join(o["oneoff_id"] for o in oneoffs if o["ticker"] == t and o["period"] == p)
                     add(t, p, "EBITDA_U", ebitda - adj, "EBITDA_C less identified one-off gains / plus one-off losses in operating income" + (f" ({ids})" if ids else " (none identified)"),
-                        [(p, "EBITDA_C")])
+                        [(p, "EBITDA_C", 1)] + ([("ONEOFF", f"ONEOFF:{t}:{p}", -1)] if any(o["ticker"] == t and o["period"] == p and o["in_metric"] == "OPINC" for o in oneoffs) else []), "analytical")
                 if val(t, p, "REV") is not None:
                     add(t, p, "REV_M", val(t, p, "REV") + (val(t, p, "OIRS") or 0.0),
                         "Revenue + other income related to sales (margin base; equals revenue where there is no such income)",
-                        [(p, "REV"), (p, "OIRS")])
+                        [(p, "REV", 1), (p, "OIRS", 1)])
                 if val(t, p, "CFO") is not None and val(t, p, "CAPEX") is not None:
                     ipc = val(t, p, "IP_CAPEX")
                     add(t, p, "FCF", val(t, p, "CFO") - val(t, p, "CAPEX") - (ipc or 0.0),
                         "CFO - capex" + (" - investment-property spend" if ipc is not None else ""),
-                        [(p, "CFO"), (p, "CAPEX"), (p, "IP_CAPEX")])
+                        [(p, "CFO", 1), (p, "CAPEX", -1), (p, "IP_CAPEX", -1)])
                     lp = val(t, p, "LEASE_PAY")
                     if lp is not None:
                         # free cash flow after lease payments: only the lease payments in financing activities are
                         # deducted (lease interest already inside operating cash flow is not deducted a second time)
                         add(t, p, "FCF_AL", val(t, p, "CFO") - val(t, p, "CAPEX") - (ipc or 0.0) - lp,
                             "CFO - capex" + (" - investment-property spend" if ipc is not None else "") + " - lease cash flows classified in financing",
-                            [(p, "CFO"), (p, "CAPEX"), (p, "IP_CAPEX"), (p, "LEASE_PAY")])
+                            [(p, "CFO", 1), (p, "CAPEX", -1), (p, "IP_CAPEX", -1), (p, "LEASE_PAY", -1)])
+                        if val(t, p, "INT_PAID_F") is not None:
+                            # after interest and leases, each deducted once: interest paid that the company already shows in operating
+                            # cash flow is inside CFO; only the part shown in financing (or on its own investing line) is deducted here
+                            ii = val(t, p, "INT_PAID_I")
+                            add(t, p, "FCF_AI", val(t, p, "CFO") - val(t, p, "CAPEX") - (ipc or 0.0) - lp - val(t, p, "INT_PAID_F") - (ii or 0.0),
+                                "CFO - capex" + (" - investment-property spend" if ipc is not None else "") + " - lease cash flows classified in financing - finance cost paid that is shown in financing cash flow"
+                                + (" - capitalised finance cost paid shown on its own investing line" if ii else ""),
+                                [(p, "CFO", 1), (p, "CAPEX", -1), (p, "IP_CAPEX", -1), (p, "LEASE_PAY", -1), (p, "INT_PAID_F", -1), (p, "INT_PAID_I", -1)])
                     if ipc is not None:
                         # owners of let property (malls): capex including investment-property spend, for capex intensity
                         add(t, p, "CAPEX_TOT", val(t, p, "CAPEX") + ipc, "CAPEX + IP_CAPEX (capex including investment-property spend)",
-                            [(p, "CAPEX"), (p, "IP_CAPEX")])
+                            [(p, "CAPEX", 1), (p, "IP_CAPEX", 1)])
                 if val(t, p, "DEBT") is not None and val(t, p, "CASH") is not None:
                     lease = val(t, p, "LEASE_LIAB")
                     dep = val(t, p, "ST_DEP")   # short-term bank deposits outside cash equivalents (where the company holds them)
                     add(t, p, "NET_DEBT", val(t, p, "DEBT") + (lease or 0.0) - val(t, p, "CASH") - (dep or 0.0),
                         "DEBT + LEASE_LIAB - CASH" + (" - short-term deposits" if dep else "") + ("" if lease is not None else " (no lease liabilities tagged: borrowings only)"),
-                        [(p, "DEBT"), (p, "LEASE_LIAB"), (p, "CASH"), (p, "ST_DEP")])
+                        [(p, "DEBT", 1), (p, "LEASE_LIAB", 1), (p, "CASH", -1), (p, "ST_DEP", -1)])
             if tpl == "reit":
                 # REITs: rental revenue is the margin base; FFO = net income + depreciation + impairment of investment
                 # properties (non-cash), unless the fund reports FFO itself (then the reported figure is an override)
                 if val(t, p, "REV") is not None:
-                    add(t, p, "REV_M", val(t, p, "REV"), "Revenue (margin base)", [(p, "REV")])
+                    add(t, p, "REV_M", val(t, p, "REV"), "Revenue (margin base)", [(p, "REV", 1)])
                 if val(t, p, "FFO") is None and val(t, p, "NI") is not None and val(t, p, "DA_CF") is not None:
                     fv = val(t, p, "FV_INV")   # realised and unrealised results on financial investments, valuation of derivatives (sets that collect them)
                     add(t, p, "FFO", val(t, p, "NI") + val(t, p, "DA_CF") + (val(t, p, "IMPAIR_CF") or 0.0) - (val(t, p, "GAIN_DISP") or 0.0) - (fv or 0.0),
                         "NI + depreciation + impairment of investment properties - gains on property disposals"
                         + (" - fair-value gains on financial investments and derivatives" if fv is not None else "") + " (funds from operations, calculated)",
-                        [(p, "NI"), (p, "DA_CF"), (p, "IMPAIR_CF"), (p, "GAIN_DISP"), (p, "FV_INV")])
+                        [(p, "NI", 1), (p, "DA_CF", 1), (p, "IMPAIR_CF", 1), (p, "GAIN_DISP", -1), (p, "FV_INV", -1)])
+                if split and p.startswith("FY") and val(t, p, "FFO") is not None:   # the one-offs register covers full years
+                    items = [o for o in oneoffs if o["ticker"] == t and o["period"] == p and o["in_metric"] == "FFO"]
+                    add(t, p, "FFO_U", val(t, p, "FFO") - sum(float(o["amount_sar_m"]) * (1 if o["direction"] == "gain" else -1) for o in items),
+                        "FFO less identified one-off gains, plus one-off losses" + (" (" + ", ".join(o["oneoff_id"] for o in items) + ")" if items else " (none identified)"),
+                        [(p, "FFO", 1)] + ([("ONEOFF", f"ONEOFF:{t}:{p}", -1)] if items else []), "analytical")
                 if val(t, p, "CFO") is not None and val(t, p, "FIN_PAID_F") is not None:
                     # funds classify finance costs paid in operating or in financing cash flow: one comparable line after them
                     add(t, p, "CFO_AF", val(t, p, "CFO") - val(t, p, "FIN_PAID_F"), "CFO - finance costs paid that are shown in financing cash flow",
-                        [(p, "CFO"), (p, "FIN_PAID_F")])
+                        [(p, "CFO", 1), (p, "FIN_PAID_F", -1)])
+                    if val(t, p, "LEASE_PAY") is not None:
+                        add(t, p, "CFO_AFL", val(t, p, "CFO") - val(t, p, "FIN_PAID_F") - val(t, p, "LEASE_PAY"),
+                            "CFO - finance costs paid that are shown in financing cash flow - lease payments shown in financing cash flow",
+                            [(p, "CFO", 1), (p, "FIN_PAID_F", -1), (p, "LEASE_PAY", -1)])
                 if cfg_ytd6 and None not in (val(t, p, "TA"), val(t, p, "NAV_FV"), val(t, p, "EQ_ATTR")):
                     add(t, p, "TA_FV", val(t, p, "TA") + val(t, p, "NAV_FV") - val(t, p, "EQ_ATTR"),
-                        "TA + NAV_FV - EQ_ATTR (total assets with property at fair value)", [(p, "TA"), (p, "NAV_FV"), (p, "EQ_ATTR")])
+                        "TA + NAV_FV - EQ_ATTR (total assets with property at fair value)", [(p, "TA", 1), (p, "NAV_FV", 1), (p, "EQ_ATTR", -1)])
                 if val(t, p, "DEBT") is not None and val(t, p, "CASH") is not None:
                     dep = val(t, p, "ST_DEP")
                     add(t, p, "NET_DEBT", val(t, p, "DEBT") - val(t, p, "CASH") - (dep or 0.0), "DEBT - CASH" + (" - short-term deposits" if dep else ""),
-                        [(p, "DEBT"), (p, "CASH"), (p, "ST_DEP")])
+                        [(p, "DEBT", 1), (p, "CASH", -1), (p, "ST_DEP", -1)])
             if tpl == "bank":
                 if val(t, p, "TOI") is not None and val(t, p, "OPEX_PRE") is not None:
-                    add(t, p, "PPOP", val(t, p, "TOI") - val(t, p, "OPEX_PRE"), "TOI - OPEX_PRE", [(p, "TOI"), (p, "OPEX_PRE")])
+                    add(t, p, "PPOP", val(t, p, "TOI") - val(t, p, "OPEX_PRE"), "TOI - OPEX_PRE", [(p, "TOI", 1), (p, "OPEX_PRE", -1)])
                 if val(t, p, "EQ_ATTR") is not None:
                     s = val(t, p, "T1_SUKUK") or 0.0
-                    add(t, p, "EQ_ORD", val(t, p, "EQ_ATTR") - s, "EQ_ATTR - T1_SUKUK (0 if none)", [(p, "EQ_ATTR"), (p, "T1_SUKUK")])
+                    add(t, p, "EQ_ORD", val(t, p, "EQ_ATTR") - s, "EQ_ATTR - T1_SUKUK (0 if none)", [(p, "EQ_ATTR", 1), (p, "T1_SUKUK", -1)])
+    for t, cal in calendar.items():
+        words = {x["code"]: x["label"] for x in cal["legs"]}
+        words.update(cal.get("labels") or {})
+        for x in cal["legs"]:
+            for k, r in facts.items():
+                if k[0] == t and k[1] == x["code"]:
+                    r["period_months"], r["period_end"] = x["months"], x["end"]
+        BALS = {"TA", "TE", "EQ_ATTR", "CASH", "ST_DEP", "DEBT", "LEASE_LIAB", "NET_DEBT"}
+        for slot, spec in cal["periods"].items():
+            cp, bp = spec["code"], spec["balance"]
+            for m in sorted({k[2] for k in facts if k[0] == t and k[1] == bp} & BALS):
+                add(t, cp, m, val(t, bp, m), f"Balance at {spec['end']}", [(bp, m, 1)], "link")
+            legs = []
+            for term in spec.get("flows", "").split():
+                legs.append((1 if term[0] == "+" else -1, term[1:].split("|")))
+            for m in sorted({k[2] for k in facts if k[0] == t and legs and k[1] in legs[-1][1]} - BALS):
+                use = [(next((q for q in alts if val(t, q, m) is not None), None), sg) for sg, alts in legs]
+                if any(q is None for q, _ in use):
+                    continue   # one of the printed periods has no figure: the calendar amount is unknown, not a partial sum
+                txt = " ".join(f"{'+' if sg > 0 else '-'} {words.get(q, q)}" for q, sg in use).lstrip("+ ")
+                add(t, cp, m, sum(sg * val(t, q, m) for q, sg in use), txt, [(q, m, sg) for q, sg in use], "analytical" if m == "EBITDA_U" else "derived")
+            for k, r in facts.items():
+                if k[0] == t and k[1] == cp:
+                    r["period_months"], r["period_end"] = spec["months"], spec["end"]
     for k in [k for k in facts if k[2] == "OPINC_REP"]:
         del facts[k]   # superseded by the single operating-income definition (OPINC); not published
     ISLAMIC = {"1120", "1140", "1150", "1020"}
@@ -294,13 +357,13 @@ def main(sector, facts_csv, overrides_csv, out_csv):
     # part of any published comparison and were not checked against the PDFs
     cfgs = sectors.raw(root).get(sector, {})
     if cfgs.get("fy2021_balance_only"):
-        BAL = {"TA", "TE", "EQ_ATTR", "CASH", "ST_DEP", "DEBT", "LEASE_LIAB", "NET_DEBT", "NAV_FV", "TA_FV", "UNITS", "LOANS", "DEPOSITS", "T1_SUKUK", "EQ_ORD"}
+        BAL = {"TA", "TE", "EQ_ATTR", "CASH", "ST_DEP", "DEBT", "LEASE_LIAB", "NET_DEBT", "NAV_FV", "TA_FV", "UNITS", "LOANS", "DEPOSITS", "T1_SUKUK", "EQ_ORD", "CASH_REP", "ESC_IN_CASH", "DEBT_BANK", "NHC_LOAN"}
         facts = {k: r for k, r in facts.items() if not (k[1] == "FY2021" and k[2] not in BAL)}
     out = sorted(facts.values(), key=lambda r: (r["ticker"], r["period"], r["metric_code"]))
     fields = ["fact_id", "sector", "ticker", "company", "period", "period_end", "period_months", "metric_code",
               "value_sar_m", "value_original", "unit_original", "currency_original", "provenance", "source_id",
               "location", "line_item_label", "reported_in_filing", "original_value", "original_source",
-              "assurance", "n_documents", "pdf_file", "pdf_status", "pdf_pages", "trace_status", "review", "note"]
+              "assurance", "n_documents", "pdf_file", "pdf_status", "pdf_pages", "trace_status", "review", "note", "layer", "calc", "no_figure"]
     with open(out_csv, "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=fields, extrasaction="ignore")
         w.writeheader(); w.writerows(out)

@@ -27,6 +27,20 @@ sections:
     company, not a consolidated figure.'
   - 'Sector growth uses a matched sample: only companies with figures in both periods. Each totals block shows how many companies the revenue total covers in each period; a comment names any left out.'
   - Like-for-like growth separates the existing business from acquisitions, disposals, currency and new capacity. Where the filings do not allow this, it says 'not determinable' instead of guessing.
+- heading: 'How the figures are linked: published, derived and analytical'
+  lines:
+  - 'Stage 1, by analysts: every core figure of every company and period was compared with the audited or reviewed PDF statements, page by page (445 checks, about 150 per company). Scanned pages were read
+    by OCR and checked against printed subtotals or by eye. 317 matched as they were, 52 were corrected and 34 added where the exchange''s XBRL file was wrong or missing, and 42 were ''not applicable''
+    or ''not printed'' for that company (e.g. no gross profit line). Each correction cites its file and page (Data sheet).'
+  - 'Stage 2, automatic: every disclosed figure (403) was searched for on its PDF page, including the OCR text of scanned pages, and the line it was found on was compared with the figure''s label. Of the
+    129 calculated figures, 129 were recomputed from their inputs and all reproduce.'
+  - 'Stage 3, manual: the 93 figures the search could not place, or found on a line with a different label, were matched to the stage 1 page checks: 93 confirmed.'
+  - The company pages, the sector page, the Overview and the charts read from these sheets, so changing a published figure updates everything that depends on it. The commentary is text and does not change
+    by itself.
+  - An input with no published amount is left out of the formula and named beside it ('inputs without a figure'); it is not taken as zero. Where a missing input would make the result misleading, the result
+    is left blank.
+  - 'Restatements: one row for each figure that changed after it was first reported: the first-reported and the revised figure, the file and page of each, the basis used, the change, and the effect on the
+    sector total. The entries are counted by company and kind at the top. ''Logged'' entries are changes to figures that the main tables do not use.'
 - heading: Periods
   lines:
   - Compound annual growth (CAGR) 2022–25 = (FY2025 ÷ FY2022)^(1/3) − 1, i.e. three years of compounding. The sector's CAGR uses the companies with figures in every year 2022–2025; a company whose span
@@ -47,11 +61,11 @@ sections:
   - 'Units: SAR million unless stated. Filings in SAR or SAR ''000 were converted using the rounding level declared in each filing, then checked against the next year''s comparatives to catch unit errors.
     Where the XBRL file held only part of a figure (for example borrowings without the Murabaha financing, cash without Murabaha deposits, or depreciation without right-of-use assets), the figure was read
     from the PDF statement and its notes.'
-  - Hover over a figure with a red corner (a cell comment) to see why it is restated, how it was calculated, or which companies a total leaves out. The Data sheet lists every figure with its source file,
-    XBRL row or PDF page, provenance and the checks made against the PDF.
+  - Hover over a figure with a red corner (a cell comment) to see why it is restated, how it was calculated, or which companies a total leaves out. The Data sheet lists every published figure with its source
+    file, XBRL row or PDF page, provenance and the checks made against the PDF.
   - Sector totals and ratios carry a comment naming the companies left out; the 'companies in the total' row and the 'Companies (FY2025)' column give the counts.
-  - 'Provenance (Data sheet and comments): D = disclosed as printed; R = restated comparative from a later filing (the original value is shown); C = calculated by us (formula shown). Figures taken from
-    a PDF where the XBRL file was missing, unreadable or mis-tagged carry the PDF page.'
+  - 'Provenance (Data sheet and comments): D = disclosed as printed; R = restated comparative from a later filing (the original value is shown); C = calculated by us (the formula is live in the cell). Figures
+    taken from a PDF where the XBRL file was missing, unreadable or mis-tagged carry the PDF page.'
   - A blank cell means the figure is not available; missing figures are never filled with zeros or estimates. A true zero (e.g. no borrowings) shows as 0.0. 'n.m.' = not meaningful (see Periods); 'n.a.'
     = a sector figure (total, growth, ratio, share or concentration) is not shown because the companies that report it make up less than 75% of the sector's FY2025 revenue; 'not determinable' = the filings
     do not allow a like-for-like step to be measured; 'not assessed' = no bridge entry was made for that step.
@@ -134,9 +148,10 @@ sections:
   - 'Medium: disclosed inputs combined with one stated assumption.'
   - 'Low: proxies or management commentary without amounts.'
   - 'Not determinable: disclosure is insufficient, so no number is shown.'
-- heading: Codes used in the Data, Sources and Coverage sheets
+- heading: Codes used in the Data, Derived, Analytical, Sources and Coverage sheets
   lines:
-  - 'Provenance: D = disclosed as printed in the filing used; R = restated comparative from a later filing; C = calculated by us (formula in ''location'').'
+  - 'Provenance: D = disclosed as printed in the filing used; R = restated comparative from a later filing; C = a sum of printed lines, or a figure calculated by us (formula shown in the Data, Derived or
+    Analytical sheet).'
   - 'PDF match status / how traced: text_statement or text_other = the value was found on a text page of the PDF (statement page or a note); ocr_statement or ocr_other = found on an image page by OCR; pdf_override_confirmed
     = the value was taken from the PDF page and found there again; pdf_override_page = taken from the PDF page, not re-found by search (e.g. a sum of printed lines); components_found = a sum whose parts
     were all found; later_filing = printed as a comparative in a later filing; calculated_ok = a calculated figure recomputed from its inputs; too_small or not_found = not placed by the search (then confirmed
