@@ -1,6 +1,6 @@
 """Validate every archive citation in a sector workbook against the archive itself.
 
-Usage: python validate_citations.py <workbook.xlsx> <archive_sector_dir> [issues.csv]
+Usage: python validate_citations.py <workbook.xlsx> <archive_sector_dir>[:<archive_sector_dir>...] [issues.csv]
 
 Checks, on the Data sheet:
   - every '<company dir>/<file>' and bare '<file>' named in any column exists in the archive
@@ -50,8 +50,11 @@ def page_list(s):
 
 
 def main(xlsx, arch, out_csv=None):
-    dirs = {d.split("_")[0]: d for d in os.listdir(arch) if os.path.isdir(os.path.join(arch, d))}
-    exists = lambda d, f: os.path.exists(os.path.join(arch, d, f))
+    # a workbook that covers several groups has one archive folder for each: all of them are searched
+    where = {d: os.path.join(a, d) for a in arch.split(":") for d in os.listdir(a) if os.path.isdir(os.path.join(a, d))}
+    dirs = {d.split("_")[0]: d for d in where}
+    full = lambda rel: os.path.join(where.get(rel.split("/")[0], arch.split(":")[0]), *rel.split("/")[1:])
+    exists = lambda d, f: os.path.exists(os.path.join(where.get(d, ""), f)) if d in where else False
     wb = openpyxl.load_workbook(xlsx, read_only=True)
     issues = []
     add = lambda *a: issues.append(a)
@@ -112,9 +115,9 @@ def main(xlsx, arch, out_csv=None):
                 for d, f, pg in re.findall(r"\[(\d{4}_[A-Za-z0-9_]+)/(" + FILE + r") p\.([\d,\- ]+)\]", v):
                     checks.append((letter(ci), f"{d}/{f}", page_list(pg)))
         for cl, rel, pgs in checks:
-            if not rel.endswith(".pdf") or not os.path.exists(os.path.join(arch, rel)):
+            if not rel.endswith(".pdf") or not os.path.exists(full(rel)):
                 continue
-            n = n_pages(os.path.join(arch, rel))
+            n = n_pages(full(rel))
             bad = [p for p in pgs if n is not None and (p < 1 or p > n)]
             if bad:
                 add("Data", rn, cl, "page_out_of_range", f"{rel}: page(s) {bad} but the PDF has {n} pages")
@@ -136,8 +139,8 @@ def main(xlsx, arch, out_csv=None):
             if st not in USED:
                 add("Sources", rn, letter(sh["status"]), "cited_but_" + str(st), f"{rel} ({r[sh['status_reason']]})")
         for rel, (rn, r) in reg.items():
-            if rel.endswith(".pdf") and r[sh["status"]] in USED and os.path.exists(os.path.join(arch, rel)):
-                n = n_pages(os.path.join(arch, rel))
+            if rel.endswith(".pdf") and r[sh["status"]] in USED and os.path.exists(full(rel)):
+                n = n_pages(full(rel))
                 if str(r[sh["pages"]] or "") != str(n):
                     add("Sources", rn, letter(sh["pages"]), "page_count", f"{rel}: register says {r[sh['pages']]!r}, file has {n}")
     kinds = {}

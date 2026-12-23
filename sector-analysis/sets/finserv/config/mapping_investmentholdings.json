@@ -1,0 +1,133 @@
+{
+ "_comment": "Lenders and investment holdings: metric -> XBRL sections and candidate labels in priority order.",
+ "PBT": {
+  "sections": [
+   "300400",
+   "300300"
+  ],
+  "labels": [
+   "Profit (loss) before zakat and income tax from continuing operations",
+   "Profit (loss) before zakat and income tax"
+  ]
+ },
+ "ZAKAT_TAX": {
+  "sections": [
+   "300400",
+   "300300"
+  ],
+  "labels": [
+   "Income taxes and zakat",
+   "Zakat expenses on continuing operations for period",
+   "Income tax on continuing operations for period"
+  ],
+  "sum": true
+ },
+ "NI": {
+  "sections": [
+   "300400",
+   "300300"
+  ],
+  "labels": [
+   "Profit (loss) for period",
+   "Profit (loss) for the period"
+  ]
+ },
+ "NI_ATTR": {
+  "sections": [
+   "300400",
+   "300300"
+  ],
+  "labels": [
+   "Profit (loss), attributable to equity holders of parent company"
+  ]
+ },
+ "NI_NCI": {
+  "sections": [
+   "300400",
+   "300300"
+  ],
+  "labels": [
+   "Profit (loss), attributable to non-controlling interests"
+  ]
+ },
+ "CFO": {
+  "sections": [
+   "300700"
+  ],
+  "labels": [
+   "Net cash flows from (used in) operating activities"
+  ]
+ },
+ "TE": {
+  "sections": [
+   "300200"
+  ],
+  "labels": [
+   "Total equity"
+  ]
+ },
+ "EQ_ATTR": {
+  "sections": [
+   "300200"
+  ],
+  "labels": [
+   "Equity attributable to owners of parent"
+  ]
+ },
+ "TA": {
+  "sections": [
+   "300200"
+  ],
+  "labels": [
+   "Total assets"
+  ]
+ },
+ "CASH": {
+  "sections": [
+   "300200"
+  ],
+  "labels": [
+   "Cash and cash equivalents",
+   "Bank balances and cash"
+  ]
+ },
+ "_balance_sections": [
+  "300200"
+ ],
+ "FIN_COST": {
+  "sections": [
+   "300400",
+   "300300"
+  ],
+  "labels": [
+   "Finance costs"
+  ]
+ },
+ "FIN_INC": {
+  "sections": [
+   "300400",
+   "300300"
+  ],
+  "labels": [
+   "Finance income"
+  ]
+ },
+ "DIVS": {
+  "sections": [
+   "300400",
+   "300300"
+  ],
+  "labels": [
+   "Dividend income"
+  ]
+ },
+ "SHARE_JV": {
+  "sections": [
+   "300400",
+   "300300"
+  ],
+  "labels": [
+   "Share of profit (loss) of joint ventures and associates"
+  ]
+ }
+}

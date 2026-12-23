@@ -34,6 +34,8 @@ def main(root, *keys):
         if (keys and s["key"] not in keys) or s["key"] not in ds:
             continue
         S = ds[s["key"]]
+        if s["template"] == "custom":   # core figures listed in the config
+            CORE["custom"] = S["config"]["core"]
         facts = list(csv.DictReader(open(os.path.join(root, "data", s["slug"], "facts.csv"), encoding="utf-8")))
         fx = {(r["ticker"], r["period"], r["metric_code"]): r for r in facts}
         out = []

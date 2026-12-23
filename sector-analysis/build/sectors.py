@@ -4,7 +4,8 @@ Each sector key (e.g. "Energy", "Banks", "Telecom") maps to a config block. Opti
   name      display name (GICS industry group as used by the Saudi Exchange); default = key
   slug      data folder under data/ and file prefix under parsed/; default = key lower-cased
   template  "corporate" (non-financial companies, the Energy template), "bank", "reit",
-            "insurance" or "finsvc"; default "corporate" ("bank" for Banks)
+            or "custom": rows, totals, calculated lines and formats listed in the config block
+            (rows, totals, core, stock, derive, ratio_fmt); default "corporate" ("bank" for Banks)
   archive   folder under <work>/archive/ holding the company folders; default = key
 Usage from shell: python sectors.py <root> [field]  -> prints one line per sector (key and field).
 """

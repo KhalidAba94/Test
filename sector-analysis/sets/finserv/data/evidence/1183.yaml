@@ -1,0 +1,593 @@
+# Facts taken from the company's filings. Page = physical PDF page. Amounts in SAR unless stated.
+ticker: "1183"
+company: SHL Finance Company (formerly Saudi Home Loans Company)
+perimeter_changes:
+  - event: Finance leases sold to the Saudi Real Estate Refinance Company; SHL keeps collecting for a fee
+    type: disposal
+    date: "2022"
+    consideration: SAR 39.26m for SAR 38.98m of principal
+    revenue_contribution: null
+    profit_contribution: 0.23
+    pro_forma_revenue: null
+    period: FY2022
+    unit: SAR m
+    source: 1183_SHL/2023_Annual_filed2024-03-13.pdf
+    page: 40
+    quote: "In 2022, the Company sold SR 38.98 million of its outstanding principal balances"
+    note: >-
+      The income statement shows 309,556 riyals as asset sale income for the year (2022 annual p.9). None sold in
+      2023 (same page).
+  - event: Finance leases sold to the Saudi Real Estate Refinance Company
+    type: disposal
+    date: "2025"
+    consideration: SAR 62.58m for SAR 61.62m of principal
+    revenue_contribution: null
+    profit_contribution: 0.97
+    pro_forma_revenue: null
+    period: FY2025
+    unit: SAR m
+    source: 1183_SHL/2025_Annual_filed2026-03-11.pdf
+    page: 42
+    quote: "During 2025, the Company sold SR 61.62 million of its outstanding principal balances"
+    note: The 2025 interims mention no sale in the first nine months (2025 third-quarter interim p.23).
+  - status: not found
+    note: No purchase or sale of a business and no subsidiaries in 2022 to 30 September 2026.
+    source: 1183_SHL/2026_Q3_filed2026-11-04.pdf
+    page: 7
+segments:
+  - period: FY2022
+    segment: Income from finance leases
+    basis: product
+    revenue: 250171352
+    profit: null
+    unit: SAR
+    source: 1183_SHL/2022_Annual_filed2023-03-15.pdf
+    page: 47
+    quote: "Finance income on the net investment in finance leases 250,171,352 276,634,707"
+  - period: FY2022
+    segment: Income from murabaha
+    basis: product
+    revenue: 11684375
+    profit: null
+    unit: SAR
+    source: 1183_SHL/2022_Annual_filed2023-03-15.pdf
+    page: 47
+    quote: "Finance income on murabaha receivables 11,684,375 772,924"
+  - period: FY2023
+    segment: Income from finance leases
+    basis: product
+    revenue: 269977628
+    profit: null
+    unit: SAR
+    source: 1183_SHL/2023_Annual_filed2024-03-13.pdf
+    page: 48
+    quote: "Finance income on the net investment in finance leases 269,977,628 250,171,352"
+  - period: FY2023
+    segment: Income from murabaha
+    basis: product
+    revenue: 27937806
+    profit: null
+    unit: SAR
+    source: 1183_SHL/2023_Annual_filed2024-03-13.pdf
+    page: 48
+    quote: "Finance income on murabaha receivables 27,937,806 11,684,375"
+  - period: FY2024
+    segment: Income from finance leases
+    basis: product
+    revenue: 287402
+    profit: null
+    unit: SAR '000
+    source: 1183_SHL/2025_Annual_filed2026-03-11.pdf
+    page: 49
+    quote: "Finance income on the net investment in finance leases 285,152 287,402"
+  - period: FY2024
+    segment: Income from murabaha
+    basis: product
+    revenue: 63072
+    profit: null
+    unit: SAR '000
+    source: 1183_SHL/2025_Annual_filed2026-03-11.pdf
+    page: 49
+    quote: "Finance income on murabaha receivables 107,750 63,072"
+  - period: FY2025
+    segment: Income from finance leases
+    basis: product
+    revenue: 285152
+    profit: null
+    unit: SAR '000
+    source: 1183_SHL/2025_Annual_filed2026-03-11.pdf
+    page: 49
+    quote: "Finance income on the net investment in finance leases 285,152 287,402"
+  - period: FY2025
+    segment: Income from murabaha
+    basis: product
+    revenue: 107750
+    profit: null
+    unit: SAR '000
+    source: 1183_SHL/2025_Annual_filed2026-03-11.pdf
+    page: 49
+    quote: "Finance income on murabaha receivables 107,750 63,072"
+    note: The interims do not split income by product.
+  - period: FY2022-9M2026
+    segment: All activities in Saudi Arabia
+    basis: geographic
+    revenue: null
+    profit: null
+    unit: SAR '000
+    source: 1183_SHL/2025_Annual_filed2026-03-11.pdf
+    page: 67
+    quote: "The Company carries out its activities entirely in the Kingdom of Saudi Arabia"
+revenue_drivers:
+  - period: FY2023
+    driver: 'Finance charges (FY2022: 106,706,161)'
+    value: 187848859
+    unit: SAR
+    source: 1183_SHL/2023_Annual_filed2024-03-13.pdf
+    page: 11
+    quote: "Finance charges 187,848,859 106,706,161"
+  - period: 9M2026
+    driver: 'Finance charges (9M2025: 151,050)'
+    value: 140270
+    unit: SAR '000
+    source: 1183_SHL/2026_Q3_filed2026-11-04.pdf
+    page: 5
+    quote: "Finance charges (49,404) (52,177) (140,270) (151,050)"
+  - period: FY2025
+    driver: 'Average effective rate on finance leases (2024: 8.44)'
+    value: 8.48
+    unit: '%'
+    source: 1183_SHL/2025_Annual_filed2026-03-11.pdf
+    page: 39
+    quote: "The average effective interest rate on these finance lease contracts is 8.48 per cent"
+  - period: FY2025
+    driver: New murabaha granted in the year
+    value: 680344
+    unit: SAR '000
+    source: 1183_SHL/2025_Annual_filed2026-03-11.pdf
+    page: 61
+    quote: "New originations during the year 680,344 - - 680,344"
+  - period: FY2025
+    driver: 'New finance leases in the year (2024: 412,932)'
+    value: 254202
+    unit: SAR '000
+    source: 1183_SHL/2025_Annual_filed2026-03-11.pdf
+    page: 60
+    quote: "New originations during the year 254,202 - - 254,202"
+  - period: FY2022
+    driver: 'Fall in the lease allowance: better collateral values and collections, smaller book'
+    value: -26920.9
+    unit: SAR '000
+    source: 1183_SHL/2022_Annual_filed2023-03-15.pdf
+    page: 56
+    quote: >-
+      The net reduction during the year in the loss allowance were caused predominantly by improved collateral values
+  - period: FY2023
+    driver: 'Fall in the lease allowance: same reasons'
+    value: -6567
+    unit: SAR '000
+    source: 1183_SHL/2023_Annual_filed2024-03-13.pdf
+    page: 57
+    quote: >-
+      The net reduction during the year in the loss allowance were caused predominantly by improved collateral values
+  - period: FY2025
+    driver: 'Charge on finance leases (FY2024: release of 10,141)'
+    value: 3564
+    unit: SAR '000
+    source: 1183_SHL/2025_Annual_filed2026-03-11.pdf
+    page: 60
+    quote: "driven predominantly by the deterioration in the performance in the commercial portfolio"
+  - period: FY2025
+    driver: 'Charge on murabaha (FY2024: 3,626)'
+    value: 8271
+    unit: SAR '000
+    source: 1183_SHL/2025_Annual_filed2026-03-11.pdf
+    page: 61
+    quote: "with the passage of time and increase in overdue balances, the loss allowance has also increased"
+  - period: 9M2026
+    driver: 'Charge on murabaha (9M2025: 1,346)'
+    value: 12851
+    unit: SAR '000
+    source: 1183_SHL/2026_Q3_filed2026-11-04.pdf
+    page: 18
+    quote: "Charge — Murabaha receivables (Note 9) 3,188 1,876 12,851 1,346"
+  - period: 9M2026
+    driver: 'Write-down of repossessed property (9M2025: 2,706)'
+    value: 379
+    unit: SAR '000
+    source: 1183_SHL/2026_Q3_filed2026-11-04.pdf
+    page: 18
+    quote: "Impairment loss on other real estate, net 123 1,240 379 2,706"
+  - period: 9M2026
+    driver: 'Staff cost (9M2025: 46,394)'
+    value: 54999
+    unit: SAR '000
+    source: 1183_SHL/2026_Q3_filed2026-11-04.pdf
+    page: 18
+    quote: "Employees' salaries and other benefits 19,183 15,669 54,999 46,394"
+  - period: 9M2026
+    driver: 'Software support (9M2025: 2,860)'
+    value: 7765
+    unit: SAR '000
+    source: 1183_SHL/2026_Q3_filed2026-11-04.pdf
+    page: 18
+    quote: "Software support charges 2,622 1,109 7,765 2,860"
+  - period: 9M2026
+    driver: 'Other general and administrative costs (9M2025: 3,632); not explained'
+    value: 11107
+    unit: SAR '000
+    source: 1183_SHL/2026_Q3_filed2026-11-04.pdf
+    page: 18
+    quote: "Others 3,825 1,696 11,107 3,632"
+  - period: 9M2026
+    driver: 'Sales and title commission (9M2025: 3,689)'
+    value: 6717
+    unit: SAR '000
+    source: 1183_SHL/2026_Q3_filed2026-11-04.pdf
+    page: 18
+    quote: "Sales & title commission 2,700 1,618 6,717 3,689"
+  - period: FY2025
+    driver: 'Effect of +10 basis points: borrowings cost 1,988, floating-rate leases bring 118'
+    value: 1988
+    unit: SAR '000
+    source: 1183_SHL/2025_Annual_filed2026-03-11.pdf
+    page: 65
+    quote: "+10 1,988 1,487"
+one_offs:
+  - period: FY2022
+    item: Fair-value gain on an interest rate swap without hedge accounting
+    amount: 31132519
+    unit: SAR
+    pnl_line: Fair value (loss)/gain on derivative financial instrument
+    recurring: false
+    source: 1183_SHL/2023_Annual_filed2024-03-13.pdf
+    page: 11
+    quote: "Fair value loss/(gain) on derivative financial instrument 4,185,101 (31,132,519)"
+  - period: FY2023
+    item: Fair-value loss on the interest rate swap
+    amount: -4185
+    unit: SAR '000
+    pnl_line: Fair value loss on derivative financial instrument
+    recurring: false
+    source: 1183_SHL/2024_Annual_filed2025-03-17.pdf
+    page: 9
+    quote: "Fair value loss on derivative financial instrument 14 (947) (4,185)"
+  - period: FY2024
+    item: Final fair-value loss on the interest rate swap, cancelled in January 2024
+    amount: -947
+    unit: SAR '000
+    pnl_line: Fair value loss on derivative financial instrument
+    recurring: false
+    source: 1183_SHL/2025_Annual_filed2026-03-11.pdf
+    page: 10
+    quote: "Fair value loss on derivative financial instrument - (947)"
+restatements:
+  - period_restated: FY2021
+    item: Cash and cash equivalents at 31 December 2021
+    from: 214467647
+    to: 183984147
+    unit: SAR
+    reason: >-
+      Restricted deposits of 42,200,000 moved to their own line; certified cheques in hand of 11,716,500 added to
+      cash
+    source: 1183_SHL/2022_Annual_filed2023-03-15.pdf
+    page: 63
+    quote: "Cash and cash equivalents (note a) 214,467,647 (30,483,500) 183,984,147"
+    note: Note 34, treated by the company as a correction of error. The 2021 annual is not in the archive.
+  - period_restated: FY2021
+    item: Net cash from operating activities in 2021 (not used in the tables)
+    from: 317503528
+    to: 322446037
+    unit: SAR
+    reason: Same reclassification
+    source: 1183_SHL/2022_Annual_filed2023-03-15.pdf
+    page: 64
+    quote: "Net cash generated from operating activities 317,503,528 4,942,509 322,446,037"
+significant_events:
+  - date: "2022-04-20"
+    event: Shares listed; 30% of the existing capital floated
+    financial_effect: No money to the company
+    source: 1183_SHL/2022_Annual_filed2023-03-15.pdf
+    page: 47
+    quote: "the Company floated 30% of its existing share capital on Tadawul"
+  - date: "2022"
+    event: Interest rate swap entered into with Arab National Bank, without hedge accounting
+    financial_effect: Fair value SAR 31.1m at end-2022
+    source: 1183_SHL/2023_Annual_filed2024-03-13.pdf
+    page: 40
+    quote: "However, it does not currently apply hedge accounting treatment."
+  - date: "2022"
+    event: New central bank rules on provisions and write-offs
+    financial_effect: SAR 5m more allowance and less profit
+    source: 1183_SHL/2022_Annual_filed2023-03-15.pdf
+    page: 14
+    quote: "increase in allowance for expected credit losses and decrease in the profit for the year of SR 5 million"
+  - date: "2022-12-31"
+    event: Some loan covenants not met at end-2022
+    financial_effect: None printed
+    source: 1183_SHL/2022_Annual_filed2023-03-15.pdf
+    page: 43
+    quote: "the Company is not in compliance with certain covenant requirements"
+  - date: "2023-02-14"
+    event: Renamed SHL Finance Company; licence for small-business and consumer finance obtained in 2023
+    financial_effect: None
+    source: 1183_SHL/2023_Annual_filed2024-03-13.pdf
+    page: 12
+    quote: "have resolved to change the name of the Company to SHL Finance Company"
+  - date: "2023-06-30"
+    event: Covenants on dividends and the current ratio not met at 30 June 2023
+    financial_effect: None printed
+    source: 1183_SHL/2023_Q2_filed2023-08-08.pdf
+    page: 20
+    quote: >-
+      the Company is not in compliance with covenant requirements relating to dividends distribution and current
+      ratio
+  - date: "2023"
+    event: Banks dropped the condition of restricted deposits
+    financial_effect: SAR 42.2m released into operating cash flow
+    source: 1183_SHL/2023_Annual_filed2024-03-13.pdf
+    page: 32
+    quote: "the banks have waived such condition and the amount was released"
+  - date: "2024-01-03"
+    event: Interest rate swap cancelled
+    financial_effect: SAR 26m received
+    source: 1183_SHL/2023_Annual_filed2024-03-13.pdf
+    page: 40
+    quote: "on 3 January 2024, the management cancelled the hedging agreement and received SR 26 million"
+  - date: "2025"
+    event: Loan to Quara Finance, an affiliate
+    financial_effect: SAR 50.0m paid out; SAR 47.5m left at end-2025
+    source: 1183_SHL/2025_Annual_filed2026-03-11.pdf
+    page: 35
+    quote: "Tawaruq facility disbursed (Quara Finance Company) - affiliate 50,000 -"
+  - date: "2026-02-28"
+    event: Regional events since 28 February 2026
+    financial_effect: Named as an uncertainty for credit losses; no amount
+    source: 1183_SHL/2026_Q3_filed2026-11-04.pdf
+    page: 20
+    quote: "The geopolitical situation in the Middle East has remained highly volatile since 28 February 2026"
+  - date: "2026-07-02"
+    event: Dividend paid
+    financial_effect: SAR 50m
+    source: 1183_SHL/2026_Q3_filed2026-11-04.pdf
+    page: 17
+    quote: "approved the distribution of SR 50 million which was distributed on 2 July 2026"
+audit_opinion:
+  - period: FY2022
+    opinion: 'Unmodified (Deloitte); key audit matter: expected credit losses'
+    emphasis_of_matter: none
+    source: 1183_SHL/2022_Annual_filed2023-03-15.pdf
+    page: 3
+  - period: FY2023
+    opinion: 'Unmodified (Deloitte); key audit matter: expected credit losses'
+    emphasis_of_matter: none
+    source: 1183_SHL/2023_Annual_filed2024-03-13.pdf
+    page: 3
+  - period: FY2024
+    opinion: 'Unmodified (Deloitte); key audit matter: expected credit losses'
+    emphasis_of_matter: none
+    source: 1183_SHL/2024_Annual_filed2025-03-17.pdf
+    page: 3
+  - period: FY2025
+    opinion: 'Unmodified (Deloitte); key audit matter: expected credit losses'
+    emphasis_of_matter: none
+    source: 1183_SHL/2025_Annual_filed2026-03-11.pdf
+    page: 3
+  - period: 9M2026
+    opinion: Review conclusion without qualification
+    emphasis_of_matter: none
+    source: 1183_SHL/2026_Q3_filed2026-11-04.pdf
+    page: 3
+kpis_in_filings:
+  - period: FY2025
+    kpi: 'Finance lease contracts (2024: 5,733)'
+    value: 5402
+    unit: count
+    source: 1183_SHL/2025_Annual_filed2026-03-11.pdf
+    page: 37
+    quote: "Total number of outstanding lease contracts as at 31 December 2025 is 5,402 (2024: 5,733)."
+  - period: 9M2026
+    kpi: Finance lease contracts at 30 September 2026 (the interim prints 5,423 for end-2025)
+    value: 5185
+    unit: count
+    source: 1183_SHL/2026_Q3_filed2026-11-04.pdf
+    page: 12
+    quote: "Total number of outstanding lease agreements as at 30 September 2026 is 5,185"
+  - period: 9M2026
+    kpi: 'Murabaha contracts at 30 September 2026 (end-2025: 1,608)'
+    value: 3830
+    unit: count
+    source: 1183_SHL/2026_Q3_filed2026-11-04.pdf
+    page: 14
+    quote: "is 3,830 (31 December 2025: 1,608)"
+  - period: 9M2026
+    kpi: 'Murabaha before allowance: personal, small business, real estate'
+    value: 1920564
+    unit: SAR '000
+    source: 1183_SHL/2026_Q3_filed2026-11-04.pdf
+    page: 14
+    quote: "117,199 499,537 1,303,828 1,920,564"
+  - period: 9M2026
+    kpi: Murabaha by stage at 30 September 2026
+    value: 1920564
+    unit: SAR '000
+    source: 1183_SHL/2026_Q3_filed2026-11-04.pdf
+    page: 15
+    quote: "Murabaha receivables before ECL 1,663,061 203,670 53,833 1,920,564"
+  - period: FY2025
+    kpi: Murabaha by stage at end-2025
+    value: 1349934
+    unit: SAR '000
+    source: 1183_SHL/2026_Q3_filed2026-11-04.pdf
+    page: 15
+    quote: "Murabaha receivables before ECL 1,267,125 62,578 20,231 1,349,934"
+  - period: 9M2026
+    kpi: 'Finance leases, net (end-2025: 3,235,556)'
+    value: 2922625
+    unit: SAR '000
+    source: 1183_SHL/2026_Q3_filed2026-11-04.pdf
+    page: 12
+    quote: "Investments in finance lease, net 2,922,625 3,235,556"
+  - period: FY2025
+    kpi: 'Personal and small-business finance, mostly without property as security: 9.13% of exposure'
+    value: 420
+    unit: SAR m
+    source: 1183_SHL/2025_Annual_filed2026-03-11.pdf
+    page: 59
+    quote: "The overall exposure for personal finance and SMEs portfolio is SAR 420 million"
+  - period: FY2024
+    kpi: 'Write-offs in 2024 (2023: 0.37m)'
+    value: 0
+    unit: SAR m
+    source: 1183_SHL/2024_Annual_filed2025-03-17.pdf
+    page: 37
+    quote: "During 2024, the Company has written off an amount of SR nil (2023: SR 0.37 Million)"
+  - period: FY2025
+    kpi: 'Property value held against Stage 3 receivables of 141,940 (2024: 298,776)'
+    value: 374567
+    unit: SAR '000
+    source: 1183_SHL/2025_Annual_filed2026-03-11.pdf
+    page: 63
+    quote: "Total stage 3 collateral 374,567 298,776"
+  - period: FY2025
+    kpi: 'Repossessed property held (end-2024: 63,271)'
+    value: 52534
+    unit: SAR '000
+    source: 1183_SHL/2025_Annual_filed2026-03-11.pdf
+    page: 42
+    quote: "December 31 52,534 63,271"
+  - period: FY2025
+    kpi: 'Modified finance leases in the year (2024: 218m)'
+    value: 22
+    unit: SAR m
+    source: 1183_SHL/2025_Annual_filed2026-03-11.pdf
+    page: 39
+    quote: "is SR 22 million (2024: SR 218 million)"
+  - period: 9M2026
+    kpi: Terms of borrowings
+    value: margin over a floating market rate, secured by promissory notes and assigned contracts
+    unit: text
+    source: 1183_SHL/2026_Q3_filed2026-11-04.pdf
+    page: 17
+    quote: "facilities bear finance charges at profit margin plus market variable rates"
+  - period: 9M2026
+    kpi: 'Loans from Arab National Bank, the largest shareholder (end-2025: 1,797,815)'
+    value: 1761788
+    unit: SAR '000
+    source: 1183_SHL/2026_Q3_filed2026-11-04.pdf
+    page: 11
+    quote: "Loan obtained from a shareholder (ANB) (Note 14) 1,761,788 1,797,815"
+  - period: 9M2026
+    kpi: >-
+      Shareholders: Arab National Bank 29.4%, Dar Al Arkan 10.5%, Youssef Al Shalash 5.6%, public 54.5% (thousand
+      shares)
+    value: 29400
+    unit: thousand shares
+    source: 1183_SHL/2026_Q3_filed2026-11-04.pdf
+    page: 17
+    quote: "Arab National Bank (ANB) 29,400 294,000"
+  - period: FY2025
+    kpi: Payments due within a year to be rolled over
+    value: not a liquidity shortfall, according to management
+    unit: text
+    source: 1183_SHL/2025_Annual_filed2026-03-11.pdf
+    page: 64
+    quote: "Management expects this amount to be rolled over in the ordinary course"
+  - period: FY2025
+    kpi: 'Financing to capital, limit five times (2024: 2.57)'
+    value: 2.63
+    unit: times
+    source: 1183_SHL/2025_Annual_filed2026-03-11.pdf
+    page: 67
+    quote: "Aggregate financing to capital ratio 2.63 times 2.57 times"
+  - period: FY2022
+    kpi: Income tax refund for earlier years, below profit before zakat and tax
+    value: 10867005
+    unit: SAR
+    source: 1183_SHL/2022_Annual_filed2023-03-15.pdf
+    page: 9
+    quote: "Income tax refund for previous periods 18 10,867,005"
+  - period: FY2023
+    kpi: Income tax refund for earlier years
+    value: 2312943
+    unit: SAR
+    source: 1183_SHL/2023_Annual_filed2024-03-13.pdf
+    page: 9
+    quote: "Income tax refund for previous periods 18 2,312,943 10,867,005"
+  - period: FY2025
+    kpi: 'Income tax for earlier years, credit (2024: charge of 394)'
+    value: 1630
+    unit: SAR '000
+    source: 1183_SHL/2025_Annual_filed2026-03-11.pdf
+    page: 10
+    quote: "Income tax for previous periods 17 1,630 (394)"
+  - period: FY2022
+    kpi: 'Zakat settlement for 2014 to 2017 still to be paid (2021: 8.12m)'
+    value: 4.06
+    unit: SAR m
+    source: 1183_SHL/2022_Annual_filed2023-03-15.pdf
+    page: 40
+    quote: "31 December 2022 is SR 4.06 million (2021: SR 8.12 million)"
+  - period: 9M2026
+    kpi: Zakat and tax returns
+    value: final assessments received up to 2024
+    unit: text
+    source: 1183_SHL/2026_Q3_filed2026-11-04.pdf
+    page: 16
+    quote: "have received final assessment up to 2024"
+  - period: FY2023
+    kpi: 'Net income received on the swap, line not stated (2022: 0.3m)'
+    value: 6.5
+    unit: SAR m
+    source: 1183_SHL/2023_Annual_filed2024-03-13.pdf
+    page: 40
+    quote: "during the year is SR 6.5 million (2022: SR 0.3 million)"
+  - period: FY2025
+    kpi: 'Finance charges paid, in financing cash flow (2024: 212,591)'
+    value: 200613
+    unit: SAR '000
+    source: 1183_SHL/2025_Annual_filed2026-03-11.pdf
+    page: 12
+    quote: "Finance charges paid (200,613) (212,591)"
+  - period: 9M2026
+    kpi: 'Finance charges paid, in financing cash flow (9M2025: 144,996)'
+    value: 138034
+    unit: SAR '000
+    source: 1183_SHL/2026_Q3_filed2026-11-04.pdf
+    page: 7
+    quote: "Finance charges paid (138,034) (144,996)"
+special_extractions:
+  - table: Fees and other income, parts
+    unit: SAR '000
+    columns: [FY2022, FY2023, FY2024, FY2025, 9M2025, 9M2026]
+    rows:
+      Service fees, net: [5608, 4364, 3484, 3402, 2617, 2238]
+      Application and evaluation fees: [1730, 492, 2373, 4705, 3197, 5402]
+      Asset sale income: [310, null, null, null, null, null]
+      Origination expenses: [-3830, -2270, -2232, -1843, -1408, -1232]
+      Fair value of the interest rate swap: [31133, -4185, -947, null, null, null]
+      Other income: [2327, 6917, 4089, 5783, 3948, 2593]
+    source: >-
+      1183_SHL/2022_Annual_filed2023-03-15.pdf; 1183_SHL/2023_Annual_filed2024-03-13.pdf; 1183_SHL/2025_Annual_filed2026-03-11.pdf;
+      1183_SHL/2026_Q3_filed2026-11-04.pdf
+    page: 9; 9; 10; 5
+  - table: Credit-loss line, parts (negative = release)
+    unit: SAR '000
+    columns: [FY2022, FY2023, FY2024, FY2025, 9M2025, 9M2026]
+    rows:
+      Finance leases: [-27856, -6567, -10141, 3564, 10019, 2083]
+      Murabaha: [935, 2059, 3626, 8271, 1346, 12851]
+      Insurance claims, deceased customers: [3582, -1946, -2892, -560, -1016, -1802]
+      Repossessed property: [1485, 2790, 2946, 3634, 2706, 379]
+      Receivables under litigation: [397, null, 1076, null, null, null]
+    source: >-
+      1183_SHL/2023_Annual_filed2024-03-13.pdf; 1183_SHL/2025_Annual_filed2026-03-11.pdf; 1183_SHL/2026_Q3_filed2026-11-04.pdf
+    page: 59; 63; 18
+open_questions:
+  - Income statement line of the net swap income (SAR 0.3m in 2022, SAR 6.5m in 2023).
+  - >-
+    Whether the covenants not met at end-2022 and 30 June 2023 were waived or are met since: the filings from the
+    2023 third-quarter interim on do not mention covenants.
+  - Borrowings by lender after 30 June 2023, except those from Arab National Bank.
+  - What the other general and administrative costs of SAR 11.1m in 9M 2026 are.
+  - 'Gains on the sale of repossessed property inside other income: the policy names them, no amount is printed.'
+  - Which quarter of 2025 the finance leases were sold in.

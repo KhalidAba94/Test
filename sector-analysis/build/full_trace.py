@@ -312,6 +312,7 @@ def main(root, arch, parsed, cache):
         out.append(res)
 
     # calculated facts: recompute from inputs
+    holding = HOLDING | {t for c in _sectors.raw(root).values() for t, x in (c.get("constituents") or {}).items() if x.get("holding")}
     F = {
         "PPOP": lambda g: g("TOI") - g("OPEX_PRE"),
         "EQ_ORD": lambda g: g("EQ_ATTR") - (g("T1_SUKUK", 0.0)),
@@ -329,7 +330,7 @@ def main(root, arch, parsed, cache):
         "DEBT": lambda g: g("DEBT_BANK") + g("NHC_LOAN"),
         "REV_M": lambda g: g("REV") + g("OIRS", 0.0),
         "EBITDA_C": lambda g: g("OPINC") + g("DA_CF", 0.0) + g("IMPAIR_CF", 0.0) - g("FV_IP", 0.0),   # fair-value gains on investment property out
-        "OPINC": lambda g: g("PBT") + g("FIN_COST", 0.0) - g("FIN_INC", 0.0) - (0.0 if g.t in HOLDING else g("SHARE_JV", 0.0)),
+        "OPINC": lambda g: g("PBT") + g("FIN_COST", 0.0) - g("FIN_INC", 0.0) - (0.0 if g.t in holding else g("SHARE_JV", 0.0)),
         "EBITDA_U": lambda g: g("EBITDA_C") - sum(float(o["amount_sar_m"]) * (1 if o["direction"] == "gain" else -1)
                                                   for o in oneoffs if o["ticker"] == g.t and o["period"] == g.p and o["in_metric"] == "OPINC"),
         "FFO_U": lambda g: g("FFO") - sum(float(o["amount_sar_m"]) * (1 if o["direction"] == "gain" else -1)
@@ -347,7 +348,12 @@ def main(root, arch, parsed, cache):
             ok = abs(calc - float(res["value_sar_m"])) <= max(0.01, abs(calc) * 1e-6)
             res["trace_status"], res["detail"] = ("calculated_ok" if ok else "calculated_diff"), f"recomputed {calc:,.3f} from the printed periods"
             continue
+        rule = next((x for x in (_sectors.raw(root).get(res["sector"], {}).get("derive") or []) if x["code"] == res["metric_code"]), None)
         fn = F.get(res["metric_code"])
+        if rule and _sectors.template(root, res["sector"]) == "custom":   # calculated lines listed in the config
+            fn = lambda g, rule=rule: (sum(x[1] * (g(x[0], 0.0) if len(x) > 2 else g(x[0])) for x in rule["terms"])
+                                       - sum(float(o["amount_sar_m"]) * (1 if o["direction"] == "gain" else -1) for o in oneoffs
+                                             if rule.get("oneoff") and o["ticker"] == g.t and o["period"] == g.p and o["in_metric"] == rule["oneoff"]))
         if not fn:
             res["trace_status"] = "calculated_rule"
             continue

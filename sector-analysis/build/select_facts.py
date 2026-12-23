@@ -16,6 +16,7 @@ Rules (METHODOLOGY s.1-2):
 from __future__ import annotations
 
 import csv
+import os
 import sys
 from collections import defaultdict
 
@@ -43,7 +44,17 @@ def ytd_doc(fye_month):
     return {1: "Q1", 2: "Q2", 3: "Q3"}.get(q)
 
 
+def cite_audited(sector):
+    """Config "cite_audited": a year-end balance that a later interim repeats unchanged is cited from the audited annual report."""
+    root = os.environ.get("SA_ROOT")
+    if not root:
+        return False
+    import sectors
+    return bool(sectors.raw(root).get(sector, {}).get("cite_audited"))
+
+
 def main(cand_csv, sector, out_csv, checks_csv):
+    audited = cite_audited(sector)
     rows = list(csv.DictReader(open(cand_csv, encoding="utf-8")))
     groups = defaultdict(list)
     for r in rows:
@@ -70,6 +81,10 @@ def main(cand_csv, sector, out_csv, checks_csv):
             if same:
                 pool = same
         latest = max(pool, key=key)
+        if audited and is_bs and p.startswith("FY") and doc(latest) != "Annual":
+            v = float(latest["value_sar_m"])
+            same = [c for c in cands if doc(c) == "Annual" and abs(float(c["value_sar_m"]) - v) <= max(0.001, abs(v) * 1e-6)]
+            latest = max(same, key=key) if same else latest
         cur = [c for c in pool if c["column_role"] == "current"]
         if is_bs and p.startswith("FY"):
             cur = [c for c in cur if doc(c) == "Annual"] or cur

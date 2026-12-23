@@ -28,7 +28,7 @@ def load(path):
     return list(csv.DictReader(open(path, encoding="utf-8")))
 
 
-HOLDING = {"2030", "2250"}   # investment-holding companies (no operating revenue): SARCO; SIIG (income is its share of joint-venture results)
+HOLDING = {"2030", "2250"}   # (config constituents[t]["holding"] adds to these) investment-holding companies (no operating revenue): SARCO; SIIG (income is its share of joint-venture results)
 
 
 def seen_equals(v, value_sar_m, scale=None):
@@ -122,6 +122,10 @@ def main(sector, facts_csv, overrides_csv, out_csv):
     # {period: [metric codes]}), e.g. net debt at a date for which the lease liabilities are not printed
     leave_out = {(t, p, m) for t, c in (sectors.raw(root).get(sector, {}).get("constituents", {}) or {}).items()
                  for p, ms in (c.get("no_figure_for") or {}).items() for m in ms}
+    # the same setting blanks a printed figure that is not on the basis of the other dates (no filing prints it on that basis)
+    facts = {k: r for k, r in facts.items() if k not in leave_out}
+    holding = HOLDING | {t for t, c in (sectors.raw(root).get(sector, {}).get("constituents", {}) or {}).items() if c.get("holding")}
+    rules = sectors.raw(root).get(sector, {}).get("derive") or [] if tpl == "custom" else []
     tickers = sorted({k[0] for k in facts})
     for t in tickers:
         for p in PERIODS + [x["code"] for x in (calendar.get(t) or {}).get("legs", [])]:
@@ -145,7 +149,7 @@ def main(sector, facts_csv, overrides_csv, out_csv):
                 # Investment-holding companies (no revenue) keep investment results inside operating income.
                 if val(t, p, "PBT") is not None:
                     pbt, fc, fi, jv = (val(t, p, m) or 0.0 for m in ("PBT", "FIN_COST", "FIN_INC", "SHARE_JV"))
-                    if t in HOLDING:
+                    if t in holding:
                         add(t, p, "OPINC", pbt + fc - fi, "PBT + finance costs - finance income (investment holding: investment results kept in operating income)",
                             [(p, "PBT", 1), (p, "FIN_COST", 1), (p, "FIN_INC", -1)])
                     else:
@@ -227,6 +231,24 @@ def main(sector, facts_csv, overrides_csv, out_csv):
                     dep = val(t, p, "ST_DEP")
                     add(t, p, "NET_DEBT", val(t, p, "DEBT") - val(t, p, "CASH") - (dep or 0.0), "DEBT - CASH" + (" - short-term deposits" if dep else ""),
                         [(p, "DEBT", 1), (p, "CASH", -1), (p, "ST_DEP", -1)])
+            for ru in rules:
+                # template "custom": calculated lines are listed in the config, in order: {"code", "terms": [[metric, sign, "opt"?], ...],
+                # "formula": text, "layer": "derived" | "analytical", "oneoff": in_metric of the One_offs items taken out, "only": [tickers]}
+                if (ru.get("only") and t not in ru["only"]) or (ru.get("unless_printed") and val(t, p, ru["code"]) is not None):
+                    continue
+                need = [x for x in ru["terms"] if len(x) < 3]
+                if any(val(t, p, x[0]) is None for x in need) or all(val(t, p, x[0]) is None for x in ru["terms"]):
+                    continue
+                v0 = sum(x[1] * (val(t, p, x[0]) or 0.0) for x in ru["terms"])
+                inp, txt = [(p, x[0], x[1]) for x in ru["terms"]], ru["formula"]
+                if ru.get("oneoff"):
+                    if not p.startswith("FY") and not ru.get("ytd"):
+                        continue   # the one-offs register covers full years
+                    items = [o for o in oneoffs if o["ticker"] == t and o["period"] == p and o["in_metric"] == ru["oneoff"]]
+                    v0 -= sum(float(o["amount_sar_m"]) * (1 if o["direction"] == "gain" else -1) for o in items)
+                    txt += " (" + ", ".join(o["oneoff_id"] for o in items) + ")" if items else " (none identified)"
+                    inp += [("ONEOFF", f"ONEOFF:{t}:{p}", -1)] if items else []
+                add(t, p, ru["code"], v0, txt, inp, ru.get("layer", "derived"))
             if tpl == "bank":
                 if val(t, p, "TOI") is not None and val(t, p, "OPEX_PRE") is not None:
                     add(t, p, "PPOP", val(t, p, "TOI") - val(t, p, "OPEX_PRE"), "TOI - OPEX_PRE", [(p, "TOI", 1), (p, "OPEX_PRE", -1)])
@@ -265,7 +287,7 @@ def main(sector, facts_csv, overrides_csv, out_csv):
             r["note"] = (r.get("note", "") + " " if r.get("note") else "") + "Islamic bank: 'net income from financing and investments' mapped to net special commission income."
         if k[2] == "SHARE_JV" and k[0] == "2030":
             r["note"] = (r.get("note", "") + " " if r.get("note") else "") + "XBRL subtotal of investment results (dividends, associates, fair-value changes), not share of associates alone; kept inside operating income for this investment holding."
-        elif k[2] == "SHARE_JV" and k[0] in HOLDING:
+        elif k[2] == "SHARE_JV" and k[0] in HOLDING and tpl == "corporate":
             r["note"] = (r.get("note", "") + " " if r.get("note") else "") + "Share of results of joint ventures and associates: this holding company's only operating income, so it is kept inside operating income."
     for k, r in facts.items():
         # lines the bank parser computed (e.g. other operating income = TOI - NSCI - fees) are calculated, not disclosed
@@ -358,6 +380,7 @@ def main(sector, facts_csv, overrides_csv, out_csv):
     cfgs = sectors.raw(root).get(sector, {})
     if cfgs.get("fy2021_balance_only"):
         BAL = {"TA", "TE", "EQ_ATTR", "CASH", "ST_DEP", "DEBT", "LEASE_LIAB", "NET_DEBT", "NAV_FV", "TA_FV", "UNITS", "LOANS", "DEPOSITS", "T1_SUKUK", "EQ_ORD", "CASH_REP", "ESC_IN_CASH", "DEBT_BANK", "NHC_LOAN"}
+        BAL |= set(cfgs.get("opening_extra") or [])  # further balances kept as opening figures in this sector
         facts = {k: r for k, r in facts.items() if not (k[1] == "FY2021" and k[2] not in BAL)}
     out = sorted(facts.values(), key=lambda r: (r["ticker"], r["period"], r["metric_code"]))
     fields = ["fact_id", "sector", "ticker", "company", "period", "period_end", "period_months", "metric_code",

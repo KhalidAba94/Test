@@ -56,7 +56,7 @@ for sector in [k for k in _SLUG if k in ds]:
                 have.append(("quarterly fact sheet (unaudited)" if factsheet else "PDF") + (f"(statements scanned, read by OCR: p.{stm})" if stm else ""))
             if xls:
                 have.append({"used": "XBRL", "flagged": "XBRL (label or symbol flag explained in Sources)"}.get(xls.get("status"), "XBRL(unreadable)"))
-            metric = "NI_ATTR" if t in ("2030", "2250") else top   # investment holding: no revenue line
+            metric = "NI_ATTR" if t in ("2030", "2250") or ccfg0.get("no_top_line") else top   # investment holding: no revenue line
             fx = fidx.get((t, per, metric))
             anyfx = [x for k, x in fidx.items() if k[0] == t and k[1] == per and x.get("value_sar_m") not in ("", None)]
             first = min((k[1] for k, x in fidx.items() if k[0] == t and k[1].startswith("FY") and k[1] != "FY2021" and x.get("value_sar_m") not in ("", None)), default="FY2022")

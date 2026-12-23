@@ -69,6 +69,8 @@ for sector in list(ds.keys()):
                 print(f"MISMATCH {sector} {scope} {m} CAGR: excel={ws[f'F{r}'].value} python={py}")
         key = "ratios_all" if scope == "all" else "ratios_ex_largest"
         for rk, spec in cfg["ratios"].items():
+            if rk in (cfg.get("ratios_company_only") or []):
+                continue
             lab = (cfg.get("ratio_labels") or {}).get(rk, spec[2]).replace("{n}", str(d["sector"][key][rk]["9M2026"]["n"]))
             r = labels.get((scope, lab)) or labels.get((scope, spec[2]))
             if r is None:
@@ -76,7 +78,7 @@ for sector in list(ds.keys()):
                 continue
             for p, col in COLS.items():
                 py = d["sector"][key][rk][p]["v"]
-                if rk == "COR" and isinstance(py, (int, float)):
+                if (rk == "COR" or (cfg.get("ratio_fmt") or {}).get(rk) == "bp") and isinstance(py, (int, float)):
                     py = py * 10000   # the workbook shows cost of risk in basis points
                 xl = ws[f"{col}{r}"].value
                 if not close(xl, py, 5e-4):

@@ -1,0 +1,526 @@
+ticker: '4082'
+headline: 'Morabaha Marina Financing (MRNA) lends in riyals to individuals and to small and medium companies in
+  Saudi Arabia, 99% of it as tawarruq, and owns 80% of the payment company Loop. Total operating income grew from
+  SAR 150m in FY2022 to SAR 181m in FY2025 and then fell 27.1% to SAR 98.5m in 9M 2026. Net profit for shareholders
+  fell every year, from SAR 47.0m in FY2022 to SAR 1.0m in FY2025, and 9M 2026 closed with a net loss of SAR 52.7m
+  (a profit of SAR 1.2m a year earlier). Credit losses decide the result: they took SAR 83.0m in 9M 2026 (SAR 56.7m),
+  and 40.9% of gross receivables were in Stage 3, with an allowance equal to only 11.8% of them, because the company
+  counts on collateral for the rest. At 30 September 2026 net receivables were SAR 878m (SAR 1,192m at end-2025),
+  borrowings SAR 415m, cash SAR 276m and shareholders'' equity SAR 777m.'
+lfl_basis:
+  definition_used: 'Bridge on total operating income: financing income less finance cost, plus other income. Growth
+    or decline of the existing financing book is existing business. Two steps have an amount. Loop, bought in June
+    2022, added less than SAR 0.1m to the change of FY2023 (we calculate). The corrected accounting for repossessed
+    collateral adds SAR 4.1m of income to FY2024 but not to FY2023 (disclosed); without it total operating income
+    would have risen 12.4% in FY2024 instead of 15.3%. For 9M 2026 the effect of the same correction cannot be measured.
+    The bargain purchase gain and the fair-value results on interest rate swaps are one-offs, shown apart and not
+    in the bridge.'
+  perimeter_changes:
+  - date: '2022-06-16'
+    event: 80% of Digital Payments Company for Financial Technology (Loop) bought
+    effect: 'Income of SAR 0.8m in FY2022, from 16 June, and SAR 0.8m in FY2023. Its effect is on costs: general
+      and administrative expenses of SAR 10.1m in FY2022 and SAR 28.0m in FY2023'
+    source: 4082_MRNA/2023_Annual_filed2024-03-14.pdf p.41, p.50, p.55; 4082_MRNA/2024_Annual_filed2025-03-27.pdf
+      p.48
+  capacity_changes: []
+  fx_exposure: None. All business is in Saudi Arabia, and the company says it has no significant financial assets
+    or liabilities in foreign currency.
+  price_volume_support: 'Partly. The filings give income by product and by customer group and receivables by stage,
+    but not the rates charged or the number of customers. New financing is printed only from 2024, on changing definitions.
+    The split between volume and yield is ours: the change in average net receivables at the prior year''s yield,
+    and the rest. The averages use two dates only.'
+  confidence: High for FY2023 and FY2025; Medium for FY2024 and 9M 2026.
+  uncertain: 'How much income 9M 2025 would have shown on the receivables that were later moved back from repossessed
+    collateral. The September 2026 interim corrects the nine-month cash flow for them, not the nine-month income.
+    How much income was not booked in 9M 2026 on loans that had stopped paying: the announcement names this without
+    an amount.'
+price_volume:
+- period: FY2023 vs FY2022
+  text: 'Financing income rose 7.1% to SAR 169m. Average net receivables rose 8.7% and the financing yield was 16.4%
+    (16.6%): we calculate SAR 13.7m more from volume and SAR 2.4m less from yield. Income from individuals, fees
+    included, rose 14.7% to SAR 111m, while income from small and medium companies fell 7.3% to SAR 64.0m. The annual
+    report gives no reasons.'
+  basis: disclosed (income by product and customer group, receivables); growth rates and the split between volume
+    and yield calculated
+  confidence: High for the amounts; Medium for the split
+  source: 4082_MRNA/2023_Annual_filed2024-03-14.pdf p.34, p.55; 4082_MRNA/2024_Annual_filed2025-03-27.pdf p.53
+  refs:
+  - 4082-FY2023-SCI_GROSS
+  - 4082-FY2022-SCI_GROSS
+  - 4082-FY2023-LOANS
+  - 4082-FY2022-LOANS
+  - 4082-FY2021-LOANS
+- period: FY2024 vs FY2023
+  text: 'Financing income rose 14.2% to SAR 193m (13.8% on the first-reported basis). Average net receivables rose
+    11.0% and the financing yield rose to 16.8% (16.4%): we calculate SAR 18.6m more from volume and SAR 5.4m more
+    from yield. SAR 4.1m of the rise is income on receivables moved back from repossessed collateral, which FY2023
+    does not have, and SAR 3.6m of loan origination costs is now deducted from income in FY2024 only. Income from
+    small and medium companies rose 30.9% to SAR 83.7m and from individuals 9.3% to SAR 122m. The annual report
+    gives no reasons.'
+  basis: disclosed (income by product and customer group, receivables, restatement); growth rates and the split
+    between volume and yield calculated
+  confidence: High for the amounts; Medium for the split, because the years are not on one basis
+  source: 4082_MRNA/2024_Annual_filed2025-03-27.pdf p.53; 4082_MRNA/2025_Annual_filed2026-04-06.pdf p.33, p.63
+  refs:
+  - 4082-FY2024-SCI_GROSS
+  - 4082-FY2023-SCI_GROSS
+  - 4082-FY2024-LOANS
+  - 4082-FY2023-LOANS
+  - 4082-FY2022-LOANS
+- period: FY2025 vs FY2024
+  text: 'Financing income rose 13.0% to SAR 218m, although net receivables ended the year 1.5% lower. Average net
+    receivables rose 4.5% and the financing yield rose to 18.2% (16.8%): we calculate SAR 8.6m more from volume
+    and SAR 16.4m more from yield. Tawarruq earned SAR 214m, up 15.5%, and ijara SAR 3.1m (SAR 7.3m). For the first
+    nine months the company named new financing contracts signed from the fourth quarter of 2024 to the third quarter
+    of 2025. It gives no reason for the higher yield. SAR 109m of receivables was written off.'
+  basis: disclosed (income by product, receivables, write-offs, reason); growth rates and the split between volume
+    and yield calculated
+  confidence: High for the amounts; Medium for the split
+  source: 4082_MRNA/2025_Annual_filed2026-04-06.pdf p.33, p.35-36; 9M 2025 results announcement (Saudi Exchange,
+    10 November 2025, as republished by Argaam)
+  refs:
+  - 4082-FY2025-SCI_GROSS
+  - 4082-FY2024-SCI_GROSS
+  - 4082-FY2025-LOANS
+  - 4082-FY2024-LOANS
+  - 4082-FY2023-LOANS
+  - 4082-FY2025-WRITEOFF
+- period: 9M2026 vs 9M2025
+  text: 'Financing income fell 27.0% to SAR 118m. Average net receivables fell 16.4% and the financing yield fell
+    to 15.2% (17.4%): we calculate SAR 26.5m less from volume and SAR 17.1m less from yield. The company names both
+    causes, without amounts: less new financing, and income no longer booked on loans that had stopped paying. New
+    financing was SAR 214m in nine months, SAR 86.0m of it in the first quarter, against SAR 850m in the whole of
+    FY2025 (all with unearned profit). Income fell in each quarter: SAR 46.7m, SAR 38.5m and SAR 35.0m. Income from
+    small and medium companies fell 59.8% to SAR 27.4m and from individuals 9.1% to SAR 90.0m, fees included.'
+  basis: disclosed (income by quarter and customer group, new financing, reasons); growth rates and the split between
+    volume and yield calculated
+  confidence: High for the amounts; Medium for the split
+  source: 4082_MRNA/2026_Q3_filed2026-11-01.pdf p.5, p.14, p.17-18, p.30; 4082_MRNA/2026_Q1_filed2026-06-18.pdf
+    p.5, p.17; 4082_MRNA/2026_Q2_filed2026-08-06.pdf p.5; 9M 2026 results announcement (Saudi Exchange, 1 November
+    2026, as republished by Argaam)
+  refs:
+  - 4082-9M2026-SCI_GROSS
+  - 4082-9M2025-SCI_GROSS
+  - 4082-9M2026-LOANS
+  - 4082-9M2025-LOANS
+  - 4082-FY2025-LOANS
+  - 4082-FY2024-LOANS
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: 'Financing income rose 7.1% to SAR 169m at a financing yield of 16.4% (16.6%). Finance cost rose 57.6%
+      to SAR 46.4m, although average borrowings were 16.3% lower: funding cost was 8.75% (4.65%). The filing gives
+      no reason; bank facilities carry floating rates, and loans from government entities, part of them free of
+      interest, fell to SAR 79.7m (SAR 202m). The net financing margin fell to 11.9% (13.5%). Other income fell
+      17.8% to SAR 17.6m, because FY2022 had a bargain purchase gain of SAR 3.4m and a fair-value gain of SAR 5.5m
+      on interest rate swaps and FY2023 a loss of SAR 2.7m on the swaps. Total operating income fell 6.3% to SAR
+      141m; without these two items it would have risen 1.5% (we calculate). Operating expenses rose 45.3%, or SAR
+      30.3m, to SAR 97.2m: Loop''s general and administrative expenses rose SAR 17.9m to SAR 28.0m in its first
+      full year, and staff costs of the group SAR 14.7m to SAR 55.2m. Cost-to-income rose to 69.1% (44.6%). Credit
+      losses fell to SAR 3.5m (SAR 28.7m): new provisions of SAR 25.4m (SAR 46.4m) less recoveries of SAR 21.9m
+      (SAR 17.8m). Small and medium companies brought a release of SAR 19.4m (a charge of SAR 3.6m), individuals
+      a charge of SAR 23.0m (SAR 25.1m). The filing does not explain the release. Cost of risk was 0.34% (3.01%).
+      The Stage 3 share was 16.4% (16.5%) and the allowance covered 20.8% of Stage 3 (30.9%). Profit before zakat
+      fell 26.8% to SAR 39.9m (6.7% without the two items) and net profit for shareholders 22.1% to SAR 36.6m (ROE
+      5.2%).'
+    source: 4082_MRNA/2022_Annual_filed2023-06-22.pdf p.29; 4082_MRNA/2023_Annual_filed2024-03-14.pdf p.9, p.34-35,
+      p.38-39, p.45-47, p.50, p.55; 4082_MRNA/2024_Annual_filed2025-03-27.pdf p.48, p.53
+    refs:
+    - 4082-FY2023-SCI_GROSS
+    - 4082-FY2023-SCE
+    - 4082-FY2023-NSCI
+    - 4082-FY2023-OTHER_OI
+    - 4082-FY2023-TOI
+    - 4082-FY2023-OPEX_PRE
+    - 4082-FY2023-PPOP
+    - 4082-FY2023-IMPAIR_TOTAL
+    - 4082-FY2023-WRITEOFF
+    - 4082-FY2023-PBT
+    - 4082-FY2023-NI_ATTR
+    - 4082-FY2023-LOANS
+    - 4082-FY2023-LOANS_GROSS
+    - 4082-FY2023-S3
+    - 4082-FY2023-ALLOW
+    - 4082-FY2023-DEBT
+    - 4082-FY2022-SCI_GROSS
+    - 4082-FY2022-SCE
+    - 4082-FY2022-OTHER_OI
+    - 4082-FY2022-TOI
+    - 4082-FY2022-OPEX_PRE
+    - 4082-FY2022-PPOP
+    - 4082-FY2022-IMPAIR_TOTAL
+    - 4082-FY2022-WRITEOFF
+    - 4082-FY2022-PBT
+    - 4082-FY2022-NI_ATTR
+    - 4082-FY2022-S3
+    - 4082-FY2022-DEBT
+    - 4082-FY2021-DEBT
+  - period: FY2024
+    driver: 'Financing income rose 14.2% to SAR 193m at a financing yield of 16.8% (16.4%); SAR 4.1m of it comes
+      from the corrected accounting for repossessed collateral. Finance cost rose 15.6% to SAR 53.6m and funding
+      cost to 11.07% (8.75%), although average borrowings were 8.6% lower. The filing gives no reason; loans from
+      government entities fell to SAR 26.7m (SAR 79.7m). The net financing margin was 12.2% (11.9%), not fully comparable
+      with FY2023. Other income rose 27.1% to SAR 22.3m, with early settlement fees of SAR 13.3m (SAR 6.1m). Total
+      operating income rose 15.3% to SAR 162m, or 12.4% without the SAR 4.1m. Operating expenses rose 6.0% to SAR
+      103m: Loop''s own expenses rose SAR 10.9m to SAR 38.9m, while the rest fell SAR 5.0m (we calculate), helped
+      by a reversal of board pay booked earlier. Cost-to-income fell to 63.5% (69.1%) and profit before credit losses
+      rose 36.2% to SAR 59.1m. Credit losses were SAR 25.8m (SAR 3.5m): new provisions of SAR 56.6m (SAR 25.4m),
+      SAR 50.6m of them on Stage 3, less recoveries of SAR 30.8m (SAR 21.9m). Individuals took SAR 28.3m and small
+      and medium companies brought a release of SAR 3.7m, before the SAR 1.2m added by the restatement. No reason
+      is given. Cost of risk was 2.24% (0.34%). Stage 3 receivables rose 20.5% to SAR 223m, a Stage 3 share of 17.9%
+      (16.4%), but SAR 39.4m of that is collateral moved back into receivables; from the restated opening balance
+      the rise was 2.2% (we calculate). The allowance covered 17.7% (20.8%). Profit before zakat fell 16.4% to SAR
+      33.4m and net profit for shareholders 10.7% to SAR 32.7m (ROE 3.9%).'
+    source: 4082_MRNA/2024_Annual_filed2025-03-27.pdf p.34, p.36-38, p.42-44, p.48, p.53; 4082_MRNA/2025_Annual_filed2026-04-06.pdf
+      p.9, p.35-37, p.43-44, p.63-64
+    refs:
+    - 4082-FY2024-SCI_GROSS
+    - 4082-FY2024-SCE
+    - 4082-FY2024-NSCI
+    - 4082-FY2024-OTHER_OI
+    - 4082-FY2024-TOI
+    - 4082-FY2024-OPEX_PRE
+    - 4082-FY2024-PPOP
+    - 4082-FY2024-IMPAIR_TOTAL
+    - 4082-FY2024-WRITEOFF
+    - 4082-FY2024-PBT
+    - 4082-FY2024-NI_ATTR
+    - 4082-FY2024-LOANS
+    - 4082-FY2024-LOANS_GROSS
+    - 4082-FY2024-S3
+    - 4082-FY2024-ALLOW
+    - 4082-FY2024-DEBT
+    - 4082-FY2023-SCI_GROSS
+    - 4082-FY2023-SCE
+    - 4082-FY2023-OTHER_OI
+    - 4082-FY2023-TOI
+    - 4082-FY2023-OPEX_PRE
+    - 4082-FY2023-PPOP
+    - 4082-FY2023-IMPAIR_TOTAL
+    - 4082-FY2023-WRITEOFF
+    - 4082-FY2023-PBT
+    - 4082-FY2023-NI_ATTR
+    - 4082-FY2023-S3
+    - 4082-FY2023-DEBT
+    - 4082-FY2022-DEBT
+  - period: FY2025
+    driver: 'Financing income rose 13.0% to SAR 218m at a financing yield of 18.2% (16.8%). Finance cost fell 3.0%
+      to SAR 52.0m although average borrowings were 11.1% higher: funding cost fell to 9.66% (11.07%). The net financing
+      margin rose to 13.9% (12.2%). Other income fell 34.8% to SAR 14.6m: early settlement fees SAR 8.6m (SAR 13.3m),
+      income on bank deposits SAR 3.0m (SAR 6.6m) and net income from swaps SAR 0.7m (SAR 3.3m). Total operating
+      income rose 11.7% to SAR 181m, operating expenses fell 0.6% to SAR 102m, cost-to-income fell to 56.6% (63.5%)
+      and profit before credit losses rose 33.0% to SAR 78.7m. Credit losses took more than that: SAR 82.3m, over
+      three times those of FY2024 (SAR 25.8m), with new provisions of SAR 112m (SAR 56.6m) less recoveries of SAR
+      30.2m (SAR 30.8m). By stage, Stage 3 took SAR 119m and Stage 2 SAR 8.0m, and Stage 1 released SAR 14.8m. By
+      customer, individuals took SAR 65.6m (SAR 28.3m) and small and medium companies SAR 16.6m (a release of SAR
+      3.7m). The announcement names higher impairment losses and the losses of Loop, but no cause for the impairment.
+      Cost of risk was 6.85% (2.24%). Stage 3 receivables rose 36.4% to SAR 304m although SAR 109m was written off
+      (SAR 55.6m): the Stage 3 share was 24.7% (17.9%) and the allowance covered 14.0% of them (17.7%). Loans more
+      than 90 days overdue rose to SAR 262m (SAR 168m). The loss before zakat was SAR 3.6m (a profit of SAR 33.4m).
+      Shareholders still show a net profit of SAR 1.0m, down 96.9%, only because the minority shareholders carry
+      SAR 6.3m of Loop''s net loss of SAR 30.1m (ROE 0.1%).'
+    source: 4082_MRNA/2025_Annual_filed2026-04-06.pdf p.9, p.33-36, p.44, p.47-48, p.52; FY2025 results announcement
+      (Saudi Exchange, 31 March 2026, as republished by Argaam)
+    refs:
+    - 4082-FY2025-SCI_GROSS
+    - 4082-FY2025-SCE
+    - 4082-FY2025-NSCI
+    - 4082-FY2025-OTHER_OI
+    - 4082-FY2025-TOI
+    - 4082-FY2025-OPEX_PRE
+    - 4082-FY2025-PPOP
+    - 4082-FY2025-IMPAIR_TOTAL
+    - 4082-FY2025-WRITEOFF
+    - 4082-FY2025-PBT
+    - 4082-FY2025-NI_ATTR
+    - 4082-FY2025-LOANS
+    - 4082-FY2025-LOANS_GROSS
+    - 4082-FY2025-S3
+    - 4082-FY2025-ALLOW
+    - 4082-FY2025-DEBT
+    - 4082-FY2024-SCI_GROSS
+    - 4082-FY2024-SCE
+    - 4082-FY2024-OTHER_OI
+    - 4082-FY2024-TOI
+    - 4082-FY2024-OPEX_PRE
+    - 4082-FY2024-PPOP
+    - 4082-FY2024-IMPAIR_TOTAL
+    - 4082-FY2024-WRITEOFF
+    - 4082-FY2024-PBT
+    - 4082-FY2024-NI_ATTR
+    - 4082-FY2024-S3
+    - 4082-FY2024-DEBT
+    - 4082-FY2023-DEBT
+  - period: 9M2026
+    driver: 'Financing income fell 27.0% to SAR 118m at a financing yield of 15.2% (17.4%): the company names less
+      new financing and income no longer booked on loans that had stopped paying. Finance cost fell 19.8% to SAR
+      29.4m as borrowings were repaid; funding cost was 8.13% (8.55%). The net financing margin fell to 11.4% (13.5%).
+      Other income of SAR 9.9m (SAR 10.1m) includes a gain of SAR 2.7m from ending Loop''s lease. Total operating
+      income fell 27.1%, or SAR 36.6m, to SAR 98.5m. Operating expenses fell 13.4% to SAR 69.8m: staff costs SAR
+      37.5m (SAR 41.9m), professional fees SAR 5.7m (SAR 7.8m), non-claimable VAT SAR 2.5m (SAR 4.5m) and other
+      items SAR 3.6m (SAR 7.6m). Cost-to-income still rose to 70.8% (59.6%) and profit before credit losses fell
+      47.3% to SAR 28.8m. Credit losses rose 46.4% to SAR 83.0m: new provisions of SAR 119m (SAR 79.2m), nearly
+      all on Stage 3, less recoveries of SAR 36.0m (SAR 22.5m). Individuals took SAR 91.4m (SAR 51.6m) and small
+      and medium companies brought a release of SAR 8.4m (a charge of SAR 5.1m), which is not explained. A higher
+      weight on the downside scenario added SAR 0.4m. Credit losses equalled 10.70% of average net receivables,
+      annualised (6.11%). They rose in each quarter, SAR 22.4m, SAR 29.4m and SAR 31.2m, and the loss before zakat
+      went from SAR 3.2m to SAR 24.0m and SAR 27.1m. Stage 3 receivables rose SAR 72.5m in nine months to SAR 377m,
+      while gross receivables fell 25.3%; both lift the Stage 3 share, to 40.9% (21.4%). The allowance covered 11.8%
+      of them (15.5%), after write-offs of SAR 117m (SAR 75.3m). The net loss for shareholders was SAR 52.7m, against
+      a profit of SAR 1.2m (ROE -8.7%).'
+    source: 4082_MRNA/2026_Q3_filed2026-11-01.pdf p.5, p.14-18, p.30, p.34; 4082_MRNA/2026_Q1_filed2026-06-18.pdf
+      p.5, p.17; 4082_MRNA/2026_Q2_filed2026-08-06.pdf p.5, p.17; 4082_MRNA/2025_Annual_filed2026-04-06.pdf p.35,
+      p.48; 9M 2026 results announcement (Saudi Exchange, 1 November 2026, as republished by Argaam)
+    refs:
+    - 4082-9M2026-SCI_GROSS
+    - 4082-9M2026-SCE
+    - 4082-9M2026-NSCI
+    - 4082-9M2026-OTHER_OI
+    - 4082-9M2026-TOI
+    - 4082-9M2026-OPEX_PRE
+    - 4082-9M2026-PPOP
+    - 4082-9M2026-IMPAIR_TOTAL
+    - 4082-9M2026-WRITEOFF
+    - 4082-9M2026-PBT
+    - 4082-9M2026-NI_ATTR
+    - 4082-9M2026-LOANS
+    - 4082-9M2026-LOANS_GROSS
+    - 4082-9M2026-S3
+    - 4082-9M2026-ALLOW
+    - 4082-9M2026-DEBT
+    - 4082-9M2025-SCI_GROSS
+    - 4082-9M2025-SCE
+    - 4082-9M2025-OTHER_OI
+    - 4082-9M2025-TOI
+    - 4082-9M2025-OPEX_PRE
+    - 4082-9M2025-PPOP
+    - 4082-9M2025-IMPAIR_TOTAL
+    - 4082-9M2025-WRITEOFF
+    - 4082-9M2025-PBT
+    - 4082-9M2025-NI_ATTR
+    - 4082-9M2025-S3
+    - 4082-9M2025-DEBT
+    - 4082-FY2025-DEBT
+    - 4082-FY2025-S3
+    - 4082-FY2025-LOANS_GROSS
+  one_offs:
+  - item: Bargain purchase gain on 80% of Digital Payments Company (Loop)
+    period: FY2022
+    amount_sar_m: 3.4
+    line: 'Other income, net: bargain purchase'
+    source: 4082_MRNA/2023_Annual_filed2024-03-14.pdf p.35, p.41
+    tax_nci: 'The filings give neither the zakat effect nor the minority share: not determinable, profit kept as
+      reported'
+  - item: Fair-value gain on interest rate swaps not in a hedge relationship
+    period: FY2022
+    amount_sar_m: 5.500462
+    line: 'Other income, net: unrealised gain on interest rate swap'
+    source: 4082_MRNA/2022_Annual_filed2023-06-22.pdf p.29, p.41
+    tax_nci: 'The filings give neither the zakat effect nor the minority share: not determinable, profit kept as
+      reported'
+  - item: Fair-value loss on interest rate swaps not in a hedge relationship
+    period: FY2023
+    amount_sar_m: 2.657769
+    line: 'Other income, net: unrealised loss on interest rate swap'
+    source: 4082_MRNA/2023_Annual_filed2024-03-14.pdf p.35, p.47
+    tax_nci: 'The filings give neither the zakat effect nor the minority share: not determinable, profit kept as
+      reported'
+  - item: Fair-value loss on interest rate swaps not in a hedge relationship
+    period: FY2024
+    amount_sar_m: 2.21491
+    line: 'Other income, net: unrealised loss on interest rate swap'
+    source: 4082_MRNA/2024_Annual_filed2025-03-27.pdf p.34, p.44
+    tax_nci: 'The filings give neither the zakat effect nor the minority share: not determinable, profit kept as
+      reported'
+  - item: Fair-value loss on interest rate swaps not in a hedge relationship
+    period: FY2025
+    amount_sar_m: 0.596326
+    line: 'Other income, net: unrealised loss on interest rate swap'
+    source: 4082_MRNA/2025_Annual_filed2026-04-06.pdf p.33, p.44
+    tax_nci: 'The filings give neither the zakat effect nor the minority share: not determinable, profit kept as
+      reported'
+  - item: Fair-value loss on interest rate swaps not in a hedge relationship
+    period: 9M2025
+    amount_sar_m: 0.463664
+    line: 'Other income, net: unrealised loss on fair value of derivatives'
+    source: 4082_MRNA/2026_Q3_filed2026-11-01.pdf p.14
+    tax_nci: 'The filings give neither the zakat effect nor the minority share: not determinable, profit kept as
+      reported'
+  - item: Fair-value loss on interest rate swaps not in a hedge relationship
+    period: 9M2026
+    amount_sar_m: 0.031457
+    line: 'Other income, net: unrealised loss on fair value of derivatives'
+    source: 4082_MRNA/2026_Q3_filed2026-11-01.pdf p.14, p.23
+    tax_nci: 'The filings give neither the zakat effect nor the minority share: not determinable, profit kept as
+      reported'
+  - item: Gain on ending the lease of Loop
+    period: 9M2026
+    amount_sar_m: 2.743195
+    line: 'Other income, net: gain on termination of lease'
+    source: 4082_MRNA/2026_Q3_filed2026-11-01.pdf p.14
+    tax_nci: 'The filings give neither the zakat effect nor the minority share: not determinable, profit kept as
+      reported'
+developments:
+- date: '2022-06-16'
+  category: acquisition
+  text: Bought 80% of Digital Payments Company for Financial Technology (Loop), an electronic wallet and payment
+    company, for SAR 57.1m, of which SAR 50m went into the company as new capital. Loop lost SAR 10.1m in FY2022,
+    SAR 28.3m, SAR 38.3m and SAR 30.1m in the next three years, and had negative equity of SAR 7.5m at end-2025.
+    The impairment test found no loss on assets carried at SAR 52.8m.
+  source: 4082_MRNA/2023_Annual_filed2024-03-14.pdf p.41, p.50; 4082_MRNA/2025_Annual_filed2026-04-06.pdf p.40,
+    p.48
+- date: '2022'
+  category: event
+  text: 'Capital raised from SAR 311m to SAR 500m: SAR 161m in cash from shareholders and SAR 28.0m from retained
+    earnings. New shares of SAR 16.1m are held for a staff share programme that has not been launched.'
+  source: 4082_MRNA/2022_Annual_filed2023-06-22.pdf p.43; 4082_MRNA/2025_Annual_filed2026-04-06.pdf p.46
+- date: '2023-06-21'
+  category: event
+  text: Shares listed on the Saudi Exchange after the sale of 21.4 million new shares (30%) at SAR 14.60. The SAR
+    313m raised lifted capital to SAR 714m. In the same year SAR 326m of borrowings was repaid and SAR 154m drawn.
+  source: 4082_MRNA/2025_Annual_filed2026-04-06.pdf p.14, p.46; 4082_MRNA/2023_Annual_filed2024-03-14.pdf p.12
+- date: '2023-08-27'
+  category: event
+  text: Dividend of SAR 0.53 a share (SAR 37.0m), followed by SAR 0.35 a share (SAR 24.4m) in August 2024. None
+    has been paid since.
+  source: 4082_MRNA/2024_Annual_filed2025-03-27.pdf p.48; 4082_MRNA/2025_Annual_filed2026-04-06.pdf p.12, p.47;
+    4082_MRNA/2026_Q3_filed2026-11-01.pdf p.6-7
+- date: '2025-09-21'
+  category: financing
+  text: Repaid the last of SAR 290m of interest-free loans from the Saudi Central Bank, received in 2021 and 2022
+    for lending to set groups of customers. The last loan from the Social Development Bank (SAR 5.0m at end-2025)
+    was repaid in 2026. All borrowings now come from banks.
+  source: 4082_MRNA/2025_Annual_filed2026-04-06.pdf p.43-44; 4082_MRNA/2026_Q3_filed2026-11-01.pdf p.21-22
+- date: '2025'
+  category: operations
+  text: 'PwC became the auditor after Ernst & Young. The annual report for FY2025 then corrected the comparatives
+    of FY2024: collateral that the company did not yet own went back into receivables, a prepayment for services
+    already received was written off, loan origination costs moved from finance cost to income, and the cash flow
+    statement was corrected.'
+  source: 4082_MRNA/2024_Annual_filed2025-03-27.pdf p.3; 4082_MRNA/2025_Q3_filed2025-11-10.pdf p.3; 4082_MRNA/2025_Annual_filed2026-04-06.pdf
+    p.61-67
+- date: '2025'
+  category: event
+  text: 'Signatures of the chief executive: the chief financial officer, as acting chief executive, on the June
+    and September 2025 interims; Khalid Al Jasser on the 2025 annual report and the March 2026 interim; the chief
+    financial officer again, as acting, on the June 2026 interim; and Turki Albaiz on the September 2026 interim.'
+  source: 4082_MRNA/2025_Q2_filed2025-08-10.pdf p.4; 4082_MRNA/2025_Q3_filed2025-11-10.pdf p.4; 4082_MRNA/2025_Annual_filed2026-04-06.pdf
+    p.10; 4082_MRNA/2026_Q1_filed2026-06-18.pdf p.4; 4082_MRNA/2026_Q2_filed2026-08-06.pdf p.4; 4082_MRNA/2026_Q3_filed2026-11-01.pdf
+    p.4
+- date: '2026'
+  category: operations
+  text: The company shrank its lending. New financing was SAR 214m in nine months (SAR 850m in FY2025, both with
+    unearned profit) and net receivables fell 26.4% from end-2025. The money went into repaying borrowings, SAR
+    180m against SAR 40.0m drawn, and into cash, up SAR 129m to SAR 276m.
+  source: 4082_MRNA/2026_Q3_filed2026-11-01.pdf p.4, p.7-8, p.17-18
+- date: '2026'
+  category: operations
+  text: Contracts worth SAR 383m, unearned profit included, moved into Stage 3 in nine months, against SAR 126m
+    in the whole of FY2025 (we add the printed transfers).
+  source: 4082_MRNA/2026_Q3_filed2026-11-01.pdf p.17-18
+- date: '2026-09-30'
+  category: event
+  text: Retained earnings of SAR 39.3m at end-2025 turned into accumulated losses of SAR 13.4m, 1.87% of capital.
+  source: 4082_MRNA/2026_Q3_filed2026-11-01.pdf p.6; 9M 2026 results announcement (Saudi Exchange, 1 November 2026,
+    as republished by Argaam)
+- date: '2026'
+  category: operations
+  text: The interim says that the situation in the region has worsened since 28 February 2026 and escalated further
+    after 30 September 2026, with a financial effect that is still uncertain. It reports no other events after the
+    reporting date.
+  source: 4082_MRNA/2026_Q3_filed2026-11-01.pdf p.34
+what_it_means:
+  improved: Funding is lighter. Borrowings fell from SAR 551m at end-2025 to SAR 415m and equal 0.53x equity (0.66x).
+    Cash of SAR 276m is more than the SAR 192m of borrowings due within 12 months; at end-2025 it was SAR 147m against
+    SAR 409m. Operating expenses fell 13.4% in 9M 2026, and Loop's loss to SAR 13.0m (SAR 22.3m).
+  weakened: Credit quality and income. The Stage 3 share rose from 16.4% at end-2023 (before collateral was moved
+    back into receivables) to 24.7% at end-2025 and 40.9% at 30 September 2026. Net receivables fell 26.4% in nine
+    months and quarterly financing income 25.1% from the first to the third quarter. Profit before credit losses,
+    SAR 28.8m, covered about a third of credit losses.
+  why: 'From FY2022 to FY2025 more lending and a higher yield lifted total operating income by SAR 31.0m, but operating
+    expenses rose by SAR 35.5m, half of it at Loop. Credit losses then rose from SAR 3.5m in FY2023 to SAR 82.3m
+    in FY2025. In 9M 2026 income fell as well: the company names less new financing and income no longer booked
+    on loans that had stopped paying.'
+  uncertain: 'How much the collateral will bring. The allowance on Stage 3 receivables is 10.2% of them; the company
+    relies on collateral, SAR 304m on such loans at end-2025, and the September 2026 interim prints no figure. Why
+    small and medium companies show releases while individuals take the charges: the filings do not say. How far
+    the book will shrink: new financing slowed during the year, from SAR 86.0m in the first quarter to SAR 128m
+    in the next two together. What Loop will still cost: it had negative equity at end-2025 and received new capital
+    in 2026, SAR 6.0m of it from the minority shareholders.'
+confidence_overall: High for the amounts; Medium for the reasons, because the filings do not explain the credit
+  losses, and for comparisons with periods before 2024, which are on another basis
+data_notes:
+- 'Regrouping. Financing income is the printed special commission income. Finance cost is the printed special commission
+  expense, bank charges and lease interest included. Other income is the printed other income plus income on short-term
+  bank deposits, which the statements show below operating expenses: SAR 1.5m, 6.9m, 6.6m and 3.0m in FY2022 to
+  FY2025 and SAR 0.7m in 9M 2026 (SAR 1.9m). Credit losses are the net charge after recoveries. The regrouped lines
+  add up to the printed profit before zakat in every period.'
+- Operating cash flow. The change in financing receivables, finance cost paid and zakat paid are all inside operating
+  cash flow, so it rises when the book shrinks and falls when it grows. The SAR 266m of 9M 2026 includes SAR 195m
+  from lower financing receivables; it is not cash earned by the business. Finance cost paid was SAR 14.6m, 45.4m,
+  53.2m and 46.4m in FY2022 to FY2025 and SAR 25.3m in 9M 2026. Income on deposits is in investing cash flow in
+  FY2022 and FY2023 (SAR 1.5m and 6.0m) and in operating cash flow from FY2024.
+- Restatement of FY2024 (2025 annual report, note 33). Profit before zakat is SAR 33.4m (first reported SAR 30.4m),
+  net profit for shareholders SAR 32.7m (SAR 30.4m), total assets SAR 1,428m (SAR 1,440m), shareholders' equity
+  SAR 831m (SAR 842m), net receivables SAR 1,210m (SAR 1,170m) and Stage 3 receivables SAR 223m (SAR 184m). When
+  customers defaulted, the company had written the loan off and booked the collateral as its own asset before it
+  had title or control; the SAR 49.2m went back into receivables at SAR 39.4m. A consultancy prepayment of SAR 1.5m
+  was written off.
+- Break in the series at 1 January 2024. FY2023 and FY2022 stay as reported, because their results were not restated.
+  The restated opening balances of 2024 are net receivables SAR 1,123m (SAR 1,089m in the tables), total assets
+  SAR 1,328m (SAR 1,343m) and shareholders' equity SAR 823m (SAR 837m). From that basis net receivables rose 7.8%
+  in FY2024 (we calculate); the table shows 11.0%.
+- 'Margins of FY2023 and FY2024 are not on one basis. Loan origination costs of SAR 3.6m are deducted from income
+  in FY2024, while SAR 2.1m of FY2023 is still in finance cost. This changes yield and funding cost, not total operating
+  income. On the first-reported basis funding cost of FY2024 would be 11.80% (11.07% in the tables). The income
+  on the collateral moved back, SAR 4.1m, lifts the margin of FY2024: without it and the receivables it would be
+  12.0% instead of 12.2% (we calculate).'
+- Small restatement that moves a growth rate. Financing income of FY2024 is SAR 193.4m (first reported SAR 192.9m),
+  a change of 0.3%. Growth in FY2024 is 14.2% on the restated amount and 13.8% on the first-reported one.
+- FY2022 figures come from the 2023 annual report, which moved SAR 2.7m of vehicle insurance cost from operating
+  expenses to financing income and SAR 17.8m of recoveries from other income to credit losses. Realised swap income
+  of SAR 0.4m moved from finance cost to other income without a remark. Profit did not change.
+- Restated nine months of 2025. Financing income is SAR 161.7m (first reported SAR 164.1m) and finance cost SAR
+  36.7m (SAR 39.1m), because origination costs of SAR 2.4m moved into income. Growth in 9M 2026 is measured against
+  the restated amounts. The income of that period was not adjusted for the collateral moved back into receivables,
+  so part of the comparison with 9M 2026 cannot be measured.
+- 'Balances at 30 September 2025 are on the corrected basis. Shareholders'' equity of SAR 832m is printed in the
+  September 2026 interim. Total assets of SAR 1,520.2m and net receivables of SAR 1,265.0m come from the exchange''s
+  data file for that quarter. Gross receivables of SAR 1,308.4m and Stage 3 receivables of SAR 279.4m are calculated
+  by us: the printed amounts plus the collateral moved back. First printed were SAR 1,532.0m, 1,223.4m, 1,266.8m
+  and 237.8m, and shareholders'' equity of SAR 844.3m.'
+- One-offs. The bargain purchase gain of FY2022 and the fair-value results on interest rate swaps are listed, because
+  the company shows the swaps outside hedge relationships. Net income received on the swaps is normal business.
+  Gains on the sale of repossessed assets (SAR 1.2m, 2.9m, 1.3m and 2.5m in FY2022 to FY2025) recur and are not
+  listed. The gain of SAR 2.7m from ending Loop's lease in 9M 2026 is listed, because it is outside lending and
+  just over 5% of the loss before zakat; without the one-offs that loss would be SAR 57.0m (we calculate). A reversal
+  of board pay in FY2024 (net credit of SAR 1.5m, 4.5% of profit before zakat) stays in the result.
+- Allowance and collateral. Coverage in the tables is the whole allowance over Stage 3 receivables, 11.8% at 30
+  September 2026. The allowance booked on Stage 3 itself is SAR 38.6m, 10.2% of them. Collateral on credit-impaired
+  loans was SAR 398m, 440m and 304m at the ends of 2023, 2024 and 2025. The September 2026 interim prints no amount.
+  The company moves a loan to Stage 3 at 121 days overdue.
+- Write-offs and the credit ratios. Written-off loans leave both Stage 3 receivables and the allowance. Write-offs
+  were SAR 37.2m, 39.7m, 55.6m and 109m in FY2022 to FY2025 and SAR 117m in 9M 2026 (SAR 75.3m).
+- 'Cash and borrowings. SAR 16.0m of deposits held by a bank under its facilities is restricted and not counted
+  as cash. Borrowings include loans from government entities: SAR 202m, 79.7m, 26.7m and 5.0m at the ends of 2022
+  to 2025. Accrued finance cost of SAR 2.8m is inside borrowings at 30 September 2026; at year-ends it is in payables.'
+- Funding terms. At 30 September 2026 twelve revolving facilities (SAR 376m) and three others (SAR 36.6m) carry
+  SAIBOR plus 2.0% to 3.5%. Of the borrowings, SAR 56.3m is due within three months, SAR 135m in 3 to 12 months
+  and SAR 223m later. Banks can decide whether to renew the revolving facilities. They are secured by SAR 527m of
+  assigned receivables. Two covenants limit leverage and borrowings to three times equity; the company reports 0.34
+  and 0.53 times and compliance. A rate move of half a point costs or brings SAR 1.3m a year. No swaps are left
+  (SAR 211m at end-2022).
+- Audit. Ernst & Young gave unmodified opinions for FY2022 to FY2024 and PwC for FY2025, with credit losses as the
+  key audit matter from FY2023. PwC's conclusions on the interims of 2026 are unmodified. PwC reports, without effect
+  on its opinion, that the by-laws were not brought into line with the new companies law in time. No report contains
+  an emphasis of matter.
+- Zakat. Final assessments are in place for all years to 2024. Loop's returns have not been reviewed yet.
+- Not on the balance sheet or open. The company manages a musharakah of SAR 50m for a capital-market institution
+  outside its balance sheet. Former executives claim SAR 5.2m; management thinks a loss unlikely. A buyer of a repossessed
+  property has paid nothing since October 2023 on SAR 5.0m; no loss is booked, because the property secures the
+  amount.
+- Sources. The 2023 annual report and some pages of later filings were read from page images. Results announcements
+  for FY2022 and FY2023 were not available, and the one for FY2024 gives no reasons, so reasons for those years
+  come from the filings only. Note 33 prints shareholders' equity of SAR 831.0m at end-2024 and the balance sheet
+  SAR 830.5m, which adds up and is used. In the segment note, income of FY2025 adds up to SAR 231m, against SAR
+  233m in the income statement. The company reports to 31 December in every period.

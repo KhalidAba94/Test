@@ -1,0 +1,634 @@
+# Facts taken from the company's filings. Page = physical PDF page. Amounts in SAR unless stated.
+ticker: "1182"
+company: Amlak International Finance Company
+perimeter_changes:
+  - event: >-
+      Subsidiary Amlak International for Real Estate Development Company (100%, holds title deeds) consolidated
+      for the first time
+    type: new_subsidiary
+    date: "2022"
+    consideration: null
+    revenue_contribution: null
+    profit_contribution: null
+    pro_forma_revenue: null
+    period: FY2022
+    unit: SAR '000
+    source: 1182_AMLAK/2022_Annual_filed2023-02-28.pdf
+    page: 14
+    quote: "The impact of consolidation on the comparative numbers is not material."
+  - event: Part of the financing portfolio sold; the company keeps collecting for a fee
+    type: disposal
+    date: "2022"
+    consideration: not stated; portfolio of SAR 19.06m
+    revenue_contribution: null
+    profit_contribution: null
+    pro_forma_revenue: null
+    period: FY2022
+    unit: SAR m
+    source: 1182_AMLAK/2022_Annual_filed2023-02-28.pdf
+    page: 43
+    quote: >-
+      During the year, the Group sold its financing portfolio amounted to SR 19.06 million (31 December 2021: SR
+      161.61 million)
+    note: The gain or loss on this sale alone is not printed.
+  - event: Part of the financing portfolio sold; none sold in 2024
+    type: disposal
+    date: "2023"
+    consideration: not stated; portfolio of SAR 11.6m
+    revenue_contribution: null
+    profit_contribution: null
+    pro_forma_revenue: null
+    period: FY2023 / FY2024
+    unit: SAR m
+    source: 1182_AMLAK/2024_Annual_filed2025-02-27.pdf
+    page: 37
+    quote: "the Group sold its financing portfolio amounted to SR Nil (31 December 2023: SR 11.6 million)"
+  - event: Part of the financing portfolio sold in the second quarter of 2026
+    type: disposal
+    date: 2026-Q2
+    consideration: 'not found: neither the size of the portfolio nor the price is printed'
+    revenue_contribution: null
+    profit_contribution: 15842
+    pro_forma_revenue: null
+    period: Q2 2026
+    unit: SAR '000
+    source: 1182_AMLAK/2026_Q2_filed2026-07-30.pdf
+    page: 5
+    quote: "Gain on sale of portfolio and revaluation of servicing rights asset, net 15,842 (741) 15,130 (1,826)"
+    note: One line for the sale and the servicing rights; the filing does not split it.
+  - status: not found
+    note: No purchase or sale of a business in 2022 to 30 September 2026; the cash flow statements show none.
+    source: 1182_AMLAK/2026_Q3_filed2026-11-01.pdf
+    page: 8
+segments:
+  - period: FY2022
+    segment: Retail
+    basis: operating
+    revenue: 95331
+    profit: 39104
+    unit: SAR '000
+    source: 1182_AMLAK/2023_Annual_filed2024-02-26.pdf
+    page: 60
+    quote: "Segment profit 39,104 71,829"
+    note: Profit before zakat. Income is before finance cost and fee expense.
+  - period: FY2022
+    segment: Corporate
+    basis: operating
+    revenue: 200864
+    profit: 71829
+    unit: SAR '000
+    source: 1182_AMLAK/2023_Annual_filed2024-02-26.pdf
+    page: 60
+    quote: "Income 95,331 200,864"
+  - period: FY2023
+    segment: Retail
+    basis: operating
+    revenue: 99591
+    profit: 11773
+    unit: SAR '000
+    source: 1182_AMLAK/2023_Annual_filed2024-02-26.pdf
+    page: 60
+    quote: "Segment profit 11,773 27,179"
+  - period: FY2023
+    segment: Corporate
+    basis: operating
+    revenue: 218723
+    profit: 27179
+    unit: SAR '000
+    source: 1182_AMLAK/2023_Annual_filed2024-02-26.pdf
+    page: 60
+    quote: "Income 99,591 218,723"
+  - period: FY2024
+    segment: Retail
+    basis: operating
+    revenue: 193925
+    profit: 14419
+    unit: SAR '000
+    source: 1182_AMLAK/2025_Annual_filed2026-02-26.pdf
+    page: 61
+    quote: "Income 193,925 259,454"
+  - period: FY2024
+    segment: Corporate
+    basis: operating
+    revenue: 259454
+    profit: 44214
+    unit: SAR '000
+    source: 1182_AMLAK/2025_Annual_filed2026-02-26.pdf
+    page: 61
+    quote: "Segment profit 14,419 44,214"
+  - period: FY2025
+    segment: Retail
+    basis: operating
+    revenue: 296076
+    profit: 18931
+    unit: SAR '000
+    source: 1182_AMLAK/2025_Annual_filed2026-02-26.pdf
+    page: 61
+    quote: "Income 296,076 272,978"
+  - period: FY2025
+    segment: Corporate
+    basis: operating
+    revenue: 272978
+    profit: 63248
+    unit: SAR '000
+    source: 1182_AMLAK/2025_Annual_filed2026-02-26.pdf
+    page: 61
+    quote: "Segment profit 18,931 63,248"
+  - period: 9M2025
+    segment: Retail
+    basis: operating
+    revenue: 216917
+    profit: 17017
+    unit: SAR '000
+    source: 1182_AMLAK/2026_Q3_filed2026-11-01.pdf
+    page: 25
+    quote: "Segment results 17,017 45,436"
+  - period: 9M2025
+    segment: Corporate
+    basis: operating
+    revenue: 207367
+    profit: 45436
+    unit: SAR '000
+    source: 1182_AMLAK/2026_Q3_filed2026-11-01.pdf
+    page: 25
+    quote: "Income 216,917 207,367"
+  - period: 9M2026
+    segment: Retail
+    basis: operating
+    revenue: 260904
+    profit: 30583
+    unit: SAR '000
+    source: 1182_AMLAK/2026_Q3_filed2026-11-01.pdf
+    page: 25
+    quote: "Segment results 30,583 41,078"
+  - period: 9M2026
+    segment: Corporate
+    basis: operating
+    revenue: 205924
+    profit: 41078
+    unit: SAR '000
+    source: 1182_AMLAK/2026_Q3_filed2026-11-01.pdf
+    page: 25
+    quote: "Income 260,904 205,924"
+  - period: FY2022
+    segment: Murabaha income
+    basis: product
+    revenue: 23470
+    profit: null
+    unit: SAR '000
+    source: 1182_AMLAK/2022_Annual_filed2023-02-28.pdf
+    page: 10
+    quote: "Income from Murabaha contracts 23,470 12,743"
+  - period: FY2022
+    segment: Ijara income
+    basis: product
+    revenue: 229071
+    profit: null
+    unit: SAR '000
+    source: 1182_AMLAK/2022_Annual_filed2023-02-28.pdf
+    page: 10
+    quote: "Income from Ijara contracts 229,071 240,741"
+  - period: FY2023
+    segment: Murabaha income
+    basis: product
+    revenue: 109667
+    profit: null
+    unit: SAR '000
+    source: 1182_AMLAK/2023_Annual_filed2024-02-26.pdf
+    page: 8
+    quote: "Income from Murabaha contracts 109,667 23,470"
+  - period: 9M2026
+    segment: Murabaha income
+    basis: product
+    revenue: 377962
+    profit: null
+    unit: SAR '000
+    source: 1182_AMLAK/2026_Q3_filed2026-11-01.pdf
+    page: 5
+    quote: "Income from Murabaha contracts 130,348 118,777 377,962 340,132"
+  - period: 9M2026
+    segment: Ijara income
+    basis: product
+    revenue: 37649
+    profit: null
+    unit: SAR '000
+    source: 1182_AMLAK/2026_Q3_filed2026-11-01.pdf
+    page: 5
+    quote: "Income from Ijara contracts 12,587 15,877 37,649 53,509"
+revenue_drivers:
+  - period: FY2022
+    driver: 'Borrowing profit accrued in the year (FY2023: 132,411)'
+    value: 66545
+    unit: SAR '000
+    source: 1182_AMLAK/2023_Annual_filed2024-02-26.pdf
+    page: 34
+    quote: "Profit accrued during the year 132,411 66,545"
+  - period: FY2023
+    driver: 'Effect on net income of +100 basis points: borrowings -16,973, financing +3,945'
+    value: -16973
+    unit: SAR '000
+    source: 1182_AMLAK/2023_Annual_filed2024-02-26.pdf
+    page: 51
+    quote: "+100 (16,973)"
+  - period: FY2024
+    driver: 'Fee expense (FY2023: 1,402); the filing gives no reason for the rise'
+    value: 10690
+    unit: SAR '000
+    source: 1182_AMLAK/2025_Annual_filed2026-02-26.pdf
+    page: 62
+    quote: "Fee expenses (19,710) (10,690)"
+  - period: FY2025
+    driver: 'New financing granted in the year (FY2024: 1,874.9m)'
+    value: 1873744
+    unit: SAR '000
+    source: 1182_AMLAK/2026_Q3_filed2026-11-01.pdf
+    page: 18
+    quote: "1,873,744"
+  - period: 9M2026
+    driver: 'New financing granted in the period (9M2025: 1,355.5m, 2025 third-quarter interim p.16)'
+    value: 1850155
+    unit: SAR '000
+    source: 1182_AMLAK/2026_Q3_filed2026-11-01.pdf
+    page: 18
+    quote: "1,850,155"
+  - period: 9M2026
+    driver: 'Finance cost (9M2025: 155,130)'
+    value: 151130
+    unit: SAR '000
+    source: 1182_AMLAK/2026_Q3_filed2026-11-01.pdf
+    page: 25
+    quote: "Finance cost (151,130) (155,130)"
+  - period: FY2025
+    driver: 'Marketing expenses more than doubled (FY2024: 6,589)'
+    value: 14237
+    unit: SAR '000
+    source: 1182_AMLAK/2025_Annual_filed2026-02-26.pdf
+    page: 37
+    quote: "Marketing expenses 14,237 6,589"
+  - period: 9M2026
+    driver: 'Staff cost (9M2025: 68,010)'
+    value: 77612
+    unit: SAR '000
+    source: 1182_AMLAK/2026_Q3_filed2026-11-01.pdf
+    page: 21
+    quote: "Salaries and employee related cost 26,352 23,857 77,612 68,010"
+  - period: FY2025
+    driver: 'Credit-loss charge: murabaha, change in allowance 38,783 plus write-offs 34,732'
+    value: 73515
+    unit: SAR '000
+    source: 1182_AMLAK/2025_Annual_filed2026-02-26.pdf
+    page: 27
+    quote: "Net 73,515 25,742"
+  - period: FY2025
+    driver: 'Receivables written off straight to profit, all products (FY2024: 7,477)'
+    value: 39926
+    unit: SAR '000
+    source: 1182_AMLAK/2025_Annual_filed2026-02-26.pdf
+    page: 12
+    quote: "Write-off expense 39,926 7,477"
+  - period: 9M2026
+    driver: 'Receivables written off straight to profit, all products (9M2025: 27,597)'
+    value: 51486
+    unit: SAR '000
+    source: 1182_AMLAK/2026_Q3_filed2026-11-01.pdf
+    page: 8
+    quote: "Write-off expense 51,486 27,597"
+  - period: 9M2026
+    driver: 'Credit-loss charge on murabaha (9M2025: 52,365)'
+    value: 71032
+    unit: SAR '000
+    source: 1182_AMLAK/2026_Q3_filed2026-11-01.pdf
+    page: 14
+    quote: "Net 71,032 52,365"
+  - period: 9M2026
+    driver: 'Gain on sale of portfolio and servicing rights, one line (9M2025: loss of 2,537)'
+    value: 15138
+    unit: SAR '000
+    source: 1182_AMLAK/2026_Q3_filed2026-11-01.pdf
+    page: 5
+    quote: "15,138 (2,537)"
+    note: >-
+      Not split between the sale and the servicing rights, so not treated as a one-off. The cash flow statement
+      takes out only 1,878 as a gain on the sale of a portfolio (p.8), without an explanation of the difference.
+  - period: 9M2026
+    driver: Extra credit-loss charge from more weight on the downside scenario
+    value: 1.13
+    unit: SAR m
+    source: 1182_AMLAK/2026_Q3_filed2026-11-01.pdf
+    page: 25
+    quote: "resulted in an additional ECL charge of SR 1.13 million for the nine‑month period ended 30 September\
+      \ 2026"
+one_offs:
+  - period: FY2022
+    item: New way of allocating servicing costs, which raised the servicing rights on sold portfolios
+    amount: 13.2
+    unit: SAR m
+    pnl_line: Gain on sale of portfolio and revaluation of servicing rights asset (11,959 thousand in total)
+    recurring: false
+    source: 1182_AMLAK/2022_Annual_filed2023-02-28.pdf
+    page: 43
+    quote: "would have been lower by SR 13.2 million"
+    note: Stated as an effect on net income; no zakat effect given.
+restatements:
+  - status: not found
+    note: >-
+      No headline figure was restated between 2022 and 30 September 2026. Write-offs of 2023 were first printed
+      as 50,349 and later as 50,246 (0.2% less), without a reason.
+    source: 1182_AMLAK/2024_Annual_filed2025-02-27.pdf
+    page: 29
+  - period_restated: FY2023
+    item: Two parts of the credit-loss charge in the cash flow statement; the total of 14,363 is unchanged
+    from: change in allowance -35,885 and write-offs 50,248
+    to: change in allowance 10,478 and write-offs 3,885
+    unit: SAR '000
+    reason: New presentation; no reason printed
+    source: 1182_AMLAK/2023_Annual_filed2024-02-26.pdf
+    page: 11
+    quote: "Impairment allowance for expected credit losses, net (35,885) (13,583)"
+    note: The later split is the 2023 column of the cash flow statement in the 2024 annual (p.11).
+significant_events:
+  - date: "2022-10-16"
+    event: Central bank approval to finance small businesses and individuals, besides real estate
+    financial_effect: None printed
+    source: 1182_AMLAK/2022_Annual_filed2023-02-28.pdf
+    page: 14
+    quote: "provide real estate financing, SMEs financing, and personal financing as per SAMA approval"
+  - date: "2022-12-22"
+    event: Renamed Amlak International Finance Company
+    financial_effect: None
+    source: 1182_AMLAK/2022_Annual_filed2023-02-28.pdf
+    page: 14
+    quote: "With effect from 22 December 2022, the name of the Company was changed"
+  - date: 2022-Q3
+    event: New calculation of servicing rights booked in the third quarter
+    financial_effect: SAR 12.2m in the nine months, SAR 13.2m in the year
+    source: 1182_AMLAK/2022_Q3_filed2022-10-27.pdf
+    page: 8
+    quote: >-
+      During the three-month period ended 30 September 2022, the Company enhanced the calculation of the servicing
+      rights
+  - date: "2023"
+    event: Profit-free central bank deposit of the pandemic programme repaid
+    financial_effect: SAR 358,906 thousand paid back
+    source: 1182_AMLAK/2023_Annual_filed2024-02-26.pdf
+    page: 11
+    quote: "SAMA deposit paid (358,906) (129,066)"
+  - date: "2024-05-20"
+    event: Bonus issue of one share for every eight; capital from SAR 906m to SAR 1,019.25m, no cash raised
+    financial_effect: None on equity
+    source: 1182_AMLAK/2024_Annual_filed2025-02-27.pdf
+    page: 36
+    quote: "granting 1 bonus share for every 8 shares"
+  - date: "2026"
+    event: Dividend for 2025 paid
+    financial_effect: SAR 50.96m
+    source: 1182_AMLAK/2026_Q3_filed2026-11-01.pdf
+    page: 26
+    quote: "dividend of SR 50.96 million for the year ended 31 December 2025"
+  - date: "2026-02-28"
+    event: 'Regional events since 28 February 2026: more weight on the downside scenario in the loss model'
+    financial_effect: SAR 1.13m of extra credit-loss charge
+    source: 1182_AMLAK/2026_Q3_filed2026-11-01.pdf
+    page: 25
+    quote: "The geopolitical situation in the MiddleEast has deteriorated significantly since 28 February 2026."
+  - date: "2026-10-08"
+    event: 'After the reporting date: dividend for the first half of 2026 approved by the Board'
+    financial_effect: SAR 30.58m, SAR 0.30 a share; not in the balance sheet of 30 September 2026
+    source: 1182_AMLAK/2026_Q3_filed2026-11-01.pdf
+    page: 26
+    quote: "the Board of Directors approved a cash dividend of SR 30.58 million (SR 0.3 per share)"
+audit_opinion:
+  - period: FY2022
+    opinion: 'Unmodified (PwC); key audit matter: expected credit losses'
+    emphasis_of_matter: none
+    source: 1182_AMLAK/2022_Annual_filed2023-02-28.pdf
+    page: 2
+  - period: FY2023
+    opinion: 'Unmodified (PwC); key audit matter: expected credit losses'
+    emphasis_of_matter: none
+    source: 1182_AMLAK/2023_Annual_filed2024-02-26.pdf
+    page: 2
+  - period: FY2024
+    opinion: 'Unmodified (PwC); key audit matter: expected credit losses'
+    emphasis_of_matter: none
+    source: 1182_AMLAK/2024_Annual_filed2025-02-27.pdf
+    page: 2
+  - period: FY2025
+    opinion: 'Unmodified (PwC); key audit matter: expected credit losses'
+    emphasis_of_matter: none
+    source: 1182_AMLAK/2025_Annual_filed2026-02-26.pdf
+    page: 2
+  - period: 9M2026
+    opinion: Review conclusion without qualification
+    emphasis_of_matter: none
+    source: 1182_AMLAK/2026_Q3_filed2026-11-01.pdf
+    page: 3
+kpis_in_filings:
+  - period: FY2023
+    kpi: 'Murabaha without collateral (end-2022: nil)'
+    value: 323282
+    unit: SAR '000
+    source: 1182_AMLAK/2023_Annual_filed2024-02-26.pdf
+    page: 26
+    quote: "No Collateral 323,282"
+  - period: FY2024
+    kpi: Murabaha without collateral
+    value: 1079729
+    unit: SAR '000
+    source: 1182_AMLAK/2024_Annual_filed2025-02-27.pdf
+    page: 27
+    quote: "No collateral 1,079,729 323,282"
+  - period: FY2025
+    kpi: Murabaha without collateral
+    value: 1415053
+    unit: SAR '000
+    source: 1182_AMLAK/2025_Annual_filed2026-02-26.pdf
+    page: 28
+    quote: "No collateral 1,415,053 1,079,729"
+  - period: FY2024
+    kpi: 'Stage 3 murabaha (end-2023: 6,356)'
+    value: 56704
+    unit: SAR '000
+    source: 1182_AMLAK/2025_Annual_filed2026-02-26.pdf
+    page: 27
+    quote: "Gross Murabaha receivables 2,789,902 171,165 56,704 3,017,771"
+  - period: FY2025
+    kpi: Stage 3 murabaha
+    value: 133508
+    unit: SAR '000
+    source: 1182_AMLAK/2025_Annual_filed2026-02-26.pdf
+    page: 27
+    quote: "Gross Murabaha receivables 3,018,819 224,266 133,508 3,376,593"
+  - period: 9M2026
+    kpi: Stage 3 murabaha at 30 September 2026
+    value: 146859
+    unit: SAR '000
+    source: 1182_AMLAK/2026_Q3_filed2026-11-01.pdf
+    page: 13
+    quote: "Gross Murabaha receivables 3,540,333 208,479 146,859 3,895,671"
+  - period: 9M2026
+    kpi: Write-offs against gross receivables, all products
+    value: 76370
+    unit: SAR '000
+    source: 1182_AMLAK/2026_Q3_filed2026-11-01.pdf
+    page: 18
+    quote: "Write-offs - - (76,370) (76,370)"
+  - period: FY2025
+    kpi: 'Write-offs of retail customers: all of the year'
+    value: 53238
+    unit: SAR '000
+    source: 1182_AMLAK/2025_Annual_filed2026-02-26.pdf
+    page: 49
+    quote: "Write-offs - - (53,238) (53,238)"
+  - period: FY2025
+    kpi: Retail receivables, gross (corporate 2,319,792; high-net-worth individuals 126,552)
+    value: 1898945
+    unit: SAR '000
+    source: 1182_AMLAK/2025_Annual_filed2026-02-26.pdf
+    page: 45
+    quote: "2,319,792 126,552 1,898,945 4,345,289"
+  - period: FY2025
+    kpi: 'Sold portfolios still serviced (2024: 611.40m)'
+    value: 548.94
+    unit: SAR m
+    source: 1182_AMLAK/2025_Annual_filed2026-02-26.pdf
+    page: 37
+    quote: "had an outstanding portfolio balance of SR 548.94 million"
+  - period: FY2025
+    kpi: 'Borrowings due within a year (2024: 1,052,328; 2022: 437,076)'
+    value: 1364911
+    unit: SAR '000
+    source: 1182_AMLAK/2025_Annual_filed2026-02-26.pdf
+    page: 34
+    quote: "Current portion 1,364,911 1,052,328"
+  - period: FY2025
+    kpi: Terms of borrowings
+    value: SIBOR plus a spread, 1 month to 5 years, secured by receivables
+    unit: text
+    source: 1182_AMLAK/2025_Annual_filed2026-02-26.pdf
+    page: 34
+    quote: "plus spread with maturity ranging from 1 month to 5 years"
+  - period: 9M2026
+    kpi: Loan covenants
+    value: met
+    unit: text
+    source: 1182_AMLAK/2026_Q3_filed2026-11-01.pdf
+    page: 20
+    quote: "The Group was in compliance with all loan covenants at 30 September 2026."
+  - period: FY2025
+    kpi: Loan covenants, end-2025 and end-2024
+    value: met
+    unit: text
+    source: 1182_AMLAK/2025_Annual_filed2026-02-26.pdf
+    page: 34
+    quote: "The Group was in compliance with all loan covenants as at 31 December 2025 and 2024."
+  - period: FY2022
+    kpi: Loan covenants
+    value: met
+    unit: text
+    source: 1182_AMLAK/2022_Annual_filed2023-02-28.pdf
+    page: 41
+    quote: "Under the terms of the financing arrangement, the Group adhered to financial covenants."
+  - period: FY2025
+    kpi: 'Effect on net income of +100 basis points: borrowings -23,589, financing +2,266'
+    value: -23589
+    unit: SAR '000
+    source: 1182_AMLAK/2025_Annual_filed2026-02-26.pdf
+    page: 53
+    quote: "+100 (23,589) +100 (17,758)"
+  - period: 9M2026
+    kpi: 'Notional amount of profit rate swaps in cash-flow hedges (end-2025: 850m)'
+    value: 950
+    unit: SAR m
+    source: 1182_AMLAK/2026_Q3_filed2026-11-01.pdf
+    page: 19
+    quote: "the Group held profit rate swaps (“PRS”) of a notional value of SR 950 million"
+  - period: FY2025
+    kpi: 'Loans from The Saudi Investment Bank, a significant shareholder (2024: 805,314)'
+    value: 893133
+    unit: SAR '000
+    source: 1182_AMLAK/2025_Annual_filed2026-02-26.pdf
+    page: 38
+    quote: "The Saudi Investment Bank Shareholder 893,133 805,314"
+  - period: 9M2026
+    kpi: Loans from The Saudi Investment Bank at 30 September 2026
+    value: 851208
+    unit: SAR '000
+    source: 1182_AMLAK/2026_Q3_filed2026-11-01.pdf
+    page: 22
+    quote: "The Saudi Investment Bank Shareholder 851,208 893,133"
+  - period: 9M2026
+    kpi: 'Advances from customers (end-2025: 11,978); not explained'
+    value: 97144
+    unit: SAR '000
+    source: 1182_AMLAK/2026_Q3_filed2026-11-01.pdf
+    page: 19
+    quote: "Advance from customers 97,144 11,978"
+  - period: FY2023
+    kpi: 'Repossessed properties held (end-2022: 40,803)'
+    value: 28529
+    unit: SAR '000
+    source: 1182_AMLAK/2023_Annual_filed2024-02-26.pdf
+    page: 30
+    quote: "Properties repossessed 28,529 40,803"
+  - period: FY2025
+    kpi: 'Lease liabilities (end-2024: 16,371)'
+    value: 15184
+    unit: SAR '000
+    source: 1182_AMLAK/2025_Annual_filed2026-02-26.pdf
+    page: 34
+    quote: "Lease liabilities 15,184 16,371"
+  - period: FY2022
+    kpi: 'Zakat still due under the settlement for 2013 to 2017 (2021: 10.572m)'
+    value: 5.4
+    unit: SAR m
+    source: 1182_AMLAK/2022_Annual_filed2023-02-28.pdf
+    page: 40
+    quote: "Zakat payable includes SR 5.4 million"
+  - period: 9M2026
+    kpi: Zakat returns
+    value: filed for all years to 2025, certificates received
+    unit: text
+    source: 1182_AMLAK/2026_Q3_filed2026-11-01.pdf
+    page: 20
+    quote: "Zakat declaration for all the years up till 2025 have been filed with the ZATCA"
+  - period: 9M2026
+    kpi: 'Financing approved but not used (end-2025: 86m)'
+    value: 23
+    unit: SAR m
+    source: 1182_AMLAK/2026_Q3_filed2026-11-01.pdf
+    page: 24
+    quote: "SR 23 million (31 December 2025: SR 86 million)"
+special_extractions:
+  - table: Fees and other income, parts
+    unit: SAR '000
+    columns: [FY2022, FY2023, FY2024, FY2025, 9M2025, 9M2026]
+    rows:
+      Fees and commission income: [19031, 14119, 20199, 37628, 27119, 30253]
+      Fee expense: [-1550, -1402, -10690, -19710, -14014, -13309]
+      Portfolio sale and servicing rights: [11959, -26, -1276, 661, -2537, 15138]
+      Other income: [4730, 5154, 1113, 1067, 767, 900]
+    source: >-
+      1182_AMLAK/2022_Annual_filed2023-02-28.pdf; 1182_AMLAK/2023_Annual_filed2024-02-26.pdf; 1182_AMLAK/2025_Annual_filed2026-02-26.pdf;
+      1182_AMLAK/2026_Q3_filed2026-11-01.pdf
+    page: 10; 8; 9; 5
+  - table: Credit-loss charge, parts
+    unit: SAR '000
+    columns: [FY2022, FY2023, FY2024, FY2025, 9M2025, 9M2026]
+    rows:
+      Change in allowance: [-13583, 10478, 21008, 35681, 28127, 23311]
+      Receivables written off to profit: [15985, 3885, 7477, 39926, 27597, 51486]
+    source: >-
+      1182_AMLAK/2022_Annual_filed2023-02-28.pdf; 1182_AMLAK/2024_Annual_filed2025-02-27.pdf; 1182_AMLAK/2025_Annual_filed2026-02-26.pdf;
+      1182_AMLAK/2026_Q3_filed2026-11-01.pdf
+    page: 13; 11; 12; 8
+open_questions:
+  - >-
+    Size and price of the portfolio sold in the second quarter of 2026, and how the line of SAR 15.1m splits between
+    the sale and the servicing rights.
+  - >-
+    How the SAR 75.6m credit-loss charge of FY2025 splits between customer-specific provisions, management add-ons
+    and the refined model: named in the results announcement, no amounts given.
+  - The Saudi Investment Bank's shareholding is not printed as a percentage.
+  - Why advances from customers rose to SAR 97.1m at 30 September 2026.
+  - Any gain or loss on the repossessed property sold for SAR 10.0m in 2023 is not printed.

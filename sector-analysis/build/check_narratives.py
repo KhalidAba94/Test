@@ -41,6 +41,12 @@ RATIO_WORDS = [
     (re.compile(r"payout[^.;%]{0,40}?(\d{1,3}\.\d)%(?:[^.;%]{0,12}?to (\d{1,3}\.\d)%)?", re.I), ["PAYOUT"]),
     (re.compile(r"net debt[^.;]{0,25}?(?:/|÷|to|over) ?EBITDA[^.;x]{0,50}?(-?\d{1,3}\.\d) ?x(?:[^.;x]{0,12}?to (-?\d{1,3}\.\d) ?x)?", re.I), ["ND_EBITDA_X"]),
     (re.compile(r"net debt[^.;]{0,80}?(-?\d{1,3}\.\d) ?x (?:annualised )?EBITDA()", re.I), ["ND_EBITDA_X"]),
+    # finance companies and investment holdings (template "custom")
+    (re.compile(r"net financing margin[^.;%]{0,60}?(-?\d{1,3}\.\d)%(?:[^.;%]{0,12}?to (-?\d{1,3}\.\d)%)?", re.I), ["NIM"]),
+    (re.compile(r"financing yield[^.;%]{0,60}?(\d{1,3}\.\d)%(?:[^.;%]{0,12}?to (\d{1,3}\.\d)%)?", re.I), ["YIELD"]),
+    (re.compile(r"Stage 3 share[^.;%]{0,60}?(\d{1,3}\.\d)%(?:[^.;%]{0,12}?to (\d{1,3}\.\d)%)?", re.I), ["S3R"]),
+    (re.compile(r"return on (?:average )?assets[^.;%]{0,60}?(-?\d{1,3}\.\d)%(?:[^.;%]{0,12}?to (-?\d{1,3}\.\d)%)?", re.I), ["ROA"]),
+    (re.compile(r"total return on equity[^.;%]{0,60}?(-?\d{1,3}\.\d)%(?:[^.;%]{0,12}?to (-?\d{1,3}\.\d)%)?", re.I), ["TROE"]),
 ]
 
 
@@ -122,7 +128,8 @@ def main(root):
         if not comp:
             continue
         vals = {k: [v for v in comp["ratios"].get(k, {}).values() if isinstance(v, (int, float))] for k in
-                ("EBITDA_M", "EBITDA_M_U", "NET_M", "OP_M", "CI", "ROE", "COR", "GP_M", "FFO_M", "LTV", "PAYOUT", "ND_EBITDA", "ND_EBITDA_U")}
+                ("EBITDA_M", "EBITDA_M_U", "NET_M", "OP_M", "CI", "ROE", "COR", "GP_M", "FFO_M", "LTV", "PAYOUT", "ND_EBITDA", "ND_EBITDA_U", "NIM", "YIELD", "S3R", "ROA", "TROE", "CRISK")}
+        vals["COR"] = vals["COR"] or vals["CRISK"]   # cost of risk of the finance companies
         for path, text in walk(y):
             if not isinstance(text, str) or ".data_notes" in path or "lfl_basis" in path:
                 continue

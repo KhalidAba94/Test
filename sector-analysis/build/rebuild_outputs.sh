@@ -29,7 +29,9 @@ python3 "$HERE/clean_props.py" "$ROOT/output/$WB"
 python3 "$HERE/check_workbook.py" "$ROOT" "$ROOT/output/$WB" | tail -3
 python3 "$HERE/review_log.py" "$ROOT" | tail -1
 # every archive filename and page cited in the Data sheet must exist (and every cited file be registered in Sources)
+ARCHS=""
 while read -r S A; do
-  if [ -d "$WORK/archive/$A" ]; then python3 "$HERE/validate_citations.py" "$ROOT/output/$WB" "$WORK/archive/$A" "$ROOT/output/citation_issues.csv"; fi
+  if [ -d "$WORK/archive/$A" ]; then case ":$ARCHS:" in *":$WORK/archive/$A:"*) ;; *) ARCHS="${ARCHS:+$ARCHS:}$WORK/archive/$A";; esac; fi
 done < <(python3 "$HERE/sectors.py" "$ROOT" archive)
+if [ -n "$ARCHS" ]; then python3 "$HERE/validate_citations.py" "$ROOT/output/$WB" "$ARCHS" "$ROOT/output/citation_issues.csv"; fi
 if [ -z "${SA_SKIP_WEB:-}" ]; then python3 "$HERE/build_web.py" "$ROOT" "$ROOT/output/index.html" ${ARTIFACT_OUT:-}; fi
