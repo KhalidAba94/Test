@@ -235,10 +235,10 @@
          1088,
          "",
          606,
-         1100,
+         1101,
          ""
         ],
-        "src": "Elm earnings release, year 2025 (1,088: digital 505 + outsourcing 583); Elm earnings release, nine months of 2025 (606); nine months of 2026: about 1,100, rounded"
+        "src": "7203_ELM/Published_Earnings_Release_FY2025.pdf p.3-4 (1,088: digital 505 + outsourcing 583); 7203_ELM/Published_Earnings_Release_9M2025.pdf p.3-4 (606: 281 + 325); 7203_ELM/Published_Results_Presentation_9M2026.pdf p.14, p.16-17 (1,101: 751 + 350)"
        },
        {
         "label": "  Sahel Al Madar (2026)",
@@ -267,10 +267,10 @@
          "2": "pct",
          "5": "pct"
         },
-        "src": "Indicative: the 9M 2026 amount for Thiqah is rounded"
+        "src": "Indicative: sales between the companies are not disclosed"
        }
       ],
-      "note": "Growth excluding acquisitions, not organic growth: sales between Thiqah and Elm before the purchase, and work moved between them since, are not disclosed. Thiqah is in five months of 9M 2025 and nine months of 9M 2026, and in eight months of FY2025. The amounts come from Elm's earnings releases; its financial statements print no revenue for Thiqah."
+      "note": "Growth excluding acquisitions, not organic growth: sales between Thiqah and Elm before the purchase, and work moved between them since, are not disclosed. Thiqah is in five months of 9M 2025 and nine months of 9M 2026, and in eight months of FY2025. The amounts come from Elm's earnings releases and results presentation; its financial statements print no revenue for Thiqah."
      }
     ],
     "organic_label": "Growth excluding acquisitions (not organic)"
@@ -379,14 +379,14 @@
          20.9108,
          30.9948,
          17.9398,
-         "",
+         "={7205-FY2025-CFO}",
          "={7205-9M2025-CFO}",
          "={7205-9M2026-CFO}"
         ],
-        "src": "7205_DBS/Published_IPO_Prospectus_2026.pdf p.256"
+        "src": "7205_DBS/Published_IPO_Prospectus_2026.pdf p.256; from 2025 as reported"
        }
       ],
-      "note": "The pro forma years combine DBS and GSC Solutions as if they had been one group since January 2022; they come from special-purpose statements in the prospectus and are not in the sector totals. The blank cell means that the figure is not in the documents we hold."
+      "note": "The pro forma years combine DBS and GSC Solutions as if they had been one group since January 2022; they come from special-purpose statements in the prospectus and are not in the sector totals. Operating cash flow of 2022 to 2024 is on the layout used before 2025, with investment income inside it."
      }
     ]
    },
@@ -702,7 +702,7 @@
     "note": "Leases are left out for every company, because solutions prints its full lease liabilities only at year-end."
    },
    {
-    "title": "Net debt including leases, same companies at every date, without solutions (SAR m)",
+    "title": "Net debt including leases, same companies at every date, without solutions and DBS (SAR m)",
     "periods": [
      "FY2024",
      "FY2025",
@@ -711,7 +711,8 @@
     ],
     "require": [
      "NET_DEBT",
-     "EBITDA_U"
+     "EBITDA_U",
+     "LEASE_LIAB"
     ],
     "exclude": [
      "7202"
@@ -743,7 +744,7 @@
       "fmt": "x"
      }
     ],
-    "note": "solutions is left out at every date: its lease liabilities at 30 September are not printed."
+    "note": "solutions and DBS are left out at every date: solutions does not print its lease liabilities at 30 September, and DBS does not print them at 30 September 2025."
    },
    {
     "title": "Cash flow, same companies in every period (SAR m)",
@@ -835,9 +836,9 @@
        "",
        "",
        1088,
-       1100
+       1101
       ],
-      "src": "Elm earnings release, year 2025; nine months of 2026: about 1,100, rounded"
+      "src": "7203_ELM/Published_Earnings_Release_FY2025.pdf p.3; 7203_ELM/Published_Results_Presentation_9M2026.pdf p.16-17 (751 + 350)"
      },
      {
       "label": "  less Sahel Al Madar (Elm)",
@@ -887,7 +888,7 @@
        "",
        606
       ],
-      "src": "Elm earnings release, nine months of 2025"
+      "src": "7203_ELM/Published_Earnings_Release_9M2025.pdf p.3"
      },
      {
       "label": "Growth as reported",

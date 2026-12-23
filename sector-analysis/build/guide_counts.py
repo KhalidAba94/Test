@@ -23,7 +23,8 @@ rv = list(csv.DictReader(open(f"{root}/data/trace/full_review.csv")))
 exc = [r for r in rv if r["why_listed"] != "every core figure checked against the PDF statements (stage A)"]
 oc = collections.Counter(r["outcome"] for r in exc)
 p = f"{root}/data/narratives/guide.yaml"; g = yaml.safe_load(open(p))
-sec = [s for s in g["sections"] if s["heading"].startswith("How")][0]
+sec = next(s for s in g["sections"] if s["heading"].startswith("How the figures were checked"))   # exact start: other headings also begin with "How the figures"
+assert all(sec["lines"][i].startswith(f"Stage {i + 1}") for i in range(3)), "the first three lines of the section must be the Stage lines"
 sec["lines"][0] = (f"Stage 1, by analysts: every core figure of every company and period was compared with the audited or reviewed PDF statements, page by page "
                    f"({tot:,} checks" + (f", about {round(tot / max(ncomp, 1), -1):.0f} per company" if ncomp > 1 else "") + "). Scanned pages were read by OCR and checked against printed subtotals or by eye. "
                    f"{chk['ok']:,} matched as they were, {chk['corrected']:,} were corrected and {chk['added']:,} added where the exchange's XBRL file was wrong or missing, "

@@ -9,11 +9,11 @@ intro: 'Financial analysis of the 7 Saudi-listed companies filed under Software 
 coverage_note: 'File-level checks (company name, period, units, assurance) were done inside every file - see Sources. Every core figure was compared with the PDF statements by an analyst, and every disclosed
   figure was then searched for on its PDF page (Data sheet: PDF match status and manual check).'
 group_word: sector
-overview_note: 'Notes: (1) solutions by stc is 50.2% of FY2025 revenue, but Elm earned 50.7% of EBITDA excluding one-offs and 53.6% of attributable profit. (2) Elm consolidated Thiqah from 30 April 2025:
-  SAR 1,088m of revenue in FY2025, SAR 606m in 9M 2025 (five months) and about SAR 1.1bn in 9M 2026. Excluding acquisitions Elm grew about 13.1% in FY2025 and 10.1% in 9M 2026. The price above book value
-  (SAR 3,122m) went straight to equity, which lifts Elm''s ROE. (3) Azm is shown here on calendar years so that it can be compared with the others; its own June years are on its page. (4) DBS''s FY2022
-  to FY2024 figures leave out GSC Solutions, which joined in January 2025, and its FY2025 EBITDA and cash flow are not available. (5) FY2024 profit includes SAR 104m of zakat reversed at solutions, and
-  FY2025 and 9M 2025 include SAR 69.4m reversed at Elm. (6) solutions'' lease liabilities are not printed in total at 30 September, so its net debt at those dates is blank.'
+overview_note: 'Notes: (1) solutions by stc is 50.2% of FY2025 revenue, but Elm earned 50.1% of EBITDA excluding one-offs and 53.6% of attributable profit. (2) Elm consolidated Thiqah from 30 April 2025:
+  SAR 1,088m of revenue in FY2025, SAR 606m in 9M 2025 (five months) and SAR 1,101m in 9M 2026 (nine months). Excluding acquisitions Elm grew about 13.1% in FY2025 and 10.1% in 9M 2026. The price above
+  book value (SAR 3,122m) went straight to equity, which lifts Elm''s ROE. (3) Azm is shown here on calendar years so that it can be compared with the others; its own June years are on its page. (4) DBS''s
+  FY2022 to FY2024 figures leave out GSC Solutions, which joined in January 2025; FY2025 includes it. (5) FY2024 profit includes SAR 104m of zakat reversed at solutions, and FY2025 and 9M 2025 include SAR
+  69.4m reversed at Elm. (6) solutions'' lease liabilities are not printed in total at 30 September, so its net debt at those dates is blank.'
 sections:
 - heading: 'Start here: the five rules behind every number'
   lines:
@@ -29,12 +29,11 @@ sections:
   - Like-for-like growth separates the existing business from acquisitions, disposals, currency and new capacity. Where the filings do not allow this, it says 'not determinable' instead of guessing.
 - heading: 'How the figures are linked: published, derived and analytical'
   lines:
-  - 'Stage 1, by analysts: every core figure of every company and period was compared with the audited or reviewed PDF statements, page by page (1,229 checks, about 180 per company). Scanned pages were
-    read by OCR and checked against printed subtotals or by eye. 726 matched as they were, 74 were corrected and 189 added where the exchange''s XBRL file was wrong or missing, and 240 were ''not applicable''
-    or ''not printed'' for that company (e.g. no gross profit line). Each correction cites its file and page (Data sheet).'
-  - 'Stage 2, automatic: every disclosed figure (1,006) was searched for on its PDF page, including the OCR text of scanned pages, and the line it was found on was compared with the figure''s label. Of
-    the 508 calculated figures, 508 were recomputed from their inputs and all reproduce.'
-  - 'Stage 3, manual: the 412 figures the search could not place, or found on a line with a different label, were matched to the stage 1 page checks: 408 confirmed and 4 accepted limitations, listed below.'
+  - 'Data: published figures only, one row per figure, with the source file and page. A figure printed on one line is typed in (blue). A figure that adds up several printed lines is a formula over Data_Parts,
+    where each printed amount has its own row, unit, file and page.'
+  - 'Derived: figures we calculate from published ones (e.g. operating income, EBITDA, free cash flow, net debt). Each is a live formula over the Data sheet, with its inputs listed.'
+  - 'Analytical: figures that depart from the published basis by a judgement of ours, kept apart so they are not mistaken for reported numbers (EBITDA excluding identified one-offs, and Azm''s calendar-year
+    figures).'
   - The company pages, the sector page, the Overview and the charts read from these sheets, so changing a published figure updates everything that depends on it. The commentary is text and does not change
     by itself.
   - An input with no published amount is left out of the formula and named beside it ('inputs without a figure'); it is not taken as zero. Where a missing input would make the result misleading, the result
@@ -51,9 +50,10 @@ sections:
   - 9M ratios that divide by a balance-sheet amount (ROE) and net debt ÷ EBITDA are annualised (× 12/9; a short financial year × 12 / its months). Income figures in the tables are never annualised.
   - 'Year-ends: six companies report to 31 December. Azm reports to 30 June. On its own page each June year is shown under the calendar year in which it starts (FY2022 = July 2022 to June 2023 … FY2025
     = July 2025 to June 2026) and the last two columns hold the three months to 30 September. On the sector sheet and the Overview Azm is on calendar years, added up from its annual and half-year statements.
-    DBS listed on 20 May 2026; its FY2022 to FY2024 figures come from the signed statements in its listing prospectus. The reporting period of every PDF was read from inside the file, not from its name.'
+    DBS listed on 20 May 2026; its FY2022 to FY2025 figures come from the signed and audited statements in its listing prospectus and the supplementary prospectus. The reporting period of every PDF was
+    read from inside the file, not from its name.'
   - The sector is the 7 companies filed under Software & Services in the archive. The archive files Rasan Information Technology (8313) under Insurance, so it is not here. solutions makes up 50.2% of FY2025
-    revenue, Elm 37.3%, MIS 5.0%, 2P 4.9%, DBS 1.2%, Azm 1.1% and Arab Sea 0.2%; Elm earns 49.8% of calculated EBITDA and 53.6% of attributable profit. 2P listed on the Main Market in 2022, and Azm moved
+    revenue, Elm 37.3%, MIS 5.0%, 2P 4.9%, DBS 1.2%, Azm 1.1% and Arab Sea 0.2%; Elm earns 49.2% of calculated EBITDA and 53.6% of attributable profit. 2P listed on the Main Market in 2022, and Azm moved
     there from the parallel market in July 2025.
 - heading: Numbers and labels
   lines:
@@ -95,8 +95,8 @@ sections:
   - 'New capacity: here this means new business units, platforms and concessions. They are separated from the existing business only where the filings quantify their revenue: solutions'' Riyadh parking
     concession (SAR 28.1m in FY2024 and SAR 3.6m more in FY2025), 2P''s managed services (SAR 27.2m in FY2023) and cybersecurity (SAR 29.5m in FY2024), and MIS''s data-centre facility management (SAR 55.4m
     in 9M 2026). MIS''s data-centre unit, started in 2022, new services at Elm and new platforms at Azm are ''not determinable'', with the reason on the company pages. Acquisitions: Giza Systems and Contact
-    Center Company at solutions are measured from printed revenue, Thiqah at Elm from Elm''s earnings releases, and GSC Solutions at DBS from its interim statements. Elm''s result is labelled ''growth excluding
-    acquisitions'', because the other steps are not all measured.'
+    Center Company at solutions are measured from printed revenue, Thiqah at Elm from Elm''s earnings releases and results presentation, and GSC Solutions at DBS from its interim statements. Elm''s result
+    is labelled ''growth excluding acquisitions'', because the other steps are not all measured.'
 - heading: Measures
   lines:
   - 'All 7 companies: IFRS revenue; gross profit; operating income on one definition (profit before zakat and tax + finance costs − finance income − share of associates and joint ventures); EBITDA calculated
@@ -138,15 +138,15 @@ sections:
     their source and date and are not used in any calculation. Price and volume cannot be separated for the sector; company pages use the segment, customer and government splits the filings give.
 - heading: How the figures were checked
   lines:
-  - 'Stage 1, by analysts: every core figure of every company and period was compared with the audited or reviewed PDF statements, page by page (1,059 checks, about 150 per company). Scanned pages were
-    read by OCR and checked against printed subtotals or by eye. 567 matched as they were, 74 were corrected and 189 added where the exchange''s XBRL file was wrong or missing, and 229 were ''not applicable''
+  - 'Stage 1, by analysts: every core figure of every company and period was compared with the audited or reviewed PDF statements, page by page (1,245 checks, about 180 per company). Scanned pages were
+    read by OCR and checked against printed subtotals or by eye. 741 matched as they were, 74 were corrected and 189 added where the exchange''s XBRL file was wrong or missing, and 241 were ''not applicable''
     or ''not printed'' for that company (e.g. no gross profit line). Each correction cites its file and page (Data sheet).'
-  - 'Stage 2, automatic: every disclosed figure (830) was searched for on its PDF page, including the OCR text of scanned pages, and the line it was found on was compared with the figure''s label. Of the
-    273 calculated figures, 235 were recomputed from their inputs and all reproduce; the other 38 are sums of printed lines checked against the PDF page.'
-  - 'Stage 3, manual: the 367 figures the search could not place, or found on a line with a different label, were matched to the stage 1 page checks: 367 confirmed.'
+  - 'Stage 2, automatic: every disclosed figure (1,014) was searched for on its PDF page, including the OCR text of scanned pages, and the line it was found on was compared with the figure''s label. Of
+    the 513 calculated figures, 513 were recomputed from their inputs and all reproduce.'
+  - 'Stage 3, manual: the 418 figures the search could not place, or found on a line with a different label, were matched to the stage 1 page checks: 418 confirmed.'
   - 'Accepted limitations: solutions prints no total of its lease liabilities in its third-quarter interims, so its leases and net debt at 30 September are blank; DBS prints no balance sheet at 30 September
-    2025, so its total assets and leases at that date are blank, and the archive holds no annual statements of DBS for 2025. DBS''s 2025 headline figures come from its published results, and Thiqah''s revenue
-    from Elm''s earnings releases. Every other figure shown is printed in, or calculated from, a PDF statement in the archive or in the listing prospectus of DBS.'
+    2025, so its total assets and leases at that date are blank. Thiqah''s revenue comes from Elm''s earnings releases and results presentation, because Elm''s statements do not print it. Every other figure
+    shown is printed in, or calculated from, a PDF statement in the archive or in the two listing documents of DBS.'
   - Calculated figures (operating income, EBITDA, free cash flow, net debt, ratios) are recomputed from their inputs; sector totals and ratios on the sector sheet are live Excel formulas over the company
     figures and were checked against an independent calculation.
 - heading: Confidence

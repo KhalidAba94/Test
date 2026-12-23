@@ -29,12 +29,11 @@ sections:
   - Like-for-like growth separates the existing business from acquisitions, disposals, currency and new capacity. Where the filings do not allow this, it says 'not determinable' instead of guessing.
 - heading: 'How the figures are linked: published, derived and analytical'
   lines:
-  - 'Stage 1, by analysts: every core figure of every company and period was compared with the audited or reviewed PDF statements, page by page (445 checks, about 150 per company). Scanned pages were read
-    by OCR and checked against printed subtotals or by eye. 317 matched as they were, 52 were corrected and 34 added where the exchange''s XBRL file was wrong or missing, and 42 were ''not applicable''
-    or ''not printed'' for that company (e.g. no gross profit line). Each correction cites its file and page (Data sheet).'
-  - 'Stage 2, automatic: every disclosed figure (403) was searched for on its PDF page, including the OCR text of scanned pages, and the line it was found on was compared with the figure''s label. Of the
-    129 calculated figures, 129 were recomputed from their inputs and all reproduce.'
-  - 'Stage 3, manual: the 93 figures the search could not place, or found on a line with a different label, were matched to the stage 1 page checks: 93 confirmed.'
+  - 'Data: published figures only, one row per figure, with the source file and page. A figure printed on one line is typed in (blue). A figure that adds up several printed lines is a formula over Data_Parts,
+    where each printed amount has its own row, unit, file and page.'
+  - 'Derived: figures we calculate from published ones (e.g. operating income, EBITDA, free cash flow, net debt). Each is a live formula over the Data sheet, with its inputs listed.'
+  - 'Analytical: figures that depart from the published basis by a judgement of ours, kept apart so they are not mistaken for reported numbers (e.g. EBITDA excluding identified one-offs, which takes its
+    items from the One_offs sheet).'
   - The company pages, the sector page, the Overview and the charts read from these sheets, so changing a published figure updates everything that depends on it. The commentary is text and does not change
     by itself.
   - An input with no published amount is left out of the formula and named beside it ('inputs without a figure'); it is not taken as zero. Where a missing input would make the result misleading, the result
@@ -137,8 +136,8 @@ sections:
     by OCR and checked against printed subtotals or by eye. 317 matched as they were, 52 were corrected and 34 added where the exchange''s XBRL file was wrong or missing, and 42 were ''not applicable''
     or ''not printed'' for that company (e.g. no gross profit line). Each correction cites its file and page (Data sheet).'
   - 'Stage 2, automatic: every disclosed figure (403) was searched for on its PDF page, including the OCR text of scanned pages, and the line it was found on was compared with the figure''s label. Of the
-    129 calculated figures, 111 were recomputed from their inputs and all reproduce; the other 18 are sums of printed lines checked against the PDF page.'
-  - 'Stage 3, manual: the 97 figures the search could not place, or found on a line with a different label, were matched to the stage 1 page checks: 97 confirmed.'
+    129 calculated figures, 129 were recomputed from their inputs and all reproduce.'
+  - 'Stage 3, manual: the 93 figures the search could not place, or found on a line with a different label, were matched to the stage 1 page checks: 93 confirmed.'
   - 'Accepted limitations: none. Every figure is printed in, or calculated from, a PDF statement in the archive.'
   - Calculated figures (operating income, EBITDA, free cash flow, net debt, ratios) are recomputed from their inputs; sector totals and ratios on the sector sheet are live Excel formulas over the company
     figures and were checked against an independent calculation.

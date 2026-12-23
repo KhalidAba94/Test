@@ -24,12 +24,11 @@ sections:
   - Like-for-like growth separates the existing properties from purchases, sales, currency and new capacity. Where the filings do not allow this, it says 'not determinable' instead of guessing.
 - heading: 'How the figures are linked: published, derived and analytical'
   lines:
-  - 'Stage 1, by analysts: every core figure of every fund and year was compared with the audited PDF statements, page by page (3,319 checks, about 170 per fund). Scanned pages were read by OCR and checked
-    against printed subtotals or by eye. 1,585 agreed with a second source (the published results or another filing), 1,000 are printed only in the statements and were read from them, 18 were changed by
-    a later filing, and 716 were ''not applicable'' or ''not printed'' for that fund (e.g. no borrowings). Each figure cites its file and page (Data sheet).'
-  - 'Stage 2, automatic: of the 2,407 disclosed figures, 2,308 were searched for on their PDF page, including the OCR text of scanned pages, and 99 were compared with the published results they come from.
-    Of the 1,016 calculated figures, 740 were recomputed from their inputs and all reproduce; the other 276 are sums of printed lines checked against the PDF page.'
-  - 'Stage 3, manual: the 825 figures the search could not place, or found on a line with a different label, were matched to the stage 1 page checks: 825 confirmed.'
+  - 'Data: published figures only, one row per figure, with the source file and page. A figure printed on one line is typed in (blue). A figure that adds up several printed lines is a formula over Data_Parts,
+    where each printed amount has its own row, unit, file and page.'
+  - 'Derived: figures we calculate from published ones (e.g. funds from operations, net debt, operating cash flow after finance costs). Each is a live formula over the Data sheet, with its inputs listed.'
+  - 'Analytical: figures that depart from the published basis by a judgement of ours, kept apart so they are not mistaken for reported numbers (FFO without identified one-off items, which takes its items
+    from the One_offs sheet).'
   - The fund pages, the sector page, the Overview and the charts read from these sheets, so changing a published figure updates everything that depends on it. The commentary is text and does not change
     by itself.
   - An input with no published amount is left out of the formula and named beside it ('inputs without a figure'); it is not taken as zero. Where a missing input would make the result misleading, the result
@@ -120,12 +119,12 @@ sections:
     value, occupancy, rent and main tenant as far as printed; Latest_quarter lists unit price, net assets per unit, borrowings, occupancy and distributions from the latest quarterly fact sheet (unaudited).'
 - heading: How the figures were checked
   lines:
-  - 'Stage 1, by analysts: every core figure of every fund and year was compared with the audited PDF statements, page by page (2,349 checks, about 120 per fund). Scanned pages were read by OCR and checked
-    against printed subtotals or by eye. 884 agreed with a second source (the published results or another filing), 1,000 are printed only in the statements and were read from them, 18 were changed by a
-    later filing, and 447 were ''not applicable'' or ''not printed'' for that fund (e.g. no borrowings). Each figure cites its file and page (Data sheet).'
-  - 'Stage 2, automatic: of the 1,853 disclosed figures, 1,458 were searched for on their PDF page, including the OCR text of scanned pages, and 395 were compared with the published results they come from.
-    Of the 651 calculated figures, 455 were recomputed from their inputs and all reproduce; the other 196 are sums of printed lines checked against the PDF page.'
-  - 'Stage 3, manual: the 418 figures the search could not place, or found on a line with a different label, were matched to the stage 1 page checks: 418 confirmed.'
+  - 'Stage 1, by analysts: every core figure of every fund and year was compared with the audited PDF statements, page by page (3,361 checks, about 180 per fund). Scanned pages were read by OCR and checked
+    against printed subtotals or by eye. 1,627 agreed with a second source (the published results or another filing), 1,000 are printed only in the statements and were read from them, 18 were changed by
+    a later filing, and 716 were ''not applicable'' or ''not printed'' for that fund (e.g. no borrowings). Each figure cites its file and page (Data sheet).'
+  - 'Stage 2, automatic: of the 2,407 disclosed figures, 2,308 were searched for on their PDF page, including the OCR text of scanned pages, and 99 were compared with the published results they come from.
+    Of the 1,016 calculated figures, 740 were recomputed from their inputs and all reproduce; the other 276 are sums of printed lines checked against the PDF page.'
+  - 'Stage 3, manual: the 836 figures the search could not place, or found on a line with a different label, were matched to the stage 1 page checks: 836 confirmed.'
   - 'Accepted limitations: the first half-year statements for H1 2025 were found for six funds only, so for the other 13 the H1 2025 figures have no first-reported amount to compare with. Half-year statements
     are reviewed, not audited. End-2021 balances, used only for averages, come from comparative columns, annual reports or our calculation from loan movements, as marked. FY2022 statements are missing for
     most funds, so FY2022 is the comparative column of the FY2023 statements and has no first-reported figure.'
