@@ -33,6 +33,20 @@ NAME_KEYS = {  # distinctive words expected on the cover / statements
 }
 PERIOD_END = {"Annual": (12, 31), "Q1": (3, 31), "Q2": (6, 30), "Q3": (9, 30), "Q4": (12, 31)}
 FORMER_SYMBOLS = {}
+FUNDS = [False]   # REIT sectors: quarterly files are the funds' unaudited fact sheets, annual files audited statements or annual reports
+
+
+def fund_date_patterns(year, label, month, day):
+    """Period wordings used by the fact sheets of listed funds (e.g. 'Fact Sheet - Q3 2023', '30 Sep 2023', '30/09/2023')."""
+    m, d = MONTHS[month - 1], day
+    out = [f"{d} {m[:3]} {year}", f"{d} {m[:3]}. {year}", f"{d}-{m[:3]}-{year}", f"{m[:3]} {d}, {year}", f"{m[:3]}. {d}, {year}", f"{m} {d} {year}",
+           f"{d} {m}, {year}", f"{d}th {m} {year}", f"{d}st {m} {year}", f"{m} {d}th, {year}", f"{m} {d}st, {year}", f"{d}th of {m} {year}",
+           f"{d:02d}/{month:02d}/{year}", f"{d:02d}-{month:02d}-{year}", f"{d:02d}.{month:02d}.{year}", f"{month}/{d}/{year}", f"{year}/{month:02d}/{d:02d}"]
+    if label != "Annual":
+        q = label[1]; w = {"1": "first", "2": "second", "3": "third", "4": "fourth"}[q]
+        out += [f"Q{q} {year}", f"Q{q}-{year}", f"Q{q}, {year}", f"{year} Q{q}", f"Q{q}/{year}", f"Q{q} - {year}", f"Q{q} \u2013 {year}", f"{w} quarter {year}", f"{w} quarter of {year}",
+                f"{w} quarter - {year}", f"{w} quarter, {year}", f"Q{q} of {year}", f"{q}Q{year}", f"{q}Q {year}", f"Q{q}{year}"]
+    return out
 
 
 def date_patterns(year, month, day):
@@ -58,6 +72,8 @@ def pdf_check(path, ticker, year, label, end=None):
     early = [i for i in img if i <= 15] if not stmt_text else []
     scan_note = (f"{len(img)} of {n_pages} pages have no text layer" + (f" (incl. pages {','.join(map(str, early[:8]))} where the primary statements usually sit)" if early else "")
                  + "; figures on those pages were read from the page images (OCR, checked against the printed totals) and compared with the XBRL file where one exists") if img else ""
+    if FUNDS[0]:   # the archive has no XBRL files for listed funds
+        scan_note = scan_note.replace(") and compared with the XBRL file where one exists", ")")
     if len(flat.strip()) < 200 and not stmt_text:
         return n_pages, "", "", "scanned: " + scan_note
     if len(flat.strip()) < 200:   # cover/auditor pages are images but the statements have text: search further
@@ -67,6 +83,8 @@ def pdf_check(path, ticker, year, label, end=None):
     if end:   # non-December year-ends: the archive name carries the true period end
         year, mo, dd = end[:4], int(end[5:7]), int(end[8:10])
     date_ok = any(p.lower() in flat.lower() for p in date_patterns(int(year), mo, dd))
+    if not date_ok and FUNDS[0]:
+        date_ok = any(p.lower() in flat.lower() for p in fund_date_patterns(int(year), label, mo, dd))
     notes = [("scanned pages: " + scan_note)] if scan_note else []
     if not name_ok:
         notes.append("company name not found on first pages")
@@ -75,7 +93,7 @@ def pdf_check(path, ticker, year, label, end=None):
     return n_pages, "yes" if name_ok else "NO", "yes" if date_ok else "NO", "; ".join(notes)
 
 
-def _name_keys(out_sources):
+def _name_keys(out_sources, sector=''):
     """Distinctive name words for every company of this root (config names), added to the pilot list."""
     root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(out_sources))))
     p = os.path.join(root, "config", "sectors.json")
@@ -83,6 +101,8 @@ def _name_keys(out_sources):
         return
     STOPW = {"company", "co.", "co", "the", "group", "fund", "reit", "for", "and", "holding", "saudi", "arabia", "of", "(1)", "1"}
     for g, c in json.load(open(p, encoding="utf-8")).items():
+        if isinstance(c, dict) and c.get("template") == "reit" and g == sector:
+            FUNDS[0] = True
         for t, cc in (c.get("constituents") or {}).items():
             if t in NAME_KEYS:
                 continue
@@ -97,7 +117,7 @@ def _name_keys(out_sources):
 
 
 def main(src_dir, sector, meta_csv, out_sources, out_cov):
-    _name_keys(out_sources)
+    _name_keys(out_sources, sector)
     meta = {(m["company_dir"], m["file"]): m for m in csv.DictReader(open(meta_csv, encoding="utf-8"))}
     rows = []
     for comp_dir in sorted(glob.glob(os.path.join(src_dir, "*"))):
@@ -156,7 +176,8 @@ def main(src_dir, sector, meta_csv, out_sources, out_cov):
                 r["checks_done"] = "entity name, symbol, period start/end, assurance, currency, rounding read from XBRL filing-information block"
             else:
                 n_pages, name_ok, date_ok, note = pdf_check(os.path.join(comp_dir, f), ticker, year, label, pend)
-                r.update({"doc_type": "Financial statements PDF (" + ("annual, audited" if label == "Annual" else "interim, reviewed") + ")",
+                r.update({"doc_type": (("Annual filing PDF (audited statements or the fund's annual report)" if label == "Annual" else "Quarterly fund statement PDF (fact sheet, unaudited)")
+                                       if FUNDS[0] else "Financial statements PDF (" + ("annual, audited" if label == "Annual" else "interim, reviewed") + ")"),
                           "pages": n_pages, "name_found_in_text": name_ok, "period_end_found_in_text": date_ok,
                           "status": "used" if not note else "used-with-flag", "status_reason": note,
                           "checks_done": "company name and period-end date searched in text of first 4 pages; page count"})

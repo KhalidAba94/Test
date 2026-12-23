@@ -106,6 +106,8 @@ def main(sector, facts_csv, overrides_csv, out_csv):
                             "line_item_label": "", "reported_in_filing": "", "original_value": "", "original_source": "",
                             "assurance": "", "n_documents": "", "note": ""}
 
+    # half-yearly reporters (config "ytd_months": 6, e.g. REITs): the 9M slots hold January to June
+    cfg_ytd6 = int(sectors.raw(root).get(sector, {}).get("ytd_months", 9)) == 6
     tickers = sorted({k[0] for k in facts})
     for t in tickers:
         for p in PERIODS:
@@ -170,9 +172,18 @@ def main(sector, facts_csv, overrides_csv, out_csv):
                 if val(t, p, "REV") is not None:
                     add(t, p, "REV_M", val(t, p, "REV"), "Revenue (margin base)", [(p, "REV")])
                 if val(t, p, "FFO") is None and val(t, p, "NI") is not None and val(t, p, "DA_CF") is not None:
-                    add(t, p, "FFO", val(t, p, "NI") + val(t, p, "DA_CF") + (val(t, p, "IMPAIR_CF") or 0.0) - (val(t, p, "GAIN_DISP") or 0.0),
-                        "NI + depreciation + impairment of investment properties - gains on property disposals (funds from operations, calculated)",
-                        [(p, "NI"), (p, "DA_CF"), (p, "IMPAIR_CF"), (p, "GAIN_DISP")])
+                    fv = val(t, p, "FV_INV")   # realised and unrealised results on financial investments, valuation of derivatives (sets that collect them)
+                    add(t, p, "FFO", val(t, p, "NI") + val(t, p, "DA_CF") + (val(t, p, "IMPAIR_CF") or 0.0) - (val(t, p, "GAIN_DISP") or 0.0) - (fv or 0.0),
+                        "NI + depreciation + impairment of investment properties - gains on property disposals"
+                        + (" - fair-value gains on financial investments and derivatives" if fv is not None else "") + " (funds from operations, calculated)",
+                        [(p, "NI"), (p, "DA_CF"), (p, "IMPAIR_CF"), (p, "GAIN_DISP"), (p, "FV_INV")])
+                if val(t, p, "CFO") is not None and val(t, p, "FIN_PAID_F") is not None:
+                    # funds classify finance costs paid in operating or in financing cash flow: one comparable line after them
+                    add(t, p, "CFO_AF", val(t, p, "CFO") - val(t, p, "FIN_PAID_F"), "CFO - finance costs paid that are shown in financing cash flow",
+                        [(p, "CFO"), (p, "FIN_PAID_F")])
+                if cfg_ytd6 and None not in (val(t, p, "TA"), val(t, p, "NAV_FV"), val(t, p, "EQ_ATTR")):
+                    add(t, p, "TA_FV", val(t, p, "TA") + val(t, p, "NAV_FV") - val(t, p, "EQ_ATTR"),
+                        "TA + NAV_FV - EQ_ATTR (total assets with property at fair value)", [(p, "TA"), (p, "NAV_FV"), (p, "EQ_ATTR")])
                 if val(t, p, "DEBT") is not None and val(t, p, "CASH") is not None:
                     dep = val(t, p, "ST_DEP")
                     add(t, p, "NET_DEBT", val(t, p, "DEBT") - val(t, p, "CASH") - (dep or 0.0), "DEBT - CASH" + (" - short-term deposits" if dep else ""),
@@ -275,11 +286,15 @@ def main(sector, facts_csv, overrides_csv, out_csv):
                 if k[0] == t and k[1] in ("9M2025", "9M2026") and r.get("period_end", "") not in ("",):
                     y, mth = int(k[1][2:]), int(ye)
                     r["period_end"] = (date(y + (mth == 12), mth % 12 + 1, 1) - timedelta(days=1)).isoformat()
+    if cfg_ytd6:
+        for k, r in facts.items():
+            if k[1] in ("9M2025", "9M2026"):
+                r["period_months"], r["period_end"] = 6, f"{k[1][2:]}-06-30"
     # Sets that use FY2021 as opening balances only (config "fy2021_balance_only") drop FY2021 flows, which are not
     # part of any published comparison and were not checked against the PDFs
     cfgs = sectors.raw(root).get(sector, {})
     if cfgs.get("fy2021_balance_only"):
-        BAL = {"TA", "TE", "EQ_ATTR", "CASH", "ST_DEP", "DEBT", "LEASE_LIAB", "NET_DEBT", "NAV_FV", "LOANS", "DEPOSITS", "T1_SUKUK", "EQ_ORD"}
+        BAL = {"TA", "TE", "EQ_ATTR", "CASH", "ST_DEP", "DEBT", "LEASE_LIAB", "NET_DEBT", "NAV_FV", "TA_FV", "UNITS", "LOANS", "DEPOSITS", "T1_SUKUK", "EQ_ORD"}
         facts = {k: r for k, r in facts.items() if not (k[1] == "FY2021" and k[2] not in BAL)}
     out = sorted(facts.values(), key=lambda r: (r["ticker"], r["period"], r["metric_code"]))
     fields = ["fact_id", "sector", "ticker", "company", "period", "period_end", "period_months", "metric_code",

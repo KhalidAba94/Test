@@ -19,6 +19,11 @@ facts = {}
 for f in [os.path.join(root, "data", x["slug"], "facts.csv") for x in sectors.load(root)]:
     for r in csv.DictReader(open(f, encoding="utf-8")):
         facts[r["fact_id"]] = r
+FOLDER = {}   # ticker -> archive folder of the company
+for r in facts.values():
+    c0 = r.get("source_id", "").split(" | ")[0]
+    if "/" in c0 and c0.split("_")[0] == r["ticker"]:
+        FOLDER.setdefault(r["ticker"], c0.split("/")[0])
 trace = {r["fact_id"]: r for r in csv.DictReader(open(os.path.join(root, "data", "trace", "full_trace.csv"), encoding="utf-8"))}
 unclear = {r["fact_id"] for r in csv.DictReader(open(os.path.join(root, "data", "trace", "label_check.csv"), encoding="utf-8")) if r["label_check"] != "label_ok"}
 LIM = {}
@@ -45,7 +50,9 @@ def full_pdf(pdf, fr):
         return pdf
     if "/" not in pdf:
         comp = fr.get("source_id", "").split(" | ")[0].split("/")[0]
-        if comp.split("_")[0] == fr["ticker"]:
+        if comp.split("_")[0] != fr["ticker"]:   # the figure itself comes from published results: folder of the company's other figures
+            comp = FOLDER.get(fr["ticker"], "")
+        if comp:
             pdf = f"{comp}/{pdf}"
     return f'{arch[fr["sector"]]}/{pdf}'
 

@@ -36,5 +36,13 @@ sec["lines"][1] = (f"Stage 2, automatic: every disclosed figure ({disc:,}) was s
 sec["lines"][2] = (f"Stage 3, manual: the {len(exc):,} figures the search could not place, or found on a line with a different label, were matched to the stage 1 page checks: "
                    f"{oc['confirmed'] + oc['confirmed_components'] + oc['confirmed_nil']:,} confirmed"
                    + (f" and {oc['accepted_limitation']} accepted limitations, listed below" if oc["accepted_limitation"] else "") + "." + (" " + sample if sample else ""))
+if all(x["template"] == "reit" for x in sectors.load(root)):   # listed funds: no XBRL files; half-year figures come from published results
+    pub = sum(1 for r in facts if r["source_id"].startswith("Published") and r["provenance"] != "C")
+    sec["lines"][0] = (f"Stage 1, by analysts: every core figure of every fund and year was compared with the audited PDF statements, page by page ({tot:,} checks, about "
+                       f"{round(tot / max(ncomp, 1), -1):.0f} per fund). Scanned pages were read by OCR and checked against printed subtotals or by eye. {chk['ok']:,} agreed with a second source "
+                       f"(the published results or another filing), {chk['added']:,} are printed only in the statements and were read from them, {chk['restated']:,} were changed by a later filing, and "
+                       f"{chk['not applicable'] + chk['not printed']:,} were 'not applicable' or 'not printed' for that fund (e.g. no borrowings). Each figure cites its file and page (Data sheet).")
+    sec["lines"][1] = (f"Stage 2, automatic: of the {disc:,} disclosed figures, {disc - pub:,} were searched for on their PDF page, including the OCR text of scanned pages, and {pub:,} were compared "
+                       f"with the published results they come from. " + sec["lines"][1][sec["lines"][1].index("Of the "):])
 yaml.safe_dump(g, open(p, "w"), allow_unicode=True, sort_keys=False, width=200)
 print("\n".join(sec["lines"][:3]))

@@ -51,6 +51,7 @@ def main(sectors_json, out_json, *facts_csvs):
         # A group can set ytd_months (e.g. 6 for REITs, which report half-yearly): its YTD slot then holds H1, and only
         # companies whose YTD has that length enter the group totals.
         target = int(sc.get("ytd_months", 9))
+        calc.MIN_BASE = float(sc.get("min_base", 10))
         ytd_months, ytd_true = {}, {}
         for r in srows:
             if r["period"].startswith("9M") and str(r.get("period_months") or "").strip() not in ("", "0", "0.0"):
@@ -75,7 +76,7 @@ def main(sectors_json, out_json, *facts_csvs):
         for t0, c0 in sc["constituents"].items():
             for p0 in (c0.get("exclude_from_totals") or {}):
                 short_fy.setdefault((t0, p0), 12)
-        STOCK = {"TA", "TE", "EQ_ATTR", "EQ_ORD", "CASH", "ST_DEP", "DEBT", "LEASE_LIAB", "NET_DEBT", "NAV_FV", "LOANS", "DEPOSITS", "T1_SUKUK"}
+        STOCK = {"TA", "TE", "EQ_ATTR", "EQ_ORD", "CASH", "ST_DEP", "DEBT", "LEASE_LIAB", "NET_DEBT", "NAV_FV", "TA_FV", "UNITS", "LOANS", "DEPOSITS", "T1_SUKUK"}
         sfacts = calc.Facts.from_rows([r for r in srows if (r["ticker"], r["period"]) not in ytd_months
                                        and not ((r["ticker"], r["period"]) in short_fy and r["metric_code"] not in STOCK)])
         tickers = list(sc["constituents"].keys())
@@ -112,7 +113,7 @@ def main(sectors_json, out_json, *facts_csvs):
                 d = v(t, p, d_m)
             if n is None or d is None or d == 0:
                 return None
-            if d_m in REVENUE_BASES and d < calc.MIN_BASE:
+            if (d_m in REVENUE_BASES or d_m in (sc.get("floor_bases") or [])) and d < calc.MIN_BASE:
                 return calc.NM   # margin on an immaterial revenue base is not meaningful
             return n / d
 

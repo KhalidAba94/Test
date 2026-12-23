@@ -166,9 +166,12 @@ def main(root, sector, facts_csv, cand_csv, arch, cache):
     global NOFILE
     NOFILE = {}
     _sj = os.path.join(root, "config", "sectors.json")
+    ytd_q = "Q3"   # interim filing of the year-to-date columns; sets with half-year columns (ytd_months 6): Q2
     if os.path.exists(_sj):
         import json
         for _sc in json.load(open(_sj, encoding="utf-8")).values():
+            if isinstance(_sc, dict) and int(_sc.get("ytd_months") or 9) == 6:
+                ytd_q = "Q2"
             for _t, _c in ((_sc.get("constituents") or {}).items() if isinstance(_sc, dict) else []):
                 for _p, _txt in (_c.get("no_standalone_filing") or {}).items():
                     NOFILE[(_t, _p)] = _txt
@@ -212,7 +215,7 @@ def main(root, sector, facts_csv, cand_csv, arch, cache):
         if docs:
             return min(docs)[1]
         y = p[2:] if p.startswith("FY") else p[2:]
-        return f"{y}_Annual" if p.startswith("FY") else f"{y}_Q3"
+        return f"{y}_Annual" if p.startswith("FY") else f"{y}_{ytd_q}"
 
     cnt, unresolved = Counter(), []
     for r in rows:
@@ -229,7 +232,9 @@ def main(root, sector, facts_csv, cand_csv, arch, cache):
         first_pdf = (pdfs.get((cdir, fs)) or [None])[0]
         rel = lambda f: os.path.relpath(f, os.path.dirname(arch)).split("/", 1)[1] if f else ""
         val, src, page, status = None, "", "", ""
-        if src_stem == fs:
+        if r["source_id"].startswith("Published results") and r["fact_id"] not in man:
+            status = "the first report of this figure is not available; it comes from the published results of a later period"
+        elif src_stem == fs:
             val, src, status = u, r["source_id"], "figure used is from the first filing"
             page = (r.get("pdf_pages") or "") if r["source_id"].endswith(".pdf") else ""
         elif r["fact_id"] in man:

@@ -45,11 +45,15 @@ for sector in [k for k in _SLUG if k in ds]:
             d = docs.get((t, y, l), {})
             pdf, xls = d.get("pdf"), d.get("xls")
             have = []
-            if d.get("announcement") and not pdf:   # results announcement only; statements not yet in the archive
+            pubs = d.get("announcement", {}).get("source_id", "").startswith("Published results")
+            if pubs and not pdf:
+                have.append("published results (no statements in the archive)")
+            elif d.get("announcement") and not pdf:   # results announcement only; statements not yet in the archive
                 have.append("results announcement (statements not in archive)")
             if pdf:
                 stm = scanned.get(f"{_ARCH[sector]}/{pdf['source_id']}") or scanned.get(f"{sector}/{pdf['source_id']}")
-                have.append("PDF" + (f"(statements scanned, read by OCR: p.{stm})" if stm else ""))
+                factsheet = ds[sector]["config"].get("template") == "reit" and ds[sector]["config"].get("ytd_label") == "H1" and per.startswith("9M")
+                have.append(("quarterly fact sheet (unaudited)" if factsheet else "PDF") + (f"(statements scanned, read by OCR: p.{stm})" if stm else ""))
             if xls:
                 have.append({"used": "XBRL", "flagged": "XBRL (label or symbol flag explained in Sources)"}.get(xls.get("status"), "XBRL(unreadable)"))
             metric = "NI_ATTR" if t in ("2030", "2250") else top   # investment holding: no revenue line
@@ -60,11 +64,12 @@ for sector in [k for k in _SLUG if k in ds]:
             plab = (ccfg.get("period_labels") or {}).get(per, "")
             excl = (ccfg.get("exclude_from_totals") or {}).get(per, "")
             if fx:
-                used = fx["source_id"].split("/")[-1].split("_filed")[0].replace("_", " ")
+                pub = fx["source_id"].startswith("Published results")   # a published results report, not an archive file
+                used = "published results" if pub else fx["source_id"].split("/")[-1].split("_filed")[0].replace("_", " ")
                 prov = {"D": "", "R": " [restated]", "C": " [calc]"}.get(fx["provenance"], "")
                 cell = f'{"+".join(have) or "no own filing"}; value used from {used}{prov}'
                 if "OVERRIDE" in fx.get("note", ""):
-                    cell += " [from PDF]" if fx["source_id"].lower().endswith(".pdf") else " [from the results announcement]"
+                    cell += " [from PDF]" if fx["source_id"].lower().endswith(".pdf") else " [" + fx["source_id"].split(" (http")[0].split(", ", 1)[1] + "]" if pub else " [from the results announcement]"
             elif anyfx:
                 # the period is covered but the top line is not printed (e.g. a REIT fact sheet without rental income)
                 src0 = anyfx[0]["source_id"].split("/")[-1].split("_filed")[0].replace("_", " ")
@@ -84,11 +89,12 @@ for sector in [k for k in _SLUG if k in ds]:
             row[per] = cell
         nr = sum(1 for k, x in fidx.items() if k[0] == t and x["provenance"] == "R")
         no = sum(1 for k, x in fidx.items() if k[0] == t and "OVERRIDE" in x.get("note", ""))
+        npub = sum(1 for k, x in fidx.items() if k[0] == t and "OVERRIDE" in x.get("note", "") and x["source_id"].startswith("Published")) if ds[sector]["config"].get("ytd_label") == "H1" else 0
         if nr:
             flags.append(f"{nr} restated comparatives used (see Data, provenance R)")
         if no:
             noxbrl = not any(r.get("file_type") == "xls" for r in src if r["ticker"] == t)
-            flags.append(f"{no} figures read from the PDFs (no XBRL filed)" if noxbrl else f"{no} figures taken from the PDFs where the XBRL file was missing or mis-tagged")
+            flags.append((f"{no - npub} figures read from the PDFs and {npub} from published results (no XBRL files in the archive)" if npub else f"{no} figures read from the PDFs (no XBRL filed)") if noxbrl else f"{no} figures taken from the PDFs where the XBRL file was missing or mis-tagged")
         unread = [r["file"] for r in src if r["ticker"] == t and r["status"] == "unreadable"]
         if unread:
             flags.append("unreadable: " + ", ".join(unread))

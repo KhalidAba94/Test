@@ -1,0 +1,207 @@
+ticker: '4333'
+headline: Taleem REIT owns seven schools let on long leases. Revenue rose 6.3% in FY2023, all of it from four schools bought in 2022 and a new school building
+  (we calculate), and has stayed at SAR 66m to SAR 67m since. The purchase and the building were paid with a floating-rate loan. Finance costs doubled in FY2023,
+  and FFO (we calculate) went from SAR 42.8m in FY2022 to SAR 38.6m in FY2024 and SAR 40.7m in FY2025, when lower rates helped. In H1 2026 net profit rose 15.5%;
+  almost half of the rise is lower depreciation.
+lfl_basis:
+  definition_used: Revenue here is rent plus the income on the finance lease of one school building. The published figure is total income, which also holds deposit
+    income, other income and fund gains (SAR 0.3m in FY2024 and SAR 0.6m in FY2025). For FY2023 we take out the full-year effect of the schools bought in 2022
+    and the income of the new building; what is left is a change of less than SAR 0.1m. For the later years there is no such step.
+  perimeter_changes:
+  - event: Four schools let to Al Khaleej Training and Education bought for SAR 159.6m
+    date: '2022-02-13'
+    effect: SAR 1.5m of the revenue growth of FY2023 (we calculate)
+    source: 4333_TALEEM_REIT/2023_Annual_filed2024-03-31.pdf p.22; 4333_TALEEM_REIT/2024_Annual_filed2025-08-20.pdf p.5
+  capacity_changes:
+  - event: New building at Tarbiah Islamiah School (12,900 square metres, SAR 39.3m) handed over
+    date: '2023'
+    effect: SAR 2.5m of the revenue growth of FY2023 (we calculate)
+    source: 4333_TALEEM_REIT/2023_Annual_filed2024-03-31.pdf p.20, p.23-24
+  fx_exposure: None. All schools are in Saudi Arabia and rents are in riyals.
+  price_volume_support: 'Good on volume: every school was fully let throughout. Little on price: leases have rent steps, but rent is booked evenly over the lease,
+    so the steps do not show in revenue. Rent by school is printed for FY2024 and FY2025.'
+  confidence: High for FY2023, where the steps explain all of the growth; Medium for FY2024 and FY2025, because a SAR 1.0m swing at one school is not explained
+price_volume:
+- period: FY2023 vs FY2022
+  text: 'Revenue rose 6.3%, or SAR 4.0m, to SAR 66.4m. We calculate that added property explains all of it: SAR 1.5m from a full year of the four schools bought
+    in February 2022 and SAR 2.5m from the new building at Tarbiah Islamiah School, handed over in 2023. The other schools earned the same rent as in FY2022.'
+  basis: calculated from the rent by school and the finance lease note
+  confidence: High
+  source: 4333_TALEEM_REIT/2023_Annual_filed2024-03-31.pdf p.20, p.22-25; 4333_TALEEM_REIT/2024_Annual_filed2025-08-20.pdf p.5
+  refs:
+  - 4333-FY2023-REV
+  - 4333-FY2022-REV
+- period: FY2024 vs FY2023
+  text: Revenue rose 1.6%, or SAR 1.0m, to SAR 67.4m. All of the rise is at Tarbiah Islamiah School, where rent was SAR 23.0m instead of SAR 21.9m. The filings
+    give no reason, and the related-party note of the same year still prints SAR 21.9m. All schools were let.
+  basis: disclosed (rent by school)
+  confidence: 'Medium: the reason is not printed'
+  source: 4333_TALEEM_REIT/2024_Annual_filed2025-03-27.pdf p.8, p.25-26; 4333_TALEEM_REIT/2024_Annual_filed2025-08-20.pdf p.4-5
+  refs:
+  - 4333-FY2024-REV
+  - 4333-FY2023-REV
+- period: FY2025 vs FY2024
+  text: Revenue fell 1.7%, or SAR 1.1m, to SAR 66.3m. The SAR 1.0m of extra rent of FY2024 did not come back, and rent was exactly the FY2023 amount. Finance
+    lease income slipped by SAR 0.1m as the lease is paid down. All schools were let.
+  basis: disclosed (rent by school)
+  confidence: High for the amounts; the reason for the FY2024 rent is not printed
+  source: 4333_TALEEM_REIT/2025_Annual_filed2026-03-31_t15-56-49.pdf p.7, p.22; 4333_TALEEM_REIT/2025_Annual_filed2026-03-31_t15-53-35.pdf p.4
+  refs:
+  - 4333-FY2025-REV
+  - 4333-FY2024-REV
+- period: H1 2026 vs H1 2025
+  text: Published income rose 2.2%, or SAR 0.7m, to SAR 34.2m. The results name higher finance lease income as the driver without giving an amount. The same
+    seven schools were owned and fully let.
+  basis: disclosed (published total); driver named, not quantified
+  confidence: Medium
+  source: H1 2026 results, as reported by Argaam, https://www.argaam.com/en/financial-reports/company-report/4718/2026/71; 4333_TALEEM_REIT/2026_Q2_filed2026-07-13.pdf
+    p.2
+  refs:
+  - 4333-9M2026-REV
+  - 4333-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: 'Net profit rose 9.5% to SAR 36.3m, but FFO (we calculate) fell 9.1%, or SAR 3.9m, to SAR 38.9m. The gap is impairment: a reversal of SAR 3.7m after
+      a charge of SAR 3.8m. Finance costs doubled to SAR 22.6m from SAR 11.3m, because borrowings had risen from SAR 94.3m to SAR 296m during 2022 and the loan
+      floats with SAIBOR. Revenue added SAR 4.0m. The fund stopped paying zakat (SAR 2.7m in FY2022); before zakat FFO fell by SAR 6.6m. Distributions of SAR
+      32.6m were 83.9% of FFO, but more than operating cash flow after finance costs paid (SAR 29.2m).'
+    source: 4333_TALEEM_REIT/2023_Annual_filed2024-03-31.pdf p.8, p.10, p.25-26
+    refs:
+    - 4333-FY2023-NI_ATTR
+    - 4333-FY2023-FFO
+    - 4333-FY2023-IMPAIR_CF
+    - 4333-FY2023-FIN_COST
+    - 4333-FY2023-REV
+    - 4333-FY2023-DIST
+    - 4333-FY2023-CFO_AF
+    - 4333-FY2022-FFO
+    - 4333-FY2022-FIN_COST
+    - 4333-FY2022-IMPAIR_CF
+    - 4333-FY2022-DEBT
+  - period: FY2024
+    driver: Net profit fell 10.4%, or SAR 3.8m, to SAR 32.5m, almost all because the impairment reversal of FY2023 (SAR 3.7m) was not repeated. FFO (we calculate)
+      slipped only 0.6% to SAR 38.6m, the same as the published figure. Finance costs rose SAR 0.7m to SAR 23.3m. Other expenses rose SAR 0.9m, of which SAR
+      0.6m is VAT that could not be recovered. Higher rent (SAR 1.0m) and deposit and other income (SAR 0.3m) made up for most of this. Distributions were unchanged
+      at SAR 32.6m, or 95.8% of operating cash flow after finance costs paid (SAR 34.1m).
+    source: 4333_TALEEM_REIT/2025_Annual_filed2026-03-31_t15-56-49.pdf p.7, p.9, p.23; 4333_TALEEM_REIT/2024_Annual_filed2025-03-27.pdf p.8, p.26; FY2024 results,
+      as reported by Argaam, https://www.argaam.com/en/financial-reports/company-report/4718/2024/1
+    refs:
+    - 4333-FY2024-NI_ATTR
+    - 4333-FY2024-FFO
+    - 4333-FY2024-FFO_PUB
+    - 4333-FY2024-FIN_COST
+    - 4333-FY2024-DIST
+    - 4333-FY2024-CFO_AF
+    - 4333-FY2023-IMPAIR_CF
+  - period: FY2025
+    driver: 'Net profit rose 3.7%, or SAR 1.2m, to SAR 33.7m, and FFO (we calculate) rose 5.2%, or SAR 2.0m, to SAR 40.7m. Finance costs fell SAR 2.2m to SAR
+      21.1m: the rate on the loan was 6.28% to 6.78% against 7.11% to 7.13%. Other expenses fell SAR 0.8m, mostly because the VAT charge of FY2024 was not repeated.
+      Revenue took away SAR 1.1m. Depreciation rose SAR 0.8m; the statements give no reason, and FFO leaves it out. Distributions of SAR 33.7m were 82.8% of
+      FFO and 93.6% of operating cash flow after finance costs paid (SAR 35.9m).'
+    source: 4333_TALEEM_REIT/2025_Annual_filed2026-03-31_t15-56-49.pdf p.7, p.9, p.18, p.22-23; FY2025 results, as reported by Argaam, https://www.argaam.com/en/financial-reports/company-report/4718/2025/1
+    refs:
+    - 4333-FY2025-NI_ATTR
+    - 4333-FY2025-FFO
+    - 4333-FY2025-FIN_COST
+    - 4333-FY2025-REV
+    - 4333-FY2025-DA_CF
+    - 4333-FY2025-DIST
+    - 4333-FY2025-CFO_AF
+    - 4333-FY2024-FIN_COST
+    - 4333-FY2024-DA_CF
+  - period: 9M2026
+    driver: Net profit rose 15.5%, or SAR 2.7m, to SAR 19.8m; published FFO rose 7.1%, or SAR 1.5m, to SAR 22.0m. The difference is depreciation, SAR 2.2m against
+      SAR 3.4m, and the filings do not explain the fall. Finance costs were SAR 9.6m against SAR 10.5m, and income rose SAR 0.7m. Distributions of SAR 18.4m
+      (SAR 0.36 per unit, SAR 0.32 in H1 2025) took 83.4% of published FFO, against 79.4%.
+    source: H1 2026 results, as reported by Argaam, https://www.argaam.com/en/financial-reports/company-report/4718/2026/71; 4333_TALEEM_REIT/2026_Q2_filed2026-07-13.pdf
+      p.2-3; 4333_TALEEM_REIT/2025_Q1_filed2025-04-14.pdf p.2; 4333_TALEEM_REIT/2025_Q2_filed2025-07-10.pdf p.2
+    refs:
+    - 4333-9M2026-NI_ATTR
+    - 4333-9M2026-FFO_PUB
+    - 4333-9M2026-REV
+    - 4333-9M2026-DIST
+    - 4333-9M2025-NI_ATTR
+    - 4333-9M2025-FFO_PUB
+    - 4333-9M2025-DIST
+  one_offs:
+  - item: VAT that could not be recovered, booked in other expenses
+    period: FY2024
+    amount_sar_m: -0.556636
+    line: Other expenses (loss)
+    source: 4333_TALEEM_REIT/2024_Annual_filed2025-03-27.pdf p.26
+    tax_nci: The fund paid no zakat for 2024 and has no minority interests; listed only, profit and FFO kept as reported.
+developments:
+- date: '2022-02-13'
+  category: M&A
+  text: 'The fund bought four schools for SAR 159.6m: three in Riyadh and one in Dammam, all let to Al Khaleej Training and Education. Banque Saudi Fransi, the
+    owner of the fund manager, financed the purchase.'
+  source: 4333_TALEEM_REIT/2023_Annual_filed2024-03-31.pdf p.22
+- date: '2023'
+  category: capacity
+  text: A new building of 12,900 square metres at Tarbiah Islamiah School was completed and handed to the tenant. It cost SAR 39.3m, financed by the bank.
+  source: 4333_TALEEM_REIT/2023_Annual_filed2024-03-31.pdf p.23; 4333_TALEEM_REIT/2023_Annual_filed2025-08-20.pdf p.3
+- date: '2023-01-01'
+  category: regulation
+  text: New zakat rules took effect and the fund stopped paying zakat; unitholders pay it. The charge was SAR 2.7m in FY2022.
+  source: 4333_TALEEM_REIT/2023_Annual_filed2024-03-31.pdf p.26
+- date: '2025'
+  category: financing
+  text: The repayment date of the SAR 294.8m loan moved from June 2027 to June 2029. It is due in one payment and is not hedged.
+  source: 4333_TALEEM_REIT/2024_Annual_filed2025-03-27.pdf p.25; 4333_TALEEM_REIT/2025_Annual_filed2026-03-31_t15-56-49.pdf p.22
+- date: '2025-11-04'
+  category: event
+  text: The quarterly distribution had been SAR 0.16 per unit since the last quarter of 2022. It went up to SAR 0.17 for the third quarter of 2025 and to SAR
+    0.18 for each of the first two quarters of 2026.
+  source: 4333_TALEEM_REIT/2026_Q3_filed2026-10-14.pdf p.2
+- date: '2026-04-25'
+  category: event
+  text: The terms and conditions were updated, including the management fee and the list of assets. The quarterly statement does not print the new terms.
+  source: 4333_TALEEM_REIT/2026_Q2_filed2026-07-13.pdf p.2
+what_it_means:
+  improved: Finance costs fell in FY2025 and again in H1 2026, and both our FFO for FY2025 (up 5.2%) and published FFO for H1 2026 (up 7.1%) rose. The quarterly
+    distribution went from SAR 0.16 to SAR 0.18 per unit, and the loan now runs to 2029. LTV was 34.1% at 30 June 2026; the fund may borrow up to half of its
+    total assets.
+  weakened: Revenue has not grown since FY2023. FFO in FY2025 was SAR 2.1m below FY2022, although the fund had added a building and owned the four schools for
+    the whole year. Distributions took 93.6% of operating cash flow after finance costs paid, so little is kept.
+  why: The growth was paid with a floating-rate loan. Between FY2022 and FY2025 revenue rose SAR 3.9m and finance costs SAR 9.8m. Rents are fixed in long leases
+    and booked evenly, so profit now moves mainly with the interest rate and with depreciation.
+  uncertain: One tenant, Tarbiah Islamiah School, pays 40% of the rent. A company that holds 38.98% of the units is a shareholder of the owner of that school;
+    the FY2025 statements no longer list either as a related party and do not say why. SAR 80.8m of rent (SAR 1.58 per unit) is booked but not yet received.
+    The new fee terms of April 2026 are not printed.
+confidence_overall: High for the audited years; Medium for the half-years and for the reasons behind the FY2024 rent and the depreciation
+data_notes:
+- Half-year figures. The archive holds no half-year statements. Income, net profit, published FFO, total assets, net assets and units come from the fund's published
+  results as reported by Argaam; borrowings, distributions, finance costs and depreciation come from the quarterly statements. Cash flow and our own FFO are
+  not available for the half-years.
+- 'Revenue. We use rent plus finance lease income: SAR 67.4m in FY2024 and SAR 66.3m in FY2025. The published results show SAR 67.7m and SAR 66.9m, which are
+  total income with deposit income, other income and fund gains. The half-year figures (SAR 33.4m and SAR 34.2m) are the published ones and probably include
+  such items too.'
+- Finance lease. The building of Tarbiah Islamiah School is booked as a finance lease (SAR 70.5m at end-2025) and the land as investment property. Part of what
+  the school pays is therefore repayment (SAR 0.9m in FY2023, SAR 1.2m in FY2024 and SAR 1.3m in FY2025) and sits in operating cash flow but not in revenue.
+- 'FFO, ours against published. FY2023: SAR 38.89m against SAR 38.91m, the zakat of SAR 0.02m for the earlier year. FY2024: SAR 38.6m in both. FY2025: SAR 40.66m
+  against SAR 40.73m, a realised gain of SAR 0.07m on units of a money market fund, which we leave out. No published figure is available for FY2022; ours is
+  after zakat of SAR 2.7m.'
+- Net assets with property at fair value are not on one basis over time. FY2022 (SAR 550m) and FY2023 (SAR 657m) are as printed and leave out the fair value
+  of the building of Tarbiah Islamiah School; the FY2022 figure also deducts part of the rent receivable. From FY2024 the whole school is included. On the later
+  basis FY2023 would be about SAR 706m (we calculate), so the rise to SAR 732m in FY2024 is about 3.7%, not 11.3%. The change between FY2022 and FY2024 is therefore
+  not a valuation gain.
+- For H1 2025 the published SAR 819m counts the same building twice. We use our own estimate of SAR 748m, which deducts the finance lease of about SAR 71m. On
+  that basis the figure rose 2.3% to H1 2026; the published results show a fall of 6.6%. The annual report for 2025 repeats the error (SAR 828m against SAR 759m
+  in the audited statements).
+- Rent booked but not received. Rent is booked evenly over each lease. SAR 80.8m of it was not yet received at end-2025 and is part of net assets, both at book
+  value and next to the fair value of the schools, which already counts the later rent steps.
+- Credit losses. None was booked in any year. Rent of SAR 7.6m was 91 to 120 days overdue at end-2025 and SAR 6.6m more than 120 days at end-2024; the statements
+  say there are no issues of default.
+- Borrowings are the loan of SAR 294.8m plus a bank overdraft at end-2022 (SAR 0.9m) and end-2024 (SAR 1.1m), without accrued finance cost of SAR 1.9m to SAR
+  3.2m. With accrued cost and less fees not yet written off, the balance sheet shows SAR 297.5m at end-2025. There are no lease liabilities. No covenant is printed;
+  the fund may borrow up to 50% of total assets (FY2023 statements p.11).
+- Operating cash flow is before finance costs, which the fund shows as financing; we deduct the finance costs paid to compare it with distributions. The FY2024
+  figure was SAR 56.8m in the first filing and SAR 56.7m in the FY2025 statements, after deposit income was moved. This lowers its growth in FY2024 from 11.0%
+  to 10.7%.
+- Distributions are those declared for each year, one payment a quarter. For FY2022 (SAR 35.7m) we read the periods from a table that lists payments by the quarter
+  in which they were paid; the cash paid in 2022 was SAR 33.7m. Later quarterly statements print SAR 9.2m for the last quarter of 2022, but SAR 8.2m was paid.
+- Fees. The management fee is 0.75% of net book value and has been SAR 3.8m in each year. There is no property management fee; the leases of the two largest
+  schools make the tenant pay the running costs.
+- Misprints. The effect of a rate change of one percentage point is printed as SAR 0.4m (FY2025 statements p.28); on a loan of SAR 294.8m it would be about SAR
+  2.9m. The annual report for 2025 says the fund uses no loan (p.10). Future rent at end-2024 was first printed as SAR 506m and a year later as SAR 1,110m.

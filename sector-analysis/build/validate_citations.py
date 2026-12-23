@@ -20,7 +20,7 @@ import openpyxl
 
 # archive names: <year>_<Annual|Qn>[_periodEnd<date>_FYE<dd-mm>]_filed<date>[_<suffix>, e.g. _XBRLperiodEnd2022-09-30_mislabelledByExchangeAs2025Q3].<ext>
 FILE = r"\d{4}_(?:Annual|Q[1-4])(?:_periodEnd\d{4}-\d{2}-\d{2}_FYE\d{2}-\d{2})?_filed\d{4}-\d{2}-\d{2}(?:_[A-Za-z0-9-]+)*\.(?:pdf|xlsx?)"
-PATH_RE = re.compile(r"(\d{4}_[A-Z0-9_]+)/(" + FILE + r")")
+PATH_RE = re.compile(r"(\d{4}_[A-Za-z0-9_]+)/(" + FILE + r")")
 BARE_RE = re.compile(r"(?<![/\w])(" + FILE + r")")
 PAGES_RE = re.compile(r"\d+(?:\s*-\s*\d+)?")
 
@@ -109,7 +109,7 @@ def main(xlsx, arch, out_csv=None):
                 checks.append((letter(c_man), f"{cdir}/{f}", page_list(pg)))
         for ci, v in enumerate(r):
             if isinstance(v, str):
-                for d, f, pg in re.findall(r"\[(\d{4}_[A-Z0-9_]+)/(" + FILE + r") p\.([\d,\- ]+)\]", v):
+                for d, f, pg in re.findall(r"\[(\d{4}_[A-Za-z0-9_]+)/(" + FILE + r") p\.([\d,\- ]+)\]", v):
                     checks.append((letter(ci), f"{d}/{f}", page_list(pg)))
         for cl, rel, pgs in checks:
             if not rel.endswith(".pdf") or not os.path.exists(os.path.join(arch, rel)):

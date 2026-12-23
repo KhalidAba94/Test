@@ -221,6 +221,27 @@ def main(root, arch, parsed, cache):
             res["detail"] = loc
             out.append(res)
             continue
+        um = re.search(r"/(\d{4})/(\d+)\)|/company-dividend/(\d+)\)", r["source_id"]) if r["source_id"].startswith("Published results") else None
+        if um and (prov != "C" or um.group(3)):
+            # read from a published results or distribution report: the value (for a sum, each part named in the label) must be printed on the
+            # saved copy of that page (<work>/ir/<ticker>_<year>_<code>.txt or <work>/ir/div/<id>.txt)
+            ir = os.path.join(os.path.dirname(os.path.abspath(parsed)), "ir")
+            fn = os.path.join(ir, "div", um.group(3) + ".txt") if um.group(3) else os.path.join(ir, f"{r['ticker']}_{um.group(1)}_{um.group(2)}.txt")
+            body = open(fn, encoding="utf-8", errors="ignore").read() if os.path.exists(fn) else ""
+            if prov == "C":
+                parts = [float(q) for q in re.findall(r"(?<![\d.])(\d+\.\d\d)(?= [(+]| *$)", r.get("line_item_label", ""))]
+                ok = parts and abs(sum(parts) - float(r["value_sar_m"])) < 0.006 and all(re.search(r"(?<![\d.,])" + re.escape(f"{q:,.2f}") + r"(?!\d)", body) for q in parts)
+                res["trace_status"] = "published_confirmed" if ok else "not_found"
+                res["detail"] = "parts printed on the published page and add up" if ok else "parts not all printed on the saved page, or the sum differs"
+                out.append(res)
+                continue
+            x = abs(float(r["value_sar_m"]))
+            shown = {f"{x:,.2f}", f"{x:,.1f}0", f"{x:,.3f}".rstrip("0")}
+            hit = [q for q in shown if re.search(r"(?<![\d.,])" + re.escape(q) + r"(?![\d])", body)]
+            res["trace_status"] = "published_confirmed" if hit else "not_found"
+            res["detail"] = "value printed on the published results page" if hit else "value not printed on the saved page"
+            out.append(res)
+            continue
         if note.startswith("OVERRIDE"):
             m = re.search(r"PDF p\.?\s*([\d,\- ]+)", loc)
             pdfs = [s for s in r["source_id"].split(" | ") if s.endswith(".pdf")]
@@ -297,8 +318,10 @@ def main(root, arch, parsed, cache):
         "OTHER_OI": lambda g: g("TOI") - g("NSCI") - g("FEES_NET"),
         "FCF": lambda g: g("CFO") - g("CAPEX") - g("IP_CAPEX", 0.0),   # owners of let property also deduct investment-property spend
         "CAPEX_TOT": lambda g: g("CAPEX") + g("IP_CAPEX", 0.0),
-        "FFO": lambda g: g("NI") + g("DA_CF", 0.0) + g("IMPAIR_CF", 0.0) - g("GAIN_DISP", 0.0),   # REITs
-        "NET_DEBT": lambda g: g("DEBT") + g("LEASE_LIAB", 0.0) - g("CASH") - g("ST_DEP", 0.0),
+        "FFO": lambda g: g("NI") + g("DA_CF", 0.0) + g("IMPAIR_CF", 0.0) - g("GAIN_DISP", 0.0) - g("FV_INV", 0.0),   # REITs
+        "CFO_AF": lambda g: g("CFO") - g("FIN_PAID_F"),   # REITs: finance costs paid deducted at every fund
+        "TA_FV": lambda g: g("TA") + g("NAV_FV") - g("EQ_ATTR"),   # REITs: total assets with property at fair value
+        "NET_DEBT": lambda g: g("DEBT") + (0.0 if g.reit else g("LEASE_LIAB", 0.0)) - g("CASH") - g("ST_DEP", 0.0),   # funds: lease liabilities on their own line
         "REV_M": lambda g: g("REV") + g("OIRS", 0.0),
         "EBITDA_C": lambda g: g("OPINC") + g("DA_CF", 0.0) + g("IMPAIR_CF", 0.0) - g("FV_IP", 0.0),   # fair-value gains on investment property out
         "OPINC": lambda g: g("PBT") + g("FIN_COST", 0.0) - g("FIN_INC", 0.0) - (0.0 if g.t in HOLDING else g("SHARE_JV", 0.0)),
@@ -315,8 +338,8 @@ def main(root, arch, parsed, cache):
             res["trace_status"] = "calculated_rule"
             continue
         class G:
-            def __init__(s, t, p):
-                s.t, s.p = t, p
+            def __init__(s, t, p, reit=False):
+                s.t, s.p, s.reit = t, p, reit
 
             def __call__(s, m, default=None):
                 x = idx.get((s.t, s.p, m))
@@ -325,7 +348,7 @@ def main(root, arch, parsed, cache):
                         raise KeyError(m)
                     return default
                 return float(x["value_sar_m"])
-        g = G(res["ticker"], res["period"])
+        g = G(res["ticker"], res["period"], _sectors.template(root, res["sector"]) == "reit")
         try:
             calc = fn(g)
             ok = abs(calc - float(res["value_sar_m"])) <= max(0.01, abs(calc) * 1e-6)
