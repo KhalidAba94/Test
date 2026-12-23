@@ -34,4 +34,6 @@ while read -r S A; do
   if [ -d "$WORK/archive/$A" ]; then case ":$ARCHS:" in *":$WORK/archive/$A:"*) ;; *) ARCHS="${ARCHS:+$ARCHS:}$WORK/archive/$A";; esac; fi
 done < <(python3 "$HERE/sectors.py" "$ROOT" archive)
 if [ -n "$ARCHS" ]; then python3 "$HERE/validate_citations.py" "$ROOT/output/$WB" "$ARCHS" "$ROOT/output/citation_issues.csv"; fi
+# every sheet named in the text must exist, be linked from Contents, and no sheet of the last committed version may be lost
+python3 "$HERE/sheet_check.py" "$ROOT/output/$WB" --head || echo "SHEET CHECK: see the lines above"
 if [ -z "${SA_SKIP_WEB:-}" ]; then python3 "$HERE/build_web.py" "$ROOT" "$ROOT/output/index.html" ${ARTIFACT_OUT:-}; fi
