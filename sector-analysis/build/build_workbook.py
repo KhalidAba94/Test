@@ -317,11 +317,11 @@ def company_rows(sector):
                 ("FFO_U", "FFO without identified one-off items (analytical; full years)", "val"),
                 ("FFO_PUB", "FFO as published by the fund (the fund manager's definition)", "val"),
                 ("DIST", "Distributions declared" if not FLOOR else "Distributions for the period (whenever paid)", "val"),
-                ("DIST_REC", "Distributions recorded in the year (audited statements)", "val"),
+                ("DIST_REC", "Distributions recorded in the period (statement of changes in net assets)", "val"),
                 ("CFO", "Operating cash flow (as reported)" if FLOOR else "Operating cash flow", "val"), ("FIN_PAID_F", "Finance costs paid that are shown in financing cash flow", "val"),
                 ("CFO_AF", "Operating cash flow after finance costs paid (C, one basis)", "val"), ("LEASE_PAY", "Lease payments shown in financing cash flow", "val"),
-                ("CFO_AFL", "Operating cash flow after finance costs and lease payments (C)", "val"), ("DIST_PAID", "Distributions paid (as printed in the cash flow statement)", "val"),
-                ("DIST_OWED", "  of which still owed at the period end (minus = earlier amounts paid)", "val"), ("DIST_NONCASH", "Distributions settled without cash (set off against rent)", "val"),
+                ("CFO_AFL", "Operating cash flow after finance costs and lease payments (C)", "val"), ("DIST_PAID", "Distributions: reported financing line (cash flow statement)", "val"),
+                ("DIST_OWED", "  of which added to the balance owed (minus = earlier amounts settled)", "val"), ("DIST_NONCASH", "Distributions settled without cash (set off against rent)", "val"), ("DIST_PAYABLE", "Distributions owed to unitholders at the period end (where printed)", "val"),
                 ("IP_CAPEX", "Property spend (purchases, building, improvements)" if not SPLIT[0] else "Cash spent on property (purchases, building, improvements)", "val"), ("IP_NONCASH", "Property acquired without cash (new units or exchange)", "val"),
                 ("DISP_PROC", "Proceeds from property sales", "val"),
                 ("TA", "Total assets (period-end)", "val"), ("TA_FV", "Total assets with property at fair value (C, period-end)", "val"),
@@ -799,7 +799,7 @@ def build_company(wb, sector, t, cfg, ds, narr, adj_rows, facts_idx, sheetname, 
         if not has and code in ("OIRS", "REV_M", "GP", "T1_COST", "T1_SUKUK", "DEBT", "LEASE_LIAB", "CASH", "NET_DEBT", "FFO", "DIST", "NAV_FV",
                                 "FIN_COST", "DA_CF", "IMPAIR_CF", "GAIN_DISP", "FV_INV", "FFO_PUB", "DIST_REC", "DISP_PROC", "TA_FV", "UNITS",
                                 "ST_DEP", "IP_CAPEX", "CAPEX_TOT", "LEASE_PAY", "FCF_AL", "INT_PAID_O", "INT_PAID_F", "INT_PAID_I", "FCF_AI", "CASH_REP", "ESC_IN_CASH",
-                                "DEBT_BANK", "NHC_LOAN", "CFO_AFL", "DIST_PAID", "DIST_OWED", "DIST_NONCASH", "IP_NONCASH", "FFO_U"):
+                                "DEBT_BANK", "NHC_LOAN", "CFO_AFL", "DIST_PAID", "DIST_OWED", "DIST_NONCASH", "DIST_PAYABLE", "IP_NONCASH", "FFO_U"):
             continue
         if code in ("LEASE_PAY", "FCF_AL") and TPL.get(sector) == "corporate":
             # after-lease free cash flow is shown where lease payments are material: SAR 5m or more, or 5% of operating
@@ -1329,7 +1329,7 @@ def build_sector(wb, sector, cfg, ds, narr, comp_sheets):
         TOT = [(top, cfg["top_line_name"]), ("FIN_COST", "Finance costs"), (prof, cfg.get("profit_name", "Net profit attributable to shareholders")), ("FFO", "Funds from operations, FFO (calculated)"),
                ("FFO_U", "FFO without identified one-off items (analytical; full years)"), ("FFO_PUB", "FFO as published by the funds"), ("DIST", "Distributions for the period"), ("CFO", "Operating cash flow (as reported)"),
                ("CFO_AF", "Operating cash flow after finance costs paid (one basis)"), ("CFO_AFL", "Operating cash flow after finance costs and lease payments"),
-               ("DIST_PAID", "Distributions paid in the period (cash flow statements)"), ("IP_CAPEX", "Cash spent on property" if SPLIT[0] else "Property spend"),
+               ("DIST_PAID", "Distributions: reported financing line (cash flow statements)"), ("IP_CAPEX", "Cash spent on property" if SPLIT[0] else "Property spend"),
                ("TA", "Total assets (book, period-end)"), ("DEBT", "Borrowings (period-end)"), ("NET_DEBT", "Net debt (period-end)"),
                ("EQ_ATTR", "Net assets (book, period-end)"), ("NAV_FV", "Net assets with property at fair value (period-end)")]
     elif TPL.get(sector) == "reit":
@@ -1456,8 +1456,13 @@ def build_sector(wb, sector, cfg, ds, narr, comp_sheets):
                 ws[f"{col}{r}"].comment = Comment("Not in this total: " + ", ".join(ds["companies"][x]["name"] for x in tinfo["missing"] if x in ds["companies"]) + ". A short financial year, a period before listing, or a figure the filings do not give.", "analysis")
         r += 1
         # ratios from totals
+        snaps = []
         for rk, spec in cfg["ratios"].items():
-            ws.cell(row=r, column=1, value=(cfg.get("ratio_labels") or {}).get(rk, spec[2])).font = f(size=9)
+            # config "matched_ytd_ratios": the part-year columns use only the companies that have the inputs at both dates, so the change is like with like
+            mr = (cfg.get("matched_ytd_ratios") or {}).get(rk)
+            rset = ds["sector"]["ratios_all" if not excl else "ratios_ex_largest"][rk]
+            ws.cell(row=r, column=1, value=(cfg.get("ratio_labels") or {}).get(rk, spec[2]).replace("{n}", str(rset["9M2026"]["n"]))).font = f(size=9)
+            snap = None
             for p, col in cols.items():
                 nparts = spec[0].split("-")
                 dm = spec[1].replace("avg:", "").replace("ann:", "")
@@ -1470,6 +1475,10 @@ def build_sector(wb, sector, cfg, ds, narr, comp_sheets):
                     masks.append(f"--({rng(f'POS_{dm}', p)}=1)")   # companies with zero or negative average equity are left out
                 if excl:
                     masks.append(f"--(ROW({rng(nparts[0], p)})<>{row_of(nparts[0], excl)})")
+                own = list(masks)
+                if mr and p.startswith("9M"):
+                    q = "9M2025" if p == "9M2026" else "9M2026"
+                    masks += [f"--ISNUMBER({rng(nparts[0], q)})", f"--ISNUMBER({rng(dm, q)})"]
                 mk = ",".join(masks)
                 need = -(-nblock // 2)   # a group ratio needs at least half the companies; otherwise "n.a."
                 used_n = f"SUMPRODUCT({mk})"
@@ -1493,6 +1502,8 @@ def build_sector(wb, sector, cfg, ds, narr, comp_sheets):
                     small = (f"OR(({den})<10,SUMPRODUCT({mk},{rng(dm, p)})<0.01*SUMPRODUCT({mk},{rng(bk, p)}))" if bk else f"({den})<10")
                     ws[f"{col}{r}"] = f'=IFERROR(IF({used_n}=0,"",IF({cov(mk, excl)}<0.75,"n.a.",IF({small},"n.m.",({num})/({den})))),"")'
                     ws[f"{col}{r}"].number_format = XF
+                    if mr and p == "9M2026" and mr.get("snapshot"):   # the latest date alone, with every company that has the inputs at that date
+                        snap = ws[f"{col}{r}"].value.replace(mk, ",".join(own))
                 elif avg:
                     ws[f"{col}{r}"] = f'=IFERROR(IF({used_n}=0,"",IF({cov(mk, excl)}<0.75,"n.a.",IF(({den})<=0,"n.m.",({num}){ann}/({den})))),"")'
                     ws[f"{col}{r}"].number_format = PCT2 if rk in ("ROA", "NSCI_YLD") else PCT
@@ -1510,8 +1521,27 @@ def build_sector(wb, sector, cfg, ds, narr, comp_sheets):
                                                       + ", ".join(ds["companies"][x]["name"] for x in rinfo["excluded"] if x in ds["companies"]), "analysis")
                 if p.startswith("9M"):
                     ws[f"{col}{r}"].fill = YTD_FILL
-            if tnotes.get(rk):
+            if mr:
+                ws[f"J{r}"] = f'=IF(AND(ISNUMBER(H{r}),ISNUMBER(I{r})),I{r}-H{r},"")'
+                ws[f"J{r}"].number_format, ws[f"J{r}"].font, ws[f"J{r}"].fill = '+0.00"x";-0.00"x";0.00"x"', f(size=9), YTD_FILL
+            if tnotes.get(rk) and not (mr and excl):
                 side_note(r, r, tnotes[rk])
+            r += 1
+            if mr and mr.get("count"):   # companies behind the ratio in each column
+                ws.cell(row=r, column=1, value=f"  companies in the ratio (of {nblock})").font = f(italic=True, size=9, color=GREY)
+                for p, col in cols.items():
+                    g_ = [f"--ISNUMBER({rng(m_, q)})" for q in (("9M2025", "9M2026") if p.startswith("9M") else (p,)) for m_ in (spec[0], spec[1].split(":")[-1])]
+                    ws[f"{col}{r}"] = f"=SUMPRODUCT({','.join(g_ + ([f'--(ROW({rng(spec[0], p)})<>{row_of(spec[0], excl)})'] if excl else []))})"
+                    ws[f"{col}{r}"].font = f(italic=True, size=9, color=GREY)
+                r += 1
+            if snap:
+                snaps.append((mr["snapshot"], snap, ",".join(own)))
+        for lab_, fx_, g_ in snaps:
+            ws.cell(row=r, column=1, value=lab_).font = f(italic=True, size=9)
+            ws[f"I{r}"] = fx_
+            ws[f"I{r}"].number_format, ws[f"I{r}"].font, ws[f"I{r}"].fill = XF, f(italic=True, size=9), YTD_FILL
+            ws[f"J{r}"] = f'=SUMPRODUCT({g_})&" companies"'
+            ws[f"J{r}"].font = f(italic=True, size=9, color=GREY)
             r += 1
         return r + 1, out
 
@@ -2304,6 +2334,13 @@ def main(root, out):
                  "Each row moves reported growth towards like-for-like. amount_sar_m = contribution to the change in the top line "
                  "(positive = added growth). basis: disclosed | calculated | estimated | none identified (the filings show there was nothing) | not determinable. Blue = input.",
                  [dict(a, comparison=sdisp(a.get("ticker"), a.get("comparison"))) for a in adj], adj_cols, [9, 7, 14, 16, 10, 12, 14, 50, 40, 40, 8, 10, 40], blue_cols=("amount_sar_m",))
+    # config "adjustment_links": the amount of an adjustment as a formula on the sourced figures, e.g. {"A-7203-11": "={7203-FY2025-X}+{7203-FY2025-Y}"}
+    adj_row = {a["adj_id"]: 6 + i for i, a in enumerate(adj)}
+    for c_ in cfg_all.values():
+        for aid, fx in ((c_.get("adjustment_links") or {}) if isinstance(c_, dict) else {}).items():
+            cell = wb["Adjustments"].cell(row=adj_row[aid], column=6)
+            cell.value = re.sub(r"\{([^{}]+)\}", lambda m: cell_of(sdisp(m.group(1)[:4], m.group(1))), fx)
+            cell.font = f(color=BLACK, size=9)
     comp_sheets = {}
     for sector in ORDER:
         for t in ds[sector]["tickers"]:

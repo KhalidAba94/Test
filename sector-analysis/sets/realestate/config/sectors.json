@@ -65,6 +65,11 @@
     "NET_DEBT",
     "ann:EBITDA_C",
     "Net debt / EBITDA (x; 9M EBITDA annualised)"
+   ],
+   "ND_EBITDA_U": [
+    "NET_DEBT",
+    "ann:EBITDA_U",
+    "Net debt / EBITDA excl. identified one-offs (x; 9M annualised)"
    ]
   },
   "fy2021_balance_only": true,
@@ -130,16 +135,26 @@
         "bold": true
        }
       ],
-      "note": "The interims do not print the escrow, and it is not nil. If the last printed balance (SAR 595m at end-2024, SAR 458m at end-2025) still held at 30 September, available cash would be lower and net debt higher by that amount. The money in project escrow can be spent only on the licensed project, so it is not counted against group debt."
+      "note": "The interims do not print the escrow, and it is not nil. The September columns are therefore before any adjustment for escrow. The December balances (SAR 595m in 2024, SAR 458m in 2025) are illustrative proxies only, not September balances: with them, available cash would be lower and net debt higher by those amounts. The money in project escrow can be spent only on the licensed project, so it is not counted against group debt."
      }
     ],
     "cell_notes": {
-     "CASH|9M2025": "Printed cash, before project escrow: the interim report does not give the escrow, which is not nil. Last printed balance: SAR 595m at end-2024.",
-     "NET_DEBT|9M2025": "Printed cash, before project escrow: the interim report does not give the escrow, which is not nil. Last printed balance: SAR 595m at end-2024.",
-     "ND_EBITDA|9M2025": "Printed cash, before project escrow: the interim report does not give the escrow, which is not nil. Last printed balance: SAR 595m at end-2024.",
-     "CASH|9M2026": "Printed cash, before project escrow: the interim report does not give the escrow, which is not nil. Last printed balance: SAR 458m at end-2025.",
-     "NET_DEBT|9M2026": "Printed cash, before project escrow: the interim report does not give the escrow, which is not nil. Last printed balance: SAR 458m at end-2025.",
-     "ND_EBITDA|9M2026": "Printed cash, before project escrow: the interim report does not give the escrow, which is not nil. Last printed balance: SAR 458m at end-2025."
+     "CASH|9M2025": "Before any adjustment for project escrow: printed cash is used, because the interim report does not give the escrow, which is not nil. Last printed balance (December, not a September figure): SAR 595m at end-2024.",
+     "NET_DEBT|9M2025": "Before any adjustment for project escrow: printed cash is used, because the interim report does not give the escrow, which is not nil. Last printed balance (December, not a September figure): SAR 595m at end-2024.",
+     "ND_EBITDA|9M2025": "Before any adjustment for project escrow: printed cash is used, because the interim report does not give the escrow, which is not nil. Last printed balance (December, not a September figure): SAR 595m at end-2024.",
+     "CASH|9M2026": "Before any adjustment for project escrow: printed cash is used, because the interim report does not give the escrow, which is not nil. Last printed balance (December, not a September figure): SAR 458m at end-2025.",
+     "NET_DEBT|9M2026": "Before any adjustment for project escrow: printed cash is used, because the interim report does not give the escrow, which is not nil. Last printed balance (December, not a September figure): SAR 458m at end-2025.",
+     "ND_EBITDA|9M2026": "Before any adjustment for project escrow: printed cash is used, because the interim report does not give the escrow, which is not nil. Last printed balance (December, not a September figure): SAR 458m at end-2025.",
+     "ND_EBITDA_U|9M2025": "Before any adjustment for project escrow: printed cash is used, because the interim report does not give the escrow, which is not nil. Last printed balance (December, not a September figure): SAR 595m at end-2024.",
+     "ND_EBITDA_U|9M2026": "Before any adjustment for project escrow: printed cash is used, because the interim report does not give the escrow, which is not nil. Last printed balance (December, not a September figure): SAR 458m at end-2025."
+    },
+    "ratio_labels": {
+     "ND_EBITDA": "Net debt / EBITDA (x; 9M annualised and before any adjustment for undisclosed escrow)",
+     "ND_EBITDA_U": "Net debt / EBITDA excl. one-offs (x; 9M annualised and before any adjustment for undisclosed escrow)"
+    },
+    "ratio_notes": {
+     "ND_EBITDA": "September 2025 and 2026: before any adjustment for project escrow. The interim reports give no escrow balance; it is not nil. Year-end ratios leave the printed escrow out of cash.",
+     "ND_EBITDA_U": "September 2025 and 2026: before any adjustment for project escrow. The interim reports give no escrow balance; it is not nil. Year-end ratios leave the printed escrow out of cash."
     }
    },
    "4100": {
@@ -1097,16 +1112,16 @@
       "fmt": "x"
      },
      {
-      "label": "Al Akaria escrow at the last printed balance",
+      "label": "Illustrative proxy for Al Akaria's undisclosed September escrow: its December 2024 and December 2025 balances",
       "cells": [
        595,
        458,
        "={r5c1}-{r5c0}"
       ],
-      "src": "End-2024 and end-2025; the September balances are not printed. 4020_ALAKARIA/2025_Annual_filed2026-04-07.pdf p.7"
+      "src": "Year-end balances, not September balances: SAR 595m at 31 December 2024 stands in for 30 September 2025, SAR 458m at 31 December 2025 for 30 September 2026. The interims print none. 4020_ALAKARIA/2025_Annual_filed2026-04-07.pdf p.7"
      },
      {
-      "label": "Net debt / EBITDA (calculated), with that escrow out of cash",
+      "label": "Illustrative: net debt / EBITDA with that December proxy out of cash",
       "cells": [
        "=({r0c0}+{r5c0})/({MT:LEV:EBITDA_C:9M2025}*12/9)",
        "=({r0c1}+{r5c1})/({MT:LEV:EBITDA_C:9M2026}*12/9)",
@@ -1115,7 +1130,7 @@
       "fmt": "x"
      },
      {
-      "label": "Net debt / EBITDA excluding one-offs, with that escrow out of cash",
+      "label": "Illustrative: net debt / EBITDA excluding one-offs with that December proxy out of cash",
       "cells": [
        "=({r0c0}+{r5c0})/({r1c0}*12/9)",
        "=({r0c1}+{r5c1})/({r1c1}*12/9)",
@@ -1124,7 +1139,7 @@
       "fmt": "x"
      }
     ],
-    "note": "Analytical views; the nine months are annualised. No large sale is annualised away: a plot sold once a year weighs more in nine months than in twelve."
+    "note": "The first three ratios are before any adjustment for Al Akaria's undisclosed escrow. The two illustrative ratios use December balances as stand-ins; they are not September measurements. Analytical views; the nine months are annualised. No large sale is annualised away: a plot sold once a year weighs more in nine months than in twelve."
    },
    {
     "title": "Revenue and EBITDA without property disposals, and without large plot sales (SAR m)",
@@ -1394,7 +1409,7 @@
        "not printed",
        "not printed"
       ],
-      "src": "Annual reports print the escrow inside cash. The interims do not print it: cash at 30 September is before escrow (last printed: 595 at end-2024, 458 at end-2025). 4020_ALAKARIA/2025_Annual_filed2026-04-07.pdf p.7; 2026_Q3_filed2026-11-19.pdf p.5"
+      "src": "Annual reports print the escrow inside cash. The interims do not print it: cash at 30 September is before escrow (last printed at year-ends: 595 in December 2024, 458 in December 2025). 4020_ALAKARIA/2025_Annual_filed2026-04-07.pdf p.7; 2026_Q3_filed2026-11-19.pdf p.5"
      },
      {
       "label": "  KEC: escrow inside printed cash",
@@ -1528,6 +1543,18 @@
     "note": "The first-reported figure is a sensitivity, not a replacement series. The full trail is on the Masar page and in the Restatements sheet."
    }
   ],
-  "restatement_note": "Masar (4325) is the largest entry. Its signed 2023 statements, published in the listing prospectus, show operating cash flow of SAR -501.5m for FY2023; the signed 2024 statements show SAR +1,166.4m for the same year. Investing cash flow moved by SAR -1,674.9m and financing by SAR +7.0m, so the change in cash is the same. The tables use the latest comparative. FY2022 was not presented again on the new basis, so Masar's FY2022 and FY2023 operating cash flows are not comparable."
+  "restatement_note": "Masar (4325) is the largest entry. Its signed 2023 statements, published in the listing prospectus, show operating cash flow of SAR -501.5m for FY2023; the signed 2024 statements show SAR +1,166.4m for the same year. Investing cash flow moved by SAR -1,674.9m and financing by SAR +7.0m, so the change in cash is the same. The tables use the latest comparative. FY2022 was not presented again on the new basis, so Masar's FY2022 and FY2023 operating cash flows are not comparable.",
+  "ratio_labels": {
+   "ND_EBITDA": "Net debt / EBITDA (x; 9M annualised, the same {n} companies)",
+   "ND_EBITDA_U": "Net debt / EBITDA excl. one-offs (x; 9M annualised, the same {n})"
+  },
+  "matched_ytd_ratios": {
+   "ND_EBITDA": {
+    "snapshot": "  Snapshot of 30 September 2026 alone (not comparable with 2025)"
+   },
+   "ND_EBITDA_U": {
+    "count": true
+   }
+  }
  }
 }

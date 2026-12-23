@@ -210,10 +210,16 @@ def main(sectors_json, out_json, *facts_csvs):
             res = {}
             for rk, spec in sc["ratios"].items():
                 res[rk] = {}
+                same = None
+                if rk in (sc.get("matched_ytd_ratios") or {}):   # part-year columns on the companies that have the inputs at both dates
+                    dm0 = spec[1].split(":")[-1]
+                    same = {t for t in tk if all(v(t, q, m) is not None for q in ALLP if q.startswith("9M") for m in (spec[0], dm0))}
                 for p in ALLP:
                     nsum = dsum = 0.0; bsum, esum = [0.0], [0.0]   # margin base and raw EBITDA of the companies used (net debt / EBITDA floor)
                     used = []
                     for t in tk:
+                        if same is not None and p.startswith("9M") and t not in same:
+                            continue
                         n_m, d_m = spec[0], spec[1]
                         n = v(t, p, n_m)
                         if d_m.startswith("avg:"):

@@ -200,7 +200,7 @@
     "legal_name": "Elm Company",
     "linked_tables": [
      {
-      "title": "Revenue growth excluding acquisitions (SAR m)",
+      "title": "Revenue growth, acquisition-excluded (SAR m)",
       "first": "",
       "cols": [
        "FY2024",
@@ -229,16 +229,40 @@
         }
        },
        {
-        "label": "  Thiqah (from 30 April 2025)",
+        "label": "  Thiqah: digital business (from 30 April 2025)",
         "cells": [
          "",
-         1088,
+         "={7203-FY2025-REV_THQ_DIG}",
          "",
-         606,
-         1101,
+         "={7203-9M2025-REV_THQ_DIG}",
+         "={7203-9M2026-REV_THQ_DIG}",
          ""
         ],
-        "src": "7203_ELM/Published_Earnings_Release_FY2025.pdf p.3-4 (1,088: digital 505 + outsourcing 583); 7203_ELM/Published_Earnings_Release_9M2025.pdf p.3-4 (606: 281 + 325); 7203_ELM/Published_Results_Presentation_9M2026.pdf p.14, p.16-17 (1,101: 751 + 350)"
+        "src": "Data sheet: 7203_ELM/Published_Earnings_Release_FY2025.pdf p.4; 7203_ELM/Published_Earnings_Release_9M2025.pdf p.4; 7203_ELM/Published_Results_Presentation_9M2026.pdf p.16"
+       },
+       {
+        "label": "  Thiqah: business process outsourcing",
+        "cells": [
+         "",
+         "={7203-FY2025-REV_THQ_BPO}",
+         "",
+         "={7203-9M2025-REV_THQ_BPO}",
+         "={7203-9M2026-REV_THQ_BPO}",
+         ""
+        ],
+        "src": "Data sheet: 7203_ELM/Published_Earnings_Release_FY2025.pdf p.4; 7203_ELM/Published_Earnings_Release_9M2025.pdf p.4; 7203_ELM/Published_Results_Presentation_9M2026.pdf p.17"
+       },
+       {
+        "label": "  Thiqah, total",
+        "cells": [
+         "",
+         "={r1c1}+{r2c1}",
+         "",
+         "={r1c3}+{r2c3}",
+         "={r1c4}+{r2c4}",
+         ""
+        ],
+        "src": "Sum of the two printed amounts. The releases print the same totals for 2025 (1,088 and 606); the 9M 2026 presentation gives about 1.1bn"
        },
        {
         "label": "  Sahel Al Madar (2026)",
@@ -247,20 +271,20 @@
          "",
          "",
          "",
-         26.8,
+         "={7203-9M2026-REV_MADAR}",
          ""
         ],
-        "src": "7203_ELM/2026_Q3_filed2026-11-02.pdf p.24"
+        "src": "Data sheet: 7203_ELM/2026_Q3_filed2026-11-02.pdf p.24"
        },
        {
-        "label": "Revenue excluding acquisitions",
+        "label": "Revenue, acquisition-excluded",
         "cells": [
          "={r0c0}",
-         "={r0c1}-{r1c1}",
-         "={r3c1}/{r3c0}-1",
-         "={r0c3}-{r1c3}",
-         "={r0c4}-{r1c4}-{r2c4}",
-         "={r3c4}/{r3c3}-1"
+         "={r0c1}-{r3c1}",
+         "={r5c1}/{r5c0}-1",
+         "={r0c3}-{r3c3}",
+         "={r0c4}-{r3c4}-{r4c4}",
+         "={r5c4}/{r5c3}-1"
         ],
         "bold": true,
         "fmts": {
@@ -270,10 +294,10 @@
         "src": "Indicative: sales between the companies are not disclosed"
        }
       ],
-      "note": "Growth excluding acquisitions, not organic growth: sales between Thiqah and Elm before the purchase, and work moved between them since, are not disclosed. Thiqah is in five months of 9M 2025 and nine months of 9M 2026, and in eight months of FY2025. The amounts come from Elm's earnings releases and results presentation; its financial statements print no revenue for Thiqah."
+      "note": "Acquisition-excluded growth, not organic growth: sales between Thiqah and Elm before the purchase, and work moved between them since, are not disclosed. Thiqah is in five months of 9M 2025 and nine months of 9M 2026, and in eight months of FY2025. The amounts come from Elm's earnings releases and results presentation; its financial statements print no revenue for Thiqah. The sector table uses the same cells of the Data sheet."
      }
     ],
-    "organic_label": "Growth excluding acquisitions (not organic)"
+    "organic_label": "Growth, acquisition-excluded (not organic)"
    },
    "7204": {
     "name": "Perfect Presentation for Commercial Services (2P)",
@@ -800,7 +824,7 @@
   },
   "linked_tables": [
    {
-    "title": "Sector revenue growth excluding acquisitions (SAR m)",
+    "title": "Sector revenue growth, acquisition-excluded (SAR m)",
     "first": "",
     "cols": [
      "FY2023",
@@ -823,22 +847,22 @@
      {
       "label": "  less Giza Systems, Contact Center Company, LABS (solutions)",
       "cells": [
-       1398,
-       208.5,
+       "=SUMIFS(Adjustments!$F:$F,Adjustments!$B:$B,\"7202\",Adjustments!$C:$C,\"FY2023/FY2022\",Adjustments!$D:$D,\"perimeter\")",
+       "=SUMIFS(Adjustments!$F:$F,Adjustments!$B:$B,\"7202\",Adjustments!$C:$C,\"FY2024/FY2023\",Adjustments!$D:$D,\"perimeter\")",
        "",
        ""
       ],
-      "src": "Adjustments sheet, 7202: revenue of the months for which there is no counterpart a year earlier"
+      "src": "Linked to the Adjustments sheet, 7202: revenue of the months for which there is no counterpart a year earlier"
      },
      {
       "label": "  less Thiqah (Elm)",
       "cells": [
        "",
        "",
-       1088,
-       1101
+       "={7203-FY2025-REV_THQ_DIG}+{7203-FY2025-REV_THQ_BPO}",
+       "={7203-9M2026-REV_THQ_DIG}+{7203-9M2026-REV_THQ_BPO}"
       ],
-      "src": "7203_ELM/Published_Earnings_Release_FY2025.pdf p.3; 7203_ELM/Published_Results_Presentation_9M2026.pdf p.16-17 (751 + 350)"
+      "src": "Linked to the Data sheet, the same cells as Elm's page: digital + outsourcing (2025: 505 + 583; 9M 2026: 751 + 350)"
      },
      {
       "label": "  less Sahel Al Madar (Elm)",
@@ -846,22 +870,22 @@
        "",
        "",
        "",
-       26.8
+       "={7203-9M2026-REV_MADAR}"
       ],
-      "src": "7203_ELM/2026_Q3_filed2026-11-02.pdf p.24"
+      "src": "Linked to the Data sheet, the same cell as Elm's page"
      },
      {
       "label": "  less GSC Solutions (DBS)",
       "cells": [
        "",
        "",
-       20.9,
+       "=SUMIFS(Adjustments!$F:$F,Adjustments!$B:$B,\"7205\",Adjustments!$C:$C,\"FY2025/FY2024\",Adjustments!$D:$D,\"perimeter\")",
        ""
       ],
-      "src": "7205_DBS/2026_Q3_filed2026-11-10.pdf p.9; in both nine-month periods"
+      "src": "Linked to the Adjustments sheet, 7205; GSC is in both nine-month periods"
      },
      {
-      "label": "Revenue excluding acquisitions",
+      "label": "Revenue, acquisition-excluded",
       "cells": [
        "={r0c0}-{r1c0}",
        "={r0c1}-{r1c1}",
@@ -886,9 +910,9 @@
        "",
        "",
        "",
-       606
+       "={7203-9M2025-REV_THQ_DIG}+{7203-9M2025-REV_THQ_BPO}"
       ],
-      "src": "7203_ELM/Published_Earnings_Release_9M2025.pdf p.3"
+      "src": "Linked to the Data sheet, the same cells as Elm's page (281 + 325)"
      },
      {
       "label": "Growth as reported",
@@ -901,7 +925,7 @@
       "fmt": "pct"
      },
      {
-      "label": "Growth excluding acquisitions (not organic)",
+      "label": "Growth, acquisition-excluded (not organic)",
       "cells": [
        "={r5c0}/{r6c0}-1",
        "={r5c1}/{r6c1}-1",
@@ -914,6 +938,10 @@
     ],
     "note": "Indicative. Only acquisitions with a disclosed amount are taken out. The vehicle-tracking channel that solutions sold in May 2024 is not adjusted, because its revenue is not printed. Sales between the companies before the purchases, new services and currency effects are not removed, so this is not organic growth."
    }
-  ]
+  ],
+  "adjustment_links": {
+   "A-7203-11": "={7203-FY2025-REV_THQ_DIG}+{7203-FY2025-REV_THQ_BPO}",
+   "A-7203-16": "={7203-9M2026-REV}-({7203-9M2026-REV}-{7203-9M2026-REV_THQ_DIG}-{7203-9M2026-REV_THQ_BPO}-{7203-9M2026-REV_MADAR})/({7203-9M2025-REV}-{7203-9M2025-REV_THQ_DIG}-{7203-9M2025-REV_THQ_BPO})*{7203-9M2025-REV}"
+  }
  }
 }

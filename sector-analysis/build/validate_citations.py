@@ -19,7 +19,7 @@ from functools import lru_cache
 import openpyxl
 
 # archive names: <year>_<Annual|Qn>[_periodEnd<date>_FYE<dd-mm>]_filed<date>[_<suffix>, e.g. _XBRLperiodEnd2022-09-30_mislabelledByExchangeAs2025Q3].<ext>
-FILE = r"\d{4}_(?:Annual|Q[1-4])(?:_periodEnd\d{4}-\d{2}-\d{2}_FYE\d{2}-\d{2})?_filed\d{4}-\d{2}-\d{2}(?:_[A-Za-z0-9-]+)*\.(?:pdf|xlsx?)|Published_[A-Za-z][A-Za-z0-9_-]*\.pdf"   # Published_…: documents added from the issuer's published filings
+FILE = r"\d{4}_(?:Annual|Q[1-4])(?:_periodEnd\d{4}-\d{2}-\d{2}_FYE\d{2}-\d{2})?_filed\d{4}-\d{2}-\d{2}(?:_[A-Za-z0-9-]+)*\.(?:pdf|xlsx?)|Published_[A-Za-z][A-Za-z0-9_-]*\.pdf|\d{4}-\d{2}-\d{2}_\d{4}_[A-Za-z0-9_-]+\.pdf"   # Published_…: documents added from the issuer's published filings; <period end>_<ticker>_<title>: documents added to the archive by hand
 PATH_RE = re.compile(r"(\d{4}_[A-Za-z0-9_]+)/(" + FILE + r")")
 BARE_RE = re.compile(r"(?<![/\w])(" + FILE + r")")
 PAGES_RE = re.compile(r"\d+(?:\s*-\s*\d+)?")

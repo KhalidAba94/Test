@@ -1,6 +1,9 @@
 metric_code,applies_to,name,category,unit,aggregation,definition,formula
 REV,All,Revenue,Income statement,SAR m,sum,"IFRS revenue, the total revenue line.",
 REV_M,All,Revenue used for margins,Income statement,SAR m,sum,"Revenue in every period that has an operating result: a link to Revenue, used as the denominator of the margins so that numerator and denominator cover the same periods.",
+REV_THQ_DIG,7203,Revenue from Thiqah: digital business,Income statement,SAR m,not summed,"Part of Elm's digital business revenue that comes from Thiqah, consolidated from 30 April 2025. Used only for growth without acquisitions.",
+REV_THQ_BPO,7203,Revenue from Thiqah: business process outsourcing,Income statement,SAR m,not summed,"Part of Elm's outsourcing revenue that comes from Thiqah, consolidated from 30 April 2025. Used only for growth without acquisitions.",
+REV_MADAR,7203,Revenue from Sahel Al Madar,Income statement,SAR m,not summed,Revenue of Sahel Al Madar since Elm bought it in 2026. Used only for growth without acquisitions.,
 GP,All,Gross profit,Income statement,SAR m,sum,"Revenue less cost of revenue, where the income statement presents gross profit; blank for nature-of-expense layouts.",
 COGS,All,Cost of revenue,Income statement,SAR m,sum,Cost of revenue (cost of sales) as printed on the income statement; used to check gross profit.,
 PBT,All,Profit before zakat and income tax,Income statement,SAR m,sum,As reported (continuing operations).,

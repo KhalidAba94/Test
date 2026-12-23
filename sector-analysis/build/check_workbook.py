@@ -69,7 +69,8 @@ for sector in list(ds.keys()):
                 print(f"MISMATCH {sector} {scope} {m} CAGR: excel={ws[f'F{r}'].value} python={py}")
         key = "ratios_all" if scope == "all" else "ratios_ex_largest"
         for rk, spec in cfg["ratios"].items():
-            r = labels.get((scope, (cfg.get("ratio_labels") or {}).get(rk, spec[2]))) or labels.get((scope, spec[2]))
+            lab = (cfg.get("ratio_labels") or {}).get(rk, spec[2]).replace("{n}", str(d["sector"][key][rk]["9M2026"]["n"]))
+            r = labels.get((scope, lab)) or labels.get((scope, spec[2]))
             if r is None:
                 print("missing ratio row", sector, scope, rk)
                 continue
