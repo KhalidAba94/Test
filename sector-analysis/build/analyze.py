@@ -175,10 +175,16 @@ def main(sectors_json, out_json, *facts_csvs):
             tw = sum(wts[t] for t in tk)
             return (sum(wts[t] for t in used) / tw) if tw else 0.0
 
+        # config "matched_ytd": both part-year columns of the group's totals and ratios use the companies that have the figure
+        # at both dates, so a company without this year's interim report is in neither column
+        y2 = [q for q in ALLP if q.startswith("9M")] if sc.get("matched_ytd") else []
+
         def totals(tk, m):
             res = {}
             for p in ALLP:
-                tot, n, miss = calc.sector_total(facts, tk, p, m)
+                pool = [t for t in tk if all(facts.get(t, q, m) is not None for q in y2)] if p in y2 else tk
+                tot, n, miss = calc.sector_total(facts, pool, p, m)
+                miss = [t for t in tk if t in miss or t not in pool]
                 used = [t for t in tk if t not in miss]
                 if tot is not None and cover(tk, used) < COVER:
                     tot = "n.a."
@@ -214,6 +220,12 @@ def main(sectors_json, out_json, *facts_csvs):
                 if rk in (sc.get("matched_ytd_ratios") or {}):   # part-year columns on the companies that have the inputs at both dates
                     dm0 = spec[1].split(":")[-1]
                     same = {t for t in tk if all(v(t, q, m) is not None for q in ALLP if q.startswith("9M") for m in (spec[0], dm0))}
+                def has(t, p):   # every input of the ratio, the opening balance included
+                    dm1 = spec[1].split(":")[-1]
+                    d1 = [v(t, p, dm1)] + ([v(t, OPENING[p], dm1)] if spec[1].startswith("avg:") else [])
+                    return v(t, p, spec[0]) is not None and all(x is not None for x in d1) and (len(d1) == 1 or sum(d1) > 0)
+                if y2:
+                    same = {t for t in tk if all(has(t, q) for q in y2)}
                 for p in ALLP:
                     nsum = dsum = 0.0; bsum, esum = [0.0], [0.0]   # margin base and raw EBITDA of the companies used (net debt / EBITDA floor)
                     used = []
@@ -253,15 +265,16 @@ def main(sectors_json, out_json, *facts_csvs):
                                   "excluded": [t for t in tk if t not in used]}
             return res
 
+        both = lambda m: [t for t in tickers if all(facts.get(t, q, m) is not None for q in y2)]
         metrics_sector = [m for m in sc["table_metrics"] if m not in ("T1_SUKUK", "OIRS", "REV_OIRS")]
         sec = {
             "largest_by_top_line_FY2025": largest, "largest_by_profit_FY2025": largest_profit,
             "all": {m: {"totals": totals(tickers, m), "growth": growths(tickers, m)} for m in metrics_sector},
             "ex_largest": {m: {"totals": totals(ex, m), "growth": growths(ex, m)} for m in metrics_sector},
             "ratios_all": sector_ratios(tickers), "ratios_ex_largest": sector_ratios(ex),
-            "shares": {m: {p: calc.shares(facts, tickers, p, m) for p in ALLP} for m in (top, prof)},
-            "hhi": {m: {p: calc.hhi(facts, tickers, p, m) for p in ALLP} for m in (top, prof)},
-            "profit_makers_total": {p: sum(x for x in (facts.get(t, p, prof) for t in tickers) if x is not None and x > 0) for p in ALLP},
+            "shares": {m: {p: calc.shares(facts, both(m) if p in y2 else tickers, p, m) for p in ALLP} for m in (top, prof)},
+            "hhi": {m: {p: calc.hhi(facts, both(m) if p in y2 else tickers, p, m) for p in ALLP} for m in (top, prof)},
+            "profit_makers_total": {p: sum(x for x in (facts.get(t, p, prof) for t in (both(prof) if p in y2 else tickers)) if x is not None and x > 0) for p in ALLP},
             "ytd_not_9m": {f"{t}|{p}": mo for (t, p), mo in ytd_months.items()},
             "short_fy": {f"{t}|{p}": mo for (t, p), mo in short_fy.items()},
             **({"calendar": calmap} if calmap else {}),

@@ -106,6 +106,7 @@ Result: 19 funds, 36 sheets, 3,499 figures. 7,135 file paths across 193 files ch
 9. **Market figures** from the Saudi Central Bank and the exchange's bulletin are in a register of their own (`data/registers/market_context.csv`), never mixed with company figures.
 
 **Result.** 28 sheets, 9,186 formulas without errors, 1,465 published figures checked against the PDFs (none left to review), 4,329 file and page references over 102 files without issues, 408 calculated values recomputed without a mismatch.
+10. **A year missing from the archive** may be filled from the company's own audited statements (Derayah FY2022, `extra_sources.csv`). The figures stay as first presented, never marked as restated, Coverage says where they come from (`coverage_note`), and averages that cross a change of basis carry a visible tag (`growth_notes`, key `CODE|CAGR`).
 
 ## Insurance (Dec 2026)
 
@@ -120,4 +121,4 @@ Result: 19 funds, 36 sheets, 3,499 figures. 7,135 file paths across 193 files ch
 9. **No free cash flow for insurers**, because premiums collected in advance and deposits placed inside operating cash flow drive it.
 10. **PDF statements only.** The exchange's data files of insurers do not follow IFRS 17. One figure comes from a data file: Rasan's total assets at 30 September 2025 on the corrected basis (its PDF prints only equity and cash for that date).
 11. **Market figures** come from the Insurance Authority's reports and are in a register of their own (`data/registers/market_context.csv`).
-12. **Missing report.** The archive holds no third-quarter 2026 report of UCA (8190). Its 9M 2026 cells are blank, and nine-month growth compares the other 24 insurers.
+12. **Missing report.** UCA (8190) has not published results for 9M 2026. Its cells are blank. With `matched_ytd` in `sectors.json` both nine-month columns of the group's totals, ratios, shares and charts use the companies that have the figure at both dates, with a count beside each row; a memo gives the 9M 2025 totals of all 25. `no_results` on a constituent replaces the "missing" text of the Coverage sheet by the reason.

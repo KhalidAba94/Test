@@ -81,7 +81,10 @@ for sector in [k for k in _SLUG if k in ds]:
                 cell = ("MISSING: " + ("+".join(have) if have else "no filing in archive"))
                 if per.startswith("9M") and l == "Q3" and not d:
                     cell = "MISSING: no Q3 filing in archive"
-                flags.append(f"{per}: {metric} not available")
+                why = (ccfg.get("no_results") or {}).get(per)   # the company has not published this period: the reason, from config
+                if why:
+                    cell = why
+                flags.append(f"{per}: not published by the company" if why else f"{per}: {metric} not available")
             if plab and per != "FY2021":
                 cell += f" [period: {plab}]"
             if excl:
@@ -102,6 +105,8 @@ for sector in [k for k in _SLUG if k in ds]:
             flags.append("investment holding with no operating revenue: coverage judged on profit")
         if t == "2382":
             flags.append("FY2022 = predecessor group (special-purpose FS / note 30 of FY2023 AFS); FY2023 statutory period 28 Dec 2022 - 31 Dec 2023")
+        if ccfg0.get("coverage_note"):   # e.g. statements of one year taken from the company's website
+            flags.append(ccfg0["coverage_note"])
         row["flags"] = "; ".join(flags)
         out.append(row)
 with open(os.path.join(root, "data", "coverage.csv"), "w", newline="", encoding="utf-8") as fh:

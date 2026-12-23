@@ -207,7 +207,7 @@
    ],
    [
     "RIA",
-    "Reinsurance contract assets, net of liabilities (period-end)",
+    "Reinsurance and retrocession contract assets, net of liabilities (period-end)",
     "val"
    ],
    [
@@ -418,7 +418,7 @@
       "fmt": "pct"
      }
     ],
-    "note": "UCA is also left out, in both years, because the archive has no 9M 2026 report of it."
+    "note": "UCA is also left out, in both years, because it has not published results for 9M 2026."
    },
    {
     "title": "1c. Lines of business, full years (SAR m)",
@@ -584,7 +584,7 @@
       "bold": false
      }
     ],
-    "note": "As in 1c. UCA is also left out, in both years, because the archive has no 9M 2026 report of it."
+    "note": "As in 1c. UCA is also left out, in both years, because it has not published results for 9M 2026."
    }
   ],
   "matched_chart": [
@@ -1107,7 +1107,10 @@
     "name": "UCA",
     "sub_industry": "Composite",
     "short": "UCA",
-    "legal_name": "United Cooperative Assurance Company"
+    "legal_name": "United Cooperative Assurance Company",
+    "no_results": {
+     "9M2026": "NO RESULTS PUBLISHED: UCA has not issued its report for the nine months to 30 September 2026; the latest is for 30 June 2026. The Insurance Authority suspended the issue and renewal of all policies on 22 September 2026, and a liquidation order of late September is under appeal (hearing moved to 3 February 2027, subject to the court). UCA expected to publish on 31 January 2027 and says this may slip. Trading in the shares is suspended (Saudi Exchange announcement no. 99780, 16 December 2026)"
+    }
    },
    "8200": {
     "name": "Saudi Re",
@@ -1170,6 +1173,22 @@
     "legal_name": "Saudi Enaya Cooperative Insurance Company"
    }
   },
+  "matched_ytd": {
+   "why": "Nine-month columns: both use the same insurers, so each change compares like with like. UCA is in neither column, because it has not published results for 9M 2026 (see the Coverage and Solvency sheets). Column L counts the insurers behind each row: 24, or fewer where a company does not print the figure at both dates.",
+   "memo": [
+    "REV",
+    "ISR",
+    "INV_INC",
+    "PBT",
+    "NI_ATTR",
+    "EQ_ATTR",
+    "COMB"
+   ]
+  },
+  "group_ratio_fmt": {
+   "COMB": "pct2"
+  },
+  "overview_note": "UCA: the 9M 2026 cells are blank because it has not published results for the period (see Coverage).",
   "standard_change": {
    "kind": "Standard",
    "label": "new accounting standard: first printed under IFRS 4, shown here under IFRS 17 and IFRS 9 (R when above 0.5%)",

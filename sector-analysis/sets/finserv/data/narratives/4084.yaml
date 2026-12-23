@@ -1,18 +1,20 @@
 ticker: '4084'
 headline: >-
   Derayah is a Saudi broker and asset manager that earns fees and commission on clients' cash, margin lending and securities lending. Revenue
-  rose 40.8% in FY2024 and 6.4% in FY2025 to SAR 935m, and 4.0% in 9M 2026 to SAR 711m; no income statement for FY2022 is in the archive. Net
-  profit attributable to shareholders was SAR 330m in FY2023, SAR 444m in FY2024 and SAR 400m in FY2025, and fell 2.7% to SAR 303m in 9M 2026.
-  The share of losses of D360 Bank, an associate, decided FY2025: it grew to SAR 132m, and without it profit before zakat would have risen 2.8%
-  instead of falling 9.9%. At 30 September 2026 the company had SAR 41.9m of cash and no bank debt, but owed SAR 1,219m to the outside investors
-  of a consolidated fund that pays for its margin lending.
+  fell 3.4% to SAR 624m in FY2023, because FY2022 held a one-time fee of SAR 164m for setting up D360 Bank (+29.5% without it). It then rose 40.8%
+  in FY2024 and 6.4% in FY2025 to SAR 935m, and 4.0% in 9M 2026 to SAR 711m. Net profit attributable to shareholders was SAR 308m in FY2022, SAR
+  330m in FY2023, SAR 444m in FY2024 and SAR 400m in FY2025, and fell 2.7% to SAR 303m in 9M 2026. The share of losses of D360 Bank, an associate,
+  decided FY2025: it grew to SAR 132m, and without it profit before zakat would have risen 2.8% instead of falling 9.9%. At 30 September 2026
+  the company had SAR 41.9m of cash and no bank debt, but owed SAR 1,219m to the outside investors of a consolidated fund that pays for its margin
+  lending.
 lfl_basis:
   definition_used: >-
     Standard bridge on reported IFRS revenue: brokerage and management fees, special commission income, the result on financial instruments at
     fair value, rent and dividends. All revenue is earned in Saudi Arabia, so there is no currency or hyperinflation step. FY2025 holds SAR 6.0m
     of first rent from villas bought in 2024; without it revenue grew 5.7% (reported: 6.4%). FY2024 includes a lending fund that was consolidated
-    later and FY2023 does not; the net effect on FY2024 revenue is SAR 1.4m. No step was found for 9M 2026. FY2023 cannot be compared with FY2022,
-    because no statements for that year are in the archive.
+    later and FY2023 does not; the net effect on FY2024 revenue is SAR 1.4m. No step was found for 9M 2026. FY2022 holds a fee of SAR 163.8m for
+    setting up D360 Bank, earned once. It is taken out as an accounting step: measured on total FY2022 revenue, FY2023 is -3.4% reported and +22.0%
+    without the step; on FY2022 revenue without the fee it is +29.5%.
   perimeter_changes:
   - event: Derayah Gulf Real Estate Fund set up (100% held); it bought villas in Al Khobar for SAR 74.5m
     date: '2024'
@@ -31,20 +33,27 @@ lfl_basis:
   price_volume_support: >-
     Not determinable. The filings give fees by service, assets under management, clients' cash and margin receivables at year-ends, but no trading
     value, number of trades, commission rate or number of clients. Brokerage fees are shown after brokerage-related expenses.
-  confidence: High for FY2025 and 9M 2026; Medium-High for FY2024; not determinable for FY2023.
+  confidence: High for FY2025 and 9M 2026; Medium-High for FY2023 and FY2024.
   uncertain: >-
     How much of the change in brokerage fees comes from trading value and how much from rates, and how local and international trading each developed.
 price_volume:
 - period: FY2023 vs FY2022
   text: >-
-    No statements for FY2022 or FY2021 are in the archive, so growth in FY2023 cannot be shown. FY2023 revenue was SAR 624m: brokerage SAR 389m,
-    special commission income SAR 136m (SAR 131m of it on clients' cash and securities lending), asset management SAR 81.5m, gains on own investments
-    SAR 17.0m and dividends SAR 0.9m.
-  basis: disclosed (revenue by service); no comparison
-  confidence: High for the amounts
-  source: 4084_DERAYAH/2024_Annual_filed2025-03-24.pdf p.7, p.37
+    Revenue fell 3.4% to SAR 624m. FY2022 included advisory revenue of SAR 163.8m, a fee for setting up D360 Bank that was earned once and paid
+    in shares of the bank. Without it revenue rose 29.5%, from SAR 482m. Special commission income explains most of that rise: SAR 136m against
+    SAR 35.2m, nearly all of it earned with financial institutions (SAR 131m, on clients' cash and securities lending, against SAR 34.3m, which
+    the FY2022 note does not split). For context, the average three-month SAIBOR went from 3.1% to 5.9%. Brokerage rose 2.3% to SAR 389m although
+    the average daily value traded on the Saudi Exchange fell 22.4%. Asset management rose 16.1% to SAR 81.5m, while assets under management rose
+    48.9% to SAR 10.3bn. Own investments gained SAR 17.0m (loss of SAR 5.3m). The filings give no reasons for these changes.
+  basis: disclosed (revenue by service, assets under management); growth rates calculated
+  confidence: High for the amounts; no price or volume split
+  source: >-
+    4084_DERAYAH/Published_FY2022_audited_statements.pdf p.7, p.34-35, p.46; 4084_DERAYAH/2024_Annual_filed2025-03-24.pdf p.7, p.37, p.50; Saudi
+    Tadawul Group's investor bulletin for 9M 2026, p.5 (market value traded); Saudi Central Bank, Monthly Statistical Bulletin, October 2026,
+    p.114 (SAIBOR)
   refs:
   - 4084-FY2023-REV
+  - 4084-FY2022-REV
 - period: FY2024 vs FY2023
   text: >-
     Revenue rose 40.8% to SAR 878m. FY2023 is available only without the lending fund, so services are compared on the first-reported figures
@@ -96,22 +105,52 @@ price_volume:
   - 4084-9M2025-REV
 profit_and_margin:
   drivers:
+  - period: FY2022
+    driver: >-
+      Revenue was SAR 645m, a quarter of it the one-time D360 Bank fee of SAR 163.8m. The other shareholders of the bank gave Derayah shares worth
+      SAR 193m for setting it up; SAR 29.4m of that was deferred. Two costs came with it: SAR 52.7m for an award of D360 Bank shares to the 17
+      employees who set it up, inside staff cost of SAR 157m, and about SAR 29m of value added tax, inside general and administrative expenses
+      of SAR 117m. We calculate operating income of SAR 363m (operating margin 56.3%) and EBITDA of SAR 376m (EBITDA margin 58.2%). Without the
+      fee and the two costs EBITDA was SAR 294m, 60.9% of revenue without the fee. The share of D360 Bank's first loss was SAR 38.2m. Net profit
+      was SAR 308m (net margin 47.6%, ROE 46.5%). Operating cash flow was SAR 201m as first presented; the fee brought no cash.
+    source: 4084_DERAYAH/Published_FY2022_audited_statements.pdf p.7, p.9, p.23, p.31, p.34-36
+    refs:
+    - 4084-FY2022-REV
+    - 4084-FY2022-OPINC
+    - 4084-FY2022-EBITDA_C
+    - 4084-FY2022-EBITDA_U
+    - 4084-FY2022-SHARE_JV
+    - 4084-FY2022-NI_ATTR
+    - 4084-FY2022-CFO
   - period: FY2023
     driver: >-
-      No comparison with FY2022 is possible. We calculate operating income of SAR 379m (operating margin 60.7%) and EBITDA of SAR 392m (EBITDA
-      margin 62.9%). The largest costs were staff at SAR 128m and general and administrative expenses at SAR 120m, including commission of SAR
-      19.2m. The share of D360 Bank's loss was SAR 27.9m. Net profit was SAR 330m (net margin 52.9%, ROE 43.1%) after zakat of SAR 18.2m. Operating
-      cash flow was SAR 245m and free cash flow, before deducting lease cash flows classified in financing, SAR 229m.
-    source: 4084_DERAYAH/2024_Annual_filed2025-03-24.pdf p.7, p.9, p.29, p.38
+      We calculate operating income up 4.2% to SAR 379m (operating margin 60.7%) and EBITDA up 4.4% to SAR 392m (EBITDA margin 62.9%). Without
+      the D360 Bank fee and its two costs in FY2022, EBITDA rose 33.6%. Staff cost was SAR 128m, 22.1% more than in FY2022 without the share award.
+      General and administrative expenses were SAR 120m, including commission of SAR 19.2m. The share of D360 Bank's loss fell to SAR 27.9m (SAR
+      38.2m): profit before zakat rose 7.8%, and 4.1% without it. Net profit rose 7.2% to SAR 330m (net margin 52.9%, ROE 43.1%) after zakat of
+      SAR 18.2m (SAR 15.3m). Operating cash flow was SAR 245m and free cash flow, before deducting lease cash flows classified in financing, SAR
+      229m. FY2022 shows SAR 201m and SAR 182m, but on another presentation (see the data notes).
+    source: >-
+      4084_DERAYAH/2024_Annual_filed2025-03-24.pdf p.7, p.9, p.29, p.38; 4084_DERAYAH/Published_FY2022_audited_statements.pdf p.7, p.9, p.36
     refs:
     - 4084-FY2023-REV
     - 4084-FY2023-OPINC
     - 4084-FY2023-EBITDA_C
     - 4084-FY2023-SHARE_JV
+    - 4084-FY2023-PBT
     - 4084-FY2023-ZAKAT_TAX
     - 4084-FY2023-NI_ATTR
     - 4084-FY2023-CFO
     - 4084-FY2023-FCF
+    - 4084-FY2022-OPINC
+    - 4084-FY2022-EBITDA_C
+    - 4084-FY2022-EBITDA_U
+    - 4084-FY2022-SHARE_JV
+    - 4084-FY2022-PBT
+    - 4084-FY2022-ZAKAT_TAX
+    - 4084-FY2022-NI_ATTR
+    - 4084-FY2022-CFO
+    - 4084-FY2022-FCF
   - period: FY2024
     driver: >-
       Revenue rose 40.8% and costs about as fast, so margins held. Staff cost rose 18.8% to SAR 152m. General, administrative and commission expenses
@@ -190,6 +229,24 @@ profit_and_margin:
     - 4084-9M2025-NI_ATTR
     - 4084-9M2025-CFO
   one_offs:
+  - item: Fee for setting up D360 Bank (advisory revenue)
+    period: FY2022
+    amount_sar_m: 163.806472
+    line: Revenue from contracts with customers
+    source: 4084_DERAYAH/Published_FY2022_audited_statements.pdf p.34-35
+    tax_nci: 'The filings give neither the zakat effect nor the minority share: not determinable, profit kept as reported'
+  - item: Award of D360 Bank shares to the employees who set up the bank
+    period: FY2022
+    amount_sar_m: 52.708021
+    line: Salaries and employee related expenses (a cost)
+    source: 4084_DERAYAH/Published_FY2022_audited_statements.pdf p.31, p.36
+    tax_nci: 'The filings give neither the zakat effect nor the minority share: not determinable, profit kept as reported'
+  - item: Value added tax on the D360 Bank fee
+    period: FY2022
+    amount_sar_m: 29.0
+    line: Other general and administrative expenses (a cost)
+    source: 4084_DERAYAH/Published_FY2022_audited_statements.pdf p.36
+    tax_nci: 'The filings give neither the zakat effect nor the minority share: not determinable, profit kept as reported'
   - item: Gain on legal settlement
     period: FY2025
     amount_sar_m: 5.401742
@@ -203,6 +260,12 @@ profit_and_margin:
     source: 4084_DERAYAH/2025_Q3_filed2025-11-13.pdf p.22
     tax_nci: 'The filings give neither the zakat effect nor the minority share: not determinable, profit kept as reported'
 developments:
+- date: '2022'
+  category: M&A
+  text: >-
+    Took 20% of the new D360 Bank for SAR 330m: SAR 137m in cash and SAR 193m in shares received for setting the bank up. SAR 163.8m of the SAR
+    193m was booked as advisory revenue in 2022 and SAR 29.4m deferred.
+  source: 4084_DERAYAH/Published_FY2022_audited_statements.pdf p.23, p.34-35
 - date: '2024'
   category: M&A
   text: >-
@@ -276,13 +339,14 @@ developments:
   source: 4084_DERAYAH/2026_Q3_filed2026-11-17.pdf p.34
 what_it_means:
   improved: >-
-    Revenue has grown in every period since FY2023, and net brokerage fees rose 11.1% in FY2025 in a weaker local market. Assets under management
-    more than doubled in two years to SAR 22.5bn. Equity rose from SAR 812m at end-2023 to SAR 1,263m at 30 September 2026, after dividends.
+    Revenue has grown in every period since FY2023, and in FY2023 too without the one-time D360 Bank fee of FY2022, and net brokerage fees rose
+    11.1% in FY2025 in a weaker local market. Assets under management more than doubled in two years to SAR 22.5bn. Equity rose from SAR 812m
+    at end-2023 to SAR 1,263m at 30 September 2026, after dividends.
   weakened: >-
     Costs now grow faster than revenue: the EBITDA margin was 59.9% in 9M 2026 against 63.8% a year earlier. Brokerage and asset management fees
     both fell in 9M 2026. ROE fell to 38.9% in FY2025 from 50.2%.
   why: >-
-    D360 Bank's losses cost Derayah SAR 320m from 2023 to September 2026, and the bank took SAR 198m of new money in 2025 and 2026, of which employees
+    D360 Bank's losses cost Derayah SAR 358m from 2022 to September 2026, and the bank took SAR 198m of new money in 2025 and 2026, of which employees
     paid SAR 12.0m. Margin lending is paid for by the investors of a consolidated fund. Their return (SAR 108.6m in FY2024, SAR 97.6m in FY2025)
     is deducted inside revenue, not in finance costs. Net debt leaves out the amount owed to them: it was a net cash position of SAR 29.9m at
     30 September 2026, and net debt of SAR 1,189m with it (we calculate), against margin receivables of SAR 1,156m.
@@ -295,14 +359,31 @@ data_notes:
 - >-
   How the income statement is shown: revenue is the company's printed total operating income (fees, special commission income, the result on financial
   instruments at fair value, rent and dividends). Calculated operating income is profit before zakat plus finance costs plus the loss from D360
-  Bank. It includes other income, mostly foreign exchange gains: SAR 9.4m, 10.0m and 13.8m in FY2023 to FY2025, SAR 7.7m in 9M 2025 and SAR 3.5m
-  in 9M 2026. The company's own operating profit is after finance costs and before other income: SAR 366m, 518m, 529m, 413m and 400m.
+  Bank. It includes other income, mostly foreign exchange results: a loss of SAR 0.3m in FY2022 and gains of SAR 9.4m, 10.0m and 13.8m in FY2023
+  to FY2025, SAR 7.7m in 9M 2025 and SAR 3.5m in 9M 2026. The company's own operating profit is after finance costs and before other income: SAR
+  361m, 366m, 518m and 529m in FY2022 to FY2025, SAR 413m in 9M 2025 and SAR 400m in 9M 2026.
 - >-
   There is no finance income line: commission on clients' cash, margin lending, securities lending and own sukuk is all part of revenue. Finance
-  costs were SAR 2.6m, 6.8m and 6.4m in FY2023 to FY2025.
+  costs were SAR 2.1m, 2.6m, 6.8m and 6.4m in FY2022 to FY2025. The FY2022 amount is inside general and administrative expenses and is taken from
+  note 28.
 - >-
-  No statements for FY2022 or FY2021 are in the archive, because the company was listed in March 2025 and its first filing is the FY2024 annual
-  report. The FY2022 column holds only opening balances printed there: equity SAR 718m, cash SAR 30.4m and lease liabilities SAR 7.1m.
+  FY2022 comes from the audited FY2022 statements on the company's investor-relations website (KPMG, approved 23 March 2023). They are not in
+  the Drive archive: the company listed in March 2025 and its first filing with the exchange is the FY2024 annual report. The figures are shown
+  as first presented. The FY2023 annual report, which shows 2022 again as the comparative year, is not in the archive and was not reviewed, so
+  nothing in FY2022 is marked as restated and a later change is not known. Closing equity (SAR 718m) and lease liabilities (SAR 7.1m) equal the
+  2023 opening balances in the FY2024 annual report; cash (SAR 30.4m) differs by SAR 1,215, because the balance sheet and the cash flow statement
+  for 2022 print slightly different amounts.
+- >-
+  Three things change between FY2022 and later years. (1) Lending fund: Derayah Trading Finance Fund is outside FY2022 and outside the FY2023
+  income statement and cash flow. It is in total assets and cash from end-2023 and in every line from FY2024. End-2022 total assets of SAR 917m
+  compare with SAR 1,042m at end-2023 without the fund (+13.6%) and SAR 2,301m with it. No filing gives end-2022 with the fund. (2) Cash flow:
+  in FY2022 purchases (SAR 203m) and sales (SAR 147m) of investments through profit or loss are in investing. From FY2023 they are in operating
+  cash flow. (3) Finance costs: inside general and administrative expenses in FY2022, on their own line from FY2023.
+- >-
+  Effect of the cash flow change: on the FY2022 presentation operating cash flow was SAR 201m in FY2022 and SAR 255m in FY2023 (+27.2%). On the
+  later presentation it was SAR 245m in FY2023 and would have been about SAR 145m in FY2022. The SAR 255m and SAR 145m are our arithmetic, for
+  information only; the company prints neither, and the tables keep SAR 201m and SAR 245m. Growth rates of operating cash flow, free cash flow
+  and total assets that start in FY2022 therefore cross a change of basis.
 - >-
   Lending fund: Derayah Trading Finance Fund lends to Derayah's margin clients with outside investors' money. Derayah manages it, holds no units
   and keeps 50% of the return in a second band and all of it in a third (2026 third-quarter interim p.10). The FY2025 annual report (note 49)
@@ -343,28 +424,31 @@ data_notes:
   cash paid out; the same method gives the printed amounts for FY2024, FY2025 and the first quarter of 2026. For 9M 2025 we use the restatement
   in note 31, SAR 74.6m, which is after small gains of the fund itself.
 - >-
-  Result on own investments, part of normal revenue: gains of SAR 17.0m, 36.7m and 50.3m in FY2023 to FY2025. For nine months it is not printed
-  on the present basis: SAR 29.7m was first reported for 9M 2025, and we calculate about SAR 30.7m for 9M 2026. In FY2025 unrealised gains on
-  investments without market prices were SAR 55.6m (2026 third-quarter interim p.26).
+  Result on own investments, part of normal revenue: a loss of SAR 5.3m in FY2022 and gains of SAR 17.0m, 36.7m and 50.3m in FY2023 to FY2025.
+  For nine months it is not printed on the present basis: SAR 29.7m was first reported for 9M 2025, and we calculate about SAR 30.7m for 9M 2026.
+  In FY2025 unrealised gains on investments without market prices were SAR 55.6m (2026 third-quarter interim p.26).
 - >-
   Clients' money is not in cash or on the balance sheet: SAR 1,854m, 1,712m and 1,723m at the ends of 2023 to 2025. Derayah places it with banks
-  and keeps the commission. Assets under management are also off the balance sheet: SAR 10.3bn, 17.2bn and 22.5bn. The interims print neither.
+  and keeps the commission. Assets under management are also off the balance sheet: SAR 6.9bn, 10.3bn, 17.2bn and 22.5bn at the ends of 2022 to
+  2025. The interims print neither.
 - >-
   Operating cash flow includes margin lending and the purchase and sale of investments, while the money of the fund's investors is in financing.
   Change in margin lending: SAR -179m in FY2024, 404m in FY2025, 152m in 9M 2025 and -67.6m in 9M 2026. Investments, net: SAR -140m, -562m, -130m
   and 166m. Money from or to the fund's investors, in financing: SAR 118m, -274m, -218m and -147m.
 - >-
-  Free cash flow (operating cash flow less capex, before deducting lease cash flows classified in financing) was SAR 229m, 323m and 460m in FY2023
-  to FY2025, SAR 469m in 9M 2025 and SAR 572m in 9M 2026. Lease payments were SAR 2.8m to 4.1m a year and are not material. Interest paid (SAR
-  0.3m to 1.4m a year) is already in operating cash flow. The SAR 74.5m paid for the villas in 2024 is on its own line in investing and is not
-  deducted; with it FY2024 would be SAR 249m (we calculate).
+  Free cash flow (operating cash flow less capex, before deducting lease cash flows classified in financing) was SAR 182m, 229m, 323m and 460m
+  in FY2022 to FY2025, SAR 469m in 9M 2025 and SAR 572m in 9M 2026. Lease payments were SAR 2.8m to 4.1m a year and are not material. Interest
+  paid (SAR 0.3m to 1.7m a year) is already in operating cash flow. The SAR 74.5m paid for the villas in 2024 is on its own line in investing
+  and is not deducted; with it FY2024 would be SAR 249m (we calculate).
 - >-
   FY2023 was re-presented in the FY2024 annual report (note 46): finance costs of SAR 2.6m were moved out of general and administrative expenses,
   and purchases (SAR 218m) and sales (SAR 208m) of investments moved from investing to operating cash flow. Commission expenses were split from
   general and administrative expenses from FY2024.
 - >-
-  One-offs: only the legal settlement is taken out. Calculated EBITDA without it was SAR 563m in FY2025 and SAR 430m in 9M 2025. The employee
-  share plan (SAR 55.3m in FY2025, SAR 41.0m in 9M 2025, SAR 21.8m in 9M 2026) runs until 2029 and is a normal cost, so it is not taken out.
+  One-offs: in FY2022 the fee for setting up D360 Bank (SAR 163.8m) and the two costs that came with it, the share award to the employees who
+  set it up (SAR 52.7m) and value added tax (SAR 29m); in FY2025 and 9M 2025 a legal settlement. Calculated EBITDA without them was SAR 294m in
+  FY2022, SAR 563m in FY2025 and SAR 430m in 9M 2025. After 2022 only interest on the award is booked (SAR 0.9m in FY2023). The employee share
+  plan (SAR 55.3m in FY2025, SAR 41.0m in 9M 2025, SAR 21.8m in 9M 2026) runs until 2029 and is a normal cost, so it is not taken out.
 - >-
   Margin lending at end-2025: gross SAR 1,090m, of which SAR 598m in Stage 1 and SAR 491m in Stage 2, with none in Stage 3; the allowance was
   SAR 1.0m. At end-2024 it was SAR 1,494m, with SAR 552m in Stage 2. Collateral was SAR 2,283m (SAR 3,434m). Clients must add money when their
@@ -373,13 +457,13 @@ data_notes:
 - >-
   Covenants: the filings describe none for the bank facility and report no breach. The facility needs no collateral.
 - >-
-  D360 Bank was carried at SAR 264m, 191m and 158m at the ends of 2023 to 2025 and SAR 170m at 30 September 2026. The printed number of new shares
-  in its 2026 capital increase (72,916,667) does not match the printed increase in capital (SAR 817m) at a par value of SAR 10; the interim does
-  not explain this. Sixteen employees who helped set up the bank are entitled to shares in it, settled after August 2027; the liability was SAR
-  64.0m at 30 September 2026.
+  D360 Bank was carried at SAR 292m, 264m, 191m and 158m at the ends of 2022 to 2025 and SAR 170m at 30 September 2026. The printed number of
+  new shares in its 2026 capital increase (72,916,667) does not match the printed increase in capital (SAR 817m) at a par value of SAR 10; the
+  interim does not explain this. Sixteen employees who helped set up the bank are entitled to shares in it, settled after August 2027; the liability
+  was SAR 64.0m at 30 September 2026.
 - >-
-  Unearned revenue of SAR 29.4m is left from a fee of SAR 193m received in 2022 for setting up D360 Bank. SAR 15.1m of it has been current since
-  end-2025.
+  Unearned revenue of SAR 29.4m is left from the SAR 193m received in shares in 2022 for setting up D360 Bank. SAR 15.1m of it has been current
+  since end-2025.
 - >-
   Investments at fair value through profit or loss were SAR 369m, 981m and 846m at the ends of 2024 and 2025 and at 30 September 2026. Money-market
   funds (SAR 444m at end-2025, SAR 173m at 30 September 2026) are not counted in net debt. At 30 September 2026, SAR 461m was valued without market
@@ -395,9 +479,9 @@ data_notes:
   Zakat: the 2019 to 2021 assessments were settled in 2024 and about SAR 9m of provisions was reversed. The final 2024 assessment of August 2026
   added SAR 1.7m, which was paid. The 2025 assessment is open.
 - >-
-  Audit: KPMG gave unmodified opinions for FY2024 and FY2025 and reviewed the interims to March 2026; EY has reviewed them since June 2026. EY's
-  conclusions are unmodified, with an emphasis of matter on the restated comparatives. Key audit matters were unquoted investments (FY2024) and
-  control over managed funds (FY2025).
+  Audit: KPMG gave unmodified opinions for FY2022, FY2024 and FY2025 and reviewed the interims to March 2026; EY has reviewed them since June
+  2026. EY's conclusions are unmodified, with an emphasis of matter on the restated comparatives. Key audit matters were unquoted investments
+  (FY2024) and control over managed funds (FY2025).
 - >-
   Commitments to invest were SAR 52.1m, 37.5m and 174m at the ends of 2024 and 2025 and at 30 September 2026. Bank guarantees were SAR 29.4m at
   end-2025.

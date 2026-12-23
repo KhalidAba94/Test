@@ -3,7 +3,8 @@ workbook_title: 'Financial Services: financial analysis 2022–2026 (10 Saudi li
 intro: 'Financial analysis of the ten Saudi-listed companies filed under Financial Services in the archive, for FY2022–FY2025 and the first nine months of 2026: Saudi Tadawul Group and Derayah Financial
   (capital markets); Amlak International, SHL Finance, Nayifat Finance, MRNA (Morabaha Marina) and Tas''heel (United International Holding) (finance companies); Saudi Advanced Industries (SAIC), Saudi Darb
   Investment and Kingdom Holding (investment holdings). Built from the ''Tadawul Financials'' archive of Saudi Exchange filings (audited annual and reviewed interim statements, and the exchange''s XBRL
-  data files), with the method used for the earlier sector workbooks: every figure traced to its archive file and PDF page, like-for-like bridges, and one-offs with their zakat status.'
+  data files), plus Derayah''s audited FY2022 statements from its own website, with the method used for the earlier sector workbooks: every figure traced to its file and PDF page, like-for-like bridges,
+  and one-offs with their zakat status.'
 coverage_note: 'File-level checks (company name, period, units, assurance) were done inside every file - see Sources. Every core figure was compared with the PDF statements by an analyst, and every disclosed
   figure was then searched for on its PDF page (Data sheet: PDF match status and manual check).'
 group_word: group
@@ -50,9 +51,8 @@ sections:
   - 'Nine-month ratios that set an income or cost line against a balance-sheet average (return on equity and assets, financing yield, funding cost, net financing margin, cost of risk) are annualised (×
     12/9). Averages use the opening and closing balance: December and September for nine months. Income figures in the tables are never annualised.'
   - 'All ten companies report to 31 December. Listings: Saudi Tadawul Group (December 2021), Nayifat (November 2021), SHL (April 2022), Tas''heel (December 2024) and Derayah (March 2025) are recent. Tas''heel''s
-    FY2022 and FY2023 statements were filed with its listing. Derayah''s earliest statements in the archive are for FY2024, with FY2023 beside them, so its FY2022 income and cash flow are blank, and its
-    FY2022 balances are the few that these statements print as opening balances. Capital markets therefore covers one company in FY2022 and two from FY2023; the other groups cover every company in every
-    year.'
+    FY2022 and FY2023 statements were filed with its listing. Derayah''s earliest statements in the archive are for FY2024, with FY2023 beside them. Its FY2022 figures come from the audited FY2022 statements
+    on its investor-relations website (ir.derayah.com, file Derayah-FS-FY2022-English.pdf). They are shown as first presented, not as restated. Every group therefore covers every company in every full year.'
   - The Data sheet shows for each nine-month balance the 30 September figure of the reviewed interim statement; growth of balances in 9M 2026 is measured from 31 December 2025 on the sector sheet, and from
     30 September 2025 on the group and company sheets, as the column headings say.
 - heading: Numbers and labels
@@ -143,25 +143,27 @@ sections:
     and property and their reversals, and similar items the filings show apart are listed as one-offs, whatever their size.
 - heading: One-off items
   lines:
-  - 'The test differs by group, because normal business differs. Capital markets: legal settlements, disposals and impairments outside trading. Finance companies: fair-value results on derivatives that
-    are not hedges, gains on buying a business, and step changes from a new estimation method outside the credit-loss line. Investment holdings: gains on selling associates, subsidiaries and property, and
-    impairments of them and their reversals. Other items count only when the filing calls them non-recurring, or they are clearly outside normal operations, and they exceed 5% of profit before zakat. Items
-    below these tests are described on the company pages with their amounts.'
+  - 'The test differs by group, because normal business differs. Capital markets: legal settlements, disposals and impairments outside trading, and a fee earned once for setting up a business, together
+    with the costs that came with it. Finance companies: fair-value results on derivatives that are not hedges, gains on buying a business, and step changes from a new estimation method outside the credit-loss
+    line. Investment holdings: gains on selling associates, subsidiaries and property, and impairments of them and their reversals. Other items count only when the filing calls them non-recurring, or they
+    are clearly outside normal operations, and they exceed 5% of profit before zakat. Items below these tests are described on the company pages with their amounts.'
   - Net profit attributable is always shown as reported. It is not adjusted, because the filings do not give both the zakat effect and the minority share of the items; each company page says so.
   - Expected credit losses are not one-offs, even when they are unusually large, because they are a lender's normal cost. A change of method or a management add-on is described on the company page with
     its amount.
 - heading: How the figures were checked
   lines:
-  - 'Stage 1, by analysts: every core figure of every company and period was compared with the audited or reviewed PDF statements, page by page (2,416 checks, about 240 per company). Scanned pages were
-    read by OCR and checked against printed subtotals or by eye. 1,243 matched as they were, 48 were corrected and 787 added where the exchange''s XBRL file was wrong or missing, and 338 were ''not applicable''
+  - 'Stage 1, by analysts: every core figure of every company and period was compared with the audited or reviewed PDF statements, page by page (2,414 checks, about 240 per company). Scanned pages were
+    read by OCR and checked against printed subtotals or by eye. 1,241 matched as they were, 48 were corrected and 809 added where the exchange''s XBRL file was wrong or missing, and 316 were ''not applicable''
     or ''not printed'' for that company (e.g. no gross profit line). Each correction cites its file and page (Data sheet).'
-  - 'Stage 2, automatic: every disclosed figure (1,465) was searched for on its PDF page, including the OCR text of scanned pages, and the line it was found on was compared with the figure''s label. Of
-    the 358 calculated figures, 350 were recomputed from their inputs and all reproduce; the other 8 are sums of printed lines checked against the PDF page.'
-  - 'Stage 3, manual: the 644 figures the search could not place, or found on a line with a different label, were matched to the stage 1 page checks: 644 confirmed.'
+  - 'Stage 2, automatic: every disclosed figure (1,487) was searched for on its PDF page, including the OCR text of scanned pages, and the line it was found on was compared with the figure''s label. Of
+    the 366 calculated figures, 358 were recomputed from their inputs and all reproduce; the other 8 are sums of printed lines checked against the PDF page.'
+  - 'Stage 3, manual: the 647 figures the search could not place, or found on a line with a different label, were matched to the stage 1 page checks: 647 confirmed.'
   - 'Accepted limitations: Derayah''s total assets at 30 September 2025 are blank, because no filing prints them on the basis used from the FY2025 annual report onwards (with the fund it now consolidates);
-    the printed amount without the fund is in its data notes. Operating cash flow is not on one basis across the companies, because some pay finance costs inside it and others in financing; each page says
-    which. Several of the older statements are scanned images: they were read by text recognition, cross-added, and checked by eye where a digit was unclear. Every figure shown is printed in, or calculated
-    from, a PDF statement in the archive. No net asset value is calculated for the investment holdings: equity per share is a book figure.'
+    the printed amount without the fund is in its data notes. Derayah''s FY2022 is without the fund and on an earlier cash flow presentation, and its FY2023 annual report, which is not in the archive, was
+    not reviewed. So FY2022 growth bases in total assets, operating cash flow and free cash flow are not like for like; its page gives the size of each change. Operating cash flow is not on one basis across
+    the companies, because some pay finance costs inside it and others in financing; each page says which. Several of the older statements are scanned images: they were read by text recognition, cross-added,
+    and checked by eye where a digit was unclear. Every figure shown is printed in, or calculated from, a PDF statement listed in Sources. No net asset value is calculated for the investment holdings: equity
+    per share is a book figure.'
   - Calculated figures are recomputed from their inputs; group totals and ratios are live Excel formulas over the company figures and were checked against an independent calculation.
 - heading: Confidence
   lines:
@@ -181,23 +183,3 @@ sections:
     = no PDF in the archive presents the figure (XBRL only).'
   - 'Sources status: used = the file was read and used; used-with-flag = used, with a note (e.g. scanned pages or a name not found in the text layer); flagged = the exchange''s label or symbol differs from
     the file''s own content, explained in read_note.'
-extra_sheets:
-- file: registers/market_context.csv
-  name: Market_context
-  heading: 'The market around the ten companies: finance company credit, interest rates and share trading'
-  sub: Published by the Saudi Central Bank and Saudi Tadawul Group; not calculated by us. Blank = not published for that date. The industry figures cover every licensed finance company, not only the five
-    in this workbook.
-  widths:
-  - 18
-  - 46
-  - 10
-  - 11
-  - 11
-  - 11
-  - 11
-  - 11
-  - 11
-  - 11
-  - 46
-  - 8
-  - 44
