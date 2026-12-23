@@ -42,6 +42,7 @@ PCT = '0.0%;(0.0%);0.0%'
 PCT2 = '0.00%;(0.00%);0.00%'   # ROA and margin on assets need two decimals
 BP = '0" bp";(0" bp");"0 bp"'   # cost of risk in basis points (value x 10,000), as on the HTML page
 XF = '0.0"x";(0.0"x");0.0"x"'          # multiples (net debt / EBITDA)
+XF2 = '0.00"x";(0.00"x");0.00"x"'      # the same with two decimals, where a small change is compared
 PP = '+0.0" pp";-0.0" pp";"0.0 pp"'
 
 NAMES = {}
@@ -1364,6 +1365,13 @@ def build_sector(wb, sector, cfg, ds, narr, comp_sheets):
         def n_in(m, p):
             return ds["sector"]["ex_largest" if excl else "all"][m]["totals"][p]["n"]
 
+        def wrap_row(q):   # a label of more than one line: wrap it and centre the figures of the row
+            n = str(ws.cell(row=q, column=1).value).count("\n") + 1
+            ws.cell(row=q, column=1).alignment = Alignment(wrap_text=True, vertical="center")
+            for x in range(2, 11):
+                ws.cell(row=q, column=x).alignment = Alignment(vertical="center", horizontal=ws.cell(row=q, column=x).alignment.horizontal)
+            ws.row_dimensions[q].height = max(ws.row_dimensions[q].height or 15, 12 * n + 3)
+
         def side_note(r1, r2, text):
             ws.merge_cells(start_row=r1, start_column=12, end_row=r2, end_column=16)
             c = ws.cell(row=r1, column=12, value=client_text(text))
@@ -1524,11 +1532,15 @@ def build_sector(wb, sector, cfg, ds, narr, comp_sheets):
             if mr:
                 ws[f"J{r}"] = f'=IF(AND(ISNUMBER(H{r}),ISNUMBER(I{r})),I{r}-H{r},"")'
                 ws[f"J{r}"].number_format, ws[f"J{r}"].font, ws[f"J{r}"].fill = '+0.00"x";-0.00"x";0.00"x"', f(size=9), YTD_FILL
+            if mr:   # the change is small: two decimals; the label may run over two lines
+                for col in cols.values():
+                    ws[f"{col}{r}"].number_format = XF2
+                wrap_row(r)
             if tnotes.get(rk) and not (mr and excl):
                 side_note(r, r, tnotes[rk])
             r += 1
             if mr and mr.get("count"):   # companies behind the ratio in each column
-                ws.cell(row=r, column=1, value=f"  companies in the ratio (of {nblock})").font = f(italic=True, size=9, color=GREY)
+                ws.cell(row=r, column=1, value=f"  companies in each column (of {nblock})").font = f(italic=True, size=9, color=GREY)
                 for p, col in cols.items():
                     g_ = [f"--ISNUMBER({rng(m_, q)})" for q in (("9M2025", "9M2026") if p.startswith("9M") else (p,)) for m_ in (spec[0], spec[1].split(":")[-1])]
                     ws[f"{col}{r}"] = f"=SUMPRODUCT({','.join(g_ + ([f'--(ROW({rng(spec[0], p)})<>{row_of(spec[0], excl)})'] if excl else []))})"
@@ -1539,9 +1551,10 @@ def build_sector(wb, sector, cfg, ds, narr, comp_sheets):
         for lab_, fx_, g_ in snaps:
             ws.cell(row=r, column=1, value=lab_).font = f(italic=True, size=9)
             ws[f"I{r}"] = fx_
-            ws[f"I{r}"].number_format, ws[f"I{r}"].font, ws[f"I{r}"].fill = XF, f(italic=True, size=9), YTD_FILL
+            ws[f"I{r}"].number_format, ws[f"I{r}"].font, ws[f"I{r}"].fill = XF2, f(italic=True, size=9), YTD_FILL
             ws[f"J{r}"] = f'=SUMPRODUCT({g_})&" companies"'
             ws[f"J{r}"].font = f(italic=True, size=9, color=GREY)
+            wrap_row(r)
             r += 1
         return r + 1, out
 
