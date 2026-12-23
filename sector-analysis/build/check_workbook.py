@@ -50,7 +50,7 @@ for sector in list(ds.keys()):
         elif isinstance(v, str) and v.startswith("3. "):
             block = None
         if block and isinstance(v, str):
-            labels[(block, v.strip())] = r
+            labels.setdefault((block, v.strip()), r)   # extra tables below the totals may repeat a label: the first one is the total
     for scope in (("all", "ex_largest") if len(d["tickers"]) > 1 else ("all",)):
         for m, lab in ((cfg["top_line"], cfg["top_line_name"]), (cfg["profit"], cfg.get("profit_name", "Net profit attributable to shareholders"))):
             r = labels[(scope, lab)]
@@ -72,7 +72,7 @@ for sector in list(ds.keys()):
             if rk in (cfg.get("ratios_company_only") or []):
                 continue
             lab = (cfg.get("ratio_labels") or {}).get(rk, spec[2]).replace("{n}", str(d["sector"][key][rk]["9M2026"]["n"]))
-            r = labels.get((scope, lab)) or labels.get((scope, spec[2]))
+            r = labels.get((scope, lab.strip())) or labels.get((scope, spec[2].strip()))
             if r is None:
                 print("missing ratio row", sector, scope, rk)
                 continue

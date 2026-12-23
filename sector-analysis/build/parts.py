@@ -92,7 +92,8 @@ def from_label(label, value, unit):
             if eq and fits(tot, value, sc):
                 reps = [a for k, a in eq for _ in range(k)]
                 return [(f"Payment {i} of {len(reps)}", a, u) for i, a in enumerate(reps, start=1)]
-    bare = re.sub(r"\((?!\s*[\d,.]+\s*\))[^()]*(?:\([^()]*\)[^()]*)*\)", " ", label or "")
+    named = re.sub(r"\s*/\s*\(([A-Za-z][A-Za-z -]*)\)", r" or \1", label or "")   # "gain / (loss)" reads "gain or loss"
+    bare = re.sub(r"\((?!\s*[\d,.]+\s*\))[^()]*(?:\([^()]*\)[^()]*)*\)", " ", named)
     out = _from_label(bare, value, unit) if bare != (label or "") else None
     # an amount in brackets can be a remark ("(32,640,672)") or a negative figure: try the plain reading last
     plain = re.sub(r"\(([\d,.]+)\)", r"\1", label)

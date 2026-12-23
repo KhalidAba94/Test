@@ -1,0 +1,1374 @@
+{
+ "Insurers": {
+  "template": "custom",
+  "top_line": "REV",
+  "top_line_name": "Insurance revenue",
+  "profit": "NI_ATTR",
+  "rows": [
+   [
+    "REV",
+    "Insurance revenue",
+    "val"
+   ],
+   [
+    "REV",
+    "  growth YoY",
+    "growth"
+   ],
+   [
+    "GWP",
+    "Gross written premiums (company measure, from the notes)",
+    "val"
+   ],
+   [
+    "ISE",
+    "Insurance service expenses",
+    "val"
+   ],
+   [
+    "CLAIMS",
+    "  Claims and attributable expenses of the period",
+    "val"
+   ],
+   [
+    "PRIOR",
+    "  Change in estimates for earlier years' claims (minus = release)",
+    "val"
+   ],
+   [
+    "ONER",
+    "  Losses on onerous contracts, net of reversals",
+    "val"
+   ],
+   [
+    "ACQ",
+    "  Amortised acquisition costs",
+    "val"
+   ],
+   [
+    "RI_NET",
+    "Net result of reinsurance held (minus = cost)",
+    "val"
+   ],
+   [
+    "POOLS",
+    "Share of surplus from insurance pools",
+    "val"
+   ],
+   [
+    "ISR",
+    "Insurance service result (C)",
+    "val"
+   ],
+   [
+    "INV_INC",
+    "Net investment income (without savings held for policyholders)",
+    "val"
+   ],
+   [
+    "UL_INC",
+    "Result of unit-linked savings investments, passed on to policyholders",
+    "val"
+   ],
+   [
+    "IFE",
+    "Net insurance finance result (minus = cost)",
+    "val"
+   ],
+   [
+    "OPEX_OTH",
+    "Other operating expenses (not in the service result)",
+    "val"
+   ],
+   [
+    "OTHER_INC",
+    "Other income and costs, net",
+    "val"
+   ],
+   [
+    "SURPLUS_PH",
+    "Policyholders' share of the surplus",
+    "val"
+   ],
+   [
+    "PBT",
+    "Profit before zakat and tax",
+    "val"
+   ],
+   [
+    "PBT_U",
+    "Profit before zakat excluding identified one-off items (C)",
+    "val"
+   ],
+   [
+    "NI_ATTR",
+    "Net profit attributable to shareholders",
+    "val"
+   ],
+   [
+    "NI_ATTR",
+    "  growth YoY",
+    "growth"
+   ],
+   [
+    "NET_COST",
+    "Net cost of insurance (C): service expenses, net reinsurance, other operating costs",
+    "val"
+   ],
+   [
+    "RI_COST",
+    "  of which net reinsurance cost (C; minus = income)",
+    "val"
+   ],
+   [
+    "REV_MED",
+    "Insurance revenue: medical",
+    "val"
+   ],
+   [
+    "REV_MOT",
+    "Insurance revenue: motor",
+    "val"
+   ],
+   [
+    "REV_PC",
+    "Insurance revenue: property, casualty and other general",
+    "val"
+   ],
+   [
+    "REV_PS",
+    "Insurance revenue: protection and savings",
+    "val"
+   ],
+   [
+    "ISR_MED",
+    "Service result after reinsurance: medical",
+    "val"
+   ],
+   [
+    "ISR_MOT",
+    "Service result after reinsurance: motor",
+    "val"
+   ],
+   [
+    "ISR_PC",
+    "Service result after reinsurance: property, casualty and other general",
+    "val"
+   ],
+   [
+    "ISR_PS",
+    "Service result after reinsurance: protection and savings",
+    "val"
+   ],
+   [
+    "CFO",
+    "Operating cash flow (as reported)",
+    "val"
+   ],
+   [
+    "CAP_RAISED",
+    "Cash raised from shareholders",
+    "val"
+   ],
+   [
+    "DIV_PAID",
+    "Dividends paid",
+    "val"
+   ],
+   [
+    "TA",
+    "Total assets (period-end)",
+    "val"
+   ],
+   [
+    "CASH",
+    "Cash and cash equivalents (period-end)",
+    "val"
+   ],
+   [
+    "INV_BOOK",
+    "Deposits and investments (period-end)",
+    "val"
+   ],
+   [
+    "INVA",
+    "Cash, deposits and investments (C, period-end)",
+    "val"
+   ],
+   [
+    "UL_BOOK",
+    "Unit-linked savings investments held for policyholders (period-end)",
+    "val"
+   ],
+   [
+    "ICL",
+    "Insurance contract liabilities, net of assets (period-end)",
+    "val"
+   ],
+   [
+    "RIA",
+    "Reinsurance contract assets, net of liabilities (period-end)",
+    "val"
+   ],
+   [
+    "DEBT",
+    "Borrowings (period-end)",
+    "val"
+   ],
+   [
+    "EQ_ATTR",
+    "Equity attributable (period-end)",
+    "val"
+   ],
+   [
+    "SHARE_CAP",
+    "  Share capital",
+    "val"
+   ],
+   [
+    "RET_EARN",
+    "  Retained earnings (minus = accumulated losses)",
+    "val"
+   ]
+  ],
+  "totals": [
+   [
+    "REV",
+    "Insurance revenue"
+   ],
+   [
+    "GWP",
+    "Gross written premiums (companies that print them)"
+   ],
+   [
+    "ISE",
+    "Insurance service expenses"
+   ],
+   [
+    "RI_NET",
+    "Net result of reinsurance held"
+   ],
+   [
+    "ISR",
+    "Insurance service result"
+   ],
+   [
+    "INV_INC",
+    "Net investment income"
+   ],
+   [
+    "IFE",
+    "Net insurance finance result"
+   ],
+   [
+    "OPEX_OTH",
+    "Other operating expenses"
+   ],
+   [
+    "OTHER_INC",
+    "Other income and costs, net"
+   ],
+   [
+    "PBT",
+    "Profit before zakat and tax"
+   ],
+   [
+    "PBT_U",
+    "Profit before zakat excluding identified one-off items"
+   ],
+   [
+    "NI_ATTR",
+    "Net profit attributable to shareholders"
+   ],
+   [
+    "CFO",
+    "Operating cash flow"
+   ],
+   [
+    "CAP_RAISED",
+    "Cash raised from shareholders"
+   ],
+   [
+    "DIV_PAID",
+    "Dividends paid"
+   ],
+   [
+    "TA",
+    "Total assets (period-end)"
+   ],
+   [
+    "INVA",
+    "Cash, deposits and investments (period-end)"
+   ],
+   [
+    "ICL",
+    "Insurance contract liabilities, net (period-end)"
+   ],
+   [
+    "EQ_ATTR",
+    "Equity attributable (period-end)"
+   ]
+  ],
+  "totals_notes": [
+   "The insurance service result includes the share of insurance pools of the companies that print one; the pools have no total of their own, because not every company prints its share. Two small lines are also without a total: the policyholders' share of the surplus (printed by three companies) and the result of savings funds held for policyholders, which does not change profit. Lines of business are in tables 1c and 1d.",
+   "Saudi Re reinsures other insurers, so part of its revenue is the reinsurance cost of companies in the same totals."
+  ],
+  "matched_tables": [
+   {
+    "title": "1a. Without the three largest insurers, full years (SAR m)",
+    "key": "EX3",
+    "periods": [
+     "FY2022",
+     "FY2023",
+     "FY2024",
+     "FY2025"
+    ],
+    "require": [
+     "REV",
+     "PBT",
+     "NI_ATTR"
+    ],
+    "exclude": [
+     "8010",
+     "8210",
+     "8230"
+    ],
+    "rows": [
+     {
+      "label": "Insurance revenue",
+      "metric": "REV"
+     },
+     {
+      "label": "Insurance service result",
+      "metric": "ISR"
+     },
+     {
+      "label": "Net investment income",
+      "metric": "INV_INC"
+     },
+     {
+      "label": "Profit before zakat and tax",
+      "metric": "PBT"
+     },
+     {
+      "label": "Net profit attributable to shareholders",
+      "metric": "NI_ATTR",
+      "bold": true
+     },
+     {
+      "label": "Equity attributable (period-end)",
+      "metric": "EQ_ATTR"
+     },
+     {
+      "label": "Combined ratio",
+      "num": "NET_COST",
+      "den": "REV",
+      "fmt": "pct"
+     }
+    ],
+    "note": "Tawuniya, Bupa Arabia and Al Rajhi Takaful are left out. They are the three with the most revenue in FY2025."
+   },
+   {
+    "title": "1b. Without the three largest insurers, nine months (SAR m)",
+    "key": "EX3Y",
+    "periods": [
+     "9M2025",
+     "9M2026"
+    ],
+    "require": [
+     "REV",
+     "PBT",
+     "NI_ATTR"
+    ],
+    "exclude": [
+     "8010",
+     "8210",
+     "8230"
+    ],
+    "rows": [
+     {
+      "label": "Insurance revenue",
+      "metric": "REV"
+     },
+     {
+      "label": "Insurance service result",
+      "metric": "ISR"
+     },
+     {
+      "label": "Net investment income",
+      "metric": "INV_INC"
+     },
+     {
+      "label": "Profit before zakat and tax",
+      "metric": "PBT"
+     },
+     {
+      "label": "Net profit attributable to shareholders",
+      "metric": "NI_ATTR",
+      "bold": true
+     },
+     {
+      "label": "Equity attributable (period-end)",
+      "metric": "EQ_ATTR"
+     },
+     {
+      "label": "Combined ratio",
+      "num": "NET_COST",
+      "den": "REV",
+      "fmt": "pct"
+     }
+    ],
+    "note": "UCA is also left out, in both years, because the archive has no 9M 2026 report of it."
+   },
+   {
+    "title": "1c. Lines of business, full years (SAR m)",
+    "key": "LOB",
+    "periods": [
+     "FY2022",
+     "FY2023",
+     "FY2024",
+     "FY2025"
+    ],
+    "require": [
+     "REV"
+    ],
+    "exclude": [
+     "8012",
+     "8200"
+    ],
+    "rows": [
+     {
+      "label": "Medical: insurance revenue",
+      "metric": "REV_MED"
+     },
+     {
+      "label": "  service result after reinsurance",
+      "metric": "ISR_MED",
+      "bold": true
+     },
+     {
+      "label": "  service result / revenue",
+      "num": "ISR_MED",
+      "den": "REV_MED",
+      "fmt": "pct",
+      "bold": false
+     },
+     {
+      "label": "Motor: insurance revenue",
+      "metric": "REV_MOT"
+     },
+     {
+      "label": "  service result after reinsurance",
+      "metric": "ISR_MOT",
+      "bold": true
+     },
+     {
+      "label": "  service result / revenue",
+      "num": "ISR_MOT",
+      "den": "REV_MOT",
+      "fmt": "pct",
+      "bold": false
+     },
+     {
+      "label": "Property, casualty and other general: insurance revenue",
+      "metric": "REV_PC"
+     },
+     {
+      "label": "  service result after reinsurance",
+      "metric": "ISR_PC",
+      "bold": true
+     },
+     {
+      "label": "  service result / revenue",
+      "num": "ISR_PC",
+      "den": "REV_PC",
+      "fmt": "pct",
+      "bold": false
+     },
+     {
+      "label": "Protection and savings: insurance revenue",
+      "metric": "REV_PS"
+     },
+     {
+      "label": "  service result after reinsurance",
+      "metric": "ISR_PS",
+      "bold": true
+     },
+     {
+      "label": "  service result / revenue",
+      "num": "ISR_PS",
+      "den": "REV_PS",
+      "fmt": "pct",
+      "bold": false
+     }
+    ],
+    "note": "Aljazira Takaful and Saudi Re are left out: they do not print these four lines for every year. A company that does not write a line adds nothing to it. The service result is after reinsurance, before pools and before other operating expenses."
+   },
+   {
+    "title": "1d. Lines of business, nine months (SAR m)",
+    "key": "LOBY",
+    "periods": [
+     "9M2025",
+     "9M2026"
+    ],
+    "require": [
+     "REV"
+    ],
+    "exclude": [
+     "8012",
+     "8200"
+    ],
+    "rows": [
+     {
+      "label": "Medical: insurance revenue",
+      "metric": "REV_MED"
+     },
+     {
+      "label": "  service result after reinsurance",
+      "metric": "ISR_MED",
+      "bold": true
+     },
+     {
+      "label": "  service result / revenue",
+      "num": "ISR_MED",
+      "den": "REV_MED",
+      "fmt": "pct",
+      "bold": false
+     },
+     {
+      "label": "Motor: insurance revenue",
+      "metric": "REV_MOT"
+     },
+     {
+      "label": "  service result after reinsurance",
+      "metric": "ISR_MOT",
+      "bold": true
+     },
+     {
+      "label": "  service result / revenue",
+      "num": "ISR_MOT",
+      "den": "REV_MOT",
+      "fmt": "pct",
+      "bold": false
+     },
+     {
+      "label": "Property, casualty and other general: insurance revenue",
+      "metric": "REV_PC"
+     },
+     {
+      "label": "  service result after reinsurance",
+      "metric": "ISR_PC",
+      "bold": true
+     },
+     {
+      "label": "  service result / revenue",
+      "num": "ISR_PC",
+      "den": "REV_PC",
+      "fmt": "pct",
+      "bold": false
+     },
+     {
+      "label": "Protection and savings: insurance revenue",
+      "metric": "REV_PS"
+     },
+     {
+      "label": "  service result after reinsurance",
+      "metric": "ISR_PS",
+      "bold": true
+     },
+     {
+      "label": "  service result / revenue",
+      "num": "ISR_PS",
+      "den": "REV_PS",
+      "fmt": "pct",
+      "bold": false
+     }
+    ],
+    "note": "As in 1c. UCA is also left out, in both years, because the archive has no 9M 2026 report of it."
+   }
+  ],
+  "matched_chart": [
+   {
+    "key": "LOB",
+    "title": "Service result after reinsurance by line of business (SAR m)",
+    "basis": "the same insurers in every year; Aljazira Takaful and Saudi Re are not included",
+    "metrics": [
+     "ISR_MED",
+     "ISR_MOT",
+     "ISR_PC",
+     "ISR_PS"
+    ],
+    "labels": [
+     "Medical",
+     "Motor",
+     "Property, casualty and other general",
+     "Protection and savings"
+    ],
+    "colors": [
+     "1F3864",
+     "C0504D",
+     "2E75B6",
+     "F2A93B"
+    ]
+   },
+   {
+    "key": "EX3",
+    "title": "Insurers without the three largest (SAR m)",
+    "basis": "without Tawuniya, Bupa Arabia and Al Rajhi Takaful in any year",
+    "metrics": [
+     "ISR",
+     "INV_INC",
+     "NI_ATTR"
+    ],
+    "labels": [
+     "Insurance service result",
+     "Net investment income",
+     "Net profit attributable to shareholders"
+    ],
+    "colors": [
+     "2E75B6",
+     "F2A93B",
+     "1F3864"
+    ]
+   }
+  ],
+  "table_metrics": [
+   "REV",
+   "GWP",
+   "ISE",
+   "CLAIMS",
+   "PRIOR",
+   "ONER",
+   "ACQ",
+   "RI_NET",
+   "POOLS",
+   "ISR",
+   "INV_INC",
+   "UL_INC",
+   "IFE",
+   "OPEX_OTH",
+   "OTHER_INC",
+   "SURPLUS_PH",
+   "PBT",
+   "PBT_U",
+   "NI_ATTR",
+   "REV_MED",
+   "REV_MOT",
+   "REV_PC",
+   "REV_PS",
+   "ISR_MED",
+   "ISR_MOT",
+   "ISR_PC",
+   "ISR_PS",
+   "CFO",
+   "CAP_RAISED",
+   "DIV_PAID",
+   "TA",
+   "CASH",
+   "INV_BOOK",
+   "INVA",
+   "UL_BOOK",
+   "ICL",
+   "RIA",
+   "DEBT",
+   "EQ_ATTR",
+   "SHARE_CAP",
+   "RET_EARN"
+  ],
+  "core": [
+   "REV",
+   "ISE",
+   "RI_NET",
+   "CLAIMS",
+   "PRIOR",
+   "ONER",
+   "ACQ",
+   "INV_INC",
+   "IFE",
+   "OPEX_OTH",
+   "PBT",
+   "NI",
+   "NI_ATTR",
+   "TA",
+   "CASH",
+   "INV_BOOK",
+   "ICL",
+   "RIA",
+   "TE",
+   "EQ_ATTR",
+   "SHARE_CAP",
+   "RET_EARN",
+   "CFO"
+  ],
+  "stock": [
+   "INV_BOOK",
+   "INVA",
+   "UL_BOOK",
+   "ICL",
+   "RIA",
+   "SHARE_CAP",
+   "RET_EARN"
+  ],
+  "derive": [
+   {
+    "code": "ISR",
+    "terms": [
+     [
+      "REV",
+      1
+     ],
+     [
+      "ISE",
+      -1
+     ],
+     [
+      "RI_NET",
+      1
+     ],
+     [
+      "POOLS",
+      1,
+      "opt"
+     ]
+    ],
+    "formula": "Insurance revenue - insurance service expenses + net result of reinsurance held + share of surplus from insurance pools"
+   },
+   {
+    "code": "NET_COST",
+    "terms": [
+     [
+      "ISE",
+      1
+     ],
+     [
+      "RI_NET",
+      -1
+     ],
+     [
+      "OPEX_OTH",
+      1
+     ]
+    ],
+    "formula": "Insurance service expenses - net result of reinsurance held + other operating expenses (numerator of the combined ratio)"
+   },
+   {
+    "code": "RI_COST",
+    "terms": [
+     [
+      "RI_NET",
+      -1
+     ]
+    ],
+    "formula": "Net result of reinsurance held with the sign turned (cost = positive)"
+   },
+   {
+    "code": "PBT_U",
+    "terms": [
+     [
+      "PBT",
+      1
+     ]
+    ],
+    "formula": "Profit before zakat and tax less identified one-off gains, plus one-off losses",
+    "layer": "analytical",
+    "oneoff": "PBT",
+    "ytd": true
+   },
+   {
+    "code": "INVA",
+    "terms": [
+     [
+      "CASH",
+      1
+     ],
+     [
+      "INV_BOOK",
+      1
+     ]
+    ],
+    "formula": "Cash and cash equivalents + deposits and investments"
+   }
+  ],
+  "ratios": {
+   "COMB": [
+    "NET_COST",
+    "REV",
+    "Combined ratio (net cost of insurance / insurance revenue)"
+   ],
+   "CLM_R": [
+    "CLAIMS",
+    "REV",
+    "  Claims and attributable expenses of the period / revenue"
+   ],
+   "PRI_R": [
+    "PRIOR",
+    "REV",
+    "  Change in estimates for earlier years' claims / revenue"
+   ],
+   "ONE_R": [
+    "ONER",
+    "REV",
+    "  Onerous contracts, net / revenue"
+   ],
+   "ACQ_R": [
+    "ACQ",
+    "REV",
+    "  Amortised acquisition costs / revenue"
+   ],
+   "RI_R": [
+    "RI_COST",
+    "REV",
+    "  Net reinsurance cost / revenue"
+   ],
+   "OPX_R": [
+    "OPEX_OTH",
+    "REV",
+    "  Other operating expenses / revenue"
+   ],
+   "SVC_M": [
+    "ISR",
+    "REV",
+    "Insurance service margin (service result / revenue)"
+   ],
+   "INV_Y": [
+    "INV_INC",
+    "avg:INVA",
+    "Investment yield (on average cash, deposits and investments; YTD annualised)"
+   ],
+   "NET_M": [
+    "NI_ATTR",
+    "REV",
+    "Net margin (attributable)"
+   ],
+   "ROE": [
+    "NI_ATTR",
+    "avg:EQ_ATTR",
+    "Return on equity (attributable; YTD annualised)"
+   ],
+   "EQ_A": [
+    "EQ_ATTR",
+    "TA",
+    "Equity / total assets"
+   ],
+   "RE_C": [
+    "RET_EARN",
+    "SHARE_CAP",
+    "Retained earnings / share capital (minus = accumulated losses)"
+   ]
+  },
+  "ratio_fmt": {
+   "COMB": "pct",
+   "CLM_R": "pct",
+   "PRI_R": "pct",
+   "ONE_R": "pct",
+   "ACQ_R": "pct",
+   "RI_R": "pct",
+   "OPX_R": "pct",
+   "SVC_M": "pct",
+   "INV_Y": "pct",
+   "NET_M": "pct",
+   "ROE": "pct",
+   "EQ_A": "pct",
+   "RE_C": "pct"
+  },
+  "step_labels": {
+   "new_capacity": "New capacity (not applicable to insurers)"
+  },
+  "floor_bases": [
+   "REV"
+  ],
+  "min_base": 10,
+  "fy2021_balance_only": true,
+  "opening_extra": [
+   "INV_BOOK",
+   "INVA",
+   "UL_BOOK",
+   "ICL",
+   "RIA",
+   "SHARE_CAP",
+   "RET_EARN"
+  ],
+  "name": "Insurers",
+  "slug": "insurers",
+  "archive": "Insurance_INS",
+  "code": "IN",
+  "split_data": true,
+  "cite_audited": true,
+  "label_width": 70,
+  "classification_note": "Constituents = the 25 licensed insurers of the archive's Insurance folder: 24 direct insurers and Saudi Re, which reinsures other insurers. Some of Saudi Re's revenue is therefore the reinsurance cost of other companies on this list, so the totals count it twice to that extent. Rasan sells other companies' policies through a digital platform and carries no insurance risk: it has its own page and is not in these totals.",
+  "overview": [
+   [
+    "Insurance revenue FY2025 (SAR m)",
+    "v",
+    "REV",
+    "F",
+    13,
+    "num"
+   ],
+   [
+    "Growth FY2025",
+    "g",
+    "REV",
+    "F",
+    12,
+    "pct"
+   ],
+   [
+    "CAGR 2022–25",
+    "v",
+    "REV",
+    "G",
+    12,
+    "pct"
+   ],
+   [
+    "Combined ratio FY2025",
+    "x",
+    "COMB",
+    "F",
+    12,
+    "pct"
+   ],
+   [
+    "Combined ratio FY2024",
+    "x",
+    "COMB",
+    "E",
+    12,
+    "pct"
+   ],
+   [
+    "Insurance service result FY2025 (SAR m)",
+    "v",
+    "ISR",
+    "F",
+    13,
+    "num"
+   ],
+   [
+    "Investment income FY2025 (SAR m)",
+    "v",
+    "INV_INC",
+    "F",
+    13,
+    "num"
+   ],
+   [
+    "Net profit FY2025 (SAR m)",
+    "v",
+    "NI_ATTR",
+    "F",
+    13,
+    "num"
+   ],
+   [
+    "Net profit FY2024 (SAR m)",
+    "v",
+    "NI_ATTR",
+    "E",
+    13,
+    "num"
+   ],
+   [
+    "ROE FY2025",
+    "x",
+    "ROE",
+    "F",
+    12,
+    "pct"
+   ],
+   [
+    "Retained earnings / capital, end-2025",
+    "x",
+    "RE_C",
+    "F",
+    12,
+    "pct"
+   ],
+   [
+    "Revenue growth 9M 2026",
+    "v",
+    "REV",
+    "K",
+    12,
+    "pct"
+   ],
+   [
+    "Combined ratio 9M 2026",
+    "x",
+    "COMB",
+    "J",
+    12,
+    "pct"
+   ],
+   [
+    "Net profit 9M 2026 (SAR m)",
+    "v",
+    "NI_ATTR",
+    "J",
+    13,
+    "num"
+   ],
+   [
+    "Net profit 9M 2025 (SAR m)",
+    "v",
+    "NI_ATTR",
+    "I",
+    13,
+    "num"
+   ]
+  ],
+  "constituents": {
+   "8010": {
+    "name": "Tawuniya",
+    "sub_industry": "Composite",
+    "short": "Tawuniya",
+    "legal_name": "The Company for Cooperative Insurance"
+   },
+   "8012": {
+    "name": "Aljazira Takaful",
+    "sub_industry": "Protection and savings; general",
+    "short": "Aljazira Takaful",
+    "legal_name": "Aljazira Takaful Taawuni Company"
+   },
+   "8020": {
+    "name": "Malath Insurance",
+    "sub_industry": "Motor and general",
+    "short": "Malath",
+    "legal_name": "Malath Cooperative Insurance Company"
+   },
+   "8030": {
+    "name": "Medgulf",
+    "sub_industry": "Composite",
+    "short": "Medgulf",
+    "legal_name": "The Mediterranean and Gulf Cooperative Insurance and Reinsurance Company"
+   },
+   "8040": {
+    "name": "Mutakamela Insurance",
+    "sub_industry": "Composite",
+    "short": "Mutakamela",
+    "legal_name": "Mutakamela Insurance Company (formerly Allianz Saudi Fransi)"
+   },
+   "8050": {
+    "name": "Salama Insurance",
+    "sub_industry": "Motor and general",
+    "short": "Salama",
+    "legal_name": "Salama Cooperative Insurance Company"
+   },
+   "8060": {
+    "name": "Walaa Insurance",
+    "sub_industry": "Composite",
+    "short": "Walaa",
+    "legal_name": "Walaa Cooperative Insurance Company"
+   },
+   "8070": {
+    "name": "Arabian Shield",
+    "sub_industry": "Composite",
+    "short": "Arabian Shield",
+    "legal_name": "Arabian Shield Cooperative Insurance Company"
+   },
+   "8100": {
+    "name": "SAICO",
+    "sub_industry": "Composite",
+    "short": "SAICO",
+    "legal_name": "Saudi Arabian Cooperative Insurance Company"
+   },
+   "8120": {
+    "name": "Gulf Union Alahlia",
+    "sub_industry": "Motor, medical and general",
+    "short": "Gulf Union",
+    "legal_name": "Gulf Union Alahlia Cooperative Insurance Company"
+   },
+   "8150": {
+    "name": "ACIG",
+    "sub_industry": "Motor and general",
+    "short": "ACIG",
+    "legal_name": "Allied Cooperative Insurance Group"
+   },
+   "8160": {
+    "name": "AICC",
+    "sub_industry": "Composite",
+    "short": "AICC",
+    "legal_name": "Arabia Insurance Cooperative Company"
+   },
+   "8170": {
+    "name": "Al-Etihad Insurance",
+    "sub_industry": "Motor and medical",
+    "short": "Al-Etihad",
+    "legal_name": "Al-Etihad Cooperative Insurance Company"
+   },
+   "8180": {
+    "name": "Al Sagr Insurance",
+    "sub_industry": "Medical and motor",
+    "short": "Al Sagr",
+    "legal_name": "Al Sagr Cooperative Insurance Company"
+   },
+   "8190": {
+    "name": "UCA",
+    "sub_industry": "Composite",
+    "short": "UCA",
+    "legal_name": "United Cooperative Assurance Company"
+   },
+   "8200": {
+    "name": "Saudi Re",
+    "sub_industry": "Reinsurer",
+    "short": "Saudi Re",
+    "legal_name": "Saudi Reinsurance Company"
+   },
+   "8210": {
+    "name": "Bupa Arabia",
+    "sub_industry": "Medical",
+    "short": "Bupa Arabia",
+    "legal_name": "Bupa Arabia for Cooperative Insurance Company"
+   },
+   "8230": {
+    "name": "Al Rajhi Takaful",
+    "sub_industry": "Motor; protection and savings",
+    "short": "Al Rajhi Takaful",
+    "legal_name": "Al Rajhi Company for Cooperative Insurance"
+   },
+   "8240": {
+    "name": "Chubb Arabia",
+    "sub_industry": "Property, casualty and motor",
+    "short": "Chubb Arabia",
+    "legal_name": "Chubb Arabia Cooperative Insurance Company"
+   },
+   "8250": {
+    "name": "GIG Saudi",
+    "sub_industry": "Composite",
+    "short": "GIG Saudi",
+    "legal_name": "Gulf Insurance Group (formerly AXA Cooperative Insurance Company)"
+   },
+   "8260": {
+    "name": "Gulf General (GGI)",
+    "sub_industry": "General and medical",
+    "short": "Gulf General",
+    "legal_name": "Gulf General Cooperative Insurance Company"
+   },
+   "8280": {
+    "name": "Liva Insurance",
+    "sub_industry": "General",
+    "short": "Liva",
+    "legal_name": "Liva Insurance Company (formerly Al Alamiya for Cooperative Insurance)"
+   },
+   "8300": {
+    "name": "Wataniya Insurance",
+    "sub_industry": "Motor and general",
+    "short": "Wataniya",
+    "legal_name": "Wataniya Insurance Company"
+   },
+   "8310": {
+    "name": "Amana Insurance",
+    "sub_industry": "Medical and motor",
+    "short": "Amana",
+    "legal_name": "Amana Cooperative Insurance Company"
+   },
+   "8311": {
+    "name": "Enaya Insurance",
+    "sub_industry": "Medical",
+    "short": "Enaya",
+    "legal_name": "Saudi Enaya Cooperative Insurance Company"
+   }
+  },
+  "standard_change": {
+   "kind": "Standard",
+   "label": "new accounting standard: first printed under IFRS 4, shown here under IFRS 17 and IFRS 9 (R when above 0.5%)",
+   "period": "FY2022",
+   "except": [
+    "GWP",
+    "8030-FY2022-CFO",
+    "8030-FY2022-ZAKAT_TAX"
+   ]
+  }
+ },
+ "InsurancePlatform": {
+  "template": "corporate",
+  "top_line": "REV",
+  "top_line_name": "Revenue",
+  "profit": "NI_ATTR",
+  "table_metrics": [
+   "REV",
+   "GP",
+   "OPINC",
+   "EBITDA_C",
+   "EBITDA_U",
+   "NI_ATTR",
+   "CFO",
+   "CAPEX",
+   "FCF",
+   "LEASE_PAY",
+   "FCF_AL",
+   "DEBT",
+   "LEASE_LIAB",
+   "CASH",
+   "NET_DEBT",
+   "TA",
+   "EQ_ATTR"
+  ],
+  "ratios": {
+   "GP_M": [
+    "GP",
+    "REV_M",
+    "Gross margin"
+   ],
+   "EBITDA_M": [
+    "EBITDA_C",
+    "REV_M",
+    "EBITDA margin (calculated)"
+   ],
+   "EBITDA_M_U": [
+    "EBITDA_U",
+    "REV_M",
+    "EBITDA margin excl. identified one-offs"
+   ],
+   "OP_M": [
+    "OPINC",
+    "REV_M",
+    "Operating margin"
+   ],
+   "NET_M": [
+    "NI_ATTR",
+    "REV_M",
+    "Net margin (attributable)"
+   ],
+   "ROE": [
+    "NI_ATTR",
+    "avg:EQ_ATTR",
+    "Return on equity (attributable; YTD annualised)"
+   ],
+   "CAPEX_INT": [
+    "CAPEX",
+    "REV_M",
+    "Capex / revenue"
+   ],
+   "ND_EBITDA": [
+    "NET_DEBT",
+    "ann:EBITDA_C",
+    "Net debt / EBITDA (x; 9M EBITDA annualised)"
+   ]
+  },
+  "fy2021_balance_only": true,
+  "name": "Insurance platform (Rasan)",
+  "slug": "insuranceplatform",
+  "archive": "Insurance_PLT",
+  "code": "IP",
+  "split_data": true,
+  "cite_audited": true,
+  "label_width": 70,
+  "classification_note": "Rasan Information Technology runs a digital platform (Tameeni) that sells insurance policies issued by licensed insurers. Its revenue is commission and service fees, not insurance revenue, so it is shown apart from the insurers and measured like a technology company.",
+  "overview": [
+   [
+    "Revenue FY2025 (SAR m)",
+    "v",
+    "REV",
+    "F",
+    13,
+    "num"
+   ],
+   [
+    "Revenue growth FY2025",
+    "g",
+    "REV",
+    "F",
+    12,
+    "pct"
+   ],
+   [
+    "Revenue CAGR 2022–25",
+    "v",
+    "REV",
+    "G",
+    12,
+    "pct"
+   ],
+   [
+    "Gross margin FY2025",
+    "x",
+    "GP_M",
+    "F",
+    12,
+    "pct"
+   ],
+   [
+    "EBITDA margin FY2025",
+    "x",
+    "EBITDA_M",
+    "F",
+    12,
+    "pct"
+   ],
+   [
+    "Net profit FY2025 (SAR m)",
+    "v",
+    "NI_ATTR",
+    "F",
+    13,
+    "num"
+   ],
+   [
+    "Net profit growth FY2025",
+    "g",
+    "NI_ATTR",
+    "F",
+    12,
+    "pct"
+   ],
+   [
+    "ROE FY2025",
+    "x",
+    "ROE",
+    "F",
+    12,
+    "pct"
+   ],
+   [
+    "Free cash flow FY2025 (SAR m)",
+    "v",
+    "FCF",
+    "F",
+    13,
+    "num"
+   ],
+   [
+    "Net debt FY2025 (SAR m; minus = net cash)",
+    "v",
+    "NET_DEBT",
+    "F",
+    13,
+    "num"
+   ],
+   [
+    "Revenue growth 9M 2026",
+    "v",
+    "REV",
+    "K",
+    12,
+    "pct"
+   ],
+   [
+    "Net profit 9M 2026 (SAR m)",
+    "v",
+    "NI_ATTR",
+    "J",
+    13,
+    "num"
+   ],
+   [
+    "Net profit growth 9M 2026",
+    "v",
+    "NI_ATTR",
+    "K",
+    12,
+    "pct"
+   ]
+  ],
+  "constituents": {
+   "8313": {
+    "name": "Rasan",
+    "sub_industry": "Digital insurance platform",
+    "short": "Rasan",
+    "legal_name": "Rasan Information Technology Company"
+   }
+  }
+ }
+}

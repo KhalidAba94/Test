@@ -1991,17 +1991,20 @@ def labelled_charts(ws, sector, cfg, ds, mat, pc, chart_row, chart_src, ch2_rows
     src = [i for i, _ in (chart_src or [(row_of(top, t), 0) for t in tickers])]
     ch = BarChart(); ch.type = "col"; ch.grouping = "stacked"; ch.overlap = 100; ch.gapWidth = 60
     k0 = 3 + FY.index(start)
-    ttl(ch, f"{cfg['top_line_name']} by {who}, {yrs[0]}–FY2025 (SAR m)\nlabels: {whos} included; not a matched sample")
+    whole = all((FIDX.get((t, p, top)) or {}).get("value_sar_m") not in ("", None) for t in tickers for p in yrs)
+    ttl(ch, f"{cfg['top_line_name']} by {who}, {yrs[0]}–FY2025 (SAR m)\nlabels: {whos} included; " + ("the same in every year" if whole else "not a matched sample"))
     add(ch, src, k0, 6, lab1, PAL[:len(src) - 1] + ["A6A6A6"] if chart_src else PAL)
     ch.height, ch.width = 9.5, 17
     ws.add_chart(ch, f"A{chart_row}")
     # 2. cash and distributions / profit on a matched sample
     row2 = chart_row + 21
-    mk = cfg.get("matched_chart")
-    if mk and (sector, mk["key"]) in MATCHED:
+    # config "matched_chart": one chart, or a list (the first beside chart 1, the others under the year-to-date chart)
+    mks = cfg.get("matched_chart") or []
+    mks = [m for m in (mks if isinstance(mks, list) else [mks]) if (sector, m["key"]) in MATCHED]
+    lab2 = lab1 + 2
+    for nth, mk in enumerate(mks):
         M = MATCHED[(sector, mk["key"])]
         pers = list(M["cols"])
-        lab2 = lab1 + 2
         ws.cell(row=lab2, column=1, value=f"{mk['title']}: period and matched {whos}").font = hide
         rows3 = []
         for i, p in enumerate(pers):
@@ -2018,11 +2021,14 @@ def labelled_charts(ws, sector, cfg, ds, mat, pc, chart_row, chart_src, ch2_rows
         ttl(ch3, mk["title"] + f"\nmatched sample: {mk['basis']}")
         add(ch3, rows3, 3, 2 + len(pers), lab2, mk.get("colors") or ["1F3864", "2E75B6", "F2A93B"])
         ch3.height, ch3.width = 9.5, 17
-        ws.add_chart(ch3, f"H{chart_row}")
+        ws.add_chart(ch3, f"H{chart_row}" if nth == 0 else f"{'AH'[(nth + 1) % 2]}{row2 + 21 * ((nth + 1) // 2)}")
+        lab2 = rows3[-1] + 2
     # 3. year-to-date profit by ticker: one bar pair for each, wide enough for every ticker label
     h0, h1 = ch2_rows
+    half = [t for t in tickers if sum((FIDX.get((t, p, prof)) or {}).get("value_sar_m") not in ("", None) for p in ("9M2025", "9M2026")) == 1]
+    one_p = "; " + ", ".join(f'{ds["companies"][t]["name"]}: {yl} {"2025" if (FIDX.get((t, "9M2025", prof)) or {}).get("value_sar_m") not in ("", None) else "2026"} only' for t in half) if half else ""
     ch2 = BarChart(); ch2.type = "col"; ch2.grouping = "clustered"; ch2.gapWidth = 60
-    ttl(ch2, f"Net profit attributable by ticker, {yl} 2025 and {yl} 2026 (part-year, SAR m)\n{h1 - h0} of {n} {whos}")
+    ttl(ch2, f"Net profit attributable by ticker, {yl} 2025 and {yl} 2026 (part-year, SAR m)\n{h1 - h0} of {n} {whos}" + one_p)
     for col, colr in ((7, "9DB7D9"), (8, "1F3864")):
         ch2.add_data(Reference(ws, min_col=col, max_col=col, min_row=h0, max_row=h1), titles_from_data=True)
         ch2.series[-1].graphicalProperties.solidFill = colr
@@ -2032,7 +2038,7 @@ def labelled_charts(ws, sector, cfg, ds, mat, pc, chart_row, chart_src, ch2_rows
     ch2.x_axis.tickLblSkip = 1
     ch2.x_axis.txPr, ch2.y_axis.txPr = small(900, 0 if n <= 12 else -2700000), small(900)
     ch2.height, ch2.width = 9.5, (17 if n <= 8 else 30)
-    ws.add_chart(ch2, f"A{row2}" if (mk and (sector, mk["key"]) in MATCHED) or n > 8 else f"H{chart_row}")
+    ws.add_chart(ch2, f"A{row2}" if mks or n > 8 else f"H{chart_row}")
 
 
 def _fix_chart(ch):
@@ -2335,6 +2341,10 @@ def restatement_log(wb, root, ds, rst):
         return "; ".join(sorted({ALL_NAMES.get(y.split("-", 2)[2], y.split("-", 2)[2]) for y in out if not y.endswith("-REV_M")}))
     raw = json.load(open(os.path.join(root, "config", "sectors.json"), encoding="utf-8"))
     ds_note = " ".join((raw.get(k) or {}).get("restatement_note") or "" for k in ds).strip()
+    # config "standard_change": {"kind", "label", "period", "except": [metrics or fact ids]}: figures of that period first printed under a former
+    # accounting standard get a kind of their own, apart from corrections and re-presentations
+    std = {k: raw[k]["standard_change"] for k in ds if (raw.get(k) or {}).get("standard_change")}
+    cats = RCAT[:2] + sorted({(v["kind"], v["label"]) for v in std.values()}) + RCAT[2:]
     names = {t: c["name"] for S in ds.values() for t, c in S["companies"].items()}
     sec_of = {t: k for k, S in ds.items() for t in S["companies"]}
     rows = []
@@ -2342,6 +2352,9 @@ def restatement_log(wb, root, ds, rst):
         x = a["_fact"]
         rp = x.get("revision_pct")
         cat = RCAT[0][0] if rp not in ("", None) and x.get("provenance") == "R" else RCAT[1][0] if rp not in ("", None) else RCAT[2][0]
+        sc_ = std.get(sec_of.get(x["ticker"])) or {}
+        if sc_.get("period") == x["period"] and not {x["metric_code"], x["fact_id"]} & set(sc_.get("except", [])):
+            cat = sc_["kind"]
         rows.append(dict(ticker=x["ticker"], period=x["period"], metric=x["metric_code"], fact=x["fact_id"], cat=cat,
                          first=x.get("original_value"), first_src=a["first reported in"] or client_text(x.get("original_status") or ""),
                          rev=x["value_sar_m"], rev_src=x.get("source_id", "") + (f", p.{x['pdf_pages']}" if x.get("pdf_pages") else f", {re.sub(r'^PDF p', 'p', x['location'])}" if x.get("location") else ""),
@@ -2363,24 +2376,24 @@ def restatement_log(wb, root, ds, rst):
     tick = sorted({r["ticker"] for r in rows})
     # 1. entries by company and kind
     ws.cell(row=5, column=1, value="Entries by company and kind").font = f(True, "1F3864", 11)
-    header_row(ws, 6, ["ticker", "company"] + [c for c, _ in RCAT] + ["Total"], fill=SUB_FILL, color=BLACK)
-    h = 6 + len(tick) + 1 + len(RCAT) + 3   # header row of the log
+    header_row(ws, 6, ["ticker", "company"] + [c for c, _ in cats] + ["Total"], fill=SUB_FILL, color=BLACK)
+    h = 6 + len(tick) + 1 + len(cats) + 3   # header row of the log
     first, last = h + 1, h + len(rows)
     r = 7
     for t in tick:
         ws.cell(row=r, column=1, value=t).font = f(size=9)
         ws.cell(row=r, column=2, value=names.get(t, t)).font = f(size=9)
-        for i, (c, _) in enumerate(RCAT):
+        for i, (c, _) in enumerate(cats):
             ws.cell(row=r, column=3 + i, value=f'=COUNTIFS($A${first}:$A${last},"{t}",$L${first}:$L${last},"{c}")').font = f(size=9)
-        ws.cell(row=r, column=3 + len(RCAT), value=f"=SUM(C{r}:{get_column_letter(2 + len(RCAT))}{r})").font = f(True, size=9)
+        ws.cell(row=r, column=3 + len(cats), value=f"=SUM(C{r}:{get_column_letter(2 + len(cats))}{r})").font = f(True, size=9)
         r += 1
     ws.cell(row=r, column=1, value="Total").font = f(True, size=9)
-    for i in range(len(RCAT) + 1):
+    for i in range(len(cats) + 1):
         L = get_column_letter(3 + i)
         ws[f"{L}{r}"] = f"=SUM({L}7:{L}{r - 1})"
         ws[f"{L}{r}"].font = f(True, size=9)
     r += 1
-    for c, txt in RCAT:
+    for c, txt in cats:
         ws.cell(row=r, column=1, value=c).font = f(True, size=8)
         ws.cell(row=r, column=2, value=txt).font = f(size=8, color=GREY)
         r += 1
@@ -2405,7 +2418,7 @@ def restatement_log(wb, root, ds, rst):
         excl = f"{t}|{p}" in ds[sec_of[t]]["sector"].get("ytd_not_9m", {}) or f"{t}|{p}" in ds[sec_of[t]]["sector"].get("short_fy", {})
         if t in (ds[sec_of[t]]["sector"].get("calendar") or {}):
             shown, excl = TOTCELL.get((sec_of.get(t), m, x.get("sector_period"))), not x.get("sector_period")
-        basis = x["basis"] or ("latest comparative" if x["cat"] in ("Restated", "Smaller") else "figure in the later filing" if x["cat"] == "Basis" else "not used in the tables")
+        basis = x["basis"] or ("latest comparative" if x["cat"] in ("Restated", "Smaller", *(v["kind"] for v in std.values())) else "figure in the later filing" if x["cat"] == "Basis" else "not used in the tables")
         vals = [t, names.get(t, t), pdisp(t, p), m, x["line"] or ALL_NAMES.get(m, m), firstv, x["first_src"], f"={cell_of(k)}" if inmain else nf(x["rev"]), x["rev_src"],
                 f"=H{r}-F{r}" if has else "not available", f'=IF(F{r}=0,"n.m.",J{r}/ABS(F{r}))' if has else "not available", x["cat"], basis]
         if inmain and not excl:

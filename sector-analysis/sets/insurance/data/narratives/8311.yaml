@@ -1,0 +1,199 @@
+ticker: '8311'
+headline: Saudi Enaya sells only health insurance, only in Saudi Arabia. Insurance revenue rose from SAR 227m in FY2022 to SAR 251m in FY2023, then fell to SAR 171m in FY2025 and by another 9.5% to SAR 126m in 9M 2026. The only yearly profit since FY2022 was SAR 20.2m in FY2023; the company lost SAR 26.8m in FY2024, SAR 6.7m in FY2025 and SAR 37.8m in 9M 2026, when claims on policies for small and medium-sized companies and others were higher than the revenue from them. Accumulated losses are 49.2% of share capital, the share capital of SAR 230m is below the legal minimum of SAR 300m, and the auditors report a material uncertainty about going concern. After the merger with Salama failed in February 2026, the board proposed to cut the capital to SAR 155m and then raise SAR 160m; approvals are pending.
+lfl_basis:
+  definition_used: Standard bridge on insurance revenue. Saudi Enaya bought or sold no business, insures only in Saudi Arabia and only in riyals, and FY2022 and FY2023 are both on the new insurance standard. The three planned mergers did not happen. No step therefore has an amount, and the reported change is the change of the existing business.
+  perimeter_changes: []
+  capacity_changes: []
+  fx_exposure: None. The company says that all its transactions are in riyals and that the exchange risk is minimal.
+  price_volume_support: Partly. The filings print gross written premiums by size of customer, but no number of insured persons and no price change. The FY2025 announcement names fewer insured persons without a number.
+  confidence: High for the bridge; not determinable for price against volume.
+  uncertain: How much of the jump in premiums in 9M 2026 (up 122.1%) is price and how much is number of insured persons.
+price_volume:
+- period: FY2023 vs FY2022
+  text: Gross written premiums rose 9.9% to SAR 250m and insurance revenue 10.6% to SAR 251m. Large companies brought SAR 73.7m of premiums (SAR 52.9m) and medium-sized companies SAR 75.8m (SAR 60.6m), while small companies fell to SAR 90.3m (SAR 99.2m) and micro companies to SAR 6.4m (SAR 12.0m). The filings give no reason.
+  basis: disclosed (premiums by customer size); growth rates calculated
+  confidence: High for the amounts; no price or volume split
+  source: 8311_ENAYA/2023_Annual_filed2024-03-26.pdf p.11, p.56
+  refs:
+  - 8311-FY2023-GWP
+  - 8311-FY2022-GWP
+  - 8311-FY2023-REV
+  - 8311-FY2022-REV
+- period: FY2024 vs FY2023
+  text: 'Gross written premiums fell 6.5% to SAR 234m: small companies to SAR 58.1m (SAR 90.3m) and medium-sized companies to SAR 62.8m (SAR 75.8m), while large companies rose to SAR 103m (SAR 73.7m). Insurance revenue fell 6.9% to SAR 234m. The announcement names less business.'
+  basis: disclosed (premiums by customer size, reason); growth rates calculated
+  confidence: High for the amounts; no price or volume split
+  source: 8311_ENAYA/2024_Annual_filed2025-03-27.pdf p.9, p.44; FY2024 results announcement (Saudi Exchange, 19 March 2025, as republished by Argaam)
+  refs:
+  - 8311-FY2024-GWP
+  - 8311-FY2023-GWP
+  - 8311-FY2024-REV
+  - 8311-FY2023-REV
+- period: FY2025 vs FY2024
+  text: 'Gross written premiums fell 53.5% to SAR 109m: large companies to SAR 14.4m (SAR 103m), medium-sized to SAR 23.5m (SAR 62.8m) and small to SAR 31.3m (SAR 58.1m). Individuals rose to SAR 22.6m (SAR 4.1m) and micro companies to SAR 16.9m (SAR 6.3m). Insurance revenue fell 27.0% to SAR 171m, less than premiums because a premium is earned over the life of the policy. The announcement names less business and fewer insured persons.'
+  basis: disclosed (premiums by customer size, reason); growth rates calculated
+  confidence: High for the amounts; no price or volume split
+  source: 8311_ENAYA/2025_Annual_filed2026-03-30.pdf p.8, p.42; FY2025 results announcement (Saudi Exchange, 24 March 2026, as republished by Argaam)
+  refs:
+  - 8311-FY2025-GWP
+  - 8311-FY2024-GWP
+  - 8311-FY2025-REV
+  - 8311-FY2024-REV
+- period: 9M2026 vs 9M2025
+  text: 'The order turned round: gross written premiums rose 122.1% to SAR 182m, while insurance revenue fell 9.5% to SAR 126m. Micro companies brought SAR 54.0m of premiums (SAR 6.0m), individuals SAR 46.0m (SAR 17.2m) and small companies SAR 43.7m (SAR 23.7m). The announcement explains the gap: unearned premiums rose by SAR 116m, so most of the new premiums will be revenue only later. In the third quarter revenue was already up, at SAR 52.9m (SAR 34.4m).'
+  basis: disclosed (premiums by customer size, reason); growth rates calculated
+  confidence: High for the amounts; no price or volume split
+  source: 8311_ENAYA/2026_Q3_filed2026-11-11.pdf p.6, p.29; 9M 2026 results announcement (Saudi Exchange, 5 November 2026, as republished by Argaam)
+  refs:
+  - 8311-9M2026-GWP
+  - 8311-9M2025-GWP
+  - 8311-9M2026-REV
+  - 8311-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: 'A loss before zakat of SAR 4.9m became a profit of SAR 20.7m. Claims of the year fell to 96.4% of insurance revenue (105.5%) and acquisition costs to 7.1% (10.3%). Changed estimates carried the profit: SAR 16.7m released for claims of earlier years (SAR 12.5m) and SAR 6.6m of onerous contract provisions reversed (SAR 16.5m). Without the releases the profit would be SAR 4.0m (we calculate; a loss of SAR 17.4m in FY2022). Small and medium-sized companies and others earned SAR 25.7m, corporate customers lost SAR 11.0m. Net investment income rose to SAR 15.6m (SAR 5.0m); short-term deposits had grown to SAR 248m (SAR 135m). Other operating expenses rose 41.5% to SAR 14.6m. The filings give no reason for the better claims.'
+    source: 8311_ENAYA/2023_Annual_filed2024-03-26.pdf p.10-11, p.49-52, p.58
+    refs:
+    - 8311-FY2023-PBT
+    - 8311-FY2022-PBT
+    - 8311-FY2023-ISR
+    - 8311-FY2022-ISR
+    - 8311-FY2023-CLAIMS
+    - 8311-FY2022-CLAIMS
+    - 8311-FY2023-ACQ
+    - 8311-FY2022-ACQ
+    - 8311-FY2023-PRIOR
+    - 8311-FY2022-PRIOR
+    - 8311-FY2023-ONER
+    - 8311-FY2022-ONER
+    - 8311-FY2023-INV_INC
+    - 8311-FY2022-INV_INC
+    - 8311-FY2023-OPEX_OTH
+    - 8311-FY2022-OPEX_OTH
+  - period: FY2024
+    driver: 'The profit became a loss before zakat of SAR 26.4m, and the combined ratio rose to 117.4% (100.0%). Corporate customers lost SAR 22.3m (SAR 11.0m): claims of the year took all of their revenue of SAR 137m, and acquisition costs rose to SAR 21.9m (SAR 11.4m). Small and medium-sized companies and others lost SAR 2.7m (a profit of SAR 25.7m): revenue fell 22.8%, acquisition costs rose to SAR 19.3m (SAR 6.3m), releases for earlier years fell to SAR 5.7m (SAR 13.4m), and a reversal of onerous contract provisions of SAR 8.5m did not recur. Income from the Hajj and Umrah pool fell to SAR 0.9m (SAR 5.0m). The announcement names less business and lower pool and investment income. The higher acquisition costs are not explained.'
+    source: 8311_ENAYA/2024_Annual_filed2025-03-27.pdf p.9, p.37-40, p.46; FY2024 results announcement (Saudi Exchange, 19 March 2025, as republished by Argaam)
+    refs:
+    - 8311-FY2024-PBT
+    - 8311-FY2023-PBT
+    - 8311-FY2024-ISR
+    - 8311-FY2023-ISR
+    - 8311-FY2024-CLAIMS
+    - 8311-FY2023-CLAIMS
+    - 8311-FY2024-ACQ
+    - 8311-FY2023-ACQ
+    - 8311-FY2024-PRIOR
+    - 8311-FY2023-PRIOR
+    - 8311-FY2024-ONER
+    - 8311-FY2023-ONER
+    - 8311-FY2024-POOLS
+    - 8311-FY2023-POOLS
+    - 8311-FY2024-INV_INC
+    - 8311-FY2023-INV_INC
+  - period: FY2025
+    driver: A loss of SAR 26.4m became a profit before zakat of SAR 1.3m on 27.0% less revenue. Claims of the year fell to 89.3% of revenue (95.5%). But the insurance service result of SAR 10.9m rests on SAR 12.5m released for earlier years (SAR 5.1m) and SAR 7.7m of onerous contract provisions reversed (SAR 0.6m); without both it would be a loss of SAR 9.3m (we calculate). The announcement names lower claims and a better loss ratio, the annual report better underwriting and efficiency. Other operating expenses rose 17.2%, with SAR 3.1m of merger costs; without these the profit would be SAR 4.4m. Net investment income fell 33.6%. Zakat of SAR 8.0m, of which SAR 5.2m for earlier years, led to a net loss of SAR 6.7m.
+    source: 8311_ENAYA/2025_Annual_filed2026-03-30.pdf p.8, p.31, p.36-39, p.43-44; FY2025 results announcement (Saudi Exchange, 24 March 2026, as republished by Argaam)
+    refs:
+    - 8311-FY2025-PBT
+    - 8311-FY2024-PBT
+    - 8311-FY2025-ISR
+    - 8311-FY2024-ISR
+    - 8311-FY2025-CLAIMS
+    - 8311-FY2024-CLAIMS
+    - 8311-FY2025-PRIOR
+    - 8311-FY2024-PRIOR
+    - 8311-FY2025-ONER
+    - 8311-FY2024-ONER
+    - 8311-FY2025-OPEX_OTH
+    - 8311-FY2024-OPEX_OTH
+    - 8311-FY2025-INV_INC
+    - 8311-FY2024-INV_INC
+    - 8311-FY2025-NI_ATTR
+    - 8311-FY2024-NI_ATTR
+  - period: 9M2026
+    driver: 'A profit before zakat of SAR 3.4m became a loss of SAR 36.7m, and the combined ratio rose to 134.2% (102.7%). Small and medium-sized companies and others lost SAR 34.8m (SAR 0.1m): claims of SAR 117m exceeded their revenue of SAR 114m, acquisition costs came on top, and new provisions for onerous contracts cost SAR 15.4m (a reversal of SAR 0.5m). Corporate customers earned SAR 0.6m (SAR 8.7m) on revenue of only SAR 11.6m (SAR 86.9m). Releases for earlier years fell to SAR 2.3m (SAR 11.1m). The announcement names higher claims and technical provisions; claims of the period rose only 0.7%, but on 9.5% less revenue. Other operating expenses fell 27.6%. The third quarter lost SAR 12.6m before zakat (a profit of SAR 1.0m).'
+    source: 8311_ENAYA/2026_Q3_filed2026-11-11.pdf p.6, p.19, p.21, p.28; 8311_ENAYA/2025_Q3_filed2025-11-11.pdf p.14, p.16; 9M 2026 results announcement (Saudi Exchange, 5 November 2026, as republished by Argaam)
+    refs:
+    - 8311-9M2026-PBT
+    - 8311-9M2025-PBT
+    - 8311-9M2026-ISR
+    - 8311-9M2025-ISR
+    - 8311-9M2026-CLAIMS
+    - 8311-9M2025-CLAIMS
+    - 8311-9M2026-ACQ
+    - 8311-9M2025-ACQ
+    - 8311-9M2026-PRIOR
+    - 8311-9M2025-PRIOR
+    - 8311-9M2026-ONER
+    - 8311-9M2025-ONER
+    - 8311-9M2026-OPEX_OTH
+    - 8311-9M2025-OPEX_OTH
+    - 8311-9M2026-REV
+    - 8311-9M2025-REV
+  one_offs:
+  - item: Reversal of lease liability
+    period: FY2022
+    amount_sar_m: 2.25
+    line: Other income
+    source: 8311_ENAYA/2023_Annual_filed2024-03-26.pdf p.59
+    tax_nci: 'The filings give neither the zakat effect nor the minority share: not determinable, profit kept as reported'
+  - item: Merger-related expenses (planned merger with Salama)
+    period: FY2025
+    amount_sar_m: -3.1
+    line: Other operating expenses
+    source: 8311_ENAYA/2025_Annual_filed2026-03-30.pdf p.44
+    tax_nci: 'The filings give neither the zakat effect nor the minority share: not determinable, profit kept as reported'
+developments:
+- date: '2022-01-09'
+  category: M&A
+  text: 'The merger with Amana Cooperative Insurance failed: Enaya''s shareholders voted against the agreement of 29 April 2021. No reason is printed.'
+  source: 8311_ENAYA/2022_Annual_filed2023-03-27.pdf p.15
+- date: '2022-11-06'
+  category: capital
+  text: Shareholders approved a rights issue of SAR 130m, after the capital had been cut from SAR 150m to SAR 100m against accumulated losses on 18 October 2022. Share capital SAR 230m. Solvency rose from 18.3% at 30 September 2022 to 154% at the end of the year.
+  source: 8311_ENAYA/2023_Annual_filed2024-03-26.pdf p.57-58; 8311_ENAYA/2022_Q3_filed2022-11-09.pdf p.18; 8311_ENAYA/2022_Annual_filed2023-03-27.pdf p.33
+- date: '2023-12-05'
+  category: M&A
+  text: 'The merger with United Cooperative Assurance failed: Enaya''s shareholders voted against the agreement of 31 May 2023, which the central bank had approved on 16 October 2023. No reason is printed.'
+  source: 8311_ENAYA/2023_Annual_filed2024-03-26.pdf p.15
+- date: '2024-11-28'
+  category: capital
+  text: Shareholders rejected a rights issue of SAR 150m, which would have brought the share capital to SAR 380m. The Insurance Authority and the Capital Market Authority had approved it.
+  source: 8311_ENAYA/2024_Annual_filed2025-03-27.pdf p.13, p.45
+- date: '2025-03-26'
+  category: regulation
+  text: 'The Insurance Authority gave the company more time to reach the minimum share capital of SAR 300m: until the merger with Salama, at most one year. This period expired on 26 March 2026.'
+  source: 8311_ENAYA/2025_Annual_filed2026-03-30.pdf p.44; 8311_ENAYA/2026_Q3_filed2026-11-11.pdf p.16
+- date: '2026-02-01'
+  category: M&A
+  text: 'The merger with Salama failed: Enaya''s shareholders voted against it. The agreement was signed on 14 August 2025; Salama''s shareholders had approved it on 4 January 2026. No reason is printed.'
+  source: 8311_ENAYA/2025_Annual_filed2026-03-30.pdf p.12; 8311_ENAYA/2026_Q3_filed2026-11-11.pdf p.10
+- date: '2026-06-29'
+  category: regulation
+  text: The Insurance Authority granted another six months to reach the minimum capital.
+  source: 8311_ENAYA/2026_Q3_filed2026-11-11.pdf p.16
+- date: '2026-07-06'
+  category: capital
+  text: The board proposed to cut the share capital from SAR 230m to SAR 154.753m by lowering the nominal value from SAR 10.00 to SAR 6.73 a share, and then to raise SAR 160m in a rights issue, to SAR 314.75m. Alawwal Capital is adviser and underwriter. The authorities and the shareholders have still to approve.
+  source: 8311_ENAYA/2026_Q3_filed2026-11-11.pdf p.16
+what_it_means:
+  improved: Not the result. Gross written premiums more than doubled, and operating cash flow turned to SAR 50.2m (SAR -15.4m), because premiums of SAR 206m came in while claims and expenses of SAR 115m were paid. This is cash for future claims, not profit. Other operating expenses fell.
+  weakened: The combined ratio is 134.2%. Provisions for onerous contracts are SAR 21.4m, after SAR 6.7m at the end of 2025. Equity fell to SAR 119m from SAR 157m at the end of 2025, and accumulated losses rose to 49.2% of share capital (32.7%).
+  why: The business moved from large and medium-sized companies to micro and small companies and individuals. An onerous contract is one whose expected claims and costs are above its premiums; the new provisions are for small and medium-sized companies and others. The filings do not explain the move.
+  uncertain: 'Whether the authorities and the shareholders approve the capital plan in time. Since 2022 the shareholders have rejected three mergers and one rights issue. How far solvency stands from the minimum: no ratio is printed after the end of 2022.'
+confidence_overall: High for the amounts; Medium for the reasons, because the filings name few and mostly without amounts
+data_notes:
+- 'Regrouping. The statement lines are used as printed. Net investment income is commission income on deposits and sukuk, gains on investments at fair value and impairment. Income from the Hajj and Umrah pool is printed inside other income and shown here as pool income. '
+- 'Customer groups. The notes on insurance contracts show two: corporate, and small and medium-sized companies and others. The 2022 annual report describes the first as groups of more than 250 members and the second as smaller groups and retail customers. Premiums by size of customer are printed in five other classes, and the reports do not link the two.'
+- FY2022 on the new standard. The 2022 annual report, on the former standard, showed a loss before zakat of SAR 8.1m and a net loss of SAR 9.6m; the 2023 report shows SAR 4.9m and SAR 6.4m. Equity at end-2022 is SAR 170m (first reported SAR 172m).
+- 'Balance sheet of FY2023. The 2024 report regrouped it: total assets SAR 325m (first reported SAR 340m), insurance contract liabilities SAR 107m (SAR 125m). Equity and profit did not change.'
+- 'The statements show no reinsurance and no insurance finance cost: the company carries all claims itself and does not discount them.'
+- One-offs. The lease liability of SAR 2.3m reversed in FY2022 is not explained in the filings; without it the loss before zakat would be SAR 7.2m. The merger costs of FY2025 are printed only as a rounded SAR 3.1m. No cost is printed for the merger plan of 2023, for the rights issue rejected in 2024 or for 2026.
+- 'Solvency. A ratio is printed only up to the end of 2022: 43.0% at the end of 2021, 27%, 20% and 18.3% at the quarter-ends of March, June and September 2022, and 154% at the end of 2022, all on the former standard. The 2024 report says that the solvency margin deteriorated, the 2025 report and the September 2026 report that it remains under pressure.'
+- Two minimum amounts. The notes on solvency name a minimum capital of SAR 100m; the law requires a share capital of SAR 300m. The September 2025 report says that all capital requirements were met, while the auditors drew attention to the longer deadline for SAR 300m.
+- Operating cash flow does not include purchases of investments; these are in investing cash flow (sukuk of SAR 34.7m in FY2025).
+- Zakat. For 2019 to 2024 the authority claims about SAR 22.8m, partly in draft assessments (we calculate, after payments). The provision was SAR 11.6m at 30 September 2026 and also covers the current year.
+- New shares planned for the merger with Salama are 18,984,000 in Enaya's reports and 18,894,000 in Salama's.
+- Audit. The opinions for FY2022 to FY2025 are unmodified. For FY2024 the auditors reported that the minimum share capital of SAR 300m was not met. For FY2025 and in the review of September 2026 they reported a material uncertainty about going concern.
+- The September 2026 report is a scan; its pages were read from page images.
