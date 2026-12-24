@@ -1,0 +1,161 @@
+as_of: 22 December 2026 (filings to 30 September 2026)
+workbook_title: 'Pharma, Biotech & Life Science: financial analysis 2022–2026 (3 Saudi listed companies)'
+intro: 'Financial analysis of the 3 Saudi-listed companies in Pharma, Biotech & Life Science, for FY2022–FY2025 and the first nine months of 2026: SPIMACO (Saudi Pharmaceutical Industries and Medical Appliances
+  Corporation, which also owns a hospital in Qassim and subsidiaries in Egypt, Morocco and Algeria), Jamjoom Pharma (Jamjoom Pharmaceuticals Factory, with a subsidiary in Egypt) and Avalon Pharma (Middle
+  East Pharmaceutical Industries). Built from the ''Tadawul Financials'' archive of Saudi Exchange filings (audited annual and reviewed interim statements, and the exchange''s XBRL renderings), with the
+  method used for the Energy, Banks, SEVEN, Telecom, Utilities, Transportation, Commercial & Professional Services, Capital Goods, Materials, Consumer Discretionary Distribution & Retail, Consumer Durables
+  & Apparel, Consumer Services, Media & Entertainment, Consumer Staples Distribution & Retail, Food & Beverages, Household & Personal Products and Health Care Equipment & Services workbooks: every figure
+  traced to its archive file and PDF page, like-for-like bridges, and one-offs with their tax status.'
+coverage_note: 'File-level checks (company name, period, units, assurance) were done inside every file - see Sources. Every core figure was compared with the PDF statements by an analyst, and every disclosed
+  figure was then searched for on its PDF page (Data sheet: PDF match status and manual check).'
+group_word: sector
+overview_note: 'Notes: (1) SPIMACO was 46.5% of FY2025 revenue, but Jamjoom Pharma earned 52.6% of EBITDA excluding one-offs and 62.2% of attributable profit. SPIMACO''s losses in FY2022 and FY2023 lower
+  the sector''s starting point, so profit and EBITDA growth from FY2022 is very high. (2) SPIMACO restated FY2023 for prior-period errors (loss attributable SAR 50.7m, first reported SAR 13.7m), and its
+  FY2022 income and cash-flow figures are re-presented with its Egyptian manufacturing subsidiary as a discontinued operation, a presentation later reversed; see its data notes. (3) 9M 2026 attributable
+  profit includes SPIMACO''s SAR 23.0m deferred-tax charge. (4) Jamjoom listed in June 2023 and Avalon in February 2024; all 3 have figures from FY2022. (5) Jamjoom has no borrowings, so sector net debt
+  is almost all SPIMACO''s.'
+sections:
+- heading: 'Start here: the five rules behind every number'
+  lines:
+  - Full years (FY2022–FY2025) and the 2026 year-to-date (9M 2026 = 1 January to 30 September) are always shown apart. 9M 2026 is compared only with 9M 2025, never with a full year.
+  - 'Each year uses the latest restated figure: the comparative in the most recent filing that shows that year. The Data sheet shows beside it the figure first reported, read from the filing in which that
+    period was current, and names that filing. A change of more than 0.5% is marked R (restated) and explained in the Restatements sheet. The 0.5% threshold separates restatements from rounding and small
+    re-presentations: a smaller change is kept as disclosed (D) but still listed in the Restatements sheet, and flagged there when it moves a headline growth rate by 0.2 points or more. Using a later XBRL
+    file, or the PDF statement instead of an XBRL file, for the same figure is not a restatement.'
+  - 'Sector totals and ratios are built from summed company figures: a sector EBITDA margin is total EBITDA ÷ total revenue, not an average of company margins. Sector totals are sums of the listed companies''
+    reported results, not consolidated sector figures; no company in the sector consolidates another. Block 2 on the sector sheet leaves out the largest company by FY2025 revenue; it is a view without that
+    company, not a consolidated figure.'
+  - 'Sector growth uses a matched sample: only companies with figures in both periods. Each totals block shows how many companies the revenue total covers in each period; a comment names any left out.'
+  - Like-for-like growth separates the existing business from acquisitions, disposals, currency and new capacity. Where the filings do not allow this, it says 'not determinable' instead of guessing.
+- heading: 'How the figures are linked: published, derived and analytical'
+  lines:
+  - 'Data: published figures only, one row per figure, with the source file and page. A figure printed on one line is typed in (blue). A figure that adds up several printed lines is a formula over Data_Parts,
+    where each printed amount has its own row, unit, file and page.'
+  - 'Derived: figures we calculate from published ones (e.g. operating income, EBITDA, free cash flow, net debt). Each is a live formula over the Data sheet, with its inputs listed.'
+  - 'Analytical: figures that depart from the published basis by a judgement of ours, kept apart so they are not mistaken for reported numbers (e.g. EBITDA excluding identified one-offs, which takes its
+    items from the One_offs sheet).'
+  - The company pages, the sector page, the Overview and the charts read from these sheets, so changing a published figure updates everything that depends on it. The commentary is text and does not change
+    by itself.
+  - An input with no published amount is left out of the formula and named beside it ('inputs without a figure'); it is not taken as zero. Where a missing input would make the result misleading, the result
+    is left blank.
+  - 'Restatements: one row for each figure that changed after it was first reported: the first-reported and the revised figure, the file and page of each, the basis used, the change, and the effect on the
+    sector total. The entries are counted by company and kind at the top. ''Logged'' entries are changes to figures that the main tables do not use.'
+- heading: Periods
+  lines:
+  - Compound annual growth (CAGR) 2022–25 = (FY2025 ÷ FY2022)^(1/3) − 1, i.e. three years of compounding. The sector's CAGR uses the companies with figures in every year 2022–2025; a company whose span
+    includes a short year shows its CAGR as 'n.m.'. A 2022–26 CAGR needs full-year 2026 results (expected Feb–Apr 2027) and is not shown.
+  - Growth and CAGR are 'n.m.' (not meaningful) when the starting value is zero, negative or below SAR 10m, or when a profit turns into a loss. Margins are 'n.m.' when revenue is below SAR 10m (e.g. an
+    investment holding with almost no revenue). Return on equity is 'n.m.' when average equity is zero or negative, and net debt / EBITDA is 'n.m.' when (annualised) EBITDA is negative, below SAR 10m or
+    below 1% of revenue.
+  - 9M ratios that divide by a balance-sheet amount (ROE) and net debt ÷ EBITDA are annualised (× 12/9; a short financial year × 12 / its months). Income figures in the tables are never annualised.
+  - 'All 3 companies report to 31 December. SPIMACO''s FY2022 and FY2023 annual statements and its interims from 2022 Q1 to 2024 Q2 are scanned images, as are Jamjoom''s primary statements in every filing:
+    those figures were read by OCR and checked against the printed subtotals. Avalon''s FY2022 annual (filed with its listing) has no XBRL file. The reporting period of every PDF and XBRL file was read
+    from inside the file, not from its name.'
+  - The sector is the 3 companies the Saudi Exchange classifies in Pharma, Biotech & Life Science at the analysis date. Jamjoom Pharma listed in June 2023 and Avalon Pharma in February 2024, both through
+    sales of existing shares; their earlier years come from the annual statements filed with their listings or from comparatives, so all 3 have figures from FY2022 (Jamjoom has no 2022 Q1 or Q3 filing and
+    Avalon no 2023 interims, which the analysis does not need). SPIMACO makes up 46.5% of FY2025 revenue, Jamjoom 40.9% and Avalon 12.6%; Jamjoom earns 51.2% of calculated EBITDA and 62.2% of attributable
+    profit. About a tenth of SPIMACO's revenue comes from its hospital (healthcare services segment).
+- heading: Numbers and labels
+  lines:
+  - 'Units: SAR million unless stated. Filings in SAR or SAR ''000 were converted using the rounding level declared in each filing, then checked against the next year''s comparatives to catch unit errors.
+    Where the XBRL file held only part of a figure (for example borrowings without the Murabaha financing, cash without Murabaha deposits, or depreciation without right-of-use assets), the figure was read
+    from the PDF statement and its notes.'
+  - Hover over a figure with a red corner (a cell comment) to see why it is restated, how it was calculated, or which companies a total leaves out. The Data sheet lists every published figure with its source
+    file, XBRL row or PDF page, provenance and the checks made against the PDF.
+  - Sector totals and ratios carry a comment naming the companies left out; the 'companies in the total' row and the 'Companies (FY2025)' column give the counts.
+  - 'Provenance (Data sheet and comments): D = disclosed as printed; R = restated comparative from a later filing (the original value is shown); C = calculated by us (the formula is live in the cell). Figures
+    taken from a PDF where the XBRL file was missing, unreadable or mis-tagged carry the PDF page.'
+  - A blank cell means the figure is not available; missing figures are never filled with zeros or estimates. A true zero (e.g. no borrowings) shows as 0.0. 'n.m.' = not meaningful (see Periods); 'n.a.'
+    = a sector figure (total, growth, ratio, share or concentration) is not shown because the companies that report it make up less than 75% of the sector's FY2025 revenue; 'not determinable' = the filings
+    do not allow a like-for-like step to be measured; 'not assessed' = no bridge entry was made for that step.
+  - Amounts are shown with one decimal (SAR m); the commentary rounds amounts above SAR 100m to whole numbers.
+  - Yellow cells are partial-year (9M) figures.
+- heading: Reading the sector sheet
+  lines:
+  - '1. Totals: summed company figures for the sector, with growth on a matched sample and the 2022–25 CAGR; the ratios below are ratios of the totals.'
+  - '2. Excluding the largest company: the same block without the sector''s largest company by FY2025 revenue (named in the block''s title), so a reader can see whether one company drives the sector.'
+  - '3. Contribution: each company''s share of the sector total, and its contribution to sector growth in percentage points (its change ÷ the sector''s prior-period total); contributions add up to sector
+    growth.'
+  - 'Concentration (HHI): the sum of squared revenue shares × 10,000; above 2,500 is highly concentrated, 10,000 = one company.'
+  - 'YTD change: 9M 2026 against 9M 2025 for the same companies.'
+- heading: Reported vs like-for-like growth
+  lines:
+  - Reported growth − perimeter (acquisitions/disposals) − FX translation − hyperinflation − accounting/presentation changes = organic growth.
+  - Organic growth − revenue from new capacity added in the period = like-for-like growth of the existing business.
+  - Price, tariff and rate changes in the existing business are part of like-for-like growth. They are not treated as non-organic.
+  - Growth excluding an acquisition or a new site is called organic or like-for-like only when every step of the bridge above is measured; otherwise it is labelled by what it excludes (e.g. 'excluding only
+    the acquired hospital').
+  - The Saudi riyal is pegged to the US dollar, as is the UAE dirham. Avalon sells from Saudi Arabia (with a branch in the UAE), so its FX step is 'none identified' for FY2023–FY2025 and 'not determinable'
+    for 9M 2026, after it set up a small Egyptian subsidiary. SPIMACO's subsidiaries in Egypt, Morocco and Algeria (2–4% of its revenue, with Middle East sales of 7–13% in currencies the filings do not
+    state) and Jamjoom's Egyptian subsidiary (7.0% of its revenue in FY2022, 4.9% in FY2025) work in currencies that are not pegged, and the Egyptian pound lost much of its value in 2023 and 2024. The filings
+    give no constant-currency figures, so their FX step is 'not determinable'. Jamjoom's foreign-exchange results on its loan to its Egyptian subsidiary are in finance costs, outside operating income. No
+    company applies hyperinflation accounting.
+  - Each adjustment shows its basis (disclosed, calculated, estimated, none identified, not determinable), its source page and a confidence level. 'None identified' means the filings show there was nothing
+    (e.g. a single Saudi entity has no FX step); it is never assumed.
+  - 'New capacity: production lines and plants that came into use in the period are separated from the existing business only where the filings quantify their revenue. Only Jamjoom''s new contract-manufacturing
+    segment in 9M 2026 (SAR 0.8m) is quantified; otherwise the step is ''not determinable'', with the openings named on the company pages (SPIMACO''s oncology plant, finished in 2022; Jamjoom''s Jeddah
+    sterile facility, 2024; Avalon''s factory expansion, 2024 and 2026). No company bought or sold a business with revenue: SPIMACO''s purchases of minority stakes (the last 15% of Dammam Pharma in 2023,
+    more of SPIMACO Misr and SPIMACO Morocco) do not change the perimeter, and SPIMACO Misr, shown as held for sale in the FY2022 comparatives, was below the 0.5% threshold.'
+- heading: Measures
+  lines:
+  - 'All 3 companies: IFRS revenue; gross profit; operating income on one definition (profit before zakat and tax + finance costs − finance income − share of associates and joint ventures); EBITDA calculated
+    the same way for every company (operating income + depreciation and amortisation including right-of-use assets + impairments and write-offs of non-financial assets, from the cash-flow statement and
+    its notes, − fair-value gains on investment property); net profit attributable; operating cash flow; capex; free cash flow = operating cash flow − capex; borrowings, lease liabilities, cash, short-term
+    bank deposits and net debt (borrowings + lease liabilities − cash − short-term bank deposits).'
+  - 'Plants and products: capex includes cash additions to property, plant and equipment, projects under construction and intangible assets (product registrations, licences and software). Borrowing costs
+    capitalised into plants under construction lower the finance cost in the income statement; company data notes give the amounts where the filings print them (SPIMACO''s FY2023 restatement reversed borrowing
+    costs capitalised after its oncology plant was finished in 2022).'
+  - 'Receivables from the government, NUPCO (the national procurement company) and distributors: expected credit losses on them are part of operations and stay in calculated EBITDA, as do inventory provisions
+    and research, development and product registration costs. Where a single provision or write-off distorts a year, company data notes give EBITDA without it. Write-offs of construction in progress and
+    intangible assets are impairments of non-financial assets and sit outside EBITDA.'
+  - 'Finance income is interest-type income only: on bank deposits (term and Murabaha deposits), savings accounts and financial assets held at amortised cost. Returns on funds, fair-value results on investments
+    and dividends are not finance income; they stay in operating income, and fund and fair-value results are listed as one-offs. Where a company does not print finance income (SPIMACO''s FY2022 statements
+    include deposit income in other income), it is left blank and the company''s operating income includes it; company data notes say so.'
+  - 'Operating income includes items some companies print below their own operating profit (disposal gains, fair-value results). One-offs are removed in ''EBITDA excl. identified one-offs'' and listed in
+    the One_offs register. Whatever their size: disposal gains and losses on property, equipment, investments or businesses, lease terminations and modifications, fair-value results on financial investments
+    and fund units and on derivatives outside hedge relationships, compensation and insurance receipts, settlements, listing and IPO costs charged to profit, and prior-year tax and zakat items booked in
+    operating income. Other items only when the filing calls them non-recurring and they exceed 5% of attributable profit. Expected credit losses, inventory provisions, research and registration costs and
+    recurring government support (HRDF wage support) are normal operations. Impairments and write-offs of non-financial assets are already outside EBITDA.'
+  - 'Debt: borrowings include Saudi Industrial Development Fund (SIDF) and other government loans (at the carrying value printed; company data notes give the nominal amounts where they differ), Murabaha
+    and other Islamic financing, short-term loans and bank overdrafts. Deferred government grants, financial guarantees payable and liabilities to buy out minority shareholders are outside borrowings; company
+    data notes give them. Foreign-exchange results on financing balances (such as Jamjoom''s loan to its Egyptian subsidiary) are in finance costs or finance income, outside operating income.'
+  - 'Operating cash flow is as reported. Headline free cash flow is reported operating cash flow less capex (and investment-property spend), before deducting lease cash flows classified in financing. Free
+    cash flow after deducting lease cash flows classified in financing deducts only those payments (principal, and interest where the company classifies it there): lease interest that a company reports
+    in operating cash flow is already in the headline figure and is not deducted twice. It is shown on company sheets where lease payments are material (SAR 5m or 5% of operating cash flow) and in the sector
+    totals; company data notes say where each company classifies interest paid.'
+  - 'IFRS 16 and EBITDA: depreciation of right-of-use assets and interest on lease liabilities sit below EBITDA, so EBITDA is before most rent; short-term, low-value and variable rent outside lease accounting
+    stays in operating expenses and so inside EBITDA.'
+  - 'Cross-holdings: sector totals are simple sums of the listed companies; no company in the sector consolidates or equity-accounts another. SPIMACO''s 51% of ENAYAH and Jamjoom''s joint venture in Algeria
+    are equity-accounted: their share of results is outside operating income and EBITDA.'
+  - Operating measures (units sold, production capacity, numbers of products) are not in the financial statements. The companies' results announcements give channel sales for SPIMACO (private market, government,
+    international and contract manufacturing) and Avalon (private market), and Avalon's added capacity; these are cited on the company pages, with their dates. Price and volume cannot be separated for the
+    sector; company pages use the segment, geographic and channel splits the filings and announcements give.
+- heading: How the figures were checked
+  lines:
+  - 'Stage 1, by analysts: every core figure of every company and period was compared with the audited or reviewed PDF statements, page by page (445 checks, about 150 per company). Scanned pages were read
+    by OCR and checked against printed subtotals or by eye. 317 matched as they were, 52 were corrected and 34 added where the exchange''s XBRL file was wrong or missing, and 42 were ''not applicable''
+    or ''not printed'' for that company (e.g. no gross profit line). Each correction cites its file and page (Data sheet).'
+  - 'Stage 2, automatic: every disclosed figure (403) was searched for on its PDF page, including the OCR text of scanned pages, and the line it was found on was compared with the figure''s label. Of the
+    129 calculated figures, 129 were recomputed from their inputs and all reproduce.'
+  - 'Stage 3, manual: the 93 figures the search could not place, or found on a line with a different label, were matched to the stage 1 page checks: 93 confirmed.'
+  - 'Accepted limitations: none. Every figure is printed in, or calculated from, a PDF statement in the archive.'
+  - Calculated figures (operating income, EBITDA, free cash flow, net debt, ratios) are recomputed from their inputs; sector totals and ratios on the sector sheet are live Excel formulas over the company
+    figures and were checked against an independent calculation.
+- heading: Confidence
+  lines:
+  - 'High: company-disclosed amount or simple arithmetic on audited/reviewed figures.'
+  - 'Medium: disclosed inputs combined with one stated assumption.'
+  - 'Low: proxies or management commentary without amounts.'
+  - 'Not determinable: disclosure is insufficient, so no number is shown.'
+- heading: Codes used in the Data, Derived, Analytical, Sources and Coverage sheets
+  lines:
+  - 'Provenance: D = disclosed as printed in the filing used; R = restated comparative from a later filing; C = a sum of printed lines, or a figure calculated by us (formula shown in the Data, Derived or
+    Analytical sheet).'
+  - 'PDF match status / how traced: text_statement or text_other = the value was found on a text page of the PDF (statement page or a note); ocr_statement or ocr_other = found on an image page by OCR; pdf_override_confirmed
+    = the value was taken from the PDF page and found there again; pdf_override_page = taken from the PDF page, not re-found by search (e.g. a sum of printed lines); components_found = a sum whose parts
+    were all found; later_filing = printed as a comparative in a later filing; calculated_ok = a calculated figure recomputed from its inputs; too_small or not_found = not placed by the search (then confirmed
+    by hand, see the next column).'
+  - 'Manual check: confirmed (p. X of file) = the value was compared with that page by an analyst; confirmed_components = the parts were compared; confirmed_nil = the page shows no such item; accepted_limitation
+    = no PDF in the archive presents the figure (XBRL only).'
+  - 'Sources status: used = the file was read and used; used-with-flag = used, with a note (e.g. scanned pages or a name not found in the text layer); flagged = the exchange''s label or symbol differs from
+    the file''s own content, explained in read_note.'

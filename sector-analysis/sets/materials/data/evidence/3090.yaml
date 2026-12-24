@@ -1,0 +1,270 @@
+# Evidence from Tabuk Cement Company filings. Facts only; page = physical PDF page; amounts in SAR m (the filings print SAR).
+# Scanned statement pages read by OCR: FY2022 annual, FY2023 annual p.47-48, FY2025 annual p.8, 2026 Q3 p.5.
+ticker: '3090'
+company: Tabuk Cement Company
+perimeter_changes: []
+segments:
+- {period: FY2022, segment: Local sales, basis: geographic, revenue: 272.782, profit: null, unit: SAR m, source: 3090_TCC/2023_Annual_filed2024-04-02.pdf,
+  page: 36}
+- {period: FY2022, segment: Export sales, basis: geographic, revenue: 24.767, profit: null, unit: SAR m, source: 3090_TCC/2023_Annual_filed2024-04-02.pdf,
+  page: 36}
+- {period: FY2022, segment: Cement, basis: product, revenue: 286.750, profit: null, unit: SAR m, source: 3090_TCC/2023_Annual_filed2024-04-02.pdf,
+  page: 36}
+- {period: FY2022, segment: Clinker, basis: product, revenue: 10.701, profit: null, unit: SAR m, source: 3090_TCC/2023_Annual_filed2024-04-02.pdf,
+  page: 36}
+- {period: FY2023, segment: Local sales, basis: geographic, revenue: 255.634, profit: null, unit: SAR m, source: 3090_TCC/2023_Annual_filed2024-04-02.pdf,
+  page: 36}
+- {period: FY2023, segment: Export sales, basis: geographic, revenue: 9.449, profit: null, unit: SAR m, source: 3090_TCC/2023_Annual_filed2024-04-02.pdf,
+  page: 36}
+- {period: FY2023, segment: Cement, basis: product, revenue: 264.847, profit: null, unit: SAR m, source: 3090_TCC/2023_Annual_filed2024-04-02.pdf,
+  page: 36}
+- {period: FY2024, segment: Sales inside KSA, basis: geographic, revenue: 343.363, profit: null, unit: SAR m, source: 3090_TCC/2024_Annual_filed2025-04-09.pdf,
+  page: 41}
+- {period: FY2024, segment: Export sales, basis: geographic, revenue: 0.0, profit: null, unit: SAR m, source: 3090_TCC/2024_Annual_filed2025-04-09.pdf,
+  page: 41}
+- {period: FY2024, segment: Cement products, basis: product, revenue: 343.099, profit: null, unit: SAR m, source: 3090_TCC/2025_Annual_filed2026-04-08.pdf,
+  page: 46}
+- {period: FY2025, segment: Sales inside KSA, basis: geographic, revenue: 287.041, profit: null, unit: SAR m, source: 3090_TCC/2025_Annual_filed2026-04-08.pdf,
+  page: 46}
+- {period: FY2025, segment: Cement products, basis: product, revenue: 286.841, profit: null, unit: SAR m, source: 3090_TCC/2025_Annual_filed2026-04-08.pdf,
+  page: 46}
+revenue_drivers:
+- period: FY2025
+  driver: Product range - three cement types (OPC, SRC, PPC); no further split disclosed
+  value: 286.841
+  unit: SAR m
+  source: 3090_TCC/2025_Annual_filed2026-04-08.pdf
+  page: 46
+  quote: the Company is selling three types of products (OPC, SRC and PPC)
+- period: FY2025
+  driver: Line 1 idle for about seven years because of heavy fuel oil allocation limits; the plant runs on Line 2
+  value: null
+  unit: SAR m
+  source: 3090_TCC/2025_Annual_filed2026-04-08.pdf
+  page: 31
+  quote: which has not been fully operational for approximately seven years due to allocated Heavy Fuel Oil (HFO) constraints.
+- period: FY2024
+  driver: Aramco fuel price change from 1 January 2024, expected to raise production cost
+  value: null
+  unit: SAR m
+  source: 3090_TCC/2023_Annual_filed2024-04-02.pdf
+  page: 48
+  quote: The company received a notification from Aramco to change the prices of fuel products used in the company's activities starting January 1,
+    2024
+- period: FY2025
+  driver: Cost of revenues - raw materials 92.7 (81.8); change in inventories -2.1 (FY2024 +31.7 drawdown)
+  value: 223.244
+  unit: SAR m
+  source: 3090_TCC/2025_Annual_filed2026-04-08.pdf
+  page: 47
+  quote: Raw Materials 92,735,280 81,805,548
+- period: FY2025
+  driver: NEOM land access fee (rent income) in other income - FY2025 16.1, FY2024 25.4
+  value: 16.149
+  unit: SAR m
+  source: 3090_TCC/2025_Annual_filed2026-04-08.pdf
+  page: 47
+  quote: Rent income 16,149,008 25,389,008
+  note: FY2023 6.9 (FY2024 annual p.43); 9M2026 12.4 and 9M2025 12.0 (2026 Q3 p.15). Recurring under a 39-month contract to 31 December 2026; not
+    a one-off.
+- period: 9M2026
+  driver: NEOM right of access to 2,058,626 m2 for 39 months from 1 October 2023, ending 31 December 2026, at SAR 8 per m2 a year
+  value: 12.367
+  unit: SAR m
+  source: 3090_TCC/2026_Q3_filed2026-11-12.pdf
+  page: 15
+  quote: thirty-nine (39) months, commencing 1 October 2023 (the "Access Period") and ending on 31 December 2026
+- period: FY2024
+  driver: Dividends from TAQA in other income - 5.1 in FY2023 and FY2024, none for FY2025 or 9M2026
+  value: 5.080
+  unit: SAR m
+  source: 3090_TCC/2025_Annual_filed2026-04-08.pdf
+  page: 35
+  quote: TAQA has not announced any dividends for the year ended 31 December 2025
+one_offs:
+- period: FY2022
+  item: Loss on disposal of property and equipment
+  amount: -0.185
+  unit: SAR m
+  pnl_line: Inside operating profit (cash flow adjustment)
+  recurring: false
+  source: 3090_TCC/2022_Annual_filed2023-03-28.pdf
+  page: 10
+  quote: Loss of disposal of property and equipment 6 185,110 --
+- period: FY2024
+  item: Loss on disposal of property, plant and equipment
+  amount: -0.005
+  unit: SAR m
+  pnl_line: Inside operating profit (cash flow adjustment)
+  recurring: false
+  source: 3090_TCC/2024_Annual_filed2025-04-09.pdf
+  page: 9
+  quote: Loss on disposal of property plant and equipment 4,801 --
+- period: FY2025
+  item: Loss on disposal of property, plant and equipment
+  amount: -0.116
+  unit: SAR m
+  pnl_line: Inside operating profit (cash flow adjustment)
+  recurring: false
+  source: 3090_TCC/2025_Annual_filed2026-04-08.pdf
+  page: 10
+  quote: Loss on disposal of property, plant and equipment 115,851 4,801
+- period: 9M2025
+  item: Disposal losses on property, plant and equipment
+  amount: -0.003
+  unit: SAR m
+  pnl_line: Inside operating income (cash flow adjustment)
+  recurring: false
+  source: 3090_TCC/2026_Q3_filed2026-11-12.pdf
+  page: 7
+  quote: Disposal losses on property, plant and equipment 17,689 2,810
+- period: 9M2026
+  item: Disposal losses on property, plant and equipment
+  amount: -0.018
+  unit: SAR m
+  pnl_line: Inside operating income (cash flow adjustment)
+  recurring: false
+  source: 3090_TCC/2026_Q3_filed2026-11-12.pdf
+  page: 7
+  quote: Disposal losses on property, plant and equipment 17,689 2,810
+restatements:
+- period_restated: FY2022
+  item: Interest rate swap recognised as a derivative asset (cash flow hedge); total assets and equity
+  from: 1665.504
+  to: 1676.650
+  unit: SAR m
+  reason: FY2023 annual note 35; equity 1,277.5 to 1,288.6 through other comprehensive income; profit unchanged. The FY2022 annual printed total
+    assets of 1,666.9 (1.4 of prepayments later netted against other payables)
+  source: 3090_TCC/2023_Annual_filed2024-04-02.pdf
+  page: 47
+  quote: Total assets 1,665,503 843 11,146,526 1,676.650,369
+- period_restated: FY2022
+  item: Spare parts reclassified from property to inventory
+  from: null
+  to: 8.2
+  unit: SAR m
+  reason: FY2023 annual note 36 (comparative figures); no effect on total assets
+  source: 3090_TCC/2023_Annual_filed2024-04-02.pdf
+  page: 48
+  quote: The company has reclassified spare parts from property to inventory at a value of SAR 8.2 million.
+- period_restated: FY2023
+  item: Zakat (4.7 of 2019-2022 assessment differences moved from opening retained earnings into FY2023 zakat); profit 19.7 to 15.0
+  from: 6.063
+  to: 10.795
+  unit: SAR m
+  reason: FY2024 annual note 34 (prior-period error)
+  source: 3090_TCC/2024_Annual_filed2025-04-09.pdf
+  page: 54
+  quote: Zakat (6,063,468) (4,731,427) (10,794,895)
+- period_restated: FY2023
+  item: Operating cash flow (dividends received of 5.1 moved to investing)
+  from: 76.829
+  to: 71.748
+  unit: SAR m
+  reason: Re-presented in the FY2024 annual cash flow without a note
+  source: 3090_TCC/2024_Annual_filed2025-04-09.pdf
+  page: 9
+  quote: Net Cash generated from operating activities 169,375,476 71,748,437
+- period_restated: FY2025
+  item: Property, plant and equipment and retained earnings at 31 December 2025 (PP&E impairment of 45.8); total assets 1,417.8 to 1,372.0, equity
+    1,170.4 to 1,124.6
+  from: 846.915
+  to: 801.115
+  unit: SAR m
+  reason: 2026 Q3 interim note 21 (also the 2026 Q2 interim); no effect on 9M2025; not applied to FY2025 in the dataset (decision 6)
+  source: 3090_TCC/2026_Q3_filed2026-11-12.pdf
+  page: 20
+  quote: Property, plant and equipment 846,914,972 (45,800,000) 801,114,972
+significant_events:
+- date: '2023-10-01'
+  event: NEOM right of access to 2.06 million m2 of the company's land for 39 months at SAR 8 per m2 a year (about 16.5 a year)
+  financial_effect: rent income 6.9 (FY2023), 25.4 (FY2024), 16.1 (FY2025), 12.4 (9M2026)
+  source: 3090_TCC/2025_Annual_filed2026-04-08.pdf
+  page: 43
+  quote: NEOM is entitled to access and utilize 2,058,626 m² of the designated site for a period of thirty‑nine (39) months
+- date: '2025-12-31'
+  event: Breach of certain loan covenants (loan of 31.7 already classified as current)
+  financial_effect: null
+  source: 3090_TCC/2025_Annual_filed2026-04-08.pdf
+  page: 39
+  quote: the Company did not comply with certain financial covenants stipulated in the loan agreement.
+- date: '2025-12-31'
+  event: FY2025 opinion qualified - PP&E impairment understated by at least SAR 38m (CGU carrying amount SAR 790m)
+  financial_effect: '-38 or more (not booked in FY2025)'
+  source: 3090_TCC/2025_Annual_filed2026-04-08.pdf
+  page: 3
+  quote: the carrying amount of property, plant and equipment is overstated, and impairment loss is understated, by at least SAR 38 million
+- date: '2026-03-12'
+  event: Loan matured and fully settled; interest rate swap closed; TAQA pledge released
+  financial_effect: debt nil at 30 September 2026 (31.7 at end-2025)
+  source: 3090_TCC/2026_Q3_filed2026-11-12.pdf
+  page: 12
+  quote: The underlying long-term loan matured on 12 March 2026 and was fully settled by the Company during the period.
+- date: '2028-09'
+  event: Land concession expires in September 2028; renewal expected but a Royal prerogative; mining licence valid to 6 September 2028
+  financial_effect: null
+  source: 3090_TCC/2025_Annual_filed2026-04-08.pdf
+  page: 14
+  quote: The Company's facilities are located on land governed by a concession agreement set to expire in September 2028.
+- date: '2026-09-30'
+  event: 31 December 2025 balance sheet restated for a 45.8 PP&E impairment (2026 interims)
+  financial_effect: '-45.8 to retained earnings at 31 December 2025'
+  source: 3090_TCC/2026_Q3_filed2026-11-12.pdf
+  page: 20
+  quote: As at 31 December 2025, management recognised an impairment loss on property, plant and equipment.
+audit_opinion:
+- period: FY2022
+  opinion: Unmodified (KPMG)
+  emphasis_of_matter: null
+  source: 3090_TCC/2022_Annual_filed2023-03-28.pdf
+  page: 2
+- period: FY2023
+  opinion: Unmodified (Crowe Solutions)
+  emphasis_of_matter: null
+  source: 3090_TCC/2023_Annual_filed2024-04-02.pdf
+  page: 3
+- period: FY2024
+  opinion: Unmodified (KPMG)
+  emphasis_of_matter: null
+  source: 3090_TCC/2024_Annual_filed2025-04-09.pdf
+  page: 2
+- period: FY2025
+  opinion: Qualified (KPMG) - impairment of the cement CGU (carrying amount SAR 790m) understated by at least SAR 38m
+  emphasis_of_matter: null
+  source: 3090_TCC/2025_Annual_filed2026-04-08.pdf
+  page: 3
+- period: 9M2026
+  opinion: Unmodified review conclusion (BDO Dr. Mohamed Al-Amri & Co., licence 514); other matter on the predecessor's modified FY2025 opinion and
+    the note 21 adjustment
+  emphasis_of_matter: null
+  source: 3090_TCC/2026_Q3_filed2026-11-12.pdf
+  page: 3
+kpis_in_filings:
+- period: FY2022-9M2026
+  kpi: Production and sales volumes (tonnes), clinker capacity, utilisation and average selling prices
+  value: null
+  unit: count
+  source: 3090_TCC/2025_Annual_filed2026-04-08.pdf
+  page: null
+  status: not found
+  note: The statements give revenue by destination and product type, the cost of revenues by nature and the Line 1 status only.
+special_extractions:
+- item: Finance cost and finance income basis
+  source: 3090_TCC/2025_Annual_filed2026-04-08.pdf p.8; 3090_TCC/2022_Annual_filed2023-03-28.pdf p.8
+  note: FIN_COST is finance cost plus the "effect of financial liability cash flows adjustment" (accretion on the loan modified in 2020, modification
+    gain 22.8 then); FY2025 1.956 + 1.145, FY2024 4.157 + 2.386, FY2023 5.296 + 3.591. FIN_INC is Murabaha income only (0.24, 0.90, 0.90, 0.66;
+    9M2026 0.04). FY2022 finance charges were printed net (7.345) of Murabaha income 0.235.
+- item: Other income (inside our operating income)
+  source: 3090_TCC/2025_Annual_filed2026-04-08.pdf p.47; 3090_TCC/2024_Annual_filed2025-04-09.pdf p.43; 3090_TCC/2023_Annual_filed2024-04-02.pdf p.37
+  note: NEOM rent 6.917 (FY2023), 25.389 (FY2024), 16.149 (FY2025), 12.032 (9M2025), 12.367 (9M2026); TAQA dividends 5.080 (FY2023 and FY2024).
+    FY2022 other income nil. Neither is a one-off.
+- item: FY2025 profit and equity with the 45.8 impairment
+  source: 3090_TCC/2026_Q3_filed2026-11-12.pdf p.4, p.20
+  note: We calculate FY2025 profit of about -8.5 (37.29 - 45.8) had the impairment been booked in FY2025; restated 31 December 2025 total assets
+    1,372.0 and equity 1,124.6.
+open_questions:
+- Whether the 45.8 impairment booked through the restated 31 December 2025 balance sheet fully answers the FY2025 qualification (at least 38).
+- What replaces the NEOM access fee (16.1 in FY2025, about a third of operating profit) after the agreement ends on 31 December 2026.
+- Renewal of the land concession and mining licence expiring in September 2028.
+- Whether Line 1 will return to service (fuel allocation).
+- Why the FY2024 NEOM rent (25.4) exceeds the contract rate (about 16.5 a year); no catch-up is explained.

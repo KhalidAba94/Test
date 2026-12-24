@@ -1,0 +1,340 @@
+ticker: "1182"
+headline: >-
+  Amlak lends to companies, wealthy individuals, small businesses and consumers in Saudi Arabia, now mostly through
+  murabaha (financing by resale at a mark-up) and less and less through ijara, its older real-estate leases. Total
+  operating income, after funding cost, rose from SAR 224m in FY2022 to SAR 344m in FY2025, but profit attributable
+  to shareholders fell from SAR 96.7m to SAR 65.2m: operating expenses and credit losses together grew more than
+  income, and FY2022 included a one-off gain of SAR 13.2m. What decides the result is whether the higher yield of
+  the new book pays for its credit losses, which went from SAR 2.4m in FY2022 to SAR 75.6m in FY2025. In 9M 2026
+  profit rose 14.8% to SAR 56.9m, but a line that includes the sale of part of the portfolio brought SAR 15.1m;
+  without that line in both periods, profit before zakat fell 13.0% (we calculate). Borrowings were SAR 3,342m at
+  30 September 2026, 2.57 times equity.
+lfl_basis:
+  definition_used: >-
+    Bridge on total operating income as we calculate it: financing income less finance cost, plus fees and other
+    income. All business is in Saudi Arabia, so there is no currency or hyperinflation step. The company bought
+    and sold no business. The one measured step is a new way of calculating servicing rights: it added SAR 13.2m
+    to FY2022 and nothing to FY2023. Growth of the financing book counts as existing business. Sold portfolios were
+    too small to matter in 2022 and 2023. The size of the portfolio sold in 2026 is not disclosed, so that step
+    is open for 9M 2026.
+  perimeter_changes:
+    - event: Subsidiary that holds title deeds consolidated for the first time
+      date: "2022"
+      effect: Not material, according to the company
+      source: 1182_AMLAK/2022_Annual_filed2023-02-28.pdf p.14
+    - event: >-
+        Financing portfolios sold, with collection kept for a fee: SAR 19.1m in 2022 and SAR 11.6m in 2023, none
+        in 2024
+      date: 2022 and 2023
+      effect: Under 0.5% of total operating income (we calculate)
+      source: 1182_AMLAK/2022_Annual_filed2023-02-28.pdf p.43; 1182_AMLAK/2024_Annual_filed2025-02-27.pdf p.37
+    - event: Part of the financing portfolio sold
+      date: 2026-Q2
+      effect: Size, price and effect on income not disclosed
+      source: >-
+        1182_AMLAK/2026_Q2_filed2026-07-30.pdf p.5; 9M 2026 results announcement (Saudi Exchange, 1 November 2026,
+        as republished by Argaam)
+  capacity_changes:
+    - event: Central bank approval to finance small businesses and individuals
+      date: "2022-10-16"
+      effect: Part of the growth of the book; income from the new products is not shown apart
+      source: 1182_AMLAK/2022_Annual_filed2023-02-28.pdf p.14
+  fx_exposure: >-
+    None that matters. No foreign operations; the annual filings report no significant transactions in currencies
+    other than the riyal and the US dollar, to which the riyal is pegged.
+  price_volume_support: >-
+    Good for the book as a whole: average receivables and financing yield separate volume from rate, and new financing
+    is printed every year. The filings do not give the number of customers, and give no yield by product.
+  confidence: High for FY2023 to FY2025; Medium-Low for 9M 2026, where the portfolio sale is not split out.
+  uncertain: How much of the SAR 15.1m line in 9M 2026 comes from the sale, and how much income left with the portfolio.
+price_volume:
+  - period: FY2023 vs FY2022
+    text: >-
+      Financing income rose 14.8% to SAR 299m. Average net receivables grew 4.9% and the financing yield rose to
+      8.5% from 7.8%. New financing was SAR 1,209m (SAR 813m), nearly all of it murabaha. Murabaha income reached
+      SAR 110m (SAR 23.5m) while ijara income fell to SAR 180m (SAR 229m).
+    basis: disclosed (income by product, new financing); averages, yield and growth calculated
+    confidence: High
+    source: >-
+      1182_AMLAK/2023_Annual_filed2024-02-26.pdf p.8, p.45-47; 1182_AMLAK/2022_Annual_filed2023-02-28.pdf p.55-57;
+      1182_AMLAK/2024_Annual_filed2025-02-27.pdf p.27
+    refs: [1182-FY2023-SCI_GROSS, 1182-FY2023-LOANS, 1182-FY2022-SCI_GROSS, 1182-FY2022-LOANS]
+  - period: FY2024 vs FY2023
+    text: >-
+      Financing income rose 44.9% to SAR 433m. Average net receivables grew 14.8% and the financing yield rose to
+      10.8% from 8.5%, as murabaha replaced ijara: murabaha income was SAR 319m (SAR 110m), ijara SAR 106m (SAR
+      180m). New financing was SAR 1,875m (SAR 1,209m). Murabaha without collateral grew to SAR 1,080m from SAR
+      323m.
+    basis: disclosed (income by product, new financing); averages, yield and growth calculated
+    confidence: High
+    source: 1182_AMLAK/2025_Annual_filed2026-02-26.pdf p.9; 1182_AMLAK/2024_Annual_filed2025-02-27.pdf p.27, p.29,
+      p.31
+    refs: [1182-FY2024-SCI_GROSS, 1182-FY2024-LOANS, 1182-FY2023-SCI_GROSS, 1182-FY2023-LOANS]
+  - period: FY2025 vs FY2024
+    text: >-
+      Financing income rose 22.2% to SAR 530m, more from yield than from volume: the financing yield rose to 12.3%
+      from 10.8%, while average net receivables grew 6.6%. The book ended the year 1.3% smaller at SAR 4,264m. New
+      financing was unchanged at SAR 1,874m, while repayments grew and SAR 53.2m was written off. Murabaha without
+      collateral was SAR 1,415m, 41.9% of murabaha.
+    basis: disclosed (income by product, new financing, write-offs); averages, yield and growth calculated
+    confidence: High
+    source: >-
+      1182_AMLAK/2025_Annual_filed2026-02-26.pdf p.9, p.28, p.30; 1182_AMLAK/2026_Q3_filed2026-11-01.pdf p.18; FY2025
+      results announcement (Saudi Exchange, 1 March 2026, as republished by Argaam)
+    refs: [1182-FY2025-SCI_GROSS, 1182-FY2025-LOANS, 1182-FY2025-WRITEOFF, 1182-FY2024-SCI_GROSS, 1182-FY2024-LOANS]
+  - period: 9M2026 vs 9M2025
+    text: >-
+      Financing income rose 5.4% to SAR 421m. Average net receivables grew 4.1% and the financing yield was 12.6%
+      (12.4%). New financing sped up to SAR 1,850m in nine months, against SAR 1,355m a year earlier and SAR 1,874m
+      in all of 2025. Net receivables reached SAR 4,648m, 9.0% above end-2025. Murabaha now brings 89.9% of financing
+      income.
+    basis: disclosed (income by product, new financing); averages, yield and growth calculated
+    confidence: High
+    source: >-
+      1182_AMLAK/2026_Q3_filed2026-11-01.pdf p.5, p.18; 1182_AMLAK/2025_Q3_filed2025-10-30.pdf p.16; 9M 2026 results
+      announcement (Saudi Exchange, 1 November 2026, as republished by Argaam)
+    refs: [1182-9M2026-SCI_GROSS, 1182-9M2026-LOANS, 1182-9M2025-SCI_GROSS, 1182-9M2025-LOANS]
+profit_and_margin:
+  drivers:
+    - period: FY2023
+      driver: >-
+        Funding cost rose faster than income. Financing income grew by SAR 38.6m, but finance cost grew by SAR 65.7m
+        to SAR 136m: funding cost went to 5.77% of average borrowings from 3.22%, and average borrowings grew 7.8%.
+        Net financing income fell 14.3% to SAR 163m and the net financing margin to 4.6% from 5.7%. Fees and other
+        income fell to SAR 17.8m from SAR 34.2m, mainly because the servicing-rights line brought nothing after
+        SAR 12.0m in FY2022, the year of the one-off SAR 13.2m. Total operating income fell 19.4%, or 14.3% without
+        that one-off. Operating expenses rose 14.9% to SAR 127m, with staff cost at SAR 74.2m (SAR 60.8m). Credit
+        losses were SAR 14.4m (SAR 2.4m): SAR 10.5m added to allowances and SAR 3.9m written off straight to profit;
+        cost of risk 0.41%. Writing off SAR 50.2m of old ijara receivables is what took coverage down to 21.0% from
+        33.9% and the Stage 3 share to 5.0% from 6.6%. Profit before zakat fell 64.9% to SAR 39.0m, or 60.1% without
+        the one-off of FY2022. Profit attributable to shareholders fell 67.1% to SAR 31.8m. The filings give no
+        reasons in words, and the results announcement could not be retrieved.
+      source: >-
+        1182_AMLAK/2023_Annual_filed2024-02-26.pdf p.8, p.34, p.36, p.45-47; 1182_AMLAK/2024_Annual_filed2025-02-27.pdf
+        p.11, p.27, p.29; 1182_AMLAK/2022_Annual_filed2023-02-28.pdf p.10, p.43
+      refs: [1182-FY2023-SCI_GROSS, 1182-FY2023-SCE, 1182-FY2023-NSCI, 1182-FY2023-OTHER_OI, 1182-FY2023-TOI, 1182-FY2023-OPEX_PRE,
+        1182-FY2023-IMPAIR_TOTAL, 1182-FY2023-WRITEOFF, 1182-FY2023-S3, 1182-FY2023-PBT, 1182-FY2023-NI_ATTR, 1182-FY2022-TOI,
+        1182-FY2022-OTHER_OI, 1182-FY2022-PBT, 1182-FY2022-NI_ATTR]
+    - period: FY2024
+      driver: >-
+        The murabaha book carried the recovery. Financing income grew by SAR 134m, more than twice the rise in finance
+        cost (SAR 62.1m, on 22.5% higher average borrowings and a funding cost of 6.86%). Net financing income rose
+        44.3% to SAR 235m and the net financing margin to 5.8%. The company attributes the profit growth to 44.4%
+        higher gross commission income. Fees and other income fell to SAR 9.3m from SAR 17.8m: fee expense rose
+        to SAR 10.7m from SAR 1.4m, for which the filings give no reason. Total operating income rose 35.2% to SAR
+        244m. Operating expenses rose 23.4% to SAR 157m: staff cost SAR 87.2m (SAR 74.2m), selling and marketing
+        SAR 22.6m (SAR 13.8m). Credit losses doubled to SAR 28.5m (cost of risk 0.71%), SAR 25.7m of it on murabaha;
+        the company links them to 15.8% growth of the portfolio. Stage 3 murabaha rose to SAR 56.7m from SAR 6.4m.
+        Profit before zakat rose 50.5% to SAR 58.6m and profit attributable to shareholders 45.6% to SAR 46.3m,
+        less than half of FY2022.
+      source: >-
+        1182_AMLAK/2024_Annual_filed2025-02-27.pdf p.27, p.29, p.31, p.37; 1182_AMLAK/2025_Annual_filed2026-02-26.pdf
+        p.9, p.27, p.37, p.62; FY2024 results announcement (Saudi Exchange, 20 February 2025, as republished by
+        Argaam)
+      refs: [1182-FY2024-SCI_GROSS, 1182-FY2024-SCE, 1182-FY2024-NSCI, 1182-FY2024-OTHER_OI, 1182-FY2024-TOI, 1182-FY2024-OPEX_PRE,
+        1182-FY2024-IMPAIR_TOTAL, 1182-FY2024-S3, 1182-FY2024-PBT, 1182-FY2024-NI_ATTR, 1182-FY2023-OTHER_OI, 1182-FY2023-TOI,
+        1182-FY2023-IMPAIR_TOTAL]
+    - period: FY2025
+      driver: >-
+        Income rose strongly and credit losses took most of the gain. Financing income grew by SAR 96.4m, which
+        the company attributes to a higher portfolio yield, while finance cost rose only SAR 7.6m to SAR 206m (funding
+        cost 6.61%, from 6.86%). Net financing income rose 37.8% to SAR 324m and the net financing margin to 7.5%.
+        Fees and other income doubled to SAR 19.6m with fee income of SAR 37.6m (SAR 20.2m). Operating expenses
+        rose 18.1% to SAR 186m: marketing SAR 14.2m (SAR 6.6m), depreciation SAR 20.6m (SAR 12.9m), staff SAR 92.4m
+        (SAR 87.2m). Credit losses rose 165.4% to SAR 75.6m (cost of risk 1.76%), SAR 73.5m of it on murabaha. SAR
+        35.7m was added to allowances and SAR 39.9m was written off straight to profit; all write-offs of the year
+        were retail customers. The company names three causes without an amount for each: management add-ons, provisions
+        for specific customers, and refined assumptions and methods in the loss model. The Stage 3 share rose to
+        6.8% from 5.0%. Profit before zakat rose 40.2% to SAR 82.2m and profit attributable to shareholders 40.8%
+        to SAR 65.2m. The fourth quarter was weaker: credit losses SAR 19.9m (SAR 8.1m) and profit SAR 15.7m, down
+        18.2% (full year less nine months, we calculate).
+      source: >-
+        1182_AMLAK/2025_Annual_filed2026-02-26.pdf p.9, p.12, p.27, p.30, p.37, p.49; 1182_AMLAK/2025_Q3_filed2025-10-30.pdf
+        p.5; FY2025 results announcement (Saudi Exchange, 1 March 2026, as republished by Argaam)
+      refs: [1182-FY2025-SCI_GROSS, 1182-FY2025-SCE, 1182-FY2025-NSCI, 1182-FY2025-OTHER_OI, 1182-FY2025-TOI, 1182-FY2025-OPEX_PRE,
+        1182-FY2025-IMPAIR_TOTAL, 1182-FY2025-WRITEOFF, 1182-FY2025-S3, 1182-FY2025-PBT, 1182-FY2025-NI_ATTR, 1182-FY2024-SCE,
+        1182-FY2024-OTHER_OI, 1182-FY2024-IMPAIR_TOTAL, 1182-9M2025-IMPAIR_TOTAL, 1182-9M2025-NI_ATTR]
+    - period: 9M2026
+      driver: >-
+        Net financing income rose 10.5% to SAR 269m: financing income grew 5.4% and finance cost fell 2.6% to SAR
+        151m, with funding cost at 6.31% (6.62%). The net financing margin was 8.1% (7.6%). Fees and other income
+        almost tripled to SAR 33.0m from SAR 11.3m, because one line, the gain on sale of portfolio and servicing
+        rights, brought SAR 15.1m against a loss of SAR 2.5m. SAR 15.8m of it came in the second quarter, when part
+        of the portfolio was sold; the filings give neither the size of the sale nor the split of the line. Total
+        operating income rose 18.5% to SAR 302m, or 11.5% without that line in both periods. Operating expenses
+        rose 13.8% to SAR 156m: staff SAR 77.6m (SAR 68.0m), information technology SAR 10.8m (SAR 7.2m). Credit
+        losses rose 34.2% to SAR 74.8m (cost of risk 2.24%, from 1.73%), SAR 71.0m of it on murabaha. SAR 51.5m
+        was written off straight to profit and SAR 23.3m added to allowances, SAR 1.1m of that for more weight on
+        the downside scenario after the regional events since 28 February 2026. Profit before zakat rose 14.7% to
+        SAR 71.7m; without the line it was SAR 56.5m against SAR 65.0m, down 13.0% (we calculate). Profit attributable
+        to shareholders rose 14.8% to SAR 56.9m. In the third quarter it fell 10.0% to SAR 15.5m, which the company
+        puts down to higher operating expenses and credit-loss provisions.
+      source: >-
+        1182_AMLAK/2026_Q3_filed2026-11-01.pdf p.5, p.8, p.14, p.21, p.25; 1182_AMLAK/2026_Q2_filed2026-07-30.pdf
+        p.5; 9M 2026 results announcement (Saudi Exchange, 1 November 2026, as republished by Argaam)
+      refs: [1182-9M2026-SCI_GROSS, 1182-9M2026-SCE, 1182-9M2026-NSCI, 1182-9M2026-OTHER_OI, 1182-9M2026-TOI, 1182-9M2026-OPEX_PRE,
+        1182-9M2026-IMPAIR_TOTAL, 1182-9M2026-WRITEOFF, 1182-9M2026-PBT, 1182-9M2026-NI_ATTR, 1182-9M2025-OTHER_OI,
+        1182-9M2025-TOI, 1182-9M2025-IMPAIR_TOTAL, 1182-9M2025-PBT, 1182-9M2025-NI_ATTR]
+  one_offs:
+    - item: Gain from a new way of calculating servicing rights on sold portfolios
+      period: FY2022
+      amount_sar_m: 13.2
+      line: Gain on sale of portfolio and revaluation of servicing rights (in fees and other income)
+      source: 1182_AMLAK/2022_Annual_filed2023-02-28.pdf p.43
+      tax_nci: >-
+        The filing states SAR 13.2m as the effect on net income and gives no zakat effect; the group has no minority
+        shareholders: not determinable, profit kept as reported
+developments:
+  - date: "2022-10-16"
+    category: strategy
+    text: >-
+      Central bank approval to finance small businesses and individuals, besides real estate. The company dropped
+      "Real Estate" from its name on 22 December 2022.
+    source: 1182_AMLAK/2022_Annual_filed2023-02-28.pdf p.14
+  - date: 2022 to 2026
+    category: mix
+    text: >-
+      Murabaha replaced ijara: from SAR 480m of net receivables at end-2022 to SAR 3,832m at 30 September 2026,
+      while ijara fell from SAR 2,713m to SAR 733m. High-net-worth customers shrank from SAR 1,076m of gross receivables
+      to SAR 127m at end-2025; retail grew from SAR 972m to SAR 1,899m.
+    source: >-
+      1182_AMLAK/2022_Annual_filed2023-02-28.pdf p.9, p.54; 1182_AMLAK/2025_Annual_filed2026-02-26.pdf p.45; 1182_AMLAK/2026_Q3_filed2026-11-01.pdf
+      p.12, p.14
+  - date: "2023"
+    category: financing
+    text: >-
+      Paid back SAR 359m of profit-free deposits that the central bank had placed under its pandemic programme,
+      and drew SAR 1,870m of bank borrowings (repaid SAR 1,040m).
+    source: 1182_AMLAK/2023_Annual_filed2024-02-26.pdf p.11, p.34
+  - date: "2024-05-20"
+    category: event
+    text: >-
+      Shareholders approved one bonus share for every eight held. Capital rose from SAR 906m to SAR 1,019m, taken
+      from the statutory reserve and retained earnings; no cash was raised.
+    source: 1182_AMLAK/2024_Annual_filed2025-02-27.pdf p.7, p.36
+  - date: "2025"
+    category: operations
+    text: >-
+      Wrote off SAR 53.2m of retail receivables, six times the year before (SAR 8.9m), and a further SAR 76.4m in
+      9M 2026.
+    source: 1182_AMLAK/2025_Annual_filed2026-02-26.pdf p.28, p.30, p.49; 1182_AMLAK/2026_Q3_filed2026-11-01.pdf
+      p.18
+  - date: 2026-Q2
+    category: event
+    text: >-
+      Sold part of the financing portfolio. The income line that includes the gain was SAR 15.8m in the quarter;
+      the size of the portfolio is not disclosed.
+    source: >-
+      1182_AMLAK/2026_Q2_filed2026-07-30.pdf p.5; 9M 2026 results announcement (Saudi Exchange, 1 November 2026,
+      as republished by Argaam)
+  - date: "2026-02-28"
+    category: event
+    text: >-
+      Regional events since this date led the company to give more weight to the downside scenario in its loss model:
+      SAR 1.1m of extra credit losses in 9M 2026.
+    source: 1182_AMLAK/2026_Q3_filed2026-11-01.pdf p.25
+  - date: "2026"
+    category: financing
+    text: >-
+      The Saudi Investment Bank, a significant shareholder, had lent SAR 851m at 30 September 2026, 25.5% of borrowings
+      (SAR 893m at end-2025, SAR 596m at end-2022).
+    source: 1182_AMLAK/2026_Q3_filed2026-11-01.pdf p.22; 1182_AMLAK/2022_Annual_filed2023-02-28.pdf p.45
+  - date: "2026"
+    category: event
+    text: Paid SAR 51.0m of dividends for 2025, the first in cash since the SAR 72.5m for 2022, paid in 2023.
+    source: >-
+      1182_AMLAK/2026_Q3_filed2026-11-01.pdf p.26; 1182_AMLAK/2025_Annual_filed2026-02-26.pdf p.36; 1182_AMLAK/2023_Annual_filed2024-02-26.pdf
+      p.35
+  - date: "2026-10-08"
+    category: event
+    text: >-
+      After the reporting date, the Board approved a dividend of SAR 30.6m (SAR 0.30 a share) for the first half
+      of 2026. It is not in the balance sheet of 30 September 2026.
+    source: 1182_AMLAK/2026_Q3_filed2026-11-01.pdf p.26
+what_it_means:
+  improved: >-
+    The book earns more: the financing yield went from 7.8% in FY2022 to 12.3% in FY2025, and the net financing
+    margin from 5.7% to 7.5%, then 8.1% in 9M 2026. Total operating income grew 15.3% a year from FY2022 to FY2025.
+    Costs have grown more slowly than income since FY2023: cost-to-income fell from 70.5% to 54.1% in FY2025 and
+    51.6% in 9M 2026. ROE was 5.9% in 9M 2026, against 2.6% in FY2023.
+  weakened: >-
+    Credit losses take a growing part of income: 1.1% of total operating income in FY2022, 22.0% in FY2025 and 24.7%
+    in 9M 2026 (we calculate). Stage 3 murabaha rose from SAR 6.4m at end-2023 to SAR 147m at 30 September 2026,
+    after SAR 118m of murabaha write-offs in between. ROE is still below the 8.0% of FY2022, and borrowings rose
+    from 1.71 to 2.57 times equity.
+  why: >-
+    Two things move profit. Borrowings follow the interbank rate and most customer contracts do not: at end-2025
+    the company put the yearly effect of one percentage point more at SAR 23.6m less income on borrowings and SAR
+    2.3m more on financing. And the new book has less security: at end-2025, 41.9% of murabaha had no collateral,
+    against none at end-2022.
+  uncertain: >-
+    The filings do not say how large the portfolio sold in 2026 was, how the FY2025 credit-loss charge splits between
+    its three stated causes, or how much murabaha was without collateral after end-2025. They call The Saudi Investment
+    Bank a significant shareholder but do not print its percentage.
+confidence_overall: Medium-High
+data_notes:
+  - >-
+    How the income statement was regrouped: financing income is the income from murabaha, ijara and ijara mawsofa
+    fi athemmah (leases of property under construction). Fees and other income is fee income less fee expense, plus
+    the line for portfolio sales and servicing rights, plus other income. Operating expenses are general and administrative,
+    selling and marketing, and depreciation. The company's own total income (SAR 568m in FY2025) is higher than
+    our financing income because it also includes fees and the servicing line.
+  - >-
+    Fees and other income by part, FY2022 to FY2025, 9M 2025 and 9M 2026: fee income SAR 19.0m, 14.1m, 20.2m, 37.6m,
+    27.1m and 30.3m; fee expense SAR 1.6m, 1.4m, 10.7m, 19.7m, 14.0m and 13.3m; portfolio sales and servicing rights
+    SAR 12.0m, 0.0m, -1.3m, 0.7m, -2.5m and 15.1m; other income SAR 4.7m, 5.2m, 1.1m, 1.1m, 0.8m and 0.9m.
+  - >-
+    Servicing rights: the one-off of FY2022 (SAR 13.2m) is larger than the whole line that year (SAR 12.0m), so
+    the other movements on it came to about SAR -1.2m (we calculate). The yearly revaluation in later years is normal
+    business and not a one-off.
+  - >-
+    9M 2026 line of SAR 15.1m: it stays in profit before zakat excluding one-offs, because the filing does not split
+    it between the sale and the servicing rights. The cash flow statement takes out only SAR 1.9m as a non-cash
+    gain. The label changed from revaluation to amortisation of servicing rights in the 2026 third-quarter interim;
+    the 9M 2025 amount did not.
+  - >-
+    Credit losses have two parts, the change in allowances and receivables written off straight to profit: SAR -13.6m
+    and 16.0m in FY2022, 10.5m and 3.9m in FY2023, 21.0m and 7.5m in FY2024, 35.7m and 39.9m in FY2025, 28.1m and
+    27.6m in 9M 2025, 23.3m and 51.5m in 9M 2026. The FY2023 annual first showed FY2023 as SAR -35.9m and 50.2m;
+    the total is the same.
+  - >-
+    Write-offs lower both the Stage 3 share and coverage, because the receivables leave the books with their allowances.
+    With the amounts written off in the period still on the books, Stage 3 receivables would be about 7.9% of the
+    gross book at end-2025 and 8.2% at 30 September 2026 (we calculate), against 6.8% and 6.7% in the tables. Write-offs
+    of 2023 were first printed as SAR 50.3m and later as SAR 50.2m.
+  - >-
+    Operating cash flow includes the growth of the financing book, so it is not cash earned by the business: SAR
+    250m, -393m, -540m and 175m in FY2022 to FY2025, SAR 163m in 9M 2025 and SAR -221m in 9M 2026. Finance cost
+    paid is already deducted in it (SAR 66.0m, 122m, 197m and 199m; SAR 140m and 150m in the nine months). SHL Finance
+    shows it in financing cash flow, so the two can only be compared after adjusting for this. In 9M 2026, payables
+    added SAR 78.5m, most of it advances from customers, which rose to SAR 97.1m from SAR 12.0m without an explanation.
+  - >-
+    Funding: loans from local banks at the interbank rate (SIBOR) plus a margin, repricing every 1 to 12 months,
+    with maturities of up to five years, secured by the customer receivables. The part due within a year rose from
+    24.8% of bank borrowings at end-2022 to 44.8% at end-2025; the 2026 interim does not split it. Profit rate swaps
+    in hedge relationships covered SAR 850m at end-2025 and SAR 950m at 30 September 2026. Borrowings at end-2021
+    and end-2022 include the central bank deposits (SAR 218m and SAR 356m).
+  - >-
+    Covenants: the 2022 to 2025 annuals and the 2026 third-quarter interim say that the loan covenants were met.
+    The limits are not printed.
+  - >-
+    Left in profit, not a one-off: a loss of SAR 0.2m on the sale of property and equipment in FY2022 (2022 annual,
+    p.13). The amount is unknown for any gain or loss on the repossessed property sold for SAR 10.0m in 2023 and
+    on the portfolios sold in 2022 and 2023. A fair-value gain of SAR 0.6m on a property fund, sold in 2022, is
+    left in other income.
+  - >-
+    Zakat: SAR 5.4m of the settlement for 2013 to 2017 was still to be paid at end-2022. Zakat for earlier years
+    was small: a charge of SAR 0.2m in FY2022, a release of SAR 0.6m in FY2023, a charge of SAR 0.2m in FY2024.
+    Returns are filed for all years to 2025.
+  - >-
+    Audit: PwC gave unmodified opinions for FY2022 to FY2025, without emphasis of matter; credit losses on receivables
+    are the key audit matter each year. The 2026 third-quarter interim is reviewed, without qualification.
+  - >-
+    No headline figure was restated. The main statements in most of the filings are scanned images: figures were
+    read by character recognition and checked against the printed totals and the notes. After the bonus issue of
+    2024 the share count changed: filings before it show earnings per share on 90.6m shares, later ones on 101.9m.
+  - >-
+    Not printed in the filings: the listing date, the shareholding of The Saudi Investment Bank, the number of customers,
+    recoveries on written-off receivables, rescheduled amounts, and the amount owed to the Saudi Real Estate Refinance
+    Company, which is named as a lender until the 2025 third-quarter interim. The group holds 2.38% of the finance-lease
+    registry company (SAR 0.9m), as SHL Finance does.

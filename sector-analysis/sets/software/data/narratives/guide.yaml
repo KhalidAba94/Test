@@ -1,0 +1,169 @@
+as_of: 22 December 2026 (filings to 30 September 2026)
+workbook_title: 'Software & Services: financial analysis 2022–2026 (7 Saudi listed companies)'
+intro: 'Financial analysis of the 7 Saudi-listed companies filed under Software & Services in the archive, for FY2022–FY2025 and the first nine months of 2026: solutions by stc (Arabian Internet and Communication
+  Services, 79% owned by stc), Elm (majority-owned by the Public Investment Fund), Al Moammar Information Systems (MIS), 2P (Perfect Presentation for Commercial Services), Azm (Saudi Azm for Communication
+  and Information Technology), Arab Sea Information System and Dar Al Balad Business Solutions (DBS). Built from the ''Tadawul Financials'' archive of Saudi Exchange filings (audited annual and reviewed
+  interim statements, and the exchange''s XBRL renderings), with the method used for the Energy, Banks, SEVEN, Telecom, Utilities, Transportation, Commercial & Professional Services, Capital Goods, Materials,
+  Consumer Discretionary Distribution & Retail, Consumer Durables & Apparel, Consumer Services, Media & Entertainment, Consumer Staples Distribution & Retail, Food & Beverages, Household & Personal Products,
+  Health Care Equipment & Services and Pharma, Biotech & Life Science workbooks: every figure traced to its archive file and PDF page, like-for-like bridges, and one-offs with their tax status.'
+coverage_note: 'File-level checks (company name, period, units, assurance) were done inside every file - see Sources. Every core figure was compared with the PDF statements by an analyst, and every disclosed
+  figure was then searched for on its PDF page (Data sheet: PDF match status and manual check).'
+group_word: sector
+overview_note: 'Notes: (1) solutions by stc is 50.2% of FY2025 revenue, but Elm earned 50.1% of EBITDA excluding one-offs and 53.6% of attributable profit. (2) Elm consolidated Thiqah from 30 April 2025:
+  SAR 1,088m of revenue in FY2025, SAR 606m in 9M 2025 (five months) and SAR 1,101m in 9M 2026 (nine months). Excluding acquisitions Elm grew about 13.1% in FY2025 and 10.1% in 9M 2026. The price above
+  book value (SAR 3,122m) went straight to equity, which lifts Elm''s ROE. (3) Azm is shown here on calendar years so that it can be compared with the others; its own June years are on its page. (4) DBS''s
+  FY2022 to FY2024 figures leave out GSC Solutions, which joined in January 2025; FY2025 includes it. (5) FY2024 profit includes SAR 104m of zakat reversed at solutions, and FY2025 and 9M 2025 include SAR
+  69.4m reversed at Elm. (6) solutions'' lease liabilities are not printed in total at 30 September, so its net debt at those dates is blank.'
+sections:
+- heading: 'Start here: the five rules behind every number'
+  lines:
+  - Full years (FY2022–FY2025) and the 2026 year-to-date (9M 2026 = 1 January to 30 September) are always shown apart. 9M 2026 is compared only with 9M 2025, never with a full year.
+  - 'Each year uses the latest restated figure: the comparative in the most recent filing that shows that year. The Data sheet shows beside it the figure first reported, read from the filing in which that
+    period was current, and names that filing. A change of more than 0.5% is marked R (restated) and explained in the Restatements sheet. The 0.5% threshold separates restatements from rounding and small
+    re-presentations: a smaller change is kept as disclosed (D) but still listed in the Restatements sheet, and flagged there when it moves a headline growth rate by 0.2 points or more. Using a later XBRL
+    file, or the PDF statement instead of an XBRL file, for the same figure is not a restatement.'
+  - 'Sector totals and ratios are built from summed company figures: a sector EBITDA margin is total EBITDA ÷ total revenue, not an average of company margins. Sector totals are sums of the listed companies''
+    reported results, not consolidated sector figures (Azm on calendar years); no company in the sector consolidates another. Block 2 on the sector sheet leaves out the largest company by FY2025 revenue;
+    it is a view without that company, not a consolidated figure.'
+  - 'Sector growth uses a matched sample: only companies with figures in both periods. Each totals block shows how many companies the revenue total covers in each period; a comment names any left out.'
+  - Like-for-like growth separates the existing business from acquisitions, disposals, currency and new capacity. Where the filings do not allow this, it says 'not determinable' instead of guessing.
+- heading: 'How the figures are linked: published, derived and analytical'
+  lines:
+  - 'Data: published figures only, one row per figure, with the source file and page. A figure printed on one line is typed in (blue). A figure that adds up several printed lines is a formula over Data_Parts,
+    where each printed amount has its own row, unit, file and page.'
+  - 'Derived: figures we calculate from published ones (e.g. operating income, EBITDA, free cash flow, net debt). Each is a live formula over the Data sheet, with its inputs listed.'
+  - 'Analytical: figures that depart from the published basis by a judgement of ours, kept apart so they are not mistaken for reported numbers (EBITDA excluding identified one-offs, and Azm''s calendar-year
+    figures).'
+  - The company pages, the sector page, the Overview and the charts read from these sheets, so changing a published figure updates everything that depends on it. The commentary is text and does not change
+    by itself.
+  - An input with no published amount is left out of the formula and named beside it ('inputs without a figure'); it is not taken as zero. Where a missing input would make the result misleading, the result
+    is left blank.
+  - 'Restatements: one row for each figure that changed after it was first reported: the first-reported and the revised figure, the file and page of each, the basis used, the change, and the effect on the
+    sector total. The entries are counted by company and kind at the top. ''Logged'' entries are changes to figures that the main tables do not use.'
+- heading: Periods
+  lines:
+  - Compound annual growth (CAGR) 2022–25 = (FY2025 ÷ FY2022)^(1/3) − 1, i.e. three years of compounding. The sector's CAGR uses the companies with figures in every year 2022–2025; a company whose span
+    includes a short year shows its CAGR as 'n.m.'. A 2022–26 CAGR needs full-year 2026 results (expected Feb–Apr 2027) and is not shown.
+  - Growth and CAGR are 'n.m.' (not meaningful) when the starting value is zero, negative or below SAR 10m, or when a profit turns into a loss. Margins are 'n.m.' when revenue is below SAR 10m (e.g. an
+    investment holding with almost no revenue). Return on equity is 'n.m.' when average equity is zero or negative, and net debt / EBITDA is 'n.m.' when (annualised) EBITDA is negative, below SAR 10m or
+    below 1% of revenue.
+  - 9M ratios that divide by a balance-sheet amount (ROE) and net debt ÷ EBITDA are annualised (× 12/9; a short financial year × 12 / its months). Income figures in the tables are never annualised.
+  - 'Year-ends: six companies report to 31 December. Azm reports to 30 June. On its own page each June year is shown under the calendar year in which it starts (FY2022 = July 2022 to June 2023 … FY2025
+    = July 2025 to June 2026) and the last two columns hold the three months to 30 September. On the sector sheet and the Overview Azm is on calendar years, added up from its annual and half-year statements.
+    DBS listed on 20 May 2026; its FY2022 to FY2025 figures come from the signed and audited statements in its listing prospectus and the supplementary prospectus. The reporting period of every PDF was
+    read from inside the file, not from its name.'
+  - The sector is the 7 companies filed under Software & Services in the archive. The archive files Rasan Information Technology (8313) under Insurance, so it is not here. solutions makes up 50.2% of FY2025
+    revenue, Elm 37.3%, MIS 5.0%, 2P 4.9%, DBS 1.2%, Azm 1.1% and Arab Sea 0.2%; Elm earns 49.2% of calculated EBITDA and 53.6% of attributable profit. 2P listed on the Main Market in 2022, and Azm moved
+    there from the parallel market in July 2025.
+- heading: Numbers and labels
+  lines:
+  - 'Units: SAR million unless stated. Filings in SAR or SAR ''000 were converted using the rounding level declared in each filing, then checked against the next year''s comparatives to catch unit errors.
+    The exchange has one readable annual XBRL file for 2P (FY2023, labelled 2025 by the exchange), so almost all of 2P''s figures were read from its scanned PDF statements. For the other companies, figures
+    the XBRL file left out or tagged on the wrong line (for example leases, deposits, intangible additions, or credit losses shown as impairments) were read from the PDF statement and its notes.'
+  - Hover over a figure with a red corner (a cell comment) to see why it is restated, how it was calculated, or which companies a total leaves out. The Data sheet lists every published figure with its source
+    file, XBRL row or PDF page, provenance and the checks made against the PDF.
+  - Sector totals and ratios carry a comment naming the companies left out; the 'companies in the total' row and the 'Companies (FY2025)' column give the counts.
+  - 'Provenance (Data sheet and comments): D = disclosed as printed; R = restated comparative from a later filing (the original value is shown); C = calculated by us (the formula is live in the cell). Figures
+    taken from a PDF where the XBRL file was missing, unreadable or mis-tagged carry the PDF page.'
+  - A blank cell means the figure is not available; missing figures are never filled with zeros or estimates. A true zero (e.g. no borrowings) shows as 0.0. 'n.m.' = not meaningful (see Periods); 'n.a.'
+    = a sector figure (total, growth, ratio, share or concentration) is not shown because the companies that report it make up less than 75% of the sector's FY2025 revenue; 'not determinable' = the filings
+    do not allow a like-for-like step to be measured; 'not assessed' = no bridge entry was made for that step.
+  - Amounts are shown with one decimal (SAR m); the commentary rounds amounts above SAR 100m to whole numbers.
+  - Yellow cells are partial-year (9M) figures.
+- heading: Reading the sector sheet
+  lines:
+  - '1. Totals: summed company figures for the sector, with growth on a matched sample and the 2022–25 CAGR; the ratios below are ratios of the totals.'
+  - '2. Excluding the largest company: the same block without the sector''s largest company by FY2025 revenue (named in the block''s title), so a reader can see whether one company drives the sector.'
+  - '3. Contribution: each company''s share of the sector total, and its contribution to sector growth in percentage points (its change ÷ the sector''s prior-period total); contributions add up to sector
+    growth.'
+  - 'Concentration (HHI): the sum of squared revenue shares × 10,000; above 2,500 is highly concentrated, 10,000 = one company.'
+  - 'YTD change: 9M 2026 against 9M 2025 for the same companies.'
+- heading: Reported vs like-for-like growth
+  lines:
+  - Reported growth − perimeter (acquisitions/disposals) − FX translation − hyperinflation − accounting/presentation changes = organic growth.
+  - Organic growth − revenue from new capacity added in the period = like-for-like growth of the existing business.
+  - Price, tariff and rate changes in the existing business are part of like-for-like growth. They are not treated as non-organic.
+  - Growth excluding an acquisition or a new site is called organic or like-for-like only when every step of the bridge above is measured; otherwise it is labelled by what it excludes (e.g. 'excluding only
+    the acquired hospital').
+  - The Saudi riyal is pegged to the US dollar. MIS, 2P and Azm earn all their revenue in Saudi Arabia, DBS almost all, and Elm's operating subsidiaries abroad are in countries whose currencies are also
+    pegged, so their FX step is 'none identified'. Arab Sea has very small sales in Egypt (0.6% of revenue in FY2024), so its step is 'not determinable' from FY2024. solutions' subsidiary Giza Systems works
+    partly in Egyptian pounds, which lost much of their value in 2023 and 2024; the filings give no constant-currency figures, so solutions' FX step is 'not determinable'. Revenue outside Saudi Arabia was
+    6.4% of solutions' revenue in FY2025 and 9.7% in 9M 2026, part of it in pegged currencies. Its foreign-exchange losses are inside operating income and are given in its data notes. No company applies
+    hyperinflation accounting.
+  - Each adjustment shows its basis (disclosed, calculated, estimated, none identified, not determinable), its source page and a confidence level. 'None identified' means the filings show there was nothing
+    (e.g. a single Saudi entity has no FX step); it is never assumed.
+  - 'New capacity: here this means new business units, platforms and concessions. They are separated from the existing business only where the filings quantify their revenue: solutions'' Riyadh parking
+    concession (SAR 28.1m in FY2024 and SAR 3.6m more in FY2025), 2P''s managed services (SAR 27.2m in FY2023) and cybersecurity (SAR 29.5m in FY2024), and MIS''s data-centre facility management (SAR 55.4m
+    in 9M 2026). MIS''s data-centre unit, started in 2022, new services at Elm and new platforms at Azm are ''not determinable'', with the reason on the company pages. Acquisitions: Giza Systems and Contact
+    Center Company at solutions are measured from printed revenue, Thiqah at Elm from Elm''s earnings releases and results presentation, and GSC Solutions at DBS from its interim statements. Elm''s result
+    is labelled ''growth excluding acquisitions'', because the other steps are not all measured.'
+- heading: Measures
+  lines:
+  - 'All 7 companies: IFRS revenue; gross profit; operating income on one definition (profit before zakat and tax + finance costs − finance income − share of associates and joint ventures); EBITDA calculated
+    the same way for every company (operating income + depreciation and amortisation including right-of-use assets + impairments and write-offs of non-financial assets, from the cash-flow statement and
+    its notes, − fair-value gains on investment property); net profit attributable; operating cash flow; capex; free cash flow = operating cash flow − capex; borrowings, lease liabilities, cash, short-term
+    bank deposits and net debt (borrowings + lease liabilities − cash − short-term bank deposits).'
+  - 'Software and platforms: capex includes cash additions to property and equipment, projects under construction and intangible assets (software, and platforms the companies develop themselves, including
+    capitalised staff costs). Elm shows licences it buys for several years as long-term prepaid expenses from FY2023; they stay outside capex and depreciation as presented, and its company data notes give
+    the cash paid and free cash flow after it.'
+  - 'Revenue as principal or agent: a reseller of software and equipment reports the full sale (principal) or only its margin (agent). A change of treatment moves revenue without moving profit. Restated
+    comparatives (Azm''s FY2022, solutions'' FY2021) are on the new basis; company pages say where a contract or a mix change affects growth.'
+  - 'Contract assets, unbilled revenue and receivables: a large part of the sector''s revenue is recognised before it is invoiced, mostly to government bodies, so operating cash flow swings from year to
+    year. Expected credit losses on receivables and contract assets are part of operations and stay in calculated EBITDA; company data notes give EBITDA without them where they distort a year. Receivables
+    sold to banks without recourse (MIS) are off the balance sheet and are disclosed, not added to debt.'
+  - 'Finance income is interest-type income only: on bank deposits, Murabaha deposits, call accounts, sukuk held at amortised cost and sub-leases. Gains on money-market and other funds, fair-value results
+    on investments and dividends are not finance income; they stay in operating income, and fund and fair-value results are listed as one-offs. Where a filing does not print an interest amount separately
+    (Elm''s call accounts in the interims), the company''s data notes say so.'
+  - 'Operating income includes items some companies print below their own operating profit (disposal gains, fair-value results, early-retirement cost). One-offs are removed in ''EBITDA excl. identified
+    one-offs'' and listed in the One_offs register. Whatever their size: disposal gains and losses on property, equipment, investments or businesses, lease terminations and modifications, fair-value results
+    on financial investments and fund units, remeasurement of earlier stakes and contingent consideration, compensation and insurance receipts, settlements and write-backs of old liabilities, listing costs
+    charged to profit, and prior-year tax and zakat items booked in operating income. Other items only when the filing calls them non-recurring and they exceed 5% of attributable profit. Expected credit
+    losses, contract-loss provisions, development costs and recurring government support (HRDF wage support) are normal operations. Impairments and write-offs of non-financial assets are already outside
+    EBITDA.'
+  - 'Debt: borrowings include Murabaha and other Islamic financing, short-term loans, bank overdrafts and interest-free loans from shareholders (Arab Sea, at the discounted amount in the balance sheet;
+    the nominal amount is in its data notes). Balances due to related parties without loan terms, notes payable to suppliers and instalments due on land are outside borrowings; company data notes give them.
+    Money-market funds and sukuk are not deducted from debt; companies holding them (Elm, Azm) have net cash including them in their data notes.'
+  - 'Operating cash flow is as reported. Headline free cash flow is reported operating cash flow less capex (and investment-property spend), before deducting lease cash flows classified in financing. Free
+    cash flow after deducting lease cash flows classified in financing deducts only those payments (principal, and interest where the company classifies it there): lease interest that a company reports
+    in operating cash flow is already in the headline figure and is not deducted twice. It is shown on company sheets where lease payments are material (SAR 5m or 5% of operating cash flow) and in the sector
+    totals; company data notes say where each company classifies interest paid.'
+  - Finance costs paid are inside financing cash flow at the four largest companies (solutions, Elm and MIS in every period; 2P from FY2023) and in Arab Sea's nine-month columns, so their operating and
+    free cash flows are before interest. Company data notes give free cash flow after finance costs paid where it matters.
+  - 'IFRS 16 and EBITDA: depreciation of right-of-use assets and interest on lease liabilities sit below EBITDA, so EBITDA is before most rent; short-term, low-value and variable rent outside lease accounting
+    stays in operating expenses and so inside EBITDA.'
+  - 'Cross-holdings: sector totals are simple sums of the listed companies; no company in the sector consolidates or equity-accounts another. solutions is 79% owned by stc and fully consolidated in stc''s
+    statements, so its figures are also inside the Telecom workbook: totals of the two sectors must not be added together. Associates (such as MIS''s 30% of Edarat) are equity-accounted: their share of
+    results is outside operating income and EBITDA.'
+  - Operating measures (order backlog, new contracts, number of users or transactions) are not printed in the financial statements. Figures taken from results announcements or interviews are cited with
+    their source and date and are not used in any calculation. Price and volume cannot be separated for the sector; company pages use the segment, customer and government splits the filings give.
+- heading: How the figures were checked
+  lines:
+  - 'Stage 1, by analysts: every core figure of every company and period was compared with the audited or reviewed PDF statements, page by page (1,252 checks, about 180 per company). Scanned pages were
+    read by OCR and checked against printed subtotals or by eye. 748 matched as they were, 74 were corrected and 189 added where the exchange''s XBRL file was wrong or missing, and 241 were ''not applicable''
+    or ''not printed'' for that company (e.g. no gross profit line). Each correction cites its file and page (Data sheet).'
+  - 'Stage 2, automatic: every disclosed figure (1,021) was searched for on its PDF page, including the OCR text of scanned pages, and the line it was found on was compared with the figure''s label. Of
+    the 513 calculated figures, 513 were recomputed from their inputs and all reproduce.'
+  - 'Stage 3, manual: the 420 figures the search could not place, or found on a line with a different label, were matched to the stage 1 page checks: 420 confirmed.'
+  - 'Accepted limitations: solutions prints no total of its lease liabilities in its third-quarter interims, so its leases and net debt at 30 September are blank; DBS prints no balance sheet at 30 September
+    2025, so its total assets and leases at that date are blank. Thiqah''s revenue comes from Elm''s earnings releases and results presentation, because Elm''s statements do not print it. Every other figure
+    shown is printed in, or calculated from, a PDF statement in the archive or in the two listing documents of DBS.'
+  - Calculated figures (operating income, EBITDA, free cash flow, net debt, ratios) are recomputed from their inputs; sector totals and ratios on the sector sheet are live Excel formulas over the company
+    figures and were checked against an independent calculation.
+- heading: Confidence
+  lines:
+  - 'High: company-disclosed amount or simple arithmetic on audited/reviewed figures.'
+  - 'Medium: disclosed inputs combined with one stated assumption.'
+  - 'Low: proxies or management commentary without amounts.'
+  - 'Not determinable: disclosure is insufficient, so no number is shown.'
+- heading: Codes used in the Data, Derived, Analytical, Sources and Coverage sheets
+  lines:
+  - 'Provenance: D = disclosed as printed in the filing used; R = restated comparative from a later filing; C = a sum of printed lines, or a figure calculated by us (formula shown in the Data, Derived or
+    Analytical sheet).'
+  - 'PDF match status / how traced: text_statement or text_other = the value was found on a text page of the PDF (statement page or a note); ocr_statement or ocr_other = found on an image page by OCR; pdf_override_confirmed
+    = the value was taken from the PDF page and found there again; pdf_override_page = taken from the PDF page, not re-found by search (e.g. a sum of printed lines); components_found = a sum whose parts
+    were all found; later_filing = printed as a comparative in a later filing; calculated_ok = a calculated figure recomputed from its inputs; too_small or not_found = not placed by the search (then confirmed
+    by hand, see the next column).'
+  - 'Manual check: confirmed (p. X of file) = the value was compared with that page by an analyst; confirmed_components = the parts were compared; confirmed_nil = the page shows no such item; accepted_limitation
+    = no PDF in the archive presents the figure (XBRL only).'
+  - 'Sources status: used = the file was read and used; used-with-flag = used, with a note (e.g. scanned pages or a name not found in the text layer); flagged = the exchange''s label or symbol differs from
+    the file''s own content, explained in read_note.'

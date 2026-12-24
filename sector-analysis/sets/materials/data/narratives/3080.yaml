@@ -1,0 +1,316 @@
+ticker: '3080'
+headline: Revenue grew from SAR 784m in FY2022 to SAR 1,262m in FY2025 (17.2% a year), led by cement sales, but attributable profit peaked at SAR 248m in FY2024
+  and fell 18.3% to SAR 202m in FY2025 as costs rose and a credit-loss charge and associate impairments hit. In 9M 2026 revenue rose 11.0% and profit 18.9% to
+  SAR 191m. Borrowing for a new 10,000 t/day clinker line turned net cash of SAR 149m (FY2024) into net debt of SAR 360m, 0.9x annualised EBITDA.
+lfl_basis:
+  definition_used: 'Standard bridge on IFRS revenue. The group is the cement company and its 100% precast subsidiary Prainsa; Prainsa was a branch until Q2 2023,
+    so FY2022 statements are unconsolidated, but precast revenue is included in every period and no business was bought or sold: perimeter none identified. Exports
+    are small and in pegged currencies, and there are no foreign-currency loans: FX none identified; no hyperinflation. FY2023 revenue was restated (IFRS 15
+    precast correction, +SAR 11.1m) while FY2022 was not: we record that as an accounting step (calculated) in FY2023/FY2022, where growth on the first-published
+    basis is +25.6% against +27.0% reported. Organic growth equals reported growth in the later comparisons (+21.6%, +4.2%, +11.0%). Cement price and volume
+    changes are part of like-for-like growth; no tonnes or prices are printed.'
+  perimeter_changes:
+  - event: Precast branch converted into a 100% subsidiary (Prainsa); first consolidated statements
+    date: '2023'
+    effect: 'none on revenue: precast was in revenue as a branch in FY2022 (SAR 221.8m)'
+    source: 3080_EPCCO/2023_Annual_filed2024-03-16.pdf p.13
+  - event: SIIG (2250) FVOCI shares sold (SAR 42.6m in FY2022, SAR 22.1m in FY2024)
+    date: 2022, 2024
+    effect: investment, not consolidated; gains to retained earnings
+    source: 3080_EPCCO/2022_Annual_filed2023-03-25.pdf p.34; 3080_EPCCO/2024_Annual_filed2025-04-07.pdf p.35
+  capacity_changes:
+  - event: New 10,000 t/day clinker line at Khursaniyah (Sinoma CDI, contract 29 February 2024), replacing old lines
+    date: 2024-2026
+    effect: under construction; advances SAR 498.8m at FY2025; no revenue yet; capacity added not determinable
+    source: 3080_EPCCO/2025_Annual_filed2026-04-01.pdf p.32; 3080_EPCCO/2026_Q3_filed2026-10-29.pdf p.12
+  fx_exposure: Revenue from other countries was SAR 31.2m in FY2022 and SAR 1.8m to 23.7m since (SAR 7.0m in 9M 2026); the 2026 Q3 interim says the group has
+    no loans or financing liabilities in foreign currencies. FX step none identified.
+  price_volume_support: 'Partial: revenue is split cement/precast (operating segments) and Saudi/other countries, but no tonnes, capacity or prices are printed,
+    so price and volume cannot be separated.'
+  confidence: High for perimeter, FX and hyperinflation; Medium for the FY2023 accounting step; new capacity not determinable.
+  uncertain: How much of the cement revenue growth in FY2023-FY2024 and 9M 2026 came from price rather than volume.
+price_volume:
+- period: FY2023 vs FY2022
+  text: Revenue rose 27.0% to SAR 996m (restated; SAR 985m as first published). On the first-published basis cement sales rose 19.1% to SAR 670m and precast
+    +42.0% to SAR 315m; the restatement added SAR 11.1m to precast. Exports fell to SAR 23.5m (SAR 31.2m). No tonnes or prices are given.
+  basis: disclosed (product and geographic split); price/volume not determinable
+  confidence: High for the amounts
+  source: 3080_EPCCO/2023_Annual_filed2024-03-16.pdf p.46, p.48; 3080_EPCCO/2024_Annual_filed2025-04-07.pdf p.46
+  refs:
+  - 3080-FY2023-REV
+  - 3080-FY2022-REV
+- period: FY2024 vs FY2023
+  text: 'Revenue rose 21.6% to SAR 1,211m: cement segment +28.5% to SAR 871m, precast +6.0% to SAR 346m. Exports were flat at SAR 23.7m.'
+  basis: disclosed (segment split); price/volume not determinable
+  confidence: High for the amounts
+  source: 3080_EPCCO/2024_Annual_filed2025-04-07.pdf p.46; 3080_EPCCO/2025_Annual_filed2026-04-01.pdf p.47
+  refs:
+  - 3080-FY2024-REV
+  - 3080-FY2023-REV
+- period: FY2025 vs FY2024
+  text: 'Revenue rose 4.2% to SAR 1,262m: cement +1.2% to SAR 881m and precast +11.6% to SAR 386m. Exports fell to SAR 1.8m (SAR 23.7m).'
+  basis: disclosed (segment split); price/volume not determinable
+  confidence: High for the amounts
+  source: 3080_EPCCO/2025_Annual_filed2026-04-01.pdf p.47
+  refs:
+  - 3080-FY2025-REV
+  - 3080-FY2024-REV
+- period: 9M2026 vs 9M2025
+  text: 'Revenue rose 11.0% to SAR 1,008m: cement +16.4% to SAR 753m, precast -2.8% to SAR 258m. Third-quarter revenue rose 3.9% to SAR 310m. Exports SAR 7.0m
+    (SAR 1.8m).'
+  basis: disclosed (segment split); price/volume not determinable
+  confidence: High for the amounts
+  source: 3080_EPCCO/2026_Q3_filed2026-10-29.pdf p.5, p.18
+  refs:
+  - 3080-9M2026-REV
+  - 3080-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: Revenue rose 27.0% to SAR 996m (restated). Cost of revenue rose faster (restated, including SAR 26.8m of precast cost corrections), and FY2022 cost
+      of revenue had been reduced by a SAR 15.7m credit-loss reversal, so gross profit rose only 18.4% to SAR 293m; gross margin 29.4% (31.6%). The restatement
+      put a SAR 14.6m fair-value gain on the discretionary portfolio into profit (one-off); a SAR 2.2m disposal loss is the other one-off. The Yemeni associate
+      was impaired by SAR 18.3m (outside EBITDA) and its share of loss was SAR 13.5m (outside our operating income). Our operating income was SAR 237m, operating
+      margin 23.8%; EBITDA SAR 359m, EBITDA margin 36.0%; excluding one-offs we calculate EBITDA of SAR 346m. Attributable profit rose 37.1% to SAR 196m; net
+      margin 19.7%, ROE 8.3%. Operating cash flow SAR 159m; capex SAR 46.4m.
+    source: 3080_EPCCO/2024_Annual_filed2025-04-07.pdf p.8 (P&L, restated), p.10 (cash flow), p.53 (note 39); 3080_EPCCO/2023_Annual_filed2024-03-16.pdf p.10,
+      p.12; 3080_EPCCO/2022_Annual_filed2023-03-25.pdf p.38
+    refs:
+    - 3080-FY2023-REV
+    - 3080-FY2023-GP
+    - 3080-FY2023-IMPAIR_CF
+    - 3080-FY2023-SHARE_JV
+    - 3080-FY2023-OPINC
+    - 3080-FY2023-EBITDA_C
+    - 3080-FY2023-NI_ATTR
+    - 3080-FY2023-CFO
+    - 3080-FY2023-CAPEX
+    - 3080-FY2022-GP
+    - 3080-FY2022-NI_ATTR
+  - period: FY2024
+    driver: 'Revenue rose 21.6% to SAR 1,211m, mostly cement (+28.5%). Gross profit rose 27.5% to SAR 374m; gross margin 30.9%. Dividend and Murabaha income
+      was SAR 15.5m (FVOCI dividends SAR 12.3m, deposit interest SAR 3.2m). One-offs: fair-value and realised gains on FVTPL investments (SAR 6.4m and SAR 1.7m)
+      and a SAR 1.9m disposal loss. The associate impairment rose to SAR 39.3m (outside EBITDA). Our operating income was SAR 285m, operating margin 23.5%; EBITDA
+      SAR 434m (+21.0%), EBITDA margin 35.9%; excluding one-offs we calculate SAR 428m. Attributable profit rose 26.2% to SAR 248m; net margin 20.5%, ROE 10.6%.
+      Operating cash flow more than doubled to SAR 368m; capex rose to SAR 244m with the first advances for the new line.'
+    source: 3080_EPCCO/2024_Annual_filed2025-04-07.pdf p.8, p.10, p.45-46; 3080_EPCCO/2025_Annual_filed2026-04-01.pdf p.8 (FY2024 column)
+    refs:
+    - 3080-FY2024-REV
+    - 3080-FY2024-GP
+    - 3080-FY2024-IMPAIR_CF
+    - 3080-FY2024-OPINC
+    - 3080-FY2024-EBITDA_C
+    - 3080-FY2024-NI_ATTR
+    - 3080-FY2024-CFO
+    - 3080-FY2024-CAPEX
+    - 3080-FY2023-EBITDA_C
+  - period: FY2025
+    driver: 'Revenue rose 4.2% to SAR 1,262m, but cost of revenue rose 10.3% to SAR 923m; Saudi Aramco raised gas and diesel prices from 1 January 2025 (the
+      company put the effect at about 3% of cost of sales). Gross profit fell 9.2% to SAR 339m; gross margin 26.9%. A SAR 16.3m expected-credit-loss charge (none
+      in FY2024) and a SAR 25.8m associate impairment (outside EBITDA) weighed on profit; a SAR 9.5m guarantee provision was reversed. One-offs: FVTPL revaluation
+      loss SAR 4.3m, realised FVTPL gain SAR 1.8m and disposal loss SAR 2.4m. Our operating income fell 19.2% to SAR 230m, operating margin 18.2%; EBITDA SAR
+      366m (-15.8%), EBITDA margin 29.0%; excluding one-offs we calculate SAR 371m. Cement net profit fell to SAR 158m (SAR 207m) while precast rose to SAR 44.8m.
+      Attributable profit fell 18.3% to SAR 202m; net margin 16.0%, ROE 8.7%. Operating cash flow held at SAR 363m, but capex of SAR 604m for the new line and
+      SAR 137m of dividends were funded by new borrowing (SAR 368m): net debt SAR 166m, net debt / EBITDA 0.5x.'
+    source: 3080_EPCCO/2025_Annual_filed2026-04-01.pdf p.8 (P&L), p.10 (cash flow), p.32 (new line), p.46-47 (notes 27-30, segments); 3080_EPCCO/2024_Annual_filed2025-04-07.pdf
+      p.51 (fuel prices)
+    refs:
+    - 3080-FY2025-REV
+    - 3080-FY2025-COGS
+    - 3080-FY2025-GP
+    - 3080-FY2025-IMPAIR_CF
+    - 3080-FY2025-OPINC
+    - 3080-FY2025-EBITDA_C
+    - 3080-FY2025-NI_ATTR
+    - 3080-FY2025-CFO
+    - 3080-FY2025-CAPEX
+    - 3080-FY2025-DEBT
+    - 3080-FY2025-NET_DEBT
+    - 3080-FY2024-COGS
+    - 3080-FY2024-EBITDA_C
+  - period: 9M2026
+    driver: 'Revenue rose 11.0% to SAR 1,008m on cement (+16.4%); precast fell 2.8%. Gross profit rose 9.7% to SAR 273m; gross margin 27.0% (27.4%). Depreciation
+      fell to SAR 75.8m (SAR 83.0m), SAR 7.6m of it from longer useful lives from 1 May 2026. Other income fell to SAR 11.5m (SAR 16.6m) and other expenses to
+      SAR 9.4m (SAR 14.1m); SAR 3.0m of credit-loss allowance was reversed. One-offs: FVTPL gains SAR 5.1m (SAR 3.0m) and a SAR 0.2m disposal gain (SAR 0.7m
+      loss). The associate impairment was SAR 14.3m (outside EBITDA). Our operating income rose 14.9% to SAR 213m, operating margin 21.2%; EBITDA SAR 304m (+7.8%),
+      EBITDA margin 30.1%; excluding one-offs we calculate SAR 298m (SAR 279m). Cement net profit rose to SAR 185m (SAR 130m) and precast fell to SAR 6.7m (SAR
+      31.4m). Attributable profit rose 18.9% to SAR 191m; net margin 19.0%, ROE 10.6%. Operating cash flow rose to SAR 335m; capex SAR 263m. Borrowings rose
+      to SAR 563m: net debt SAR 360m, net debt / EBITDA 0.9x (annualised).'
+    source: 3080_EPCCO/2026_Q3_filed2026-10-29.pdf p.5 (P&L), p.7 (cash flow), p.11 (useful lives), p.13 (associate), p.15 (borrowings), p.18 (segments)
+    refs:
+    - 3080-9M2026-REV
+    - 3080-9M2026-GP
+    - 3080-9M2026-DA_CF
+    - 3080-9M2026-IMPAIR_CF
+    - 3080-9M2026-OPINC
+    - 3080-9M2026-EBITDA_C
+    - 3080-9M2026-NI_ATTR
+    - 3080-9M2026-CFO
+    - 3080-9M2026-CAPEX
+    - 3080-9M2026-DEBT
+    - 3080-9M2026-NET_DEBT
+    - 3080-9M2025-GP
+    - 3080-9M2025-DA_CF
+    - 3080-9M2025-OPINC
+    - 3080-9M2025-EBITDA_C
+    - 3080-9M2025-NI_ATTR
+  one_offs:
+  - item: Loss on disposal of property, plant and equipment
+    period: FY2022
+    amount_sar_m: 1.686
+    line: Separate line in the income statement above profit before zakat
+    source: 3080_EPCCO/2023_Annual_filed2024-03-16.pdf p.10
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest (Prainsa is 100% owned): not determinable, profit kept as reported'
+  - item: Gains from revaluation of investments at fair value through profit or loss (discretionary portfolio)
+    period: FY2023
+    amount_sar_m: 14.577
+    line: Separate line in the income statement above profit before zakat (added by the restatement, note 39 A)
+    source: 3080_EPCCO/2024_Annual_filed2025-04-07.pdf p.8
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest (Prainsa is 100% owned): not determinable, profit kept as reported'
+  - item: Loss on disposal of property, plant and equipment
+    period: FY2023
+    amount_sar_m: 2.202
+    line: Separate line in the income statement above profit before zakat
+    source: 3080_EPCCO/2024_Annual_filed2025-04-07.pdf p.8
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest (Prainsa is 100% owned): not determinable, profit kept as reported'
+  - item: Gains from revaluation of investments at fair value through profit or loss
+    period: FY2024
+    amount_sar_m: 6.438
+    line: Separate line in the income statement above profit before zakat
+    source: 3080_EPCCO/2025_Annual_filed2026-04-01.pdf p.8
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest (Prainsa is 100% owned): not determinable, profit kept as reported'
+  - item: Realized gains from the sale of investments at fair value through profit or loss
+    period: FY2024
+    amount_sar_m: 1.657
+    line: Separate line in the income statement above profit before zakat
+    source: 3080_EPCCO/2025_Annual_filed2026-04-01.pdf p.8
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest (Prainsa is 100% owned): not determinable, profit kept as reported'
+  - item: Loss on disposal of property, plant and equipment
+    period: FY2024
+    amount_sar_m: 1.93
+    line: Separate line in the income statement above profit before zakat
+    source: 3080_EPCCO/2025_Annual_filed2026-04-01.pdf p.8
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest (Prainsa is 100% owned): not determinable, profit kept as reported'
+  - item: Loss from revaluation of investments at fair value through profit or loss
+    period: FY2025
+    amount_sar_m: 4.251
+    line: Separate line in the income statement above profit before zakat
+    source: 3080_EPCCO/2025_Annual_filed2026-04-01.pdf p.8
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest (Prainsa is 100% owned): not determinable, profit kept as reported'
+  - item: Realized gains from the sale of investments at fair value through profit or loss
+    period: FY2025
+    amount_sar_m: 1.757
+    line: Separate line in the income statement above profit before zakat
+    source: 3080_EPCCO/2025_Annual_filed2026-04-01.pdf p.8
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest (Prainsa is 100% owned): not determinable, profit kept as reported'
+  - item: Loss on disposal of property, plant and equipment
+    period: FY2025
+    amount_sar_m: 2.401
+    line: Separate line in the income statement above profit before zakat
+    source: 3080_EPCCO/2025_Annual_filed2026-04-01.pdf p.8
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest (Prainsa is 100% owned): not determinable, profit kept as reported'
+  - item: Gains from revaluation of investments at fair value through profit or loss
+    period: 9M2025
+    amount_sar_m: 3.004
+    line: Separate line in the income statement above profit before zakat
+    source: 3080_EPCCO/2026_Q3_filed2026-10-29.pdf p.5
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest (Prainsa is 100% owned): not determinable, profit kept as reported'
+  - item: Loss on disposal of property, plant and equipment
+    period: 9M2025
+    amount_sar_m: 0.685
+    line: Separate line in the income statement above profit before zakat
+    source: 3080_EPCCO/2026_Q3_filed2026-10-29.pdf p.5
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest (Prainsa is 100% owned): not determinable, profit kept as reported'
+  - item: Gains from investments at fair value through profit or loss (fair-value change 1.780 and realized gain 3.343)
+    period: 9M2026
+    amount_sar_m: 5.123
+    line: Separate line in the income statement above profit before zakat
+    source: 3080_EPCCO/2026_Q3_filed2026-10-29.pdf p.5
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest (Prainsa is 100% owned): not determinable, profit kept as reported'
+  - item: Gain on disposal of property, plant and equipment
+    period: 9M2026
+    amount_sar_m: 0.171
+    line: Separate line in the income statement above profit before zakat
+    source: 3080_EPCCO/2026_Q3_filed2026-10-29.pdf p.5
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest (Prainsa is 100% owned): not determinable, profit kept as reported'
+developments:
+- date: '2023'
+  category: structure
+  text: The precast branch became a limited liability company (Prainsa Saudi Arabia for Precast Concrete, 100%); the FY2023 statements are the first consolidated
+    ones. Its capital was raised from SAR 55m to SAR 145m in January 2025.
+  source: 3080_EPCCO/2023_Annual_filed2024-03-16.pdf p.13; 3080_EPCCO/2025_Annual_filed2026-04-01.pdf p.11
+- date: 2024-2026
+  category: capacity
+  text: Building a 10,000 t/day clinker line at Khursaniyah with Sinoma CDI (contract 29 February 2024) to replace old lines; advances SAR 172.3m at FY2024 and
+    SAR 498.8m at FY2025; capital commitments SAR 333.6m at FY2025.
+  source: 3080_EPCCO/2025_Annual_filed2026-04-01.pdf p.32, p.48
+- date: 2025-2026
+  category: financing
+  text: 'First borrowings: Tawarruq facilities with SNB and BSF and a SAR 300m SIDF facility (September 2025, plant mortgaged); SAR 563m outstanding at 30 September
+    2026.'
+  source: 3080_EPCCO/2026_Q3_filed2026-10-29.pdf p.15
+- date: 2022, 2024
+  category: investments
+  text: 'Sold its stake in Saudi Industrial Investment Group (SIIG, 2250): 1.2m shares for SAR 42.6m in FY2022 and the remaining 1.1m for SAR 22.1m in FY2024;
+    gains went to retained earnings. It keeps FVOCI stakes in Industrialization and Energy Services Company (3.79%, SAR 231m) and Saudi Aramco (SAR 54.1m).'
+  source: 3080_EPCCO/2022_Annual_filed2023-03-25.pdf p.34; 3080_EPCCO/2024_Annual_filed2025-04-07.pdf p.35; 3080_EPCCO/2026_Q3_filed2026-10-29.pdf p.12
+- date: FY2022-9M2026
+  category: associate
+  text: Arab Yemen Cement (31.58%) was impaired every period (cumulative SAR 178m, carrying value SAR 76.2m); its auditor reports a going-concern material uncertainty.
+    It paid a SAR 5.9m dividend in 2026.
+  source: 3080_EPCCO/2026_Q3_filed2026-10-29.pdf p.13
+- date: '2025'
+  category: costs
+  text: Saudi Aramco raised gas and diesel prices from 1 January 2025; the company estimated about 3% of cost of sales.
+  source: 3080_EPCCO/2024_Annual_filed2025-04-07.pdf p.51
+- date: '2026'
+  category: accounting
+  text: Useful lives of cement machinery, equipment and heavy trucks were extended from 1 May 2026 (depreciation SAR 7.6m lower in 9M 2026, about SAR 12m in
+    FY2026).
+  source: 3080_EPCCO/2026_Q3_filed2026-10-29.pdf p.11
+- date: 2025-2026
+  category: dividends
+  text: Dividends of SAR 86m (H2 2024), then SAR 51.6m for each half-year from H1 2025 to H1 2026.
+  source: 3080_EPCCO/2025_Annual_filed2026-04-01.pdf p.48-49; 3080_EPCCO/2026_Q3_filed2026-10-29.pdf p.19
+what_it_means:
+  improved: Revenue grew 17.2% a year from FY2022 to FY2025, and in 9M 2026 cement sales lifted EBITDA by 7.8% and attributable profit by 18.9%. Operating cash
+    flow is much stronger than in FY2022-FY2023 (SAR 363m in FY2025).
+  weakened: 'Margins are lower: gross margin 31.6% in FY2022 against 26.9% in FY2025, EBITDA margin 36.6% against 29.0%. The balance sheet moved from net cash
+    of SAR 214m (FY2022) to net debt of SAR 360m, and precast profit fell sharply in 9M 2026.'
+  why: Higher fuel and other costs, a credit-loss charge in FY2025 and repeated impairments of the Yemeni associate cut profit; the new clinker line is being
+    paid for with borrowing while dividends continue.
+  uncertain: When the new line starts and what it adds; whether precast margins recover; how much more of the Yemeni associate will be written off.
+confidence_overall: Medium
+data_notes:
+- 'FY2023 was restated in the FY2024 annual (note 39): revenue SAR 984.6m to 995.7m (IFRS 15 precast), cost of revenue SAR 675.7m to 702.5m, gross profit SAR
+  308.9m to 293.2m, and the discretionary portfolio moved from FVOCI to FVTPL (SAR 14.6m gain into profit); profit before zakat and net profit fell by SAR 1.1m
+  (to SAR 225.1m and 196.5m). Operating cash flow was unchanged. Total equity at 1 January 2023 was restated from SAR 2,359.7m to 2,373.4m; following Utilities
+  decision 1, FY2022 is kept as first published, so FY2023/FY2022 compares a restated year with an unrestated one (growth on the first-published basis: revenue
+  +25.6%). The FY2022 profit effect is not disclosed; the cumulative effect on retained earnings at 1 January 2023 is +SAR 9.7m and on the FVOCI reserve +SAR
+  4.0m.'
+- FY2022 statements are unconsolidated (precast was a branch); the group reports consolidated statements from FY2023. The perimeter is the same.
+- 'FY2021 balances are as restated in the FY2022 annual (note 37, limestone royalty): total equity SAR 2,411.8m to 2,402.3m, total assets SAR 2,781.7m to 2,784.7m.'
+- 'Interim finance income (FIN_INC) is derived (provenance C): the interim prints one "dividend and Murabaha income" line, so we deduct the Aramco dividends
+  shown in the cash flow (9M2025: 3.319 - 2.133 = 1.186; 9M2026: 4.184 - 2.185 = 1.999). Annual FIN_INC is the deposit interest in note 27/28. FVOCI dividends
+  (SAR 12.5m FY2023, 12.3m FY2024, 2.8m FY2025) stay in our operating income.'
+- EBITDA excluding one-offs (FVTPL results and disposal results) we calculate as SAR 288m (FY2022), SAR 346m (FY2023), SAR 428m (FY2024), SAR 371m (FY2025),
+  SAR 279m (9M2025) and SAR 298m (9M2026).
+- 'Expected credit losses are not one-offs: a SAR 15.7m reversal in FY2022 cost of revenue (EBITDA without it SAR 271m, we calculate), a SAR 4.6m charge in FY2023,
+  a SAR 16.3m charge in FY2025 (EBITDA without it SAR 382m, we calculate) and a SAR 3.0m reversal in 9M2026. The FY2025 reversal of a SAR 9.5m guarantee provision
+  (cash-flow adjustment; income-statement line not stated) is also kept in EBITDA.'
+- The Arab Yemen Cement impairment (SAR 13.6m, 18.3m, 39.3m, 25.8m; 9M2025 12.8m, 9M2026 14.3m) is inside our operating income and added back in IMPAIR_CF, so
+  it is outside EBITDA. The associate's share of results is outside our operating income.
+- 'FY2025 disposal loss: SAR 2.401m on the income statement against SAR 2.940m in the cash flow (which also covers intangible assets); we use the income-statement
+  figure.'
+- 'Useful lives of cement machinery, equipment and heavy trucks were extended from 1 May 2026: depreciation SAR 7.6m lower in 9M2026 (about SAR 12m in FY2026,
+  SAR 18.2m in FY2027). EBITDA is unaffected; operating income and profit are higher.'
+- DEBT is nil until FY2024. From FY2025 it is Tawarruq loans (SNB, BSF) and the SIDF loan net of unearned financing costs (SAR 15.7m at 30 September 2026). Borrowing
+  costs on the new line are capitalised (SAR 4.8m in FY2025; SIDF SAR 2.4m in 9M2026), so finance cost (mostly actuarial interest on employee benefits, SAR 4.5m
+  of SAR 5.8m in FY2025) does not show them. Murabaha deposits (SAR 130m FY2022, 125m FY2023) are deducted in net debt; FVTPL funds and portfolios (SAR 294m
+  at 30 September 2026) are not.
+- FX differences are small (loss SAR 0.3m in FY2025 and 9M2026) and relate to trade balances; the group has no foreign-currency financing.
+- 'Zakat: the FY2023 final assessment added SAR 0.6m (May 2025); zakat is below PBT.'
+- The FY2023, FY2024 and FY2025 annual income statements are scanned and read by OCR; figures were checked against totals (the FY2024 realised FVTPL gain reads
+  1,687 in the OCR, 1,657 by the totals and in the FY2025 comparative).
+- Auditor changed from Al-Bassam & Co. (FY2022-FY2023) to BDO Dr. Mohamed Al-Amri & Co. (FY2024 onward); all opinions unmodified, no emphasis of matter, no going-concern
+  language for the group.

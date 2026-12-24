@@ -1,0 +1,735 @@
+# Evidence from Development Works Food Company (DWF) filings. Facts only; page = physical PDF page; amounts in SAR m (the filings print SAR) unless a unit says otherwise.
+# No XBRL exists for DWF in the archive: every figure is read from the PDFs (FY2022 annual and the 2026 Q3 interim are scanned images; quotes from those pages are OCR text).
+ticker: '6013'
+company: Development Works Food Company (DWF)
+perimeter_changes:
+- event: Al Faddan Fruits and Vegetables Company (70% subsidiary) sold; re-presented as a discontinued operation from the FY2024 annual
+  type: disposal
+  date: '2024-12-25'
+  consideration: 2.1
+  revenue_contribution: 0.335501
+  profit_contribution: 1.645
+  pro_forma_revenue: null
+  period: FY2024
+  unit: SAR m
+  source: 6013_DWF/2024_Annual_filed2025-05-08.pdf
+  page: 36
+  quote: >-
+    On December 25, 2024, the Company's Board of Directors decided to sell the Group's 70% stake in its subsidiary, Al Faddan Fruits and Vegetables Company.
+  note: >-
+    Gain on disposal 1,596,489 plus share of results 48,511 = 1,645,000, shown as discontinued operations below PBT. Control passed on 1 January 2025.
+    revenue_contribution is Al Faddan's external sales in FY2023 (335,501, removed from restated FY2023 revenue, FY2024 annual p.44); its external
+    sales were 3,118,769 in FY2022 (FY2023 annual p.36), which stay in FY2022 revenue because FY2022 was never re-presented. Al Faddan's own revenue,
+    mostly sales to the group's restaurants, was 15,557,113 (FY2022), 10,954,160 (FY2023) and 9,261,834 (FY2024) (FY2023 annual p.42; FY2024 annual p.36).
+- event: Business Street Trading Company set up, 82% owned (registered 17 March 2025)
+  type: new_subsidiary
+  date: '2025-03-17'
+  consideration: null
+  revenue_contribution: 4.249031
+  profit_contribution: -2.270537
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 6013_DWF/2025_Annual_filed2026-03-28.pdf
+  page: 12
+  quote: Development Works Food Company established Business Street Trading Company during the year ended 31 December 2025.
+  note: >-
+    A start-up, not an acquisition. Revenue 4,249,031, expenses 6,519,568, loss 2,270,537 and minority share (18%) of -408,696 in FY2025 (note 29,
+    p.40). Its activity is restaurants and fast food; the filings do not say which brand or how many branches it runs. Called "Sharee Al Amaal
+    Trading" (same registration number) in the 2025 Q3 interim.
+- event: Daerat Al-Imtiaz for Restaurants Company (100%) registered 26 August 2024; never traded; registration cancelled 22 January 2026
+  type: new_subsidiary
+  date: '2024-08-26'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2024
+  unit: SAR m
+  source: 6013_DWF/2026_Q3_filed2026-11-15.pdf
+  page: 8
+  quote: >-
+    Pursuant to the Company's decision, the commercial registration of Daera Al-Imtiaz for Restaurants Company was cancelled on 22 January 2026.
+  note: Dormant shell with no revenue (FY2025 annual p.12).
+segments:
+- period: FY2025
+  segment: Single operating segment; revenue split by Saudi region for disclosure only
+  basis: operating
+  revenue: 104.214706
+  profit: null
+  unit: SAR m
+  source: 6013_DWF/2025_Annual_filed2026-03-28.pdf
+  page: 33
+  quote: >-
+    Management believes that the Group represents a single operating segment and therefore does not present segment information.
+- period: FY2022
+  segment: Central / Western / Southern region
+  basis: geographic
+  revenue: {Central: 74.828529, Western: 15.782946, Southern: 8.038965}
+  profit: null
+  unit: SAR m
+  source: 6013_DWF/2023_Annual_filed2024-05-12.pdf
+  page: 35
+  quote: Central Region 67,666,811 74,828,529
+  note: Includes Al Faddan's external sales of 3,118,769.
+- period: FY2023
+  segment: Central / Western / Southern region (restated, excluding Al Faddan)
+  basis: geographic
+  revenue: {Central: 67.33131, Western: 14.963865, Southern: 6.818955}
+  profit: null
+  unit: SAR m
+  source: 6013_DWF/2024_Annual_filed2025-05-08.pdf
+  page: 34
+  quote: Central Region 76,953,933 67,331,310
+- period: FY2024
+  segment: Central / Western / Southern region
+  basis: geographic
+  revenue: {Central: 76.953933, Western: 14.806985, Southern: 5.598}
+  profit: null
+  unit: SAR m
+  source: 6013_DWF/2025_Annual_filed2026-03-28.pdf
+  page: 33
+  quote: Western Region 15,004,632 14,806,985
+- period: FY2025
+  segment: Central / Western / Southern region
+  basis: geographic
+  revenue: {Central: 83.226517, Western: 15.004632, Southern: 5.983557}
+  profit: null
+  unit: SAR m
+  source: 6013_DWF/2025_Annual_filed2026-03-28.pdf
+  page: 33
+  quote: Central Region 83,226,517 76,953,933
+- period: 9M2026
+  segment: Central / Western / Southern / Eastern region (9M2025 in brackets in the note)
+  basis: geographic
+  revenue: {Central: 55.548865, Western: 9.506515, Southern: 3.766299, Eastern: 0.614274}
+  profit: null
+  unit: SAR m
+  source: 6013_DWF/2026_Q3_filed2026-11-15.pdf
+  page: 17
+  quote: Eastern Region 202,146 302,263 614,274 711,240
+  note: 9M2025 Central 64,888,047, Western 11,827,387, Southern 4,904,201, Eastern 711,240. The FY2025 annual shows no Eastern line.
+revenue_drivers:
+- period: FY2022
+  driver: Revenue by brand (Juice Time 88.231725; Quiznos 6.307212; Jamarti 0.992734; Al Faddan vegetables and fruits 3.118769)
+  value: 98.65044
+  unit: SAR m
+  source: 6013_DWF/2023_Annual_filed2024-05-12.pdf
+  page: 36
+  quote: Juice Time trade mark sales 81,626,243 88,231,725
+- period: FY2023
+  driver: Revenue by brand, restated (Juice Time 81.626243; Beef Shots 0.293824, first year; Quiznos 7.194063)
+  value: 89.11413
+  unit: SAR m
+  source: 6013_DWF/2024_Annual_filed2025-05-08.pdf
+  page: 34
+  quote: Beef Shots Sales 8,575,570 293,824
+- period: FY2024
+  driver: Revenue by brand (Juice Time 82.120135; Beef Shots 8.57557; Quiznos 6.569629; Juice Time Plus 0.093584, first year)
+  value: 97.358918
+  unit: SAR m
+  source: 6013_DWF/2024_Annual_filed2025-05-08.pdf
+  page: 34
+  quote: Juice Time Plus 93,584 -
+- period: FY2025
+  driver: Revenue by brand (Juice Time 87.618678; Beef Shots 9.773067; Quiznos 6.8134; Juice Time Plus 0.009561)
+  value: 104.214706
+  unit: SAR m
+  source: 6013_DWF/2025_Annual_filed2026-03-28.pdf
+  page: 33
+  quote: Juice Time – trademark revenue 87,618,678 82,120,135
+- period: 9M2026
+  driver: Revenue by brand (Juice Time 58.271178; Beef Shots 5.905712; Quiznos 5.259063; Juice Time Plus nil)
+  value: 69.435953
+  unit: SAR m
+  source: 6013_DWF/2026_Q3_filed2026-11-15.pdf
+  page: 18
+  quote: Juice Time 18,323,897 22,694,064 58,271,178 70,570,966
+- period: 9M2025
+  driver: Revenue by brand (Juice Time 70.570966; Beef Shots 6.708819; Quiznos 5.041528; Juice Time Plus 0.009562)
+  value: 82.330875
+  unit: SAR m
+  source: 6013_DWF/2026_Q3_filed2026-11-15.pdf
+  page: 18
+  quote: Beef Shots 1,522,618 1,932,613 5,905,712 6,708,819
+- period: FY2025
+  driver: Juice Time Plus, a single branch, closed on 23 February 2025
+  value: null
+  unit: null
+  source: 6013_DWF/2026_Q3_filed2026-11-15.pdf
+  page: 18
+  quote: >-
+    On 23 February 2025, the Group closed the " Juice Time Plus" branch due to weak operating performance and declining revenue
+- period: 9M2026
+  driver: Third-quarter revenue fell SAR 4.8m (18%); management attributes it to lower demand after regional geopolitical developments
+  value: -4.781402
+  unit: SAR m
+  source: 6013_DWF/2026_Q3_filed2026-11-15.pdf
+  page: 21
+  quote: >-
+    Management believes that this decline was primarily attributable to lower demand for the Group’s products, influenced by geopolitical developments in the region
+- period: FY2025
+  driver: Commission and delivery-application cost in cost of revenue (FY2024 8.775315)
+  value: 11.069498
+  unit: SAR m
+  source: 6013_DWF/2025_Annual_filed2026-03-28.pdf
+  page: 34
+  quote: Commission and application cost 11,069,498 8,775,315
+- period: 9M2026
+  driver: Commission and delivery-application cost (9M2025 8.557643)
+  value: 6.494119
+  unit: SAR m
+  source: 6013_DWF/2026_Q3_filed2026-11-15.pdf
+  page: 18
+  quote: Commission and delivery application cost 2,548,969 3,205,835 6,494,119 8,557,643
+one_offs:
+- recurring: false
+  unit: SAR m
+  period: FY2022
+  item: Gain on sale of property and equipment [O-6013-01]
+  amount: 0.1064
+  pnl_line: Other income (note 26)
+  source: 6013_DWF/2023_Annual_filed2024-05-12.pdf
+  page: 37
+  quote: (Losses) / gains on sale of property, plant and equipment )113,944( 106,400
+  note: The FY2022 annual printed capital gains of 199,792 (p.10) before the FY2023 reclassification.
+- recurring: false
+  unit: SAR m
+  period: FY2023
+  item: Loss on sale of property and equipment (restated) [O-6013-02]
+  amount: -0.210811
+  pnl_line: Other income (note 23)
+  source: 6013_DWF/2024_Annual_filed2025-05-08.pdf
+  page: 35
+  quote: (losses) on sale of Property and equipment 5,978 (210,811)
+- recurring: false
+  unit: SAR m
+  period: FY2023
+  item: Loss on disposal of lease liabilities (restated) [O-6013-03]
+  amount: -0.125867
+  pnl_line: Other income (note 23)
+  source: 6013_DWF/2024_Annual_filed2025-05-08.pdf
+  page: 35
+  quote: (losses) on disposal of lease liabilities 97,715 (125,867)
+- recurring: false
+  unit: SAR m
+  period: FY2023
+  item: Revenue from financial claim and lawsuit [O-6013-04]
+  amount: 0.786354
+  pnl_line: Other income (note 23)
+  source: 6013_DWF/2024_Annual_filed2025-05-08.pdf
+  page: 35
+  quote: Revenue from financial claim and lawsuit - 786,354
+- recurring: false
+  unit: SAR m
+  period: FY2024
+  item: Gain on sale of property and equipment [O-6013-05]
+  amount: 0.005978
+  pnl_line: Other income (note 22)
+  source: 6013_DWF/2025_Annual_filed2026-03-28.pdf
+  page: 35
+  quote: Gains on sale of property and equipment 58,086 5,978
+- recurring: false
+  unit: SAR m
+  period: FY2024
+  item: Gain on disposal of lease liabilities [O-6013-06]
+  amount: 0.097715
+  pnl_line: Other income (note 22)
+  source: 6013_DWF/2025_Annual_filed2026-03-28.pdf
+  page: 35
+  quote: gains on disposal of lease liabilities (10,944) 97,715
+- recurring: false
+  unit: SAR m
+  period: FY2025
+  item: Gain on sale of property and equipment [O-6013-07]
+  amount: 0.058086
+  pnl_line: Other income (note 22)
+  source: 6013_DWF/2025_Annual_filed2026-03-28.pdf
+  page: 35
+  quote: Gains on sale of property and equipment 58,086 5,978
+- recurring: false
+  unit: SAR m
+  period: FY2025
+  item: Loss on disposal of lease liabilities [O-6013-08]
+  amount: -0.010944
+  pnl_line: Other income (note 22)
+  source: 6013_DWF/2025_Annual_filed2026-03-28.pdf
+  page: 35
+  quote: gains on disposal of lease liabilities (10,944) 97,715
+- recurring: false
+  unit: SAR m
+  period: 9M2025
+  item: Gain on sale of property and equipment [O-6013-09]
+  amount: 0.025855
+  pnl_line: Sublease rental and other income (cash-flow adjustment)
+  source: 6013_DWF/2026_Q3_filed2026-11-15.pdf
+  page: 7
+  quote: Gain from the sale of property and equipment (118) (25,855)
+  note: OCR of a scanned page; same amount in the 2025 Q3 interim cash flow (p.7).
+- recurring: false
+  unit: SAR m
+  period: 9M2025
+  item: Loss on disposal of leases [O-6013-10]
+  amount: -0.020732
+  pnl_line: Sublease rental and other income (cash-flow adjustment)
+  source: 6013_DWF/2026_Q3_filed2026-11-15.pdf
+  page: 7
+  quote: (Profit)/Loss on disposal of leases contracts (1,496) 20,732
+  note: OCR of a scanned page.
+- recurring: false
+  unit: SAR m
+  period: 9M2026
+  item: Gain on sale of property and equipment [O-6013-11]
+  amount: 0.000118
+  pnl_line: Sublease rental and other income (cash-flow adjustment)
+  source: 6013_DWF/2026_Q3_filed2026-11-15.pdf
+  page: 7
+  quote: Gain from the sale of property and equipment (118) (25,855)
+- recurring: false
+  unit: SAR m
+  period: 9M2026
+  item: Gain on disposal of leases [O-6013-12]
+  amount: 0.001496
+  pnl_line: Sublease rental and other income (cash-flow adjustment)
+  source: 6013_DWF/2026_Q3_filed2026-11-15.pdf
+  page: 7
+  quote: (Profit)/Loss on disposal of leases contracts (1,496) 20,732
+- recurring: true
+  unit: SAR m
+  period: FY2025
+  item: >-
+    Impairment of an advance paid for a 55% stake in an existing company that was never transferred (not a one-off: receivable-type provision, not
+    called non-recurring; a driver)
+  amount: -2.759504
+  pnl_line: Own line "Impairment loss on prepaid expenses and other assets", inside operating income
+  source: 6013_DWF/2025_Annual_filed2026-03-28.pdf
+  page: 28
+  quote: >-
+    has decided to create a provision of 100% against the entire outstanding balance of ⃁ 2,759,504 as of 31 December 2025.
+- recurring: true
+  unit: SAR m
+  period: FY2022
+  item: Provision for impairment in advance payments to suppliers (not a one-off; a driver)
+  amount: -0.847434
+  pnl_line: Inside general and administrative expenses (note 24)
+  source: 6013_DWF/2023_Annual_filed2024-05-12.pdf
+  page: 30
+  quote: Charge during the year 24 - 847,434
+- recurring: true
+  unit: SAR m
+  period: FY2024
+  item: Prior-year zakat assessment inside the zakat charge (below PBT; driver only)
+  amount: -0.231909
+  pnl_line: Zakat
+  source: 6013_DWF/2025_Annual_filed2026-03-28.pdf
+  page: 32
+  quote: Zakat assessment - 231,909
+- recurring: false
+  unit: SAR m
+  period: FY2024
+  item: Gain on disposal of Al Faddan (inside the discontinued result, below PBT; driver only)
+  amount: 1.596489
+  pnl_line: Profit from discontinued operations
+  source: 6013_DWF/2024_Annual_filed2025-05-08.pdf
+  page: 36
+  quote: Gain from disposal of a subsidiary 1,596,489
+restatements:
+- period_restated: FY2023
+  item: Revenue (Al Faddan re-presented as discontinued)
+  from: 89.449631
+  to: 89.11413
+  unit: SAR m
+  reason: 'FY2024 annual note 31(c): disposal of Al Faddan re-presented as a discontinued operation'
+  source: 6013_DWF/2024_Annual_filed2025-05-08.pdf
+  page: 44
+  quote: Revenue C 89,449,631 )335,501( - 89,114,130
+- period_restated: FY2023
+  item: Cost of revenue
+  from: 86.090083
+  to: 86.44447
+  unit: SAR m
+  reason: Reclassification (506,457, net of Al Faddan) and IFRS 16 restatement (-152,070), FY2024 annual note 31
+  source: 6013_DWF/2024_Annual_filed2025-05-08.pdf
+  page: 44
+  quote: Cost of revenue A,C )86,090,083( )506,457( 152,070 )86,444,470(
+- period_restated: FY2023
+  item: Gross profit
+  from: 3.359548
+  to: 2.66966
+  unit: SAR m
+  reason: FY2024 annual note 31 (Al Faddan re-presentation, reclassification and IFRS 16 corrections)
+  source: 6013_DWF/2024_Annual_filed2025-05-08.pdf
+  page: 44
+  quote: Gross profit 3,359,548 )841,958( 152,070 2,669,660
+- period_restated: FY2023
+  item: Financing costs (lease interest recalculated)
+  from: 1.982967
+  to: 2.830519
+  unit: SAR m
+  reason: 'FY2024 annual note 31(a): discount rate and lease interest corrected (+868,191); reclassification -20,639'
+  source: 6013_DWF/2024_Annual_filed2025-05-08.pdf
+  page: 44
+  quote: Financing costs A,D )1,982,967( 20,639 )868,191( )2,830,519(
+- period_restated: FY2023
+  item: Loss before zakat
+  from: -4.018453
+  to: -4.952633
+  unit: SAR m
+  reason: 'FY2024 annual note 31: IFRS 16 corrections -805,427; Al Faddan re-presented -128,753'
+  source: 6013_DWF/2024_Annual_filed2025-05-08.pdf
+  page: 44
+  quote: Net loss for the year before zakat )4,018,453( )128,753( )805,427( )4,952,633(
+- period_restated: FY2023
+  item: Net loss attributable to shareholders
+  from: -4.362984
+  to: -5.168411
+  unit: SAR m
+  reason: 'FY2024 annual note 31: IFRS 16 corrections -805,427'
+  source: 6013_DWF/2024_Annual_filed2025-05-08.pdf
+  page: 44
+  quote: Parent company )4,362,984( - )805,427( )5,168,411(
+- period_restated: FY2023
+  item: Net cash from operating activities
+  from: 23.840691
+  to: 22.535373
+  unit: SAR m
+  reason: FY2024 annual note 31 (lease corrections; financing outflow reduced by 1,402,185)
+  source: 6013_DWF/2024_Annual_filed2025-05-08.pdf
+  page: 44
+  quote: Net cash generated from operating activities 23,840,691 (1,305,318) 22,535,373
+- period_restated: FY2023
+  item: Total assets (right-of-use assets +7,218,009)
+  from: 81.000442
+  to: 87.636791
+  unit: SAR m
+  reason: FY2024 annual note 31(a) and (b)
+  source: 6013_DWF/2024_Annual_filed2025-05-08.pdf
+  page: 43
+  quote: Total assets 81,000,442 6,895,938 (259,589) 87,636,791
+- period_restated: FY2023
+  item: Accumulated losses (equity attributable 24.955229 to 20.92341)
+  from: -5.386349
+  to: -9.418168
+  unit: SAR m
+  reason: 'FY2024 annual note 31: cumulative IFRS 16 and sublease-advance corrections of 4,031,819'
+  source: 6013_DWF/2024_Annual_filed2025-05-08.pdf
+  page: 43
+  quote: Accumulated losses A,B (5,386,349) (4,031,819) - (9,418,168)
+- period_restated: FY2023
+  item: Lease liabilities, non-current (current -543,170 to 11.501735)
+  from: 14.812802
+  to: 21.710485
+  unit: SAR m
+  reason: FY2024 annual note 31(a) and (b); total lease liabilities 26.857707 to 33.21222
+  source: 6013_DWF/2024_Annual_filed2025-05-08.pdf
+  page: 43
+  quote: Lease liabilities – non-current portion A 14,812,802 6,897,683 - 21,710,485
+- period_restated: FY2022
+  item: Opening balance sheet at 1 January 2023 (accumulated losses; FY2022 year-end kept as first reported)
+  from: -1.023365
+  to: -4.249757
+  unit: SAR m
+  reason: >-
+    FY2024 annual note 31: corrections for 2022 and prior (3,226,392); total assets 77,693,449 to 88,740,435; lease liabilities 16,774,130 to 28,193,657
+  source: 6013_DWF/2024_Annual_filed2025-05-08.pdf
+  page: 42
+  quote: Accumulated losses A,B (1,023,365) (3,226,392) - (4,249,757)
+- period_restated: FY2022
+  item: Cost of revenue (1,428,027 moved to general and administrative expenses)
+  from: 95.689443
+  to: 94.261416
+  unit: SAR m
+  reason: FY2023 annual note 34, reclassification of comparative figures
+  source: 6013_DWF/2023_Annual_filed2024-05-12.pdf
+  page: 43
+  quote: null
+  note: Gross profit 2,960,997 to 4,389,024; cash 2,748,754 to 2,726,125; CFO 23,819,477 to 22,820,780 (stage A, FY2023 annual pp.11, 43).
+- period_restated: FY2021
+  item: Loans (2,456,402 to accrued expenses; 511,065 netted against prepayments)
+  from: 31.608809
+  to: 28.641342
+  unit: SAR m
+  reason: FY2022 annual note 30, reclassification of comparative figures; total assets 99,505,967 implied to 98,994,902
+  source: 6013_DWF/2022_Annual_filed2023-03-31.pdf
+  page: 38
+  quote: null
+  note: Scanned page; the FY2021 annual is not in the archive.
+significant_events:
+- date: '2017-02-26'
+  event: Listed on the parallel market (Nomu), code 9501
+  financial_effect: null
+  source: 6013_DWF/2023_Q2_filed2023-08-14.pdf
+  page: 8
+  quote: >-
+    Company have been listed and started trading on the Parallel Market (Nomu) under the symbol 9501, with a volatility of 20%
+- date: '2021-11-23'
+  event: Moved to the Main Market (TASI), code 6013
+  financial_effect: null
+  source: 6013_DWF/2023_Q2_filed2023-08-14.pdf
+  page: 8
+  quote: Company have been listed and started trading on the Main Market (TASSI) with the symbol 6013,
+- date: '2023-03-05'
+  event: Partners of the dormant subsidiary Suqur Al Jazeera Contracting Company approved its liquidation (never traded; procedures not complete at end-2024)
+  financial_effect: null
+  source: 6013_DWF/2024_Annual_filed2025-05-08.pdf
+  page: 12
+  quote: On March 5, 2023, the partners in Suqur Al Jazeera Contracting Company approved the liquidation of the Company.
+- date: '2022'
+  event: Investment in the associate Ajdan Fruits and Vegetables Company fully impaired (under liquidation); a 150,269 receivable from it also fully provided
+  financial_effect: -0.176578
+  source: 6013_DWF/2023_Annual_filed2024-05-12.pdf
+  page: 11
+  quote: Provision for impairment of the investment in the associate 10 - 176,578
+- date: '2023-06-18'
+  event: General assembly withheld the discharge of the board for FY2022 and refused SAR 939,000 of board bonuses
+  financial_effect: null
+  source: 6013_DWF/2023_Annual_filed2024-05-12.pdf
+  page: 43
+  quote: >-
+    the general assembly of shareholders refused to approve the disbursement of bonuses and allowances totaling SR 939,000 to members of the board
+- date: '2024-01-03'
+  event: Board recommended a SAR 90m rights issue (still pending at 30 September 2026; consultancy costs 2,014,222 carried in prepayments at end-2025)
+  financial_effect: null
+  source: 6013_DWF/2024_Annual_filed2025-05-08.pdf
+  page: 45
+  quote: >-
+    On January 3, 2024, the Board of Directors recommended increasing the parent company's capital through a rights issue of SAR 90 million.
+- date: '2024-09-29'
+  event: Board decided to sell the Quiznos franchise; not classified as held for sale
+  financial_effect: null
+  source: 6013_DWF/2024_Annual_filed2025-05-08.pdf
+  page: 45
+  quote: >-
+    Management believes there is no significant likelihood of selling the franchise in the near future, specifically within the next twelve months.
+- date: '2025-02-17'
+  event: Board again resolved to sell the Quiznos franchise right
+  financial_effect: null
+  source: 6013_DWF/2025_Q1_filed2025-05-22.pdf
+  page: 19
+  quote: During the Board of Directors' meeting held on February 17, 2025, the Board resolved to sell the "Quizno's" franchise right.
+- date: '2024-12-25'
+  event: Sale of the 70% stake in Al Faddan for SAR 2.1m (gain 1.596489 in discontinued operations)
+  financial_effect: 1.596489
+  source: 6013_DWF/2024_Annual_filed2025-05-08.pdf
+  page: 36
+  quote: The Group's share of the subsidiary's fair value amounted to SAR 2,100,000, resulting in a profit of SAR 1,596,489.
+- date: '2025-10-20'
+  event: Extraordinary general assembly transferred the statutory reserve (853,858) to accumulated losses
+  financial_effect: null
+  source: 6013_DWF/2025_Annual_filed2026-03-28.pdf
+  page: 29
+  quote: >-
+    On 20 October 2025, the Extraordinary General Assembly approved the transfer of the full balance of the statutory reserve to accumulated losses.
+- date: '2025-11-11'
+  event: Al Rajhi Bank loans repaid (9 and 11 November 2025)
+  financial_effect: null
+  source: 6013_DWF/2025_Annual_filed2026-03-28.pdf
+  page: 30
+  quote: The loan repaid on 9 November 2025.
+- date: '2025-12-31'
+  event: Advance paid for a 55% stake in an existing company fully provided; court judgments of SAR 2.187m won, SAR 0.615m pending
+  financial_effect: -2.759504
+  source: 6013_DWF/2025_Annual_filed2026-03-28.pdf
+  page: 28
+  quote: >-
+    Due to the non-completion of the necessary procedures, the company filed lawsuits against the invested partner (the defendant).
+- date: '2025-12-31'
+  event: Accumulated losses 12,564,570 (41.9% of SAR 30m capital); net current liabilities 14,963,560; no material uncertainty stated
+  financial_effect: null
+  source: 6013_DWF/2025_Annual_filed2026-03-28.pdf
+  page: 22
+  quote: >-
+    Accordingly, management has no material uncertainty regarding the Group’s ability to continue as a going concern.
+- date: '2026-06-30'
+  event: Review report on the half-year adds a material uncertainty on going concern (accumulated losses 47.7% of capital)
+  financial_effect: null
+  source: 6013_DWF/2026_Q2_filed2026-08-16.pdf
+  page: 3
+  quote: 'representing 47.7 % of the share capital (31 December 2025: # 12,564,570, representing 41.9 % of the share capital)'
+- date: '2026-09-30'
+  event: Material uncertainty on going concern; accumulated losses 16,886,661 (56.3% of capital); net current liabilities 17,988,264
+  financial_effect: null
+  source: 6013_DWF/2026_Q3_filed2026-11-15.pdf
+  page: 3
+  quote: >-
+    indicate the existence of a material uncertainty that may cast significant doubt on the Group's ability to continue as a going concern.
+- date: '2026-09-30'
+  event: Management's going-concern plan relies on SAR 90m from a public offering of shares
+  financial_effect: null
+  source: 6013_DWF/2026_Q3_filed2026-11-15.pdf
+  page: 12
+  quote: >-
+    including #90 million in proceeds from a public offering of shares-which are expected to strengthen the Group's financial position
+- date: '2026-09-30'
+  event: Financial covenants on Al Rajhi short-term facilities breached (facility 808,041 drawn; renewed 27 August 2026 with limit 1,258,041)
+  financial_effect: null
+  source: 6013_DWF/2026_Q3_filed2026-11-15.pdf
+  page: 15
+  quote: As of 30 September 2026, the Group was not in compliance with certain financial covenants relating to short-term facilities;
+- date: '2026'
+  event: New SAR 20m Murabaha sukuk programme with Dinar Investment Company (750,000 proposed first issue); existing sukuk 2,750,000 outstanding
+  financial_effect: null
+  source: 6013_DWF/2026_Q3_filed2026-11-15.pdf
+  page: 16
+  quote: the Group signed a financing offer with Dinar Investment Company to establish a new Murabaha Sukuk issuance program
+audit_opinion:
+- period: FY2022
+  opinion: 'Unmodified (Mazars Al Kharashi & Co.); key audit matter: revenue recognition'
+  emphasis_of_matter: null
+  source: 6013_DWF/2022_Annual_filed2023-03-31.pdf
+  page: 3
+- period: FY2023
+  opinion: >-
+    Qualified (RSM Allied Accountants, 5 May 2024): insufficient evidence on right-of-use assets (SR 28.8m), lease liabilities (SR 26.8m),
+    leasehold-improvement depreciation and sublease revenue (SR 3.2m) with the related receivables
+  emphasis_of_matter: null
+  source: 6013_DWF/2023_Annual_filed2024-05-12.pdf
+  page: 3
+- period: FY2024
+  opinion: Unmodified (Alzoman, Alfahad & Alhajjaj); other-matter paragraph on the prior auditor's qualified FY2023 opinion
+  emphasis_of_matter: Note 31, restatement of the 31 December 2023 and 2022 balances and of FY2023 profit or loss
+  source: 6013_DWF/2024_Annual_filed2025-05-08.pdf
+  page: 3
+- period: FY2025
+  opinion: 'Unmodified (Alzoman, Alfahad & Alhajjaj, 26 March 2026); key audit matters: revenue recognition and leases'
+  emphasis_of_matter: null
+  source: 6013_DWF/2025_Annual_filed2026-03-28.pdf
+  page: 3
+- period: 9M2026
+  opinion: Review conclusion unmodified (12 November 2026)
+  emphasis_of_matter: Material uncertainty related to going concern (note 5-1)
+  source: 6013_DWF/2026_Q3_filed2026-11-15.pdf
+  page: 3
+kpis_in_filings:
+- period: FY2024
+  kpi: Rent expenses for short-term leases in direct operating expenses (outside IFRS 16, inside EBITDA)
+  value: 0.246991
+  unit: SAR m
+  source: 6013_DWF/2025_Annual_filed2026-03-28.pdf
+  page: 34
+- period: FY2025
+  kpi: Rent expenses in direct operating expenses (outside IFRS 16, inside EBITDA)
+  value: 0.461324
+  unit: SAR m
+  source: 6013_DWF/2025_Annual_filed2026-03-28.pdf
+  page: 34
+- period: FY2023
+  kpi: Rent expenses in direct operating expenses (restated)
+  value: 0.188732
+  unit: SAR m
+  source: 6013_DWF/2024_Annual_filed2025-05-08.pdf
+  page: 35
+- period: FY2022
+  kpi: Rental expenses in direct operating expenses
+  value: 0.429258
+  unit: SAR m
+  source: 6013_DWF/2023_Annual_filed2024-05-12.pdf
+  page: 36
+- period: FY2025
+  kpi: Sublease rental income in other income (FY2024 3.45915; FY2023 restated 3.337007; FY2022 3.802842)
+  value: 3.681808
+  unit: SAR m
+  source: 6013_DWF/2025_Annual_filed2026-03-28.pdf
+  page: 35
+- period: FY2025
+  kpi: Franchise royalty income in other income (FY2024 0.498247)
+  value: 0.537011
+  unit: SAR m
+  source: 6013_DWF/2025_Annual_filed2026-03-28.pdf
+  page: 35
+- period: FY2025
+  kpi: Expected credit loss expense (FY2024 0.385869; FY2023 restated 0.648341; FY2022 0.526693 plus 0.150269 on a related party)
+  value: 0.793681
+  unit: SAR m
+  source: 6013_DWF/2025_Annual_filed2026-03-28.pdf
+  page: 8
+- period: 9M2026
+  kpi: Expected credit loss expense (9M2025 0.58)
+  value: 0.0
+  unit: SAR m
+  source: 6013_DWF/2026_Q3_filed2026-11-15.pdf
+  page: 5
+- period: FY2025
+  kpi: Right-of-use asset additions (FY2024 2.619826); remeasurement 6.895224
+  value: 13.141414
+  unit: SAR m
+  source: 6013_DWF/2025_Annual_filed2026-03-28.pdf
+  page: 27
+- period: 9M2026
+  kpi: Right-of-use asset additions (9M2025 12.52051)
+  value: 10.353436
+  unit: SAR m
+  source: 6013_DWF/2026_Q3_filed2026-11-15.pdf
+  page: 7
+- period: 9M2026
+  kpi: Finance cost paid, shown inside operating cash flow from this interim (9M2025 0.559566)
+  value: 0.371205
+  unit: SAR m
+  source: 6013_DWF/2026_Q3_filed2026-11-15.pdf
+  page: 7
+special_extractions:
+- item: EBITDA excluding one-offs (EBITDA_C less one-off gains plus one-off losses), we calculate
+  values:
+    FY2022: 21.94649
+    FY2023: 15.642717
+    FY2024: 21.303237
+    FY2025: 16.401018
+    9M2025: 17.70223
+    9M2026: 11.840473
+  unit: SAR m
+  source: 6013_DWF/2025_Annual_filed2026-03-28.pdf
+  page: '35'
+- item: Depreciation of continuing operations (DA_CF corrected in stage B; the cash-flow totals include the discontinued Al Faddan)
+  values:
+    FY2023 cash-flow total (restated): 18.710118
+    FY2023 discontinued (PP&E 0.321018 + right-of-use 0.174593): 0.495611
+    FY2023 continuing: 18.214507
+    FY2024 cash-flow total: 18.912736
+    FY2024 discontinued (PP&E 0.109334 + right-of-use 0.158801): 0.268135
+    FY2024 continuing: 18.644601
+  unit: SAR m
+  source: 6013_DWF/2024_Annual_filed2025-05-08.pdf
+  page: '26, 28'
+- item: EBITDA excluding one-offs and the advance impairments (FY2022 0.847434; FY2025 2.759504), we calculate
+  values:
+    FY2022: 22.793924
+    FY2025: 19.160522
+  unit: SAR m
+  source: 6013_DWF/2025_Annual_filed2026-03-28.pdf
+  page: '28'
+- item: Accumulated losses as % of share capital (SAR 30m), as filed
+  values:
+    FY2022 (first reported): 3.4
+    1 January 2023 (restated): 14.2
+    FY2023 (restated): 31.4
+    FY2024: 27.5
+    FY2025: 41.9
+    30 June 2026: 47.7
+    9M2026: 56.3
+  unit: '%'
+  source: 6013_DWF/2026_Q3_filed2026-11-15.pdf
+  page: '3'
+- item: New-capacity revenue used in the bridge, we calculate
+  values:
+    FY2023 Beef Shots (new brand): 0.293824
+    FY2024 Beef Shots increase plus Juice Time Plus: 8.37533
+    FY2025 Business Street revenue less Juice Time Plus decline: 4.165008
+  unit: SAR m
+  source: 6013_DWF/2025_Annual_filed2026-03-28.pdf
+  page: '33, 40'
+open_questions:
+- >-
+  Business Street Trading (82%, set up March 2025) earned SAR 4.25m in FY2025, but the filings do not say which brand or branches it runs, whether
+  any existing branch moved into it, or its nine-month revenue in 2025 and 2026.
+- >-
+  No branch counts are printed in any filing, so revenue per branch and like-for-like growth cannot be measured; Juice Time Plus is described as a
+  single branch.
+- >-
+  Whether the FY2022 provision of 847,434 against advances to suppliers relates to the same 55% stake advance that was fully provided in FY2025.
+- >-
+  The FY2025 annual splits revenue into three regions only, while the 2026 Q3 interim shows an Eastern region (711,240 in 9M2025).
+- >-
+  The FY2024 restatement raised FY2023 commission and delivery-application cost to 6,084,356, while the FY2023 annual showed shipping and delivery
+  of 3,929,227 and delivery-app commissions of 2,663,428; the mapping between the two presentations is not given.
+- >-
+  The SAR 90m rights issue recommended in January 2024 has no extraordinary general assembly date in any filing up to 30 September 2026.

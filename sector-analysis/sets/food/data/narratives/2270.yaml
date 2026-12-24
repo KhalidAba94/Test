@@ -1,0 +1,264 @@
+ticker: '2270'
+headline: SADAFCO's reported profit was held up in 2025 by a SAR 107m gain on selling a Riyadh warehouse; without one-offs calculated EBITDA fell 13.8% in FY2025 and 17.1% in 9M 2026, as gross margin fell from 36.5% (FY2024) to 31.1% (FY2025) and 31.0% (9M 2026) and Polish sales dropped in 2026.
+lfl_basis:
+  definition_used: Standard bridge on IFRS revenue from continuing operations. SADAFCO changed its year-end from March to December in 2023, so FY2022 (year to March 2023) and FY2023 (nine months to December 2023) cannot be compared with each other or with FY2024; growth is n.m. for those comparisons. FY2024 and 9M2025 are taken as re-presented for the discontinued Jordan, Kuwait and Bahrain subsidiaries.
+  perimeter_changes:
+  - event: Jordan, Kuwait and Bahrain subsidiaries to be liquidated (discontinued operations)
+    date: '2025-12-25'
+    effect: 'FY2024 and 9M2025 re-presented: no step needed (none identified for 9M2026/9M2025)'
+    source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf p.49; 2270_SADAFCO/2026_Q3_filed2026-11-09.pdf p.22-23
+  - event: SADAFCO Qatar (75%) deconsolidated on voluntary liquidation
+    date: '2024-11-17'
+    effect: 'FY2024 includes its revenue to November, FY2025 none; revenue not printed: FY2025/FY2024 perimeter step not determinable'
+    source: 2270_SADAFCO/2024_Annual_filed2025-03-25.pdf p.32
+  - event: Remaining 24% of the Mlekoma group bought; Mlekoma Dairy (37% associate) held for sale and sold in 2024
+    date: 2023-2024
+    effect: 'equity transaction and associate: no revenue effect'
+    source: 2270_SADAFCO/2024_Annual_filed2025-03-25.pdf p.32
+  capacity_changes:
+  - event: New ice-cream facility commissioned; production lines to be replaced by end-2026
+    date: 2025-2026
+    effect: revenue from new capacity not quantified (not determinable)
+    source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf p.36
+  fx_exposure: 'Mlekoma in Poland is the only operation outside the GCC: Poland revenue 461.9 (15.4% of FY2025 revenue) and 210.3 (9.7%) in 9M 2026. The company prints average zloty rates (0.941 riyals per zloty in 2024, 1.003 in 2025) but no translation effect on revenue, so the FX step is not determinable; as a sensitivity, translation could explain about 28.6 of the 106.0 rise in Poland revenue in FY2025 if all of it was earned in zloty (we calculate).'
+  price_volume_support: Not determinable. The filings give revenue by segment (Drinks, Non-drinks) and region, but no volumes, prices or capacities.
+  confidence: Medium for FY2025 and 9M 2026; not determinable for the comparisons across the year-end change.
+  uncertain: The Qatar revenue lost in FY2025; the zloty effect; whether the fall in Polish sales in 2026 is price, volume or currency.
+price_volume:
+- period: FY2023 vs FY2022
+  text: 'Not comparable: FY2022 is the year to March 2023 (revenue SAR 2,648m, XBRL only) and FY2023 the nine months to December 2023 (SAR 2,111m). Growth is n.m.'
+  basis: not determinable (period change)
+  confidence: Not determinable
+  source: 2270_SADAFCO/2024_Annual_filed2025-03-25.pdf p.12; 2270_SADAFCO/2022_Annual_filed2023-06-22_XBRLperiod2022-04-01to2023-03-31_FYE-Mar2023_mislabelledByExchangeAs2024Annual.xls
+  refs:
+  - 2270-FY2023-REV
+  - 2270-FY2022-REV
+- period: FY2024 vs FY2023
+  text: 'Not comparable: revenue was SAR 2,858m for calendar 2024 (as re-presented; SAR 2,963m first reported) against SAR 2,111m for the nine months to December 2023. The company says the two periods are not directly comparable and gives no calendar-2023 figure.'
+  basis: not determinable (period change)
+  confidence: Not determinable
+  source: 2270_SADAFCO/2024_Annual_filed2025-03-25.pdf p.12; 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf p.8
+  refs:
+  - 2270-FY2024-REV
+  - 2270-FY2023-REV
+- period: FY2025 vs FY2024
+  text: Revenue rose SAR 142m (+5.0%) to SAR 2,999m. Drinks rose 3.6% (1,558.5 to 1,614.1) and Non-drinks 6.6% (1,299.1 to 1,385.3). By region, Poland rose 29.8% (+106.0), other GCC countries 49.0% (+29.9) and others 15.0%, while Saudi Arabia slipped 0.5% (2,327.5 to 2,316.3). In the 2025 Q3 interim the company attributed its growth to increases across its key sales channels.
+  basis: disclosed (segment and geographic revenue); price/volume split not determinable
+  confidence: Medium (Qatar perimeter and zloty effect not determinable)
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf p.52-53; 2270_SADAFCO/2025_Q3_filed2025-11-05.pdf p.14
+  refs:
+  - 2270-FY2025-REV
+  - 2270-FY2024-REV
+- period: 9M2026 vs 9M2025
+  text: 'Revenue fell SAR 152m (-6.6%) to SAR 2,166m against the re-presented 9M 2025 (SAR 2,318m; SAR 2,370m first reported). The company reports the fall ''mainly reflecting lower sales in the international market'': Poland fell 43.6% (373.0 to 210.3) while Saudi Arabia slipped 0.5% and others rose 20.4%. Drinks fell 3.1% and Non-drinks 10.4%.'
+  basis: disclosed (segment and geographic revenue; company explanation); price/volume split not determinable
+  confidence: High for the amounts
+  source: 2270_SADAFCO/2026_Q3_filed2026-11-09.pdf p.14-15
+  refs:
+  - 2270-9M2026-REV
+  - 2270-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: Nine months April to December 2023, not comparable with the year to March 2023 (growth n.m.). Revenue was SAR 2,111m and gross profit SAR 751m (gross margin 35.6%). The goodwill of the Polish Mlekoma group (15.8) was fully impaired; we exclude it from calculated EBITDA through IMPAIR_CF. Finance costs of 22.9 include a 16.2 charge on the Mlekoma minority put option, outside our operating income. Calculated EBITDA was SAR 446m (EBITDA margin 21.1%) and SAR 445m after one-offs; attributable profit SAR 328m (net margin 15.5%). The filings give no reason for the margin level.
+    source: 2270_SADAFCO/2024_Annual_filed2025-03-25.pdf p.8, p.11, p.49-50
+    refs:
+    - 2270-FY2023-REV
+    - 2270-FY2023-GP
+    - 2270-FY2023-OPINC
+    - 2270-FY2023-IMPAIR_CF
+    - 2270-FY2023-EBITDA_C
+    - 2270-FY2023-EBITDA_U
+    - 2270-FY2023-FIN_COST
+    - 2270-FY2023-NI_ATTR
+  - period: FY2024
+    driver: Calendar 2024 against the nine months to December 2023, so compared only in words. Revenue was SAR 2,858m as re-presented and gross profit SAR 1,042m (gross margin 36.5%). Inventory provisions charged 29.5 and advertising and promotion 144.2. Operating income was SAR 488m, including 10.5 of income on sukuk held at fair value (a one-off we move out of finance income). Calculated EBITDA was SAR 600m (EBITDA margin 21.0%) and SAR 590m after one-offs (also the 1.9 loss on deconsolidating SADAFCO Qatar). Attributable profit was SAR 484m (net margin 16.9%), after a 9.6 loss from the discontinued subsidiaries.
+    source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf p.8, p.11, p.48-49; 2270_SADAFCO/2024_Annual_filed2025-03-25.pdf p.11, p.32
+    refs:
+    - 2270-FY2024-REV
+    - 2270-FY2024-GP
+    - 2270-FY2024-OPINC
+    - 2270-FY2024-FIN_INC
+    - 2270-FY2024-EBITDA_C
+    - 2270-FY2024-EBITDA_U
+    - 2270-FY2024-NI_ATTR
+  - period: FY2025
+    driver: Revenue rose 5.0% but gross profit fell 10.3% to SAR 934m (gross margin 31.1%, from 36.5%) as material costs rose 17.3% to SAR 1,646m. The FY2025 annual gives no reason; in the 2025 Q3 interim the company attributed a lower Q3 gross margin mainly to higher raw material prices. Cost of revenue also carries a 20.2 reversal of inventory provisions (a 29.5 charge in FY2024). Selling and distribution costs fell 3.2% to SAR 444m, with advertising down to 104.7 (144.2). Other operating income of 109.9 includes the 107.4 gain on the Riyadh warehouse sale. Operating income was SAR 486m (-0.5%). Calculated EBITDA rose 3.2% to SAR 619m (EBITDA margin 20.6%), but after one-offs it fell 13.8% to SAR 509m. A 16.4 impairment of ice-cream, production-line and depot assets (15.9 continuing) is outside calculated EBITDA. Attributable profit fell 1.3% to SAR 477m (net margin 15.9%), after a 10.6 discontinued loss.
+    source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf p.8, p.11, p.36-37, p.48; 2270_SADAFCO/2025_Q3_filed2025-11-05.pdf p.14
+    refs:
+    - 2270-FY2025-REV
+    - 2270-FY2025-GP
+    - 2270-FY2025-COGS
+    - 2270-FY2025-OPINC
+    - 2270-FY2025-IMPAIR_CF
+    - 2270-FY2025-DA_CF
+    - 2270-FY2025-EBITDA_C
+    - 2270-FY2025-EBITDA_U
+    - 2270-FY2025-NI_ATTR
+    - 2270-FY2024-GP
+    - 2270-FY2024-OPINC
+    - 2270-FY2024-EBITDA_C
+    - 2270-FY2024-EBITDA_U
+    - 2270-FY2024-NI_ATTR
+  - period: 9M2026
+    driver: Revenue fell 6.6% (against re-presented 9M 2025) and gross profit 12.8% to SAR 671m (gross margin 31.0%, from 33.2%), even with a larger reversal of inventory provisions (26.4 against 9.5). Selling and distribution costs fell 8.3% to SAR 331m. 9M 2025 included the 107.4 warehouse gain. Operating income fell 44.2% to SAR 240m. Calculated EBITDA fell 34.3% to SAR 336m (EBITDA margin 15.5%, from 22.1%); after one-offs it fell 17.1%. By segment, Drinks profit before zakat fell to 126.2 (211.7) while Non-drinks rose to 112.0 (98.7). Finance income fell to 18.1 (27.7). Attributable profit fell 44.7% to SAR 237m (net margin 10.9%). The company reports lower international sales and higher buffer stocks amid the regional situation.
+    source: 2270_SADAFCO/2026_Q3_filed2026-11-09.pdf p.5, p.8, p.14-15
+    refs:
+    - 2270-9M2026-REV
+    - 2270-9M2026-GP
+    - 2270-9M2026-OPINC
+    - 2270-9M2026-DA_CF
+    - 2270-9M2026-EBITDA_C
+    - 2270-9M2026-EBITDA_U
+    - 2270-9M2026-FIN_INC
+    - 2270-9M2026-NI_ATTR
+    - 2270-9M2025-REV
+    - 2270-9M2025-GP
+    - 2270-9M2025-OPINC
+    - 2270-9M2025-EBITDA_C
+    - 2270-9M2025-EBITDA_U
+    - 2270-9M2025-NI_ATTR
+  one_offs:
+  - item: Gain on disposal of property, plant and equipment
+    period: FY2022
+    amount_sar_m: 1.03
+    direction: gain
+    line: Inside operating profit (cash flow adjustment)
+    source: 2270_SADAFCO/2022_Annual_filed2023-06-22_XBRLperiod2022-04-01to2023-03-31_FYE-Mar2023_mislabelledByExchangeAs2024Annual.xls (XBRL cash flow and PP&E note)
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of property, plant and equipment
+    period: FY2023
+    amount_sar_m: 0.364
+    direction: gain
+    line: Inside operating profit (cash flow adjustment)
+    source: 2270_SADAFCO/2024_Annual_filed2025-03-25.pdf p.11
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Finance income on long-term investments (Al Rajhi sukuk at FVTPL)
+    period: FY2023
+    amount_sar_m: 0.808
+    direction: gain
+    line: Finance income (FVTPL sukuk; moved into our operating income)
+    source: 2270_SADAFCO/2024_Annual_filed2025-03-25.pdf p.49, p.39
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Loss recognised on loss of control of SADAFCO Qatar W.L.L. (voluntary liquidation)
+    period: FY2024
+    amount_sar_m: 1.891
+    direction: loss
+    line: Inside operating profit (cash flow add-back)
+    source: 2270_SADAFCO/2024_Annual_filed2025-03-25.pdf p.11, p.32
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of property, plant and equipment
+    period: FY2024
+    amount_sar_m: 1.383
+    direction: gain
+    line: Inside operating profit (cash flow adjustment)
+    source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf p.11
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Finance income on financial assets at FVTPL (sukuk)
+    period: FY2024
+    amount_sar_m: 10.476
+    direction: gain
+    line: Finance income (FVTPL sukuk; moved into our operating income)
+    source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf p.48
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Gain on sale of Riyadh property held for sale (former warehouse)
+    period: FY2025
+    amount_sar_m: 107.417
+    direction: gain
+    line: Other operating income
+    source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf p.48, p.11
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of property, plant and equipment
+    period: FY2025
+    amount_sar_m: 0.715
+    direction: gain
+    line: Inside operating profit (cash flow adjustment)
+    source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf p.11
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Finance income on financial assets at FVTPL (sukuk)
+    period: FY2025
+    amount_sar_m: 2.445
+    direction: gain
+    line: Finance income (FVTPL sukuk; moved into our operating income)
+    source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf p.48
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Gain on sale of Riyadh property held for sale (former warehouse)
+    period: 9M2025
+    amount_sar_m: 107.417
+    direction: gain
+    line: Other operating income
+    source: 2270_SADAFCO/2025_Q3_filed2025-11-05.pdf p.19
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Loss on disposal of property, plant and equipment
+    period: 9M2025
+    amount_sar_m: 0.37
+    direction: loss
+    line: Inside operating profit (cash flow adjustment)
+    source: 2270_SADAFCO/2026_Q3_filed2026-11-09.pdf p.8
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of property, plant and equipment
+    period: 9M2026
+    amount_sar_m: 0.815
+    direction: gain
+    line: Inside operating profit (cash flow adjustment)
+    source: 2270_SADAFCO/2026_Q3_filed2026-11-09.pdf p.8
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+developments:
+- date: '2023-08-22'
+  category: regulation
+  text: Shareholders approved moving the financial year-end from 31 March to 31 December; FY2023 covers nine months. KPMG added an emphasis of matter on the change in reporting period (FY2024 annual).
+  source: 2270_SADAFCO/2024_Annual_filed2025-03-25.pdf p.3, p.12
+- date: '2023'
+  category: M&A
+  text: The remaining 24% of the Mlekoma group (Poland) was bought under the put option for SAR 89.0m, taking ownership to 100%; Mlekoma goodwill (15.8) was fully impaired.
+  source: 2270_SADAFCO/2024_Annual_filed2025-03-25.pdf p.11, p.32, p.49
+- date: '2024'
+  category: M&A
+  text: The 37% associate Mlekoma Dairy was sold; SADAFCO Poland and Foodexo merged into Mlekoma on 31 December 2024.
+  source: 2270_SADAFCO/2024_Annual_filed2025-03-25.pdf p.32
+- date: '2024-11-17'
+  category: M&A
+  text: SADAFCO Qatar (75%) put into voluntary liquidation and deconsolidated, with a 1.9 loss.
+  source: 2270_SADAFCO/2024_Annual_filed2025-03-25.pdf p.11, p.32
+- date: 2025-Q3
+  category: event
+  text: A vacated Riyadh warehouse property held for sale was sold for SAR 110.3m, a gain of SAR 107.4m.
+  source: 2270_SADAFCO/2025_Q3_filed2025-11-05.pdf p.19
+- date: '2025'
+  category: capacity
+  text: A new ice-cream facility was commissioned; 16.4 of impairment was booked on the old ice-cream factory, production lines and depots, and production lines are to be replaced by end-2026.
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf p.36-37
+- date: '2025'
+  category: event
+  text: PricewaterhouseCoopers replaced KPMG as auditor for FY2025 (unmodified opinion).
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf p.3
+- date: '2025-12-25'
+  category: strategy
+  text: The board decided to liquidate the Jordan, Kuwait and Bahrain subsidiaries and serve those markets through distributors; they are discontinued operations.
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf p.49
+- date: '2026'
+  category: operations
+  text: Lands and machinery no longer in use (32.9) moved to held for sale; a new ERP system went live; buffer stocks raised because of the regional situation.
+  source: 2270_SADAFCO/2026_Q3_filed2026-11-09.pdf p.15, p.24
+- date: '2026-05-19'
+  category: financing
+  text: Shareholders approved a buy-back of up to 2,709,627 shares (18 months).
+  source: 2270_SADAFCO/2026_Q3_filed2026-11-09.pdf p.21
+what_it_means:
+  improved: Revenue grew 5.0% in FY2025, led by Poland and other GCC markets, and SADAFCO stayed debt-free with net cash of SAR 534m at end-2025 and SAR 435m in September 2026.
+  weakened: Gross margin fell from 36.5% in FY2024 to 31.1% in FY2025 and 31.0% in 9M 2026. Calculated EBITDA excluding one-offs fell 13.8% in FY2025 and 17.1% in 9M 2026, and attributable profit fell 44.7% in 9M 2026 once the 2025 warehouse gain dropped out.
+  why: Material costs rose much faster than revenue in FY2025 (the company cited higher raw material prices for Q3 2025), and in 2026 international sales fell, mainly in Poland, according to the company.
+  uncertain: Whether the cost pressure and the fall in Polish sales persist; the zloty effect; the revenue lost with Qatar; FY2022 and FY2023 rest on different period lengths (and FY2022 on XBRL only).
+confidence_overall: Medium
+data_notes:
+- 'Periods: SADAFCO moved its year-end from 31 March to 31 December in 2023. FY2022 is the year to 31 March 2023 and rests on the XBRL file only (no annual PDF in the archive); FY2023 is the nine months April-December 2023. Growth for FY2023/FY2022 and FY2024/FY2023 is n.m. and is not quoted; FY2023 ROE is annualised. SADAFCO''s FY2022 and FY2023 are left out of the sector flow totals; their balance sheets stay in the balance-sheet totals.'
+- 'Re-presentations: the FY2025 annual re-presents FY2024 for the discontinued Jordan, Kuwait and Bahrain subsidiaries (revenue 2,962.9 to 2,857.7; PBT 507.1 to 516.7; note 27), and the 2026 Q3 interim re-presents 9M2025 (revenue 2,370.5 to 2,318.2; PBT 447.9 to 453.2; note 15.2). 9M 2026 growth is against the re-presented 9M 2025. FY2025 itself is on the continuing basis. FY2023 CFO is 558.6 as reclassified in the FY2024 annual (554.7 first reported): finance costs paid of 3.9 moved to financing.'
+- 'FIN_INC is interest-type income only. Income on sukuk held at fair value through profit or loss is removed from finance income and registered as a one-off: 0.8 (FY2023), 10.5 (FY2024), 2.4 (FY2025) (FY2024 annual p.49; FY2025 annual p.48). So our operating income exceeds the printed operating profit by those amounts (FY2024 488.3 against 477.8 printed; FY2025 486.0 against 483.6). FY2022 finance income (18.5) is kept: the sukuk were then at amortised cost. The interims print finance income as one line (27.7 in 9M2025, 18.1 in 9M2026), so any sukuk income there stays in FIN_INC (basis break).'
+- 'DA_CF and IMPAIR_CF exclude discontinued operations: DA_CF is the continuing D&A of the segment note, 110.8 (FY2024; 114.9 in the cash flow), 117.3 (FY2025; 119.2), 81.7 (9M2025; 83.3), 95.3 (9M2026; 95.4); FY2025 IMPAIR_CF is 15.9 (16.4 impairment less 0.5 discontinued, plus a 0.07 write-off). The FY2025 cash flow adds back right-of-use depreciation of 13.9 against 14.2 in the lease note, an unexplained 0.25.'
+- 'Inventory provisions are operating items, not one-offs: charges of 21.8 (FY2022), 7.7 (FY2023), 29.5 (FY2024), reversals of 20.2 (FY2025), 9.5 (9M2025) and 26.4 (9M2026). Without them and the one-offs we calculate EBITDA of SAR 619m (FY2024), SAR 489m (FY2025), SAR 395m (9M2025) and SAR 309m (9M2026): a fall of 21.1% in FY2025 and 21.7% in 9M 2026. Calculated EBITDA margin excluding one-offs is 20.6% (FY2024), 17.0% (FY2025), 17.5% (9M2025) and 15.5% (9M2026).'
+- 'The Mlekoma minority put option was remeasured through finance costs: a 39.7 fair-value increase in FY2022 (most of the 50.0 finance costs; XBRL note 32) and 16.2 in FY2023 (FY2024 annual p.50). These are financing items outside our operating income.'
+- 'CAPEX is PP&E and intangible payments. Initial direct costs paid on new land and building leases are a separate investing line not in CAPEX: 20.4 (FY2025), 20.0 (9M2025), 3.0 (9M2026); after them we calculate free cash flow of SAR 299m (FY2025), SAR 177m (9M2025) and SAR 138m (9M2026). Lease payments were 18.2 in FY2025 and 15.3 in FY2024 (about 4% and 3% of CFO), below the 5% level.'
+- 'Cash: short-term Murabaha deposits of 3 to 12 months are ST_DEP; sukuk at fair value (87.1 at end-2024, 38.9 at end-2025) are investments, not cash or deposits. SADAFCO has no borrowings, so net debt is negative (net cash) and net debt to EBITDA is negative. FY2025 cash excludes 4.5 held for sale.'
+- Expected credit losses are small (reversals of 3.2 in FY2024 and 4.8 in FY2025; a 2.2 charge in 9M2026) and stay in operating income. Write-offs of PP&E (0.8 FY2024, 0.07 FY2025, 1.1 9M2026) are in IMPAIR_CF.
+- Lease terminations in FY2025 removed right-of-use assets of 0.65 and lease liabilities of 0.90, implying an unprinted gain of about 0.25, which is not registered as a one-off. Short-term lease expense (15.4 in FY2025) is below 5% of calculated EBITDA.
+- SADAFCO has no biological assets, no government grants and no holding in another company of this sector. Volumes and capacities are not printed.

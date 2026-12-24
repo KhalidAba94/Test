@@ -1,0 +1,504 @@
+# Evidence from Methanol Chemicals Company (Chemanol) filings. Facts only; page = physical PDF page; amounts in SAR m (filings print SAR).
+# The FY2022 annual (p.1, 3-11), FY2023 annual statements (p.9-13), FY2024 audit report and the 2026 Q3 statements (p.5-8) are scanned (OCR).
+ticker: '2001'
+company: Methanol Chemicals Company (Chemanol)
+perimeter_changes:
+- event: Acquisition of 84% of Addar Chemicals Company (ACC)
+  type: acquisition
+  date: '2024-02-25'
+  consideration: null
+  revenue_contribution: 10.2
+  profit_contribution: -43.1
+  pro_forma_revenue: 13.5
+  period: FY2024
+  unit: SAR m
+  source: 2001_CHEMANOL/2025_Annual_filed2026-06-30.pdf
+  page: 49
+  quote: From the date of acquisition, ACC contributed ⃀ 10.2 million of revenue and ⃀ 43.1 million to loss before zakat from
+  note: Agreement 2 November 2023; goodwill 61.1 fully impaired in FY2024. Segment external revenue FY2024 (restated) 9.245, FY2025 13.941, 9M2026 10.228
+    (9M2025 10.082). Contribution and pro forma figures are pre-restatement (FY2024 annual p.43).
+- event: Acquisition of 80% of Global Company of Chemical Industries (GCI)
+  type: acquisition
+  date: '2024-05-29'
+  consideration: null
+  revenue_contribution: 35.0
+  profit_contribution: -4.2
+  pro_forma_revenue: 66.6
+  period: FY2024
+  unit: SAR m
+  source: 2001_CHEMANOL/2025_Annual_filed2026-06-30.pdf
+  page: 51
+  quote: From the date of acquisition, GCI contributed ⃀ 35 million of revenue and ⃀ 4.2 million to loss before zakat from continuing
+  note: Goodwill 65.9 fully impaired in FY2024. Segment external revenue FY2024 34.947, FY2025 56.733, 9M2026 16.489 (9M2025 46.763).
+- event: Mdarat Al-Dhara Chemicals Company (60%) set up; capital paid on 10 March 2024
+  type: new_subsidiary
+  date: '2024-03-10'
+  consideration: null
+  revenue_contribution: 0.0
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2024
+  unit: SAR m
+  source: 2001_CHEMANOL/2025_Annual_filed2026-06-30.pdf
+  page: 19
+  quote: Mdarat Al-Dhara Chemicals Company Kingdom of Saudi Arabia 60 60
+  note: No revenue disclosed.
+segments:
+- period: FY2024
+  segment: Chemanol (methanol, formaldehyde and derivatives), external revenue, restated
+  basis: operating
+  revenue: 661.373
+  profit: null
+  unit: SAR m
+  source: 2001_CHEMANOL/2025_Annual_filed2026-06-30.pdf
+  page: 66
+- period: FY2024
+  segment: ACC, external revenue
+  basis: operating
+  revenue: 9.245
+  profit: null
+  unit: SAR m
+  source: 2001_CHEMANOL/2025_Annual_filed2026-06-30.pdf
+  page: 66
+- period: FY2024
+  segment: GCI, external revenue
+  basis: operating
+  revenue: 34.947
+  profit: null
+  unit: SAR m
+  source: 2001_CHEMANOL/2025_Annual_filed2026-06-30.pdf
+  page: 66
+- period: FY2025
+  segment: Chemanol, external revenue
+  basis: operating
+  revenue: 551.26
+  profit: null
+  unit: SAR m
+  source: 2001_CHEMANOL/2025_Annual_filed2026-06-30.pdf
+  page: 65
+- period: FY2025
+  segment: ACC, external revenue
+  basis: operating
+  revenue: 13.941
+  profit: null
+  unit: SAR m
+  source: 2001_CHEMANOL/2025_Annual_filed2026-06-30.pdf
+  page: 65
+- period: FY2025
+  segment: GCI, external revenue
+  basis: operating
+  revenue: 56.733
+  profit: null
+  unit: SAR m
+  source: 2001_CHEMANOL/2025_Annual_filed2026-06-30.pdf
+  page: 65
+- period: 9M2025
+  segment: Chemanol, external revenue (restated)
+  basis: operating
+  revenue: 413.576
+  profit: null
+  unit: SAR m
+  source: 2001_CHEMANOL/2026_Q3_filed2026-10-28.pdf
+  page: 24
+- period: 9M2025
+  segment: ACC, external revenue
+  basis: operating
+  revenue: 10.082
+  profit: null
+  unit: SAR m
+  source: 2001_CHEMANOL/2026_Q3_filed2026-10-28.pdf
+  page: 24
+- period: 9M2025
+  segment: GCI, external revenue
+  basis: operating
+  revenue: 46.763
+  profit: null
+  unit: SAR m
+  source: 2001_CHEMANOL/2026_Q3_filed2026-10-28.pdf
+  page: 24
+- period: 9M2026
+  segment: Chemanol, external revenue
+  basis: operating
+  revenue: 405.738
+  profit: null
+  unit: SAR m
+  source: 2001_CHEMANOL/2026_Q3_filed2026-10-28.pdf
+  page: 23
+- period: 9M2026
+  segment: ACC, external revenue
+  basis: operating
+  revenue: 10.228
+  profit: null
+  unit: SAR m
+  source: 2001_CHEMANOL/2026_Q3_filed2026-10-28.pdf
+  page: 23
+- period: 9M2026
+  segment: GCI, external revenue
+  basis: operating
+  revenue: 16.489
+  profit: null
+  unit: SAR m
+  source: 2001_CHEMANOL/2026_Q3_filed2026-10-28.pdf
+  page: 23
+- period: FY2022
+  segment: Export sales
+  basis: geographic
+  revenue: 899.238
+  profit: null
+  unit: SAR m
+  source: 2001_CHEMANOL/2023_Annual_filed2024-03-24.pdf
+  page: 31
+- period: FY2022
+  segment: Local sales
+  basis: geographic
+  revenue: 177.587
+  profit: null
+  unit: SAR m
+  source: 2001_CHEMANOL/2023_Annual_filed2024-03-24.pdf
+  page: 31
+- period: FY2023
+  segment: Export sales
+  basis: geographic
+  revenue: 588.287
+  profit: null
+  unit: SAR m
+  source: 2001_CHEMANOL/2023_Annual_filed2024-03-24.pdf
+  page: 31
+- period: FY2023
+  segment: Local sales
+  basis: geographic
+  revenue: 139.68
+  profit: null
+  unit: SAR m
+  source: 2001_CHEMANOL/2023_Annual_filed2024-03-24.pdf
+  page: 31
+- period: FY2024
+  segment: Local sales (Saudi Arabia), restated
+  basis: geographic
+  revenue: 229.797
+  profit: null
+  unit: SAR m
+  source: 2001_CHEMANOL/2025_Annual_filed2026-06-30.pdf
+  page: 39
+- period: FY2025
+  segment: Local sales (Saudi Arabia)
+  basis: geographic
+  revenue: 253.336
+  profit: null
+  unit: SAR m
+  source: 2001_CHEMANOL/2025_Annual_filed2026-06-30.pdf
+  page: 39
+- period: FY2025
+  segment: 'Exports: India 71.3 (131.3), UAE 62.7 (65.5), Nigeria 33.7 (20.3), Chile 25.8 (18.9), Kuwait 12.3 (23.3), others 162.9 (216.6)'
+  basis: geographic
+  revenue: 368.598
+  profit: null
+  unit: SAR m
+  source: 2001_CHEMANOL/2025_Annual_filed2026-06-30.pdf
+  page: 39
+- period: 9M2025
+  segment: Local sales
+  basis: geographic
+  revenue: 196.543
+  profit: null
+  unit: SAR m
+  source: 2001_CHEMANOL/2026_Q3_filed2026-10-28.pdf
+  page: 19
+- period: 9M2025
+  segment: Export sales
+  basis: geographic
+  revenue: 273.879
+  profit: null
+  unit: SAR m
+  source: 2001_CHEMANOL/2026_Q3_filed2026-10-28.pdf
+  page: 19
+- period: 9M2026
+  segment: Local sales
+  basis: geographic
+  revenue: 137.117
+  profit: null
+  unit: SAR m
+  source: 2001_CHEMANOL/2026_Q3_filed2026-10-28.pdf
+  page: 19
+- period: 9M2026
+  segment: Export sales
+  basis: geographic
+  revenue: 295.337
+  profit: null
+  unit: SAR m
+  source: 2001_CHEMANOL/2026_Q3_filed2026-10-28.pdf
+  page: 19
+revenue_drivers:
+- period: FY2022
+  driver: Export sales 899.2 in FY2022 (843.5 in FY2021); 588.3 in FY2023 (FY2023 annual p.31). No volumes or prices are printed
+  value: 899.238
+  unit: SAR m
+  source: 2001_CHEMANOL/2022_Annual_filed2023-03-04.pdf
+  page: 31
+  quote: Export sales 899,237,680 843,479,995
+- period: FY2025
+  driver: Sales to India fell from 131.3 to 71.3
+  value: 71.274
+  unit: SAR m
+  source: 2001_CHEMANOL/2025_Annual_filed2026-06-30.pdf
+  page: 39
+  quote: '- Republic of India 71,274,190 131,263,663'
+- period: FY2025
+  driver: Demand and price declines for the group's products (going-concern note)
+  value: null
+  unit: SAR m
+  source: 2001_CHEMANOL/2025_Annual_filed2026-06-30.pdf
+  page: 20
+  quote: the Group’s products have experienced demand and price declines consistent with
+- period: 9M2026
+  driver: Management attributes the revenue decline mainly to the economic consequences of geopolitical developments in the Middle East (shipping routes
+    affected; alternative export routes used)
+  value: null
+  unit: SAR m
+  source: 2001_CHEMANOL/2026_Q3_filed2026-10-28.pdf
+  page: 19
+  quote: The decrease in revenue for the nine-month period ended September 30, 2026 was primarily attributable to the adverse economic
+- period: 9M2026
+  driver: GCI revenue fell from 46.8 to 16.5; the impairment note cites unplanned downtime and reduced utilisation at certain plants
+  value: 16.489
+  unit: SAR m
+  source: 2001_CHEMANOL/2026_Q3_filed2026-10-28.pdf
+  page: 19
+  quote: '- Operational and production challenges at certain plants, including periods of unplanned downtime, reduced utilization'
+- period: FY2024
+  driver: 'European marketing and distribution arrangement from 2024: sales booked at provisional prices and later adjusted (restatement 1, -4.956)'
+  value: -4.956
+  unit: SAR m
+  source: 2001_CHEMANOL/2025_Annual_filed2026-06-30.pdf
+  page: 74
+  quote: During 2024, the Company entered into a marketing and distribution arrangement with a customer for sales in the European
+one_offs:
+- period: FY2022
+  item: Loss on disposal of property, plant and equipment
+  amount: -0.136
+  unit: SAR m
+  pnl_line: Other expenses (cash-flow adjustment)
+  recurring: false
+  source: 2001_CHEMANOL/2022_Annual_filed2023-03-04.pdf
+  page: 11
+  quote: Loss on disposal of property, plant and equipment 136,036 -
+- period: FY2023
+  item: Loss on disposal of property, plant and equipment
+  amount: -1.118
+  unit: SAR m
+  pnl_line: Other expenses (cash-flow adjustment)
+  recurring: false
+  source: 2001_CHEMANOL/2023_Annual_filed2024-03-24.pdf
+  page: 13
+  quote: Loss on disposal of property, plant and equipment 41 1,118,014 136,036
+- period: FY2023
+  item: Loss on disposal of construction work in progress
+  amount: -0.761
+  unit: SAR m
+  pnl_line: Other expenses (cash-flow adjustment)
+  recurring: false
+  source: 2001_CHEMANOL/2023_Annual_filed2024-03-24.pdf
+  page: 13
+  quote: Loss on disposal of construction work in progress 13 761,160 -
+- period: FY2024
+  item: Loss on disposal of property, plant and equipment
+  amount: -0.329
+  unit: SAR m
+  pnl_line: Other operating expenses, net (note 14)
+  recurring: false
+  source: 2001_CHEMANOL/2025_Annual_filed2026-06-30.pdf
+  page: 40
+  quote: Loss on disposal of property, plant, and equipment 843,797 328,828
+- period: FY2025
+  item: Loss on disposal of property, plant and equipment
+  amount: -0.844
+  unit: SAR m
+  pnl_line: Other operating expenses, net (note 14)
+  recurring: false
+  source: 2001_CHEMANOL/2025_Annual_filed2026-06-30.pdf
+  page: 40
+  quote: Loss on disposal of property, plant, and equipment 843,797 328,828
+- period: 9M2025
+  item: Loss on scrap sales of property, plant and equipment
+  amount: -0.84
+  unit: SAR m
+  pnl_line: Other operating expenses (cash-flow adjustment)
+  recurring: false
+  source: 2001_CHEMANOL/2026_Q3_filed2026-10-28.pdf
+  page: 8
+  quote: Loss on scrap sales of property, plant and equipment - 840,224
+restatements:
+- period_restated: FY2024
+  item: 'Revenue (restatement 1: provisional European prices)'
+  from: 710.521
+  to: 705.565
+  unit: SAR m
+  reason: FY2025 annual note 38
+  source: 2001_CHEMANOL/2025_Annual_filed2026-06-30.pdf
+  page: 75
+  quote: Revenue 710,521,250 (4,956,086) - - 705,565,164
+- period_restated: FY2024
+  item: 'Finance cost (restatement 2: discounting of ACC/GCI purchase consideration)'
+  from: 48.106
+  to: 51.923
+  unit: SAR m
+  reason: FY2025 annual note 38
+  source: 2001_CHEMANOL/2025_Annual_filed2026-06-30.pdf
+  page: 75
+  quote: Finance costs (48,105,452) - (3,817,777) - (51,923,229)
+- period_restated: FY2024
+  item: Net loss (restatements 1-3)
+  from: -286.229
+  to: -292.519
+  unit: SAR m
+  reason: FY2025 annual note 38; restatement 3 removed an intra-group provision (+2.484)
+  source: 2001_CHEMANOL/2025_Annual_filed2026-06-30.pdf
+  page: 75
+  quote: Net impact on loss for the year (286,229,346) (4,956,086) (3,817,777) 2,484,202 (292,519,007)
+- period_restated: FY2024
+  item: 'Cash and cash equivalents (restatement 4: debt-service reserve balances excluded)'
+  from: 145.429
+  to: 111.189
+  unit: SAR m
+  reason: FY2025 annual note 38; DSRA/DSA balances 34.239
+  source: 2001_CHEMANOL/2025_Annual_filed2026-06-30.pdf
+  page: 74
+  quote: not found (narrative only; amounts in the table)
+- period_restated: 9M2025
+  item: Revenue (restatement 1)
+  from: 477.802
+  to: 470.422
+  unit: SAR m
+  reason: 2026 Q3 interim note 20
+  source: 2001_CHEMANOL/2026_Q3_filed2026-10-28.pdf
+  page: 27
+  quote: Revenue 477,801,929 (7,380,102) - - - 470,421,827
+- period_restated: 9M2025
+  item: Net loss (restatements 1, 2 and 5)
+  from: -570.013
+  to: -488.591
+  unit: SAR m
+  reason: 2026 Q3 interim note 20; restatement 5 reversed intra-group provisions (+94.493)
+  source: 2001_CHEMANOL/2026_Q3_filed2026-10-28.pdf
+  page: 27
+  quote: period (570,013,320) (7,380,102) (5,690,396) 94,492,542 - (488,591,276)
+significant_events:
+- date: 2022-07
+  event: 'Refinancing: new SAR 455m Murabaha facility used to repay older loans'
+  financial_effect: long-term borrowings refinanced
+  source: 2001_CHEMANOL/2022_Annual_filed2023-03-04.pdf
+  page: 11
+  quote: Refinancing facility, new long-term borrowings 23 455,000,000 -
+- date: '2023-12-31'
+  event: Impairment of PP&E and right-of-use assets 72.0, printed above gross profit
+  financial_effect: gross profit 9.4 after it (81.4 before)
+  source: 2001_CHEMANOL/2023_Annual_filed2024-03-24.pdf
+  page: 10
+  quote: Impairment losses 13,14 (72,000,000)
+- date: '2024-12-31'
+  event: Goodwill on ACC and GCI (127.0) fully impaired; PP&E 2.0; construction in progress written down 7.6
+  financial_effect: IMPAIR_CF 136.6
+  source: 2001_CHEMANOL/2025_Annual_filed2026-06-30.pdf
+  page: 13
+  quote: Impairment loss on goodwill 19 - (127,025,483)
+- date: '2025-12-31'
+  event: ACC and GCI cash-generating units fully impaired (PP&E 317.4, intangibles 10.0, right-of-use 9.1)
+  financial_effect: IMPAIR_CF 336.5
+  source: 2001_CHEMANOL/2025_Annual_filed2026-06-30.pdf
+  page: 13
+  quote: Impairment loss on other non-current assets 16 (336,488,430) (2,042,223)
+- date: '2025-12-31'
+  event: Subsidiary SIDF and bank loans settled directly by former and current ACC/GCI shareholders, reclassified to other current liabilities
+  financial_effect: 234.3 outside DEBT at FY2025; 9.99 in 9M2026
+  source: 2001_CHEMANOL/2025_Annual_filed2026-06-30.pdf
+  page: 18
+  quote: reclassified to other current liabilities 27, 30 & 37 234,273,338 -
+- date: '2025-12-31'
+  event: Legal claims against the group (purchase consideration, guarantor payments, cash injections)
+  financial_effect: claims of 341.2
+  source: 2001_CHEMANOL/2025_Annual_filed2026-06-30.pdf
+  page: 20
+  quote: ⃀ 341.2 million (Note 37 (iii)). Furthermore, the Group’s products have experienced demand and price declines consistent with
+- date: '2026-07-14'
+  event: Capital reduction from 674.5 to 150.0 to extinguish accumulated losses (CMA approval 7 May 2026, EGM 14 July 2026)
+  financial_effect: share capital 150.0 at 30 September 2026
+  source: 2001_CHEMANOL/2026_Q3_filed2026-10-28.pdf
+  page: 12
+  quote: reduction on May 7, 2026. Following the CMA’s approval, on July 14, 2026, the Extraordinary General Assembly was
+- date: '2026-09-30'
+  event: Rights issue of 350 submitted to the CMA
+  financial_effect: not yet completed at 30 September 2026
+  source: 2001_CHEMANOL/2026_Q3_filed2026-10-28.pdf
+  page: 15
+  quote: On September 30, 2026, the file for the proposed rights issue was officially submitted to the Capital Market Authority (CMA)
+- date: '2026'
+  event: Lenders consented to defer 2026 principal instalments; vendor payment deferral on a major capital project; WIN cost programme
+  financial_effect: liquidity measures
+  source: 2001_CHEMANOL/2026_Q3_filed2026-10-28.pdf
+  page: 13
+  quote: consents from the lenders to defer scheduled financing principal instalments for the year 2026 (Notes 8a); and
+audit_opinion:
+- period: FY2022
+  opinion: Unmodified (Ernst & Young)
+  emphasis_of_matter: null
+  source: 2001_CHEMANOL/2022_Annual_filed2023-03-04.pdf
+  page: 3
+- period: FY2023
+  opinion: Unmodified (Ernst & Young); key audit matter on the SAR 72m impairment
+  emphasis_of_matter: null
+  source: 2001_CHEMANOL/2023_Annual_filed2024-03-24.pdf
+  page: 3
+- period: FY2024
+  opinion: Unmodified (Ernst & Young)
+  emphasis_of_matter: Material uncertainty relating to going concern (net loss 286.23, current liabilities above current assets by 168.5)
+  source: 2001_CHEMANOL/2024_Annual_filed2025-03-30.pdf
+  page: 3
+- period: FY2025
+  opinion: Unmodified (Ernst & Young); key audit matters impairment and purchase consideration/claims
+  emphasis_of_matter: Material uncertainty relating to going concern (Note 3)
+  source: 2001_CHEMANOL/2025_Annual_filed2026-06-30.pdf
+  page: 3
+- period: 9M2026
+  opinion: Review conclusion unmodified (PKF Al-Bassam)
+  emphasis_of_matter: Material uncertainty related to going concern
+  source: 2001_CHEMANOL/2026_Q3_filed2026-10-28.pdf
+  page: 3
+kpis_in_filings:
+- period: FY2025
+  kpi: Production and sales volumes, utilisation, prices
+  value: not found
+  unit: count
+  source: 2001_CHEMANOL/2025_Annual_filed2026-06-30.pdf
+  page: 39
+- period: FY2025
+  kpi: Debt-service reserve balances excluded from cash
+  value: 49.464
+  unit: SAR m
+  source: 2001_CHEMANOL/2025_Annual_filed2026-06-30.pdf
+  page: 57
+special_extractions:
+- item: Restricted DSRA/DSA balances inside "bank balances and cash"
+  period: FY2024-9M2026
+  amount: null
+  unit: SAR m
+  source: 2001_CHEMANOL/2025_Annual_filed2026-06-30.pdf
+  page: 57
+  quote: not found (amounts only)
+  note: FY2024 34.239, 9M2025 10.259, FY2025 49.464, 9M2026 0.198 (2026 Q3 note 5.1, p.14); 9M2026 restricted deposit 15.818 (note 5.2) not in ST_DEP.
+- item: Expected credit losses (G&A)
+  period: FY2024-FY2025
+  amount: 4.541
+  unit: SAR m
+  source: 2001_CHEMANOL/2025_Annual_filed2026-06-30.pdf
+  page: 40
+  quote: Allowance for expected credit losses 22.2 4,540,891 2,168,450
+  note: FY2025 4.541, FY2024 2.168; 9M2026 3.386, 9M2025 0.845 (2026 Q3 p.8). Bank charges of 2.374 (2.980) are in other operating expenses, not finance
+    cost.
+open_questions:
+- Revenue of ACC and GCI for the FY2024 months before the acquisitions is given only as pre-restatement pro forma figures (about 34.9 together), so the
+  FY2025/FY2024 perimeter step is not determinable.
+- FY2025 is not restated in the 2026 Q3 interim while 9M2025 is (restatement 5 reverses intra-group provisions of 94.5 booked in 9M2025), so Q4 2025 implied
+  by FY2025 less 9M2025 mixes bases.
+- A loss on scrap sales of 1.962 in FY2025 (gain 0.359 in FY2024) is shown separately from the loss on disposal of PP&E without saying what was scrapped;
+  it is not treated as a one-off.
+- No volumes, prices or utilisation are published, so the price/volume split is not determinable.

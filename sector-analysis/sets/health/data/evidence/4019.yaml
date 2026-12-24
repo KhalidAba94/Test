@@ -1,0 +1,651 @@
+# Evidence from Specialized Medical Company (SMC) filings. Facts only; page = physical PDF page; amounts in SAR m (the filings print SAR) unless a unit says otherwise.
+ticker: '4019'
+company: Specialized Medical Company (SMC)
+perimeter_changes:
+- event: No acquisition, disposal or deconsolidation of a business found in FY2022-9M2026; the only operating subsidiary, International Specialized Food Company (food and catering), was 100% owned throughout
+  type: null
+  date: null
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2022-9M2026
+  unit: SAR m
+  source: 4019_SMC_HEALTHCARE/2025_Annual_filed2026-03-15.pdf
+  page: 15
+  quote: null
+  status: not found
+  note: Checked the subsidiaries list (FY2023 annual p11, FY2025 annual p15, 2026 Q3 interim p11). No business-combinations note in any filing.
+- event: Al-Mukhattis Al-Sahi Medical Company set up (51% owned) to run hospitals for the treatment and rehabilitation of addicts; not operating and its capital not paid at end-2025
+  type: new_subsidiary
+  date: '2025'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 4019_SMC_HEALTHCARE/2025_Annual_filed2026-03-15.pdf
+  page: 15
+  quote: As of the financial reporting date, Al-Mukhattis Al-Sahi Medical Company has not commenced operations.
+  note: No revenue in FY2025 or 9M2026 (not commenced). Its Ministry of Health operating contract is under significant_events.
+segments:
+- period: FY2022
+  segment: Medical services
+  basis: operating
+  revenue: 1007.99
+  profit: 229.841
+  unit: SAR m
+  source: 4019_SMC_HEALTHCARE/2023_Annual_filed2025-06-24.pdf
+  page: 42
+  note: Profit = segment gross profit (the only profit measure in the segment note). FY2022 as restated in the reissued FY2023 annual.
+- period: FY2022
+  segment: Trading, retail & others
+  basis: operating
+  revenue: 200.664
+  profit: 55.835
+  unit: SAR m
+  source: 4019_SMC_HEALTHCARE/2023_Annual_filed2025-06-24.pdf
+  page: 42
+- period: FY2023
+  segment: Medical services
+  basis: operating
+  revenue: 1105.991
+  profit: 282.887
+  unit: SAR m
+  source: 4019_SMC_HEALTHCARE/2024_Annual_filed2025-06-24.pdf
+  page: 43
+  note: Profit = segment gross profit (the only profit measure in the segment note). Same figures in the FY2023 annual (p42).
+- period: FY2023
+  segment: Trading, retail & others
+  basis: operating
+  revenue: 261.939
+  profit: 73.562
+  unit: SAR m
+  source: 4019_SMC_HEALTHCARE/2024_Annual_filed2025-06-24.pdf
+  page: 43
+- period: FY2024
+  segment: Medical services
+  basis: operating
+  revenue: 1163.439
+  profit: 306.357
+  unit: SAR m
+  source: 4019_SMC_HEALTHCARE/2024_Annual_filed2025-06-24.pdf
+  page: 43
+  note: 'Profit = segment gross profit (the only profit measure in the segment note). As first reported. Re-presented in the FY2025 annual (p48): medical services 1,180.194 (gross profit 303.748); pharmacies
+    and others 257.632 (58.252).'
+- period: FY2024
+  segment: Trading, retail & others
+  basis: operating
+  revenue: 276.146
+  profit: 85.804
+  unit: SAR m
+  source: 4019_SMC_HEALTHCARE/2024_Annual_filed2025-06-24.pdf
+  page: 43
+- period: FY2025
+  segment: Medical services
+  basis: operating
+  revenue: 1254.731
+  profit: 316.562
+  unit: SAR m
+  source: 4019_SMC_HEALTHCARE/2025_Annual_filed2026-03-15.pdf
+  page: 48
+  note: Profit = segment gross profit (the only profit measure in the segment note).
+- period: FY2025
+  segment: Pharmacies and others
+  basis: operating
+  revenue: 283.73
+  profit: 66.329
+  unit: SAR m
+  source: 4019_SMC_HEALTHCARE/2025_Annual_filed2026-03-15.pdf
+  page: 48
+- period: 9M2025
+  segment: Medical services
+  basis: operating
+  revenue: 927.384
+  profit: 242.919
+  unit: SAR m
+  source: 4019_SMC_HEALTHCARE/2026_Q3_filed2026-11-11.pdf
+  page: 23
+  note: Profit = segment gross profit (the only profit measure in the segment note). As re-presented in the 2026 Q3 interim.
+- period: 9M2025
+  segment: Medicines - pharmaceutical, food and catering
+  basis: operating
+  revenue: 203.472
+  profit: 47.508
+  unit: SAR m
+  source: 4019_SMC_HEALTHCARE/2026_Q3_filed2026-11-11.pdf
+  page: 23
+- period: 9M2026
+  segment: Medical services
+  basis: operating
+  revenue: 959.5
+  profit: 234.876
+  unit: SAR m
+  source: 4019_SMC_HEALTHCARE/2026_Q3_filed2026-11-11.pdf
+  page: 23
+  note: Profit = segment gross profit (the only profit measure in the segment note).
+- period: 9M2026
+  segment: Medicines - pharmaceutical, food and catering
+  basis: operating
+  revenue: 223.589
+  profit: 50.9
+  unit: SAR m
+  source: 4019_SMC_HEALTHCARE/2026_Q3_filed2026-11-11.pdf
+  page: 23
+revenue_drivers:
+- period: FY2023
+  driver: 'Revenue by service: medical services 1,105.991; pharmaceuticals 232.754; food and catering 29.185'
+  value: 1367.93
+  unit: SAR m
+  source: 4019_SMC_HEALTHCARE/2024_Annual_filed2025-06-24.pdf
+  page: 35
+  quote: Services relating to inpatient and outpatient; and
+- period: FY2024
+  driver: 'Revenue by service (as first reported): medical services 1,163.439; pharmaceuticals 254.524; food and catering 21.622'
+  value: 1439.586
+  unit: SAR m
+  source: 4019_SMC_HEALTHCARE/2024_Annual_filed2025-06-24.pdf
+  page: 35
+  quote: Sale of pharmaceutical goods; and
+- period: FY2025
+  driver: 'Revenue by service: inpatient and outpatient clinics 1,254.731 (FY2024 re-presented 1,180.194); medicines - pharmaceutical 258.034 (236.010); food and catering 25.695 (21.622)'
+  value: 1538.46
+  unit: SAR m
+  source: 4019_SMC_HEALTHCARE/2025_Annual_filed2026-03-15.pdf
+  page: 45
+  quote: Services relating to inpatient and outpatient clinics 1,254,730,804 1,180,193,726
+- period: 9M2026
+  driver: 'Revenue by service: inpatient and outpatient medical services 959.500 (9M2025 927.384); medicines - pharmaceutical 200.093 (188.870); food and catering 23.496 (14.601). Q3 2026 revenue 401.087
+    (382.647)'
+  value: 1183.089
+  unit: SAR m
+  source: 4019_SMC_HEALTHCARE/2026_Q3_filed2026-11-11.pdf
+  page: 22
+  quote: Rendering of inpatient and outpatient medical services 327,871,472 317,103,119 959,500,194 927,384,213
+- period: FY2023
+  driver: Rejected insurance claims deducted from FY2023 revenue in the reissued statements
+  value: 36.222
+  unit: SAR m
+  source: 4019_SMC_HEALTHCARE/2023_Annual_filed2025-06-24.pdf
+  page: 49
+  quote: included an amount of SR 36,222,473 related to insurance claims which was rejected. Accordingly, trade and other receivables and revenue has been decreased
+- period: FY2022
+  driver: Rejected insurance claims deducted from FY2022 revenue in the restatement (3.5 for FY2021 against retained earnings)
+  value: 3.5
+  unit: SAR m
+  source: 4019_SMC_HEALTHCARE/2023_Annual_filed2025-06-24.pdf
+  page: 45
+  quote: included an amount of SR 3.5 million and 3.5 million respectively related to insurance claims which was rejected.
+- period: FY2025
+  driver: 'Share of trade receivables due from government entities and insurance companies: 91.5% (end-2024 92.2%)'
+  value: 91.5
+  unit: '%'
+  source: 4019_SMC_HEALTHCARE/2025_Annual_filed2026-03-15.pdf
+  page: 33
+  quote: approximately 91.5% of the Group’s trade receivables balance was due from gov-
+- period: FY2024
+  driver: 'Share of receivables due from government and insurance companies: 94% (as first reported in the FY2024 annual)'
+  value: 94
+  unit: '%'
+  source: 4019_SMC_HEALTHCARE/2024_Annual_filed2025-06-24.pdf
+  page: 26
+  quote: approximately 94% of the Group’s accounts receivable balance was due from various
+- period: FY2022
+  driver: Expected credit loss charge in G&A, including 32.660 recognised in the restatement
+  value: 36.126
+  unit: SAR m
+  source: 4019_SMC_HEALTHCARE/2023_Annual_filed2025-06-24.pdf
+  page: 35
+  quote: Expected credit losses 6,214,023 36,125,726
+- period: FY2023
+  driver: Expected credit loss charge in G&A (includes 2.609 added in the reissue)
+  value: 6.214
+  unit: SAR m
+  source: 4019_SMC_HEALTHCARE/2024_Annual_filed2025-06-24.pdf
+  page: 35
+  quote: Expected credit losses 9,678,156 6,214,023
+- period: FY2024
+  driver: Expected credit loss charge in G&A; 78.067 of receivables written off against the allowance (board approval 5 November 2024)
+  value: 9.678
+  unit: SAR m
+  source: 4019_SMC_HEALTHCARE/2024_Annual_filed2025-06-24.pdf
+  page: 25
+  quote: Written-off during the year * (78,066,640) (4,450,963)
+- period: FY2025
+  driver: Expected credit loss charge in G&A; allowance 30.901 at end-2025 (18.265)
+  value: 12.635
+  unit: SAR m
+  source: 4019_SMC_HEALTHCARE/2025_Annual_filed2026-03-15.pdf
+  page: 46
+  quote: Expected credit loss 12,635,319 9,678,156
+- period: 9M2026
+  driver: Expected credit loss charge (9M2025 10.099); allowance 61.189 at 30 September 2026 (30.901 at end-2025)
+  value: 30.288
+  unit: SAR m
+  source: 4019_SMC_HEALTHCARE/2026_Q3_filed2026-11-11.pdf
+  page: 15
+  quote: 'Less: Allowance of expected credit losses * (61,188,606) (30,900,524)'
+- period: FY2025
+  driver: Supports and donations in other income (FY2024 7.643)
+  value: 8.449
+  unit: SAR m
+  source: 4019_SMC_HEALTHCARE/2025_Annual_filed2026-03-15.pdf
+  page: 47
+  quote: Supports and donations 8,449,232 7,642,792
+- period: FY2025
+  driver: Rent income in other income (FY2024 2.998)
+  value: 6.594
+  unit: SAR m
+  source: 4019_SMC_HEALTHCARE/2025_Annual_filed2026-03-15.pdf
+  page: 47
+  quote: Rent 6,594,021 2,998,448
+- period: FY2025
+  driver: Staff costs in cost of revenue (FY2024 re-presented 570.578); G&A staff costs 88.138 (92.158)
+  value: 599.675
+  unit: SAR m
+  source: 4019_SMC_HEALTHCARE/2025_Annual_filed2026-03-15.pdf
+  page: 46
+  quote: Salaries and employee benefits 599,674,652 570,578,069
+- period: FY2025
+  driver: Medicines, operating room supplies and food in cost of revenue (FY2024 re-presented 393.063)
+  value: 436.22
+  unit: SAR m
+  source: 4019_SMC_HEALTHCARE/2025_Annual_filed2026-03-15.pdf
+  page: 46
+  quote: Medicines, operating room supplies, and food 436,219,884 393,062,513
+- period: FY2025
+  driver: Advertising and promotion (selling and marketing), FY2024 8.949
+  value: 15.994
+  unit: SAR m
+  source: 4019_SMC_HEALTHCARE/2025_Annual_filed2026-03-15.pdf
+  page: 46
+  quote: Advertising and promotion 15,993,616 8,949,370
+- period: FY2022-FY2025
+  driver: Hospital beds, outpatient visits, admissions, occupancy and revenue per patient
+  value: null
+  unit: count
+  source: 4019_SMC_HEALTHCARE/2025_Annual_filed2026-03-15.pdf
+  page: 13
+  quote: null
+  status: not found
+  note: Not printed in any annual or interim in the archive; the filings list the Ministry of Health licences only.
+one_offs:
+- period: FY2022
+  item: Gain on disposal of property and equipment
+  amount: 0.064
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 4019_SMC_HEALTHCARE/2023_Annual_filed2025-06-24.pdf
+  page: 9
+  quote: Loss / (gain) from disposal property and equipment 19,025 (64,272 )
+- period: FY2023
+  item: Loss on disposal of property and equipment
+  amount: -0.019
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 4019_SMC_HEALTHCARE/2024_Annual_filed2025-06-24.pdf
+  page: 9
+  quote: Loss from disposal property and equipment 2,293,977 19,025
+- period: FY2024
+  item: Losses on disposal of property and equipment
+  amount: -2.294
+  unit: SAR m
+  pnl_line: Other income (note 27)
+  recurring: false
+  source: 4019_SMC_HEALTHCARE/2025_Annual_filed2026-03-15.pdf
+  page: 47
+  quote: Losses on disposal of property and equipment (138,620) (2,293,977)
+- period: FY2025
+  item: Gain on contributing the Al Wadi land to the BLME Kingdom Fund for fund units (fair value 100.0, net book value 39.374)
+  amount: 60.626
+  unit: SAR m
+  pnl_line: Other income (note 27)
+  recurring: false
+  source: 4019_SMC_HEALTHCARE/2025_Annual_filed2026-03-15.pdf
+  page: 40
+  quote: a gain on disposal of property and equipment (capital gain on land) amounting to 60,625,975 was recognized (Note 27)
+- period: FY2025
+  item: Losses on disposal of property and equipment
+  amount: -0.139
+  unit: SAR m
+  pnl_line: Other income (note 27)
+  recurring: false
+  source: 4019_SMC_HEALTHCARE/2025_Annual_filed2026-03-15.pdf
+  page: 47
+  quote: Losses on disposal of property and equipment (138,620) (2,293,977)
+- period: FY2025
+  item: Realized gains of financial assets at FVTPL
+  amount: 1.175
+  unit: SAR m
+  pnl_line: Other income (note 27)
+  recurring: false
+  source: 4019_SMC_HEALTHCARE/2025_Annual_filed2026-03-15.pdf
+  page: 47
+  quote: Realized gains of financial assets at FVTPL (note 5) 1,175,205
+- period: FY2025
+  item: Unrealized losses of financial assets at FVTPL
+  amount: -1.566
+  unit: SAR m
+  pnl_line: Other income (note 27)
+  recurring: false
+  source: 4019_SMC_HEALTHCARE/2025_Annual_filed2026-03-15.pdf
+  page: 47
+  quote: Unrealized losses of financial assets at FVTPL (note 5) (1,566,383)
+- period: 9M2025
+  item: Loss on disposal of property and equipment
+  amount: -0.171
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 4019_SMC_HEALTHCARE/2026_Q3_filed2026-11-11.pdf
+  page: 7
+  quote: (Gain) / Loss from disposal of property and equipment (26,110) 170,938
+  note: Cash-flow statement adjustment.
+- period: 9M2026
+  item: Realised loss on selling the whole FVTPL share portfolio (proceeds 2.082)
+  amount: -0.66
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 4019_SMC_HEALTHCARE/2026_Q3_filed2026-11-11.pdf
+  page: 15
+  quote: settled in cash for total proceeds of $ 2,082,426, resulting in a realized loss of $ 660,011 recognized in the interim
+- period: 9M2026
+  item: Gain on disposal of property and equipment
+  amount: 0.026
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 4019_SMC_HEALTHCARE/2026_Q3_filed2026-11-11.pdf
+  page: 7
+  quote: (Gain) / Loss from disposal of property and equipment (26,110) 170,938
+  note: Cash-flow statement adjustment.
+restatements:
+- period_restated: FY2022
+  item: Revenue
+  from: 1212.154
+  to: 1208.654
+  unit: SAR m
+  reason: Rejected insurance claims of 3.5 deducted (FY2023 annual note 26 vi and xvi); the original statutory FY2022 statements are not in the archive
+  source: 4019_SMC_HEALTHCARE/2023_Annual_filed2025-06-24.pdf
+  page: 43
+  quote: The consolidated financial statements for the years ended December 31, 2022 and 2021 have been restated due to errors identified
+- period_restated: FY2022
+  item: Profit before zakat
+  from: 137.803
+  to: 107.116
+  unit: SAR m
+  reason: Expected credit losses of 32.660 not recognised before (restatement) and 3.5 of rejected claims; the remeasurement gain of 5.473 moved from cost of revenue to OCI (reclassification); 3.061 of
+    end-of-service interest moved from G&A to finance cost
+  source: 4019_SMC_HEALTHCARE/2023_Annual_filed2025-06-24.pdf
+  page: 43
+  quote: Net profit for the year before Zakat 137,803,259 5,472,725 (36,160,472) 107,115,512
+- period_restated: FY2022
+  item: Net cash from operating activities
+  from: 178.431
+  to: 177.482
+  unit: SAR m
+  reason: Reclassifications (note 26)
+  source: 4019_SMC_HEALTHCARE/2023_Annual_filed2025-06-24.pdf
+  page: 43
+  quote: activities 178,430,612 (948,699) - 177,481,913
+- period_restated: FY2023
+  item: Revenue
+  from: 1404.152
+  to: 1367.93
+  unit: SAR m
+  reason: 'Reissued FY2023 statements (note 27 v): rejected insurance claims of 36.222 deducted'
+  source: 4019_SMC_HEALTHCARE/2023_Annual_filed2025-06-24.pdf
+  page: 48
+  quote: Revenue v 1,404,152,040 (36,222,473 ) 1,367,929,567
+- period_restated: FY2023
+  item: Profit before zakat
+  from: 206.605
+  to: 174.7
+  unit: SAR m
+  reason: 'Note 27: rejected claims -36.222; unrecorded lease modification (cost of revenue +1.055, finance cost +3.710); useful-life revision cutting depreciation by 15.632; expected credit loss +2.609;
+    intra-group rent of 1.637 eliminated; reclassifications'
+  source: 4019_SMC_HEALTHCARE/2023_Annual_filed2025-06-24.pdf
+  page: 48
+  quote: Profit for the year before zakat 206,604,732 (31,905,144 ) 174,699,588
+- period_restated: FY2023
+  item: Depreciation (useful-life revision)
+  from: null
+  to: -15.632
+  unit: SAR m
+  reason: 'Change in estimate made in the reissue: lower depreciation in cost of revenue'
+  source: 4019_SMC_HEALTHCARE/2023_Annual_filed2025-06-24.pdf
+  page: 48
+  quote: the Company revised estimated total useful lives of certain property and equipment which result in decrease in depreciation for the year by SR 15,631,889
+- period_restated: FY2023
+  item: Right-of-use assets and lease liabilities (lease modification)
+  from: null
+  to: 78.006
+  unit: SAR m
+  reason: A 2023 extension of a building lease had not been accounted for; added to right-of-use assets and lease liabilities, no gain or loss
+  source: 4019_SMC_HEALTHCARE/2023_Annual_filed2025-06-24.pdf
+  page: 48
+  quote: This modification results in increase of right of use of assets and lease liability by SR 78,005,617 at modification date
+- period_restated: FY2023
+  item: Net cash from operating activities
+  from: 231.364
+  to: 233.371
+  unit: SAR m
+  reason: Reissue adjustments (note 27 xiv)
+  source: 4019_SMC_HEALTHCARE/2023_Annual_filed2025-06-24.pdf
+  page: 50
+  quote: Cash flows from operating activities 231,364,254 2,007,192 233,371,446
+- period_restated: FY2024
+  item: Cost of revenue
+  from: 1047.425
+  to: 1075.825
+  unit: SAR m
+  reason: Comparatives reclassified in the FY2025 annual (note 35), no detail given; revenue 1,439.586 to 1,437.825, gross profit 392.161 to 362.000, profit before zakat unchanged
+  source: 4019_SMC_HEALTHCARE/2025_Annual_filed2026-03-15.pdf
+  page: 53
+  quote: null
+  note: Note 35 states only that comparatives were reclassified; amounts from the FY2025 annual p9 against the FY2024 annual p7.
+- period_restated: 9M2025
+  item: Cost of revenue
+  from: 833.567
+  to: 840.429
+  unit: SAR m
+  reason: Comparatives reclassified in the 2026 Q3 interim (note 21), no detail given; revenue 1,131.552 to 1,130.856, G&A 124.786 to 117.228, profit before zakat unchanged at 137.754
+  source: 4019_SMC_HEALTHCARE/2026_Q3_filed2026-11-11.pdf
+  page: 23
+  quote: Certain figures for the comparison period have been reclassified to conform to the presentation in the current period.
+significant_events:
+- date: '2024-09-15'
+  event: Capital raised from 85 to 250 by capitalising 165 of retained earnings, with a split from SAR 10 to SAR 1 per share (board 27 August 2024; commercial register 19 November 2024)
+  financial_effect: No cash effect
+  source: 4019_SMC_HEALTHCARE/2025_Annual_filed2026-03-15.pdf
+  page: 47
+  quote: increase its share capital by 165,000,000 through the capitalization of retained earnings and a share split from 10 per share to 1 per share
+- date: '2024-11-05'
+  event: Receivables of 78.067 written off against the expected credit loss allowance
+  financial_effect: No profit effect in FY2024 (already provided)
+  source: 4019_SMC_HEALTHCARE/2024_Annual_filed2025-06-24.pdf
+  page: 25
+  quote: The Board of Directors in their meeting held on November 5, 2024 approved to write-off the above trade
+- date: '2025-05-22'
+  event: The general assembly reversed two interim dividends of 100 each (paid December 2024 and January 2025); shareholders repaid 200 on 30 June 2025
+  financial_effect: 200 received from shareholders in FY2025 financing cash flows
+  source: 4019_SMC_HEALTHCARE/2025_Annual_filed2026-03-15.pdf
+  page: 35
+  quote: On June 30, 2025 (corresponding 5 Muharram 1447H) an amount of 200,000,000 was collected from shareholders
+- date: '2025-06-25'
+  event: Initial public offering completed; shares listed on the Saudi Exchange main market under symbol 4019
+  financial_effect: IPO expenses (37.588) were incurred on behalf of the selling shareholders and recovered from them on 8 July 2025; no IPO cost is shown in the expense notes
+  source: 4019_SMC_HEALTHCARE/2025_Annual_filed2026-03-15.pdf
+  page: 13
+  quote: On 25 June 2025 (corresponding 29 Dhul Hijjah 1446H) The Company completed its Initial Public Offering (IPO)
+- date: '2025-07-08'
+  event: IPO expenses incurred on behalf of shareholders collected from them
+  financial_effect: 37.588 (33.994 incurred in FY2025, 3.594 in FY2024)
+  source: 4019_SMC_HEALTHCARE/2025_Annual_filed2026-03-15.pdf
+  page: 35
+  quote: was collected from shareholders through a bank transfer to the Group’s account related to IPO expenses incurred on behalf of them
+- date: '2025-02-27'
+  event: Final instalment of the interest-free Ministry of Finance loan paid (2.748) and mortgage released
+  financial_effect: Loan nil at end-2025
+  source: 4019_SMC_HEALTHCARE/2025_Annual_filed2026-03-15.pdf
+  page: 42
+  quote: The final installment was paid on February 27, 2025, and the
+- date: '2025-10-15'
+  event: 'Saudi Awwal Bank facilities: 800 long-term to build the SMC 4 hospital (Khuzam, Riyadh) and renewal of 300 short-term facilities'
+  financial_effect: null
+  source: 4019_SMC_HEALTHCARE/2025_Q3_filed2025-11-10.pdf
+  page: 21
+  quote: long-term financing facilities amounting to 800,000,000 to finance the construction of a new hospital project (SMC 4)
+- date: '2025-10-20'
+  event: Lease signed for the first outpatient clinic centre (Al Malqa, Riyadh), 99.0 over 15 years excluding VAT; SMC Medical Clinics licensed 22 October 2025
+  financial_effect: null
+  source: 4019_SMC_HEALTHCARE/2025_Q3_filed2025-11-10.pdf
+  page: 21
+  quote: the Company entered into a lease agreement for its first outpatient clinic center on Prince Mohammad Bin Saad Bin Abdulaziz Road
+- date: '2025-12-30'
+  event: Al Wadi land plot transferred to the BLME Kingdom Fund (a closed-ended real-estate fund that will build hotel rooms and apartments) for fund units valued at 100.0
+  financial_effect: Gain of 60.626 in other income; FVTPL investment of 100.0 (Level 3)
+  source: 4019_SMC_HEALTHCARE/2025_Annual_filed2026-03-15.pdf
+  page: 40
+  quote: On 30 December 2025 (corresponding to 10 Rajab 1447H), ownership of the land was transferred from the
+- date: '2026-01-06'
+  event: Exceptional dividend of 200 approved (board recommendation 3 November 2025) and paid after year-end; FY2025 dividend of 80 recommended. Statutory reserve of 49.653 transferred to retained earnings
+  financial_effect: 'Dividends paid in 9M2026: 280'
+  source: 4019_SMC_HEALTHCARE/2025_Annual_filed2026-03-15.pdf
+  page: 47
+  quote: Subsequent to the reporting date of the consolidated financial statements, the amount of 200,000,000 was paid and distributed to the shareholders.
+- date: '2026-05-18'
+  event: Al Thomad Trading Company moved its 14.13% stake to the portfolios of its individual owners; no longer a major shareholder
+  financial_effect: null
+  source: 4019_SMC_HEALTHCARE/2026_Q3_filed2026-11-11.pdf
+  page: 16
+  quote: representing 14.13% of the Company’s share
+- date: '2026-07-25'
+  event: Al-Mukhattis Al-Sahi Medical Company signed a Ministry of Health contract to manage and operate the SABIC Specialized Behavioral Care Hospital; commercial operations expected in Q2 2027
+  financial_effect: No revenue in 9M2026
+  source: 4019_SMC_HEALTHCARE/2026_Q2_filed2026-08-09.pdf
+  page: 23
+  quote: signed a contract with the Ministry of Health of the Kingdom of Saudi Arabia for the management and operation of SABIC
+- date: '2026-09-30'
+  event: 'Hospital projects under construction: SMC 3 (Northern Ring Road) and SMC 4 (Khuzam); capital commitments SMC 3 166.638 (end-2025 19.951) and SMC 4 81.307 (82.327)'
+  financial_effect: Projects under construction 79.313 at end-2025 (49.750)
+  source: 4019_SMC_HEALTHCARE/2026_Q3_filed2026-11-11.pdf
+  page: 22
+  quote: Project - SMC 3 166,637,785 19,951,364
+audit_opinion:
+- period: FY2022
+  opinion: Unmodified (Deloitte); special-purpose statements prepared for the IPO application. The statutory FY2022 statements were audited by another auditor (unmodified, 28 May 2023)
+  emphasis_of_matter: Basis of accounting and restriction on use
+  source: 4019_SMC_HEALTHCARE/2022_Annual_filed2025-06-24.pdf
+  page: 3
+- period: FY2023
+  opinion: Unmodified (Deloitte) on the reissued statements; supersedes the predecessor auditor report of 5 June 2024
+  emphasis_of_matter: Note 27, reasons for the reissuance
+  source: 4019_SMC_HEALTHCARE/2023_Annual_filed2025-06-24.pdf
+  page: 3
+- period: FY2024
+  opinion: Unmodified (Deloitte)
+  emphasis_of_matter: null
+  source: 4019_SMC_HEALTHCARE/2024_Annual_filed2025-06-24.pdf
+  page: 3
+- period: FY2025
+  opinion: 'Unmodified (Deloitte); key audit matter: revenue recognition (net of discounts and expected rejections)'
+  emphasis_of_matter: null
+  source: 4019_SMC_HEALTHCARE/2025_Annual_filed2026-03-15.pdf
+  page: 3
+- period: 9M2026
+  opinion: Review conclusion unmodified (Deloitte)
+  emphasis_of_matter: null
+  source: 4019_SMC_HEALTHCARE/2026_Q3_filed2026-11-11.pdf
+  page: 3
+kpis_in_filings:
+- period: FY2025
+  kpi: 'Ministry of Health licences: SMC hospital King Fahad Road, Diet World centre, Specialized Medical Center hospital (King Abdullah Road), SMC Medical Clinics (licensed 22 October 2025)'
+  value: 4
+  unit: count
+  source: 4019_SMC_HEALTHCARE/2025_Annual_filed2026-03-15.pdf
+  page: 13
+- period: FY2025
+  kpi: Trade receivables over 360 days (gross)
+  value: 87.4
+  unit: SAR m
+  source: 4019_SMC_HEALTHCARE/2025_Annual_filed2026-03-15.pdf
+  page: 33
+  note: 'end-2024: 27.7'
+- period: FY2025
+  kpi: Borrowing costs capitalised on projects under construction (FY2024 12.302)
+  value: 10.416
+  unit: SAR m
+  source: 4019_SMC_HEALTHCARE/2025_Annual_filed2026-03-15.pdf
+  page: 39
+- period: FY2023
+  kpi: Borrowing costs capitalised
+  value: 12.406
+  unit: SAR m
+  source: 4019_SMC_HEALTHCARE/2024_Annual_filed2025-06-24.pdf
+  page: 27
+- period: 9M2026
+  kpi: Borrowing costs capitalised (9M2025 8.266)
+  value: 7.437
+  unit: SAR m
+  source: 4019_SMC_HEALTHCARE/2026_Q3_filed2026-11-11.pdf
+  page: 18
+- period: FY2025
+  kpi: Lease payments (principal and interest), FY2024 25.308
+  value: 34.22
+  unit: SAR m
+  source: 4019_SMC_HEALTHCARE/2025_Annual_filed2026-03-15.pdf
+  page: 40
+- period: FY2025
+  kpi: Right-of-use additions (FY2024 1.644)
+  value: 91.84
+  unit: SAR m
+  source: 4019_SMC_HEALTHCARE/2025_Annual_filed2026-03-15.pdf
+  page: 40
+- period: FY2022-9M2026
+  kpi: Beds, outpatient visits, inpatient admissions, occupancy
+  value: null
+  unit: count
+  source: 4019_SMC_HEALTHCARE/2025_Annual_filed2026-03-15.pdf
+  page: 13
+  status: not found
+special_extractions:
+- item: 'FIN_INC FY2025: interest on short-term deposits inside other income'
+  period: FY2025
+  amount: 4.85
+  unit: SAR m
+  source: 4019_SMC_HEALTHCARE/2025_Annual_filed2026-03-15.pdf
+  page: 47
+  quote: Interest on short-term deposits 4,849,613 -
+- item: Short-term deposits (1 day to 1 month) inside cash and cash equivalents at 30 September 2025 and end-2025
+  period: 9M2025
+  amount: 200.0
+  unit: SAR m
+  source: 4019_SMC_HEALTHCARE/2025_Q3_filed2025-11-10.pdf
+  page: 11
+  quote: Cash at banks - short-term deposits * 200,000,000 -
+  note: 9M2025 deposit interest sits in other income (12.157) with no split, so 9M2025 FIN_INC is blank.
+- item: 'Ministry of Finance interest-free loan (in DEBT): end-2021 10.447, end-2022 7.968, end-2023 5.403, end-2024 2.748; repaid February 2025'
+  period: FY2024
+  amount: 2.748
+  unit: SAR m
+  source: 4019_SMC_HEALTHCARE/2025_Annual_filed2026-03-15.pdf
+  page: 42
+  quote: Current portion of government loan - 2,747,992
+- item: 'Deferred government grant on the MoF loan (outside DEBT): end-2022 0.564, end-2023 0.285, end-2024 0.096'
+  period: FY2024
+  amount: 0.096
+  unit: SAR m
+  source: 4019_SMC_HEALTHCARE/2024_Annual_filed2025-06-24.pdf
+  page: 30
+  quote: The Government grant represents the difference between the fair value and carrying value of the interest free
+open_questions:
+- The original statutory FY2022 statements (other auditor, 28 May 2023) and the FY2023 statements first approved on 5 June 2024 are not in the archive; FY2022 and FY2023 are taken as restated or reissued.
+- The FY2023 reissue books 36.2 of rejected insurance claims against FY2023 revenue; the filing does not say which years the claims relate to.
+- The FY2024 (note 35) and 9M2025 (note 21) reclassifications are given without detail; the amounts are our comparison of the two filings.
+- '9M2025 and 9M2026 finance income is not printed: deposit interest sits in other income with no split (200 of deposits at 30 September 2025; none at 30 September 2026).'
+- No beds, visits, admissions or occupancy are printed, and the revenue of the new outpatient clinics is not given.

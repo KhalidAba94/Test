@@ -1,0 +1,105 @@
+{
+ "Durables": {
+  "name": "Consumer Durables & Apparel",
+  "slug": "durables",
+  "template": "corporate",
+  "archive": "Durables",
+  "top_line": "REV",
+  "top_line_name": "Revenue",
+  "profit": "NI_ATTR",
+  "constituents": {
+   "1213": {
+    "name": "Naseej International Trading",
+    "sub_industry": "Carpets, rugs and furnishings",
+    "short": "Naseej",
+    "legal_name": "Naseej International Trading Company (previously Al-Sorayai Trading and Industrial Group)"
+   },
+   "2130": {
+    "name": "Saudi Industrial Development (SIDC)",
+    "sub_industry": "Furniture, mattresses and plastic sanitary ware",
+    "short": "SIDC",
+    "legal_name": "Saudi Industrial Development Company (SIDC)"
+   },
+   "2340": {
+    "name": "Artex Industrial Investment",
+    "sub_industry": "Carpets, rugs, yarn and blankets",
+    "short": "Artex",
+    "legal_name": "Artex Industrial Investment Company"
+   },
+   "4011": {
+    "name": "L'azurde Company for Jewelry",
+    "sub_industry": "Gold jewellery",
+    "short": "Lazurde",
+    "legal_name": "L'azurde Company for Jewelry"
+   },
+   "4012": {
+    "name": "Thob Al Aseel",
+    "sub_industry": "Menswear fabrics and thobes",
+    "short": "Al Aseel",
+    "legal_name": "Thob Al Aseel Company"
+   }
+  },
+  "table_metrics": [
+   "REV",
+   "GP",
+   "OPINC",
+   "EBITDA_C",
+   "EBITDA_U",
+   "NI_ATTR",
+   "CFO",
+   "CAPEX",
+   "FCF",
+   "DEBT",
+   "LEASE_LIAB",
+   "CASH",
+   "NET_DEBT",
+   "TA",
+   "EQ_ATTR"
+  ],
+  "ratios": {
+   "GP_M": [
+    "GP",
+    "REV_M",
+    "Gross margin"
+   ],
+   "EBITDA_M": [
+    "EBITDA_C",
+    "REV_M",
+    "EBITDA margin (calculated)"
+   ],
+   "EBITDA_M_U": [
+    "EBITDA_U",
+    "REV_M",
+    "EBITDA margin excl. identified one-offs"
+   ],
+   "OP_M": [
+    "OPINC",
+    "REV_M",
+    "Operating margin"
+   ],
+   "NET_M": [
+    "NI_ATTR",
+    "REV_M",
+    "Net margin (attributable)"
+   ],
+   "ROE": [
+    "NI_ATTR",
+    "avg:EQ_ATTR",
+    "Return on equity (attributable; YTD annualised)"
+   ],
+   "CAPEX_INT": [
+    "CAPEX",
+    "REV_M",
+    "Capex / revenue"
+   ],
+   "ND_EBITDA": [
+    "NET_DEBT",
+    "ann:EBITDA_C",
+    "Net debt / EBITDA (x; 9M EBITDA annualised)"
+   ]
+  },
+  "classification_note": "Constituents = the 5 companies the Saudi Exchange classifies in Consumer Durables & Apparel at the analysis date, which matches the archive's folder and coverage index. All five report to 31 December.",
+  "code": "DUR",
+  "fy2021_balance_only": true
+ }
+}

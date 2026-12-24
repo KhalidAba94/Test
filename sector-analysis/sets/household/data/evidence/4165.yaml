@@ -1,0 +1,820 @@
+ticker: '4165'
+company: Almajed Oud Company (Al Majed for Oud Company)
+perimeter_changes:
+- event: No acquisition, disposal or deconsolidation of a business in FY2022-9M2026; the company was a single entity with branches until its first subsidiary (Qatar) was set up in 2024
+  type: null
+  date: null
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2022-9M2026
+  unit: SAR m
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 13
+  quote: null
+  status: not found
+  note: Searched all 13 filings for acquisition, business combination, disposal of a subsidiary and goodwill; none found. Branch list FY2022 annual p.9-10 (Saudi Arabia, Kuwait, UAE, Bahrain).
+- event: Al Majed for Oud (single-member LLC), Qatar, set up 100% (CR 206543 dated 15/05/1446H, about November 2024)
+  type: new_subsidiary
+  date: 2024-11
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2024
+  unit: SAR m
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 13
+  quote: Al Majed for Oud (Single- Member Limited Liability Trading in general Company) 100% 100% merchandise. Qatar 206543
+  note: Start-up, no acquisition. Qatar sales were made before through 'External Showrooms - Qatar' (0.84 FY2021, 3.33 FY2022, 5.16 FY2023; FY2023 annual p.36, FY2022 annual p.35). Registration date on
+    p.14.
+- event: Al Majed for Oud Global Limited (UAE, 10 June 2026) and its subsidiary Al Majed for Oud USA LLC (20 July 2026), both 100%
+  type: new_subsidiary
+  date: '2026-06-10'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: 9M2026
+  unit: SAR m
+  source: 4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf
+  page: 9
+  quote: Neither subsidiary had commenced significant operations as of 30 September 2026.
+- event: Al Majed for Oud Europe Limited (United Kingdom, registration 17542929) set up on 26 October 2026, wholly owned by Al Majed for Oud Global Limited (after the period)
+  type: new_subsidiary
+  date: '2026-10-26'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: 9M2026
+  unit: SAR m
+  source: 4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf
+  page: 20
+  quote: number 17542929, wholly owned by Al Majed for Oud Global Limited in the United Arab Emirates.
+- event: Memorandum of understanding (30 December 2025) for the potential acquisition of the entire share capital of Al-Safa Pharmaceuticals and Medical Supplies Group Limited; not completed in the filings
+    to 30 September 2026
+  type: acquisition
+  date: '2025-12-30'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 52
+  quote: Memorandum of understanding with Mr. Othman Abdullah Othman Al- Suwaih ... for the potential acquisition of the entire share capital of Al-safa pharmaceuticals
+  note: 'Not a perimeter change in the comparison window: no consideration, no completion and no mention in the 2026 interims.'
+segments:
+- period: FY2022
+  segment: Domestic (Saudi Arabia, incl. Qatar showrooms 3.33)
+  basis: geographic
+  revenue: 562.759519
+  profit: null
+  unit: SAR m
+  source: 4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf
+  page: 36
+  quote: 31 December 2022 562,759,519 25,623,221 588,382,740
+  note: One operating segment (retail trade in perfumes); revenue split by geography only. Profit by geography not given for FY2022.
+- period: FY2022
+  segment: GCC
+  basis: geographic
+  revenue: 25.623221
+  profit: null
+  unit: SAR m
+  source: 4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf
+  page: 36
+- period: FY2023
+  segment: Saudi Arabia (FY2024-annual basis)
+  basis: geographic
+  revenue: 692.254651
+  profit: 157.057732
+  unit: SAR m
+  source: 4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf
+  page: 53
+  quote: Revenue 692,254,651 80,202,515 772,457,166
+  note: 'Profit = net profit by geography. FY2023 annual (first reported): domestic 691.979, GCC 75.044, total 767.023 (p.36).'
+- period: FY2023
+  segment: GCC (FY2024-annual basis, incl. Qatar showrooms)
+  basis: geographic
+  revenue: 80.202515
+  profit: -8.380479
+  unit: SAR m
+  source: 4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf
+  page: 53
+  note: Net loss of 8.38 in the GCC in FY2023.
+- period: FY2024
+  segment: Saudi Arabia (FY2025-annual basis)
+  basis: geographic
+  revenue: 776.322952
+  profit: 136.700718
+  unit: SAR m
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 52
+  quote: Revenue 776,322,952 149,679,052 926,002,004
+  note: 'FY2024 annual split: 780.955 / 145.047 (p.52-53); the FY2025 annual moves 4.632 to the GCC, total unchanged.'
+- period: FY2024
+  segment: GCC (FY2025-annual basis)
+  basis: geographic
+  revenue: 149.679052
+  profit: 20.257811
+  unit: SAR m
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 52
+- period: FY2025
+  segment: Saudi Arabia
+  basis: geographic
+  revenue: 875.837405
+  profit: 173.372582
+  unit: SAR m
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 52
+  quote: Revenue 875,837,405 227,664,752 1,103,502,157
+- period: FY2025
+  segment: GCC
+  basis: geographic
+  revenue: 227.664752
+  profit: 44.232924
+  unit: SAR m
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 52
+- period: 9M2025
+  segment: Saudi Arabia
+  basis: geographic
+  revenue: 715.198159
+  profit: 146.63506
+  unit: SAR m
+  source: 4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf
+  page: 18
+  quote: Kingdom of Saudi Arabia 736,116,420 715,198,159
+- period: 9M2025
+  segment: GCC
+  basis: geographic
+  revenue: 136.073746
+  profit: 28.702782
+  unit: SAR m
+  source: 4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf
+  page: 18
+- period: 9M2026
+  segment: Saudi Arabia
+  basis: geographic
+  revenue: 736.11642
+  profit: 152.046965
+  unit: SAR m
+  source: 4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf
+  page: 18
+- period: 9M2026
+  segment: GCC
+  basis: geographic
+  revenue: 212.482898
+  profit: 30.157836
+  unit: SAR m
+  source: 4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf
+  page: 18
+  quote: GCC 212,482,898 136,073,746
+revenue_drivers:
+- period: FY2023
+  driver: Gross sales before discounts
+  value: 1384.527459
+  unit: SAR m
+  source: 4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf
+  page: 44
+  quote: Sales 1,691,311,279 1,384,527,459
+  prior_year_value: 1078.3843
+  note: FY2022 1,078.384 (FY2023 annual p.31). FY2023 first reported 1,386.391.
+- period: FY2023
+  driver: Sales discounts
+  value: 619.368254
+  unit: SAR m
+  source: 4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf
+  page: 44
+  quote: Sales discount (777,182,307) (619,368,254)
+  prior_year_value: 490.00156
+  note: 44.7% of gross sales (FY2022 45.4%), we calculate.
+- period: FY2024
+  driver: Gross sales before discounts
+  value: 1691.311279
+  unit: SAR m
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 45
+  quote: Sales 2,159,470,906 1,691,311,279
+  prior_year_value: 1384.527459
+  note: +22.2%, we calculate.
+- period: FY2024
+  driver: Sales discounts
+  value: 777.182307
+  unit: SAR m
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 45
+  quote: Sales discount (1,065,138,923) (777,182,307)
+  prior_year_value: 619.368254
+  note: 46.0% of gross sales, we calculate.
+- period: FY2025
+  driver: Gross sales before discounts
+  value: 2159.470906
+  unit: SAR m
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 45
+  quote: Sales 2,159,470,906 1,691,311,279
+  prior_year_value: 1691.311279
+  note: +27.7%, we calculate.
+- period: FY2025
+  driver: Sales discounts
+  value: 1065.138923
+  unit: SAR m
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 45
+  quote: Sales discount (1,065,138,923) (777,182,307)
+  prior_year_value: 777.182307
+  note: +37.1%; 49.3% of gross sales, we calculate. The filings give no reason for the higher discount ratio.
+- period: FY2025
+  driver: Services revenue (inside revenue)
+  value: 9.170174
+  unit: SAR m
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 45
+  quote: Services revenue 9,170,174 11,873,032
+  prior_year_value: 11.873032
+  note: FY2023 7.298 (FY2024 annual p.44); services to affiliates (Reef, Aromatic, Emma) 12.8+0.45+0.40 in FY2024 (FY2024 annual p.39).
+- period: 9M2026
+  driver: Gross sales before discounts
+  value: 1831.084149
+  unit: SAR m
+  source: 4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf
+  page: 17
+  quote: Sales 549,049,796 474,463,544 1,831,084,149 1,659,271,208
+  prior_year_value: 1659.271208
+  note: +10.4%, we calculate.
+- period: 9M2026
+  driver: Sales discounts
+  value: 888.935187
+  unit: SAR m
+  source: 4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf
+  page: 17
+  quote: Sales discount (257,787,096) (243,991,323) (888,935,187) (815,236,396)
+  prior_year_value: 815.236396
+  note: 48.5% of gross sales (9M2025 49.1%), we calculate.
+- period: FY2023
+  driver: E-commerce and other channels (Saudi Arabia)
+  value: 40.528121
+  unit: SAR m
+  source: 4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf
+  page: 53
+  quote: E-Commerce and other channels 72,984,317 40,528,121
+  prior_year_value: 28.933818
+  note: Called 'Store and other channels' in the FY2023 annual (p.36); FY2021 36.600 (FY2022 annual p.35).
+- period: FY2024
+  driver: E-commerce and other channels (Saudi Arabia)
+  value: 72.984317
+  unit: SAR m
+  source: 4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf
+  page: 53
+  quote: E-Commerce and other channels 72,984,317 40,528,121
+  prior_year_value: 40.528121
+  note: +80.1%, we calculate. No channel split in the FY2025 annual.
+- period: 9M2025
+  driver: E-commerce and other (Saudi Arabia)
+  value: 86.976243
+  unit: SAR m
+  source: 4165_ALMAJED_OUD/2025_Q3_filed2025-11-02.pdf
+  page: 17
+  quote: E-Commerce & Other - Kingdom of Saudi Arabia 86,976,243 56,059,372
+  prior_year_value: 56.059372
+  note: +55.2%, we calculate. Not shown in the 2026 interims.
+- period: FY2024
+  driver: 'Sales by Saudi region: Central 228.1, Western 208.9, Southern 112.8, Eastern 81.5, Northern 41.9, Al-Qassim 34.8'
+  value: 228.092483
+  unit: SAR m
+  source: 4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf
+  page: 53
+  quote: Central Region 228,092,483 201,717,454
+  prior_year_value: 201.717454
+  note: 'Value = Central region. FY2023 on the same basis: Western 193.8, Southern 105.0, Eastern 76.4, Northern 39.4, Al-Qassim 35.5. Not given for FY2025.'
+- period: 9M2026
+  driver: Seasonality named by the company
+  value: null
+  unit: null
+  source: 4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf
+  page: 17
+  quote: revenues typically rising during the Ramadan, Hajj, National Day and year-end seasons of every year
+  note: No quantification.
+one_offs:
+- period: FY2022
+  item: Lease concessions [O-4165-01]
+  amount: 0.263582
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf
+  page: 33
+  quote: Lease concessions (Note 6.2) 1,519,410 263,582
+- period: FY2022
+  item: Loss on disposal of property and equipment [O-4165-02]
+  amount: 1.190549
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf
+  page: 33
+  quote: Losses on disposal of assets (467,653) (1,190,549)
+  note: FY2022 annual printed 0.897 (p.32).
+- period: FY2022
+  item: Gain on disposal of leases [O-4165-03]
+  amount: 0.025913
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf
+  page: 33
+  quote: Gains on adjustment and disposal of leases 3,242,510 25,913
+- period: FY2023
+  item: Lease concessions [O-4165-04]
+  amount: 1.51941
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf
+  page: 46
+  quote: Lease concessions (Note 6.2) 1,475,000 1,519,410
+- period: FY2023
+  item: Loss on disposal of property and equipment [O-4165-05]
+  amount: 0.467653
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf
+  page: 46
+  quote: Losses on disposal of assets (1,001,463) (467,653)
+- period: FY2023
+  item: Gain on adjustment and disposal of leases [O-4165-06]
+  amount: 3.24251
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf
+  page: 46
+  quote: Gains on adjustment and disposal of leases 106,632 3,242,510
+  note: Of which 1.453 from lease amendments (FY2023 annual p.24).
+- period: FY2023
+  item: IPO and listing costs charged to G&A [O-4165-07]
+  amount: 4.530632
+  unit: SAR m
+  pnl_line: General and administrative expenses
+  recurring: false
+  source: 4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf
+  page: 45
+  quote: Listing costs (Note 27) 5,034,167 4,530,632
+- period: FY2024
+  item: Lease concessions [O-4165-08]
+  amount: 1.475
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 47
+  quote: Lease concessions (Note 6.2) 1,385,451 1,475,000
+- period: FY2024
+  item: Loss on disposal of property, plant and equipment [O-4165-09]
+  amount: 0.667
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 47
+  quote: Loss on disposal of Property, Plant and Equipment (345,102) (667,000)
+- period: FY2024
+  item: Loss on disposal of intangible assets [O-4165-10]
+  amount: 0.334463
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 47
+  quote: Losses on disposal of intangible assets - (334,463)
+- period: FY2024
+  item: Gain on modification and disposals of leases [O-4165-11]
+  amount: 0.106632
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 47
+  quote: Gain on modification and disposals of leases 1,045,064 106,632
+- period: FY2024
+  item: IPO and listing costs charged to G&A [O-4165-12]
+  amount: 5.034167
+  unit: SAR m
+  pnl_line: General and administrative expenses
+  recurring: false
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 46
+  quote: Listing costs (Note 26) - 5,034,167
+  note: 'Note 26 (p.47-48): 0.030 listing expenses + 5.004 (70% of joint IPO and listing costs).'
+- period: FY2025
+  item: Lease concessions [O-4165-13]
+  amount: 1.385451
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 47
+  quote: Lease concessions (Note 6.2) 1,385,451 1,475,000
+- period: FY2025
+  item: Loss on disposal of property, plant and equipment [O-4165-14]
+  amount: 0.345102
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 47
+  quote: Loss on disposal of Property, Plant and Equipment (345,102) (667,000)
+- period: FY2025
+  item: Gain on modification and disposals of leases [O-4165-15]
+  amount: 1.045064
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 47
+  quote: Gain on modification and disposals of leases 1,045,064 106,632
+- period: 9M2025
+  item: Lease concession [O-4165-16]
+  amount: 1.332915
+  unit: SAR m
+  pnl_line: Other income (cash-flow adjustment)
+  recurring: false
+  source: 4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf
+  page: 7
+  quote: Lease concession (286,171) (1,332,915)
+- period: 9M2025
+  item: Loss on disposal of property, plant and equipment [O-4165-17]
+  amount: 0.077303
+  unit: SAR m
+  pnl_line: Other income (cash-flow adjustment)
+  recurring: false
+  source: 4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf
+  page: 7
+  quote: Loss on disposal of property, plant and equipment 91,532 77,303
+- period: 9M2025
+  item: Gain on disposal of leases [O-4165-18]
+  amount: 0.172343
+  unit: SAR m
+  pnl_line: Other income (cash-flow adjustment)
+  recurring: false
+  source: 4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf
+  page: 7
+  quote: Gain on disposal of leases (995,443) (172,343)
+- period: 9M2026
+  item: Lease concession [O-4165-19]
+  amount: 0.286171
+  unit: SAR m
+  pnl_line: Other income (cash-flow adjustment)
+  recurring: false
+  source: 4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf
+  page: 7
+  quote: Lease concession (286,171) (1,332,915)
+- period: 9M2026
+  item: Loss on disposal of property, plant and equipment [O-4165-20]
+  amount: 0.091532
+  unit: SAR m
+  pnl_line: Other income (cash-flow adjustment)
+  recurring: false
+  source: 4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf
+  page: 7
+  quote: Loss on disposal of property, plant and equipment 91,532 77,303
+- period: 9M2026
+  item: Gain on disposal of leases [O-4165-21]
+  amount: 0.995443
+  unit: SAR m
+  pnl_line: Other income (cash-flow adjustment)
+  recurring: false
+  source: 4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf
+  page: 7
+  quote: Gain on disposal of leases (995,443) (172,343)
+restatements:
+- period_restated: 9M2025
+  item: Cost of revenue (operating costs moved to selling and marketing)
+  from: 290.252049
+  to: 263.779146
+  unit: SAR m
+  reason: 'Reclassification in the 2026 Q3 interim (note 22): 26,472,903 moved from cost of revenue to selling and marketing (S&M 328,967,494 to 355,440,397); gross profit 561.020 to 587.493; no effect
+    on profit, equity or cash flow. Q3 2025 alone: 10,284,373. FY2022-FY2025 are not re-presented.'
+  source: 4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf
+  page: 19
+  quote: Cost of Revenue (290,252,049) 26,472,903 (263,779,146)
+- period_restated: FY2023
+  item: Total equity at 31 December 2023 (dividend of 50.0 approved 28 December 2023 recorded as a liability)
+  from: 427.260776
+  to: 377.260776
+  unit: SAR m
+  reason: 'FY2024 annual note 34: retained earnings 134.058 to 84.058; due from related parties 4.210 to 2.268 (-1.942, IPO and listing fees charged to shareholders); due to related parties nil to 48.058.
+    The dividend was paid on 1 April 2024, cancelled by the Board on 28 July 2024 and refunded the same day.'
+  source: 4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf
+  page: 53
+  quote: restated the comparative figures to reflect the impact of the dividend distribution approved by the Board of Directors on December 28, 2023
+- period_restated: FY2023
+  item: Revenue (services and other income reclassified into sales)
+  from: 767.023097
+  to: 772.457166
+  unit: SAR m
+  reason: 'FY2024 annual note 35: sales +5,434,069, cost of sales +3,206,297, selling and marketing -1,863,892, other income -4,091,664; profit unchanged. FY2022 not re-presented.'
+  source: 4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf
+  page: 54
+  quote: Sales 767,023,097 5,434,069 772,457,166
+- period_restated: FY2022
+  item: Cash at bank (reclassified from prepayments)
+  from: 21.879717
+  to: 22.757685
+  unit: SAR m
+  reason: 'FY2023 annual note 32: 877,968 moved from prepayments and other debit balances to cash at bank.'
+  source: 4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf
+  page: 37
+  quote: Cash at bank 21,879,717 877,968 22,757,685
+- period_restated: FY2022
+  item: Losses on disposal of assets within other income
+  from: 0.897046
+  to: 1.190549
+  unit: SAR m
+  reason: Re-presented in the FY2023 annual (other income note 24) with others 0.987 to 1.282 and lease gains 0.027 to 0.026; total other income 2.860 unchanged. No note explains it.
+  source: 4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf
+  page: 33
+  quote: Losses on disposal of assets (467,653) (1,190,549)
+significant_events:
+- date: '2022-04-18'
+  event: Share capital raised from SAR 50m to SAR 250m by capitalising SAR 200m of retained earnings
+  financial_effect: 200.0
+  source: 4165_ALMAJED_OUD/2022_Annual_filed2024-10-01.pdf
+  page: 30
+  quote: the shareholders decided to increase the capital from 50,000,000 SR to 250,000,000 SR
+- date: '2022'
+  event: 'Dividends of SAR 98.0m paid to the partners (FY2021: 118.0)'
+  financial_effect: 98.0
+  source: 4165_ALMAJED_OUD/2022_Annual_filed2024-10-01.pdf
+  page: 7
+  quote: Dividends paid (Note 25) - - (98,000,000) - - - (98,000,000)
+- date: '2023-01-15'
+  event: Partners agreed dividends of SAR 6.5m and SAR 33.0m (approved by the general assembly 8 August 2023, paid by 30 September 2023)
+  financial_effect: 39.5
+  source: 4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf
+  page: 36
+  quote: On January 15, 2023, the partners agreed to distribute cash dividends of SAR 6,500,000 and SAR 33,000,000
+- date: '2023-03-21'
+  event: Partners resolved to convert the company from a limited liability company to a Saudi joint stock company (Commercial Register 18 April 2023)
+  financial_effect: null
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 13
+  quote: the partners have unanimously resolved to convert the Company from a Limited Liability Company to a Saudi joint stock Company
+- date: '2023-12-28'
+  event: Board approved a dividend of SAR 50.0m; not recorded in the FY2023 annual as first issued, recorded by restatement in the FY2024 annual; paid 1 April 2024
+  financial_effect: 50.0
+  source: 4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf
+  page: 53
+  quote: dividend distribution approved by the Board of Directors on December 28, 2023, amounting to SAR 50,000,000, which was paid on April 1, 2024
+- date: '2024-05-05'
+  event: Extraordinary general assembly transferred the statutory reserve of SAR 42.4m to retained earnings
+  financial_effect: 42.402397
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 44
+  quote: transfer of the statutory reserve balance amounting to 42,402,397 to retained earnings.
+- date: '2024-05-28'
+  event: Board approved a dividend of SAR 125.0m (SAR 5 a share), paid in full in 2024
+  financial_effect: 125.0
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 51
+  quote: totaling 125 million at 5 per share, paid in full during the year.
+- date: '2024-06-03'
+  event: Capital Market Authority approved the registration and offer of 7,500,000 shares (30%)
+  financial_effect: null
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 13
+  quote: approved the company's request to register its shares and proceed with a public offering of 7,500,000 shares, representing 30%
+- date: '2024-07-28'
+  event: Board cancelled the SAR 50.0m dividend approved on 28 December 2023 and paid on 1 April 2024; shareholders repaid SAR 50.0m on 28 July 2024
+  financial_effect: 50.0
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 51
+  quote: a resolution was issued by the board of directors to cancel the approved dividends at the meeting held on 28 December 2023
+  note: 'FY2024 cash flow: due to related parties -48.06 in operating activities; reversal of dividends +50.0 in financing (FY2024 annual p.11).'
+- date: '2024-10-07'
+  event: Listing completed on the Saudi Exchange (sale of 30% existing shares, no new shares). IPO costs of SAR 17.49m borne by the selling shareholders; company share charged to P&L 4.53 (FY2023) and 5.03
+    (FY2024); 9.56 reimbursed and credited to retained earnings
+  financial_effect: 17.486568
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 47
+  quote: On 7 October 2024, the process of listing the Group's shares in the Capital Market was completed, and all the shares offered were subscribed.
+- date: 2024-11
+  event: Qatar subsidiary set up (100%)
+  financial_effect: null
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 14
+  quote: Qatar 15/05/1446 (H) 206543 Al-Majed for Oud Company
+- date: '2025-03-05'
+  event: Board recommended a FY2024 dividend of SAR 100m (SAR 4 a share); approved by the general assembly 5 May 2025 and paid
+  financial_effect: 100.0
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 51
+  quote: totaling 100 million at 4 per share, paid in full during the year.
+- date: '2025-10-16'
+  event: Approval from a local bank of Sharia-compliant facilities of SAR 200m for working capital, unused at approval of the 9M2025 interim
+  financial_effect: 200.0
+  source: 4165_ALMAJED_OUD/2025_Q3_filed2025-11-02.pdf
+  page: 19
+  quote: the Company obtained approval from a local bank for Shariah-compliant banking facilities with a limit of 200 million
+- date: '2025-10-26'
+  event: Board approved a new branch in the Abu Dhabi Global Market (registered 26/06/1447H)
+  financial_effect: null
+  source: 4165_ALMAJED_OUD/2025_Q3_filed2025-11-02.pdf
+  page: 19
+  quote: the Group's Board of Directors approved the establishment of a new branch of the Group in the Abu Dhabi Global Market.
+- date: '2025-12-30'
+  event: Memorandum of understanding to acquire the whole share capital of Al-Safa Pharmaceuticals and Medical Supplies Group Limited
+  financial_effect: null
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 52
+  quote: for the potential acquisition of the entire share capital of Al-safa pharmaceuticals and Medical Supplies Group Limited.
+- date: '2026-05-11'
+  event: General assembly approved a dividend of SAR 100m (SAR 4 a share), paid
+  financial_effect: 100.0
+  source: 4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf
+  page: 19
+  quote: On 11 May 2026, the Ordinary General Assembly approved the Board of Directors' recommendation
+- date: '2026-06-10'
+  event: New subsidiaries in the UAE (holding, 10 June 2026) and the USA (20 July 2026); UK subsidiary on 26 October 2026; none trading significantly
+  financial_effect: null
+  source: 4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf
+  page: 9
+  quote: Neither subsidiary had commenced significant operations as of 30 September 2026.
+audit_opinion:
+- period: FY2022
+  opinion: Unmodified (Dr. Mohamed Al-Amri & Co., BDO); no key audit matters section
+  emphasis_of_matter: null
+  source: 4165_ALMAJED_OUD/2022_Annual_filed2024-10-01.pdf
+  page: 3
+- period: FY2023
+  opinion: Unmodified (Dr. Mohamed Al-Amri & Co., BDO); no key audit matters section
+  emphasis_of_matter: null
+  source: 4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf
+  page: 3
+- period: FY2024
+  opinion: 'Unmodified (Dr. Mohamed Al-Amri & Co., BDO); key audit matter: revenue recognition'
+  emphasis_of_matter: null
+  source: 4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf
+  page: 3
+  note: The report does not comment on the note 34 restatement of FY2023.
+- period: FY2025
+  opinion: 'Unmodified (Dr. Mohamed Al-Amri & Co., BDO); key audit matter: revenue recognition'
+  emphasis_of_matter: null
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 3
+- period: 9M2025
+  opinion: Review conclusion unmodified (Dr. Mohamed Al-Amri & Co., BDO)
+  emphasis_of_matter: null
+  source: 4165_ALMAJED_OUD/2025_Q3_filed2025-11-02.pdf
+  page: 3
+- period: 9M2026
+  opinion: Review conclusion unmodified (Dr. Mohamed Al-Amri & Co., BDO)
+  emphasis_of_matter: null
+  source: 4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf
+  page: 3
+kpis_in_filings:
+- period: FY2022-9M2026
+  kpi: Store count, store openings, selling area, like-for-like sales
+  value: null
+  unit: null
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 13
+  note: 'status: not found. No directors'' report or management discussion is in the archive; the financial statements list commercial registrations, not stores.'
+- period: FY2025
+  kpi: Short-term and low-value rent outside IFRS 16 (S&M "Rentals", inside EBITDA)
+  value: 26.666246
+  unit: SAR m
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 46
+  quote: Rentals 26,666,246 22,674,138
+  note: FY2022 7.873, FY2023 11.280 (FY2023 annual p.32), FY2024 22.674.
+- period: FY2025
+  kpi: Advertising and marketing expense
+  value: 86.910061
+  unit: SAR m
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 46
+  quote: Advertising and marketing 86,910,061 86,982,698
+  note: FY2022 31.020, FY2023 62.568 (FY2024 annual p.45; 64.431 first reported).
+- period: FY2025
+  kpi: Staff costs in selling and marketing
+  value: 153.869624
+  unit: SAR m
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 46
+  quote: Staff Costs 153,869,624 131,196,275
+  note: G&A staff costs 42.826 (28.834); cost-of-revenue staff costs 25.669 (19.693).
+- period: FY2025
+  kpi: Right-of-use asset additions
+  value: 80.46168
+  unit: SAR m
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 36
+  quote: Additions during the year 80,461,680 104,993,557
+  note: FY2023 77.425 (FY2024 annual p.35); 9M2026 118.308, 9M2025 55.5 (2026 Q3 p.12).
+- period: FY2025
+  kpi: Murabaha deposits within cash (return 4.90%-5.00%)
+  value: 70.0
+  unit: SAR m
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 42
+  quote: Bank Murabaha short-term deposit (*) 70,000,000 -
+  note: '30 Sep 2025: 172.0 at 5.40%-5.95% (2025 Q3 p.14); 30 Sep 2026: 0.10 (2026 Q3 p.14). No investment-fund units at any balance-sheet date.'
+- period: 9M2026
+  kpi: Key management compensation
+  value: 20.195912
+  unit: SAR m
+  source: 4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf
+  page: 14
+  note: 9M2025 11.421; FY2025 17.316, FY2024 11.244 (FY2025 annual p.42).
+special_extractions:
+- item: Lease payments (principal and interest) against operating cash flow; free cash flow after lease payments, we calculate
+  period: FY2022-9M2026
+  unit: SAR m
+  values:
+    FY2022: paid 63.37 (interest 7.06, principal 56.31), 26.8% of CFO, FCF after leases 113.93
+    FY2023: paid 83.92 (interest 9.80, principal 74.13), 49.6% of CFO, FCF after leases 27.16
+    FY2024: paid 95.96 (interest 12.02, principal 83.94), 43.5% of CFO, FCF after leases 81.69
+    FY2025: paid 103.90 (interest 13.87, principal 90.04), 23.7% of CFO, FCF after leases 300.04
+    9M2025: paid 82.63 (interest 10.57, principal 72.06), 22.1% of CFO, FCF after leases 265.88
+    9M2026: paid 103.94 (interest 11.46, principal 92.48), 27.4% of CFO, FCF after leases 243.17
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 36
+  quote: Payments made during the year (103,903,243) (95,958,563)
+  note: Payments from lease note 6.2 (FY2023 annual p.24, FY2024 annual p.35, FY2025 annual p.36-37) and the 2026 Q3 cash flow (p.8) and note 6 (p.13); interest = lease interest in finance costs.
+- item: FY2024 operating cash flow includes the payment of the SAR 50.0m dividend (net 48.06 through due to related parties); the refund of 50.0 is in financing
+  period: FY2024
+  amount: -48.058382
+  unit: SAR m
+  source: 4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf
+  page: 11
+  quote: Due to related parties (48,058,382) (27,667,849)
+  note: CFO excluding the payment 268.69 and FCF excluding it 225.71, we calculate. FY2023 CFO includes -27.67 repaid to the affiliate Khalta for Perfumes (balance at end-2022, outside DEBT).
+- item: 'Finance income FY2025: Murabaha deposit and investment funds interest income kept whole as FIN_INC'
+  period: FY2025
+  amount: 4.834672
+  unit: SAR m
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 47
+  quote: Murabaha deposit and investment funds interest income 4,834,672 819,375
+  note: 'No split between deposits and funds is given; no fund units are held at 31 Mar, 30 Jun, 30 Sep or 31 Dec 2025 (cash notes of the 2025 interims and FY2025 annual p.42; note 27 p.48: all financial
+    assets at amortised cost). Interim cash flows call it deposit interest. Kept whole, no patch.'
+- item: Due to affiliate Khalta for Perfumes at 31 December 2022 (outside DEBT), repaid in 2023
+  period: FY2022
+  amount: 27.667849
+  unit: SAR m
+  source: 4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf
+  page: 5
+  quote: Due to related parties 11 - 27,667,849
+  note: Settled in 2023 through debt repaid on Khalta's behalf (26.42), zakat paid on its behalf (0.92) and shared expenses (0.34) (FY2023 annual p.27-28; FY2024 annual p.39). The FY2023 annual also lists
+    'repayment of debt' of 29.23 with Khalta in 2022.
+- item: Dividends paid in cash
+  period: FY2021-9M2026
+  unit: SAR m
+  values:
+    FY2021: 118.0
+    FY2022: 98.0
+    FY2023: 39.5
+    FY2024: 125.0 (plus 50.0 paid 1 April 2024 and refunded 28 July 2024)
+    FY2025: 100.0
+    9M2025: 100.0
+    9M2026: 100.0
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 12
+  quote: Dividends Paid 30 (100,000,000) (125,000,000)
+  note: FY2021-FY2023 from the FY2022 and FY2023 annual cash flows (p.8 and p.8); 9M from the 2026 Q3 cash flow (p.8).
+open_questions:
+- question: The filings do not explain the lease concessions (1.52, 1.48, 1.39 in FY2023-FY2025, 0.29 in 9M2026) credited to other income against lease liabilities; we treat them as lease-modification gains
+    (one-offs). If they were recurring negotiated rent reductions, EBITDA excluding one-offs would be higher by these amounts.
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 36
+- question: 9M2026 other income (14.05 against 5.04) includes deposit returns of 9.39 and "withholding tax refunds under double taxation agreements" that are not quantified; the refunds could be a prior-period
+    item but cannot be separated.
+  source: 4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf
+  page: 17
+- question: General and administrative expenses rose 47.4% in 9M2026 (58.94 against 39.98; Q3 alone 28.22 against 15.46); the interim gives no reason. Key management compensation rose to 20.20 (11.42).
+  source: 4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf
+  page: 5
+- question: Is FY2023 'services revenue' (7.30, moved into revenue) the same income as 'revenue from operating for others' (2.30 in FY2022 other income)? The note 35 reclassification does not say, so the
+    FY2022 base is left as reported.
+  source: 4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf
+  page: 54
+- question: Kuwait branch sales (the only non-dollar-pegged currency) are not split from GCC sales, so the FX effect is not determinable.
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 52
+- question: No store count or new-store revenue is disclosed, so like-for-like growth cannot be separated from new outlets.
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 13
+- question: FY2025 gross profit on the new 2026 basis (operating costs moved from cost of revenue to selling and marketing) is not published; FY2022-FY2025 gross margins are not comparable with the 9M2025
+    and 9M2026 margins.
+  source: 4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf
+  page: 19
+- question: Status of the Al-Safa Pharmaceuticals acquisition after the 30 December 2025 memorandum is not reported in the 2026 interims.
+  source: 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf
+  page: 52

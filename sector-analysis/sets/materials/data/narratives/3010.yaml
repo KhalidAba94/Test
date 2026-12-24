@@ -1,0 +1,243 @@
+ticker: '3010'
+headline: Revenue fell from SAR 971m in FY2022 to SAR 858m in FY2024, then rose 23.8% to SAR 1,062m in FY2025 as Jordan sales jumped 46.0%; attributable profit
+  stayed between SAR 140m and SAR 181m and ROE between 5.4% and 6.7%. In 9M 2026 revenue fell 7.2% and EBITDA 19.7% after a weak third quarter, but attributable
+  profit rose 8.0% to SAR 118m on lower depreciation and tax and a SAR 12.5m gain on selling most of the Ready Mix associate.
+lfl_basis:
+  definition_used: 'Standard bridge on IFRS revenue. The group (Arabian Cement and Qatrana Cement in Jordan) had the same consolidated perimeter throughout;
+    the Ready Mix associate (discontinued from FY2025, mostly sold in July 2026) and the 9.4% Qatrana minority purchase do not change revenue, so perimeter is
+    none identified. Jordan revenue is in dinars pegged to the US dollar: FX none identified. No hyperinflation and no revenue restatement. Organic growth therefore
+    equals reported growth (-9.8%, -2.0%, +23.8%, -7.2%). Cement price changes are part of like-for-like growth; the filings give no tonnes or prices.'
+  perimeter_changes:
+  - event: Ready Mix Concrete and Construction Supplies (36.67% associate) classified as discontinued; 29.2% sold to Al Hijaz Cement for SAR 50m and 7.41% swapped
+      for Qatrana shares
+    date: 2025-12-29; 2026-07-22
+    effect: 'associate: no revenue effect; FY2024 and 9M2025 share of results re-presented; gain SAR 12.5m in discontinued operations'
+    source: 3010_ACC/2025_Annual_filed2026-02-23.pdf p.45; 3010_ACC/2026_Q3_filed2026-10-29.pdf p.22
+  - event: Qatrana stake raised from 86.74% to 96.14% (purchase from minority shareholders)
+    date: '2026-07-22'
+    effect: no change of control; SAR 21.3m credited to equity; SAR 33.0m cash paid (outside capex)
+    source: 3010_ACC/2026_Q3_filed2026-10-29.pdf p.10, p.22
+  capacity_changes:
+  - event: No new kiln or line; projects in progress mainly improve the efficiency of production lines
+    date: 2025-2026
+    effect: SAR 83m at FY2025, SAR 111m at 30 September 2026; capacity not printed
+    source: 3010_ACC/2026_Q3_filed2026-10-29.pdf p.19
+  fx_exposure: Jordan revenue was SAR 283m-412m a year (31.5% to 39.4% of revenue across the periods, we calculate) in dinars pegged to the US dollar; the company
+    reports no significant FX exposure. FX step none identified.
+  price_volume_support: 'Partial: revenue is split Saudi Arabia / Jordan only; the company sells cement and clinker through distributors and gives no tonnes,
+    capacity or prices, so price and volume cannot be separated.'
+  confidence: High for perimeter, FX, hyperinflation and accounting; new capacity and price/volume not determinable.
+  uncertain: Whether the FY2025 Jordan revenue jump and the third-quarter 2026 fall came from volumes or prices.
+price_volume:
+- period: FY2023 vs FY2022
+  text: 'Revenue fell 9.8% to SAR 876m: Saudi Arabia -16.5% to SAR 555m, Jordan +4.9% to SAR 320m. No tonnes or prices are given.'
+  basis: disclosed (geographic split); price/volume not determinable
+  confidence: High for the amounts
+  source: 3010_ACC/2023_Annual_filed2024-03-14.pdf p.52; 3010_ACC/2024_Annual_filed2025-02-25.pdf p.51
+  refs:
+  - 3010-FY2023-REV
+  - 3010-FY2022-REV
+- period: FY2024 vs FY2023
+  text: 'Revenue fell 2.0% to SAR 858m: Saudi Arabia +3.6% to SAR 575m, Jordan -11.8% to SAR 283m. No tonnes or prices are given.'
+  basis: disclosed (geographic split); price/volume not determinable
+  confidence: High for the amounts
+  source: 3010_ACC/2024_Annual_filed2025-02-25.pdf p.51; 3010_ACC/2025_Annual_filed2026-02-23.pdf p.53
+  refs:
+  - 3010-FY2024-REV
+  - 3010-FY2023-REV
+- period: FY2025 vs FY2024
+  text: 'Revenue rose 23.8% to SAR 1,062m: Saudi Arabia +12.9% to SAR 650m, Jordan +46.0% to SAR 412m. No tonnes or prices are given.'
+  basis: disclosed (geographic split); price/volume not determinable
+  confidence: High for the amounts
+  source: 3010_ACC/2025_Annual_filed2026-02-23.pdf p.53
+  refs:
+  - 3010-FY2025-REV
+  - 3010-FY2024-REV
+- period: 9M2026 vs 9M2025
+  text: 'Revenue fell 7.2% to SAR 709m: Saudi Arabia -11.5% to SAR 429m, Jordan +0.3% to SAR 280m. No tonnes or prices are given. Third-quarter revenue fell
+    21.6% to SAR 230m (SAR 293m).'
+  basis: disclosed (geographic split); price/volume not determinable
+  confidence: High for the amounts
+  source: 3010_ACC/2026_Q3_filed2026-10-29.pdf p.6, p.19
+  refs:
+  - 3010-9M2026-REV
+  - 3010-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: Revenue fell 9.8% to SAR 876m as Saudi sales fell 16.5%. Gross profit fell 24.6% to SAR 207m; gross margin 23.6% (28.3%). A SAR 17.5m reversal of
+      the Qatrana impairment is inside our operating income but excluded from EBITDA (IMPAIR_CF); the only one-off is a SAR 0.1m disposal gain. Our operating
+      income was SAR 165m, operating margin 18.9%; EBITDA SAR 298m (-15.2%), EBITDA margin 34.0%. Finance cost fell to SAR 13.6m. Attributable profit fell 22.9%
+      to SAR 140m; net margin 15.9%, ROE 5.4%. Operating cash flow SAR 239m; capex SAR 17.4m.
+    source: 3010_ACC/2023_Annual_filed2024-03-14.pdf p.10 (P&L), p.14 (cash flow), p.39 (impairment reversal), p.52 (revenue)
+    refs:
+    - 3010-FY2023-REV
+    - 3010-FY2023-GP
+    - 3010-FY2023-IMPAIR_CF
+    - 3010-FY2023-OPINC
+    - 3010-FY2023-EBITDA_C
+    - 3010-FY2023-FIN_COST
+    - 3010-FY2023-NI_ATTR
+    - 3010-FY2023-CFO
+    - 3010-FY2023-CAPEX
+    - 3010-FY2022-GP
+    - 3010-FY2022-EBITDA_C
+    - 3010-FY2022-NI_ATTR
+  - period: FY2024
+    driver: Revenue fell 2.0% to SAR 858m (Saudi Arabia +3.6%, Jordan -11.8%), but cost of revenue fell 7.7% to SAR 617m, so gross profit rose 16.1% to SAR 240m;
+      gross margin 28.0%. Our operating income rose 12.7% to SAR 186m, operating margin 21.7%; EBITDA SAR 346m (+16.4%), EBITDA margin 40.4% (FY2023 EBITDA excludes
+      the impairment reversal). The only one-off is a SAR 0.1m disposal gain. Finance cost fell to SAR 8.6m as loans were repaid. Attributable profit rose 14.7%
+      to SAR 160m; net margin 18.7%, ROE 6.2%. Operating cash flow fell to SAR 164m as inventories rose by SAR 174m; capex SAR 31.5m.
+    source: 3010_ACC/2025_Annual_filed2026-02-23.pdf p.10 (P&L, FY2024 re-presented), p.14 (cash flow), p.53 (revenue); 3010_ACC/2024_Annual_filed2025-02-25.pdf
+      p.10, p.51
+    refs:
+    - 3010-FY2024-REV
+    - 3010-FY2024-COGS
+    - 3010-FY2024-GP
+    - 3010-FY2024-OPINC
+    - 3010-FY2024-EBITDA_C
+    - 3010-FY2024-FIN_COST
+    - 3010-FY2024-NI_ATTR
+    - 3010-FY2024-CFO
+    - 3010-FY2024-CAPEX
+    - 3010-FY2023-COGS
+    - 3010-FY2023-EBITDA_C
+  - period: FY2025
+    driver: 'Revenue rose 23.8% to SAR 1,062m: Jordan +46.0%, Saudi Arabia +12.9%. Cost of revenue rose faster (+30.6% to SAR 806m; raw materials SAR 427m against
+      SAR 364m), so gross profit rose only 6.4% to SAR 256m; gross margin 24.1%. Depreciation fell to SAR 149m (SAR 160m), SAR 12m of it from longer useful lives.
+      Selling and distribution expenses rose to SAR 14.5m (SAR 10.2m). Other income was SAR 16.1m (rent SAR 10.0m, FX loss SAR 1.6m); the only one-off is a SAR
+      0.04m disposal gain. Our operating income rose 7.5% to SAR 200m, operating margin 18.8%; EBITDA SAR 349m (+0.8%), EBITDA margin 32.9%. Income tax rose
+      to SAR 17.8m (SAR 8.2m), including a SAR 9.5m provision after the Jordan tax ruling. Attributable profit rose 3.1% to SAR 165m; net margin 15.5%, ROE 6.4%.
+      Operating cash flow SAR 254m; capex SAR 95.0m; Qatrana repaid SAR 67.5m of loans, leaving debt of SAR 19.4m and net cash of SAR 90.6m.'
+    source: 3010_ACC/2025_Annual_filed2026-02-23.pdf p.10 (P&L), p.14-15 (cash flow), p.20 (useful lives), p.47 (loans), p.51-52 (tax), p.53-56 (revenue, costs,
+      segments, other income)
+    refs:
+    - 3010-FY2025-REV
+    - 3010-FY2025-COGS
+    - 3010-FY2025-GP
+    - 3010-FY2025-DA_CF
+    - 3010-FY2025-OPINC
+    - 3010-FY2025-EBITDA_C
+    - 3010-FY2025-NI_ATTR
+    - 3010-FY2025-CFO
+    - 3010-FY2025-CAPEX
+    - 3010-FY2025-DEBT
+    - 3010-FY2025-NET_DEBT
+    - 3010-FY2024-COGS
+    - 3010-FY2024-DA_CF
+    - 3010-FY2024-EBITDA_C
+  - period: 9M2026
+    driver: 'Revenue fell 7.2% to SAR 709m: Saudi sales fell 11.5% while Jordan was flat; third-quarter revenue fell 21.6% and third-quarter gross profit to
+      SAR 33.4m (SAR 87.6m), with no explanation. Gross profit for the nine months fell 4.0% to SAR 166m; gross margin 23.4% (22.6%), helped by lower depreciation
+      (SAR 83.9m against SAR 120m). Other revenues fell to SAR 8.9m (SAR 16.7m). Our operating income fell 10.9% to SAR 123m, operating margin 17.3%; EBITDA
+      SAR 207m (-19.7%), EBITDA margin 29.2% (33.7%). Zakat and income tax fell to SAR 21.3m (SAR 29.2m), and profit from discontinued operations rose to SAR
+      22.0m (SAR 4.6m) with the SAR 12.5m gain on the Ready Mix sale. Attributable profit rose 8.0% to SAR 118m; net margin 16.7%, ROE 6.1%. Operating cash flow
+      fell to SAR 6.6m (SAR 172m) as inventories rose by SAR 139m; with dividends of SAR 150m and SAR 33.0m paid to Qatrana minorities, short-term loans of SAR
+      125m lifted debt to SAR 153m: net debt SAR 82.5m, net debt / EBITDA 0.3x (annualised).'
+    source: 3010_ACC/2026_Q3_filed2026-10-29.pdf p.6 (P&L), p.10 (cash flow), p.19 (segments), p.22-23 (Ready Mix, Qatrana, loans)
+    refs:
+    - 3010-9M2026-REV
+    - 3010-9M2026-GP
+    - 3010-9M2026-DA_CF
+    - 3010-9M2026-OPINC
+    - 3010-9M2026-EBITDA_C
+    - 3010-9M2026-ZAKAT_TAX
+    - 3010-9M2026-NI_ATTR
+    - 3010-9M2026-CFO
+    - 3010-9M2026-DEBT
+    - 3010-9M2026-NET_DEBT
+    - 3010-9M2025-GP
+    - 3010-9M2025-DA_CF
+    - 3010-9M2025-EBITDA_C
+    - 3010-9M2025-ZAKAT_TAX
+    - 3010-9M2025-CFO
+  one_offs:
+  - item: Gain on disposal of property, plant and equipment and investment property
+    period: FY2022
+    amount_sar_m: 1.111
+    line: Inside other income (cash-flow adjustment; other income note)
+    source: 3010_ACC/2022_Annual_filed2023-03-01.pdf p.13
+    tax_nci: 'Zakat and income-tax effect and the minority share (Qatrana has minority shareholders) are not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of property and equipment
+    period: FY2023
+    amount_sar_m: 0.088
+    line: Inside other income (cash-flow adjustment; other income note)
+    source: 3010_ACC/2023_Annual_filed2024-03-14.pdf p.14
+    tax_nci: 'Zakat and income-tax effect and the minority share (Qatrana has minority shareholders) are not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of property and equipment
+    period: FY2024
+    amount_sar_m: 0.071
+    line: Inside other income (cash-flow adjustment; other income note)
+    source: 3010_ACC/2024_Annual_filed2025-02-25.pdf p.14
+    tax_nci: 'Zakat and income-tax effect and the minority share (Qatrana has minority shareholders) are not disclosed: not determinable, profit kept as reported'
+  - item: Profits on disposal of property, plant and equipment and investment properties
+    period: FY2025
+    amount_sar_m: 0.04
+    line: Inside other income (note 31)
+    source: 3010_ACC/2025_Annual_filed2026-02-23.pdf p.56
+    tax_nci: 'Zakat and income-tax effect and the minority share (Qatrana has minority shareholders) are not disclosed: not determinable, profit kept as reported'
+developments:
+- date: '2023'
+  category: impairment
+  text: Reversed SAR 17.5m of the impairment on Qatrana's plant (remaining impairment SAR 245.2m).
+  source: 3010_ACC/2023_Annual_filed2024-03-14.pdf p.39
+- date: '2025'
+  category: accounting
+  text: Extended the useful lives of plant, installations and power from 20 to 30 years (depreciation SAR 12m lower in FY2025, about SAR 49m a year after).
+  source: 3010_ACC/2025_Annual_filed2026-02-23.pdf p.20
+- date: '2025'
+  category: financing
+  text: Qatrana repaid SAR 67.5m of its bank loan; group debt fell to SAR 19.4m. In 2026 the parent took SAR 125m of short-term loans.
+  source: 3010_ACC/2025_Annual_filed2026-02-23.pdf p.47; 3010_ACC/2026_Q3_filed2026-10-29.pdf p.23
+- date: 2025-2026
+  category: tax
+  text: 'Jordan: after the Court of Cassation ruling (13 February 2025) Qatrana booked a SAR 9.5m income tax provision; the 2021 tax was settled in July 2026
+    and SAR 7.9m of penalties (never booked) were waived.'
+  source: 3010_ACC/2025_Annual_filed2026-02-23.pdf p.52; 3010_ACC/2026_Q3_filed2026-10-29.pdf p.24
+- date: 2025-12-29 / 2026-07-22
+  category: M&A
+  text: 'Decided to exit the Ready Mix associate (36.67%): sold 29.2% to Al Hijaz Cement for SAR 50m (gain SAR 12.5m) and swapped 7.41% for 2,272,727 Qatrana
+    shares, raising the Qatrana stake to 96.14% (SAR 21.3m credited to equity).'
+  source: 3010_ACC/2025_Annual_filed2026-02-23.pdf p.45; 3010_ACC/2026_Q3_filed2026-10-29.pdf p.22
+- date: FY2022-9M2026
+  category: investments
+  text: Holds 1.52% of Southern Province Cement (3050) at FVOCI; its value fell from SAR 109m (FY2022) to SAR 37.6m (30 September 2026); dividends SAR 1.1m-4.3m
+    a year.
+  source: 3010_ACC/2025_Annual_filed2026-02-23.pdf p.42; 3010_ACC/2026_Q3_filed2026-10-29.pdf p.4
+- date: '2025'
+  category: equity
+  text: The extraordinary general assembly (13 July 2025) moved the statutory and general reserves to retained earnings; dividends paid were SAR 146m (FY2024),
+    SAR 123m (FY2025) and SAR 150m (9M 2026).
+  source: 3010_ACC/2025_Annual_filed2026-02-23.pdf p.17, p.53; 3010_ACC/2026_Q3_filed2026-10-29.pdf p.10
+what_it_means:
+  improved: FY2025 revenue reached SAR 1,062m (+23.8%) on Jordan sales, profit has been stable and the Jordanian subsidiary's profit rose to SAR 29.4m in 9M
+    2026 (SAR 6.7m). Debt was low until 2026 (net cash of SAR 90.6m at FY2025).
+  weakened: 'Margins are below FY2022: gross margin 28.3% in FY2022 against 24.1% in FY2025 and 23.4% in 9M 2026. Saudi revenue fell in 9M 2026 and the third
+    quarter was weak; operating cash flow fell to SAR 6.6m as inventories rose, and the group moved to net debt of SAR 82.5m.'
+  why: Higher raw-material costs in FY2025 and weaker Saudi sales in 2026 cut margins; lower depreciation from longer useful lives, lower tax and the Ready Mix
+    gain supported 2026 profit, which therefore overstates the trading trend.
+  uncertain: What caused the third-quarter 2026 drop; how the large inventory build will be used; the Qatrana tax position.
+confidence_overall: Medium
+data_notes:
+- 'Ready Mix Concrete and Construction Supplies (36.67%) is a discontinued operation from the FY2025 annual: FY2024 and 9M2025 were re-presented (share of results
+  12.227 to 4.399 and 5.556 to 0.947; profit before zakat 194.004 to 186.176 and 139.681 to 135.072). FY2022 and FY2023 were not re-presented and still include
+  Ready Mix in share of results. Share of results and PBT move together, so our operating income is unaffected.'
+- 'Finance income: the annual other-income note shows the return on Islamic deposits (SAR 4.0m FY2022, 5.7m FY2023, 4.2m FY2024, 1.2m FY2025), which is FIN_INC
+  and outside our operating income. The interims print only "other revenues, net" with no breakdown, so 9M FIN_INC is blank and 9M operating income includes
+  any deposit return: a basis break between the 9M and full-year figures.'
+- EBITDA excluding one-offs (disposal gains) we calculate as SAR 350m (FY2022), SAR 298m (FY2023), SAR 346m (FY2024) and SAR 349m (FY2025); no one-off is identifiable
+  in 9M2025 or 9M2026.
+- 'FY2023 IMPAIR_CF is the SAR 17.5m reversal of the Qatrana impairment (negative): our operating income includes it, EBITDA does not.'
+- Useful lives of the parent's plant were extended from 20 to 30 years in 2025 (depreciation SAR 12m lower in FY2025, about SAR 49m a year from 2026). EBITDA
+  is unaffected; operating income and profit are higher from 2026 (9M2026 depreciation SAR 83.9m against SAR 119.7m).
+- 'FX differences in other income (losses of SAR 1.4m, 1.4m, 1.3m and 1.6m in FY2022-FY2025) are kept in operating income: the filing does not tie them to financing
+  balances.'
+- 'Inventory provisions are not one-offs: charges of SAR 5.7m (FY2024), 5.2m (FY2025), 2.9m (9M2025) and 4.4m (9M2026); the slow-moving provision was SAR 109.4m
+  at 30 September 2026.'
+- The 9.4% Qatrana minority purchase (July 2026) cost SAR 48.95m (SAR 33.0m cash plus Ready Mix shares); the cash is a financing outflow and is not in CAPEX.
+  Proceeds of SAR 50.0m from the Ready Mix sale are investing inflows.
+- DEBT is bank loans (Qatrana long-term loans; parent short-term loans of SAR 125m in 2026). Finance cost excludes the interest cost of employee benefits (SAR
+  2.7m in FY2025, in another note).
+- 'Zakat and income tax: Saudi zakat plus Jordanian income tax (SAR 17.8m in FY2025 including the SAR 9.5m provision); both are below PBT.'
+- The FY2023 annual is scanned and was read by OCR (checked against totals).
+- Auditor changed from KPMG (FY2022) to Ernst & Young (FY2023 onward); all opinions unmodified, no emphasis of matter or going-concern language.

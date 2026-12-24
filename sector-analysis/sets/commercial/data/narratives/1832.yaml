@@ -1,0 +1,325 @@
+ticker: '1832'
+headline: >-
+  Sadr is small (revenue SAR 142.5m in FY2025) and lost money every year from FY2022 to FY2025, then earned SAR 6.8m in 9M 2026. Revenue
+  grew 8.7% a year from FY2022 to FY2025 and 20.1% in 9M 2026, led by steel racking in FY2025 and by logistics in 2026, where the Sadr
+  Park lease that started in September 2025 brought SAR 18.7m of rent. The wood pallet factory, running since 2023, kept losing money.
+  Sadr Park and a cold-storage project were built with a low-rate Agricultural Development Fund loan, so net cash of SAR 40.9m at end-2022
+  became net debt of SAR 72.3m at 30 Sep 2026.
+lfl_basis:
+  definition_used: >-
+    Standard bridge on revenue as reported, excluding the sub-lease gain line that the company prints between revenue and cost of revenue.
+    Sadr is a single Saudi company with branches, so perimeter, FX and hyperinflation are none identified in every period. Accounting
+    changes are none identified: the restatements in the FY2023 and FY2025 annuals did not change revenue, and the 9M 2025 comparative was
+    restated to straight-line rent like 9M 2026. New capacity is disclosed only for Sadr Park: SAR 7.25m of rent in FY2025 and SAR 16.6m
+    more in 9M 2026 than in 9M 2025. We calculate like-for-like growth of 22.1% in FY2025 and 3.4% in 9M 2026. For FY2023 and FY2024 the
+    new-capacity step is not determinable (wood factory and warehouse leases without disclosed revenue), so reported growth (-6.9%,
+    +7.3%) is the best available measure.
+  perimeter_changes:
+  - event: None; single Saudi company with branches and no business combinations
+    date: FY2022-9M2026
+    effect: none
+    source: 1832_SADR/2025_Annual_filed2026-04-04.pdf p.13
+  capacity_changes:
+  - event: Wooden pallet factory in Riyadh (bought October 2021) started commercial operation
+    date: '2023'
+    effect: revenue not disclosed (not determinable); wood segment revenue fell from SAR 52.2m to SAR 32.9m in FY2023
+    source: 1832_SADR/2023_Annual_filed2024-03-31.pdf p.36, p.54
+  - event: Sadr Park (integrated logistics city) leased to one tenant for ten years, contract value SAR 249m
+    date: 2025-09
+    effect: rent SAR 7.25m in FY2025 and SAR 18.7m in 9M 2026 (SAR 2.1m in 9M 2025), disclosed
+    source: 1832_SADR/2025_Annual_filed2026-04-04.pdf p.39, p.49; 1832_SADR/2026_Q3_filed2026-11-11.pdf p.17
+  fx_exposure: >-
+    None identified. The functional currency is the riyal and all operations are in Saudi Arabia; export sales were SAR 4.0m in FY2024
+    and SAR 3.4m in FY2025, and revenue outside the Kingdom SAR 4.7m in 9M 2026.
+  price_volume_support: >-
+    Not determinable. The filings give revenue by segment (steel, wood, logistics, other) and by product type, customer concentration
+    and the year-end order backlog, but no volumes (pallets, racking tonnage, warehouse space or occupancy) or prices.
+  confidence: >-
+    Medium for FY2025 and 9M 2026 (Sadr Park rent disclosed; other steps none identified); Low for FY2023 and FY2024 (new capacity not
+    determinable).
+  uncertain: >-
+    Revenue of the wood factory and of the warehouse leases added in 2023; how much of the steel racking swing (SAR 44.3m, SAR 64.0m,
+    then SAR 31.9m in 9M 2026 against SAR 47.0m) comes from a few large projects.
+price_volume:
+- period: FY2023 vs FY2022
+  text: >-
+    Revenue fell SAR 7.6m (-6.9%) to SAR 103.2m. Wood fell from SAR 52.2m to SAR 32.9m: the company reports that sales to its largest
+    wood customer fell from SAR 34.9m to SAR 18.4m. Steel rose to SAR 46.8m (SAR 40.4m) and logistics to SAR 19.2m (SAR 15.3m). No volumes
+    or prices are given.
+  basis: disclosed (segments); split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 1832_SADR/2023_Annual_filed2024-03-31.pdf p.54
+  refs:
+  - 1832-FY2023-REV
+  - 1832-FY2022-REV
+- period: FY2024 vs FY2023
+  text: >-
+    Revenue rose SAR 7.6m (+7.3%) to SAR 110.7m, mostly logistics (SAR 27.0m against SAR 19.2m). Steel (SAR 45.3m) and wood (SAR
+    33.1m) were flat; the largest customer bought SAR 12.3m of wood products (10.8% of revenue). No volumes or prices are given.
+  basis: disclosed (segments); split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 1832_SADR/2025_Annual_filed2026-04-04.pdf p.54; 1832_SADR/2024_Annual_filed2025-04-07.pdf p.52
+  refs:
+  - 1832-FY2024-REV
+  - 1832-FY2023-REV
+- period: FY2025 vs FY2024
+  text: >-
+    Revenue rose SAR 31.7m (+28.7%) to SAR 142.5m. Racking supply and installation rose to SAR 64.0m (SAR 44.3m) and logistics to SAR
+    38.7m (SAR 27.0m), of which SAR 7.25m was the first four months of Sadr Park rent; wood was SAR 32.3m (SAR 33.1m). One customer
+    bought SAR 19.6m (13.6%), and three customers made 89.6% of logistics revenue. The order backlog at year-end was SAR 62.9m (SAR
+    65.1m).
+  basis: disclosed (segments, revenue type, Sadr Park rent); price and volume not determinable
+  confidence: High for the amounts
+  source: 1832_SADR/2025_Annual_filed2026-04-04.pdf p.49-51, p.54-55
+  refs:
+  - 1832-FY2025-REV
+  - 1832-FY2024-REV
+- period: 9M 2026 vs 9M 2025
+  text: >-
+    Revenue rose SAR 20.1m (+20.1%) to SAR 119.7m. Logistics nearly doubled to SAR 44.6m (SAR 23.9m), with Sadr Park rent of SAR 18.7m
+    (SAR 2.1m); wood rose to SAR 32.9m (SAR 24.8m); steel fell to SAR 41.4m (SAR 48.0m) as racking projects fell to SAR 31.9m (SAR
+    47.0m), partly offset by steel products (SAR 9.5m against SAR 1.0m). Two customers made 35% of revenue. Excluding the extra Sadr Park
+    rent, we calculate revenue rose 3.4%.
+  basis: disclosed (segments, revenue type, Sadr Park rent); like-for-like calculated
+  confidence: High for the amounts
+  source: 1832_SADR/2026_Q3_filed2026-11-11.pdf p.17, p.19, p.21-22
+  refs:
+  - 1832-9M2026-REV
+  - 1832-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: >-
+      Revenue fell 6.9% to SAR 103.2m, but gross profit rose 16.2% to SAR 18.0m and the gross margin to 17.5% (14.0%): steel earned SAR
+      12.6m of gross profit (SAR 9.2m) and logistics SAR 3.8m (SAR 0.1m), while wood, in its first year of factory production, made only
+      SAR 0.3m (SAR 5.7m). Gross profit includes a SAR 0.86m sub-lease gain (one-off). EBITDA rose to SAR 10.2m (SAR 6.6m); EBITDA margin
+      9.8%. Our operating loss narrowed to SAR 2.6m (SAR 4.4m). Finance income on the rights-issue cash was SAR 3.2m and zakat SAR 3.3m,
+      so the net loss was SAR 4.2m (SAR 7.2m); net margin -4.1%. By segment the company reports losses in wood (SAR 3.5m), logistics (SAR
+      1.4m) and steel (SAR 0.4m). Margins move a lot on revenue this small.
+    source: 1832_SADR/2023_Annual_filed2024-03-31.pdf p.8 (P&L), p.36 (wood factory), p.54 (segments)
+    refs:
+    - 1832-FY2023-REV
+    - 1832-FY2023-GP
+    - 1832-FY2023-EBITDA_C
+    - 1832-FY2023-OPINC
+    - 1832-FY2023-FIN_INC
+    - 1832-FY2023-ZAKAT_TAX
+    - 1832-FY2023-NI_ATTR
+  - period: FY2024
+    driver: >-
+      Revenue rose 7.3% to SAR 110.7m and gross profit 34.1% to SAR 24.2m; gross margin 21.8%. Logistics grew and inventory provisions
+      of SAR 2.0m were reversed in cost of revenue. Gross profit includes a SAR 1.11m sub-lease gain (one-off). EBITDA rose 59.0% to SAR
+      16.1m; EBITDA margin 14.6%. Depreciation rose to SAR 16.1m (SAR 12.8m), so our operating income was only SAR 0.1m. Finance costs of SAR 2.7m against SAR 1.4m of finance income and SAR 2.5m of zakat left a net loss of SAR 3.8m; net
+      margin -3.4%. The company reports wood lost SAR 7.5m before zakat, while steel (SAR 1.8m) and logistics (SAR 4.0m) were profitable.
+    source: 1832_SADR/2025_Annual_filed2026-04-04.pdf p.54 (segments), p.62 (restated FY2024 P&L); 1832_SADR/2024_Annual_filed2025-04-07.pdf
+      p.9, p.11
+    refs:
+    - 1832-FY2024-REV
+    - 1832-FY2024-GP
+    - 1832-FY2024-EBITDA_C
+    - 1832-FY2024-DA_CF
+    - 1832-FY2024-OPINC
+    - 1832-FY2024-FIN_COST
+    - 1832-FY2024-ZAKAT_TAX
+    - 1832-FY2024-NI_ATTR
+  - period: FY2025
+    driver: >-
+      Revenue rose 28.7% to SAR 142.5m and gross profit 55.6% to SAR 37.6m; gross margin 26.4%. Racking projects and the first four
+      months of Sadr Park rent (SAR 7.25m) drove the rise. Expected credit losses on receivables jumped to SAR 8.8m (SAR 0.3m), which
+      held EBITDA growth to 32.3% (SAR 21.4m; EBITDA margin 15.0%). Depreciation (SAR 19.2m) and a SAR 1.0m intangible impairment left our
+      operating income at SAR 1.2m. Finance costs rose to SAR 3.1m (lease interest SAR 1.4m, the new term loan SAR 1.4m) and finance
+      income fell to SAR 0.2m as the deposits were spent. Loss before zakat was SAR 1.7m and zakat SAR 1.6m, so the net loss was SAR
+      3.4m; net margin -2.4%. By segment the company reports a SAR 13.1m loss before zakat in wood, against profits in steel (SAR 8.0m)
+      and logistics (SAR 3.8m).
+    source: 1832_SADR/2025_Annual_filed2026-04-04.pdf p.9 (P&L), p.49 (Sadr Park), p.52 (finance cost), p.54 (segments)
+    refs:
+    - 1832-FY2025-REV
+    - 1832-FY2025-GP
+    - 1832-FY2025-EBITDA_C
+    - 1832-FY2025-DA_CF
+    - 1832-FY2025-IMPAIR_CF
+    - 1832-FY2025-OPINC
+    - 1832-FY2025-FIN_COST
+    - 1832-FY2025-FIN_INC
+    - 1832-FY2025-PBT
+    - 1832-FY2025-ZAKAT_TAX
+    - 1832-FY2025-NI_ATTR
+  - period: 9M2026
+    driver: >-
+      Revenue rose 20.1% to SAR 119.7m and gross profit 34.2% to SAR 33.7m; gross margin 28.2% (25.2%). Logistics, helped by SAR 18.7m of
+      Sadr Park rent, made SAR 17.2m of gross profit (SAR 7.5m) and wood turned a gross profit of SAR 3.0m (a SAR 2.0m loss); steel fell
+      to SAR 13.3m (SAR 19.3m). Expected credit losses fell to SAR 0.5m (SAR 9.3m). EBITDA rose 142.9% to SAR 27.0m; EBITDA margin
+      22.6%. Our operating income was SAR 12.7m (a SAR 2.5m loss); operating margin 10.6%. Finance costs rose to SAR 4.4m (SAR 1.4m) with
+      the term loan, and zakat was SAR 1.5m. Net profit was SAR 6.8m, the first profit in the period covered; net margin 5.6% and ROE
+      5.4% (annualised). By segment the company reports logistics earned SAR 8.9m, steel SAR 0.3m, and wood lost SAR 2.1m (SAR 12.6m).
+      On revenue this small, one tenant's rent moves the margins a lot.
+    source: 1832_SADR/2026_Q3_filed2026-11-11.pdf p.5 (P&L), p.17 (rent), p.21 (segments)
+    refs:
+    - 1832-9M2026-REV
+    - 1832-9M2025-REV
+    - 1832-9M2026-GP
+    - 1832-9M2026-EBITDA_C
+    - 1832-9M2026-OPINC
+    - 1832-9M2026-FIN_COST
+    - 1832-9M2026-ZAKAT_TAX
+    - 1832-9M2026-NI_ATTR
+  one_offs:
+  - item: Gain on sub-lease of right-of-use assets (shown as finance lease income)
+    period: FY2023
+    amount_sar_m: 0.861
+    line: Line between revenue and cost of revenue (inside gross profit; excluded from REV)
+    source: 1832_SADR/2023_Annual_filed2024-03-31.pdf p.8
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: Gain on sub-lease of right-of-use assets
+    period: FY2024
+    amount_sar_m: 1.11
+    line: Line between revenue and cost of revenue
+    source: 1832_SADR/2024_Annual_filed2025-04-07.pdf p.9
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: Loss on disposal of right-of-use assets (lease termination)
+    period: FY2024
+    amount_sar_m: 0.057
+    line: Not named on the face (cash-flow add-back)
+    source: 1832_SADR/2024_Annual_filed2025-04-07.pdf p.11
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: Gain on sub-lease of right-of-use assets
+    period: FY2025
+    amount_sar_m: 0.953
+    line: Line between revenue and cost of revenue
+    source: 1832_SADR/2025_Annual_filed2026-04-04.pdf p.9
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: Gain on sublease of right-of-use assets (all of the FY2025 gain)
+    period: 9M2025
+    amount_sar_m: 0.953
+    line: Line between revenue and cost of revenue
+    source: 1832_SADR/2026_Q3_filed2026-11-11.pdf p.5
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: Gain on disposal of property and equipment
+    period: FY2022
+    amount_sar_m: 0.085
+    line: Other income (cash-flow adjustment)
+    source: 1832_SADR/2022_Annual_filed2023-04-04.pdf p.10
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: Gain on disposal of property and equipment
+    period: FY2023
+    amount_sar_m: 0.283
+    line: Other income (cash-flow adjustment)
+    source: 1832_SADR/2023_Annual_filed2024-03-31.pdf p.10
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: Gain on disposal of property and equipment
+    period: FY2024
+    amount_sar_m: 0.114
+    line: Other income (cash-flow adjustment)
+    source: 1832_SADR/2024_Annual_filed2025-04-07.pdf p.11
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: Loss on disposal of property and equipment
+    period: FY2025
+    amount_sar_m: 0.09
+    line: Not named on the face (cash-flow adjustment)
+    source: 1832_SADR/2025_Annual_filed2026-04-04.pdf p.11
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: Loss on disposal of property and equipment
+    period: 9M2025
+    amount_sar_m: 0.09
+    line: Not named on the face (cash-flow adjustment)
+    source: 1832_SADR/2026_Q3_filed2026-11-11.pdf p.7
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: Gain on disposal of property and equipment
+    period: 9M2026
+    amount_sar_m: 0.02
+    line: Not named on the face (cash-flow adjustment)
+    source: 1832_SADR/2026_Q3_filed2026-11-11.pdf p.7
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+developments:
+- date: '2021-12-01'
+  category: financing
+  text: Rights issue of SAR 150m approved; share capital SAR 175m. Cash, deposits and funds were SAR 169.3m at end-2021 (as first
+    reported) and SAR 8.3m of cash at end-2025, after capex of SAR 178m over FY2022-FY2025 (we calculate).
+  source: 1832_SADR/2022_Annual_filed2023-04-04.pdf p.9
+- date: '2023'
+  category: capacity
+  text: The wooden pallet factory in Riyadh, bought in October 2021, started commercial operation. The wood segment has lost money each
+    year since (SAR 13.1m before zakat in FY2025); a FY2025 impairment test found no impairment, assuming 39% revenue growth in 2026.
+  source: 1832_SADR/2023_Annual_filed2024-03-31.pdf p.36; 1832_SADR/2026_Q3_filed2026-11-11.pdf p.22
+- date: '2024'
+  category: financing
+  text: Agricultural Development Fund loan of SAR 74.6m at 1.85% (market rate 7.1%) for a cold storage warehouse project, repayable in
+    ten instalments from August 2027; SAR 40.8m drawn in 2024 and SAR 31.3m in 2025.
+  source: 1832_SADR/2025_Annual_filed2026-04-04.pdf p.48
+- date: 2025-09
+  category: capacity
+  text: Sadr Park leased to a single tenant for ten years (contract value SAR 249m; one year's rent of SAR 21.75m paid in advance, then
+    a further SAR 5.6m in 2026). The assets (SAR 131.4m) moved to investment property; fair value SAR 254.7m.
+  source: 1832_SADR/2025_Annual_filed2026-04-04.pdf p.39, p.49; 1832_SADR/2026_Q3_filed2026-11-11.pdf p.17
+- date: '2025'
+  category: event
+  text: Auditor changed to PKF Al-Bassam for FY2025 (Maham audited FY2024) and to Alzoman, Alfahad & Alhajjaj for the 2026 interims;
+    all opinions and review conclusions unmodified.
+  source: 1832_SADR/2025_Annual_filed2026-04-04.pdf p.3; 1832_SADR/2026_Q3_filed2026-11-11.pdf p.3
+- date: '2026'
+  category: event
+  text: 'The 2026 Q3 interim corrected two errors (Sadr Park rent not on a straight-line basis; leasehold improvement lives) and restated
+    9M 2025 and 31 Dec 2025: equity SAR 163.8m to SAR 164.6m.'
+  source: 1832_SADR/2026_Q3_filed2026-11-11.pdf p.24-25
+- date: '2026'
+  category: mix
+  text: Sales of SAR 9.7m in 9M 2026 to Saudi Ceramic Company, a related party because Sadr's chief executive sits on its board.
+  source: 1832_SADR/2026_Q3_filed2026-11-11.pdf p.17
+what_it_means:
+  improved: >-
+    Revenue grew 8.7% a year from FY2022 to FY2025 and 20.1% in 9M 2026, and the gross margin rose from 14.0% (FY2022) to 28.2% in 9M
+    2026. Sadr Park gives a ten-year rent stream (SAR 18.7m in 9M 2026), which turned logistics into the main profit source and the company
+    to its first profit in the period, SAR 6.8m.
+  weakened: >-
+    The wood segment lost money every year (SAR 13.1m before zakat in FY2025). Expected credit losses of SAR 8.8m hit FY2025. The
+    balance sheet moved from net cash of SAR 40.9m (FY2022) to net debt of SAR 72.3m at 30 Sep 2026 (net debt / EBITDA 2.0x on annualised
+    9M 2026 EBITDA), and cash was SAR 2.1m.
+  why: >-
+    The rights-issue cash and the Agricultural Development Fund loan paid for Sadr Park and the cold-storage project (capex SAR 60.7m in
+    FY2024 and SAR 68.1m in FY2025). Depreciation, zakat on a small base and the wood factory's start-up losses kept the company in loss
+    until rent began.
+  uncertain: >-
+    Concentration: two customers made 35% of 9M 2026 revenue, three customers 95.1% of logistics revenue, and Sadr Park has one tenant.
+    Wood recovery rests on the growth assumed in the impairment test. Steel racking depends on a few projects and fell in 9M 2026.
+confidence_overall: Medium
+data_notes:
+- >-
+  Revenue basis: REV excludes the line 'revenue from sub-lease of right-of-use assets' (finance lease income: FY2023 SAR 0.86m, FY2024
+  1.11m, FY2025 0.95m, 9M 2025 0.95m, 9M 2026 nil), which the company prints between revenue and cost of revenue. Gross profit is kept
+  as printed and includes it, so the gross margin is slightly higher than gross profit from revenue alone. The gain is a one-off (sub-lease
+  derecognition).
+- >-
+  One-offs and EBITDA excluding one-offs (we calculate): FY2022 SAR 6.5m (gain on selling equipment SAR 0.08m), FY2023 SAR 9.0m
+  (sub-lease gain SAR 0.86m, equipment gain SAR 0.28m), FY2024 SAR 15.0m (SAR 1.17m net: sub-lease gain SAR 1.11m, equipment gain SAR
+  0.11m, right-of-use loss SAR 0.06m), FY2025 SAR 20.5m (SAR 0.86m net: sub-lease gain SAR 0.95m, equipment loss SAR 0.09m), 9M 2025
+  SAR 10.3m (SAR 0.86m net), 9M 2026 SAR 27.0m (equipment gain SAR 0.02m); margins 5.9%, 8.7%, 13.5%, 14.4%, 10.3% and 22.5%. Gains and
+  losses on disposing of equipment are one-offs whatever their size.
+- >-
+  FY2025 figures are kept as audited in the FY2025 annual (total assets SAR 290.0m, equity SAR 163.8m). The 2026 Q3 interim (note 25)
+  restated 9M 2025 (revenue +SAR 0.27m, loss before zakat SAR 4.18m to SAR 3.89m) and 31 Dec 2025 (total assets SAR 289.7m, equity SAR
+  164.6m): Sadr Park rent is now straight-line (SAR 8.31m for 2025 instead of SAR 7.25m), leasehold improvements are depreciated over the
+  lease term, and SAR 1.2m of fit-out moved from PPE to investment property. On that basis FY2025 revenue and profit would be about SAR 1.06m
+  higher. Our 9M 2025 figures are the restated ones.
+- >-
+  Earlier restatements: FY2022 annual note 35 (SAR 50m of commodity funds out of 2021 cash; contract assets and liabilities shown gross);
+  FY2023 annual note 35 (SAR 30m of Murabaha out of 2022 cash; FY2022 operating cash flow -SAR 34.4m to -SAR 34.6m); FY2025 annual note
+  35 (IAS 20 grant on the Agricultural Development Fund loan netted against the asset, FY2024 total assets SAR 269.4m to SAR 257.8m; SAR
+  15m of Murabaha out of 2024 cash; EOSB interest moved to finance cost). Several FY2024 XBRL figures (gross profit, operating cash flow,
+  capex) do not match the printed FY2024 annual; we use the printed and restated figures.
+- >-
+  Finance lines: FIN_COST is gross from the notes (lease interest, loan interest, EOSB interest); the sub-lease interest is in FIN_INC.
+  FY2022 FIN_INC (SAR 1.9m) includes SAR 1.43m of gains on commodity funds held at fair value, as the company presents them. Borrowing
+  costs on the term loan were capitalised in FY2024 and FY2025 (SAR 2.3m in FY2025).
+- >-
+  Debt: DEBT is the Agricultural Development Fund term loan net of the IAS 20 grant (SAR 30.8m FY2024, SAR 58.7m FY2025, SAR 61.9m at
+  30 Sep 2026; nominal SAR 76.3m at end-2025). Lease liabilities (SAR 12.5m at 30 Sep 2026) are in net debt. FY2022 net debt / EBITDA is
+  n.m. in the dataset (net cash).
+- >-
+  Cash flow: operating cash flow is after zakat paid; lease payments are in financing (SAR 14.6m in FY2025). FY2025 operating cash flow
+  (SAR 34.9m) includes the SAR 14.5m of Sadr Park rent received in advance and not yet earned; 9M 2026 operating cash flow (SAR 8.5m)
+  is after SAR 13.1m of that advance was released to revenue. Capex in FY2024 and FY2025 is mostly Sadr Park and the cold-storage
+  project; 9M 2026 capex was SAR 0.9m plus SAR 1.1m on investment property.
+- >-
+  Expected credit losses are inside operating income and EBITDA: receivables FY2022 SAR 1.5m, FY2023 0.3m, FY2024 0.3m, FY2025 8.8m,
+  9M 2025 9.3m, 9M 2026 0.5m. Recurring HRDF support is small (SAR 0.03m in FY2025, 0.07m in FY2024) and kept. No going-concern
+  language; accumulated losses were SAR 11.9m at end-2025 against capital of SAR 175m.

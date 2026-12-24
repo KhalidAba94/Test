@@ -1,0 +1,1560 @@
+{
+ "RealEstate": {
+  "template": "corporate",
+  "top_line": "REV",
+  "top_line_name": "Revenue",
+  "profit": "NI_ATTR",
+  "table_metrics": [
+   "REV",
+   "GP",
+   "OPINC",
+   "EBITDA_C",
+   "EBITDA_U",
+   "NI_ATTR",
+   "CFO",
+   "CAPEX",
+   "IP_CAPEX",
+   "FCF",
+   "LEASE_PAY",
+   "FCF_AL",
+   "FCF_AI",
+   "DEBT",
+   "LEASE_LIAB",
+   "CASH",
+   "NET_DEBT",
+   "TA",
+   "EQ_ATTR"
+  ],
+  "ratios": {
+   "GP_M": [
+    "GP",
+    "REV_M",
+    "Gross margin"
+   ],
+   "EBITDA_M": [
+    "EBITDA_C",
+    "REV_M",
+    "EBITDA margin (calculated)"
+   ],
+   "EBITDA_M_U": [
+    "EBITDA_U",
+    "REV_M",
+    "EBITDA margin excl. identified one-offs"
+   ],
+   "OP_M": [
+    "OPINC",
+    "REV_M",
+    "Operating margin"
+   ],
+   "NET_M": [
+    "NI_ATTR",
+    "REV_M",
+    "Net margin (attributable)"
+   ],
+   "ROE": [
+    "NI_ATTR",
+    "avg:EQ_ATTR",
+    "Return on equity (attributable; YTD annualised)"
+   ],
+   "CAPEX_INT": [
+    "CAPEX_TOT",
+    "REV_M",
+    "Capex incl. investment property / revenue"
+   ],
+   "ND_EBITDA": [
+    "NET_DEBT",
+    "ann:EBITDA_C",
+    "Net debt / EBITDA (x; 9M EBITDA annualised)"
+   ],
+   "ND_EBITDA_U": [
+    "NET_DEBT",
+    "ann:EBITDA_U",
+    "Net debt / EBITDA excl. identified one-offs (x; 9M annualised)"
+   ]
+  },
+  "fy2021_balance_only": true,
+  "name": "Real Estate Management & Development",
+  "slug": "realestate",
+  "archive": "RealEstate",
+  "code": "RE",
+  "constituents": {
+   "4020": {
+    "name": "Saudi Real Estate (Al Akaria)",
+    "sub_industry": "Landlord and developer",
+    "short": "Al Akaria",
+    "legal_name": "Saudi Real Estate Company",
+    "linked_tables": [
+     {
+      "title": "From printed cash to available cash (SAR m)",
+      "first": "",
+      "cols": [
+       "31 Dec 2021",
+       "31 Dec 2022",
+       "31 Dec 2023",
+       "31 Dec 2024",
+       "31 Dec 2025",
+       "30 Sep 2025",
+       "30 Sep 2026"
+      ],
+      "rows": [
+       {
+        "label": "Cash as printed on the balance sheet",
+        "cells": [
+         "={4020-FY2021-CASH_REP}",
+         "={4020-FY2022-CASH_REP}",
+         "={4020-FY2023-CASH_REP}",
+         "={4020-FY2024-CASH_REP}",
+         "={4020-FY2025-CASH_REP}",
+         "={4020-9M2025-CASH}",
+         "={4020-9M2026-CASH}"
+        ]
+       },
+       {
+        "label": "  less project escrow inside that line",
+        "cells": [
+         "={4020-FY2021-ESC_IN_CASH}",
+         "={4020-FY2022-ESC_IN_CASH}",
+         "={4020-FY2023-ESC_IN_CASH}",
+         "={4020-FY2024-ESC_IN_CASH}",
+         "={4020-FY2025-ESC_IN_CASH}",
+         "not printed",
+         "not printed"
+        ]
+       },
+       {
+        "label": "Available cash, used in net debt",
+        "cells": [
+         "={r0c0}-{r1c0}",
+         "={r0c1}-{r1c1}",
+         "={r0c2}-{r1c2}",
+         "={r0c3}-{r1c3}",
+         "={r0c4}-{r1c4}",
+         "={r0c5}",
+         "={r0c6}"
+        ],
+        "bold": true
+       }
+      ],
+      "note": "The interims do not print the escrow, and it is not nil. The September columns are therefore before any adjustment for escrow. The December balances (SAR 595m in 2024, SAR 458m in 2025) are illustrative proxies only, not September balances: with them, available cash would be lower and net debt higher by those amounts. The money in project escrow can be spent only on the licensed project, so it is not counted against group debt."
+     }
+    ],
+    "cell_notes": {
+     "CASH|9M2025": "Before any adjustment for project escrow: printed cash is used, because the interim report does not give the escrow, which is not nil. Last printed balance (December, not a September figure): SAR 595m at end-2024.",
+     "NET_DEBT|9M2025": "Before any adjustment for project escrow: printed cash is used, because the interim report does not give the escrow, which is not nil. Last printed balance (December, not a September figure): SAR 595m at end-2024.",
+     "ND_EBITDA|9M2025": "Before any adjustment for project escrow: printed cash is used, because the interim report does not give the escrow, which is not nil. Last printed balance (December, not a September figure): SAR 595m at end-2024.",
+     "CASH|9M2026": "Before any adjustment for project escrow: printed cash is used, because the interim report does not give the escrow, which is not nil. Last printed balance (December, not a September figure): SAR 458m at end-2025.",
+     "NET_DEBT|9M2026": "Before any adjustment for project escrow: printed cash is used, because the interim report does not give the escrow, which is not nil. Last printed balance (December, not a September figure): SAR 458m at end-2025.",
+     "ND_EBITDA|9M2026": "Before any adjustment for project escrow: printed cash is used, because the interim report does not give the escrow, which is not nil. Last printed balance (December, not a September figure): SAR 458m at end-2025.",
+     "ND_EBITDA_U|9M2025": "Before any adjustment for project escrow: printed cash is used, because the interim report does not give the escrow, which is not nil. Last printed balance (December, not a September figure): SAR 595m at end-2024.",
+     "ND_EBITDA_U|9M2026": "Before any adjustment for project escrow: printed cash is used, because the interim report does not give the escrow, which is not nil. Last printed balance (December, not a September figure): SAR 458m at end-2025."
+    },
+    "ratio_labels": {
+     "ND_EBITDA": "Net debt / EBITDA (x; 9M annualised and before any adjustment for undisclosed escrow)",
+     "ND_EBITDA_U": "Net debt / EBITDA excl. one-offs (x; 9M annualised and before any adjustment for undisclosed escrow)"
+    },
+    "ratio_notes": {
+     "ND_EBITDA": "September 2025 and 2026: before any adjustment for project escrow. The interim reports give no escrow balance; it is not nil. Year-end ratios leave the printed escrow out of cash.",
+     "ND_EBITDA_U": "September 2025 and 2026: before any adjustment for project escrow. The interim reports give no escrow balance; it is not nil. Year-end ratios leave the printed escrow out of cash."
+    }
+   },
+   "4100": {
+    "name": "Makkah Construction and Development (MCDC)",
+    "sub_industry": "Landlord (let property and hotels)",
+    "short": "MCDC",
+    "legal_name": "Makkah Construction and Development Company",
+    "short_periods": {
+     "FY2022": 6.6
+    },
+    "period_labels": {
+     "FY2021": "13 Jun 2022",
+     "FY2022": "FY2022 (14 Jun–31 Dec 22, 6.6m)"
+    },
+    "period_note": "MCDC moved from a Hijri to a Gregorian year. The FY2022 column holds 14 June to 31 December 2022 (201 days, 6.6 months). The statements compare it with 5 December 2021 to 13 June 2022 (191 days); the 2023 statements use 5 December 2021 to 31 December 2022 (392 days, nearly 13 months). No filing covers calendar 2022. FY2022 is therefore kept on this page only, is not in the sector's full-year totals, and growth from it is not meaningful. The FY2021 balances are at 13 June 2022."
+   },
+   "4150": {
+    "name": "Arriyadh Development (ARDCO)",
+    "sub_industry": "Landlord (centres and markets) and land developer",
+    "short": "ARDCO",
+    "legal_name": "Arriyadh Development Company"
+   },
+   "4220": {
+    "name": "Emaar The Economic City",
+    "sub_industry": "Economic-city and master developer",
+    "short": "Emaar EC",
+    "legal_name": "Emaar The Economic City"
+   },
+   "4230": {
+    "name": "Red Sea International",
+    "sub_industry": "Modular buildings and contracting",
+    "short": "Red Sea",
+    "legal_name": "Red Sea International Company",
+    "cell_notes": {
+     "IP_CAPEX|9M2025": "Not disclosed, not nil: the interim prints one line for equipment and investment property. All of it is in capital expenditure.",
+     "IP_CAPEX|9M2026": "Not disclosed, not nil: the interim prints one line for equipment and investment property. All of it is in capital expenditure."
+    }
+   },
+   "4300": {
+    "name": "Dar Al Arkan Real Estate Development",
+    "sub_industry": "Developer (land and homes for sale)",
+    "short": "Dar Al Arkan",
+    "legal_name": "Dar Al Arkan Real Estate Development Company"
+   },
+   "4310": {
+    "name": "Knowledge Economic City (KEC)",
+    "sub_industry": "Economic-city and master developer",
+    "short": "KEC",
+    "legal_name": "Knowledge Economic City Company",
+    "linked_tables": [
+     {
+      "title": "From printed cash to available cash (SAR m)",
+      "first": "",
+      "cols": [
+       "31 Dec 2021",
+       "31 Dec 2022",
+       "31 Dec 2023",
+       "31 Dec 2024",
+       "31 Dec 2025",
+       "30 Sep 2025",
+       "30 Sep 2026"
+      ],
+      "rows": [
+       {
+        "label": "Cash as printed on the balance sheet",
+        "cells": [
+         "={4310-FY2021-CASH_REP}",
+         "={4310-FY2022-CASH_REP}",
+         "={4310-FY2023-CASH_REP}",
+         "={4310-FY2024-CASH_REP}",
+         "={4310-FY2025-CASH}",
+         "={4310-9M2025-CASH_REP}",
+         "={4310-9M2026-CASH}"
+        ]
+       },
+       {
+        "label": "  less project escrow inside that line",
+        "cells": [
+         "={4310-FY2021-ESC_IN_CASH}",
+         "={4310-FY2022-ESC_IN_CASH}",
+         "={4310-FY2023-ESC_IN_CASH}",
+         "={4310-FY2024-ESC_IN_CASH}",
+         "",
+         "={4310-9M2025-ESC_IN_CASH}",
+         ""
+        ]
+       },
+       {
+        "label": "Available cash, used in net debt",
+        "cells": [
+         "={r0c0}-{r1c0}",
+         "={r0c1}-{r1c1}",
+         "={r0c2}-{r1c2}",
+         "={r0c3}-{r1c3}",
+         "={r0c4}",
+         "={r0c5}-{r1c5}",
+         "={r0c6}"
+        ],
+        "bold": true
+       },
+       {
+        "label": "Memo: escrow on its own line, never in cash",
+        "cells": [
+         "",
+         "",
+         "",
+         "",
+         "={4310-FY2025-RESTR_CASH}",
+         "",
+         "={4310-9M2026-RESTR_CASH}"
+        ]
+       }
+      ],
+      "note": "At end-2021 the notes give two figures for the escrow, SAR 0.8m and SAR 4.5m; the first ties to the cash flow statement and is used. The money in project escrow can be spent only on the licensed project, so it is not counted against group debt."
+     }
+    ]
+   },
+   "4320": {
+    "name": "Alandalus Property",
+    "sub_industry": "Landlord (malls and hotel)",
+    "short": "Alandalus",
+    "legal_name": "Al-Andalus Property Company"
+   },
+   "4321": {
+    "name": "Cenomi Centers",
+    "sub_industry": "Landlord (malls)",
+    "short": "Cenomi Centers",
+    "legal_name": "Arabian Centres Company",
+    "short_periods": {
+     "FY2022": 9
+    },
+    "period_labels": {
+     "FY2021": "31 Mar 2022",
+     "FY2022": "FY2022 (Apr–Dec 22, 9m)"
+    },
+    "period_note": "Year-end changed from 31 March to 31 December: FY2022 is the nine-month transition period April to December 2022, kept on this page and left out of the sector's full-year totals; growth across it is not meaningful. FY2021 opening balances are at 31 March 2022.",
+    "linked_tables": [
+     {
+      "title": "Calendar 2022: statutory nine months and the 12-month pro forma (SAR m)",
+      "first": "",
+      "cols": [
+       "Statutory, Apr–Dec 2022 (9 months)",
+       "Pro forma, Jan–Dec 2022 (12 months)"
+      ],
+      "rows": [
+       {
+        "label": "Revenue",
+        "cells": [
+         "={4321-FY2022-REV}",
+         2206.702284
+        ],
+        "src": "4321_CENOMI_CENTERS/2023_Annual_filed2024-04-03.pdf p.10"
+       },
+       {
+        "label": "Gross profit",
+        "cells": [
+         "={4321-FY2022-GP}",
+         1845.672151
+        ],
+        "src": "4321_CENOMI_CENTERS/2023_Annual_filed2024-04-03.pdf p.10"
+       },
+       {
+        "label": "Operating profit as printed",
+        "cells": [
+         1130.366824,
+         1425.954731
+        ],
+        "src": "4321_CENOMI_CENTERS/2023_Annual_filed2024-04-03.pdf p.10"
+       },
+       {
+        "label": "Profit before zakat",
+        "cells": [
+         "={4321-FY2022-PBT}",
+         1077.357
+        ],
+        "src": "4321_CENOMI_CENTERS/2023_Annual_filed2024-04-03.pdf p.10"
+       },
+       {
+        "label": "Profit for the period",
+        "cells": [
+         "={4321-FY2022-NI}",
+         1008.85
+        ],
+        "src": "4321_CENOMI_CENTERS/2023_Annual_filed2024-04-03.pdf p.10"
+       },
+       {
+        "label": "Profit attributable to shareholders",
+        "cells": [
+         "={4321-FY2022-NI_ATTR}",
+         1007.086
+        ],
+        "src": "4321_CENOMI_CENTERS/2023_Annual_filed2024-04-03.pdf p.10"
+       }
+      ],
+      "note": "The company printed the 12-month pro forma beside its 2023 statements because its year-end moved from March to December. It is kept apart: the FY2022 column of this workbook holds the statutory nine months, and neither is in the sector totals. The filing gives no pro forma cash flow, and the auditor's opinion does not mention the column."
+     }
+    ]
+   },
+   "4322": {
+    "name": "Retal Urban Development",
+    "sub_industry": "Developer (land and homes for sale)",
+    "short": "Retal",
+    "legal_name": "Retal Urban Development Company",
+    "linked_tables": [
+     {
+      "title": "From printed cash to available cash (SAR m)",
+      "first": "",
+      "cols": [
+       "31 Dec 2021",
+       "31 Dec 2022",
+       "31 Dec 2023",
+       "31 Dec 2024",
+       "31 Dec 2025",
+       "30 Sep 2025",
+       "30 Sep 2026"
+      ],
+      "rows": [
+       {
+        "label": "Cash as printed on the balance sheet",
+        "cells": [
+         "={4322-FY2021-CASH_REP}",
+         "={4322-FY2022-CASH_REP}",
+         "={4322-FY2023-CASH_REP}",
+         "={4322-FY2024-CASH_REP}",
+         "={4322-FY2025-CASH}",
+         "={4322-9M2025-CASH_REP}",
+         "={4322-9M2026-CASH}"
+        ]
+       },
+       {
+        "label": "  less project escrow inside that line",
+        "cells": [
+         "={4322-FY2021-ESC_IN_CASH}",
+         "={4322-FY2022-ESC_IN_CASH}",
+         "={4322-FY2023-ESC_IN_CASH}",
+         "={4322-FY2024-ESC_IN_CASH}",
+         "",
+         "={4322-9M2025-ESC_IN_CASH}",
+         ""
+        ]
+       },
+       {
+        "label": "Available cash, used in net debt",
+        "cells": [
+         "={r0c0}-{r1c0}",
+         "={r0c1}-{r1c1}",
+         "={r0c2}-{r1c2}",
+         "={r0c3}-{r1c3}",
+         "={r0c4}",
+         "={r0c5}-{r1c5}",
+         "={r0c6}"
+        ],
+        "bold": true
+       },
+       {
+        "label": "Memo: escrow on its own line, never in cash",
+        "cells": [
+         "",
+         "",
+         "",
+         "",
+         "={4322-FY2025-RESTR_CASH}",
+         "",
+         "={4322-9M2026-RESTR_CASH}"
+        ]
+       }
+      ],
+      "note": "The money in project escrow can be spent only on the licensed project, so it is not counted against group debt."
+     }
+    ]
+   },
+   "4323": {
+    "name": "Sumou Real Estate",
+    "sub_industry": "Developer (land and homes for sale)",
+    "short": "Sumou",
+    "legal_name": "Sumou Real Estate Company",
+    "former_symbols": [
+     "9511"
+    ],
+    "linked_tables": [
+     {
+      "title": "From printed cash to available cash (SAR m)",
+      "first": "",
+      "cols": [
+       "31 Dec 2021",
+       "31 Dec 2022",
+       "31 Dec 2023",
+       "31 Dec 2024",
+       "31 Dec 2025",
+       "30 Sep 2025",
+       "30 Sep 2026"
+      ],
+      "rows": [
+       {
+        "label": "Cash as printed on the balance sheet",
+        "cells": [
+         "={4323-FY2021-CASH_REP}",
+         "={4323-FY2022-CASH_REP}",
+         "={4323-FY2023-CASH_REP}",
+         "={4323-FY2024-CASH}",
+         "={4323-FY2025-CASH}",
+         "={4323-9M2025-CASH_REP}",
+         "={4323-9M2026-CASH}"
+        ]
+       },
+       {
+        "label": "  less project escrow inside that line",
+        "cells": [
+         "={4323-FY2021-ESC_IN_CASH}",
+         "={4323-FY2022-ESC_IN_CASH}",
+         "={4323-FY2023-ESC_IN_CASH}",
+         "",
+         "",
+         "={4323-9M2025-ESC_IN_CASH}",
+         ""
+        ]
+       },
+       {
+        "label": "Available cash, used in net debt",
+        "cells": [
+         "={r0c0}-{r1c0}",
+         "={r0c1}-{r1c1}",
+         "={r0c2}-{r1c2}",
+         "={r0c3}",
+         "={r0c4}",
+         "={r0c5}-{r1c5}",
+         "={r0c6}"
+        ],
+        "bold": true
+       },
+       {
+        "label": "Memo: escrow on its own line, never in cash",
+        "cells": [
+         "",
+         "",
+         "",
+         "={4323-FY2024-RESTR_CASH}",
+         "={4323-FY2025-RESTR_CASH}",
+         "",
+         "={4323-9M2026-RESTR_CASH}"
+        ]
+       }
+      ],
+      "note": "The money in project escrow can be spent only on the licensed project, so it is not counted against group debt."
+     }
+    ],
+    "cell_notes": {
+     "IP_CAPEX|FY2022": "Not disclosed as a line, not nil: the notes give additions of SAR 8.8m to the Public Benefit Market.",
+     "IP_CAPEX|FY2023": "Not disclosed as a line, not nil: the notes give additions of SAR 18.8m to the Public Benefit Market.",
+     "IP_CAPEX|FY2024": "Not disclosed as a line, not nil: the notes give additions of SAR 10.7m to the Public Benefit Market.",
+     "IP_CAPEX|FY2025": "Not disclosed as a line, not nil: the notes give additions of SAR 8.2m to the Public Benefit Market."
+    }
+   },
+   "4324": {
+    "name": "Banan Real Estate",
+    "sub_industry": "Landlord and developer",
+    "short": "Banan",
+    "legal_name": "Banan Real Estate Company",
+    "former_symbols": [
+     "9519"
+    ],
+    "cell_notes": {
+     "FCF_AI|FY2025": "No interest payment is printed. The finance cost added to the loans and settled inside loan repayments is used.",
+     "FCF_AI|9M2025": "No interest payment is printed. The finance cost added to the loans and settled inside loan repayments is used.",
+     "FCF_AI|9M2026": "No interest payment is printed. The finance cost added to the loans and settled inside loan repayments is used."
+    }
+   },
+   "4325": {
+    "name": "Umm Al Qura for Development and Construction (Masar)",
+    "sub_industry": "Economic-city and master developer",
+    "short": "Masar",
+    "legal_name": "Umm Al Qura for Development and Construction Company",
+    "linked_tables": [
+     {
+      "title": "FY2023 cash flow, as first reported and as shown again in the 2024 statements (SAR m)",
+      "first": "",
+      "cols": [
+       "First reported",
+       "Revised",
+       "Move"
+      ],
+      "rows": [
+       {
+        "label": "Operating activities",
+        "cells": [
+         -501.521762,
+         "={4325-FY2023-CFO}",
+         "={r0c1}-{r0c0}"
+        ],
+        "src": "4325_MASAR/Published_IPO_Prospectus_2025.pdf p.554; 4325_MASAR/2024_Annual_filed2025-03-25.pdf p.10",
+        "fmt": "num3"
+       },
+       {
+        "label": "Investing activities",
+        "cells": [
+         -977.23346,
+         -2652.173082,
+         "={r1c1}-{r1c0}"
+        ],
+        "src": "4325_MASAR/Published_IPO_Prospectus_2025.pdf p.554; 4325_MASAR/2024_Annual_filed2025-03-25.pdf p.10-11",
+        "fmt": "num3"
+       },
+       {
+        "label": "Financing activities",
+        "cells": [
+         1094.994577,
+         1102.003101,
+         "={r2c1}-{r2c0}"
+        ],
+        "src": "4325_MASAR/Published_IPO_Prospectus_2025.pdf p.554; 4325_MASAR/2024_Annual_filed2025-03-25.pdf p.10-11",
+        "fmt": "num3"
+       },
+       {
+        "label": "Net change in cash",
+        "cells": [
+         "=SUM({r0c0}:{r2c0})",
+         "=SUM({r0c1}:{r2c1})",
+         "=SUM({r0c2}:{r2c2})"
+        ],
+        "bold": true,
+        "fmt": "num3",
+        "src": "Unchanged: SAR 922.3m to SAR 538.5m"
+       }
+      ],
+      "note": "What moved: SAR 1,222.5m is the cost of plots that left investment property, now added back in operating cash flow; SAR 438.3m is unbilled development work, now shown as spending; the rest is receivables and retentions. About SAR 1,125m of the revised operating figure is the settlement with the General Authority for Awqaf, which brought no cash. FY2022 (SAR -582.3m) exists only on the first basis, so it compares with SAR -501.5m, not with SAR 1,166.4m."
+     }
+    ]
+   },
+   "4326": {
+    "name": "Dar Al Majed Real Estate (Almajdiah)",
+    "sub_industry": "Developer (land and homes for sale)",
+    "short": "Almajdiah",
+    "legal_name": "Dar Al Majed Real Estate Company",
+    "linked_tables": [
+     {
+      "title": "From printed cash to available cash (SAR m)",
+      "first": "",
+      "cols": [
+       "31 Dec 2021",
+       "31 Dec 2022",
+       "31 Dec 2023",
+       "31 Dec 2024",
+       "31 Dec 2025",
+       "30 Sep 2025",
+       "30 Sep 2026"
+      ],
+      "rows": [
+       {
+        "label": "Cash as printed on the balance sheet",
+        "cells": [
+         "={4326-FY2021-CASH}",
+         "={4326-FY2022-CASH}",
+         "={4326-FY2023-CASH}",
+         "={4326-FY2024-CASH}",
+         "={4326-FY2025-CASH}",
+         "={4326-9M2025-CASH_REP}",
+         "={4326-9M2026-CASH}"
+        ]
+       },
+       {
+        "label": "  less project escrow inside that line",
+        "cells": [
+         "",
+         "",
+         "",
+         "",
+         "",
+         "={4326-9M2025-ESC_IN_CASH}",
+         ""
+        ]
+       },
+       {
+        "label": "Available cash, used in net debt",
+        "cells": [
+         "={r0c0}",
+         "={r0c1}",
+         "={r0c2}",
+         "={r0c3}",
+         "={r0c4}",
+         "={r0c5}-{r1c5}",
+         "={r0c6}"
+        ],
+        "bold": true
+       },
+       {
+        "label": "Memo: escrow on its own line, never in cash",
+        "cells": [
+         "",
+         "",
+         "",
+         "={4326-FY2024-RESTR_CASH}",
+         "={4326-FY2025-RESTR_CASH}",
+         "",
+         "={4326-9M2026-RESTR_CASH}"
+        ]
+       }
+      ],
+      "note": "The money in project escrow can be spent only on the licensed project, so it is not counted against group debt."
+     }
+    ]
+   },
+   "4327": {
+    "name": "Al Ramz Real Estate",
+    "sub_industry": "Developer (land and homes for sale)",
+    "short": "Al Ramz",
+    "legal_name": "Al Ramz Real Estate Company",
+    "linked_tables": [
+     {
+      "title": "From printed cash to available cash (SAR m)",
+      "first": "",
+      "cols": [
+       "31 Dec 2021",
+       "31 Dec 2022",
+       "31 Dec 2023",
+       "31 Dec 2024",
+       "31 Dec 2025",
+       "30 Sep 2025",
+       "30 Sep 2026"
+      ],
+      "rows": [
+       {
+        "label": "Cash as printed on the balance sheet",
+        "cells": [
+         "={4327-FY2021-CASH}",
+         "={4327-FY2022-CASH}",
+         "={4327-FY2023-CASH_REP}",
+         "={4327-FY2024-CASH}",
+         "={4327-FY2025-CASH}",
+         "={4327-9M2025-CASH_REP}",
+         "={4327-9M2026-CASH}"
+        ]
+       },
+       {
+        "label": "  less project escrow inside that line",
+        "cells": [
+         "",
+         "",
+         "={4327-FY2023-ESC_IN_CASH}",
+         "",
+         "",
+         "={4327-9M2025-ESC_IN_CASH}",
+         ""
+        ]
+       },
+       {
+        "label": "Available cash, used in net debt",
+        "cells": [
+         "={r0c0}",
+         "={r0c1}",
+         "={r0c2}-{r1c2}",
+         "={r0c3}",
+         "={r0c4}",
+         "={r0c5}-{r1c5}",
+         "={r0c6}"
+        ],
+        "bold": true
+       },
+       {
+        "label": "Memo: escrow on its own line, never in cash",
+        "cells": [
+         "",
+         "",
+         "",
+         "={4327-FY2024-RESTR_CASH}",
+         "={4327-FY2025-RESTR_CASH}",
+         "",
+         "={4327-9M2026-RESTR_CASH}"
+        ]
+       }
+      ],
+      "note": "The money in project escrow can be spent only on the licensed project, so it is not counted against group debt."
+     }
+    ]
+   },
+   "4328": {
+    "name": "Ladun Investment",
+    "sub_industry": "Developer (land and homes for sale)",
+    "short": "Ladun",
+    "legal_name": "Ladun Investment Company",
+    "linked_tables": [
+     {
+      "title": "Borrowings with the National Housing Company loan (SAR m)",
+      "first": "",
+      "cols": [
+       "31 Dec 2021",
+       "31 Dec 2022",
+       "31 Dec 2023",
+       "31 Dec 2024",
+       "31 Dec 2025",
+       "30 Sep 2026"
+      ],
+      "rows": [
+       {
+        "label": "Bank borrowings as reported",
+        "cells": [
+         "={4328-FY2021-DEBT_BANK}",
+         "={4328-FY2022-DEBT_BANK}",
+         "={4328-FY2023-DEBT_BANK}",
+         "={4328-FY2024-DEBT_BANK}",
+         "={4328-FY2025-DEBT_BANK}",
+         "={4328-9M2026-DEBT_BANK}"
+        ],
+        "fmt": "num3"
+       },
+       {
+        "label": "  plus interest-free National Housing Company loan",
+        "cells": [
+         "={4328-FY2021-NHC_LOAN}",
+         "={4328-FY2022-NHC_LOAN}",
+         "={4328-FY2023-NHC_LOAN}",
+         "={4328-FY2024-NHC_LOAN}",
+         "={4328-FY2025-NHC_LOAN}",
+         "={4328-9M2026-NHC_LOAN}"
+        ],
+        "fmt": "num3"
+       },
+       {
+        "label": "Borrowings used in this analysis",
+        "cells": [
+         "={r0c0}+{r1c0}",
+         "={r0c1}+{r1c1}",
+         "={r0c2}+{r1c2}",
+         "={r0c3}+{r1c3}",
+         "={r0c4}+{r1c4}",
+         "={r0c5}+{r1c5}"
+        ],
+        "bold": true,
+        "fmt": "num3"
+       },
+       {
+        "label": "  plus lease liabilities",
+        "cells": [
+         "={4328-FY2021-LEASE_LIAB}",
+         "={4328-FY2022-LEASE_LIAB}",
+         "={4328-FY2023-LEASE_LIAB}",
+         "={4328-FY2024-LEASE_LIAB}",
+         "={4328-FY2025-LEASE_LIAB}",
+         "={4328-9M2026-LEASE_LIAB}"
+        ],
+        "fmt": "num3"
+       },
+       {
+        "label": "  less available cash",
+        "cells": [
+         "=-{4328-FY2021-CASH}",
+         "=-{4328-FY2022-CASH}",
+         "=-{4328-FY2023-CASH}",
+         "=-{4328-FY2024-CASH}",
+         "=-{4328-FY2025-CASH}",
+         "=-{4328-9M2026-CASH}"
+        ],
+        "fmt": "num3"
+       },
+       {
+        "label": "Net debt used in this analysis",
+        "cells": [
+         "=SUM({r2c0}:{r4c0})",
+         "=SUM({r2c1}:{r4c1})",
+         "=SUM({r2c2}:{r4c2})",
+         "=SUM({r2c3}:{r4c3})",
+         "=SUM({r2c4}:{r4c4})",
+         "=SUM({r2c5}:{r4c5})"
+        ],
+        "bold": true,
+        "fmt": "num3"
+       },
+       {
+        "label": "Net debt without the loan, for comparison",
+        "cells": [
+         "={r5c0}-{r1c0}",
+         "={r5c1}-{r1c1}",
+         "={r5c2}-{r1c2}",
+         "={r5c3}-{r1c3}",
+         "={r5c4}-{r1c4}",
+         "={r5c5}-{r1c5}"
+        ],
+        "fmt": "num3"
+       }
+      ],
+      "note": "Note 17 of the third-quarter 2026 interim calls the balance an interest-free loan to finance projects of the Ministry of Housing: half is repaid when 80% of the units of a project are collected, the rest above 90% (4328_LADUN/2026_Q3_filed2026-11-19.pdf p.21). It sits inside trade and other payables, not in the reported loans, so nothing is counted twice. Repayments run through payables and lower operating cash flow (SAR 130.0m in 2025). The covenants of the bank facilities use the company's own ratios and are not measured here (4328_LADUN/2025_Annual_filed2026-04-07.pdf p.38). No filing gives the borrowings at 30 September 2025."
+     },
+     {
+      "title": "From printed cash to available cash (SAR m)",
+      "first": "",
+      "cols": [
+       "31 Dec 2021",
+       "31 Dec 2022",
+       "31 Dec 2023",
+       "31 Dec 2024",
+       "31 Dec 2025",
+       "30 Sep 2025",
+       "30 Sep 2026"
+      ],
+      "rows": [
+       {
+        "label": "Cash as printed on the balance sheet",
+        "cells": [
+         "={4328-FY2021-CASH_REP}",
+         "={4328-FY2022-CASH_REP}",
+         "={4328-FY2023-CASH}",
+         "={4328-FY2024-CASH}",
+         "={4328-FY2025-CASH}",
+         "={4328-9M2025-CASH}",
+         "={4328-9M2026-CASH}"
+        ]
+       },
+       {
+        "label": "  less project escrow inside that line",
+        "cells": [
+         "={4328-FY2021-ESC_IN_CASH}",
+         "={4328-FY2022-ESC_IN_CASH}",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       },
+       {
+        "label": "Available cash, used in net debt",
+        "cells": [
+         "={r0c0}-{r1c0}",
+         "={r0c1}-{r1c1}",
+         "={r0c2}",
+         "={r0c3}",
+         "={r0c4}",
+         "={r0c5}",
+         "={r0c6}"
+        ],
+        "bold": true
+       },
+       {
+        "label": "Memo: escrow on its own line, never in cash",
+        "cells": [
+         "",
+         "",
+         "={4328-FY2023-RESTR_CASH}",
+         "={4328-FY2024-RESTR_CASH}",
+         "={4328-FY2025-RESTR_CASH}",
+         "={4328-9M2025-RESTR_CASH}",
+         "={4328-9M2026-RESTR_CASH}"
+        ]
+       }
+      ],
+      "note": "The money in project escrow can be spent only on the licensed project, so it is not counted against group debt."
+     }
+    ],
+    "cell_notes": {
+     "FCF_AI|FY2023": "No interest payment on loans is printed. The finance cost added to the loans and settled inside loan repayments is used.",
+     "FCF_AI|FY2024": "No interest payment on loans is printed. The finance cost added to the loans and settled inside loan repayments is used.",
+     "FCF_AI|FY2025": "No interest payment on loans is printed. The finance cost added to the loans and settled inside loan repayments is used.",
+     "FCF_AI|9M2025": "No interest payment on loans is printed. The finance cost added to the loans and settled inside loan repayments is used.",
+     "FCF_AI|9M2026": "No interest payment on loans is printed. The finance cost added to the loans and settled inside loan repayments is used."
+    }
+   }
+  },
+  "classification_note": "Constituents = the 16 companies the archive files under Real Estate Management & Development, as in its coverage index. Jabal Omar Development (4250) and Taiba Investments (4090) are filed under Consumer Services and are covered in that workbook.",
+  "split_data": true,
+  "revenue_chart_from": "FY2023",
+  "chart_note": "Revenue starts in FY2023: totals for FY2022 hold 14 of the 16 companies, because MCDC and Cenomi Centers report short periods for that year.",
+  "matched_tables": [
+   {
+    "title": "Leverage, the same 15 companies at every date (SAR m)",
+    "periods": [
+     "FY2024",
+     "FY2025",
+     "9M2025",
+     "9M2026"
+    ],
+    "require": [
+     "NET_DEBT",
+     "EBITDA_C",
+     "EBITDA_U"
+    ],
+    "exclude": [
+     "4328"
+    ],
+    "key": "LEV",
+    "rows": [
+     {
+      "label": "Borrowings",
+      "metric": "DEBT"
+     },
+     {
+      "label": "Lease liabilities",
+      "metric": "LEASE_LIAB"
+     },
+     {
+      "label": "Available cash (without project escrow)",
+      "metric": "CASH"
+     },
+     {
+      "label": "Short-term bank deposits",
+      "metric": "ST_DEP"
+     },
+     {
+      "label": "Net debt",
+      "metric": "NET_DEBT",
+      "bold": true
+     },
+     {
+      "label": "EBITDA (calculated)",
+      "metric": "EBITDA_C"
+     },
+     {
+      "label": "EBITDA excluding one-offs",
+      "metric": "EBITDA_U"
+     },
+     {
+      "label": "Net debt / EBITDA (calculated; 9M annualised)",
+      "num": "NET_DEBT",
+      "den": "EBITDA_C",
+      "ann": true,
+      "fmt": "x"
+     },
+     {
+      "label": "Net debt / EBITDA excluding one-offs (9M annualised)",
+      "num": "NET_DEBT",
+      "den": "EBITDA_U",
+      "ann": true,
+      "fmt": "x"
+     }
+    ],
+    "note": "Ladun is left out at every date because no filing gives its borrowings at 30 September 2025. Net debt counts available cash only."
+   },
+   {
+    "title": "Cash flow before and after interest and lease payments, same companies in every period (SAR m)",
+    "periods": [
+     "FY2023",
+     "FY2024",
+     "FY2025",
+     "9M2025",
+     "9M2026"
+    ],
+    "require": [
+     "CFO",
+     "FCF",
+     "FCF_AL",
+     "FCF_AI"
+    ],
+    "exclude": [],
+    "key": "CASHFLOW",
+    "rows": [
+     {
+      "label": "Operating cash flow",
+      "metric": "CFO"
+     },
+     {
+      "label": "Capital expenditure (Red Sea 9M: with investment property)",
+      "metric": "CAPEX"
+     },
+     {
+      "label": "Investment-property spend, where reported",
+      "metric": "IP_CAPEX"
+     },
+     {
+      "label": "Free cash flow",
+      "metric": "FCF",
+      "bold": true
+     },
+     {
+      "label": "Lease payments shown in financing",
+      "metric": "LEASE_PAY"
+     },
+     {
+      "label": "Free cash flow after lease payments",
+      "metric": "FCF_AL"
+     },
+     {
+      "label": "Interest shown outside operating cash flow",
+      "calc": "{FCF_AL}-{FCF_AI}"
+     },
+     {
+      "label": "Free cash flow after interest and lease payments",
+      "metric": "FCF_AI",
+      "bold": true
+     }
+    ],
+    "note": "Interest that a company shows in operating cash flow is already deducted there, so each payment is counted once. Banan (from 2025) and Ladun (from 2023) print no interest paid on loans; the finance cost settled inside loan repayments is used. Not disclosed, and not nil: Red Sea's split of its nine-month spending and Sumou's spending on the Public Benefit Market in 2022 to 2025."
+   }
+  ],
+  "matched_chart": {
+   "key": "CASHFLOW",
+   "title": "Operating cash flow and free cash flow (SAR m)",
+   "basis": "the same companies in every period",
+   "metrics": [
+    "CFO",
+    "FCF",
+    "FCF_AI"
+   ],
+   "labels": [
+    "Operating cash flow",
+    "Free cash flow",
+    "After interest and leases"
+   ],
+   "colors": [
+    "1F3864",
+    "F2A93B",
+    "7F7F7F"
+   ]
+  },
+  "linked_tables": [
+   {
+    "title": "Leverage of the same 15 companies on adjusted views (SAR m)",
+    "first": "",
+    "cols": [
+     "30 Sep 2025",
+     "30 Sep 2026",
+     "Change"
+    ],
+    "rows": [
+     {
+      "label": "Net debt",
+      "cells": [
+       "={MT:LEV:NET_DEBT:9M2025}",
+       "={MT:LEV:NET_DEBT:9M2026}",
+       "={r0c1}-{r0c0}"
+      ],
+      "bold": true
+     },
+     {
+      "label": "EBITDA excluding one-offs, nine months",
+      "cells": [
+       "={MT:LEV:EBITDA_U:9M2025}",
+       "={MT:LEV:EBITDA_U:9M2026}",
+       "={r1c1}-{r1c0}"
+      ]
+     },
+     {
+      "label": "Net debt / EBITDA excluding one-offs",
+      "cells": [
+       "={r0c0}/({r1c0}*12/9)",
+       "={r0c1}/({r1c1}*12/9)",
+       "={r2c1}-{r2c0}"
+      ],
+      "fmt": "x",
+      "bold": true
+     },
+     {
+      "label": "  also without gains on property disposals",
+      "cells": [
+       "={r0c0}/(({r1c0}-SUMIFS(Land_sales!$I:$I,Land_sales!$D:$D,\"9M2025\",Land_sales!$E:$E,\"Non-core or investment-property disposal\"))*12/9)",
+       "={r0c1}/(({r1c1}-SUMIFS(Land_sales!$I:$I,Land_sales!$D:$D,\"9M2026\",Land_sales!$E:$E,\"Non-core or investment-property disposal\"))*12/9)",
+       "={r3c1}-{r3c0}"
+      ],
+      "fmt": "x"
+     },
+     {
+      "label": "  also without large plot sales",
+      "cells": [
+       "={r0c0}/(({r1c0}-SUMIFS(Land_sales!$I:$I,Land_sales!$D:$D,\"9M2025\",Land_sales!$E:$E,\"Non-core or investment-property disposal\")-SUMIFS(Land_sales!$I:$I,Land_sales!$D:$D,\"9M2025\",Land_sales!$E:$E,\"Large plot, ordinary course\"))*12/9)",
+       "={r0c1}/(({r1c1}-SUMIFS(Land_sales!$I:$I,Land_sales!$D:$D,\"9M2026\",Land_sales!$E:$E,\"Non-core or investment-property disposal\")-SUMIFS(Land_sales!$I:$I,Land_sales!$D:$D,\"9M2026\",Land_sales!$E:$E,\"Large plot, ordinary course\"))*12/9)",
+       "={r4c1}-{r4c0}"
+      ],
+      "fmt": "x"
+     },
+     {
+      "label": "Illustrative proxy for Al Akaria's undisclosed September escrow: its December 2024 and December 2025 balances",
+      "cells": [
+       595,
+       458,
+       "={r5c1}-{r5c0}"
+      ],
+      "src": "Year-end balances, not September balances: SAR 595m at 31 December 2024 stands in for 30 September 2025, SAR 458m at 31 December 2025 for 30 September 2026. The interims print none. 4020_ALAKARIA/2025_Annual_filed2026-04-07.pdf p.7"
+     },
+     {
+      "label": "Illustrative: net debt / EBITDA with that December proxy out of cash",
+      "cells": [
+       "=({r0c0}+{r5c0})/({MT:LEV:EBITDA_C:9M2025}*12/9)",
+       "=({r0c1}+{r5c1})/({MT:LEV:EBITDA_C:9M2026}*12/9)",
+       "={r6c1}-{r6c0}"
+      ],
+      "fmt": "x"
+     },
+     {
+      "label": "Illustrative: net debt / EBITDA excluding one-offs with that December proxy out of cash",
+      "cells": [
+       "=({r0c0}+{r5c0})/({r1c0}*12/9)",
+       "=({r0c1}+{r5c1})/({r1c1}*12/9)",
+       "={r7c1}-{r7c0}"
+      ],
+      "fmt": "x"
+     }
+    ],
+    "note": "The first three ratios are before any adjustment for Al Akaria's undisclosed escrow. The two illustrative ratios use December balances as stand-ins; they are not September measurements. Analytical views; the nine months are annualised. No large sale is annualised away: a plot sold once a year weighs more in nine months than in twelve."
+   },
+   {
+    "title": "Revenue and EBITDA without property disposals, and without large plot sales (SAR m)",
+    "first": "",
+    "cols": [
+     "FY2022",
+     "FY2023",
+     "FY2024",
+     "FY2025",
+     "9M 2025",
+     "9M 2026",
+     "9M change (% or points)"
+    ],
+    "rows": [
+     {
+      "label": "Revenue, sector total",
+      "bold": true,
+      "cells": [
+       "={TOT-REV-FY2022}",
+       "={TOT-REV-FY2023}",
+       "={TOT-REV-FY2024}",
+       "={TOT-REV-FY2025}",
+       "={TOT-REV-9M2025}",
+       "={TOT-REV-9M2026}",
+       "={r0c5}/{r0c4}-1"
+      ],
+      "fmts": {
+       "6": "pct"
+      }
+     },
+     {
+      "label": "  less sales of investment property and non-core land",
+      "cells": [
+       "=-SUMIFS(Land_sales!$G:$G,Land_sales!$D:$D,\"FY2022\",Land_sales!$E:$E,\"Non-core or investment-property disposal\")",
+       "=-SUMIFS(Land_sales!$G:$G,Land_sales!$D:$D,\"FY2023\",Land_sales!$E:$E,\"Non-core or investment-property disposal\")",
+       "=-SUMIFS(Land_sales!$G:$G,Land_sales!$D:$D,\"FY2024\",Land_sales!$E:$E,\"Non-core or investment-property disposal\")",
+       "=-SUMIFS(Land_sales!$G:$G,Land_sales!$D:$D,\"FY2025\",Land_sales!$E:$E,\"Non-core or investment-property disposal\")",
+       "=-SUMIFS(Land_sales!$G:$G,Land_sales!$D:$D,\"9M2025\",Land_sales!$E:$E,\"Non-core or investment-property disposal\")",
+       "=-SUMIFS(Land_sales!$G:$G,Land_sales!$D:$D,\"9M2026\",Land_sales!$E:$E,\"Non-core or investment-property disposal\")",
+       ""
+      ],
+      "fmts": {
+       "6": "pct"
+      }
+     },
+     {
+      "label": "Operating revenue",
+      "bold": true,
+      "cells": [
+       "={r0c0}+{r1c0}",
+       "={r0c1}+{r1c1}",
+       "={r0c2}+{r1c2}",
+       "={r0c3}+{r1c3}",
+       "={r0c4}+{r1c4}",
+       "={r0c5}+{r1c5}",
+       "={r2c5}/{r2c4}-1"
+      ],
+      "fmts": {
+       "6": "pct"
+      }
+     },
+     {
+      "label": "EBITDA (calculated)",
+      "bold": true,
+      "cells": [
+       "={TOT-EBITDA_C-FY2022}",
+       "={TOT-EBITDA_C-FY2023}",
+       "={TOT-EBITDA_C-FY2024}",
+       "={TOT-EBITDA_C-FY2025}",
+       "={TOT-EBITDA_C-9M2025}",
+       "={TOT-EBITDA_C-9M2026}",
+       "={r3c5}/{r3c4}-1"
+      ],
+      "fmts": {
+       "6": "pct"
+      }
+     },
+     {
+      "label": "  less one-off items (One_offs sheet)",
+      "cells": [
+       "={TOT-EBITDA_U-FY2022}-{TOT-EBITDA_C-FY2022}",
+       "={TOT-EBITDA_U-FY2023}-{TOT-EBITDA_C-FY2023}",
+       "={TOT-EBITDA_U-FY2024}-{TOT-EBITDA_C-FY2024}",
+       "={TOT-EBITDA_U-FY2025}-{TOT-EBITDA_C-FY2025}",
+       "={TOT-EBITDA_U-9M2025}-{TOT-EBITDA_C-9M2025}",
+       "={TOT-EBITDA_U-9M2026}-{TOT-EBITDA_C-9M2026}",
+       ""
+      ],
+      "fmts": {
+       "6": "pct"
+      }
+     },
+     {
+      "label": "EBITDA excluding one-offs",
+      "bold": true,
+      "cells": [
+       "={r3c0}+{r4c0}",
+       "={r3c1}+{r4c1}",
+       "={r3c2}+{r4c2}",
+       "={r3c3}+{r4c3}",
+       "={r3c4}+{r4c4}",
+       "={r3c5}+{r4c5}",
+       "={r5c5}/{r5c4}-1"
+      ],
+      "fmts": {
+       "6": "pct"
+      }
+     },
+     {
+      "label": "  less gains on those property sales",
+      "cells": [
+       "=-SUMIFS(Land_sales!$I:$I,Land_sales!$D:$D,\"FY2022\",Land_sales!$E:$E,\"Non-core or investment-property disposal\")",
+       "=-SUMIFS(Land_sales!$I:$I,Land_sales!$D:$D,\"FY2023\",Land_sales!$E:$E,\"Non-core or investment-property disposal\")",
+       "=-SUMIFS(Land_sales!$I:$I,Land_sales!$D:$D,\"FY2024\",Land_sales!$E:$E,\"Non-core or investment-property disposal\")",
+       "=-SUMIFS(Land_sales!$I:$I,Land_sales!$D:$D,\"FY2025\",Land_sales!$E:$E,\"Non-core or investment-property disposal\")",
+       "=-SUMIFS(Land_sales!$I:$I,Land_sales!$D:$D,\"9M2025\",Land_sales!$E:$E,\"Non-core or investment-property disposal\")",
+       "=-SUMIFS(Land_sales!$I:$I,Land_sales!$D:$D,\"9M2026\",Land_sales!$E:$E,\"Non-core or investment-property disposal\")",
+       ""
+      ],
+      "fmts": {
+       "6": "pct"
+      }
+     },
+     {
+      "label": "EBITDA excluding one-offs and property disposals",
+      "bold": true,
+      "cells": [
+       "={r5c0}+{r6c0}",
+       "={r5c1}+{r6c1}",
+       "={r5c2}+{r6c2}",
+       "={r5c3}+{r6c3}",
+       "={r5c4}+{r6c4}",
+       "={r5c5}+{r6c5}",
+       "={r7c5}/{r7c4}-1"
+      ],
+      "fmts": {
+       "6": "pct"
+      }
+     },
+     {
+      "label": "  margin on operating revenue",
+      "fmt": "pct",
+      "cells": [
+       "={r7c0}/{r2c0}",
+       "={r7c1}/{r2c1}",
+       "={r7c2}/{r2c2}",
+       "={r7c3}/{r2c3}",
+       "={r7c4}/{r2c4}",
+       "={r7c5}/{r2c5}",
+       "=({r8c5}-{r8c4})*100"
+      ],
+      "fmts": {
+       "6": "num"
+      }
+     },
+     {
+      "label": "Sensitivity: large plot sales in revenue",
+      "cells": [
+       "=-SUMIFS(Land_sales!$G:$G,Land_sales!$D:$D,\"FY2022\",Land_sales!$E:$E,\"Large plot, ordinary course\")",
+       "=-SUMIFS(Land_sales!$G:$G,Land_sales!$D:$D,\"FY2023\",Land_sales!$E:$E,\"Large plot, ordinary course\")",
+       "=-SUMIFS(Land_sales!$G:$G,Land_sales!$D:$D,\"FY2024\",Land_sales!$E:$E,\"Large plot, ordinary course\")",
+       "=-SUMIFS(Land_sales!$G:$G,Land_sales!$D:$D,\"FY2025\",Land_sales!$E:$E,\"Large plot, ordinary course\")",
+       "=-SUMIFS(Land_sales!$G:$G,Land_sales!$D:$D,\"9M2025\",Land_sales!$E:$E,\"Large plot, ordinary course\")",
+       "=-SUMIFS(Land_sales!$G:$G,Land_sales!$D:$D,\"9M2026\",Land_sales!$E:$E,\"Large plot, ordinary course\")",
+       ""
+      ],
+      "fmts": {
+       "6": "pct"
+      }
+     },
+     {
+      "label": "Sensitivity: gross profit on large plot sales",
+      "cells": [
+       "=-SUMIFS(Land_sales!$I:$I,Land_sales!$D:$D,\"FY2022\",Land_sales!$E:$E,\"Large plot, ordinary course\")",
+       "=-SUMIFS(Land_sales!$I:$I,Land_sales!$D:$D,\"FY2023\",Land_sales!$E:$E,\"Large plot, ordinary course\")",
+       "=-SUMIFS(Land_sales!$I:$I,Land_sales!$D:$D,\"FY2024\",Land_sales!$E:$E,\"Large plot, ordinary course\")",
+       "=-SUMIFS(Land_sales!$I:$I,Land_sales!$D:$D,\"FY2025\",Land_sales!$E:$E,\"Large plot, ordinary course\")",
+       "=-SUMIFS(Land_sales!$I:$I,Land_sales!$D:$D,\"9M2025\",Land_sales!$E:$E,\"Large plot, ordinary course\")",
+       "=-SUMIFS(Land_sales!$I:$I,Land_sales!$D:$D,\"9M2026\",Land_sales!$E:$E,\"Large plot, ordinary course\")",
+       ""
+      ],
+      "fmts": {
+       "6": "pct"
+      }
+     },
+     {
+      "label": "Operating revenue without large plots",
+      "cells": [
+       "={r2c0}+{r9c0}",
+       "={r2c1}+{r9c1}",
+       "={r2c2}+{r9c2}",
+       "={r2c3}+{r9c3}",
+       "={r2c4}+{r9c4}",
+       "={r2c5}+{r9c5}",
+       "={r11c5}/{r11c4}-1"
+      ],
+      "fmts": {
+       "6": "pct"
+      }
+     },
+     {
+      "label": "EBITDA without disposals and large plots",
+      "cells": [
+       "={r7c0}+{r10c0}",
+       "={r7c1}+{r10c1}",
+       "={r7c2}+{r10c2}",
+       "={r7c3}+{r10c3}",
+       "={r7c4}+{r10c4}",
+       "={r7c5}+{r10c5}",
+       "={r12c5}/{r12c4}-1"
+      ],
+      "fmts": {
+       "6": "pct"
+      }
+     },
+     {
+      "label": "  margin",
+      "fmt": "pct",
+      "cells": [
+       "={r12c0}/{r11c0}",
+       "={r12c1}/{r11c1}",
+       "={r12c2}/{r11c2}",
+       "={r12c3}/{r11c3}",
+       "={r12c4}/{r11c4}",
+       "={r12c5}/{r11c5}",
+       "=({r13c5}-{r13c4})*100"
+      ],
+      "fmts": {
+       "6": "num"
+      }
+     }
+    ],
+    "note": "Ordinary sales of development land and plots, and their cost, stay in revenue and EBITDA. Taken out: property held to earn rent and land held for sale outside the projects, where the company books the sale in revenue. Disposals booked in other income are in the one-off items. FY2022 is partial (14 of 16 companies). For FY2025 Al Akaria's disposals are the nine-month amount, because the annual report no longer prints them. Each sale is in the Land_sales sheet."
+   },
+   {
+    "title": "From printed cash to available cash: off-plan project escrow (SAR m)",
+    "first": "",
+    "cols": [
+     "FY2022",
+     "FY2023",
+     "FY2024",
+     "FY2025",
+     "9M 2025",
+     "9M 2026"
+    ],
+    "rows": [
+     {
+      "label": "Cash as printed on the balance sheets",
+      "cells": [
+       "={SUM-CASH-FY2022}+SUM({r1c0}:{r7c0})",
+       "={SUM-CASH-FY2023}+SUM({r1c1}:{r7c1})",
+       "={SUM-CASH-FY2024}+SUM({r1c2}:{r7c2})",
+       "={SUM-CASH-FY2025}+SUM({r1c3}:{r7c3})",
+       "={SUM-CASH-9M2025}+SUM({r1c4}:{r7c4})",
+       "={SUM-CASH-9M2026}+SUM({r1c5}:{r7c5})"
+      ],
+      "bold": true,
+      "src": "Companies with a balance sheet at the date"
+     },
+     {
+      "label": "  Al Akaria: escrow inside printed cash",
+      "cells": [
+       "={4020-FY2022-ESC_IN_CASH}",
+       "={4020-FY2023-ESC_IN_CASH}",
+       "={4020-FY2024-ESC_IN_CASH}",
+       "={4020-FY2025-ESC_IN_CASH}",
+       "not printed",
+       "not printed"
+      ],
+      "src": "Annual reports print the escrow inside cash. The interims do not print it: cash at 30 September is before escrow (last printed at year-ends: 595 in December 2024, 458 in December 2025). 4020_ALAKARIA/2025_Annual_filed2026-04-07.pdf p.7; 2026_Q3_filed2026-11-19.pdf p.5"
+     },
+     {
+      "label": "  KEC: escrow inside printed cash",
+      "cells": [
+       "={4310-FY2022-ESC_IN_CASH}",
+       "={4310-FY2023-ESC_IN_CASH}",
+       "={4310-FY2024-ESC_IN_CASH}",
+       "own line",
+       "={4310-9M2025-ESC_IN_CASH}",
+       "own line"
+      ],
+      "src": "\"Not readily available for general use\". Own line since the 2025 annual. 4310_KEC/2026_Q3_filed2026-11-15.pdf p.24"
+     },
+     {
+      "label": "  Retal: escrow inside printed cash",
+      "cells": [
+       "={4322-FY2022-ESC_IN_CASH}",
+       "={4322-FY2023-ESC_IN_CASH}",
+       "={4322-FY2024-ESC_IN_CASH}",
+       "own line",
+       "={4322-9M2025-ESC_IN_CASH}",
+       "own line"
+      ],
+      "src": "Release supervised by the regulator. Own line since the 2025 annual. 4322_RETAL/2026_Q3_filed2026-11-09.pdf p.19"
+     },
+     {
+      "label": "  Sumou: escrow inside printed cash",
+      "cells": [
+       "={4323-FY2022-ESC_IN_CASH}",
+       "={4323-FY2023-ESC_IN_CASH}",
+       "own line",
+       "own line",
+       "={4323-9M2025-ESC_IN_CASH}",
+       "own line"
+      ],
+      "src": "\"Not available for the general use of the Group\". Own line since the 2024 annual. 4323_SUMOU/2026_Q3_filed2026-10-31.pdf p.27"
+     },
+     {
+      "label": "  Al Majdiah: escrow inside printed cash",
+      "cells": [
+       "none",
+       "none",
+       "own line",
+       "own line",
+       "={4326-9M2025-ESC_IN_CASH}",
+       "own line"
+      ],
+      "src": "Withdrawal needs approval of the off-plan sales committee. 4326_ALMAJDIAH/2026_Q3_filed2026-11-08.pdf p.22"
+     },
+     {
+      "label": "  Al Ramz: escrow inside printed cash",
+      "cells": [
+       "none",
+       "={4327-FY2023-ESC_IN_CASH}",
+       "own line",
+       "own line",
+       "={4327-9M2025-ESC_IN_CASH}",
+       "own line"
+      ],
+      "src": "Only for liabilities of the off-plan projects. 4327_ALRAMZ/2026_Q3_filed2026-11-08.pdf p.14"
+     },
+     {
+      "label": "  Ladun: escrow inside printed cash",
+      "cells": [
+       "={4328-FY2022-ESC_IN_CASH}",
+       "own line",
+       "own line",
+       "own line",
+       "own line",
+       "own line"
+      ],
+      "src": "Only for the off-plan projects. 4328_LADUN/2026_Q3_filed2026-11-19.pdf p.19"
+     },
+     {
+      "label": "Available cash, used in net debt",
+      "cells": [
+       "={r0c0}-SUM({r1c0}:{r7c0})",
+       "={r0c1}-SUM({r1c1}:{r7c1})",
+       "={r0c2}-SUM({r1c2}:{r7c2})",
+       "={r0c3}-SUM({r1c3}:{r7c3})",
+       "={r0c4}-SUM({r1c4}:{r7c4})",
+       "={r0c5}-SUM({r1c5}:{r7c5})"
+      ],
+      "bold": true,
+      "src": "Cash of the companies' tables below"
+     },
+     {
+      "label": "Memo: escrow on its own line, never in cash",
+      "cells": [
+       "={4220-FY2022-RESTR_CASH}",
+       "={4220-FY2023-RESTR_CASH}+{4328-FY2023-RESTR_CASH}",
+       "={4220-FY2024-RESTR_CASH}+{4323-FY2024-RESTR_CASH}+{4326-FY2024-RESTR_CASH}+{4327-FY2024-RESTR_CASH}+{4328-FY2024-RESTR_CASH}",
+       "={4220-FY2025-RESTR_CASH}+{4310-FY2025-RESTR_CASH}+{4322-FY2025-RESTR_CASH}+{4323-FY2025-RESTR_CASH}+{4326-FY2025-RESTR_CASH}+{4327-FY2025-RESTR_CASH}+{4328-FY2025-RESTR_CASH}",
+       "={4220-9M2025-RESTR_CASH}+{4328-9M2025-RESTR_CASH}",
+       "={4220-9M2026-RESTR_CASH}+{4310-9M2026-RESTR_CASH}+{4322-9M2026-RESTR_CASH}+{4323-9M2026-RESTR_CASH}+{4326-9M2026-RESTR_CASH}+{4327-9M2026-RESTR_CASH}+{4328-9M2026-RESTR_CASH}"
+      ],
+      "src": "Emaar EC, KEC, Retal, Sumou, Al Majdiah, Al Ramz, Ladun, at the dates when each shows it apart"
+     }
+    ],
+    "note": "Test used for every company: if the money can be spent only on the licensed project, it is not available to repay group debt. This is a view for net debt; the balance sheets are not changed. Dar Al Arkan sells off-plan but discloses no escrow balance, so its cash is used as printed; the amount is unknown, not nil. Masar's \"restricted accounts\" stay in cash, because its prospectus says the group may use them (4325_MASAR/Published_IPO_Prospectus_2025.pdf p.258). No escrow is named by MCDC, ARDCO, Red Sea, Alandalus, Cenomi Centers or Banan."
+   },
+   {
+    "title": "Sensitivity: sector operating cash flow of FY2023 with Masar as first reported (SAR m)",
+    "first": "",
+    "cols": [
+     "First reported",
+     "Main series",
+     "Difference"
+    ],
+    "rows": [
+     {
+      "label": "Masar operating cash flow, FY2023",
+      "cells": [
+       -501.521762,
+       "={4325-FY2023-CFO}",
+       "={r0c1}-{r0c0}"
+      ],
+      "src": "4325_MASAR/Published_IPO_Prospectus_2025.pdf p.554; 4325_MASAR/2024_Annual_filed2025-03-25.pdf p.10"
+     },
+     {
+      "label": "Sector operating cash flow, FY2023",
+      "cells": [
+       "={r1c1}-{r0c1}+{r0c0}",
+       "={TOT-CFO-FY2023}",
+       "={r1c1}-{r1c0}"
+      ],
+      "bold": true,
+      "src": "The main series keeps the latest comparative"
+     }
+    ],
+    "note": "The first-reported figure is a sensitivity, not a replacement series. The full trail is on the Masar page and in the Restatements sheet."
+   }
+  ],
+  "restatement_note": "Masar (4325) is the largest entry. Its signed 2023 statements, published in the listing prospectus, show operating cash flow of SAR -501.5m for FY2023; the signed 2024 statements show SAR +1,166.4m for the same year. Investing cash flow moved by SAR -1,674.9m and financing by SAR +7.0m, so the change in cash is the same. The tables use the latest comparative. FY2022 was not presented again on the new basis, so Masar's FY2022 and FY2023 operating cash flows are not comparable.",
+  "ratio_labels": {
+   "ND_EBITDA": "Net debt / EBITDA (x)\n9M columns only: annualised, same {n} companies",
+   "ND_EBITDA_U": "Net debt / EBITDA excl. one-offs (x)\n9M columns only: annualised, same {n} companies"
+  },
+  "matched_ytd_ratios": {
+   "ND_EBITDA": {
+    "snapshot": "  Snapshot, 30 September 2026, all companies\n  (not comparable with the 9M 2025 column)"
+   },
+   "ND_EBITDA_U": {
+    "count": true
+   }
+  }
+ }
+}

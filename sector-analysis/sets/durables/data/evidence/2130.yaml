@@ -1,0 +1,505 @@
+# Evidence from Saudi Industrial Development Company (SIDC) filings. Facts only; page = physical PDF page; amounts in SAR m (the filings print SAR) unless a unit says otherwise.
+ticker: '2130'
+company: Saudi Industrial Development Company (SIDC)
+perimeter_changes:
+- event: No acquisition, disposal, deconsolidation or discontinued operation found in FY2022-9M2026; subsidiaries (Sleep High, Sleep High Egypt, SIDC Commercial, SIDC Projects, Emdad 50%) unchanged
+  type: null
+  date: null
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2022-9M2026
+  unit: SAR m
+  source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf
+  page: 17
+  quote: null
+  status: not found
+- event: SIDC Commercial Investment Company became wholly owned directly by SIDC after SIDC Projects waived its stake (internal; 100% before and after)
+  type: new_subsidiary
+  date: '2023'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2023
+  unit: SAR m
+  source: 2130_SIDC/2024_Annual_filed2025-04-28.pdf
+  page: 18
+  quote: During the year 2023, SIDC Projects Investment Company waived its stake in SIDC Commercial Investment Company
+- event: Machine reclassified to assets held for sale in 2022 (0.876) and impaired in 2023; an asset, not a business
+  type: null
+  date: '2022'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2022-FY2023
+  unit: SAR m
+  source: 2130_SIDC/2023_Annual_filed2024-04-13.pdf
+  page: 8
+  quote: Impairment of Current Assets 26 (9,467,504) (8,276,646)
+  note: The FY2023 impairment of current assets includes 0.876 on the held-for-sale asset (in IMPAIR_CF) and 8.845 on inventory.
+- event: Non-binding memorandum of understanding (8 August 2026) to study buying all of Industrial Production Services Company; Alinma Investment appointed adviser on 16 September 2026
+  type: acquisition
+  date: '2026-08-08'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: 9M2026
+  unit: SAR m
+  source: 2130_SIDC/2026_Q3_filed2026-11-15.pdf
+  page: 22
+  quote: announced the signing of a non-binding memorandum of understanding to study the acquisition of the entire share capital of Industrial Production Services Company
+  note: Not completed; no consideration or revenue given.
+segments:
+- {period: FY2022, segment: Mattresses and sponges, basis: operating, revenue: 134.15, profit: null, unit: SAR m, source: 2130_SIDC/2023_Annual_filed2024-04-13.pdf, page: 45}
+- {period: FY2022, segment: Sanitary ware, basis: operating, revenue: 12.74, profit: null, unit: SAR m, source: 2130_SIDC/2023_Annual_filed2024-04-13.pdf, page: 45}
+- {period: FY2022, segment: Transportation (Emdad), basis: operating, revenue: 8.46, profit: null, unit: SAR m, source: 2130_SIDC/2023_Annual_filed2024-04-13.pdf, page: 45}
+- {period: FY2023, segment: Mattresses and sponges, basis: operating, revenue: 129.62, profit: null, unit: SAR m, source: 2130_SIDC/2023_Annual_filed2024-04-13.pdf, page: 45}
+- {period: FY2023, segment: Sanitary ware, basis: operating, revenue: 11.87, profit: null, unit: SAR m, source: 2130_SIDC/2023_Annual_filed2024-04-13.pdf, page: 45}
+- {period: FY2023, segment: Transportation (Emdad), basis: operating, revenue: 9.45, profit: null, unit: SAR m, source: 2130_SIDC/2023_Annual_filed2024-04-13.pdf, page: 45}
+- {period: FY2024, segment: Mattresses and sponges, basis: operating, revenue: 119.70, profit: null, unit: SAR m, source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf, page: 59}
+- {period: FY2024, segment: Sanitary ware, basis: operating, revenue: 7.86, profit: null, unit: SAR m, source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf, page: 59}
+- {period: FY2024, segment: Transportation (Emdad), basis: operating, revenue: 10.11, profit: null, unit: SAR m, source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf, page: 59}
+- period: FY2025
+  segment: Mattresses and sponges
+  basis: operating
+  revenue: 80.88
+  profit: -23.88
+  unit: SAR m
+  source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf
+  page: 59
+  note: Profit = segment result attributable to the parent as given in the segment note.
+- {period: FY2025, segment: Sanitary ware, basis: operating, revenue: 5.46, profit: -20.23, unit: SAR m, source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf, page: 59}
+- {period: FY2025, segment: Transportation (Emdad), basis: operating, revenue: 12.47, profit: 1.06, unit: SAR m, source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf, page: 59}
+- {period: 9M2025, segment: Mattresses and sponges, basis: operating, revenue: 63.30, profit: null, unit: SAR m, source: 2130_SIDC/2026_Q3_filed2026-11-15.pdf, page: 15}
+- {period: 9M2025, segment: Sanitary ware, basis: operating, revenue: 4.02, profit: null, unit: SAR m, source: 2130_SIDC/2026_Q3_filed2026-11-15.pdf, page: 15}
+- {period: 9M2025, segment: Transportation (Emdad), basis: operating, revenue: 8.96, profit: null, unit: SAR m, source: 2130_SIDC/2026_Q3_filed2026-11-15.pdf, page: 15}
+- {period: 9M2026, segment: Mattresses and sponges, basis: operating, revenue: 46.98, profit: -13.04, unit: SAR m, source: 2130_SIDC/2026_Q3_filed2026-11-15.pdf, page: 14}
+- {period: 9M2026, segment: Sanitary ware, basis: operating, revenue: 3.01, profit: -11.38, unit: SAR m, source: 2130_SIDC/2026_Q3_filed2026-11-15.pdf, page: 14}
+- {period: 9M2026, segment: Transportation (Emdad), basis: operating, revenue: 11.95, profit: 1.90, unit: SAR m, source: 2130_SIDC/2026_Q3_filed2026-11-15.pdf, page: 14}
+- {period: FY2022, segment: Arab Republic of Egypt (Sleep High Egypt), basis: geographic, revenue: 31.57, profit: 0.88, unit: SAR m, source: 2130_SIDC/2023_Annual_filed2024-04-13.pdf, page: 45}
+- {period: FY2023, segment: Arab Republic of Egypt (Sleep High Egypt), basis: geographic, revenue: 20.36, profit: 5.19, unit: SAR m, source: 2130_SIDC/2023_Annual_filed2024-04-13.pdf, page: 45}
+- {period: FY2024, segment: Arab Republic of Egypt (Sleep High Egypt), basis: geographic, revenue: 19.46, profit: -2.41, unit: SAR m, source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf, page: 60}
+- {period: FY2025, segment: Arab Republic of Egypt (Sleep High Egypt), basis: geographic, revenue: 14.88, profit: -2.32, unit: SAR m, source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf, page: 60}
+- {period: 9M2025, segment: Arab Republic of Egypt (Sleep High Egypt), basis: geographic, revenue: 11.45, profit: -0.74, unit: SAR m, source: 2130_SIDC/2026_Q3_filed2026-11-15.pdf, page: 15}
+- {period: 9M2026, segment: Arab Republic of Egypt (Sleep High Egypt), basis: geographic, revenue: 7.31, profit: -0.96, unit: SAR m, source: 2130_SIDC/2026_Q3_filed2026-11-15.pdf, page: 15}
+revenue_drivers:
+- period: FY2022
+  driver: Egyptian pound fell against the riyal by an average of 36.5% (translation of Sleep High Egypt)
+  value: -36.5
+  unit: '%'
+  source: 2130_SIDC/2022_Annual_filed2023-05-15.pdf
+  page: 37
+  quote: During the year 2022 the Egyptian pound recorded a decrease in the exchange rate against the Saudi riyal by an average of 36.5%.
+- period: FY2023
+  driver: Egyptian pound fell by an average of 20% in 2023 (FY2023 annual)
+  value: -20.0
+  unit: '%'
+  source: 2130_SIDC/2023_Annual_filed2024-04-13.pdf
+  page: 40
+  quote: During the year 2023 the Egyptian pound recorded a decrease in the exchange rate against the Saudi riyal by an average of 20%.
+- period: FY2024
+  driver: Egyptian pound fell by an average of 64% in 2024; the same note gives 25% for 2023
+  value: -64.0
+  unit: '%'
+  source: 2130_SIDC/2024_Annual_filed2025-04-28.pdf
+  page: 42
+  quote: 'the Egyptian pound recorded a decrease in the exchange rate against the Saudi riyal by an average of 64% (2023: 25%)'
+- period: FY2025
+  driver: Egyptian pound appreciated by an average of 6% in 2025
+  value: 6.0
+  unit: '%'
+  source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf
+  page: 48
+  quote: 'The Egyptian Pound appreciated by an average of 6% during 2025 (2024: depreciated by 64%) against the Saudi Riyal'
+  note: L'azurde's FY2025 annual reports an average 6.6% devaluation of the pound in 2025; the two filings disagree.
+- period: FY2025
+  driver: E-commerce sales 5.39 (FY2024 6.36); export sales 0.50 (0.51)
+  value: 5.39
+  unit: SAR m
+  source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf
+  page: 60
+  quote: E-commerce sales 5,387,972 6,363,780
+- period: FY2025
+  driver: Social Development Bank loan of SAR 10m (5% profit rate) to the Emdad subsidiary to finance capital expansion
+  value: 10.0
+  unit: SAR m
+  source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf
+  page: 58
+  quote: a Sharia-compliant financing agreement with the Social Development Bank for an amount of SAR 10 million to finance the Company’s capital expansion
+- period: FY2026
+  driver: Planned investment in (sh) brand showrooms from 2026 (no number of showrooms or revenue given)
+  value: null
+  unit: null
+  source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf
+  page: 14
+  quote: including the planned investment in (sh) brand showrooms starting in 2026
+- period: FY2025
+  driver: Inventory write-down (impairment of inventory) inside impairment of current assets
+  value: 19.76
+  unit: SAR m
+  source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf
+  page: 62
+  quote: Inventory impairment (Note 10) 19,758,745 3,995,835
+- period: 9M2026
+  driver: Inventory impairment 9.04 (9M2025 3.75); inventory provision 27.9 against gross inventory 52.0 at 30 September 2026
+  value: 9.04
+  unit: SAR m
+  source: 2130_SIDC/2026_Q3_filed2026-11-15.pdf
+  page: 19
+  quote: Impairment of inventories (Note 8) 1,353,244 964,095 9,037,723 3,751,020
+one_offs:
+- period: FY2022
+  item: Gain on sale of property, plant and equipment [O-2130-01]
+  amount: 0.022
+  unit: SAR m
+  pnl_line: Other income (note 28)
+  recurring: false
+  source: 2130_SIDC/2023_Annual_filed2024-04-13.pdf
+  page: 47
+  quote: Gain from sale of property, plant and equipment 131,441 21,724
+- period: FY2022
+  item: Unrealised gain on financial assets at fair value through profit or loss [O-2130-02]
+  amount: 0.990
+  unit: SAR m
+  pnl_line: Face of the income statement, below loss from operations
+  recurring: false
+  source: 2130_SIDC/2023_Annual_filed2024-04-13.pdf
+  page: 8
+  quote: Unrealized (loss) / gain from the financial assets at fair value through profit or loss 13 (301,604) 990,478
+- period: FY2023
+  item: Write-off of credit facilities (Arab Investment Bank, Egypt) after the final court ruling [O-2130-03]
+  amount: 3.943
+  unit: SAR m
+  pnl_line: Other income (note 28)
+  recurring: false
+  source: 2130_SIDC/2024_Annual_filed2025-04-28.pdf
+  page: 52
+  quote: Write-off of Credit facilities (Note 21) 119,897 3,942,902
+  note: Note 21 (p49) explains the derecognition after the Court of Cassation verdict of 16 March 2023 and the Cairo Economic Court judgment of 30 April 2023.
+- period: FY2023
+  item: Gain on sale of property, plant and equipment [O-2130-04]
+  amount: 0.131
+  unit: SAR m
+  pnl_line: Other income (note 28)
+  recurring: false
+  source: 2130_SIDC/2023_Annual_filed2024-04-13.pdf
+  page: 47
+  quote: Gain from sale of property, plant and equipment 131,441 21,724
+- period: FY2023
+  item: Realised gain on financial assets at fair value through profit or loss [O-2130-05]
+  amount: 2.224
+  unit: SAR m
+  pnl_line: Face of the income statement
+  recurring: false
+  source: 2130_SIDC/2023_Annual_filed2024-04-13.pdf
+  page: 8
+  quote: Realized gain from financial assets at fair value through profit or loss 2,223,586 -
+- period: FY2023
+  item: Unrealised loss on financial assets at fair value through profit or loss [O-2130-06]
+  amount: -0.302
+  unit: SAR m
+  pnl_line: Face of the income statement
+  recurring: false
+  source: 2130_SIDC/2023_Annual_filed2024-04-13.pdf
+  page: 8
+  quote: Unrealized (loss) / gain from the financial assets at fair value through profit or loss 13 (301,604) 990,478
+- period: FY2023
+  item: Lease adjustment gain (adjustment in lease liabilities) [O-2130-07]
+  amount: 0.538
+  unit: SAR m
+  pnl_line: Not stated (non-cash item in the cash flow)
+  recurring: false
+  source: 2130_SIDC/2024_Annual_filed2025-04-28.pdf
+  page: 12
+  quote: Adjustment in lease liabilities 84,652 (537,687)
+- period: FY2024
+  item: Write-off of credit facilities [O-2130-08]
+  amount: 0.120
+  unit: SAR m
+  pnl_line: Other income (note 28)
+  recurring: false
+  source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf
+  page: 62
+  quote: Write-off of credit facilities - 119,897
+- period: FY2024
+  item: Gain on sale of property, plant and equipment [O-2130-09]
+  amount: 0.481
+  unit: SAR m
+  pnl_line: Other income (note 28)
+  recurring: false
+  source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf
+  page: 62
+  quote: Gain from sale of property, plant and equipment 774,798 480,740
+- period: FY2024
+  item: Realised gain on financial assets at fair value through profit or loss (portfolio sold) [O-2130-10]
+  amount: 1.544
+  unit: SAR m
+  pnl_line: Face of the income statement
+  recurring: false
+  source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf
+  page: 10
+  quote: Realized gain from financial assets at fair value through profit or loss 13 - 1,544,478
+- period: FY2024
+  item: Lease adjustment loss (adjustment in lease liabilities) [O-2130-11]
+  amount: -0.085
+  unit: SAR m
+  pnl_line: Not stated (non-cash item in the cash flow)
+  recurring: false
+  source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf
+  page: 12
+  quote: Adjustment in lease liabilities (16,650) 84,652
+- period: FY2025
+  item: Gain on sale of property, plant and equipment [O-2130-12]
+  amount: 0.775
+  unit: SAR m
+  pnl_line: Other income (note 28)
+  recurring: false
+  source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf
+  page: 62
+  quote: Gain from sale of property, plant and equipment 774,798 480,740
+- period: FY2025
+  item: Lease adjustment gain (adjustment in lease liabilities) [O-2130-13]
+  amount: 0.017
+  unit: SAR m
+  pnl_line: Not stated (non-cash item in the cash flow)
+  recurring: false
+  source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf
+  page: 12
+  quote: Adjustment in lease liabilities (16,650) 84,652
+- period: 9M2025
+  item: Gain on sale of property, plant and equipment [O-2130-14]
+  amount: 0.724
+  unit: SAR m
+  pnl_line: Other income, net
+  recurring: false
+  source: 2130_SIDC/2026_Q3_filed2026-11-15.pdf
+  page: 7
+  quote: Gain from sale of property, plant and equipment (631,234) (723,820)
+- period: 9M2026
+  item: Gain on sale of property, plant and equipment [O-2130-15]
+  amount: 0.631
+  unit: SAR m
+  pnl_line: Other income, net
+  recurring: false
+  source: 2130_SIDC/2026_Q3_filed2026-11-15.pdf
+  page: 7
+  quote: Gain from sale of property, plant and equipment (631,234) (723,820)
+restatements:
+- period_restated: FY2023
+  item: Accumulated losses at 31 December 2023 and 1 January 2024 (Ibn Rushd fair-value reserve transfer reversed)
+  from: -267.662
+  to: -134.762
+  unit: SAR m
+  reason: FY2025 annual note 29 (IAS 8) reverses the 2023 transfer of the Ibn Rushd FVOCI reserve (132.9) to accumulated losses; the fair-value reserve moves from +8.3 to -124.6. Equity composition only; no effect on profit, assets, liabilities or cash flows.
+  source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf
+  page: 63
+  quote: Accumulated losses (267,662,464) 132,900,000 (134,762,464)
+- period_restated: FY2024
+  item: Accumulated losses at 31 December 2024 become retained earnings
+  from: -5.626
+  to: 127.274
+  unit: SAR m
+  reason: Same correction; fair-value reserve -4.2 to -137.1; total equity unchanged.
+  source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf
+  page: 63
+  quote: Accumulated losses (5,625,912) 132,900,000 127,274,088
+- period_restated: 9M2025
+  item: Cash-flow presentation of 9M2025 (some items reclassified); 9M2025 profit, revenue and operating cash flow unchanged
+  from: null
+  to: null
+  unit: SAR m
+  reason: 2026 Q3 note 17; operating cash flow 9M2025 is -7.99 in both interims.
+  source: 2130_SIDC/2026_Q3_filed2026-11-15.pdf
+  page: 22
+  quote: Certain items in the interim condensed consolidated statement of cash flows have been reclassified to conform with the presentation adopted
+significant_events:
+- date: '2023-04-30'
+  event: Egyptian court rulings end the dispute with the Arab Investment Bank; Sleep High Egypt's credit facilities are derecognised (gain 3.9 in other income)
+  financial_effect: 3.943
+  source: 2130_SIDC/2024_Annual_filed2025-04-28.pdf
+  page: 49
+  quote: Relying on this final ruling, the Group derecognized the related liability and eliminated the associated balance of the credit facilities from the accounting records
+- date: '2023'
+  event: Goodwill impairment of 30.0 on the Sleep High mattress cash-generating unit; PP&E impairment 16.4
+  financial_effect: -46.367
+  source: 2130_SIDC/2023_Annual_filed2024-04-13.pdf
+  page: 8
+  quote: Impairment of Goodwill 6 (30,000,000) -
+- date: '2023-12-31'
+  event: Accumulated losses of 267.7 (66.9% of capital of 400) as first reported, after the transfer of the Ibn Rushd reserve (later reversed)
+  financial_effect: null
+  source: 2130_SIDC/2023_Annual_filed2024-04-13.pdf
+  page: 12
+  quote: '2022: net loss of SAR 38.8 million), resulting in accumulated losses of SAR 267.7 million as at 31 December 2023'
+- date: '2024-09-19'
+  event: Extraordinary General Assembly approves capital reduction of 265 (26.5 million shares cancelled) to absorb accumulated losses; capital 400 to 135
+  financial_effect: -265.0
+  source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf
+  page: 63
+  quote: During the year ended 31 December 2024, the Company’s share capital was reduced by SAR 265 million to offset accumulated losses.
+- date: '2025-06-22'
+  event: Capital Market Authority notice that the 2023 transfer of the Ibn Rushd reserve breached IFRS 9 and IFRS 7; correction required in the FY2025 statements
+  financial_effect: null
+  source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf
+  page: 43
+  quote: The Group received a notification from the Capital Market Authority dated 26 Safar 1446H (corresponding to June 22, 2025), stating a violation
+- date: '2025-11-23'
+  event: Tadawul announcement of the correction (reserve reinstated within equity; comparatives for 2023 and 2024 restated)
+  financial_effect: null
+  source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf
+  page: 44
+  quote: on November 23, 2025, the Group announced on the “Tadawul” platform the correction of the accounting treatment
+- date: '2025-11-06'
+  event: Extraordinary General Assembly approves a 165 rights issue (16.5 million shares at SAR 10); proceeds received in December 2025; capital 300; issue costs 5.4
+  financial_effect: 165.0
+  source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf
+  page: 63
+  quote: On 6 November 2025, the Extraordinary General Assembly approved the Board of Directors’ recommendation to increase the Company’s share capital through a rights issue.
+- date: '2025-12'
+  event: Repayment of about 13 of Derayah Finance credit facilities and early repayment of about 5.8 of sukuk facilities
+  financial_effect: null
+  source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf
+  page: 14
+  quote: the Group repaid approximately SAR 13 million of credit facilities with Derayah Finance and made early repayment of sukuk facilities totaling approximately SAR 5.8 million
+- date: '2025-12-31'
+  event: Remaining goodwill of 32.4 on the Sleep High unit impaired to nil (discount rate 14.39%, revenue growth 8.5%)
+  financial_effect: -32.356
+  source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf
+  page: 40
+  quote: an impairment loss on goodwill amounting to SAR 32.4 million was recognized as of 31 December 2025
+- date: '2025-12-31'
+  event: SIDC Ceramics (sanitary-ware) plant impaired (PP&E 1.0, right-of-use asset 0.7) for continued low operating levels
+  financial_effect: -1.676
+  source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf
+  page: 39
+  quote: performed an impairment test for the cash-generating unit relating to the SIDC Ceramics Plant, in light of the continued low operating levels
+- date: '2025'
+  event: Financing from Road Storm Trading and Contracting (the 50% partner in Emdad), 3.0 at end-2024, repaid by end-2025
+  financial_effect: 3.0
+  source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf
+  page: 69
+  quote: Road Storm Trading Associate Financing 5,460,000 3,000,000
+- date: '2026-09-30'
+  event: Going-concern note 2.2 in the 2026 Q3 interim; the reviewer reports a material uncertainty (net loss 30.4, negative operating cash flow)
+  financial_effect: null
+  source: 2130_SIDC/2026_Q3_filed2026-11-15.pdf
+  page: 3
+  quote: indicate that a material uncertainty exists that may cast significant doubt on the Group’s ability to continue as a going concern
+- date: '2026'
+  event: Regional geopolitical tensions; management cannot yet estimate the effect
+  financial_effect: null
+  source: 2130_SIDC/2026_Q3_filed2026-11-15.pdf
+  page: 22
+  quote: the potential financial impact of these events cannot currently be reliably estimated
+audit_opinion:
+- period: FY2021
+  opinion: Qualified (previous auditor), as stated in the FY2022 auditor's other-matter paragraph
+  emphasis_of_matter: none recorded
+  source: 2130_SIDC/2022_Annual_filed2023-05-15.pdf
+  page: 4
+- period: FY2022
+  opinion: Unmodified (Dr. Mohamed Al-Amri & Co., BDO)
+  emphasis_of_matter: none
+  source: 2130_SIDC/2022_Annual_filed2023-05-15.pdf
+  page: 3
+- period: FY2023
+  opinion: Unmodified (BDO) with a material uncertainty related to going concern
+  emphasis_of_matter: 'Net loss 74.4, accumulated losses 267.7, current liabilities above current assets by 16.5 (note 2.3)'
+  source: 2130_SIDC/2023_Annual_filed2024-04-13.pdf
+  page: 3
+- period: FY2024
+  opinion: Unmodified (Crowe Solutions)
+  emphasis_of_matter: Accumulated losses of 267.7 at end-2023 and the capital reduction approved on 19 September 2024 (note 1)
+  source: 2130_SIDC/2024_Annual_filed2025-04-28.pdf
+  page: 3
+- period: 9M2025
+  opinion: Qualified review conclusion (Crowe) on the 2023 transfer of the Ibn Rushd reserve to accumulated losses (also the 2025 Q2 review)
+  emphasis_of_matter: yes (going concern)
+  source: 2130_SIDC/2025_Q3_filed2025-10-30.pdf
+  page: 3
+- period: FY2025
+  opinion: Unmodified (Crowe Solutions)
+  emphasis_of_matter: 'Going concern (recurring losses, negative operating cash flow, budgets not met) and the note 29 restatement'
+  source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf
+  page: 3
+- period: 9M2026
+  opinion: Unmodified review conclusion (Dr. Mohamed Al-Amri & Co., BDO) with a material uncertainty related to going concern
+  emphasis_of_matter: 'Net loss 30.4, negative operating cash flow, translation reserve -52.2 and fair-value reserve -133.5 (note 2.2)'
+  source: 2130_SIDC/2026_Q3_filed2026-11-15.pdf
+  page: 3
+kpis_in_filings:
+- {period: FY2022, kpi: Accumulated losses, value: 63.2, unit: SAR m, source: 2130_SIDC/2023_Annual_filed2024-04-13.pdf, page: 7}
+- {period: FY2023, kpi: Accumulated losses (as first reported), value: 267.7, unit: SAR m, source: 2130_SIDC/2023_Annual_filed2024-04-13.pdf, page: 7}
+- {period: FY2023, kpi: Accumulated losses (restated, FY2025 note 29), value: 134.8, unit: SAR m, source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf, page: 63}
+- {period: 9M2025, kpi: Accumulated losses (2025 Q3, before the correction), value: 36.0, unit: SAR m, source: 2130_SIDC/2025_Q3_filed2025-10-30.pdf, page: 4}
+- {period: FY2025, kpi: Retained earnings, value: 25.5, unit: SAR m, source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf, page: 9}
+- {period: 9M2026, kpi: Accumulated losses, value: 5.8, unit: SAR m, source: 2130_SIDC/2026_Q3_filed2026-11-15.pdf, page: 4}
+- {period: FY2025, kpi: Emdad standalone revenue (FY2024 25.0), value: 27.9, unit: SAR m, source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf, page: 48}
+- {period: FY2025, kpi: Capacity, volumes, showroom counts, value: null, unit: null, source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf, page: 59, status: not found}
+special_extractions:
+- item: Bank interest (FIN_INC) is inside other income ("credit interests"; "finance revenue" in the segment note); no finance-income line on the face
+  period: FY2022-9M2026
+  amount: null
+  unit: SAR m
+  source: 2130_SIDC/2023_Annual_filed2024-04-13.pdf
+  page: 47
+  quote: Credit interests 658,856 672,518
+  note: FIN_INC 0.673 (FY2022), 0.659 (FY2023), 0.063 (FY2024, FY2025 annual segment note p59; the FY2024 annual note p52 shows nil), 0.004 (FY2025), 0.003 (9M2025), nil (9M2026).
+- item: Dividends from FVOCI investments stay in operating income (not FIN_INC, not one-offs)
+  period: FY2022-9M2026
+  amount: null
+  unit: SAR m
+  source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf
+  page: 10
+  quote: Dividends from the financial assets at fair value 686,074 753,016
+  note: 1.325 (FY2022), 1.115 (FY2023), 0.753 (FY2024), 0.686 (FY2025), 0.515 (9M2025), 0.393 (9M2026).
+- item: Government grant on the Social Development Bank loan (deferred income, outside DEBT); its amortisation is the FY2025 cash-flow line labelled write-off of credit facilities
+  period: FY2025
+  amount: 0.124
+  unit: SAR m
+  source: 2130_SIDC/2026_Q3_filed2026-11-15.pdf
+  page: 19
+  quote: Deferred revenue amortized during the period / year (181,803) (124,177)
+  note: The FY2025 annual cash flow (p12) shows 'Write-off of credit facilities (124,177)'; it matches the grant amortisation, so it is not a debt waiver and not a one-off. Grant balance 1.11 at end-2025, 0.93 at 30 September 2026.
+- item: Foreign-exchange differences in other income (not split between trade and financing balances)
+  period: FY2022-FY2025
+  amount: null
+  unit: SAR m
+  source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf
+  page: 62
+  quote: Foreign currency differences 32,702 (1,333,850)
+  note: -3.053 (FY2022), -2.686 (FY2023), -1.334 (FY2024), +0.033 (FY2025); kept in operating income.
+- item: Reversal of provision in other income, not described as non-recurring (driver, not a one-off)
+  period: FY2024
+  amount: 2.287
+  unit: SAR m
+  source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf
+  page: 62
+  quote: Reversal of provision - 2,286,531
+- item: Withholding-tax claim under dispute (contingent liability)
+  period: 9M2026
+  amount: 0.719
+  unit: SAR m
+  source: 2130_SIDC/2026_Q3_filed2026-11-15.pdf
+  page: 22
+  quote: the Group had contingent liabilities amounting to SAR 719,382, representing a disputed tax claim
+open_questions:
+- question: The filings give different average falls of the Egyptian pound for 2023 (20% in the FY2023 annual, 25% in the FY2024 annual) and an average appreciation of 6% for 2025, while L'azurde reports a 6.6% devaluation for 2025. No EGP revenue or rates are printed, so the FX step is not determinable.
+  source: 2130_SIDC/2024_Annual_filed2025-04-28.pdf
+  page: 42
+- question: FY2024 bank interest is nil in the FY2024 annual's other-income note but 0.063 as finance revenue in the FY2025 annual segment note; we use the later figure (immaterial).
+  source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf
+  page: 59
+- question: The P&L line of the 'adjustment in lease liabilities' (FY2023 -0.538, FY2024 +0.085, FY2025 -0.017 in the cash flow) is not stated; we treat it as a lease modification result inside other income.
+  source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf
+  page: 12
+- question: FY2024 inventory write-down is 4.00 in the impairment note but 4.80 in the cash flow; we use the note.
+  source: 2130_SIDC/2025_Annual_filed2026-04-08.pdf
+  page: 62
+- question: Other income, net in the 2026 Q3 interim rose to 3.71 for 9M2026 (2.53), with 2.98 in the third quarter alone, but no breakdown is given beyond the 0.63 disposal gain in the cash flow; any further one-off inside it cannot be identified.
+  source: 2130_SIDC/2026_Q3_filed2026-11-15.pdf
+  page: 5

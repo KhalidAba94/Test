@@ -1,0 +1,361 @@
+# Evidence from National Gas and Industrialization Company (GASCO; "Holding" from 2026) filings. Facts only; page = physical PDF
+# page; amounts in SAR m unless stated (statements printed in SAR). Some statement pages of the FY2022-FY2025 annuals are scanned;
+# OCR misreads were corrected against printed totals (e.g. FY2025 selling and distribution expenses read as 402,015,084, printed
+# 102,015,084; share of associates in the FY2025 cash flow read as 40,884,757, printed 10,884,757).
+ticker: '2080'
+company: GASCO (National Gas & Industrialization)
+perimeter_changes:
+- event: Saudi Gas Cylinder Factory (associate) rights issue; the group's stake fell from 37.57% to 33.1% on 1 April 2024
+  type: disposal
+  date: '2024-04-01'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2024
+  unit: SAR m
+  source: 2080_GASCO_HOLDING/2024_Annual_filed2025-03-09.pdf
+  page: 45
+  quote: On 1 April 2024, right issue took place in regards to the investment in Saudi Gas Cylinder Factory Company
+  note: Equity-accounted associate; no effect on consolidated revenue.
+- event: Innovators Company for Communications & IT (started April 2025), Aman Al-Mutqadma Industrial (cylinder maintenance, started May
+    2025) and Alastwana Alamina (cylinder manufacturing, not yet operating) established as wholly owned subsidiaries
+  type: new_subsidiary
+  date: '2025'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 2080_GASCO_HOLDING/2025_Annual_filed2026-03-01.pdf
+  page: 14
+  quote: In March 2025, the Group completed the legal and regulatory procedures required to formally establish a wholly owned ultimate
+    subsidiary
+  note: Start-ups, not acquisitions; no acquired revenue.
+- event: Jacko Gases Company (basic chemicals and industrial gases) acquired, 50% for SR 125m including a capital increase; consolidated
+    as a subsidiary (control despite 50%) from 25 May 2026
+  type: acquisition
+  date: '2026-05-25'
+  consideration: 125.0
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: 9M2026
+  unit: SAR m
+  source: 2080_GASCO_HOLDING/2026_Q3_filed2026-11-12.pdf
+  page: 10
+  quote: the transaction was completed on 25 May 2026, being the date on which the Group obtained control of Jacko Gases Company.
+  note: 'Above the 0.5% materiality threshold (SAR 16.3m of FY2025 revenue). Revenue and profit since acquisition are not disclosed. Provisional
+    PPA (p.11): net assets 177.1 (cash 126.7, trade receivables 25.5, PP&E 33.2, bank facilities 6.3), non-controlling interests 88.5,
+    goodwill 36.5; net cash inflow on acquisition 1.7. Profit attributable to non-controlling interests in 9M 2026 is 2.3 (p.5); Jacko
+    is the only subsidiary with minority holders, so its post-acquisition profit is about 4.6 (we calculate, 2.3 / 50%).'
+- event: National Automotive Services Solutions (wholesale, retail and repair of motor vehicles) established, 100%
+  type: new_subsidiary
+  date: '2026'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: 9M2026
+  unit: SAR m
+  source: 2080_GASCO_HOLDING/2026_Q3_filed2026-11-12.pdf
+  page: 10
+  quote: Services Solutions 7053320136 motor vehicles Saudi Arabia 100% -
+  note: Line 9 of the subsidiaries table (name printed over two lines); start-up, no acquired revenue.
+segments:
+- {period: FY2025, segment: Central region (operating income; revenue before eliminations 4,097.5), basis: geographic, revenue: null, profit: 37.5,
+  unit: SAR m, source: 2080_GASCO_HOLDING/2025_Annual_filed2026-03-01.pdf, page: 63}
+- {period: FY2025, segment: Western region (revenue before eliminations 1,303.8), basis: geographic, revenue: null, profit: 46.4, unit: SAR m,
+  source: 2080_GASCO_HOLDING/2025_Annual_filed2026-03-01.pdf, page: 63}
+- {period: FY2025, segment: Eastern region (revenue before eliminations 602.0), basis: geographic, revenue: null, profit: 48.7, unit: SAR m,
+  source: 2080_GASCO_HOLDING/2025_Annual_filed2026-03-01.pdf, page: 63}
+- {period: FY2025, segment: Southern region (revenue before eliminations 436.4), basis: geographic, revenue: null, profit: 33.7, unit: SAR m,
+  source: 2080_GASCO_HOLDING/2025_Annual_filed2026-03-01.pdf, page: 63}
+- {period: FY2024, segment: 'Regions: Central 63.5, Western 48.4, Eastern 32.7, Southern 0.9 (operating income)', basis: geographic, revenue: 2869.2,
+  profit: 145.5, unit: SAR m, source: 2080_GASCO_HOLDING/2025_Annual_filed2026-03-01.pdf, page: 63}
+- {period: 9M2026, segment: 'Regions: Central 81.1, Western 60.1, Eastern 44.8, Southern 7.3, eliminations 20.6 (operating profit)', basis: geographic,
+  revenue: 3124.2, profit: 213.9, unit: SAR m, source: 2080_GASCO_HOLDING/2026_Q3_filed2026-11-12.pdf, page: 24}
+- {period: 9M2025, segment: 'Regions: Central 31.3, Western 51.1, Eastern 39.5, Southern 3.1, eliminations 16.6 (operating profit)', basis: geographic,
+  revenue: 2373.1, profit: 141.5, unit: SAR m, source: 2080_GASCO_HOLDING/2026_Q3_filed2026-11-12.pdf, page: 24}
+revenue_drivers:
+- period: FY2025
+  driver: Gas sales (LPG), the main revenue line
+  value: 3039.7
+  unit: SAR m
+  source: 2080_GASCO_HOLDING/2025_Annual_filed2026-03-01.pdf
+  page: 70
+  quote: Gas sales 3,039,743,242 2,643,824,034
+  note: 'FY2024 2,643.8; FY2023 2,279.3 and FY2022 1,938.4 (FY2023 annual p.62). Other lines FY2025 (FY2024): cylinders and tanks 114.2
+    (103.6), commercial projects 78.1 (98.9), services, transport and installation 24.0 (15.9), scrap 12.7 (7.0). Single geographic
+    market: Saudi Arabia. No volumes (tons) are disclosed.'
+- period: 9M2026
+  driver: Gas sales
+  value: 2874.2
+  unit: SAR m
+  source: 2080_GASCO_HOLDING/2026_Q3_filed2026-11-12.pdf
+  page: 22
+  quote: Gas sales 1,175,467,942 745,829,171 2,874,249,046 2,217,552,227
+  note: '9M2025 2,217.6. Other lines 9M2026 (9M2025): cylinders and tanks 89.6 (85.2), commercial projects 82.0 (45.1), services, transport
+    and installation 70.8 (16.1), scrap 7.5 (9.2).'
+- period: FY2025
+  driver: Cost of gas sold
+  value: 2188.2
+  unit: SAR m
+  source: 2080_GASCO_HOLDING/2025_Annual_filed2026-03-01.pdf
+  page: 71
+  quote: Cost of gas sold 2,188,195,209 1,853,586,678
+  note: FY2023 1,576.8, FY2022 1,298.6 (FY2023 annual p.63). Transportation expense in cost of revenues 93.3 (58.8) in FY2025.
+- period: 9M2026
+  driver: Increase in the margin on LPG sales approved by the Ministry of Energy, effective 1 January 2026
+  value: null
+  unit: SAR m
+  source: 2080_GASCO_HOLDING/2026_Q3_filed2026-11-12.pdf
+  page: 10
+  quote: During the period, the Ministry of Energy approved an increase in the margin on LPG sales. The revised margin was effective from
+    1 January 2026.
+  note: The size of the increase and its revenue effect are not disclosed; first announced after the FY2025 year end (FY2025 annual p.14).
+- period: FY2025
+  driver: Change in useful lives of PP&E (buildings 20 to 33 years, machinery 10 to 20, cages 5 to 10, vehicles 5 to 5-10)
+  value: -44.7
+  unit: SAR m
+  source: 2080_GASCO_HOLDING/2025_Annual_filed2026-03-01.pdf
+  page: 20
+  quote: The change in estimates of useful lives related to the above items resulted in a decrease in depreciation expense
+  note: Depreciation of PP&E 61.5 (105.5) (FY2025 annual p.11); D&A used for EBITDA 75.0 (117.3).
+- period: FY2025
+  driver: Investments income (dividends from FVOCI equity, rent from investment property, FVTPL fair-value changes)
+  value: 48.6
+  unit: SAR m
+  source: 2080_GASCO_HOLDING/2025_Annual_filed2026-03-01.pdf
+  page: 72
+  quote: Dividends income from investment at FVOCI 47,510,959 47,833,596
+  note: 'FY2025 (FY2024): dividends 47.5 (47.8), rent 12.6 (12.4), FVTPL (11.5) (+8.5). FY2023 92.7 (dividends 49.4, rent 12.2, FVTPL
+    +31.1) and FY2022 77.4 (dividends 68.2, rent 13.0, FVTPL (3.9), murabaha 0.2) (FY2023 annual p.64). 9M2026 26.3 (dividends 14.2,
+    rent 9.4, FVTPL +2.7), 9M2025 44.8 (2026 Q3 p.22). Main dividend payer: National Industrial Gases Company (9%), SAR 46.8m a year
+    (FY2025 annual p.51).'
+one_offs:
+- period: FY2022
+  item: Gain on disposal of property, plant and equipment
+  amount: 30.9
+  unit: SAR m
+  pnl_line: Other income, net
+  recurring: false
+  source: 2080_GASCO_HOLDING/2023_Annual_filed2024-03-18.pdf
+  page: 65
+  quote: Gain on disposal of property, plant and equipment, net 3,658,961 30,868,003
+  note: 14.4% of attributable profit. Smaller disposal gains recur every year (FY2023 3.7, FY2024 5.0, FY2025 0.5).
+- period: FY2023
+  item: Change in fair value of financial assets at FVTPL (gain)
+  amount: 31.1
+  unit: SAR m
+  pnl_line: Investments income
+  recurring: false
+  source: 2080_GASCO_HOLDING/2023_Annual_filed2024-03-18.pdf
+  page: 64
+  quote: Change in fair value of financial assets held at FVTPL (note 11.1.b) 31,068,780 (3,935,885)
+  note: 13.7% of attributable profit. Registered (fair-value results on financial investments are one-offs whatever their size).
+- period: FY2022
+  item: Change in fair value of financial assets at FVTPL (loss)
+  amount: -3.9
+  unit: SAR m
+  pnl_line: Investments income
+  recurring: false
+  source: 2080_GASCO_HOLDING/2023_Annual_filed2024-03-18.pdf
+  page: 64
+  quote: Change in fair value of financial assets held at FVTPL (note 11.1.b) 31,068,780 (3,935,885)
+  note: FY2022 comparative (3,935,885); 1.8% of attributable profit. Registered (category rule).
+- period: FY2024
+  item: Change in fair value of financial assets at FVTPL (gain)
+  amount: 8.5
+  unit: SAR m
+  pnl_line: Investments income
+  recurring: false
+  source: 2080_GASCO_HOLDING/2024_Annual_filed2025-03-09.pdf
+  page: 69
+  quote: Change in fair value of financial assets held at FVTPL (Note 11.1.B) 8,518,756 31,068,780
+  note: 3.4% of attributable profit. Registered (category rule, fair-value results on financial investments).
+- period: FY2025
+  item: Change in fair value of financial assets at FVTPL (loss)
+  amount: -11.5
+  unit: SAR m
+  pnl_line: Investments income
+  recurring: false
+  source: 2080_GASCO_HOLDING/2025_Annual_filed2026-03-01.pdf
+  page: 72
+  quote: (Note 11.1.b) (11,488,641) 8,518,756
+  note: 4.6% of attributable profit. Registered (category rule, fair-value results on financial investments).
+- period: FY2025
+  item: Loss on disposal of financial assets held at amortised cost (sukuk sold)
+  amount: -6.6
+  unit: SAR m
+  pnl_line: Separate line below operating income (inside our operating income)
+  recurring: false
+  source: 2080_GASCO_HOLDING/2025_Annual_filed2026-03-01.pdf
+  page: 9
+  quote: Loss on disposal of financial assets held at amortised cost (6,551,114) -
+  note: 2.6% of FY2025 attributable profit (3.5% of 9M 2025). Registered (category rule, disposal results on investments), in FY2025
+    and in 9M 2025, where the whole loss fell.
+- period: 9M2025
+  item: Loss on disposal of financial assets held at amortised cost (sukuk sold)
+  amount: -6.6
+  unit: SAR m
+  pnl_line: Separate line below operating profit (inside our operating income)
+  recurring: false
+  source: 2080_GASCO_HOLDING/2026_Q3_filed2026-11-12.pdf
+  page: 5
+  quote: Loss on disposal of financial asset held at amortised cost - - - (6,551,114)
+  note: 9M 2025 comparative; same loss as in FY2025. Registered.
+- period: 9M2025
+  item: Change in fair value of investments at FVTPL (loss)
+  amount: -0.3
+  unit: SAR m
+  pnl_line: Investments income
+  recurring: false
+  source: 2080_GASCO_HOLDING/2026_Q3_filed2026-11-12.pdf
+  page: 22
+  quote: investments in FVTPL 566,626 6,114,537 2,667,933 (255,272)
+  note: 'Columns: Q3 2026, Q3 2025, 9M 2026, 9M 2025. 9M 2025 loss 255,272. Registered (category rule).'
+- period: 9M2026
+  item: Change in fair value of investments at FVTPL (gain)
+  amount: 2.7
+  unit: SAR m
+  pnl_line: Investments income
+  recurring: false
+  source: 2080_GASCO_HOLDING/2026_Q3_filed2026-11-12.pdf
+  page: 22
+  quote: investments in FVTPL 566,626 6,114,537 2,667,933 (255,272)
+  note: 9M 2026 gain 2,667,933; cash-flow deduction p.7. Registered (category rule).
+- period: FY2025
+  item: Reversal of zakat provisions for prior years' additional assessments settled and closed (below profit before zakat)
+  amount: 12.3
+  unit: SAR m
+  pnl_line: Zakat
+  recurring: false
+  source: 2080_GASCO_HOLDING/2025_Annual_filed2026-03-01.pdf
+  page: 69
+  quote: 'During the year, there have been a reversal of SR 12 million (2024: SR 18 million) which mainly relates to prior years additional
+    assessments'
+  note: FY2024 reversal 18.0. Outside our operating income; drivers only.
+restatements:
+- period_restated: FY2021
+  item: Cash, total assets and equity restated (15 corrections of prior-period errors, IAS 8)
+  from: 1651.3
+  to: 1736.2
+  unit: SAR m
+  reason: 'FY2022 annual note 39: revaluation of the unquoted Arabian United Floating Glass investment (+58.3 equity), reversal of an
+    unapplied-collections balance linked to a 2019 embezzlement (+27.4), unrecorded invoices (-1.4), zakat (-0.5), a debt instrument
+    reclassified to amortised cost (+1.1); cash +1.5 reclassified from FVTOCI (restatement 9)'
+  source: 2080_GASCO_HOLDING/2022_Annual_filed2023-03-29.pdf
+  page: 76
+  quote: management has restated the comparative figures to adjust prior year consolidated financial statements.
+  note: Cash 61.9 to 63.4; total assets 2,274.5 to 2,338.0 (p.79); equity 1,651.3 to 1,736.2 (p.80). Note text p.76-78.
+- period_restated: FY2022
+  item: Operating cash flow 379.8 to 392.9 (rent from investment properties 12.95 and short-term murabaha income 0.17 moved from investing
+    to operating cash flows)
+  from: 379.8
+  to: 392.9
+  unit: SAR m
+  reason: Re-presented in the FY2023 annual cash-flow statement without a note; investing cash flow changed by the same 13.1
+  source: 2080_GASCO_HOLDING/2023_Annual_filed2024-03-18.pdf
+  page: 11
+  quote: operating activities 184,600,783 392,882,058
+  note: The FY2022 annual (p.11-12) deducted rent income 12,952,648 and murabaha income 168,778 in operating activities and showed them
+    in investing; the FY2023 annual does not.
+- period_restated: FY2022
+  item: Accrued rental asset reclassified from current to non-current prepayments (27.9 at 31 Dec 2022; 21.1 at 1 Jan 2022)
+  from: null
+  to: null
+  unit: SAR m
+  reason: FY2023 annual note 37 changes to comparatives; balance sheet only
+  source: 2080_GASCO_HOLDING/2023_Annual_filed2024-03-18.pdf
+  page: 76
+  quote: the Group reassessed the presentation of accrued rental asset balance which was incorrectly classified as a current asset
+- period_restated: FY2024
+  item: Operating cash flow 194.1 to 155.8; Tier 1 perpetual sukuk (SR 138m) reclassified from amortised cost to FVTPL with their cash
+    flows (purchase of 38.3 moved into operating activities)
+  from: 194.1
+  to: 155.8
+  unit: SAR m
+  reason: FY2025 annual note 38 comparative figures
+  source: 2080_GASCO_HOLDING/2025_Annual_filed2026-03-01.pdf
+  page: 84
+  quote: Certain investments in Tier 1 perpetual securities previously classified as financial assets held at amortised cost amounting
+    to SR 138 million
+  note: The FVTPL working-capital line for FY2024 is (24.0) in the FY2025 annual (p.11) against +14.3 in the FY2024 annual (p.11); 14.3
+    - 38.3 = (24.0).
+significant_events:
+- date: '2025-11-04'
+  event: Extraordinary general assembly approved conversion into a holding company; name changed in 2026 to National Gas and Industrialization
+    Company Holding; assets and liabilities being reallocated to operating subsidiaries
+  financial_effect: None on the consolidated statements, per the company
+  source: 2080_GASCO_HOLDING/2025_Annual_filed2026-03-01.pdf
+  page: 14
+  quote: This reallocation has no impact on the Group's consolidated financial statements.
+- date: '2025'
+  event: Amortised-cost sukuk sold (proceeds 103.3) and Tier 1 sukuk held at FVTPL partly sold (FVTPL disposals 100.3); new SIDF loan of
+    SR 50m (48.15 drawn) after the old SIDF loan was repaid
+  financial_effect: Loss on disposal 6.6; borrowings 48.15 at 31 Dec 2025 (119.7 at 31 Dec 2024)
+  source: 2080_GASCO_HOLDING/2025_Annual_filed2026-03-01.pdf
+  page: 65
+  quote: During the year, the Group signed an agreement to obtain another loan from Saudi Industrial Development Fund (SIDF) amounting to
+    SR 50 million.
+- date: '2026-01-01'
+  event: Higher margin on LPG sales approved by the Ministry of Energy
+  financial_effect: Not quantified
+  source: 2080_GASCO_HOLDING/2025_Annual_filed2026-03-01.pdf
+  page: 14
+  quote: Subsequent to the reporting date, the Ministry of Energy approved an increase in the margin on LPG sales.
+- date: '2026-05-25'
+  event: Jacko Gases acquisition completed (50%, SR 125m, control)
+  financial_effect: Goodwill 36.5; non-controlling interests 88.5; cash acquired 126.7
+  source: 2080_GASCO_HOLDING/2026_Q3_filed2026-11-12.pdf
+  page: 11
+  quote: Goodwill arising on acquisition 36,468,582
+- date: '2026-09-30'
+  event: Borrowings rose to 186.6 (loans received 426.3, repaid 295.2 in 9M 2026); bank guarantee to Saudi Aramco for LPG supply SR 749m
+    (SR 560m)
+  financial_effect: Net cash 56.6 at 30 Sep 2026 (we calculate from the dataset)
+  source: 2080_GASCO_HOLDING/2026_Q3_filed2026-11-12.pdf
+  page: 23
+  quote: The Group has submitted a bank guarantee to Saudi Arabian Oil Company ("Saudi Aramco") amounting to SR 749 million
+- date: '2026-06-14'
+  event: Interim dividend for H1 2026 of SR 1.50 per share (SR 112.5m), against SR 1.15 for H1 2025 and for H2 2025
+  financial_effect: SAR 112.5m
+  source: 2080_GASCO_HOLDING/2026_Q3_filed2026-11-12.pdf
+  page: 23
+  quote: interim cash dividends to the shareholders for the first half of 2026 of SR 1.5 per share, amounting to SR 112.5 million
+audit_opinion:
+- {period: FY2022, opinion: 'unmodified (PwC); key audit matters: revenue recognition, valuation of unquoted FVOCI assets, restatement
+    of prior years'' figures', emphasis_of_matter: none, source: 2080_GASCO_HOLDING/2022_Annual_filed2023-03-29.pdf, page: 3}
+- {period: FY2023, opinion: 'unmodified (PwC); key audit matters: revenue recognition, valuation of unquoted FVOCI assets', emphasis_of_matter: none,
+  source: 2080_GASCO_HOLDING/2023_Annual_filed2024-03-18.pdf, page: 3}
+- {period: FY2024, opinion: 'unmodified (PwC); key audit matters: revenue recognition, valuation of unquoted FVOCI asset', emphasis_of_matter: none,
+  source: 2080_GASCO_HOLDING/2024_Annual_filed2025-03-09.pdf, page: 3}
+- {period: FY2025, opinion: 'unmodified (PwC); key audit matters: revenue recognition, valuation of unquoted FVOCI asset', emphasis_of_matter: none,
+  source: 2080_GASCO_HOLDING/2025_Annual_filed2026-03-01.pdf, page: 3}
+- {period: 9M2026, opinion: review conclusion unmodified (PwC), emphasis_of_matter: none, source: 2080_GASCO_HOLDING/2026_Q3_filed2026-11-12.pdf,
+  page: 3}
+kpis_in_filings:
+- {period: FY2025, kpi: 'Filling plants financed by the SIDF loan: production capacity in all branches (thousand tons)', value: 1648, unit: count,
+  source: 2080_GASCO_HOLDING/2025_Annual_filed2026-03-01.pdf, page: 65}
+- {period: FY2025, kpi: Transfers from capital work in progress into PP&E, value: 355.9, unit: SAR m, source: 2080_GASCO_HOLDING/2025_Annual_filed2026-03-01.pdf,
+  page: 42}
+- {period: FY2025, kpi: Unused bank facilities (FY2024 197), value: 509, unit: SAR m, source: 2080_GASCO_HOLDING/2025_Annual_filed2026-03-01.pdf,
+  page: 65}
+special_extractions:
+- item: FVTPL investments in operating cash flow (working-capital line)
+  values:
+  - {period: FY2025, amount: 80.3, source: 2080_GASCO_HOLDING/2025_Annual_filed2026-03-01.pdf, page: 11}
+  - {period: FY2024, amount: -24.0, source: 2080_GASCO_HOLDING/2025_Annual_filed2026-03-01.pdf, page: 11, note: restated}
+  - {period: 9M2026, amount: 127.8, source: 2080_GASCO_HOLDING/2026_Q3_filed2026-11-12.pdf, page: 7}
+  - {period: 9M2025, amount: 7.3, source: 2080_GASCO_HOLDING/2026_Q3_filed2026-11-12.pdf, page: 7, note: 'old basis: proceeds from financial
+      assets held at amortised cost of 203.3 are in investing cash flow'}
+open_questions:
+- Jacko Gases' revenue since 25 May 2026 is not disclosed, so the 9M2026/9M2025 perimeter step is not determinable; services, transport
+  and installation revenue rose to 70.8 (16.1) and Q3 2026 revenue to 1,276.9 (795.4) without explanation of how much is Jacko.
+- The size of the LPG margin increase from 1 January 2026 is not disclosed, so price and volume cannot be separated; no sales volumes
+  are given.
+- The 9M2025 cash-flow comparative was not re-presented for the Tier 1 sukuk reclassification (FY2025 annual note 38), so 9M2026 operating
+  cash flow growth is not like for like.
+- Regional segment revenue is shown before large intra-group eliminations (SAR 3,250m in 9M2026), so regional revenue growth is not meaningful.

@@ -1,0 +1,50 @@
+metric_code,applies_to,name,category,unit,aggregation,definition,formula
+TOI,All,Total operating income,Income statement,SAR m,sum,"Total operating income as reported; its components (net special commission or financing income, net fees, other income) were checked to add up.",
+SCI_GROSS,All,Gross special commission / financing income,Income statement,SAR m,sum,Special commission (or financing and investment) income before the expense on deposits and borrowings; supporting line for the margin.,
+SCE,All,Special commission expense / return on deposits,Income statement,SAR m,sum,Special commission (or financing) expense on deposits and borrowings; supporting line for the margin.,
+NSCI,All,Net special commission / financing income,Income statement,SAR m,sum,"Special commission income less expense. For the four Islamic banks (Al Rajhi, Alinma, Albilad, Aljazira), 'net income from financing and investments' is used, as the equivalent line.",
+FEES_NET,All,Net fee & commission income,Income statement,SAR m,sum,Net fee and commission income at the top fee level of the income statement (gross fee income less fee expense where both are shown).,
+FX_INC,All,Foreign exchange income,Income statement,SAR m,sum,"Foreign exchange income (expense), net, as reported; part of other operating income.",
+OTHER_OI,All,Other operating income,Income statement,SAR m,sum,"Total operating income less net special commission (financing) income and net fees: FX, trading, investment, dividend and other income (C).",TOI − NSCI − FEES_NET
+STAFF,All,Salaries and employee-related expenses,Income statement,SAR m,sum,As reported; part of operating expenses before impairment.,
+PREMISES,All,Rent and premises-related expenses,Income statement,SAR m,sum,"As reported, where the income statement shows the line.",
+DEPR,All,Depreciation and amortisation,Income statement,SAR m,sum,Depreciation and amortisation expense in operating expenses (including right-of-use assets and intangibles where shown on separate lines).,
+OPEX_PRE,All,Operating expenses before impairment,Income statement,SAR m,sum,Total operating expenses excluding expected credit losses and other impairment charges (C where the filing's total includes impairments).,
+OPEX_TOTAL,All,Total operating expenses,Income statement,SAR m,sum,"Total operating expenses as reported, including impairment charges where the bank presents them inside operating expenses.",
+OPEX_RECON_DIFF,All,Reconciliation check (operating expenses),Income statement,SAR m,not aggregated,Check figure: operating expenses before impairment + total impairment − total operating expenses. Zero (or rounding) where the parts add up; not an analysis figure.,OPEX_PRE + IMPAIR_TOTAL − OPEX_TOTAL
+PPOP,All,Pre-provision operating profit,Income statement,SAR m,sum,Total operating income less operating expenses before impairment (C).,TOI − OPEX_PRE
+IMPAIR_TOTAL,All,Total impairment charges (net),Income statement,SAR m,sum,"All impairment, provision and expected-credit-loss lines inside operating expenses (loans, investments, other financial assets and other assets).",
+IMPAIR_FIN,All,Credit-loss line on the income statement,Income statement,SAR m,sum,"The income-statement line(s) for credit losses. Its scope differs by bank (some include investments, other financial assets, off-balance-sheet items or real-estate losses), so it is not used for cost of risk; see ECL_LOANS.",
+ECL_LOANS,All,ECL charge on loans and financing (note basis),Income statement,SAR m,sum,"Expected-credit-loss charge for the period on loans, advances and financing to customers only, net of recoveries of amounts written off, read from each bank's credit-risk note; excludes investments, due from banks and (where separable) off-balance-sheet commitments. The comparable cost-of-risk numerator. Residual differences are labelled per bank: Riyad includes off-balance-sheet commitments (not separable); SNB 9M figures are derived and include them; Albilad is gross of recoveries (not disclosed); SAIB 9M 2026 is approximate.",
+OP_PROFIT,All,Profit from operating activities,Income statement,SAR m,sum,Net operating income as reported (total operating income less total operating expenses).,
+SHARE_JV,All,Share of results of associates and joint ventures,Income statement,SAR m,sum,Equity-accounted share of profit or loss of associates and joint ventures.,
+PBT,All,Profit before zakat and income tax,Income statement,SAR m,sum,As reported.,
+ZAKAT_TAX,All,Zakat and income tax,Income statement,SAR m,sum,Zakat plus income tax charged in the income statement (continuing operations).,
+NI_CONT,All,Net profit from continuing operations,Income statement,SAR m,sum,"Profit for the period from continuing operations, after zakat and tax; equals net profit where there are no discontinued operations.",
+NI_DISC,All,Net profit from discontinued operations,Income statement,SAR m,sum,"Profit or loss from discontinued operations, net of zakat and tax, where reported (otherwise none).",
+NI,All,Net profit for the period,Income statement,SAR m,sum,"Profit for the period after zakat and tax, including non-controlling interests and discontinued operations.",
+NI_ATTR,All,Net profit attributable to shareholders,Income statement,SAR m,sum,"Profit attributable to equity holders of the bank, after zakat and tax (before Tier 1 sukuk distributions, which are charged to equity). Kept as reported; never adjusted for one-offs unless the filing gives both the tax/zakat effect and the minority share.",
+T1_COST,All,Tier 1 sukuk distributions,Income statement,SAR m,sum,Distributions on Additional Tier 1 sukuk charged to equity in the period; deducted from profit for the return on ordinary equity.,
+CFO,All,Operating cash flow,Cash flow,SAR m,sum,"Net cash from operating activities as reported. For a bank it moves with deposits, financing and investments, so it is shown for completeness and not used in the analysis.",
+TA,All,Total assets,Balance sheet,SAR m,sum,Period-end.,
+LOANS,All,Net financing (loans and advances),Balance sheet,SAR m,sum,"Loans, advances and financing to customers at period end, net of the expected-credit-loss allowance.",
+INVEST,All,"Investments, net",Balance sheet,SAR m,sum,"Investment securities at period end (amortised cost, FVOCI and FVTPL), as reported.",
+DEPOSITS,All,Customer deposits,Balance sheet,SAR m,sum,Customers' deposits at period end.,
+DEBT_ISSUED,All,"Debt securities, sukuk and term borrowings in issue",Balance sheet,SAR m,sum,"Debt securities, sukuk, subordinated debt and term borrowings in issue at period end, as reported (Tier 1 sukuk are in equity, not here).",
+TE,All,Total equity,Balance sheet,SAR m,sum,"Period-end, including Tier 1 sukuk and non-controlling interests.",
+EQ_ATTR,All,Equity attributable to equity holders,Balance sheet,SAR m,sum,"Period-end equity attributable to equity holders of the bank, including Tier 1 sukuk.",
+T1_SUKUK,All,Tier 1 sukuk,Balance sheet,SAR m,sum,Carrying amount of Additional Tier 1 sukuk classified in equity at period end.,
+EQ_ORD,All,Ordinary shareholders' equity,Balance sheet,SAR m,sum,Equity attributable to equity holders less Tier 1 sukuk (C); the base for return on equity.,EQ_ATTR − T1_SUKUK
+CI,All,Cost-to-income ratio,Ratio,%,ratio of totals,Operating expenses before impairment ÷ total operating income.,OPEX_PRE / TOI
+ROE,All,Return on ordinary equity,Ratio,%,ratio of totals,(Net profit attributable − Tier 1 sukuk distributions) ÷ average of opening and closing ordinary equity; 9M annualised (× 12 ÷ 9).,(NI_ATTR − T1_COST) / avg(EQ_ORD)
+ROA,All,Return on average assets,Ratio,%,ratio of totals,Net profit attributable ÷ average total assets; 9M annualised.,NI_ATTR / avg(TA)
+COR,All,Cost of risk,Ratio,bp,ratio of totals,ECL charge on loans and financing (note basis) ÷ average net loans and financing; 9M annualised; in basis points (1 bp = 0.01%).,ECL_LOANS / avg(LOANS)
+NSCI_YLD,All,Net special commission income / average assets,Ratio,%,ratio of totals,Net special commission (financing) income ÷ average total assets; a margin proxy; 9M annualised.,NSCI / avg(TA)
+FEE_SHARE,All,Net fees / total operating income,Ratio,%,ratio of totals,Net fee and commission income ÷ total operating income.,FEES_NET / TOI
+LDR,All,Loans / customer deposits,Ratio,%,ratio of totals,"Net financing ÷ customer deposits, period-end.",LOANS / DEPOSITS
+GROWTH,All,Growth (matched sample),Analysis,%,—,"Sector growth uses only companies with figures in both periods. n.m. when the base is below SAR 10m, zero or negative, or a profit turns into a loss.",
+CAGR,All,Compound annual growth 2022–25,Analysis,%,—,(FY2025 ÷ FY2022)^(1/3) − 1. Sector CAGR uses companies with figures in every year 2022–2025; n.m. for a company whose span includes a short year.,
+ORGANIC,All,Organic and like-for-like growth,Analysis,%,—,Organic = reported growth − perimeter (acquisitions/disposals) − FX − hyperinflation − accounting changes; like-for-like = organic − revenue from new capacity. 'Not determinable' where the filings do not allow a step to be measured; 'none identified' where they show there was nothing.,
+CONTRIB,All,Contribution to sector growth,Analysis,pp,—,"A company's change in the metric ÷ the sector's prior-period total (matched sample), in percentage points; contributions add up to sector growth.",
+SHARE,All,Share of sector,Analysis,%,—,A company's figure ÷ the sector total for the same period.,
+HHI,All,Concentration index (HHI),Analysis,"0–10,000",—,"Sum of squared total operating income shares × 10,000. Above 2,500 is highly concentrated; 10,000 = one company.",

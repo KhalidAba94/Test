@@ -1,0 +1,170 @@
+{
+ "Retail": {
+  "name": "Consumer Discretionary Distribution & Retail",
+  "slug": "retail",
+  "template": "corporate",
+  "archive": "Retail",
+  "top_line": "REV",
+  "top_line_name": "Revenue",
+  "profit": "NI_ATTR",
+  "constituents": {
+   "4003": {
+    "name": "United Electronics Co. (eXtra)",
+    "sub_industry": "Consumer electronics and appliances (with consumer finance)",
+    "short": "eXtra",
+    "legal_name": "United Electronics Company"
+   },
+   "4008": {
+    "name": "Saudi Company for Hardware (SACO)",
+    "sub_industry": "Hardware, home and garden",
+    "short": "SACO",
+    "legal_name": "Saudi Company for Hardware SACO"
+   },
+   "4050": {
+    "name": "Saudi Automotive Services Co. (SASCO)",
+    "sub_industry": "Fuel stations and automotive services",
+    "short": "SASCO",
+    "legal_name": "Saudi Automotive Services Company (SASCO)"
+   },
+   "4051": {
+    "name": "Baazeem Trading",
+    "sub_industry": "Electrical and household goods",
+    "short": "Baazeem",
+    "legal_name": "Baazeem Trading Company"
+   },
+   "4180": {
+    "name": "Fitaihi Holding Group",
+    "sub_industry": "Jewellery and luxury goods",
+    "short": "Fitaihi",
+    "legal_name": "Fitaihi Holding Group Company"
+   },
+   "4190": {
+    "name": "Jarir Marketing",
+    "sub_industry": "Electronics, books and office supplies",
+    "short": "Jarir",
+    "legal_name": "Jarir Marketing Company"
+   },
+   "4191": {
+    "name": "Abo Moati Bookstores",
+    "sub_industry": "Stationery, office and school supplies",
+    "short": "Abo Moati",
+    "legal_name": "Abdullah Saad Mohammed Abo Moati for Bookstores Company",
+    "period_note": "Financial year ends on 31 March. Each fiscal year is shown under the calendar year holding most of its months: FY2023 = April 2023 to March 2024, FY2025 = April 2025 to March 2026. Its year-to-date to 30 September is six months (April to September), so it is left out of the sector's 9M totals.",
+    "period_labels": {
+     "FY2021": "31 Mar 2022",
+     "FY2022": "FY2022 (Apr 22–Mar 23)",
+     "FY2023": "FY2023 (Apr 23–Mar 24)",
+     "FY2024": "FY2024 (Apr 24–Mar 25)",
+     "FY2025": "FY2025 (Apr 25–Mar 26)",
+     "9M2025": "6M to Sep 2025",
+     "9M2026": "6M to Sep 2026"
+    },
+    "short_periods": {
+     "9M2025": 6,
+     "9M2026": 6
+    },
+    "fy_end": "03"
+   },
+   "4192": {
+    "name": "Al Saif Gallery",
+    "sub_industry": "Home goods and kitchenware",
+    "short": "Al Saif",
+    "legal_name": "Al-Saif Stores for Development and Investment Company"
+   },
+   "4193": {
+    "name": "Nice One Beauty",
+    "sub_industry": "Beauty, online-led",
+    "short": "Nice One",
+    "legal_name": "Nice One Beauty Digital Marketing Company"
+   },
+   "4194": {
+    "name": "Build Station (Marketing Home Group)",
+    "sub_industry": "Building materials and home improvement",
+    "short": "Build Station",
+    "legal_name": "Marketing Home Group for Trading Company"
+   },
+   "4200": {
+    "name": "Aldrees Petroleum and Transport Services",
+    "sub_industry": "Fuel stations and transport services",
+    "short": "Aldrees",
+    "legal_name": "Aldrees Petroleum and Transport Services Company"
+   },
+   "4240": {
+    "name": "Cenomi Retail (AFG International)",
+    "sub_industry": "Franchise fashion and lifestyle retail",
+    "short": "Cenomi Retail",
+    "legal_name": "AFG International Company (previously Fawaz Abdulaziz Al Hokair & Co.)",
+    "short_periods": {
+     "FY2022": 9
+    },
+    "period_note": "Year-end changed from 31 March to 31 December: FY2022 is the nine-month period April to December 2022, kept on this page and left out of the sector's full-year totals; growth across it is not meaningful. FY2021 opening balances are at 31 March 2022.",
+    "period_labels": {
+     "FY2021": "31 Mar 2022",
+     "FY2022": "FY2022 (Apr–Dec 22, 9m)"
+    }
+   }
+  },
+  "table_metrics": [
+   "REV",
+   "GP",
+   "OPINC",
+   "EBITDA_C",
+   "EBITDA_U",
+   "NI_ATTR",
+   "CFO",
+   "CAPEX",
+   "FCF",
+   "DEBT",
+   "LEASE_LIAB",
+   "CASH",
+   "NET_DEBT",
+   "TA",
+   "EQ_ATTR"
+  ],
+  "ratios": {
+   "GP_M": [
+    "GP",
+    "REV_M",
+    "Gross margin"
+   ],
+   "EBITDA_M": [
+    "EBITDA_C",
+    "REV_M",
+    "EBITDA margin (calculated)"
+   ],
+   "EBITDA_M_U": [
+    "EBITDA_U",
+    "REV_M",
+    "EBITDA margin excl. identified one-offs"
+   ],
+   "OP_M": [
+    "OPINC",
+    "REV_M",
+    "Operating margin"
+   ],
+   "NET_M": [
+    "NI_ATTR",
+    "REV_M",
+    "Net margin (attributable)"
+   ],
+   "ROE": [
+    "NI_ATTR",
+    "avg:EQ_ATTR",
+    "Return on equity (attributable; YTD annualised)"
+   ],
+   "CAPEX_INT": [
+    "CAPEX",
+    "REV_M",
+    "Capex / revenue"
+   ],
+   "ND_EBITDA": [
+    "NET_DEBT",
+    "ann:EBITDA_C",
+    "Net debt / EBITDA (x; 9M EBITDA annualised)"
+   ]
+  },
+  "classification_note": "Constituents = the 12 companies the Saudi Exchange classifies in Consumer Discretionary Distribution & Retail at the analysis date, which matches the archive's folder and coverage index. Aldrees (fuel stations and transport services) is included here: the Exchange moved it from Energy effective 14 September 2025. Abo Moati's year ends on 31 March: each fiscal year is shown under the calendar year that holds most of its months, and its six-month year-to-date is left out of the sector's 9M totals. Cenomi Retail changed its year-end from 31 March to 31 December, so its FY2022 is a nine-month period, left out of the sector's full-year totals.",
+  "code": "RET",
+  "fy2021_balance_only": true
+ }
+}

@@ -1,0 +1,397 @@
+ticker: '4140'
+headline: 'SIECO has had no revenue since FY2025: its trading business (SAR 13.2m of revenue in FY2023 and SAR 23.0m in FY2024, sold at a gross loss) stopped,
+  so margins are n.m. It lost SAR 24.9m in FY2025 and SAR 3.6m in 9M 2026, the FY2025 auditor and the 2026 reviewer report a material uncertainty about
+  going concern, and accumulated losses reached 50.68% of capital at 30 September 2026. It has no borrowings; its money is in bank accounts and investment
+  funds.'
+lfl_basis:
+  definition_used: 'Standard bridge on IFRS revenue as reported. Revenue is very small or nil: SAR 0.27m in FY2022 (parent company only), SAR 13.2m in FY2023,
+    SAR 23.0m in FY2024 and nil in FY2025, 9M 2025 and 9M 2026. Perimeter is none identified in every comparison: the only subsidiary, Haddaj Investment
+    (set up in October 2023), has had no revenue; the SARA factory sold in 2022 is a discontinued operation in FY2022 already; the Morocco company never
+    operated. FX and hyperinflation are none identified (Saudi Arabia only; the UAE branch has no separate revenue). New capacity is not determinable for
+    FY2023 and FY2024 (the restarted trading activity is not split by product or contract) and none identified for FY2025 and 9M 2026 (no revenue). Reported
+    growth is therefore organic: n.m. for FY2023 (base below SAR 10m), +73.6% for FY2024, -100% for FY2025, n.m. for 9M 2026 (nil in both periods).'
+  perimeter_changes:
+  - event: SARA medical-supplies factory sold for SR 6m (discontinued; gain 3.54 below PBT)
+    date: '2022'
+    effect: outside revenue in FY2022 and later; none identified
+    source: 4140_SIECO/2022_Annual_filed2023-02-27.pdf p.35
+  - event: Haddaj Investment Company (100%) set up
+    date: '2023-10-18'
+    effect: no revenue; none identified
+    source: 4140_SIECO/2023_Annual_filed2024-03-14.pdf p.12
+  - event: Morocco subsidiary set up (27 Mar 2024), never operated, closed (registration cancelled 6 Oct 2025)
+    date: '2025-10-06'
+    effect: re-presented as discontinued; no revenue
+    source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf p.12, p.34
+  - event: UAE branch closure resolved (legal process still open at 30 Sep 2026)
+    date: '2025-08-25'
+    effect: no separate revenue
+    source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf p.11
+  capacity_changes:
+  - event: Trading restarted in 2023 (sales of goods 9.26 and services 3.97), all goods in FY2024 (22.98), stopped in 2025
+    date: FY2023-FY2025
+    effect: not determinable (no split by product, contract or customer)
+    source: 4140_SIECO/2023_Annual_filed2024-03-14.pdf p.31; 4140_SIECO/2024_Annual_filed2025-04-06.pdf p.29; 4140_SIECO/2025_Annual_filed2026-04-30.pdf
+      p.3
+  - event: Activities changed to trade and repair of motor vehicles, transport, financial and real-estate activities
+    date: '2026'
+    effect: no revenue by 30 Sep 2026
+    source: 4140_SIECO/2026_Q3_filed2026-11-08.pdf p.8-9
+  fx_exposure: None. The company states it operates only in Saudi Arabia (single segment). FY2022 export revenue was nil (SAR 14.9m in FY2021). The UAE
+    branch trades in dirhams, pegged to the US dollar like the riyal, and is being closed.
+  price_volume_support: Not determinable. The filings give revenue only as sales of goods and services rendered; no volumes, prices, products or customers.
+  confidence: High for the none-identified steps; not determinable for new capacity in FY2023 and FY2024.
+  uncertain: What the new activities will be and when, if ever, they produce revenue; the filings give no figures.
+price_volume:
+- period: FY2023 vs FY2022
+  text: 'Revenue rose from SAR 0.27m to SAR 13.2m: sales of goods SAR 9.26m (SAR 0.02m) and services rendered SAR 3.97m (SAR 0.24m). Growth is n.m. on so
+    small a base. No volumes or prices are given.'
+  basis: disclosed (revenue by type); split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 4140_SIECO/2023_Annual_filed2024-03-14.pdf p.31
+  refs:
+  - 4140-FY2023-REV
+  - 4140-FY2022-REV
+- period: FY2024 vs FY2023
+  text: Revenue rose 73.6% to SAR 23.0m, all sales of goods. Cost of revenue was SAR 25.9m, so the goods were sold at a gross loss of SAR 3.0m. No volumes
+    or prices are given.
+  basis: disclosed; split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 4140_SIECO/2024_Annual_filed2025-04-06.pdf p.8, p.29
+  refs:
+  - 4140-FY2024-REV
+  - 4140-FY2023-REV
+  - 4140-FY2024-GP
+- period: FY2025 vs FY2024
+  text: 'Revenue fell to nil (-100%): the auditor''s going-concern paragraph says the group generated no revenue in FY2025.'
+  basis: disclosed
+  confidence: High
+  source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf p.3, p.8
+  refs:
+  - 4140-FY2025-REV
+  - 4140-FY2024-REV
+- period: 9M 2026 vs 9M 2025
+  text: No revenue in either period; the 2026 Q3 interim says the group generated no operating revenue in the nine months.
+  basis: disclosed
+  confidence: High
+  source: 4140_SIECO/2026_Q3_filed2026-11-08.pdf p.5, p.9
+  refs:
+  - 4140-9M2026-REV
+  - 4140-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: 'Revenue SAR 13.2m (FY2022 SAR 0.27m), sold at a gross loss of SAR 0.3m: gross margin -2.5%. General and administrative expenses were SAR 23.7m,
+      including a SAR 3.9m impairment of advances to suppliers. Gains on investments at fair value through profit or loss (SAR 7.43m realised, SAR 0.76m
+      unrealised) are one-offs. Our operating income was a loss of SAR 15.7m and EBITDA a loss of SAR 15.5m (EBITDA margin -117.2%); excluding one-offs
+      (a net gain of SAR 8.1m) we calculate an EBITDA loss of SAR 23.6m, against SAR 15.1m in FY2022. Bank deposit income was SAR 1.57m and zakat SAR 1.46m.
+      The attributable net loss was SAR 15.6m (FY2022 SAR 21.1m); net margin -117.9%; ROE -10.3%.'
+    source: 4140_SIECO/2024_Annual_filed2025-04-06.pdf p.8 (P&L, FY2023 column); 4140_SIECO/2023_Annual_filed2024-03-14.pdf p.8, p.31; 4140_SIECO/2024_Annual_filed2025-04-06.pdf
+      p.30 (advances)
+    refs:
+    - 4140-FY2023-REV
+    - 4140-FY2022-REV
+    - 4140-FY2023-GP
+    - 4140-FY2023-OPINC
+    - 4140-FY2023-EBITDA_C
+    - 4140-FY2023-FIN_INC
+    - 4140-FY2023-ZAKAT_TAX
+    - 4140-FY2023-NI_ATTR
+    - 4140-FY2022-NI_ATTR
+  - period: FY2024
+    driver: 'Revenue rose 73.6% to SAR 23.0m, but cost of revenue was SAR 25.9m: a gross loss of SAR 3.0m, gross margin -12.9%. General and administrative
+      expenses fell to SAR 17.1m (as re-presented in the FY2025 annual). Fund and portfolio gains of SAR 2.56m realised and SAR 2.57m in fair value are
+      one-offs; credit losses were SAR 0.52m. Our operating income was a loss of SAR 15.2m and EBITDA a loss of SAR 15.0m (EBITDA margin -65.3%); excluding
+      one-offs we calculate an EBITDA loss of SAR 20.1m. Zakat rose to SAR 5.74m, including SAR 2.48m of assessments for 2021 and 2022 (below profit before
+      zakat). The net loss was SAR 19.6m; net margin -85.2%; ROE -14.5%. The auditor qualified the opinion because two Wathiq fund valuations (SAR 1.4m
+      and SAR 11.8m) could not be verified.'
+    source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf p.8 (P&L, FY2024 column); 4140_SIECO/2024_Annual_filed2025-04-06.pdf p.3 (opinion), p.8, p.29
+    refs:
+    - 4140-FY2024-REV
+    - 4140-FY2024-GP
+    - 4140-FY2024-OPINC
+    - 4140-FY2024-EBITDA_C
+    - 4140-FY2024-ZAKAT_TAX
+    - 4140-FY2024-NI_ATTR
+    - 4140-FY2024-PBT
+  - period: FY2025
+    driver: 'No revenue. General and administrative expenses fell to SAR 12.0m (SAR 17.1m). Investment results turned negative: a SAR 1.48m realised loss
+      and a SAR 0.76m fair-value loss on funds and shares, and a SAR 3.78m impairment of a Murabaha sukuk whose issuer failed to repay at maturity (all
+      one-offs, SAR 6.0m together). Credit losses of SAR 2.42m and a SAR 1.61m impairment of advances to suppliers stay in operating income. Our operating
+      income was a loss of SAR 21.6m and EBITDA a loss of SAR 21.5m; margins are n.m. with no revenue. Excluding one-offs we calculate an EBITDA loss of
+      SAR 15.5m. Deposit and Murabaha income was SAR 1.27m; zakat SAR 4.50m, including SAR 1.68m of differences for 2023. The net loss was SAR 24.9m; ROE
+      -22.2%. Operating cash flow was an outflow of SAR 10.0m (SAR 20.6m). Cash was SAR 74.2m, of which SAR 68.7m was the returned FAD fund subscription
+      held in the investment-portfolio account; net cash SAR 78.1m.'
+    source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf p.3, p.8, p.10, p.26-29
+    refs:
+    - 4140-FY2025-REV
+    - 4140-FY2025-OPINC
+    - 4140-FY2025-EBITDA_C
+    - 4140-FY2025-FIN_INC
+    - 4140-FY2025-ZAKAT_TAX
+    - 4140-FY2025-NI_ATTR
+    - 4140-FY2025-CFO
+    - 4140-FY2025-CASH
+    - 4140-FY2025-NET_DEBT
+  - period: 9M2026
+    driver: 'No revenue (none in 9M 2025 either). General and administrative expenses fell to SAR 3.6m (SAR 9.4m). Credit-loss reversals were SAR 0.52m
+      (SAR 0.20m) and dividends from funds SAR 0.24m (SAR 0.85m). One-offs: a SAR 0.47m realised loss and a SAR 1.32m fair-value gain on funds, and a SAR
+      0.12m loss on disposing of equipment (9M 2025: a SAR 2.41m realised loss and a SAR 1.02m fair-value gain). Our operating income was a loss of SAR
+      2.0m (SAR 9.4m) and EBITDA a loss of SAR 1.9m (SAR 9.3m); excluding one-offs we calculate an EBITDA loss of SAR 2.7m (SAR 7.9m). Zakat of SAR 2.32m
+      exceeded the SAR 1.26m loss before zakat. The net loss was SAR 3.6m (SAR 9.6m); ROE -4.9% (annualised). Operating cash flow was an outflow of SAR
+      8.2m. Cash fell to SAR 0.03m because the money was moved into fund units at fair value (SAR 95.1m, mainly the Al Rajhi Namaa fund), which are outside
+      cash and net debt.'
+    source: 4140_SIECO/2026_Q3_filed2026-11-08.pdf p.4, p.5, p.7, p.15
+    refs:
+    - 4140-9M2026-REV
+    - 4140-9M2026-OPINC
+    - 4140-9M2025-OPINC
+    - 4140-9M2026-EBITDA_C
+    - 4140-9M2025-EBITDA_C
+    - 4140-9M2026-PBT
+    - 4140-9M2026-ZAKAT_TAX
+    - 4140-9M2026-NI_ATTR
+    - 4140-9M2025-NI_ATTR
+    - 4140-9M2026-CFO
+    - 4140-9M2026-CASH
+  one_offs:
+  - item: VAT settlement expense for 2018-2019 (differences assessed by ZATCA and paid in instalments under the penalty-exemption initiative) (loss)
+    period: FY2022
+    amount_sar_m: 6.62
+    line: General and administrative expenses (note 25)
+    source: 4140_SIECO/2022_Annual_filed2023-02-27.pdf p.41
+    tax_nci: 'No minority interests; the zakat effect is not disclosed (zakat is charged on the zakat base, not on profit): not determinable, profit kept
+      as reported'
+  - item: Unrealised losses on investments carried at FVTPL (loss)
+    period: FY2022
+    amount_sar_m: 1.06
+    line: Separate line above the operating loss
+    source: 4140_SIECO/2022_Annual_filed2023-02-27.pdf p.9
+    tax_nci: 'No minority interests; the zakat effect is not disclosed (zakat is charged on the zakat base, not on profit): not determinable, profit kept
+      as reported'
+  - item: Realised gains on disposal of investments carried at FVTPL (gain)
+    period: FY2022
+    amount_sar_m: 0.395
+    line: Separate line above the operating loss
+    source: 4140_SIECO/2022_Annual_filed2023-02-27.pdf p.9
+    tax_nci: 'No minority interests; the zakat effect is not disclosed (zakat is charged on the zakat base, not on profit): not determinable, profit kept
+      as reported'
+  - item: Gain from disposal of property and equipment (gain)
+    period: FY2022
+    amount_sar_m: 0.093
+    line: Other income (note 26)
+    source: 4140_SIECO/2022_Annual_filed2023-02-27.pdf p.42
+    tax_nci: 'No minority interests; the zakat effect is not disclosed (zakat is charged on the zakat base, not on profit): not determinable, profit kept
+      as reported'
+  - item: Gain from derecognition of lease liabilities (gain)
+    period: FY2022
+    amount_sar_m: 0.017
+    line: Other income (cash-flow adjustment; lease note 8-2)
+    source: 4140_SIECO/2022_Annual_filed2023-02-27.pdf p.11
+    tax_nci: 'No minority interests; the zakat effect is not disclosed (zakat is charged on the zakat base, not on profit): not determinable, profit kept
+      as reported'
+  - item: Realised gains on sale of investments carried at FVTPL (gain)
+    period: FY2023
+    amount_sar_m: 7.433
+    line: Separate line above the operating loss
+    source: 4140_SIECO/2024_Annual_filed2025-04-06.pdf p.8
+    tax_nci: 'No minority interests; the zakat effect is not disclosed (zakat is charged on the zakat base, not on profit): not determinable, profit kept
+      as reported'
+  - item: Unrealised gains on investments carried at FVTPL (gain)
+    period: FY2023
+    amount_sar_m: 0.759
+    line: Separate line above the operating loss
+    source: 4140_SIECO/2024_Annual_filed2025-04-06.pdf p.8
+    tax_nci: 'No minority interests; the zakat effect is not disclosed (zakat is charged on the zakat base, not on profit): not determinable, profit kept
+      as reported'
+  - item: Loss on sale of property and equipment (loss)
+    period: FY2023
+    amount_sar_m: 0.091
+    line: Separate line above the operating loss
+    source: 4140_SIECO/2024_Annual_filed2025-04-06.pdf p.8
+    tax_nci: 'No minority interests; the zakat effect is not disclosed (zakat is charged on the zakat base, not on profit): not determinable, profit kept
+      as reported'
+  - item: Gain on sale of investments carried at FVTPL (gain)
+    period: FY2024
+    amount_sar_m: 2.558
+    line: Separate line above the operating loss
+    source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf p.8
+    tax_nci: 'No minority interests; the zakat effect is not disclosed (zakat is charged on the zakat base, not on profit): not determinable, profit kept
+      as reported'
+  - item: Change in fair value of investments carried at FVTPL (gain) (gain)
+    period: FY2024
+    amount_sar_m: 2.569
+    line: Separate line above the operating loss
+    source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf p.8
+    tax_nci: 'No minority interests; the zakat effect is not disclosed (zakat is charged on the zakat base, not on profit): not determinable, profit kept
+      as reported'
+  - item: Loss on sale of property and equipment (loss)
+    period: FY2024
+    amount_sar_m: 0.009
+    line: Separate line above the operating loss
+    source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf p.8
+    tax_nci: 'No minority interests; the zakat effect is not disclosed (zakat is charged on the zakat base, not on profit): not determinable, profit kept
+      as reported'
+  - item: Loss on sale of investments carried at FVTPL (loss)
+    period: FY2025
+    amount_sar_m: 1.481
+    line: Separate line above the operating loss
+    source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf p.8
+    tax_nci: 'No minority interests; the zakat effect is not disclosed (zakat is charged on the zakat base, not on profit): not determinable, profit kept
+      as reported'
+  - item: Change in fair value of investments carried at FVTPL (loss) (loss)
+    period: FY2025
+    amount_sar_m: 0.757
+    line: Separate line above the operating loss
+    source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf p.8
+    tax_nci: 'No minority interests; the zakat effect is not disclosed (zakat is charged on the zakat base, not on profit): not determinable, profit kept
+      as reported'
+  - item: Impairment of Murabaha sukuk (issuer missed the 18 March 2026 maturity) (loss)
+    period: FY2025
+    amount_sar_m: 3.779
+    line: Separate line above the operating loss (note 14)
+    source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf p.8
+    tax_nci: 'No minority interests; the zakat effect is not disclosed (zakat is charged on the zakat base, not on profit): not determinable, profit kept
+      as reported'
+  - item: Realised losses on sale of investments carried at FVTPL (loss)
+    period: 9M2025
+    amount_sar_m: 2.41
+    line: Line below the company's operating loss, above loss before zakat
+    source: 4140_SIECO/2026_Q3_filed2026-11-08.pdf p.5
+    tax_nci: 'No minority interests; the zakat effect is not disclosed (zakat is charged on the zakat base, not on profit): not determinable, profit kept
+      as reported'
+  - item: Change in measurement of investments carried at FVTPL (gain) (gain)
+    period: 9M2025
+    amount_sar_m: 1.024
+    line: Line below the company's operating loss, above loss before zakat
+    source: 4140_SIECO/2026_Q3_filed2026-11-08.pdf p.5
+    tax_nci: 'No minority interests; the zakat effect is not disclosed (zakat is charged on the zakat base, not on profit): not determinable, profit kept
+      as reported'
+  - item: Realised losses on sale of investments carried at FVTPL (loss)
+    period: 9M2026
+    amount_sar_m: 0.467
+    line: Line below the company's operating loss, above loss before zakat
+    source: 4140_SIECO/2026_Q3_filed2026-11-08.pdf p.5
+    tax_nci: 'No minority interests; the zakat effect is not disclosed (zakat is charged on the zakat base, not on profit): not determinable, profit kept
+      as reported'
+  - item: Change in measurement of investments carried at FVTPL (gain) (gain)
+    period: 9M2026
+    amount_sar_m: 1.323
+    line: Line below the company's operating loss, above loss before zakat
+    source: 4140_SIECO/2026_Q3_filed2026-11-08.pdf p.5
+    tax_nci: 'No minority interests; the zakat effect is not disclosed (zakat is charged on the zakat base, not on profit): not determinable, profit kept
+      as reported'
+  - item: Loss on disposal of property and equipment (loss)
+    period: 9M2026
+    amount_sar_m: 0.122
+    line: Inside the company's operating loss
+    source: 4140_SIECO/2026_Q3_filed2026-11-08.pdf p.5
+    tax_nci: 'No minority interests; the zakat effect is not disclosed (zakat is charged on the zakat base, not on profit): not determinable, profit kept
+      as reported'
+developments:
+- date: '2022-02-15'
+  category: financing
+  text: The EGM cut capital from SAR 64.8m to SAR 21.6m to absorb SAR 43.2m of accumulated losses.
+  source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf p.28
+- date: '2022-05-11'
+  category: financing
+  text: The EGM approved a SAR 172.8m rights issue (17.28m shares at SAR 10), raising capital to SAR 194.4m; costs were SAR 4.8m. Equity attributable rose
+    to SAR 160m at the end of 2022.
+  source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf p.28; 4140_SIECO/2022_Annual_filed2023-02-27.pdf p.12
+- date: '2022'
+  category: M&A
+  text: Sold the SARA medical-supplies factory for SR 6m (gain SAR 3.5m in discontinued operations).
+  source: 4140_SIECO/2022_Annual_filed2023-02-27.pdf p.35
+- date: '2022'
+  category: regulation
+  text: Settled 2018-2019 VAT differences of SAR 6.6m with ZATCA in instalments (expense in FY2022, a one-off).
+  source: 4140_SIECO/2022_Annual_filed2023-02-27.pdf p.40-41
+- date: '2023-10-18'
+  category: strategy
+  text: Set up Haddaj Investment Company (100%) for financial and real-estate activities; it has had no revenue.
+  source: 4140_SIECO/2023_Annual_filed2024-03-14.pdf p.12
+- date: '2024-09-04'
+  category: financing
+  text: Share split from SAR 10 to SAR 1 nominal (194.4m shares).
+  source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf p.28, p.31
+- date: '2025-04-06'
+  category: event
+  text: 'The FY2024 audit opinion was qualified: the auditor could not verify the fair values of two Wathiq funds.'
+  source: 4140_SIECO/2024_Annual_filed2025-04-06.pdf p.3
+- date: '2025-08-14'
+  category: strategy
+  text: The board approved a SAR 70m subscription to the FAD Industrial Fund through Haddaj; the fund was cancelled on 9 Dec 2025 for lack of subscriptions
+    and the money returned (received in full on 24 Feb 2026).
+  source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf p.11, p.34
+- date: '2025-08-25'
+  category: operations
+  text: The board resolved to close the UAE branch; the legal process was still open at 30 Sep 2026.
+  source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf p.11; 4140_SIECO/2026_Q3_filed2026-11-08.pdf p.8
+- date: '2025-11-16'
+  category: event
+  text: Board members and the managing director resigned; the chairman and two more members followed on 18 Nov 2025.
+  source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf p.12
+- date: '2026-03-04'
+  category: M&A
+  text: Terminated the non-binding MoU to buy Advanced Energy. A non-binding MoU with Global Tronics on smart meters in Syria followed on 9 Mar 2026.
+  source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf p.11, p.34
+- date: '2026-03-18'
+  category: event
+  text: The issuer of a Murabaha sukuk held by SIECO failed to repay at maturity; the sukuk (SAR 3.8m) was impaired in full in the FY2025 accounts.
+  source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf p.27
+- date: '2026-04-30'
+  category: event
+  text: 'The FY2025 audit report carries a material uncertainty about going concern: no revenue, a SAR 24.9m loss and accumulated losses of SAR 94.9m (48.8%
+    of capital).'
+  source: 4140_SIECO/2025_Annual_filed2026-04-30.pdf p.3
+- date: '2026-10-01'
+  category: strategy
+  text: Activities changed to trade and repair of motor vehicles, transport and storage, financial and real-estate activities, and the head office moved
+    within Riyadh.
+  source: 4140_SIECO/2026_Q3_filed2026-11-08.pdf p.8
+- date: '2026-10-29'
+  category: event
+  text: Announced accumulated losses of SAR 98.5m, 50.68% of capital. Under the Companies Law the board must announce its recommendation by 28 Dec 2026
+    and call an EGM by 27 Apr 2027 to decide whether the company continues or is dissolved.
+  source: 4140_SIECO/2026_Q3_filed2026-11-08.pdf p.9, p.24
+what_it_means:
+  improved: 'Costs were cut: general and administrative expenses fell from SAR 23.7m in FY2023 to SAR 12.0m in FY2025 and SAR 3.6m in 9M 2026, and the 9M
+    2026 net loss (SAR 3.6m) was smaller than in 9M 2025 (SAR 9.6m). There are no borrowings.'
+  weakened: The company has had no revenue since FY2025 and has lost money every year; equity attributable fell from SAR 160m at the end of 2022 to SAR
+    96.4m at 30 Sep 2026, and accumulated losses passed half of capital.
+  why: The trading business restarted in 2023 sold goods below cost and stopped in 2025; planned investments (FAD fund, Advanced Energy) were cancelled.
+    Results now depend on returns on the money held in funds and deposits, which swing with markets (gains of SAR 8.2m in FY2023, losses of SAR 6.0m including
+    the sukuk impairment in FY2025).
+  uncertain: 'Going concern: the auditor and reviewer report a material uncertainty, and an EGM must decide by 27 Apr 2027 whether the company continues.
+    The new motor-vehicle and transport activities have no revenue yet.'
+confidence_overall: Medium
+data_notes:
+- 'Audit and going concern: FY2022 (Al-Bassam) and FY2023 (El Sayed El Ayouty, Moore) opinions unmodified; FY2024 qualified (fair values of the Wathiq Supply
+  Chain Technologies Fund, SAR 1.40m, and Wathiq Smart Cities Fund, SAR 11.75m, could not be verified); FY2025 unmodified with a material uncertainty related
+  to going concern; the 2025 Q3 and 2026 Q3 review conclusions also carry a going-concern material uncertainty (2026 Q3 reviewer: Sultan Ahmed Alshubaily).
+  Sources: 4140_SIECO/2024_Annual_filed2025-04-06.pdf p.3; 4140_SIECO/2025_Annual_filed2026-04-30.pdf p.3; 4140_SIECO/2025_Q3_filed2025-11-16.pdf p.3; 4140_SIECO/2026_Q3_filed2026-11-08.pdf
+  p.3, p.9.'
+- 'Restatements (Restatements sheet): FY2022 cash re-presented from SAR 59.8m to SAR 90.4m (the SAR 30.6m deposit moved into cash, FY2023 annual note 12);
+  FY2022 operating cash flow from an outflow of SAR 24.0m to SAR 25.2m and FY2023 from SAR 17.7m to SAR 19.2m (deposit income and shareholder balances reclassified,
+  no note). FY2024 profit before zakat is the continuing figure re-presented for the Morocco company (SAR 13.76m loss against SAR 13.82m first reported).'
+- 'Basis: FY2022 accounts are the parent company alone; consolidated from FY2023 (Haddaj). All statement pages of the FY2022-FY2025 annuals and the 2025
+  Q3 and 2026 Q3 interims are scanned and were read by OCR and checked against subtotals. Margins are n.m. for FY2022 (revenue below SAR 10m) and for FY2025
+  and both 9M periods (no revenue); net debt / EBITDA is n.m. throughout (EBITDA negative); growth in operating income, EBITDA and profit is n.m. (losses).'
+- 'EBITDA excluding one-offs (we calculate): a loss of SAR 15.1m in FY2022, SAR 23.6m in FY2023, SAR 20.1m in FY2024, SAR 15.5m in FY2025, SAR 7.9m in 9M
+  2025 and SAR 2.7m in 9M 2026. Removed: fair-value and realised results on funds, shares and the sukuk (including the SAR 3.78m sukuk impairment), disposal
+  results on equipment, the FY2022 lease-derecognition gain and the FY2022 VAT settlement (SAR 6.6m). Kept: credit losses (FY2022 reversal 1.01; FY2023
+  0.38; FY2024 0.52; FY2025 2.42; 9M reversals 0.20 and 0.52), impairments of advances and other assets (FY2022 2.92, FY2023 3.93, FY2025 1.61), dividends
+  (FY2022 0.05, 9M 2025 0.85, 9M 2026 0.24) and small FX differences (no financing balances). Net profit is not adjusted: no zakat effect is disclosed.'
+- 'Zakat: prior-year assessments (2021-2022 SAR 2.48m in FY2024; SAR 1.68m for 2023 in FY2025) are inside the zakat charge below profit before zakat, so
+  they are not one-offs. 9M 2026 zakat (SAR 2.32m) exceeds the loss before zakat.'
+- 'Cash and net debt: DEBT is a true zero; there have been no lease liabilities since FY2022 (FY2021 SAR 0.96m). Our net cash is cash plus short-term deposits:
+  SAR 90.4m (FY2022), 77.1m (FY2023), 43.2m (FY2024), 78.1m (FY2025), 11.2m (9M 2025) and 0.03m (9M 2026). FY2024 deposits include the Al Khair Murabaha
+  at amortised cost (SAR 25.9m); the Alinma sukuk is excluded (reclassified out of deposits in the FY2025 annual, note 29.1). Fund units at fair value through
+  profit or loss are excluded: at 30 Sep 2026 they were SAR 95.1m (current), so cash plus these funds was SAR 95.1m (we calculate).'
+- 'Finance income (FIN_INC) is returns on bank deposits, Murabaha placements and the sukuk: SAR 0.58m, 1.57m, 1.43m, 1.27m, 1.50m and 0.71m (FY2022-FY2025,
+  9M 2025, 9M 2026). 9M 2025 is above FY2025 because the sukuk accrual (SAR 0.28m) fell away when the sukuk was impaired. Operating cash flow excludes deposit
+  income from FY2023 (re-presented) and there is no interest paid.'
+- IMPAIR_CF holds only the FY2022 write-off of intangible assets (SAR 0.06m). Credit losses, the sukuk impairment and impairments of advances are not impairments
+  of non-financial assets and stay in operating income (the sukuk impairment as a one-off).
+- 'Capital history: 2022 capital reduction (SAR 64.8m to 21.6m) and rights issue (SAR 172.8m); 2024 split to SAR 1 shares. Accumulated losses: 36% of capital
+  at end-2024, 48.8% at end-2025, 50.68% at 30 Sep 2026.'

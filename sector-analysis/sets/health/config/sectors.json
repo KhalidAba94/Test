@@ -1,0 +1,164 @@
+{
+ "Health": {
+  "name": "Health Care Equipment & Services",
+  "slug": "health",
+  "template": "corporate",
+  "archive": "Health",
+  "top_line": "REV",
+  "top_line_name": "Revenue",
+  "profit": "NI_ATTR",
+  "constituents": {
+   "2230": {
+    "name": "Saudi Chemical Holding",
+    "sub_industry": "Pharmaceutical distribution, and explosives for mining and construction",
+    "short": "Saudi Chemical",
+    "legal_name": "Saudi Chemical Holding Company"
+   },
+   "4002": {
+    "name": "Mouwasat Medical Services",
+    "sub_industry": "Private hospitals",
+    "short": "Mouwasat",
+    "legal_name": "Mouwasat Medical Services Company"
+   },
+   "4004": {
+    "name": "Dallah Healthcare",
+    "sub_industry": "Private hospitals and pharmaceutical manufacturing",
+    "short": "Dallah",
+    "legal_name": "Dallah Healthcare Company"
+   },
+   "4005": {
+    "name": "National Medical Care (Care)",
+    "sub_industry": "Private hospitals",
+    "short": "Care",
+    "legal_name": "National Medical Care Company"
+   },
+   "4007": {
+    "name": "Al Hammadi Holding",
+    "sub_industry": "Private hospitals",
+    "short": "Al Hammadi",
+    "legal_name": "Al Hammadi Holding Company"
+   },
+   "4009": {
+    "name": "Middle East Healthcare (Saudi German Health)",
+    "sub_industry": "Private hospitals",
+    "short": "Saudi German",
+    "legal_name": "Middle East Healthcare Company"
+   },
+   "4013": {
+    "name": "Dr. Sulaiman Al Habib Medical Services Group",
+    "sub_industry": "Private hospitals",
+    "short": "Al Habib",
+    "legal_name": "Dr. Sulaiman Al Habib Medical Services Group Company"
+   },
+   "4014": {
+    "name": "Scientific and Medical Equipment House",
+    "sub_industry": "Hospital operation and maintenance services, medical equipment and contracting",
+    "short": "Equipment House",
+    "legal_name": "Scientific and Medical Equipment House Company"
+   },
+   "4017": {
+    "name": "Fakeeh Care (Dr. Soliman Fakeeh Hospital)",
+    "sub_industry": "Private hospitals",
+    "short": "Fakeeh Care",
+    "legal_name": "Dr. Soliman Abdel Kader Fakeeh Hospital Company",
+    "ratio_notes": {
+     "ND_EBITDA": "Net debt here is SAR 3,195m at 30 September 2026: borrowings plus lease liabilities less cash and short-term deposits, as for every company. Fakeeh reports SAR 2,241m: it leaves out lease liabilities (about SAR 654m) and deducts about SAR 300m of government sukuk held at amortised cost (2026 Q3 interim p.4), which this workbook does not offset. 3,195 - 654 - 300 = 2,241."
+    },
+    "cell_notes": {
+     "ND_EBITDA|9M2026": "Net debt here is SAR 3,195m at 30 September 2026: borrowings plus lease liabilities less cash and short-term deposits, as for every company. Fakeeh reports SAR 2,241m: it leaves out lease liabilities (about SAR 654m) and deducts about SAR 300m of government sukuk held at amortised cost (2026 Q3 interim p.4), which this workbook does not offset. 3,195 - 654 - 300 = 2,241."
+    },
+    "bridge_memos": [
+     {
+      "label": "growth excluding only the acquired Al Fagih hospital, as disclosed (not like-for-like)",
+      "values": {
+       "9M2026/9M2025": "about 2%"
+      },
+      "note": "Fakeeh 9M 2026 results announcement (Saudi Exchange, 4 November 2026); still includes the Riyadh and Madinah ramp-up; no revenue amount is derived from it."
+     }
+    ]
+   },
+   "4018": {
+    "name": "Almoosa Health",
+    "sub_industry": "Private hospitals",
+    "short": "Almoosa",
+    "legal_name": "Almoosa Health Company"
+   },
+   "4019": {
+    "name": "Specialized Medical Company (SMC)",
+    "sub_industry": "Private hospitals",
+    "short": "SMC",
+    "legal_name": "Specialized Medical Company"
+   },
+   "4021": {
+    "name": "Canadian General Medical Center Complex (CMCER)",
+    "sub_industry": "Medical services and staffing for hospitals, and ambulance sales",
+    "short": "Canadian Medical",
+    "legal_name": "Canadian General Medical Center Complex Company"
+   }
+  },
+  "table_metrics": [
+   "REV",
+   "GP",
+   "OPINC",
+   "EBITDA_C",
+   "EBITDA_U",
+   "NI_ATTR",
+   "CFO",
+   "CAPEX",
+   "FCF",
+   "LEASE_PAY",
+   "FCF_AL",
+   "DEBT",
+   "LEASE_LIAB",
+   "CASH",
+   "NET_DEBT",
+   "TA",
+   "EQ_ATTR"
+  ],
+  "ratios": {
+   "GP_M": [
+    "GP",
+    "REV_M",
+    "Gross margin"
+   ],
+   "EBITDA_M": [
+    "EBITDA_C",
+    "REV_M",
+    "EBITDA margin (calculated)"
+   ],
+   "EBITDA_M_U": [
+    "EBITDA_U",
+    "REV_M",
+    "EBITDA margin excl. identified one-offs"
+   ],
+   "OP_M": [
+    "OPINC",
+    "REV_M",
+    "Operating margin"
+   ],
+   "NET_M": [
+    "NI_ATTR",
+    "REV_M",
+    "Net margin (attributable)"
+   ],
+   "ROE": [
+    "NI_ATTR",
+    "avg:EQ_ATTR",
+    "Return on equity (attributable; YTD annualised)"
+   ],
+   "CAPEX_INT": [
+    "CAPEX",
+    "REV_M",
+    "Capex / revenue"
+   ],
+   "ND_EBITDA": [
+    "NET_DEBT",
+    "ann:EBITDA_C",
+    "Net debt / EBITDA (x; 9M EBITDA annualised)"
+   ]
+  },
+  "classification_note": "Constituents = the 12 companies the Saudi Exchange classifies in Health Care Equipment & Services at the analysis date, which match the archive's folders and coverage index. All report to 31 December. Canadian Medical (CMCER) moved from Nomu to the Main Market in October 2025; its earlier figures are from its Nomu-era filings.",
+  "code": "HC",
+  "fy2021_balance_only": true
+ }
+}

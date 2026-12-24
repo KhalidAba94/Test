@@ -1,0 +1,534 @@
+# Evidence from Middle East Paper Company (MEPCO) filings. Facts only; page = physical PDF page; amounts in SAR m (the filings print SAR).
+ticker: '1202'
+company: Middle East Paper Company (MEPCO)
+perimeter_changes:
+- event: Saudi Arabian Waste Company (SACO) liquidated
+  type: deconsolidation
+  date: '2022-07-20'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: -0.168
+  pro_forma_revenue: null
+  period: FY2022
+  unit: SAR m
+  source: 1202_MEPCO/2022_Annual_filed2023-03-26.pdf
+  page: 13
+  quote: >-
+    the Board had approved to initiate the liquidation process for SACO as it no longer serves any legal nor commercial purpose in the
+    Group.
+  note: Loss on disposal of investment in subsidiary 0.168 (FY2023 annual p.45). Dormant, so no revenue effect.
+- event: Sale of Saudi Jordanian WASCO (Jordan, trade in paper and carton); deconsolidated in 9M2026
+  type: disposal
+  date: 2025-04-15 (SPA) / 2026 (completed)
+  consideration: 0.2115
+  revenue_contribution: null
+  profit_contribution: 0.2115
+  pro_forma_revenue: null
+  period: 9M2026
+  unit: SAR m
+  source: 1202_MEPCO/2026_Q3_filed2026-11-10.pdf
+  page: 9
+  quote: Saudi Jordanian WASCO was deconsolidated from the Group from the date control was
+  note: >-
+    Loss of 0.103 for the period before deconsolidation; gain on disposal 0.2115 (p.7); not a discontinued operation. Revenue not disclosed.
+- event: Agreement to acquire Al-Medan Project Company for Corrugated Carton (27 March 2025) terminated
+  type: acquisition
+  date: '2025-12-28'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 1202_MEPCO/2025_Annual_filed2026-04-08.pdf
+  page: 56
+  quote: On 28 December 2025, MEPCO has announced that the SPA has terminated due to that the conditions precedent in
+  note: Never completed; no perimeter effect.
+- event: Estidama Environmental Services (50%) consolidated as a subsidiary (control through management of operations)
+  type: new_subsidiary
+  date: all periods
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 1202_MEPCO/2025_Annual_filed2026-04-08.pdf
+  page: 17
+  quote: The Group considers that it controls Estidama even though it owns 50% of the voting rights.
+  note: Consolidated in every period; the other 50% is part of non-controlling interests.
+segments:
+- period: FY2025
+  segment: 'Manufacturing (containerboard, industrial and tissue paper): profit before zakat'
+  basis: operating
+  revenue: null
+  profit: 66.481
+  unit: SAR m
+  source: 1202_MEPCO/2025_Annual_filed2026-04-08.pdf
+  page: 32
+- period: FY2025
+  segment: 'Trading (paper, carton and plastic waste): loss before zakat'
+  basis: operating
+  revenue: 36.165
+  profit: -18.0
+  unit: SAR m
+  source: 1202_MEPCO/2025_Annual_filed2026-04-08.pdf
+  page: 32
+- period: FY2024
+  segment: 'Manufacturing: loss before zakat'
+  basis: operating
+  revenue: null
+  profit: -44.909
+  unit: SAR m
+  source: 1202_MEPCO/2025_Annual_filed2026-04-08.pdf
+  page: 32
+- period: FY2024
+  segment: 'Trading: loss before zakat'
+  basis: operating
+  revenue: 38.162
+  profit: -34.478
+  unit: SAR m
+  source: 1202_MEPCO/2025_Annual_filed2026-04-08.pdf
+  page: 32
+- period: FY2023
+  segment: 'Manufacturing: loss before zakat'
+  basis: operating
+  revenue: null
+  profit: -88.234
+  unit: SAR m
+  source: 1202_MEPCO/2023_Annual_filed2024-04-02.pdf
+  page: 29
+- period: FY2023
+  segment: 'Trading: loss before zakat'
+  basis: operating
+  revenue: null
+  profit: -45.283
+  unit: SAR m
+  source: 1202_MEPCO/2023_Annual_filed2024-04-02.pdf
+  page: 29
+- period: FY2022
+  segment: 'Manufacturing: profit before zakat'
+  basis: operating
+  revenue: null
+  profit: 279.67
+  unit: SAR m
+  source: 1202_MEPCO/2023_Annual_filed2024-04-02.pdf
+  page: 29
+- period: 9M2026
+  segment: 'Trading: loss before zakat (9M2025: 7.6)'
+  basis: operating
+  revenue: 17.109
+  profit: -6.829
+  unit: SAR m
+  source: 1202_MEPCO/2026_Q3_filed2026-11-10.pdf
+  page: 16
+- period: 9M2026
+  segment: 'Manufacturing: external revenue'
+  basis: operating
+  revenue: 809.881
+  profit: 43.391
+  unit: SAR m
+  source: 1202_MEPCO/2026_Q3_filed2026-11-10.pdf
+  page: 16
+revenue_drivers:
+- period: FY2025
+  driver: 'Containerboard, industrial and tissue papers excluding tissue (FY2024: 766.0)'
+  value: 757.96
+  unit: SAR m
+  source: 1202_MEPCO/2025_Annual_filed2026-04-08.pdf
+  page: 31
+  quote: Sale of container board, industrial and tissue papers 766,005,219 - 766,005,219
+- period: FY2025
+  driver: 'Tissue paper revenue (FY2024: 261.1)'
+  value: 266.401
+  unit: SAR m
+  source: 1202_MEPCO/2025_Annual_filed2026-04-08.pdf
+  page: 31
+  quote: Sale of tissue paper 266,400,564 - 266,400,564
+- period: FY2025
+  driver: 'Paper, carton and plastic waste revenue (FY2024: 38.2)'
+  value: 36.165
+  unit: SAR m
+  source: 1202_MEPCO/2025_Annual_filed2026-04-08.pdf
+  page: 31
+  quote: Sale of paper, carton and plastic waste - 36,164,881 36,164,881
+- period: FY2025
+  driver: 'Revenue from Asia (FY2024: 113.2); Africa 35.9 (48.5), Europe 17.0 (29.1), other GCC 69.2 (78.5)'
+  value: 128.376
+  unit: SAR m
+  source: 1202_MEPCO/2025_Annual_filed2026-04-08.pdf
+  page: 31
+  quote: Asia 128,376,203 - 128,376,203
+- period: 9M2026
+  driver: 'Containerboard and industrial papers (9M2025: 577.3)'
+  value: 613.172
+  unit: SAR m
+  source: 1202_MEPCO/2026_Q3_filed2026-11-10.pdf
+  page: 14
+  quote: Sale of container board and industrial papers 613,172,494 - 613,172,494
+- period: 9M2026
+  driver: 'Tissue paper revenue (9M2025: 205.8)'
+  value: 196.708
+  unit: SAR m
+  source: 1202_MEPCO/2026_Q3_filed2026-11-10.pdf
+  page: 14
+  quote: Sale of tissue paper 196,708,028 - 196,708,028
+- period: 9M2026
+  driver: 'Waste revenue (9M2025: 30.1)'
+  value: 17.109
+  unit: SAR m
+  source: 1202_MEPCO/2026_Q3_filed2026-11-10.pdf
+  page: 14
+  quote: Sale of paper, carton and plastic waste - 17,109,363 17,109,363
+- period: 9M2026
+  driver: 'Revenue from Africa (9M2025: 30.8); other GCC 38.5 (59.0), Asia 101.4 (106.8)'
+  value: 10.579
+  unit: SAR m
+  source: 1202_MEPCO/2026_Q3_filed2026-11-10.pdf
+  page: 14
+  quote: Africa 10,579,480 - 10,579,480
+- period: FY2023
+  driver: 'Revenue from other countries outside the GCC (FY2022: 399.3); other GCC 64.7 (29.5)'
+  value: 221.367
+  unit: SAR m
+  source: 1202_MEPCO/2023_Annual_filed2024-04-02.pdf
+  page: 29
+  quote: Other Countries 218,707,395 2,659,521 221,366,916
+- period: FY2025
+  driver: 'Energy and utilities costs in cost of revenue, net of SR 4.2m Tanafusiya compensation (FY2024: 95.7)'
+  value: 105.14
+  unit: SAR m
+  source: 1202_MEPCO/2025_Annual_filed2026-04-08.pdf
+  page: 52
+  quote: Energy and utilities costs (refer note 25.2) 105,139,650 95,721,241
+- period: FY2025
+  driver: 'Shipping and delivery costs in cost of revenue (FY2024: 44.8)'
+  value: 49.153
+  unit: SAR m
+  source: 1202_MEPCO/2025_Annual_filed2026-04-08.pdf
+  page: 52
+  quote: Shipping and delivery costs 49,153,433 44,840,667
+- period: FY2024
+  driver: >-
+    Allowance for slow-moving and obsolete inventories charged to cost of revenue (FY2025: 2.7; FY2023: 4.4); not a one-off
+  value: 34.158
+  unit: SAR m
+  source: 1202_MEPCO/2025_Annual_filed2026-04-08.pdf
+  page: 52
+  quote: Allowance for slow moving and obsolete inventories (refer note 9.1) 2,651,185 34,158,259
+- period: FY2025
+  driver: >-
+    Tanafusiya heavy-fuel-oil compensation from the Ministry of Industry: 3.3 in other income (for 2024) and 4.2 in cost of revenue;
+    recurring support, not a one-off
+  value: 7.5
+  unit: SAR m
+  source: 1202_MEPCO/2025_Annual_filed2026-04-08.pdf
+  page: 54
+  quote: the Group received cash compensation amounting to SR 7.5 million, from which amount of SR 3.3 million was
+- period: FY2025
+  driver: >-
+    Foreign currency exchange loss in other operating income, not split between trade and financing balances (FY2024: loss 2.1)
+  value: -0.889
+  unit: SAR m
+  source: 1202_MEPCO/2025_Annual_filed2026-04-08.pdf
+  page: 54
+  quote: Foreign currency exchange loss (889,101) (2,076,130)
+- period: FY2023
+  driver: 'Foreign currency exchange gain / (loss) (FY2022: loss 4.1); consultancy services income 4.0 (0.6)'
+  value: 2.568
+  unit: SAR m
+  source: 1202_MEPCO/2023_Annual_filed2024-04-02.pdf
+  page: 45
+  quote: Foreign currency exchange gain / (loss) 2,568,191 (4,133,050)
+- period: FY2025
+  driver: >-
+    Penalties and legal claims in general and administrative expenses (FY2024: 10.0, the competition case); includes a labour case of
+    SR 3.1m
+  value: 3.837
+  unit: SAR m
+  source: 1202_MEPCO/2025_Annual_filed2026-04-08.pdf
+  page: 53
+  quote: Penalties and legal claims 3,837,309 10,000,000
+one_offs:
+- period: FY2022
+  item: Loss on disposal of property, plant and equipment
+  amount: -1.9665
+  unit: SAR m
+  pnl_line: Other operating income / (expenses), net (note 30)
+  recurring: false
+  source: 1202_MEPCO/2023_Annual_filed2024-04-02.pdf
+  page: 45
+  quote: Loss on disposal of property, plant and equipment (412,321) (1,966,544)
+- period: FY2022
+  item: Loss on disposal of investment in subsidiary (Saudi Arabian Waste Company, SACO, liquidated 20 July 2022)
+  amount: -0.1675
+  unit: SAR m
+  pnl_line: Other operating income / (expenses), net (note 30)
+  recurring: false
+  source: 1202_MEPCO/2023_Annual_filed2024-04-02.pdf
+  page: 45
+  quote: Loss on disposal of investment in subsidiary - (167,527)
+- period: FY2022
+  item: Penalty charged by the General Authority for Competition (provision of SR 5 million on a SR 10 million claim)
+  amount: -5.0
+  unit: SAR m
+  pnl_line: General and administrative expenses (note 29)
+  recurring: false
+  source: 1202_MEPCO/2023_Annual_filed2024-04-02.pdf
+  page: 45
+  quote: Penalty (reversal)/expense - note 34 (iii) (5,000,000) 5,000,000
+- period: FY2023
+  item: Loss on disposal of property, plant and equipment
+  amount: -0.4123
+  unit: SAR m
+  pnl_line: Other operating income / (expenses), net (note 30)
+  recurring: false
+  source: 1202_MEPCO/2023_Annual_filed2024-04-02.pdf
+  page: 45
+  quote: Loss on disposal of property, plant and equipment (412,321) (1,966,544)
+- period: FY2023
+  item: Reversal of the General Authority for Competition penalty provision after the appeal
+  amount: 5.0
+  unit: SAR m
+  pnl_line: General and administrative expenses (note 29)
+  recurring: false
+  source: 1202_MEPCO/2023_Annual_filed2024-04-02.pdf
+  page: 45
+  quote: Penalty (reversal)/expense - note 34 (iii) (5,000,000) 5,000,000
+- period: FY2023
+  item: Insurance claim recovery
+  amount: 1.7951
+  unit: SAR m
+  pnl_line: Other operating income / (expenses), net (note 30)
+  recurring: false
+  source: 1202_MEPCO/2023_Annual_filed2024-04-02.pdf
+  page: 45
+  quote: Insurance claim recovery 1,795,102 -
+- period: FY2024
+  item: >-
+    Provision for the General Authority for Competition case against WASCO (penalty of SR 10 million, upheld on appeal on 11 August
+    2025)
+  amount: -10.0
+  unit: SAR m
+  pnl_line: General and administrative expenses ("Penalty (reversal)/expense")
+  recurring: false
+  source: 1202_MEPCO/2024_Annual_filed2025-03-28.pdf
+  page: 52
+  quote: Penalty (reversal)/expense 10,000,000 (5,000,000)
+- period: FY2024
+  item: Insurance claim recovery
+  amount: 3.0631
+  unit: SAR m
+  pnl_line: Other operating income / (expenses), net
+  recurring: false
+  source: 1202_MEPCO/2024_Annual_filed2025-03-28.pdf
+  page: 52
+  quote: Insurance claim recovery 3,063,098 1,795,102
+- period: FY2024
+  item: Gain on disposal of property, plant and equipment
+  amount: 0.1676
+  unit: SAR m
+  pnl_line: Other operating income / (expenses), net
+  recurring: false
+  source: 1202_MEPCO/2024_Annual_filed2025-03-28.pdf
+  page: 52
+  quote: Gain / (loss) on disposal of property, plant and equipment 167,632 (412,321)
+- period: FY2025
+  item: >-
+    KAEC land recovery: settlement with Emaar Economic City for the late gas supply to Tissue Mill 4 (offset against payables)
+  amount: 6.0
+  unit: SAR m
+  pnl_line: Other operating income / (expenses), net (note 25.1)
+  recurring: false
+  source: 1202_MEPCO/2025_Annual_filed2026-04-08.pdf
+  page: 54
+  quote: KAEC Land recovery (refer note 25.1) 6,000,000 -
+- period: FY2025
+  item: Gain on termination of leases
+  amount: 0.1059
+  unit: SAR m
+  pnl_line: Other operating income / (expenses), net (note 25)
+  recurring: false
+  source: 1202_MEPCO/2025_Annual_filed2026-04-08.pdf
+  page: 54
+  quote: Gain on termination of leases 105,878 -
+- period: FY2025
+  item: Gain on disposal of property, plant and equipment
+  amount: 0.0355
+  unit: SAR m
+  pnl_line: Other operating income / (expenses), net (note 25)
+  recurring: false
+  source: 1202_MEPCO/2025_Annual_filed2026-04-08.pdf
+  page: 54
+  quote: Gain on disposal of property, plant and equipment 35,519 167,632
+- period: 9M2026
+  item: Gain on disposal of a subsidiary (Saudi Jordanian WASCO, Jordan; consideration SR 211,500, nil net assets)
+  amount: 0.2115
+  unit: SAR m
+  pnl_line: Other operating income (cash-flow adjustment)
+  recurring: false
+  source: 1202_MEPCO/2026_Q3_filed2026-11-10.pdf
+  page: 7
+  quote: Gain on disposal of a subsidiary 1(a) (211,500) -
+- period: 9M2026
+  item: Loss on disposal of property, plant and equipment (net book value 0.058 less proceeds 0.027)
+  amount: -0.0315
+  unit: SAR m
+  pnl_line: Other operating income (cash-flow line "Loss on write-off and disposal" 0.035)
+  recurring: false
+  source: 1202_MEPCO/2026_Q3_filed2026-11-10.pdf
+  page: 7
+  quote: Loss on write-off and disposal of property, plant and equipment 35,196 -
+restatements:
+- period_restated: FY2023
+  item: Short-term borrowings (DEBT)
+  from: 574.67
+  to: 566.889
+  unit: SAR m
+  reason: SR 7.8m reclassified from short-term borrowings to trade and other payables (note 36.1)
+  source: 1202_MEPCO/2024_Annual_filed2025-03-28.pdf
+  page: 59
+  quote: Short-term borrowings 109,908,824 (7,781,295) 102,127,529
+- period_restated: FY2023
+  item: Cost of sales / gross profit (shipping and delivery moved from selling expenses)
+  from: 84.996
+  to: 43.676
+  unit: SAR m
+  reason: 'IFRS 15 reassessment: shipping of SR 41.3m moved into cost of sales; FY2022 not re-presented (note 36.2)'
+  source: 1202_MEPCO/2024_Annual_filed2025-03-28.pdf
+  page: 59
+  quote: prior year shipping and delivery cost amounting to SR 41.3 million has been reclassified
+- period_restated: FY2023
+  item: Net cash flows from operating activities
+  from: 199.127
+  to: 198.123
+  unit: SAR m
+  reason: Finance costs paid 28.978 to 29.982 in the FY2024 comparative (lease interest moved into operating cash flow)
+  source: 1202_MEPCO/2024_Annual_filed2025-03-28.pdf
+  page: 11
+  quote: Net cash flows (used in)/from operating activities (100,005,234) 198,122,581
+- period_restated: 9M2025
+  item: Net cash flows from operating activities
+  from: 123.464
+  to: 140.365
+  unit: SAR m
+  reason: Capital project advances (16.9) moved to investing activities in the 2026 Q3 comparative
+  source: 1202_MEPCO/2026_Q3_filed2026-11-10.pdf
+  page: 7
+  quote: Capital project advances (75,161,166) (16,901,306)
+significant_events:
+- date: '2024-01-04'
+  event: >-
+    Public Investment Fund subscribed for 20m new shares at SR 31.50 (SR 630m gross, SR 620m net); PIF holds 23.08%
+  financial_effect: Equity +620; cash 611 at end-2024
+  source: 1202_MEPCO/2025_Annual_filed2026-04-08.pdf
+  page: 45
+  quote: by PIF, its ownership in MEPCO’s share capital becomes 23.08% after the capital increased.
+- date: '2025-06-26'
+  event: General Assembly approved moving the whole statutory reserve (SR 135.3m) to retained earnings
+  financial_effect: Within equity
+  source: 1202_MEPCO/2025_Annual_filed2026-04-08.pdf
+  page: 46
+  quote: On 26 June 2025, the General Assembly approved the transfer of the entire statutory reserve to retained
+- date: '2023'
+  event: Tissue mill factory (Juthor, KAEC) substantially completed and ready for use
+  financial_effect: SR 301m transferred to property, plant and equipment
+  source: 1202_MEPCO/2023_Annual_filed2024-04-02.pdf
+  page: 32
+  quote: The tissue mill factory production plant has been substantially completed and ready for use
+- date: '2024'
+  event: Tissue mill factory (TM4) completed and started production
+  financial_effect: null
+  source: 1202_MEPCO/2024_Annual_filed2025-03-28.pdf
+  page: 36
+  quote: >-
+    During the year, the tissue mill factory, and all related facilities have been completed and commenced its production.
+- date: 2024 / 2026-09-30
+  event: >-
+    Paper Machine 5 (PM5) under construction: cost at completion revised from SR 1,780m to SR 1,881m and completion moved from Q4 2027
+    to Q1 2028
+  financial_effect: SR 688m spent by 30 Sep 2026; 9.1 of finance cost capitalised in 9M2026
+  source: 1202_MEPCO/2026_Q3_filed2026-11-10.pdf
+  page: 21
+  quote: >-
+    the estimated cost at completion increased from 1,780 million to 1,881 million and revised the expected time of completion from
+    Q4 2027 to Q1 2028.
+- date: 2025 / 2026-09-30
+  event: 'Tissue Mill 6 (TM6), SR 350m: completion moved from Q4 2026 to Q1 2027'
+  financial_effect: SR 273m spent by 30 Sep 2026; 4.4 of finance cost capitalised in 9M2026
+  source: 1202_MEPCO/2026_Q3_filed2026-11-10.pdf
+  page: 21
+  quote: 350 million remained unchanged, while revised the expected time of completion from Q4 2026 to Q1 2027.
+- date: '2025-12-31'
+  event: >-
+    PM5 expected cost SR 1,760m and completion in 2027; TM6 SR 350m and completion in 2026 (as stated in the FY2025 annual)
+  financial_effect: null
+  source: 1202_MEPCO/2025_Annual_filed2026-04-08.pdf
+  page: 37
+  quote: with expected total value at completion of SR 1,760 million.
+- date: 2024-2026
+  event: Tawarruq facilities of SR 1,380m for PM5 and TM6, SR 486.4m drawn at 30 Sep 2026, repayable from 2028
+  financial_effect: DEBT 1,017 at 30 Sep 2026
+  source: 1202_MEPCO/2026_Q3_filed2026-11-10.pdf
+  page: 27
+  quote: banks amounting to 1,380 million for the purpose of the initiation of new production lines i.e., PM5 and TM6.
+- date: '2025-08-11'
+  event: Court of Appeal upheld the SR 10m competition penalty on WASCO (provided in FY2024)
+  financial_effect: One-off loss 10.0 in FY2024
+  source: 1202_MEPCO/2025_Annual_filed2026-04-08.pdf
+  page: 56
+  quote: >-
+    On 11 August 2025, the Administrative Court of Appeal issued a ruling upholding the initial judgment that obligated
+- date: '2025'
+  event: >-
+    Settlement with Emaar Economic City over the late gas supply to the KAEC tissue mill: SR 6m recovered against payables
+  financial_effect: One-off gain 6.0 in FY2025
+  source: 1202_MEPCO/2025_Annual_filed2026-04-08.pdf
+  page: 54
+  quote: >-
+    During the year, the Group reached a settlement with Emaar Economic City (“Emaar”) in respect of the violation of
+- date: '2026'
+  event: >-
+    Title deed of the land bought at auction in 2017 (SR 32.3m) registered; land moved from advances to investment property
+  financial_effect: Resolves the FY2025 emphasis of matter
+  source: 1202_MEPCO/2026_Q3_filed2026-11-10.pdf
+  page: 25
+  quote: deed has registered under the Group’s name.
+audit_opinion:
+- period: FY2022
+  opinion: unmodified
+  emphasis_of_matter: null
+  source: 1202_MEPCO/2022_Annual_filed2023-03-26.pdf
+  page: 3
+- period: FY2023
+  opinion: unmodified
+  emphasis_of_matter: null
+  source: 1202_MEPCO/2023_Annual_filed2024-04-02.pdf
+  page: 3
+- period: FY2024
+  opinion: unmodified
+  emphasis_of_matter: null
+  source: 1202_MEPCO/2024_Annual_filed2025-03-28.pdf
+  page: 3
+- period: FY2025
+  opinion: unmodified
+  emphasis_of_matter: >-
+    Title deed of land bought through a public auction not yet transferred into the group name (advance of SR 32.3m); resolved in 2026
+  source: 1202_MEPCO/2025_Annual_filed2026-04-08.pdf
+  page: 3
+kpis_in_filings:
+- period: all
+  kpi: Production and sales volumes, capacity, utilisation and prices
+  value: null
+  unit: count
+  source: 1202_MEPCO/2025_Annual_filed2026-04-08.pdf
+  page: 31
+  status: not found
+special_extractions: []
+open_questions:
+- >-
+  Why depreciation and amortisation fell to SAR 78.6m in 9M2026 from SAR 91.8m (2026 Q3 p.7, p.16): the interim gives no reason.
+- The Q3 2026 zakat credit of SAR 1.2m (2026 Q3 p.5) is not explained.
+- >-
+  Foreign exchange results are not split between trade and financing balances, so all of them stay in operating income.
+- The revenue of Saudi Jordanian WASCO before its sale is not disclosed.

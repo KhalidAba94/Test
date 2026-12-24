@@ -1,0 +1,551 @@
+# Evidence from Bait Alshateera Fast Food Restaurants (Burgerizzr) filings. Facts only; page = physical PDF page; amounts in SAR m unless a unit says otherwise (the filings print SAR).
+ticker: '6016'
+company: Bait Alshateera Fast Food Restaurants Company (Burgerizzr)
+perimeter_changes:
+- event: Acquisition of 60% of Coffee Bean Trading Company ("SHOVEL", cafes, seven branches at acquisition, nine at 30 September 2026); provisional accounting at book values
+  type: acquisition
+  date: '2025-10-27'
+  consideration: 8.777388
+  revenue_contribution: 7.053261
+  profit_contribution: 0.560148
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 6016_BURGERIZZR/2025_Annual_filed2026-03-29.pdf
+  page: 25
+  quote: On 27 October 2025, the Group has completed the acquisition of 60% of the equity interests in SHOVEL
+  note: Post-acquisition revenue 7,053,261 and net profit 560,148 (p26). Net assets 1,307,311, NCI 522,924, goodwill 7,993,001 (p25-26); cash outflow 10,326,288 including a capital injection of 1,548,900, cash acquired 482,881 (p10). The 2026 Q3 interim (note 7, p14) gives SHOVEL revenue of 27,009,584 for full-year 2025 and 8,321,447 from the acquisition date, and 55,671,710 for 9M2026.
+- event: Two wholly owned subsidiaries incorporated (Hadaf Bas for Real Estate; Qemam Bas for Investment, franchising), dormant
+  type: new_subsidiary
+  date: '2025-03-02'
+  consideration: null
+  revenue_contribution: 0.0
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 6016_BURGERIZZR/2025_Annual_filed2026-03-29.pdf
+  page: 11
+  quote: In 2025, the Company established two wholly owned subsidiaries and acquired 60% shareholding of
+  note: Still dormant at 30 September 2026 (2026 Q3 p7, segment "Others" loss 4,500).
+- event: 'No acquisition, disposal or subsidiary before 2025: stand-alone company statements for FY2022-FY2024'
+  type: null
+  date: null
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2022-FY2024
+  unit: SAR m
+  source: 6016_BURGERIZZR/2024_Annual_filed2025-03-09.pdf
+  page: 10
+  quote: null
+  status: not found
+segments:
+- period: FY2025
+  segment: Quick service restaurants (only active segment; real estate and investment segments dormant)
+  basis: operating
+  revenue: 366.481879
+  profit: null
+  unit: SAR m
+  source: 6016_BURGERIZZR/2025_Annual_filed2026-03-29.pdf
+  page: 36
+- period: 9M2025
+  segment: QSR-Burger
+  basis: operating
+  revenue: 260.139198
+  profit: 6.690801
+  unit: SAR m
+  source: 6016_BURGERIZZR/2026_Q3_filed2026-11-15.pdf
+  page: 18
+  note: Profit = segment profit before zakat (restated).
+- period: 9M2026
+  segment: QSR-Burger
+  basis: operating
+  revenue: 275.917904
+  profit: 9.151256
+  unit: SAR m
+  source: 6016_BURGERIZZR/2026_Q3_filed2026-11-15.pdf
+  page: 18
+  note: Profit = segment profit before zakat.
+- period: 9M2026
+  segment: QSR-Coffee (SHOVEL)
+  basis: operating
+  revenue: 55.67171
+  profit: 9.572833
+  unit: SAR m
+  source: 6016_BURGERIZZR/2026_Q3_filed2026-11-15.pdf
+  page: 18
+  note: Profit before zakat before NCI (40% minority). Net profit 9,463,563.
+- period: 9M2026
+  segment: Others (dormant subsidiaries)
+  basis: operating
+  revenue: 0.0
+  profit: -0.0045
+  unit: SAR m
+  source: 6016_BURGERIZZR/2026_Q3_filed2026-11-15.pdf
+  page: 18
+revenue_drivers:
+- period: FY2023
+  driver: Gross revenue
+  value: 284.402426
+  unit: SAR m
+  source: 6016_BURGERIZZR/2023_Annual_filed2024-02-18.pdf
+  page: 28
+  quote: Gross Revenue 284,402,426 255,200,369
+  note: Returns 3,349,388 (FY2022 4,764,285).
+- period: FY2024
+  driver: Gross revenue
+  value: 302.992893
+  unit: SAR m
+  source: 6016_BURGERIZZR/2025_Annual_filed2026-03-29.pdf
+  page: 30
+  quote: Gross revenue 369,506,034 302,992,893
+  note: Returns 3,417,374.
+- period: FY2025
+  driver: Gross revenue
+  value: 369.506034
+  unit: SAR m
+  source: 6016_BURGERIZZR/2025_Annual_filed2026-03-29.pdf
+  page: 30
+  quote: Gross revenue 369,506,034 302,992,893
+  note: Returns 3,024,155; includes SAR 7.1m from SHOVEL.
+- period: FY2023
+  driver: Food and related cost
+  value: 103.93007
+  unit: SAR m
+  source: 6016_BURGERIZZR/2023_Annual_filed2024-02-18.pdf
+  page: 29
+  quote: Food and related cost (refer to note 22.1) 103,930,070 94,301,458
+  note: 37.0% of revenue (FY2022 37.7%), we calculate.
+- period: FY2024
+  driver: Food and related cost
+  value: 110.254905
+  unit: SAR m
+  source: 6016_BURGERIZZR/2025_Annual_filed2026-03-29.pdf
+  page: 30
+  quote: null
+  note: 36.8% of revenue, we calculate (note 23).
+- period: FY2025
+  driver: Food and related cost
+  value: 128.644573
+  unit: SAR m
+  source: 6016_BURGERIZZR/2025_Annual_filed2026-03-29.pdf
+  page: 30
+  quote: null
+  note: 35.1% of revenue, we calculate (note 23).
+- period: FY2023
+  driver: Salaries, wages and related costs in cost of revenue
+  value: 41.178784
+  unit: SAR m
+  source: 6016_BURGERIZZR/2023_Annual_filed2024-02-18.pdf
+  page: 29
+  quote: Salaries, wages and related costs 41,178,784 41,599,691
+  note: FY2024 43.6; FY2025 52.7 (2025 Annual p30).
+- period: FY2023
+  driver: Rent, utilities and maintenance in cost of revenue
+  value: 14.249804
+  unit: SAR m
+  source: 6016_BURGERIZZR/2023_Annual_filed2024-02-18.pdf
+  page: 29
+  quote: Rent, utilities and maintenance 14,249,804 10,371,203
+  note: FY2024 18.4; FY2025 24.4 (2025 Annual p30). Short-term rent is not shown separately.
+- period: FY2023
+  driver: Sales delivery fees (selling expenses)
+  value: 29.551448
+  unit: SAR m
+  source: 6016_BURGERIZZR/2023_Annual_filed2024-02-18.pdf
+  page: 29
+  quote: Sales delivery fees 29,551,448 22,466,241
+  note: FY2022 22.5.
+- period: FY2024
+  driver: Sales delivery fees (selling expenses)
+  value: 33.493735
+  unit: SAR m
+  source: 6016_BURGERIZZR/2024_Annual_filed2025-03-09.pdf
+  page: 27
+  quote: Sales delivery fees 33,493,735 29,551,448
+- period: FY2025
+  driver: Sales delivery fees (selling expenses)
+  value: 42.665846
+  unit: SAR m
+  source: 6016_BURGERIZZR/2025_Annual_filed2026-03-29.pdf
+  page: 31
+  quote: Sales delivery fees 42,665,846 33,493,735
+- period: FY2025
+  driver: Advertisement and marketing (selling expenses)
+  value: 25.022993
+  unit: SAR m
+  source: 6016_BURGERIZZR/2025_Annual_filed2026-03-29.pdf
+  page: 31
+  quote: Advertisement and marketing 25,022,993 15,052,316
+  note: FY2023 14.6, FY2022 14.2.
+- period: FY2024
+  driver: Administrative expenses "Others"
+  value: 4.257663
+  unit: SAR m
+  source: 6016_BURGERIZZR/2024_Annual_filed2025-03-09.pdf
+  page: 27
+  quote: null
+  note: FY2023 2.05 (note 24).
+- period: FY2025
+  driver: Government fees and subscriptions (cost of revenue)
+  value: 9.599823
+  unit: SAR m
+  source: 6016_BURGERIZZR/2025_Annual_filed2026-03-29.pdf
+  page: 30
+  quote: Government fees and subscriptions 9,599,823 8,353,387
+  note: Plus 5.48 in administrative expenses (FY2024 3.97), p31.
+- period: 9M2026
+  driver: Regional supply-chain disruption raised raw material and logistics costs
+  value: null
+  unit: null
+  source: 6016_BURGERIZZR/2026_Q3_filed2026-11-15.pdf
+  page: 19
+  quote: certain disruptions to regional transportation networks resulted in inflationary pressures on raw material and logistics costs.
+  note: Effect not quantified.
+one_offs:
+- period: FY2022
+  item: Loss on disposal of property and equipment
+  amount: -0.984829
+  unit: SAR m
+  pnl_line: Other expenses (note 26)
+  recurring: false
+  source: 6016_BURGERIZZR/2022_Annual_filed2023-03-30.pdf
+  page: 7
+  quote: Other expenses 26 (984,829) (715,495)
+  registered: true
+  note: O-6016-01; note 26 (p29). Cash-flow add-back 938,630, proceeds 168,000 (p9).
+- period: FY2023
+  item: Loss on disposal of non-current assets
+  amount: -1.713135
+  unit: SAR m
+  pnl_line: own line below operating profit
+  recurring: false
+  source: 6016_BURGERIZZR/2024_Annual_filed2025-03-09.pdf
+  page: 7
+  quote: Loss on disposal of non-current assets (1,252,807) (1,713,135)
+  registered: true
+  note: O-6016-02
+- period: FY2023
+  item: Gain on disposal of right-of-use assets
+  amount: 0.022125
+  unit: SAR m
+  pnl_line: inside operating income (cash-flow line)
+  recurring: false
+  source: 6016_BURGERIZZR/2023_Annual_filed2024-02-18.pdf
+  page: 9
+  quote: '- Gain on disposal of right-of-use assets (22,125) -'
+  registered: true
+  note: O-6016-03
+- period: FY2024
+  item: Loss on disposal of non-current assets
+  amount: -1.252807
+  unit: SAR m
+  pnl_line: own line below operating profit
+  recurring: false
+  source: 6016_BURGERIZZR/2025_Annual_filed2026-03-29.pdf
+  page: 8
+  quote: Loss on disposal of non-current assets (1,670,884) (1,252,807)
+  registered: true
+  note: O-6016-04
+- period: FY2024
+  item: Gain on termination of right-of-use assets
+  amount: 0.091263
+  unit: SAR m
+  pnl_line: inside operating income (cash-flow line)
+  recurring: false
+  source: 6016_BURGERIZZR/2025_Annual_filed2026-03-29.pdf
+  page: 10
+  quote: Loss/ (gain) on termination of right-of-use assets 7,17 14,572 (91,263)
+  registered: true
+  note: O-6016-05
+- period: FY2025
+  item: Loss on disposal of non-current assets
+  amount: -1.670884
+  unit: SAR m
+  pnl_line: own line below operating profit
+  recurring: false
+  source: 6016_BURGERIZZR/2025_Annual_filed2026-03-29.pdf
+  page: 8
+  quote: Loss on disposal of non-current assets (1,670,884) (1,252,807)
+  registered: true
+  note: O-6016-06; cash-flow add-back 1,685,977 (p10).
+- period: FY2025
+  item: Loss on termination of right-of-use assets
+  amount: -0.014572
+  unit: SAR m
+  pnl_line: inside operating income (cash-flow line)
+  recurring: false
+  source: 6016_BURGERIZZR/2025_Annual_filed2026-03-29.pdf
+  page: 10
+  quote: Loss/ (gain) on termination of right-of-use assets 7,17 14,572 (91,263)
+  registered: true
+  note: O-6016-07
+- period: 9M2025
+  item: Loss on disposal of property and equipment
+  amount: -0.062855
+  unit: SAR m
+  pnl_line: own line below operating profit
+  recurring: false
+  source: 6016_BURGERIZZR/2026_Q3_filed2026-11-15.pdf
+  page: 6
+  quote: intangible assets (34,593) (62,855) (635,287) (62,855)
+  registered: true
+  note: O-6016-08
+- period: 9M2025
+  item: Loss on termination of right-of-use assets
+  amount: -0.014574
+  unit: SAR m
+  pnl_line: inside operating income (cash-flow line)
+  recurring: false
+  source: 6016_BURGERIZZR/2026_Q3_filed2026-11-15.pdf
+  page: 8
+  quote: Gain / (loss) on termination of right-of-use assets (37,307) 14,574
+  registered: true
+  note: O-6016-09
+- period: 9M2026
+  item: Loss on disposal of property and equipment and write-off of intangible assets
+  amount: -0.635287
+  unit: SAR m
+  pnl_line: own line below operating profit
+  recurring: false
+  source: 6016_BURGERIZZR/2026_Q3_filed2026-11-15.pdf
+  page: 6
+  quote: intangible assets (34,593) (62,855) (635,287) (62,855)
+  registered: true
+  note: O-6016-10; write-off part not split out.
+- period: 9M2026
+  item: Gain on termination of right-of-use assets
+  amount: 0.037307
+  unit: SAR m
+  pnl_line: inside operating income (cash-flow line)
+  recurring: false
+  source: 6016_BURGERIZZR/2026_Q3_filed2026-11-15.pdf
+  page: 8
+  quote: Gain / (loss) on termination of right-of-use assets (37,307) 14,574
+  registered: true
+  note: O-6016-11
+- period: FY2024-9M2026
+  item: Transfer from assets under construction to cost of revenue (FY2024 0.25, FY2025 1.36, 9M2025 0.63, 9M2026 0.52)
+  amount: null
+  unit: SAR m
+  pnl_line: cost of revenue
+  recurring: false
+  source: 6016_BURGERIZZR/2025_Annual_filed2026-03-29.pdf
+  page: 10
+  quote: Transfer from assets under construction to cost of revenue 8 1,361,452 245,625
+  registered: false
+  note: 'Not a one-off: added back in the cash flow as non-cash, so treated as capital work in progress written off (IMPAIR_CF override, stage B). 9M amounts on 2026 Q3 p8.'
+restatements:
+- period_restated: FY2024
+  item: Cost of revenue
+  from: 208.624984
+  to: 208.883776
+  unit: SAR m
+  reason: 'Correction of error (IAS 8): government fees for employee permits are not recoverable, so no longer deferred (note 30)'
+  source: 6016_BURGERIZZR/2025_Annual_filed2026-03-29.pdf
+  page: 35
+  quote: Cost of revenue (208,624,984) (258,792) (208,883,776)
+- period_restated: FY2024
+  item: Net profit
+  from: 8.445501
+  to: 8.186709
+  unit: SAR m
+  reason: Same restatement (note 30)
+  source: 6016_BURGERIZZR/2025_Annual_filed2026-03-29.pdf
+  page: 35
+  quote: Net profit for the year 8,445,501 (258,792) 8,186,709
+- period_restated: FY2024
+  item: Equity at 31 December 2024
+  from: 72.059455
+  to: 70.256855
+  unit: SAR m
+  reason: 'Same restatement: prepayments -1,802,600 (note 30)'
+  source: 6016_BURGERIZZR/2025_Annual_filed2026-03-29.pdf
+  page: 35
+  quote: Retained earnings 37,059,455 (1,802,600) 35,256,855
+- period_restated: FY2023
+  item: Equity at 1 January 2024 (third balance sheet)
+  from: 68.867186
+  to: 67.323378
+  unit: SAR m
+  reason: 'Same restatement: prepayments -1,543,808 at 1 January 2024; FY2023 kept as first reported'
+  source: 6016_BURGERIZZR/2025_Annual_filed2026-03-29.pdf
+  page: 35
+  quote: Retained earnings 28,039,901 (1,543,808) 26,496,093
+- period_restated: FY2024
+  item: Cash flow from operating activities
+  from: 35.98861
+  to: 34.875418
+  unit: SAR m
+  reason: FY2025 annual moved finance cost paid (1,113,192) from financing into operating activities (no note)
+  source: 6016_BURGERIZZR/2025_Annual_filed2026-03-29.pdf
+  page: 10
+  quote: Finance cost paid (1,374,425) (1,113,192)
+- period_restated: 9M2025
+  item: Cost of revenue
+  from: 177.747467
+  to: 178.159151
+  unit: SAR m
+  reason: Described as a change in accounting policy for prepaid Iqama expenses (note 14), the same item the FY2025 annual calls a correction of error
+  source: 6016_BURGERIZZR/2026_Q3_filed2026-11-15.pdf
+  page: 17
+  quote: Cost of revenue 177,747,467 411,684 178,159,151
+- period_restated: 9M2025
+  item: Net profit
+  from: 6.921463
+  to: 6.509779
+  unit: SAR m
+  reason: Same (note 14)
+  source: 6016_BURGERIZZR/2026_Q3_filed2026-11-15.pdf
+  page: 17
+  quote: Net profit for the period 6,921,463 (411,684) 6,509,779
+- period_restated: 9M2025
+  item: Equity at 30 September 2025
+  from: 78.490255
+  to: 76.275971
+  unit: SAR m
+  reason: Opening restatement 1,802,600 plus 411,684 for 9M2025; printed in the statement of changes in equity
+  source: 6016_BURGERIZZR/2026_Q3_filed2026-11-15.pdf
+  page: 7
+  quote: null
+- period_restated: 9M2025
+  item: Total assets at 30 September 2025
+  from: 180.238973
+  to: 178.024689
+  unit: SAR m
+  reason: 'Calculated: printed 180,238,973 (2025 Q3 p4) less the 2,214,284 prepayment restatement; restated total assets are not printed'
+  source: 6016_BURGERIZZR/2025_Q3_filed2025-11-11.pdf
+  page: 4
+  quote: TOTAL ASSETS 180,238,973 151,245,092
+significant_events:
+- date: '2021-09-08'
+  event: Listed on Nomu (725,000 shares, 29% of capital)
+  financial_effect: null
+  source: 6016_BURGERIZZR/2025_Annual_filed2026-03-29.pdf
+  page: 11
+  quote: the shares of the Company are listed on Nomu on 08 September 2021.
+- date: '2022-06-30'
+  event: 'Bonus issue: capital from SAR 25m to SAR 35m (two for five)'
+  financial_effect: 10.0
+  source: 6016_BURGERIZZR/2022_Annual_filed2023-03-30.pdf
+  page: 23
+  quote: approved the increase of the Company’s share capital by SR 10 million
+- date: '2023-05-31'
+  event: Ten-for-one share split (3.5m to 35m shares)
+  financial_effect: null
+  source: 6016_BURGERIZZR/2023_Annual_filed2024-02-18.pdf
+  page: 30
+  quote: On 31 May 2023, the Extraordinary General Assembly (“EGA”) approved the splitting of shares.
+- date: '2024-04-02'
+  event: Statutory reserve of SAR 5.83m transferred to retained earnings
+  financial_effect: 5.827285
+  source: 6016_BURGERIZZR/2024_Annual_filed2025-03-09.pdf
+  page: 23
+  quote: On 02 April 2024, the Extraordinary General Assembly (“EGA”) of the Company approved to transfer the entire
+- date: '2024'
+  event: Cash dividend SAR 4.9m for FY2023 (SAR 0.14 per share) paid
+  financial_effect: -4.9
+  source: 6016_BURGERIZZR/2024_Annual_filed2025-03-09.pdf
+  page: 30
+  quote: distribute cash dividend of SR 4.9 million to the shareholders for the
+- date: '2024-10-13'
+  event: Approval to move from Nomu to the Main Market
+  financial_effect: null
+  source: 6016_BURGERIZZR/2025_Annual_filed2026-03-29.pdf
+  page: 11
+  quote: the approval has been issued on 13 October 2024 to move from Nomu (Parallel Market) to the main market.
+- date: '2025-10-27'
+  event: SHOVEL 60% acquisition completed (announced 24 August 2025)
+  financial_effect: -8.777388
+  source: 6016_BURGERIZZR/2025_Annual_filed2026-03-29.pdf
+  page: 25
+  quote: following the announcement dated 24 August 2025
+- date: '2026-01-01'
+  event: 'Bonus issue three for five: capital from SAR 35m to SAR 56m'
+  financial_effect: 21.0
+  source: 6016_BURGERIZZR/2026_Q3_filed2026-11-15.pdf
+  page: 15
+  quote: through the issuance of 3 bonus shares for every 5 shares owned by shareholders
+- date: '2026-06-30'
+  event: Cash dividend SAR 5.6m for FY2025 (SAR 0.10 per share) paid
+  financial_effect: -5.6
+  source: 6016_BURGERIZZR/2026_Q3_filed2026-11-15.pdf
+  page: 15
+  quote: The dividend was paid on 30 June 2026.
+- date: '2026-06-24'
+  event: EGM authorised buy-back of up to 1.3m shares; 66,080 bought for SAR 0.5m by 30 September 2026
+  financial_effect: -0.499677
+  source: 6016_BURGERIZZR/2026_Q3_filed2026-11-15.pdf
+  page: 15
+  quote: 'the Group has purchased 66,080 treasury shares (31 December 2025: Nil) with an aggregate acquisition cost of'
+- date: '2025-12-31'
+  event: Current liabilities exceed current assets by SAR 20.29m (FY2024 SAR 7.01m); going concern basis without material uncertainty
+  financial_effect: null
+  source: 6016_BURGERIZZR/2025_Annual_filed2026-03-29.pdf
+  page: 12
+  quote: Although the Group’s current liabilities exceeded its current assets by ⃀ 20.29 million as at 31
+audit_opinion:
+- period: FY2022
+  opinion: unmodified (BDO Dr. Mohamed Al-Amri & Co.)
+  emphasis_of_matter: null
+  source: 6016_BURGERIZZR/2022_Annual_filed2023-03-30.pdf
+  page: 3
+- period: FY2023
+  opinion: unmodified (BDO Dr. Mohamed Al-Amri & Co.)
+  emphasis_of_matter: null
+  source: 6016_BURGERIZZR/2023_Annual_filed2024-02-18.pdf
+  page: 3
+- period: FY2024
+  opinion: unmodified (BDO Dr. Mohamed Al-Amri & Co.)
+  emphasis_of_matter: null
+  source: 6016_BURGERIZZR/2024_Annual_filed2025-03-09.pdf
+  page: 3
+- period: FY2025
+  opinion: unmodified (BDO Dr. Mohamed Al-Amri & Co., 26 March 2026); key audit matter on revenue
+  emphasis_of_matter: null
+  source: 6016_BURGERIZZR/2025_Annual_filed2026-03-29.pdf
+  page: 3
+- period: 9M2026
+  opinion: unmodified review conclusion (PKF Al Bassam, 11 November 2026; new reviewer)
+  emphasis_of_matter: null
+  source: 6016_BURGERIZZR/2026_Q3_filed2026-11-15.pdf
+  page: 3
+kpis_in_filings:
+- period: 9M2026
+  kpi: SHOVEL branches managed
+  value: 9
+  unit: count
+  source: 6016_BURGERIZZR/2026_Q3_filed2026-11-15.pdf
+  page: 14
+- period: FY2025
+  kpi: SHOVEL branches at acquisition
+  value: 7
+  unit: count
+  source: 6016_BURGERIZZR/2025_Annual_filed2026-03-29.pdf
+  page: 25
+- period: FY2025
+  kpi: Burgerizzr restaurant count
+  value: null
+  unit: count
+  source: 6016_BURGERIZZR/2025_Annual_filed2026-03-29.pdf
+  page: 11
+  status: not found
+special_extractions:
+- item: No XBRL file in the archive; every figure read from the PDFs (statements are scanned images read by OCR, notes have a text layer).
+  source: 6016_BURGERIZZR/2025_Annual_filed2026-03-29.pdf
+  page: 8
+- item: CFO is after finance cost paid in FY2024 (1,113,192) and FY2025 (1,374,425); finance cost paid is in financing in FY2022 (943,855), FY2023 (1,391,492), 9M2025 (954,721) and 9M2026 (2,305,893).
+  source: 6016_BURGERIZZR/2025_Annual_filed2026-03-29.pdf
+  page: 10
+- item: Term deposit of 1,421,309 at 4.25% at 30 September 2026 (5,000,000 at 31 December 2025); interest income is not printed (inside other income).
+  source: 6016_BURGERIZZR/2026_Q3_filed2026-11-15.pdf
+  page: 13
+open_questions:
+- 'SHOVEL revenue from 27 October to 31 December 2025: 7,053,261 in the FY2025 annual (p26) against 8,321,447 in the 2026 Q3 interim (p14).'
+- 'FY2025 working capital deficit: 20.29m in the FY2025 annual (p12) against 22.64m for the same date in the 2026 Q3 interim (p10); the balance sheet gives 22.64m.'
+- 'Loss on disposal: face 1,670,884 against cash-flow add-back 1,685,977 in FY2025; 984,829 against 938,630 in FY2022. Differences not explained.'
+- PP&E notes label the line "Disposals/write-offs" while the face says "loss on disposal"; no proceeds in FY2023-9M2026. Registered as disposal one-offs (EBITDA excluding one-offs is the same if they were treated as write-offs).
+- The prepaid Iqama / government-fee restatement is a "correction of error" in the FY2025 annual (note 30) and a "change in accounting policy" in the 2026 Q3 interim (note 14).
+- EPS note (FY2025) uses profit of 10,897,668 against profit attributable to owners of 10,914,889 on the face.

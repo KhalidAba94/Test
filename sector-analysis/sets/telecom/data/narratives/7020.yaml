@@ -1,0 +1,285 @@
+ticker: '7020'
+headline: >-
+  Revenue grew every year, from SAR 15,717m (FY2022) to SAR 19,642m (FY2025), 7.7% a year, and attributable profit more than doubled to SAR 3,466m (27.9% a year), because gross
+  profit rose while selling, administrative and depreciation costs stayed almost flat; in 9M 2026 revenue rose 5.1% to SAR 15,188m and profit 7.7% to SAR 2,706m, but capex
+  rose 39.2% and free cash flow fell 14.8%.
+lfl_basis:
+  definition_used: >-
+    Standard bridge on IFRS revenue. All of Mobily's revenue is earned in Saudi Arabia (note 32) and it made no business combinations or disposals of operating businesses in
+    FY2022-9M 2026: the only changes were a 30% joint venture set up in Q3 2023 (Integrated Data Company, SR 6.6m, equity-accounted, so outside revenue) and the liquidation
+    in 2025 of two small subsidiaries (Zajil, in liquidation since 2021, and NCBS FZE in the UAE). The perimeter, FX, hyperinflation and accounting steps are none identified,
+    so organic growth equals reported growth in every period. The FY2022 revenue re-presentation (+SR 48.5m) is already in the FY2022 base. The filings give no subscribers,
+    ARPU or revenue from new network capacity, so like-for-like growth is not determinable.
+  perimeter_changes:
+  - event: 'Integrated Data Company for Information Technology: 30% joint venture (SR 6.6m)'
+    date: 2023 Q3
+    effect: equity-accounted; no revenue effect
+    source: 7020_ETIHAD_ETISALAT/2023_Q3_filed2023-10-24.pdf p.11
+  - event: Zajil International Network (96% direct, 4% via a subsidiary) liquidated; register cancelled
+    date: '2025-08-12'
+    effect: 'revenue not disclosed; in liquidation since 2021 and all revenue is in Saudi Arabia: treated as nil (Medium)'
+    source: 7020_ETIHAD_ETISALAT/2025_Annual_filed2026-02-19.pdf p.16
+  - event: National Company for Business Solutions FZE (UAE, 100%) liquidated and balances written off
+    date: '2025-11-27'
+    effect: revenue not disclosed; treated as nil (Medium)
+    source: 7020_ETIHAD_ETISALAT/2025_Annual_filed2026-02-19.pdf p.17
+  capacity_changes:
+  - event: 'Spectrum licence: 120 MHz in the 600, 700 and 3,800 MHz bands for 15 years (SR 2,485m), usable from 1 January 2025'
+    date: '2024-11-11'
+    effect: revenue from the new spectrum not disclosed (not determinable)
+    source: 7020_ETIHAD_ETISALAT/2025_Annual_filed2026-02-19.pdf p.41
+  - event: Cash capex SAR 2,431m (FY2022), SAR 2,030m, SAR 2,670m, SAR 3,227m and SAR 2,987m in 9M 2026
+    date: FY2022-9M2026
+    effect: network additions and their revenue not disclosed (not determinable)
+    source: 7020_ETIHAD_ETISALAT/2025_Annual_filed2026-02-19.pdf p.13; 7020_ETIHAD_ETISALAT/2026_Q3_filed2026-10-25.pdf p.8
+  fx_exposure: >-
+    Nil: all revenue, after eliminating related-party revenue, is earned in Saudi Arabia in riyals (note 32). The Indian subsidiary (Mobily Infotech India) provides IT and
+    support services to the group, and the Bahrain holding company and the liquidated UAE subsidiary add no external revenue.
+  price_volume_support: >-
+    Not determinable. The statements give revenue by segment (consumer, business, wholesale, others), by type for FY2022-FY2023 (usage, activation and subscription fees, others)
+    and services versus devices for FY2023-FY2025, but no subscribers, ARPU, data traffic or tariffs.
+  confidence: High for reported and organic growth (no perimeter, FX or accounting step; FY2025 perimeter Medium); like-for-like growth not determinable.
+  uncertain: >-
+    The revenue of the two subsidiaries liquidated in 2025 is not disclosed; we treat it as nil because Zajil had been in liquidation since 2021 and all revenue is earned in
+    Saudi Arabia.
+price_volume:
+- period: FY2023 vs FY2022
+  text: >-
+    Revenue rose SAR 1,045m (+6.7%). Business revenue rose 21.0% (SAR 2,985m to SAR 3,613m) and gave 60.0% of the increase; wholesale rose 11.1% and consumer only 1.7% (SAR
+    10,896m to SAR 11,081m). By type, usage rose 3.5%, activation and subscription fees fell 0.6% and other revenue rose 34.1% (SAR 2,041m to SAR 2,737m). Subscribers and ARPU
+    are not disclosed, so the split into price and volume is not determinable.
+  basis: disclosed (revenue by segment and by type); split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 7020_ETIHAD_ETISALAT/2023_Annual_filed2024-02-29.pdf p.54 (revenue by type), p.57 (segments)
+  refs:
+  - 7020-FY2023-REV
+  - 7020-FY2022-REV
+- period: FY2024 vs FY2023
+  text: >-
+    Revenue rose SAR 1,444m (+8.6%). Business revenue rose 19.8% (SAR 3,613m to SAR 4,328m) and gave about half of the increase; consumer rose 4.6% (SAR 11,081m to SAR 11,591m)
+    and wholesale 12.9%. Device sales rose 16.9% to SAR 1,173m; services rose 8.1% to SAR 17,034m (on the FY2023 services figure implied by the total; see open questions).
+    Subscribers and ARPU are not disclosed.
+  basis: disclosed (revenue by segment, services and devices); split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 7020_ETIHAD_ETISALAT/2024_Annual_filed2025-02-24.pdf p.58 (services and devices), p.62 (segments)
+  refs:
+  - 7020-FY2024-REV
+  - 7020-FY2023-REV
+- period: FY2025 vs FY2024
+  text: >-
+    Revenue rose SAR 1,435m (+7.9%). Consumer revenue rose 6.6% (SAR 11,591m to SAR 12,361m) and gave more than half of the increase; wholesale rose 16.2% (SAR 1,875m to SAR
+    2,178m) and business 7.7% (SAR 4,328m to SAR 4,660m). Services rose 8.0% to SAR 18,398m and devices 6.1% to SAR 1,244m. Subscribers and ARPU are not disclosed.
+  basis: disclosed (revenue by segment, services and devices); split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 7020_ETIHAD_ETISALAT/2025_Annual_filed2026-02-19.pdf p.59 (services and devices), p.63 (segments)
+  refs:
+  - 7020-FY2025-REV
+  - 7020-FY2024-REV
+- period: 9M 2026 vs 9M 2025
+  text: >-
+    Revenue rose SAR 732m (+5.1%). Consumer rose 3.6% (SAR 9,014m to SAR 9,339m), business 6.3% (SAR 3,458m to SAR 3,677m) and wholesale 12.7% (SAR 1,648m to SAR 1,857m); others
+    fell 6.2%. In the third quarter alone business revenue fell 0.9% (SAR 1,209m to SAR 1,198m). Subscribers and ARPU are not disclosed.
+  basis: disclosed (revenue by segment); split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 7020_ETIHAD_ETISALAT/2026_Q3_filed2026-10-25.pdf p.16 (segments)
+  refs:
+  - 7020-9M2026-REV
+  - 7020-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: >-
+      Revenue +6.7% to SAR 16,763m, led by business customers (+21.0%). Gross profit fell 1.4% to SAR 9,253m and the gross margin to 55.2% (59.7%), partly because the FY2024
+      annual moved SAR 198m of FY2023 costs into cost of revenue without restating FY2022 (see data notes); on the FY2023 annual's own basis cost of revenue rose 15.4%, mainly
+      cost of services and projects (SAR 340m to SAR 810m) and cost of inventories (SAR 1,021m to SAR 1,271m). Below gross profit, costs fell: G&A dropped 27.9% (SAR 1,628m
+      to SAR 1,175m), with its "others" line down from SAR 629m to SAR 127m, as the provisions note moved from a SAR 431m charge in FY2022 to a SAR 175m release; D&A fell 5.3%.
+      Finance income rose to SAR 164m (SAR 46.0m) and zakat to SAR 217m (SAR 122m). We calculate operating income +27.4% to SAR 2,945m and EBITDA +7.0% to SAR 6,593m; attributable
+      profit +34.7% to SAR 2,232m. EBITDA margin 39.3% (39.2%); net margin 13.3%; ROE 13.1%.
+    source: >-
+      7020_ETIHAD_ETISALAT/2024_Annual_filed2025-02-24.pdf p.11 (P&L, FY2023 as re-presented); 7020_ETIHAD_ETISALAT/2023_Annual_filed2024-02-29.pdf p.11 (P&L), p.48 (provisions),
+      p.54-55 (revenue and cost notes)
+    refs:
+    - 7020-FY2023-REV
+    - 7020-FY2023-GP
+    - 7020-FY2022-GP
+    - 7020-FY2023-OPINC
+    - 7020-FY2023-EBITDA_C
+    - 7020-FY2023-NI_ATTR
+    - 7020-FY2023-FIN_INC
+    - 7020-FY2023-ZAKAT_TAX
+  - period: FY2024
+    driver: >-
+      Revenue +8.6% to SAR 18,206m. Cost of revenue rose 10.7%, so gross profit grew 6.9% and the gross margin eased to 54.3%. Selling and marketing (+7.6%) and G&A (+1.2%)
+      grew more slowly than revenue, D&A was flat at SAR 3,664m, receivable impairment fell to SAR 146m (SAR 186m) and provisions released SAR 221m (FY2023: SAR 175m). Finance
+      costs fell 10.8% to SAR 615m as borrowings fell from SAR 8,310m to SAR 6,185m, other income was SAR 59.4m (an expense of SAR 31.8m), and zakat fell to SAR 86.2m (SAR
+      217m) under the new zakat regulations (zakat base SAR 3,189m vs SAR 6,055m). We calculate operating income +21.9% to SAR 3,590m and EBITDA +10.0% to SAR 7,254m; attributable
+      profit +39.2% to SAR 3,107m. EBITDA margin 39.8%; operating margin 19.7%; net margin 17.1%; ROE 17.0%.
+    source: 7020_ETIHAD_ETISALAT/2025_Annual_filed2026-02-19.pdf p.11 (P&L); 7020_ETIHAD_ETISALAT/2024_Annual_filed2025-02-24.pdf p.11 (P&L), p.52-53 (provisions, zakat)
+    refs:
+    - 7020-FY2024-REV
+    - 7020-FY2024-GP
+    - 7020-FY2024-OPINC
+    - 7020-FY2024-EBITDA_C
+    - 7020-FY2024-NI_ATTR
+    - 7020-FY2024-FIN_COST
+    - 7020-FY2024-ZAKAT_TAX
+    - 7020-FY2024-DEBT
+  - period: FY2025
+    driver: >-
+      Revenue +7.9% to SAR 19,642m. Cost of revenue rose 7.1%: network access charges rose 31.4% (SAR 2,148m to SAR 2,821m) while cost of services and projects fell to SAR
+      901m (SAR 1,101m). Gross profit +8.6%; gross margin 54.7%. G&A rose 32.7% to SAR 1,604m (salaries SAR 770m to SAR 956m; others SAR 115m to SAR 302m) and selling and marketing
+      11.7%, but receivable impairment fell to SAR 7.8m (SAR 146m); the provision release was smaller (SAR 87.5m vs SAR 221m). Share of joint ventures rose to SAR 118m (SAR
+      43.8m) and finance costs rose 9.7% to SAR 675m: other finance costs rose to SAR 117m (SAR 18.8m) while interest on borrowings fell to SAR 394m (SAR 460m). We calculate
+      operating income +8.9% to SAR 3,911m and EBITDA +6.0% to SAR 7,691m; attributable profit +11.6% to SAR 3,466m. EBITDA margin 39.2% (39.8%); operating margin 19.9%; net
+      margin 17.6%; ROE 17.7%.
+    source: 7020_ETIHAD_ETISALAT/2025_Annual_filed2026-02-19.pdf p.11 (P&L), p.53 (provisions), p.60-61 (cost of revenue, G&A, finance costs)
+    refs:
+    - 7020-FY2025-REV
+    - 7020-FY2025-GP
+    - 7020-FY2025-OPINC
+    - 7020-FY2025-EBITDA_C
+    - 7020-FY2025-NI_ATTR
+    - 7020-FY2025-SHARE_JV
+    - 7020-FY2025-FIN_COST
+  - period: 9M2026
+    driver: >-
+      Revenue +5.1% to SAR 15,188m while cost of revenue rose only 1.6%, so gross profit rose 8.0% and the gross margin to 55.9% (54.4%). Selling and marketing rose 17.3% (SAR
+      1,092m to SAR 1,281m) and D&A 6.4%, and receivable impairment was a charge of SAR 12.3m against a SAR 29.8m release in 9M 2025, when debt settlements were collected.
+      Share of joint ventures fell to SAR 84.8m (SAR 116m) and finance income to SAR 126m (SAR 152m), while finance costs fell to SAR 462m (SAR 504m). We calculate operating
+      income +7.5% to SAR 3,031m and EBITDA +6.9% to SAR 5,996m; attributable profit +7.7% to SAR 2,706m. EBITDA margin 39.5% (38.8%); net margin 17.8% (17.4%); ROE 17.6% (annualised).
+    source: 7020_ETIHAD_ETISALAT/2026_Q3_filed2026-10-25.pdf p.5 (P&L), p.12 (receivables), p.16 (segments)
+    refs:
+    - 7020-9M2026-REV
+    - 7020-9M2026-GP
+    - 7020-9M2026-OPINC
+    - 7020-9M2026-EBITDA_C
+    - 7020-9M2026-NI_ATTR
+    - 7020-9M2025-NI_ATTR
+    - 7020-9M2026-SHARE_JV
+    - 7020-9M2026-FIN_COST
+  - period: FY2022-FY2025
+    driver: >-
+      No one-offs are identified. The provisions note shows legal, regulatory and other provisions moving every year: a SAR 431m charge in FY2022 (SAR 450m in the cash flow),
+      then releases of SAR 175m (FY2023), SAR 221m (FY2024) and SAR 87.5m (FY2025). The company sets them up "in its ordinary course of business" and does not call them non-recurring,
+      so they stay in EBITDA. They matter for growth: excluding these movements, we calculate operating income growth of +1.0% in FY2023, +21.6% in FY2024 and +13.5% in FY2025
+      (reported +27.4%, +21.9% and +8.9%).
+    source: 7020_ETIHAD_ETISALAT/2023_Annual_filed2024-02-29.pdf p.48; 7020_ETIHAD_ETISALAT/2025_Annual_filed2026-02-19.pdf p.53
+    refs:
+    - 7020-FY2022-OPINC
+    - 7020-FY2023-OPINC
+    - 7020-FY2024-OPINC
+    - 7020-FY2025-OPINC
+  - period: FY2022-9M2026
+    driver: >-
+      Operating cash flow rose from SAR 5,684m (FY2022) to SAR 6,655m (FY2025), after interest paid, and capex from SAR 2,431m to SAR 3,227m, so free cash flow peaked at SAR
+      3,722m in FY2023 and was SAR 3,428m in FY2025. Borrowings fell from SAR 9,624m to SAR 5,725m, and net debt including leases and short-term Murabaha deposits from SAR
+      10,004m to SAR 5,643m, 0.7x EBITDA (FY2022: 1.6x). In 9M 2026 operating cash flow rose 10.6% to SAR 5,052m but capex rose 39.2% to SAR 2,987m, so free cash flow fell
+      14.8% to SAR 2,065m; net debt was SAR 5,964m, 0.7x annualised EBITDA.
+    source: >-
+      7020_ETIHAD_ETISALAT/2023_Annual_filed2024-02-29.pdf p.13; 7020_ETIHAD_ETISALAT/2024_Annual_filed2025-02-24.pdf p.13; 7020_ETIHAD_ETISALAT/2025_Annual_filed2026-02-19.pdf
+      p.10, p.13; 7020_ETIHAD_ETISALAT/2026_Q3_filed2026-10-25.pdf p.4, p.8
+    refs:
+    - 7020-FY2022-CFO
+    - 7020-FY2025-CFO
+    - 7020-FY2025-CAPEX
+    - 7020-FY2023-FCF
+    - 7020-FY2025-FCF
+    - 7020-FY2025-NET_DEBT
+    - 7020-9M2026-CFO
+    - 7020-9M2026-CAPEX
+    - 7020-9M2026-FCF
+    - 7020-9M2026-NET_DEBT
+  one_offs: []
+developments:
+- date: 2023 Q3
+  category: M&A
+  text: Set up Integrated Data Company for Information Technology (big data and geospatial databases) with partners; Mobily holds 30% (SR 6.6m).
+  source: 7020_ETIHAD_ETISALAT/2023_Q3_filed2023-10-24.pdf p.11
+- date: '2023'
+  category: accounting
+  text: Began presenting balances with other operators net (IAS 32); receivables and payables at end-2022 fell by SR 1,591m each.
+  source: 7020_ETIHAD_ETISALAT/2023_Annual_filed2024-02-29.pdf p.57-58
+- date: '2024-01-17'
+  category: financing
+  text: Signed a SR 4.8bn, seven-year Murabaha financing with Saudi National Bank; borrowings fell from SR 8,310m to SR 6,185m in 2024.
+  source: 7020_ETIHAD_ETISALAT/2023_Annual_filed2024-02-29.pdf p.57; 7020_ETIHAD_ETISALAT/2025_Annual_filed2026-02-19.pdf p.59
+- date: '2024-06-27'
+  category: capital
+  text: Shareholders moved the SR 2,649m statutory reserve into retained earnings under the new Companies Law.
+  source: 7020_ETIHAD_ETISALAT/2024_Annual_filed2025-02-24.pdf p.46
+- date: '2024-11-11'
+  category: capacity
+  text: Won 120 MHz of spectrum (600, 700 and 3,800 MHz) for 15 years for SR 2,485m, usable from 1 January 2025; SR 1,368m was still payable at end-2025.
+  source: 7020_ETIHAD_ETISALAT/2025_Annual_filed2026-02-19.pdf p.41, p.52
+- date: 2025 Q3
+  category: capital
+  text: Bought 2.5m of its own shares for SR 159m for the long-term incentive plan.
+  source: 7020_ETIHAD_ETISALAT/2025_Annual_filed2026-02-19.pdf p.61
+- date: 2025 Q3
+  category: event
+  text: Signed debt settlement agreements with customers, collecting amounts and reversing impairment provisions.
+  source: 7020_ETIHAD_ETISALAT/2026_Q3_filed2026-10-25.pdf p.12
+- date: '2025'
+  category: M&A
+  text: Completed the liquidation of Zajil (register cancelled 12 August 2025) and wrote off National Company for Business Solutions FZE in the UAE.
+  source: 7020_ETIHAD_ETISALAT/2025_Annual_filed2026-02-19.pdf p.16-17
+- date: 2024-2026
+  category: financing
+  text: 'Raised dividends: SR 1.45 per share for FY2023, SR 2.20 for FY2024 (SR 0.90 + SR 1.30) and SR 2.80 for FY2025 (SR 1.20 + SR 1.60); SR 1.40 for H1 2026.'
+  source: >-
+    7020_ETIHAD_ETISALAT/2024_Annual_filed2025-02-24.pdf p.62; 7020_ETIHAD_ETISALAT/2025_Annual_filed2026-02-19.pdf p.63; 7020_ETIHAD_ETISALAT/2026_Q3_filed2026-10-25.pdf p.16
+what_it_means:
+  improved: >-
+    Revenue grew 7.7% a year from FY2022 to FY2025, with every segment growing, and attributable profit more than doubled: net margin rose from 10.5% to 17.6%. Borrowings fell
+    from SAR 9,624m to SAR 5,725m and net debt to 0.7x EBITDA (1.6x in FY2022), while dividends per share rose from SR 1.45 (FY2023) to SR 2.80 (FY2025).
+  weakened: >-
+    Margins stopped widening after FY2024: EBITDA margin was 39.2% in FY2025 against 39.8% in FY2024, as G&A rose 32.7% and network access charges 31.4%. Capex rose from SAR
+    2,030m (FY2023) to SAR 3,227m (FY2025) and 39.2% in 9M 2026, and the spectrum licence left SAR 1,368m payable at end-2025, so free cash flow fell in FY2024, FY2025 and
+    9M 2026 (SAR 2,065m vs SAR 2,424m).
+  why: >-
+    Business customers gave the largest share of growth (business revenue rose 56% from FY2022 to FY2025, to 24% of revenue), and costs were held: selling and marketing, G&A
+    and D&A were about the same in FY2025 as in FY2022. Profit also gained from lower zakat under the 2024 regulations, higher finance income and the swing from a provision
+    charge in FY2022 to releases in FY2023-FY2025; excluding those provision movements we calculate operating income growth of +1.0%, +21.6% and +13.5% in FY2023-FY2025.
+  uncertain: >-
+    The filings give no subscribers, ARPU or data usage, so we cannot tell whether growth came from price or volume. The income-statement line holding the provision movements
+    is not stated, and the 2026 Q3 interim does not explain the rise in capex (+39.2%) and in selling and marketing (+17.3%).
+confidence_overall: High
+data_notes:
+- >-
+  Total assets at FY2021 (SAR 39,364m) are as printed in the FY2022 annual, the latest filing that presents 31 December 2021. They are before the IAS 32 netting of balances
+  with other operators adopted in FY2023 (FY2023 annual note 44.1: receivables and payables each SAR 1,130m lower at end-2021, about SAR 38,234m of total assets on the netted
+  basis), so FY2021-to-FY2022 balance-sheet comparisons are not like for like. FY2022 total assets (SAR 38,178m) are on the netted basis (receivables and payables each SAR
+  1,591m lower than first reported).
+- >-
+  FY2022 income-statement figures are as re-presented in the FY2023 annual (note 44.2): revenue +SAR 48.5m to SAR 15,717m, cost of revenue +SAR 30.5m, other income -SAR 18.0m;
+  net profit unchanged.
+- >-
+  Gross-profit basis break: the FY2024 annual (note 44) moved SAR 198.4m of FY2023 costs into cost of revenue (SAR 217.5m out of selling and marketing, SAR 19.1m into G&A)
+  and did not re-present FY2022. FY2023 gross profit is SAR 9,253m (first reported SAR 9,452m), so part of the fall in gross margin from 59.7% (FY2022) to 55.2% (FY2023) is
+  presentation; on the FY2023 annual's basis we calculate 56.4%. Operating income, EBITDA and profit are not affected. FY2023 cash was also re-presented (SAR 1,654.4m to SAR
+  1,641.3m).
+- >-
+  Corrected from the PDF statements in stage A: D&A for EBITDA is the cash-flow add-back including right-of-use depreciation; the XBRL omitted right-of-use depreciation in
+  FY2024 and FY2025 (SAR 3,052m and SAR 3,136m corrected to SAR 3,664m and SAR 3,780m). The XBRL "impairment" add-back was the expected credit loss on receivables, which stays
+  inside EBITDA, so impairment of non-financial assets is nil in every period. Cash at end-2021 and end-2022 corrected to SAR 1,051m and SAR 828m (the XBRL had taken cash at
+  banks only).
+- >-
+  Short-term Murabaha deposits (three to twelve months) are deducted in net debt: SAR 1,000m (FY2021), SAR 2,014m (FY2022), SAR 2,128m (FY2023), SAR 1,786m (FY2024), SAR 615m
+  (FY2025) and SAR 355m (30 September 2026).
+- >-
+  The payable for the 2024 spectrum licence (SAR 1,368m at end-2025; SAR 136m at end-2024) is outside borrowings, as printed. With it, net debt at end-2025 would be SAR 7,011m
+  instead of SAR 5,643m (we calculate); SAR 7,011m is also the company's own net debt figure (note 31: borrowings and other financial liabilities less cash and short-term Murabaha).
+  Net debt / EBITDA would be 0.9x instead of 0.7x.
+- >-
+  Operating cash flow is after finance costs paid (SAR 390m in FY2025): interest paid is inside operating activities, unlike Zain KSA, which shows it in financing, so free
+  cash flow is after interest at Mobily. Lease payments (SAR 898m in FY2025) are financing cash flows, so free cash flow is before them.
+- >-
+  Capex is cash paid for property and equipment and intangible assets (including licence and spectrum payments). The segment note's capex is on an accrual basis and is higher
+  in FY2025 (SAR 5,828m, including the spectrum licence).
+- >-
+  Our operating income (profit before zakat + finance costs - finance income - share of joint ventures) includes other income and expenses that Mobily shows below its operating
+  profit (FY2025: company operating profit SAR 3,847m, ours SAR 3,911m). Government grant income (SAR 32.2m in FY2025) is inside it.
+- 'No non-controlling interests: net profit and equity are wholly attributable to shareholders.'
+- >-
+  Services/devices split: the FY2024 annual prints FY2023 services revenue as SAR 16,760m, which with devices (SAR 1,003m) exceeds total revenue by SAR 1,000m; the timing split
+  implies SAR 15,760m, which we use for the FY2024 growth of services.

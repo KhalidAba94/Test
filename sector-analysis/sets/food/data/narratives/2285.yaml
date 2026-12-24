@@ -1,0 +1,386 @@
+ticker: '2285'
+headline: >-
+  Arabian Mills grew revenue from SAR 903m in FY2022 to SAR 998m in FY2025 (3.4% a year) with an EBITDA margin of 39.1% in FY2025, but
+  attributable profit fell from SAR 255m to SAR 200m in FY2023 when the 2022 merger put SAR 1,748m of acquisition loans on its balance sheet;
+  profit recovered to SAR 237m in FY2025 as borrowings were cut to SAR 690m. In 9M 2026 revenue rose 4.2% and attributable profit 15.8%.
+lfl_basis:
+  definition_used: >-
+    Standard bridge on IFRS revenue. Arabian Mills is a stand-alone Saudi company with no subsidiaries. The November 2022 merger with its former
+    holding parent added goodwill and loans but no revenue, so perimeter effects are nil and organic growth equals reported growth. Revenue
+    presentation is the same across each comparison used (the later re-presentations moved costs, other income and bank charges, not revenue).
+    No volumes, capacity or same-store measure are disclosed, so new-capacity effects are not determinable. Price and mix changes are part of
+    like-for-like growth.
+  perimeter_changes:
+  - event: Statutory merger with the former 100% parent (a holding company), a non-cash capital reorganisation
+    date: '2022-11-30'
+    effect: no revenue; goodwill SAR 822.4m and borrowings of SAR 1,748m at end-2022
+    source: 2285_ARABIAN_MILLS/2023_Annual_filed2024-10-07.pdf p.37, p.6, p.9
+  - event: No subsidiaries, acquisitions or disposals FY2023-9M2026
+    date: 2023 to 2026
+    effect: none
+    source: 2285_ARABIAN_MILLS/2025_Annual_filed2026-03-26.pdf p.3
+  capacity_changes:
+  - event: Commercial registrations issued for warehouses in Jizan (28 May 2024) and Jeddah (19 Aug 2024)
+    date: '2024'
+    effect: not determinable (no volumes or capacity disclosed)
+    source: 2285_ARABIAN_MILLS/2025_Annual_filed2026-03-26.pdf p.13
+  - event: A and B mills automation upgrade and other Riyadh projects capitalised
+    date: '2025'
+    effect: not determinable
+    source: 2285_ARABIAN_MILLS/2025_Annual_filed2026-03-26.pdf p.31
+  - event: New flour mill being installed at Riyadh (capital work in progress SAR 44.2m)
+    date: 2026 (9M)
+    effect: not in use at 30 Sep 2026
+    source: 2285_ARABIAN_MILLS/2026_Q3_filed2026-11-08.pdf p.17-18
+  fx_exposure: 'None: all revenue is from sales in Saudi Arabia in riyals; no foreign operations.'
+  price_volume_support: >-
+    Not determinable. Revenue is split by product (annuals and the 2025 Q3 interim) and by branch (Riyadh, Jizan, Hail), but no tonnes or
+    prices are given. GFSA sets the selling price only of flour in bags of 45kg and above, and wheat is bought from GFSA at SAR 180 a tonne,
+    unchanged since 2017 (FY2025 annual p.12-13).
+  confidence: Medium (perimeter, FX and accounting steps nil with High confidence; new-capacity effect not determinable)
+  uncertain: >-
+    The company names no driver for its revenue changes; the product and branch splits show where revenue moved, not why.
+price_volume:
+- period: 9M 2026 vs 9M 2025
+  text: >-
+    Revenue rose SAR 30.3m (4.2%). Jizan grew 16.5% to SAR 159m and Riyadh 4.1% to SAR 463m, while Hail fell 7.2% to SAR 133m. The interim
+    gives no product split, volumes or prices, so price and volume cannot be separated.
+  basis: disclosed (segment revenue); split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 2285_ARABIAN_MILLS/2026_Q3_filed2026-11-08.pdf p.15
+  refs:
+  - 2285-9M2026-REV
+  - 2285-9M2025-REV
+- period: FY2025 vs FY2024
+  text: >-
+    On the FY2025 annual's net basis, flour revenue rose 7.9% to SAR 577m and feed 3.6% to SAR 191m, while bran fell 9.8% to SAR 230m. By
+    branch, Jizan grew 16.9% and Riyadh 3.2%, while Hail fell 10.6%. One Riyadh customer bought SAR 64.4m (SAR 44.4m). No volumes or prices
+    are disclosed.
+  basis: disclosed; split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 2285_ARABIAN_MILLS/2025_Annual_filed2026-03-26.pdf p.42 (products), p.24 and p.26 (segments, customer)
+  refs:
+  - 2285-FY2025-REV
+  - 2285-FY2024-REV
+- period: FY2024 vs FY2023
+  text: >-
+    On the FY2024 annual's gross basis, feed revenue rose 45.0% to SAR 193m and bran 15.9% to SAR 256m, while flour rose 4.9% to SAR 547m;
+    rebates deducted from revenue rose to SAR 22.0m (SAR 13.3m). By branch, Hail grew 45.4% and Jizan 15.4%. No volumes or prices are
+    disclosed.
+  basis: disclosed; split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 2285_ARABIAN_MILLS/2024_Annual_filed2025-03-24.pdf p.47 (products), p.32 (segments); 2285_ARABIAN_MILLS/2025_Annual_filed2026-03-26.pdf
+    p.24
+  refs:
+  - 2285-FY2024-REV
+  - 2285-FY2023-REV
+- period: FY2023 vs FY2022
+  text: >-
+    Feed revenue fell 33.5% to SAR 133m, while flour rose 6.2% to SAR 522m and bran 3.8% to SAR 221m; discounts and promotions deducted from
+    revenue rose to SAR 13.3m (SAR 1.1m). The filings give no reason for the fall in feed sales.
+  basis: disclosed; split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 2285_ARABIAN_MILLS/2023_Annual_filed2024-10-07.pdf p.43
+  refs:
+  - 2285-FY2023-REV
+  - 2285-FY2022-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: >-
+      Revenue fell 4.5% to SAR 862m, mainly because feed sales fell by a third (price and volume not disclosed). Gross profit rose 3.0% to SAR
+      425m, gross margin 49.3% (45.7%): raw material consumed fell 9.2% to SAR 310m (SAR 342m) and direct costs included a SAR 13.2m reversal of
+      the slow-moving inventory provision (an operating item, see data notes). On the FY2023 annual basis general and administration expenses
+      fell to SAR 78.4m (SAR 105m) because professional and consulting fees fell to SAR 8.7m (SAR 47.1m); FY2022 included SAR 39.0m of
+      operational services bought from the former shareholder Olam, which ended with its exit (the filings do not say which line held them).
+      FY2023 G&A included SAR 10.0m paid to NADEC to end its distribution agreements, and selling costs rose to SAR 30.8m (SAR 18.3m). Our
+      operating income rose 5.4% to SAR 310m, operating margin 36.0%; calculated EBITDA rose 7.6% to SAR 383m, EBITDA margin 44.5%. Excluding the
+      one-offs (the NADEC charge and SAR 0.7m of fines) we calculate EBITDA rose 10.6% to SAR 394m. Finance costs rose to SAR 122m (SAR 20.7m)
+      on the merger loans, partly offset by finance income of SAR 17.0m (SAR 0.1m); zakat and tax fell to SAR 5.2m (SAR 18.5m, which included
+      SAR 3.3m of income tax for Olam). Attributable profit fell 21.5% to SAR 200m; net margin 23.2%; ROE 27.8%. Operating cash flow was SAR
+      366m and SAR 673m of loans was repaid, SAR 400m of it early.
+    source: >-
+      2285_ARABIAN_MILLS/2024_Annual_filed2025-03-24.pdf p.11 (P&L, re-presented), p.48; 2285_ARABIAN_MILLS/2023_Annual_filed2024-10-07.pdf
+      p.7 (P&L), p.9 (cash flow), p.43-45 (notes 22-25, related parties); 2285_ARABIAN_MILLS/2025_Annual_filed2026-03-26.pdf p.37 (loans)
+    refs:
+    - 2285-FY2023-REV
+    - 2285-FY2023-GP
+    - 2285-FY2023-OPINC
+    - 2285-FY2023-EBITDA_C
+    - 2285-FY2023-EBITDA_U
+    - 2285-FY2022-EBITDA_U
+    - 2285-FY2023-FIN_COST
+    - 2285-FY2023-FIN_INC
+    - 2285-FY2023-ZAKAT_TAX
+    - 2285-FY2023-NI_ATTR
+    - 2285-FY2023-CFO
+  - period: FY2024
+    driver: >-
+      Revenue rose 13.0% to SAR 974m as feed and bran recovered. Raw material consumed rose 18.1% to SAR 367m, and gross margin fell to 46.3%
+      (49.3%, which had the SAR 13.2m inventory reversal). On the FY2024 annual basis selling costs rose to SAR 59.6m (SAR 31.4m), with shipping
+      and transport at SAR 29.5m (SAR 12.5m), and G&A to SAR 100m (SAR 87.4m), including SAR 7.8m of new point-of-sale bank charges, a SAR 5.6m
+      GFSA fine provision and a SAR 2.3m credit-loss provision. Our operating income fell 3.9% to SAR 298m, operating margin 30.6%; calculated
+      EBITDA fell 1.5% to SAR 377m, EBITDA margin 38.8%, and excluding one-offs we calculate it fell 2.8% to SAR 383m. Finance costs fell to SAR
+      83.6m (SAR 122m) as loan interest fell to SAR 75.7m after SAR 226m of repayments; finance income fell to SAR 4.6m (SAR 17.0m).
+      Attributable profit rose 6.7% to SAR 214m; net margin 21.9%; ROE 23.0%. Operating cash flow was SAR 344m and capital spending SAR 18.6m.
+    source: >-
+      2285_ARABIAN_MILLS/2024_Annual_filed2025-03-24.pdf p.11 (P&L), p.13 (cash flow), p.47-48 (notes 23-26); 2285_ARABIAN_MILLS/2025_Annual_filed2026-03-26.pdf
+      p.9, p.41
+    refs:
+    - 2285-FY2024-REV
+    - 2285-FY2024-GP
+    - 2285-FY2024-OPINC
+    - 2285-FY2024-EBITDA_C
+    - 2285-FY2024-EBITDA_U
+    - 2285-FY2023-EBITDA_U
+    - 2285-FY2024-FIN_COST
+    - 2285-FY2024-FIN_INC
+    - 2285-FY2024-NI_ATTR
+    - 2285-FY2024-CFO
+    - 2285-FY2024-CAPEX
+  - period: FY2025
+    driver: >-
+      Revenue rose 2.4% to SAR 998m, led by flour (+7.9%) and the Jizan branch (+16.9%), while bran and the Hail branch fell. Raw materials
+      consumed fell 3.0% to SAR 356m while fuel and power rose to SAR 23.6m (SAR 19.1m); gross margin 47.2% (46.3%). Selling costs rose to SAR
+      79.2m (SAR 64.1m), with advertising and marketing at SAR 15.6m (SAR 7.0m) and shipping at SAR 33.2m (SAR 26.9m). G&A was SAR 85.1m (SAR
+      86.6m): salaries rose to SAR 53.5m (SAR 46.2m), and fines and penalties were a net credit of SAR 1.5m after GFSA cut its claim and SAR
+      2.5m of the FY2024 provision was reversed. The year also carried a new SAR 4.6m long-term incentive provision (cash-flow statement). Our operating income rose 2.8% to SAR 307m,
+      operating margin 30.7%; calculated EBITDA rose 3.4% to SAR 390m, EBITDA margin 39.1%; excluding one-offs we calculate EBITDA rose 1.5% to
+      SAR 389m. Finance cost fell to SAR 70.4m (SAR 83.6m): loan interest fell to SAR 51.9m (SAR 75.7m) but loan-cost amortisation rose to SAR
+      12.4m (SAR 1.6m) in a year when SAR 175m of principal was repaid. Attributable profit rose 11.0% to SAR 237m; net margin 23.8%; ROE 20.8%.
+      Operating cash flow rose 24.9% to SAR 430m and free cash flow was SAR 372m.
+    source: >-
+      2285_ARABIAN_MILLS/2025_Annual_filed2026-03-26.pdf p.9 (P&L), p.11 (cash flow), p.24 (segments), p.41 (note 21.1), p.42-43 (notes 24-26)
+    refs:
+    - 2285-FY2025-REV
+    - 2285-FY2025-GP
+    - 2285-FY2025-OPINC
+    - 2285-FY2025-EBITDA_C
+    - 2285-FY2025-EBITDA_U
+    - 2285-FY2024-EBITDA_U
+    - 2285-FY2025-FIN_COST
+    - 2285-FY2025-NI_ATTR
+    - 2285-FY2025-CFO
+    - 2285-FY2025-FCF
+  - period: 9M2026
+    driver: >-
+      Revenue rose 4.2% to SAR 755m (Jizan +16.5%, Riyadh +4.1%, Hail -7.2%). Raw material consumed rose 3.8% to SAR 278m and other
+      cost-of-revenue expenses fell to SAR 14.0m (SAR 21.7m), which the interim does not explain; gross profit rose 8.5% to SAR 365m, gross margin
+      48.3% (46.4%). Selling costs rose to SAR 55.0m (SAR 50.8m) and G&A to SAR 63.9m (SAR 58.8m); the period also carried a SAR 3.5m long-term
+      incentive provision and SAR 2.0m of GFSA fine reversals after two court judgments (the interim does not name their lines). Our operating income rose 7.9% to SAR 245m, operating margin 32.5%;
+      calculated EBITDA rose 7.8% to SAR 307m, EBITDA margin 40.7% (39.3%); excluding the reversals we calculate EBITDA rose 7.1% to SAR 305m.
+      Finance costs fell to SAR 39.4m (SAR 47.4m, restated to include bank charges) as loan interest fell to SAR 32.8m (SAR 40.8m), and finance
+      income rose to SAR 8.5m (SAR 4.4m). Attributable profit rose 15.8% to SAR 209m; net margin 27.6% (24.9%); annualised ROE 21.1%. Operating
+      cash flow was SAR 295m (SAR 278m); capital spending rose to SAR 55.8m (SAR 31.7m) for the new Riyadh mill, so free cash flow was SAR 239m
+      (SAR 246m).
+    source: >-
+      2285_ARABIAN_MILLS/2026_Q3_filed2026-11-08.pdf p.5 (P&L), p.7 (cash flow), p.15 (segments), p.21 (note 15), p.22 (notes 17-18), p.27-28
+      (note 26)
+    refs:
+    - 2285-9M2026-REV
+    - 2285-9M2026-GP
+    - 2285-9M2026-OPINC
+    - 2285-9M2026-EBITDA_C
+    - 2285-9M2026-EBITDA_U
+    - 2285-9M2025-EBITDA_U
+    - 2285-9M2026-FIN_COST
+    - 2285-9M2026-FIN_INC
+    - 2285-9M2026-NI_ATTR
+    - 2285-9M2026-CFO
+    - 2285-9M2026-CAPEX
+    - 2285-9M2026-FCF
+  - period: FY2022-9M2026
+    driver: >-
+      Cash went to debt reduction. Borrowings fell from SAR 1,748m at end-2022 to SAR 690m at end-2025 and SAR 630m at 30 Sep 2026, with early
+      repayments in every year. Net debt including lease liabilities fell from SAR 1,472m to SAR 721m (end-2025) and SAR 556m (30 Sep 2026), and
+      net debt to EBITDA fell from 4.1x (FY2022) to 1.8x (FY2025) and 1.4x (9M 2026, annualised), we calculate. Dividends were SAR 30.3m paid in
+      2025 and SAR 51.3m in 2026.
+    source: >-
+      Balance sheets and cash-flow statements (2023 Annual p.6, p.9; 2025 Annual p.11, p.37; 2026 Q3 p.4, p.7, p.20)
+    refs:
+    - 2285-FY2022-DEBT
+    - 2285-FY2025-DEBT
+    - 2285-9M2026-DEBT
+    - 2285-FY2022-NET_DEBT
+    - 2285-FY2025-NET_DEBT
+    - 2285-9M2026-NET_DEBT
+  one_offs:
+  - item: Gain on disposal of motor vehicles (carrying amount SAR 117,914 sold for SAR 119,380)
+    period: FY2022
+    amount_sar_m: 0.001466
+    line: Other income; inside our operating income
+    source: 2285_ARABIAN_MILLS/2023_Annual_filed2024-10-07.pdf p.31
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: Contract cancellation charge paid to shareholder NADEC for ending its distribution and marketing-service agreements (loss)
+    period: FY2023
+    amount_sar_m: 10.0
+    line: General and administration expenses; inside our operating income
+    source: 2285_ARABIAN_MILLS/2023_Annual_filed2024-10-07.pdf p.44
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: Fines and penalties, authority not named (loss)
+    period: FY2023
+    amount_sar_m: 0.680055
+    line: General and administration expenses (FY2024 annual comparative); inside our operating income
+    source: 2285_ARABIAN_MILLS/2024_Annual_filed2025-03-24.pdf p.48
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: Provision for the GFSA fine after the inspection of 16 Oct 2024 (fines and penalties, loss)
+    period: FY2024
+    amount_sar_m: 5.605621
+    line: General and administrative expenses; inside our operating income
+    source: 2285_ARABIAN_MILLS/2025_Annual_filed2026-03-26.pdf p.43, p.41
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: Reversal of the GFSA fine provision after GFSA cut its claim to SAR 3.10m (gain)
+    period: FY2025
+    amount_sar_m: 2.5
+    line: General and administrative expenses (fines and penalties, net credit); inside our operating income
+    source: 2285_ARABIAN_MILLS/2025_Annual_filed2026-03-26.pdf p.41, p.43
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: Other fines and penalties, not described (loss; we calculate from the net credit of SAR 1.47m less the SAR 2.5m reversal)
+    period: FY2025
+    amount_sar_m: 1.029075
+    line: General and administrative expenses; inside our operating income
+    source: 2285_ARABIAN_MILLS/2025_Annual_filed2026-03-26.pdf p.43
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: Reversal of SAR 1m of the GFSA fine provision after the court judgment of 22 Jun 2026 (gain)
+    period: 9M2026
+    amount_sar_m: 1.0
+    line: Not named in the interim (the FY2025 reversal was in general and administrative expenses); inside our operating income
+    source: 2285_ARABIAN_MILLS/2026_Q3_filed2026-11-08.pdf p.21
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: Further reversal of SAR 1m after the court judgment of 21 Oct 2026, booked as an adjusting event (gain)
+    period: 9M2026
+    amount_sar_m: 1.0
+    line: Not named in the interim (the FY2025 reversal was in general and administrative expenses); inside our operating income
+    source: 2285_ARABIAN_MILLS/2026_Q3_filed2026-11-08.pdf p.21
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+developments:
+- date: '2021'
+  category: ownership
+  text: >-
+    Under the GFSA privatisation programme a holding company (the former parent) bought 100% of the company for about SAR 2,150m; its loans and
+    the goodwill of SAR 822.4m from its purchase price allocation came onto the company's balance sheet with the 2022 merger.
+  source: 2285_ARABIAN_MILLS/2025_Annual_filed2026-03-26.pdf p.26
+- date: '2022-11-30'
+  category: M&A
+  text: >-
+    Merged with its former parent, a holding company. The merger was non-cash (SAR 663m of merged assets and liabilities are left out of the
+    cash-flow statement) and brought SAR 822.4m of goodwill and the acquisition loans onto the balance sheet.
+  source: 2285_ARABIAN_MILLS/2023_Annual_filed2024-10-07.pdf p.37, p.6, p.9
+- date: '2022-12-21'
+  category: ownership
+  text: >-
+    Olam International transferred its 10% stake to Abdulaziz Al-Ajlan Sons and NADEC; NADEC's stake rose to 14.87%. Olam's operational
+    services (SAR 39.0m in FY2022) ended. In 2023 NADEC received SAR 10m for ending its exclusive distribution and marketing agreements.
+  source: 2285_ARABIAN_MILLS/2023_Annual_filed2024-10-07.pdf p.37, p.45; 2285_ARABIAN_MILLS/2022_Annual_filed2024-10-07.pdf p.42
+- date: 2023 to 2026
+  category: financing
+  text: >-
+    Repaid SAR 673m of loans in FY2023, SAR 226m in FY2024, SAR 175m in FY2025 and SAR 60.5m in 9M 2026, including early repayments of SAR
+    400m, SAR 200m, SAR 100m or SAR 150m (the two filings differ for 2025) and SAR 50m; borrowings were SAR 630m at 30 Sep 2026.
+  source: 2285_ARABIAN_MILLS/2025_Annual_filed2026-03-26.pdf p.11, p.37; 2285_ARABIAN_MILLS/2026_Q3_filed2026-11-08.pdf p.7, p.20
+- date: '2024-10-08'
+  category: listing
+  text: >-
+    Listed on the Saudi Exchange through the sale of 30% of the shares by existing shareholders; no new shares were issued. NADEC (6010, also
+    in this sector) kept 10.41%, now held at fair value, and the company continues to sell to NADEC.
+  source: 2285_ARABIAN_MILLS/2025_Annual_filed2026-03-26.pdf p.13, p.47; 2285_ARABIAN_MILLS/2024_Annual_filed2025-03-24.pdf p.42
+- date: '2024-12-12'
+  category: regulation
+  text: >-
+    GFSA claimed a fine after an October 2024 inspection. The company provided SAR 5.6m; GFSA cut the claim to SAR 3.10m in October 2025, and
+    court judgments cut it to SAR 2.1m (June 2026) and SAR 1.1m (October 2026, not final).
+  source: 2285_ARABIAN_MILLS/2026_Q3_filed2026-11-08.pdf p.21
+- date: '2026'
+  category: capacity
+  text: Installing a new flour mill at the Riyadh branch, with a feed bulker and an MCC and transformer (capital work in progress SAR 44.2m at 30 Sep 2026).
+  source: 2285_ARABIAN_MILLS/2026_Q3_filed2026-11-08.pdf p.17-18
+- date: 2025 to 2026
+  category: financing
+  text: 'First dividends as a listed company: SAR 30.3m paid in June 2025 and SAR 51.3m (SAR 1 a share) in June 2026.'
+  source: 2285_ARABIAN_MILLS/2025_Annual_filed2026-03-26.pdf p.11; 2285_ARABIAN_MILLS/2026_Q3_filed2026-11-08.pdf p.7, p.19
+what_it_means:
+  improved: >-
+    Debt fell steadily after the merger, from SAR 1,748m to SAR 630m, so finance costs fell and attributable profit rose in each year from FY2023,
+    to SAR 237m in FY2025 and SAR 209m in 9M 2026 (+15.8%). Operating cash flow reached SAR 430m in FY2025, and net debt to EBITDA fell to 1.4x
+    (9M 2026, annualised).
+  weakened: >-
+    Revenue growth slowed to 2.4% in FY2025 and 4.2% in 9M 2026, with Hail and bran sales falling. Our operating income in FY2025 (SAR 307m)
+    was below FY2023 (SAR 310m): selling costs rose from SAR 31.4m to SAR 59.6m in FY2024 (FY2024 annual basis) and from SAR 64.1m to SAR 79.2m
+    in FY2025 (FY2025 annual basis). Attributable profit in FY2025 was still below FY2022 (SAR 255m).
+  why: >-
+    Profit moved mainly with finance costs on the merger loans. Operating income was held back by higher shipping, marketing and staff costs,
+    and by items the company booked in single years: the FY2023 inventory reversal and NADEC payment, and the GFSA fine and its reversals.
+  uncertain: >-
+    No volumes, prices or capacity are disclosed, so price and volume effects and the contribution of the new Riyadh mill are not determinable.
+    The judgment cutting the GFSA provision to SAR 1.1m is not final, and the VAT basis of reported sales to NADEC differs between filings.
+confidence_overall: Medium
+data_notes:
+- >-
+  Listing history and sources: formerly The Second Milling Company; listed on 8 Oct 2024 through a secondary sale of 30% of the shares, so the
+  company received no proceeds. The FY2022 and FY2023 annuals were filed on 7 Oct 2024 with the listing, and there is no FY2022 XBRL file:
+  FY2022 was read from the PDFs. The FY2022 audit report, the primary statements in the FY2024 annual (p.10-13) and the 2025 Q3 interim
+  statements (p.5-8) are image pages (read by OCR, checked against printed subtotals). Auditors: Ernst & Young for FY2022-FY2024 and KPMG for FY2025; all opinions unmodified.
+- >-
+  Restatement of FY2022 and 1 Jan 2022 (FY2023 annual note 32, p.50, third balance sheet p.6): lease liabilities and right-of-use assets
+  +SAR 107.1m (not remeasured after the 2021 milling licence) and PP&E and retained earnings -SAR 16.5m (buildings on leased land depreciated
+  over the lease term). FY2021 is taken from the restated column (R): total assets SAR 1,537.1m (first reported SAR 1,446.5m), equity SAR
+  1,158.8m (SAR 1,175.4m), lease liabilities SAR 303.4m (SAR 196.2m); cash (SAR 327.2m) and borrowings (nil) are unchanged. FY2022 profit was
+  not restated: the company judged the effect immaterial and booked it in FY2023 (note 32, p.50). With the restated opening equity we calculate FY2022 ROE of 28.7% (28.5% on
+  the first-reported equity).
+- >-
+  Re-presentations: FY2022 operating cash flow SAR 324.7m in the FY2022 annual and SAR 345.1m in the FY2023 annual (interest paid moved to
+  financing, interest received to investing; R). FY2023 direct costs re-presented in the FY2024 annual (note 31, cost-centre allocation; gross
+  profit SAR 415.5m to SAR 425.0m, R). FY2024 reclassified in the FY2025 annual (note 34, auditor's emphasis of matter): cost of revenue +SAR
+  4.2m, point-of-sale fees of SAR 7.8m moved from G&A to selling costs, other income SAR 3.1m to SAR 0.5m. 9M 2025 reclassified in the 2026 Q3
+  interim (note 26, p.28): cost of revenue +SAR 2.6m and bank charges of SAR 1.11m moved into finance costs (SAR 46.3m to SAR 47.4m); profit
+  unchanged.
+- >-
+  Basis break in finance cost: the 9M 2025 (restated) and 9M 2026 figures include bank fees and charges (SAR 1.11m and SAR 1.02m); the annual
+  figures FY2022-FY2025 do not (FY2025 finance cost is loan interest SAR 51.9m, loan-cost amortisation SAR 12.4m and lease interest SAR 6.1m).
+  The SAR 12.4m of FY2025 amortisation, which follows the SAR 175m of repayments, is outside our operating income.
+- >-
+  Cash flow basis: operating cash flow is before interest paid (interest on loans and leases and bank charges are in financing; interest
+  received in investing), unlike First Milling and Modern Mills.
+- >-
+  Borrowings are the loan lines as printed; interest payable shown on its own line is outside DEBT: SAR 16.2m (FY2022), SAR 12.0m (FY2023), SAR
+  15.0m (9M 2025) and SAR 10.4m (9M 2026). Cash at 30 Sep 2026 includes SAR 300m of bank deposits that the company classes as cash
+  equivalents (maturing December 2026 at 4.71%, note 11.1, p.19). Short-term Murabaha deposits of SAR 50m at 30 Sep 2025 are outside cash and
+  deducted in net debt.
+- >-
+  Leases: buildings stand on GFSA land leased at SAR 3.0m a year, and silos are leased from GFSA. Lease payments (principal plus interest) were
+  SAR 15.3m (FY2022), SAR 15.4m in each of FY2023-FY2025, SAR 15.4m in 9M 2025 and SAR 15.5m in 9M 2026, 3.6% to 5.5% of operating cash flow.
+  Free cash flow after lease payments was SAR 257m, SAR 331m, SAR 310m, SAR 357m, SAR 231m and SAR 223m (we calculate).
+- >-
+  Inventory provision (not a one-off): FY2023 direct costs include a SAR 13.2m reversal of the slow-moving inventory provision (2023 Annual p.9).
+  Without it we calculate FY2023 calculated EBITDA of SAR 370m, +3.9% on FY2022 instead of +7.6%, and FY2024 EBITDA +2.0% instead of -1.5%;
+  excluding one-offs as well, FY2023 EBITDA would be SAR 381m and FY2024 +0.6%. 9M 2026 includes a SAR 1.7m reversal of an inventory
+  write-down.
+- >-
+  EBITDA margin excluding one-offs (we calculate): 45.7% (FY2023), 39.3% (FY2024), 39.0% (FY2025) and 40.5% (9M 2026); FY2022 and 9M 2025 equal
+  the calculated margin.
+- >-
+  Expected credit losses on receivables stay in operating income: SAR 2.3m (FY2024), SAR 1.4m (FY2025), a SAR 0.6m reversal (9M 2025) and SAR
+  0.8m (9M 2026). The long-term incentive provision (SAR 4.6m in FY2025, SAR 3.5m in 9M 2026) is an operating cost.
+- >-
+  Write-offs: SAR 0.17m of capital work in progress written off in FY2022 sits inside the cash-flow line "loss on disposal" (SAR 0.29m with the
+  vehicles' carrying amount); it is below 0.5% of calculated EBITDA and stays in operating income. FY2023 IMPAIR_CF is a SAR 0.2m write-off of
+  intangible assets.
+- >-
+  Fines: accrued fines of SAR 6.0m appear at 31 Dec 2022 (nil at 1 Jan 2022 and at end-2023; 2023 Annual p.41), but no fine charge is shown in
+  the FY2022 expense notes, so no FY2022 fine is registered as a one-off. The FY2023 (SAR 0.7m) and FY2025 other (SAR 1.0m) fines are not
+  described and are registered as settlement-type penalties.
+- >-
+  Product revenue in the FY2025 annual is net of rebates (FY2024 flour SAR 534.6m) while earlier annuals show products gross with rebates
+  deducted in total (FY2024 flour SAR 547.0m); product growth is quoted on matching bases only.
+- >-
+  Cross-holding: NADEC (6010) held 10% and then 14.87% of Arabian Mills as a joint venture until the October 2024 IPO and keeps 10.41% at fair
+  value. NADEC's share of Arabian Mills' profit (SAR 3.3m FY2022, SAR 21.7m FY2023, SAR 24.0m FY2024 to the IPO) and its FY2024 gain of SAR
+  356.5m on selling part of the stake are in NADEC's figures, so sector totals count that profit twice; Arabian Mills' sales to NADEC were SAR
+  41.7m in FY2025 (related-party note, VAT basis differs between filings).
+- >-
+  No biological assets and no government grants or subsidised loans. The GFSA arrangements are the regulated wheat price (SAR 180 a tonne) and
+  the regulated selling price of flour in bags of 45kg and above. No commodity hedging is disclosed.
+- >-
+  Zakat only (no income tax after 2022, when SAR 3.3m of income tax was charged for the foreign shareholder Olam). Zakat assessments are final
+  to FY2023; ZATCA asked for information on the FY2024 return (FY2025 annual p.44) and issued an FY2025 assessment with a request for
+  information that was still open at the 2026 Q3 interim (p.23).

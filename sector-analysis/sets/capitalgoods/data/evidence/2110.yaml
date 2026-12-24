@@ -1,0 +1,459 @@
+# Evidence from Saudi Cable Company filings. Facts only; page = physical PDF page; amounts in SAR m (the filings print SAR '000).
+ticker: '2110'
+company: Saudi Cable Company
+perimeter_changes:
+- event: Turkish subsidiaries (Mass Kablo, Elimsan Salt Cihazlari, Elimsan Metalurji) stopped operating in July 2022 and are presented as discontinued
+    operations; the Board decided to exit Turkey on 3 Mar 2024
+  type: discontinued
+  date: '2022-07'
+  consideration: null
+  revenue_contribution: 4.558
+  profit_contribution: -73.331
+  pro_forma_revenue: null
+  period: FY2022
+  unit: SAR m
+  source: 2110_SAUDI_CABLE/2023_Annual_filed2024-05-12.pdf
+  page: 48
+  quote: Net loss from discontinued operating before tax (27,922) (70,646)
+  note: 'FY2022 re-presented in the FY2023 annual: discontinued revenue 4.558, loss before tax 70.646, income tax 2.685. Discontinued losses after
+    FY2022: 29.6 (FY2023), 17.5 (FY2024), 2.3 (FY2025, 9M2025), each offset by a provision line above PBT (in IMPAIR_CF). Net assets fully provided.'
+- event: Telecom and fibre-optic plant assets sold and their leased lands waived to a third party (asset sale, not a business)
+  type: disposal
+  date: '2023-08-31'
+  consideration: 20.7
+  revenue_contribution: null
+  profit_contribution: 10.953
+  pro_forma_revenue: null
+  period: FY2023
+  unit: SAR m
+  source: 2110_SAUDI_CABLE/2023_Annual_filed2024-05-12.pdf
+  page: 49
+  quote: with a third party to waiver the above leased lands with total amount SAR 20.7 million and agreement
+  note: Agreement subject to Modon approval. The FY2023 gain on leases (10.953) is a one-off. Revenue of these lines is not disclosed.
+- event: Bahrain branch converted into a subsidiary, Saudi Cable Company W.L.L (capital BHD 30,000)
+  type: new_subsidiary
+  date: '2025'
+  consideration: 0.3
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 2110_SAUDI_CABLE/2025_Annual_filed2026-04-07.pdf
+  page: 13
+  quote: During the year, the Group converted its Bahrain branch into a separate legal entity, Saudi Cable Company W.L.L
+  note: Same business as the former branch (contract revenue in Bahrain 26.3 FY2024, 53.2 FY2025). Legal ownership registered in a nominee's
+    name; treated as wholly owned.
+- event: New subsidiaries incorporated, Cable Advanced Company (Saudi Arabia) and Saudi Cable for Investments (UAE)
+  type: new_subsidiary
+  date: '2025'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 2110_SAUDI_CABLE/2025_Annual_filed2026-04-07.pdf
+  page: 12
+  quote: Cable Advanced Company Manufacture of insulated wires and Saudi Arabia 100% -
+  note: Incorporated, not acquired.
+- event: New subsidiary incorporated, Advanced Power Projects
+  type: new_subsidiary
+  date: '2026'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: 9M2026
+  unit: SAR m
+  source: 2110_SAUDI_CABLE/2026_Q3_filed2026-11-03.pdf
+  page: 9
+  quote: Advanced Power Projects Installation of industrial machinery and equipment,
+  note: Incorporated, not acquired.
+segments:
+- {period: FY2022, segment: Sale of goods, basis: product, revenue: 44.711, profit: null, unit: SAR m, source: 2110_SAUDI_CABLE/2023_Annual_filed2024-05-12.pdf,
+  page: 57}
+- {period: FY2022, segment: Contract revenue, basis: product, revenue: 23.657, profit: null, unit: SAR m, source: 2110_SAUDI_CABLE/2023_Annual_filed2024-05-12.pdf,
+  page: 57}
+- {period: FY2023, segment: Sale of goods, basis: product, revenue: 17.992, profit: null, unit: SAR m, source: 2110_SAUDI_CABLE/2024_Annual_filed2025-04-14.pdf,
+  page: 55}
+- {period: FY2023, segment: Contract revenue, basis: product, revenue: 12.686, profit: null, unit: SAR m, source: 2110_SAUDI_CABLE/2024_Annual_filed2025-04-14.pdf,
+  page: 55}
+- {period: FY2024, segment: Sale of goods, basis: product, revenue: 17.823, profit: 47.837, unit: SAR m, source: 2110_SAUDI_CABLE/2025_Annual_filed2026-04-07.pdf,
+  page: 54}
+- {period: FY2024, segment: Contract revenue, basis: product, revenue: 26.256, profit: 0.921, unit: SAR m, source: 2110_SAUDI_CABLE/2025_Annual_filed2026-04-07.pdf,
+  page: 54}
+- {period: FY2025, segment: Sale of goods, basis: product, revenue: 102.796, profit: 193.846, unit: SAR m, source: 2110_SAUDI_CABLE/2025_Annual_filed2026-04-07.pdf,
+  page: 54}
+- {period: FY2025, segment: Contract revenue, basis: product, revenue: 53.156, profit: 8.079, unit: SAR m, source: 2110_SAUDI_CABLE/2025_Annual_filed2026-04-07.pdf,
+  page: 54}
+- {period: 9M2025, segment: Sale of goods, basis: product, revenue: 85.414, profit: null, unit: SAR m, source: 2110_SAUDI_CABLE/2026_Q3_filed2026-11-03.pdf,
+  page: 29}
+- {period: 9M2025, segment: Contract revenue, basis: product, revenue: 27.857, profit: null, unit: SAR m, source: 2110_SAUDI_CABLE/2026_Q3_filed2026-11-03.pdf,
+  page: 29}
+- {period: 9M2026, segment: Sale of goods, basis: product, revenue: 37.146, profit: null, unit: SAR m, source: 2110_SAUDI_CABLE/2026_Q3_filed2026-11-03.pdf,
+  page: 29}
+- {period: 9M2026, segment: Contract revenue, basis: product, revenue: 31.137, profit: null, unit: SAR m, source: 2110_SAUDI_CABLE/2026_Q3_filed2026-11-03.pdf,
+  page: 29}
+- {period: FY2023, segment: Foreign countries, basis: geographic, revenue: 1.093, profit: null, unit: SAR m, source: 2110_SAUDI_CABLE/2023_Annual_filed2024-05-12.pdf,
+  page: 58}
+- {period: FY2024, segment: Saudi Arabia, basis: geographic, revenue: 17.823, profit: null, unit: SAR m, source: 2110_SAUDI_CABLE/2025_Annual_filed2026-04-07.pdf,
+  page: 50}
+- {period: FY2024, segment: Foreign countries, basis: geographic, revenue: 26.256, profit: null, unit: SAR m, source: 2110_SAUDI_CABLE/2025_Annual_filed2026-04-07.pdf,
+  page: 50}
+- {period: FY2025, segment: Saudi Arabia, basis: geographic, revenue: 102.48, profit: null, unit: SAR m, source: 2110_SAUDI_CABLE/2025_Annual_filed2026-04-07.pdf,
+  page: 50}
+- {period: FY2025, segment: Foreign countries, basis: geographic, revenue: 53.472, profit: null, unit: SAR m, source: 2110_SAUDI_CABLE/2025_Annual_filed2026-04-07.pdf,
+  page: 50}
+revenue_drivers:
+- period: FY2025
+  driver: 'Revenue of the 50% associate Midal Cables (Bahrain; conductors), not consolidated (FY2024: 4,614.2)'
+  value: 5678.051
+  unit: SAR m
+  source: 2110_SAUDI_CABLE/2025_Annual_filed2026-04-07.pdf
+  page: 40
+  quote: Revenue 5,678,051 4,614,233
+- period: FY2025
+  driver: 'Net profit of Midal Cables (FY2024: 254.3); the group share is 237.7 (127.3)'
+  value: 475.433
+  unit: SAR m
+  source: 2110_SAUDI_CABLE/2025_Annual_filed2026-04-07.pdf
+  page: 40
+  quote: Net Profit for the year 475,433 254,284
+- period: FY2025
+  driver: 'Share of result of the associate (FY2024: 127.3), shown below our operating income'
+  value: 237.726
+  unit: SAR m
+  source: 2110_SAUDI_CABLE/2025_Annual_filed2026-04-07.pdf
+  page: 8
+  quote: Share of result of an associate 9 237,726 127,258
+- period: FY2025
+  driver: 'Dividends received from Midal Cables (FY2024: 2.8; FY2023: 21.6), in investing cash flow'
+  value: 122.242
+  unit: SAR m
+  source: 2110_SAUDI_CABLE/2025_Annual_filed2026-04-07.pdf
+  page: 10
+  quote: Dividends received from an associate 9 122,242 2,812
+- period: 9M2026
+  driver: 'Dividends received from Midal Cables (9M2025: 107.2); share of results 138.7 (180.0)'
+  value: 94.953
+  unit: SAR m
+  source: 2110_SAUDI_CABLE/2026_Q3_filed2026-11-03.pdf
+  page: 8
+  quote: Dividends received from an associate 94,953 107,221
+- period: FY2025
+  driver: Copper and aluminium are the main raw materials (no prices, volumes or hedges disclosed for the consolidated group)
+  value: null
+  unit: SAR m
+  source: 2110_SAUDI_CABLE/2025_Annual_filed2026-04-07.pdf
+  page: 13
+  quote: availability and cost of raw materials (such as copper and aluminum), which can be influenced by
+- period: FY2025
+  driver: 'Board and executive bonuses inside G&A salaries (G&A 69.8 against 34.5 in FY2024)'
+  value: 12.8
+  unit: SAR m
+  source: 2110_SAUDI_CABLE/2025_Annual_filed2026-04-07.pdf
+  page: 50
+  quote: Salaries and other employee benefits are including BOD and Executive management bonuses amount of SAR 12.8 million
+one_offs:
+- period: FY2022
+  item: Gain on disposal of assets held for sale
+  amount: 5.485
+  unit: SAR m
+  pnl_line: Other income (loss), net (note 29)
+  recurring: false
+  source: 2110_SAUDI_CABLE/2023_Annual_filed2024-05-12.pdf
+  page: 60
+  quote: Gain on disposal of assets held for sale -- 5,485
+- period: FY2022
+  item: VAT penalties (ZATCA) in general and administrative expenses
+  amount: -7.582
+  unit: SAR m
+  pnl_line: General and administrative expenses (note 25)
+  recurring: false
+  source: 2110_SAUDI_CABLE/2023_Annual_filed2024-05-12.pdf
+  page: 59
+  quote: VAT penalties -- 7,582
+- period: FY2023
+  item: Loss on disposal of PP&E (Killo 12 land and buildings in Jeddah demolished by government agencies)
+  amount: -12.225
+  unit: SAR m
+  pnl_line: Other income (loss), net (note 29)
+  recurring: false
+  source: 2110_SAUDI_CABLE/2023_Annual_filed2024-05-12.pdf
+  page: 60
+  quote: Loss on disposal of property, plant, and equipment (12,225) --
+- period: FY2023
+  item: Gain on leases (waiver of the leased lands of the telecom and fibre-optic plants)
+  amount: 10.953
+  unit: SAR m
+  pnl_line: Other income (loss), net (note 29)
+  recurring: false
+  source: 2110_SAUDI_CABLE/2023_Annual_filed2024-05-12.pdf
+  page: 60
+  quote: Gain on leases 10,953 --
+- period: FY2023
+  item: Interest waived by Al Rajhi Bank, net
+  amount: 8.869
+  unit: SAR m
+  pnl_line: Other income (loss), net (note 29)
+  recurring: false
+  source: 2110_SAUDI_CABLE/2023_Annual_filed2024-05-12.pdf
+  page: 60
+  quote: Interest waved by Alrajhi, net 8,869 --
+- period: FY2023
+  item: VAT penalties
+  amount: -14.477
+  unit: SAR m
+  pnl_line: Separate face line "Other expenses (penalties)"
+  recurring: false
+  source: 2110_SAUDI_CABLE/2023_Annual_filed2024-05-12.pdf
+  page: 10
+  quote: Other expenses (penalties) 19 (14,477) --
+- period: FY2024
+  item: Reversal of the FY2023 VAT penalties
+  amount: 14.477
+  unit: SAR m
+  pnl_line: Separate face line "VAT Penalties, reversal"
+  recurring: false
+  source: 2110_SAUDI_CABLE/2025_Annual_filed2026-04-07.pdf
+  page: 8
+  quote: VAT Penalties, reversal - 14,477
+- period: FY2024
+  item: Gain on lease disposals
+  amount: 0.028
+  unit: SAR m
+  pnl_line: Other income (loss), net (note 28)
+  recurring: false
+  source: 2110_SAUDI_CABLE/2025_Annual_filed2026-04-07.pdf
+  page: 51
+  quote: Gain on leases disposals - 28
+- period: FY2025
+  item: Compensation for the expropriated Jeddah land (48,900 m2), received 11 Mar 2026
+  amount: 44.078
+  unit: SAR m
+  pnl_line: Other income (loss), net (note 28)
+  recurring: false
+  source: 2110_SAUDI_CABLE/2025_Annual_filed2026-04-07.pdf
+  page: 51
+  quote: Compensation receivable 12 44,078 -
+- period: 9M2025
+  item: Loss on disposal of assets held for sale
+  amount: -0.927
+  unit: SAR m
+  pnl_line: Other (losses)/gains, net (cash-flow adjustment in the 9M2025 comparative)
+  recurring: false
+  source: 2110_SAUDI_CABLE/2026_Q3_filed2026-11-03.pdf
+  page: 8
+  quote: Loss on disposal assets held for sale -- 927
+restatements:
+- period_restated: FY2022
+  item: Revenue (continuing operations)
+  from: 72.928
+  to: 68.368
+  unit: SAR m
+  reason: Turkish subsidiaries re-presented as discontinued operations (FY2023 annual note 15.1)
+  source: 2110_SAUDI_CABLE/2023_Annual_filed2024-05-12.pdf
+  page: 48
+  quote: Revenue -- 4,558
+- period_restated: FY2022
+  item: Profit before zakat and income tax (continuing operations)
+  from: -320.057
+  to: -249.411
+  unit: SAR m
+  reason: Discontinued loss before tax of 70.646 moved below continuing profit (note 15.1)
+  source: 2110_SAUDI_CABLE/2023_Annual_filed2024-05-12.pdf
+  page: 48
+  quote: Net loss from discontinued operating before tax (27,922) (70,646)
+- period_restated: FY2022
+  item: Zakat and income tax (continuing operations)
+  from: 264.908
+  to: 262.223
+  unit: SAR m
+  reason: Turkish income tax of 2.685 moved to discontinued operations (note 15.1)
+  source: 2110_SAUDI_CABLE/2023_Annual_filed2024-05-12.pdf
+  page: 48
+  quote: Income tax (1,706) (2,685)
+- period_restated: FY2022
+  item: Finance costs, net
+  from: 16.275
+  to: 16.136
+  unit: SAR m
+  reason: Other financial charges re-presented (1.000 against 1.139); the XBRL original was 16.348
+  source: 2110_SAUDI_CABLE/2023_Annual_filed2024-05-12.pdf
+  page: 59
+  quote: Other financial charges -- 1,000
+- period_restated: FY2023
+  item: Investment in the associate Midal Cables; profit, total assets and equity
+  from: 365.314
+  to: 346.564
+  unit: SAR m
+  reason: 'FY2024 annual note 36 (prior-year error): associate cut by 18.750; profit 36.556 to 17.804, total assets 589.139 to 570.389, equity -464.578
+    to -483.328'
+  source: 2110_SAUDI_CABLE/2024_Annual_filed2025-04-14.pdf
+  page: 65
+  quote: Investments in equity accounted investees 365,314 (18,750) 346,564
+- period_restated: FY2024
+  item: Net cash used in operating activities
+  from: -13.613
+  to: -13.688
+  unit: SAR m
+  reason: Comparatives reclassified (FY2025 annual note 36, no detail); lease payments in financing 1.574 against 1.649
+  source: 2110_SAUDI_CABLE/2025_Annual_filed2026-04-07.pdf
+  page: 10
+  quote: Net cash (used in) operating activities (94,885) (13,688)
+- period_restated: 9M2025
+  item: Total equity at 30 Sep 2025
+  from: -314.004
+  to: -310.53
+  unit: SAR m
+  reason: Share issuance costs of 3.474 expensed in 2024 capitalised as a prior-period error (2026 Q3 note 29); 31 Dec 2025 equity -214.351 to
+    -210.877 (FY2025 kept as reported)
+  source: 2110_SAUDI_CABLE/2026_Q3_filed2026-11-03.pdf
+  page: 34
+  quote: TOTAL EQUITY (419,441) 3,474 (415,967)
+significant_events:
+- date: '2022-02-20'
+  event: Capital reduction from 360.6 to 262.3 approved by shareholders to absorb losses; the proposed increase to 762.3 was rejected
+  financial_effect: No cash; losses of 98.3 absorbed
+  source: 2110_SAUDI_CABLE/2025_Annual_filed2026-04-07.pdf
+  page: 49
+  quote: the Shareholders approved in their meeting the reduction of the parent Company’s share capital and rejected the BOD recommendation for
+    capital increase.
+- date: '2022-07-25'
+  event: Second capital reduction, from 262.3 to 66.7 (6,672,906 shares)
+  financial_effect: No cash; losses of 195.6 absorbed
+  source: 2110_SAUDI_CABLE/2025_Annual_filed2026-04-07.pdf
+  page: 49
+  quote: The capital reduction transaction was approved by the shareholders in their meeting held on July 25, 2022
+- date: '2022-05-11'
+  event: Tadawul continued the suspension of trading in the shares after the FY2021 disclaimer of opinion
+  financial_effect: None on the accounts
+  source: 2110_SAUDI_CABLE/2022_Annual_filed2023-12-03.pdf
+  page: 3
+  quote: on May 11, 2022, The Saudi Stock Exchange “Tadawul” announced to continue suspension of trading of Saudi Cable Company share
+- date: '2023-06-07'
+  event: Financial Restructuring Procedure (FRP) opened under the Bankruptcy Law; creditor list approved 2 Apr 2024
+  financial_effect: Investment deals of about 533 were to convert 393 of debt into equity and bring 140 of liquidity
+  source: 2110_SAUDI_CABLE/2023_Annual_filed2024-05-12.pdf
+  page: 60
+  quote: procedure was opened on 7 June 2023 and Mr. Walid bin Muhammad Subhi has been appointed as Officeholder.
+- date: '2023'
+  event: Al Rajhi Bank syndicated loan (218.7) restructured, then transferred to Tathmeer Investment Company; Noble supplier financing transferred
+    to Rawafid Al-Mustaqbal (November 2023)
+  financial_effect: Borrowings fell from 464.4 (FY2022) to the SIDF loan of 104.3 (FY2023); the transferred debts are not shown as borrowings
+  source: 2110_SAUDI_CABLE/2023_Annual_filed2024-05-12.pdf
+  page: 50
+  quote: Accordingly, the Group recorded the new loan at its fair value at the effective date, which has resulted in gain of SAR 14 million.
+- date: '2025'
+  event: Interest-free loan from shareholder Ibrahim Al-Rajhi to pay off debts
+  financial_effect: Due to related parties 107.9 at end-2025 (in DEBT); 44.1 repaid 11 Mar 2026; 63.9 at 30 Sep 2026
+  source: 2110_SAUDI_CABLE/2025_Annual_filed2026-04-07.pdf
+  page: 48
+  quote: Ibrahim Alrajhi Pay off debt 107,939 107,939 -
+- date: '2026-03-11'
+  event: Compensation for the expropriated Jeddah land received and used the same day to repay the first instalment of the Al-Rajhi loan; rights
+    issue (SAR 400m, 12.5 million shares at SAR 32) repriced
+  financial_effect: Cash 44.1 in and out in 2026; income recognised in FY2025
+  source: 2110_SAUDI_CABLE/2025_Annual_filed2026-04-07.pdf
+  page: 51
+  quote: On 11 March 2026, the Company received an amount of SAR 44,078,256 as compensation for the expropriated land in Jeddah
+- date: '2026-03-02'
+  event: ZATCA VAT assessment for 2021 and 2022
+  financial_effect: Assessment of 8.4 under review; not recognised as a liability in the notes read
+  source: 2110_SAUDI_CABLE/2025_Annual_filed2026-04-07.pdf
+  page: 51
+  quote: The notice included tax assessments totaling SAR 8,430,354.77.
+- date: '2026-07-21'
+  event: Murabaha facility of 20 with the Saudi Investment Bank, secured partly by an assignment of future Midal Cables dividends; a BBK facility
+    for the Bahrain subsidiary
+  financial_effect: New loans 14.6 in 9M2026 financing cash flow; DEBT 182.8 at 30 Sep 2026
+  source: 2110_SAUDI_CABLE/2026_Q3_filed2026-11-03.pdf
+  page: 33
+  quote: agreement (Commodity Murabaha Financing) with the Saudi Investment Bank (SAIB) amounting to SAR 20
+- date: '2026-08-26'
+  event: Court of Appeal set aside the judgment terminating the FRP after appeals by Tathmeer and Rawafid; the company is back under the FRP
+  financial_effect: 35 approved creditors (2.247) unsettled; the company does not recognise the two objectors' claims
+  source: 2110_SAUDI_CABLE/2026_Q3_filed2026-11-03.pdf
+  page: 33
+  quote: Accordingly, the Company has returned to operating under the Financial Restructuring Procedure (FRP).
+- date: '2025-12-31'
+  event: Going concern - accumulated losses 274.8 (411.9% of capital) and net current liabilities 669.9; 30 Sep 2026 227 (340%) and 671.4
+  financial_effect: Management relies on the rights issue, orders and exit from the FRP
+  source: 2110_SAUDI_CABLE/2025_Annual_filed2026-04-07.pdf
+  page: 14
+  quote: 'representing 411.9% (2024: 714%) of the Group’s share capital.'
+audit_opinion:
+- period: FY2021
+  opinion: Disclaimer of opinion by the previous auditor (15 May 2022), scope limitation on going concern, zakat, PP&E and credit losses
+  emphasis_of_matter: null
+  source: 2110_SAUDI_CABLE/2022_Annual_filed2023-12-03.pdf
+  page: 6
+- period: FY2022
+  opinion: Unmodified, with a material uncertainty related to going concern
+  emphasis_of_matter: Turkish court case of the subsidiary's minority shareholders (note 30 b)
+  source: 2110_SAUDI_CABLE/2022_Annual_filed2023-12-03.pdf
+  page: 3
+- period: FY2023
+  opinion: Unmodified, with a material uncertainty related to going concern
+  emphasis_of_matter: Turkish court case and the exit from Turkey (note 30 b)
+  source: 2110_SAUDI_CABLE/2023_Annual_filed2024-05-12.pdf
+  page: 3
+- period: FY2024
+  opinion: 'Qualified: the PP&E impairment test used assumptions that do not comply with IAS 36, so the auditor could not determine whether an
+    impairment was needed; material uncertainty related to going concern'
+  emphasis_of_matter: null
+  source: 2110_SAUDI_CABLE/2024_Annual_filed2025-04-14.pdf
+  page: 3
+- period: FY2025
+  opinion: Unmodified (Professional Consultants, Abdullah S. Al Msned, licence 456), with a material uncertainty related to going concern
+  emphasis_of_matter: Turkish court case and full provision for the Turkish investments (note 14)
+  source: 2110_SAUDI_CABLE/2025_Annual_filed2026-04-07.pdf
+  page: 3
+- period: 9M2026
+  opinion: Unmodified review conclusion (Professional Consultants), with a material uncertainty related to going concern
+  emphasis_of_matter: Court of Appeal ruling of 26 Aug 2026 returning the company to the FRP (note 27)
+  source: 2110_SAUDI_CABLE/2026_Q3_filed2026-11-03.pdf
+  page: 3-4
+kpis_in_filings:
+- period: FY2022-9M2026
+  kpi: Cable volumes (tonnes, km), capacity, utilisation, copper and aluminium prices or hedges, order backlog
+  value: null
+  unit: count
+  source: 2110_SAUDI_CABLE/2025_Annual_filed2026-04-07.pdf
+  page: null
+  status: not found
+  note: The statements give revenue by product line (sale of goods, contract revenue) and geography (Saudi Arabia, foreign) only.
+special_extractions:
+- item: Debt not shown as borrowings
+  source: 2110_SAUDI_CABLE/2023_Annual_filed2024-05-12.pdf p.50; 2110_SAUDI_CABLE/2025_Annual_filed2026-04-07.pdf p.49, p.57
+  note: 'FY2022 borrowings (464.4) included Al Rajhi Bank 218.7, foreign banks 42.1 and supplier financing 99.3. From FY2023 only the SIDF loan
+    (104.3, in default) is in borrowings; the Al Rajhi and Noble debts transferred to Tathmeer and Rawafid sit in accounts payable (387.3 FY2025,
+    464.1 FY2024), not disclosed separately. The company''s own net debt (note 35) is 67.8 at FY2025 (SIDF less cash), excluding the Al-Rajhi
+    shareholder loan and leases.'
+- item: Shareholder loan in operating cash flow
+  source: 2110_SAUDI_CABLE/2025_Annual_filed2026-04-07.pdf p.10, p.48; 2110_SAUDI_CABLE/2026_Q3_filed2026-11-03.pdf p.8
+  note: '"Due to related parties" in operating cash flow: +53.6 in FY2025 (Al-Rajhi loan 107.9 less repayment of 54.4 owed to Midal), -44.1 in
+    9M2026 (Al-Rajhi repayment), -44.5 in 9M2025, +54.4 in FY2024 (Midal).'
+- item: IMPAIR_CF composition (provisions on the Turkish disposal group and subsidiaries, above PBT)
+  source: 2110_SAUDI_CABLE/2023_Annual_filed2024-05-12.pdf p.10; 2110_SAUDI_CABLE/2025_Annual_filed2026-04-07.pdf p.8, p.10
+  note: 'FY2022 72.6 (52.3 face line plus 20.3 cash-flow add-back); FY2023 -29.6; FY2024 -14.6 (-17.5 discontinued provision reversal, +2.9 subsidiaries);
+    FY2025 -2.3; 9M2025 -2.3; 9M2026 none. These lines offset the discontinued losses below PBT.'
+- item: Expected credit losses (inside operating income)
+  source: 2110_SAUDI_CABLE/2023_Annual_filed2024-05-12.pdf p.59; 2110_SAUDI_CABLE/2025_Annual_filed2026-04-07.pdf p.51
+  note: 'FY2022 charge 63.8; FY2023 reversal 22.7 as restated (41.5 first published); FY2024 charge 23.2 (22.2 on other receivables); FY2025 reversal
+    2.5; 9M2025 reversal 1.0; 9M2026 nil. FY2025 slow-moving inventory reversal 3.5.'
+- item: Zakat provision
+  source: 2110_SAUDI_CABLE/2026_Q3_filed2026-11-03.pdf p.24
+  note: Zakat provision 249.3 at end-2025 and 236.3 at 30 Sep 2026 (zakat paid 13.8 in 9M2026). Zakat credits of 35.6 (FY2023) and 15.1 (FY2025)
+    are below PBT.
+open_questions:
+- The FY2023 annual (note 17.a) records a SAR 14m gain on restructuring the Al Rajhi loan, but other income shows only "interest waived by Alrajhi,
+  net" of 8.869; we register 8.869 and cannot tell whether the 14m sits in it or in an earlier year.
+- The 9M2026 "other losses" of 8.507 are not broken down; not a one-off.
+- 'The 0.927 of assets held for sale: a loss in the 9M2025 comparative (2026 Q3), an investing inflow in the FY2025 annual, and moved back to PP&E
+  at 30 Sep 2026.'
+- The debts transferred to Tathmeer and Rawafid are not disclosed separately; the company does not recognise their claims, and the size of debt-like
+  creditor claims outside DEBT is not determinable.
+- Whether the 2022 trading suspension has been lifted is not stated in the filings read.
+- The FY2025 profit is before the 3.474 share-issuance-cost restatement made in the 2026 Q3 (balance sheet only).

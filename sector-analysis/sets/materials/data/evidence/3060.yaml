@@ -1,0 +1,300 @@
+# Evidence from Yanbu Cement Company filings. Facts only; page = physical PDF page; amounts in SAR m (the filings print SAR).
+# Scanned pages read by OCR: annual auditor's reports (p.3), 2025 Q3 p.3, and 2026 Q3 pp.3-8 (review report and all statements). Other pages are text.
+ticker: '3060'
+company: Yanbu Cement Company
+perimeter_changes:
+- event: Purchase of the remaining 40% of the subsidiary Yanbu Saudi Kuwaiti Paper Products Company (already consolidated); no change of control
+  type: none
+  date: '2022'
+  consideration: 32.2
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2022
+  unit: SAR m
+  source: 3060_YCC/2022_Annual_filed2023-03-21.pdf
+  page: 27
+  quote: 'During 2022, the Company acquired 40% additional shares of the Subsidiary Company. Consequently, the Company became the 100% owner'
+  note: Consideration equal to the minority's net assets at 31 December 2021 (no gain or loss); funded by a SAR 35m SAB loan (2026 Q3 p.15).
+    Non-controlling interests 32.3 at end-2021, nil from 2022.
+segments:
+- {period: FY2022, segment: Bulk cement, basis: product, revenue: 461.188, profit: null, unit: SAR m, source: 3060_YCC/2023_Annual_filed2024-03-20.pdf, page: 27}
+- {period: FY2022, segment: Packed cement, basis: product, revenue: 282.129, profit: null, unit: SAR m, source: 3060_YCC/2023_Annual_filed2024-03-20.pdf, page: 27}
+- {period: FY2022, segment: Cement bags, basis: product, revenue: 17.145, profit: null, unit: SAR m, source: 3060_YCC/2023_Annual_filed2024-03-20.pdf, page: 27}
+- {period: FY2022, segment: Clinker (all outside Saudi Arabia), basis: product, revenue: 220.706, profit: null, unit: SAR m, source: 3060_YCC/2023_Annual_filed2024-03-20.pdf,
+  page: 27}
+- {period: FY2023, segment: Bulk cement (net of transport, as first reported), basis: product, revenue: 363.757, profit: null, unit: SAR m, source: 3060_YCC/2023_Annual_filed2024-03-20.pdf,
+  page: 27}
+- {period: FY2023, segment: Packed cement (net of transport, as first reported), basis: product, revenue: 231.934, profit: null, unit: SAR m,
+  source: 3060_YCC/2023_Annual_filed2024-03-20.pdf, page: 27}
+- {period: FY2023, segment: Cement bags, basis: product, revenue: 48.792, profit: null, unit: SAR m, source: 3060_YCC/2023_Annual_filed2024-03-20.pdf, page: 27}
+- {period: FY2023, segment: Clinker (all outside Saudi Arabia), basis: product, revenue: 136.062, profit: null, unit: SAR m, source: 3060_YCC/2023_Annual_filed2024-03-20.pdf,
+  page: 27}
+- {period: FY2024, segment: Cement, basis: product, revenue: 735.872, profit: null, unit: SAR m, source: 3060_YCC/2025_Annual_filed2026-03-11.pdf, page: 28}
+- {period: FY2024, segment: Cement bags, basis: product, revenue: 32.788, profit: null, unit: SAR m, source: 3060_YCC/2025_Annual_filed2026-03-11.pdf, page: 28}
+- {period: FY2024, segment: Clinker, basis: product, revenue: 108.089, profit: null, unit: SAR m, source: 3060_YCC/2025_Annual_filed2026-03-11.pdf, page: 28}
+- {period: FY2025, segment: Cement, basis: product, revenue: 696.478, profit: null, unit: SAR m, source: 3060_YCC/2025_Annual_filed2026-03-11.pdf, page: 28}
+- {period: FY2025, segment: Cement bags, basis: product, revenue: 34.859, profit: null, unit: SAR m, source: 3060_YCC/2025_Annual_filed2026-03-11.pdf, page: 28}
+- {period: FY2025, segment: Clinker, basis: product, revenue: 352.627, profit: null, unit: SAR m, source: 3060_YCC/2025_Annual_filed2026-03-11.pdf, page: 28}
+- {period: FY2025, segment: Outside Saudi Arabia, basis: geographic, revenue: 355.228, profit: null, unit: SAR m, source: 3060_YCC/2025_Annual_filed2026-03-11.pdf,
+  page: 28, note: FY2024 108.089}
+- {period: 9M2025, segment: Cement, basis: product, revenue: 510.316, profit: null, unit: SAR m, source: 3060_YCC/2026_Q3_filed2026-11-10.pdf, page: 12}
+- {period: 9M2025, segment: Cement bags, basis: product, revenue: 25.239, profit: null, unit: SAR m, source: 3060_YCC/2026_Q3_filed2026-11-10.pdf, page: 12}
+- {period: 9M2025, segment: Clinker (outside Saudi Arabia), basis: product, revenue: 302.723, profit: null, unit: SAR m, source: 3060_YCC/2026_Q3_filed2026-11-10.pdf,
+  page: 12}
+- {period: 9M2026, segment: Cement, basis: product, revenue: 504.314, profit: null, unit: SAR m, source: 3060_YCC/2026_Q3_filed2026-11-10.pdf, page: 12}
+- {period: 9M2026, segment: Cement bags, basis: product, revenue: 19.925, profit: null, unit: SAR m, source: 3060_YCC/2026_Q3_filed2026-11-10.pdf, page: 12}
+- {period: 9M2026, segment: Clinker (outside Saudi Arabia), basis: product, revenue: 141.627, profit: null, unit: SAR m, source: 3060_YCC/2026_Q3_filed2026-11-10.pdf,
+  page: 12}
+revenue_drivers:
+- period: FY2025
+  driver: Clinker exports - revenue outside Saudi Arabia 355.228 (FY2024 108.089); revenue inside the Kingdom 728.737 (768.660)
+  value: 355.228
+  unit: SAR m
+  source: 3060_YCC/2025_Annual_filed2026-03-11.pdf
+  page: 28
+  quote: 'Total revenue outside the Kingdom of Saudi Arabia 355,227,560 108,089,021'
+- period: 9M2026
+  driver: Clinker exports 141.627 (9M2025 302.723); Q3 2026 clinker 28.232 (Q3 2025 122.756)
+  value: 141.627
+  unit: SAR m
+  source: 3060_YCC/2026_Q3_filed2026-11-10.pdf
+  page: 12
+  quote: 'Clinker 28,232,006 122,755,941 141,626,777 302,723,495'
+- period: FY2025
+  driver: Transport expenses in selling and distribution (revenue now gross of transport) 82.035 (FY2024 33.365)
+  value: 82.035
+  unit: SAR m
+  source: 3060_YCC/2025_Annual_filed2026-03-11.pdf
+  page: 29
+  quote: 'Transportation expenses 82,035,476 33,365,284'
+- period: FY2023
+  driver: Aramco fuel price change from 1 January 2024; management expected production cost to rise about 13%
+  value: 13
+  unit: '%'
+  source: 3060_YCC/2023_Annual_filed2024-03-20.pdf
+  page: 44
+  quote: 'management is expecting to increase the production cost in 2024 by around 13%.'
+- period: FY2024
+  driver: Aramco fuel price change from 1 January 2025; expected production cost increase about 10%
+  value: 10
+  unit: '%'
+  source: 3060_YCC/2024_Annual_filed2025-03-25.pdf
+  page: 42
+  quote: 'management is expecting to increase the production cost in 2025 by around 10%.'
+- period: FY2025
+  driver: Aramco fuel price change from 1 January 2026; expected production cost increase about 4%
+  value: 4
+  unit: '%'
+  source: 3060_YCC/2025_Annual_filed2026-03-11.pdf
+  page: 44
+  quote: 'management is expecting to increase the production cost in 2026 by around 4%.'
+- period: FY2025
+  driver: Government export incentive in other income (none in FY2024)
+  value: 3.0
+  unit: SAR m
+  source: 3060_YCC/2025_Annual_filed2026-03-11.pdf
+  page: 29
+  quote: 'Export incentive from the government 3,000,000 -'
+- period: FY2023
+  driver: Scrap sales in other income (FY2022 4.713; none in FY2024)
+  value: 16.247
+  unit: SAR m
+  source: 3060_YCC/2024_Annual_filed2025-03-25.pdf
+  page: 27
+  quote: 'Gain on sale of scrap - 16,247,148'
+- period: FY2025
+  driver: Provision for spare parts in cost of revenue (FY2024 5.269; FY2023 8.281; FY2022 8.359)
+  value: 11.045
+  unit: SAR m
+  source: 3060_YCC/2025_Annual_filed2026-03-11.pdf
+  page: 28
+  quote: 'Provision for spare parts (Note 19.1) 11,045,076 5,269,287'
+- period: FY2025
+  driver: Supplier liability reversed by mutual agreement (in other income, others)
+  value: 2.53
+  unit: SAR m
+  source: 3060_YCC/2025_Annual_filed2026-03-11.pdf
+  page: 29
+  quote: 'This amount includes the reversal of a liability of 2.53 million (2024: Nil) relating to a supplier, which is no longer payable'
+- period: 9M2026
+  driver: Depreciation of line 4 lower after a useful-life extension from 1 January 2026 (15.60 less depreciation; 12.57 of it stays in work-in-process
+    inventory; net profit +3.03)
+  value: 15.6
+  unit: SAR m
+  source: 3060_YCC/2026_Q3_filed2026-11-10.pdf
+  page: 13
+  quote: 'would have been decreased by 15.60 million for the reduction of depreciation, the inventories’ work in process balance would have been increased by 12.57 million'
+one_offs:
+- {period: FY2022, item: Gain on derivative instruments (interest rate swap), amount: 4.575, unit: SAR m, pnl_line: Separate face line, recurring: false,
+  source: 3060_YCC/2023_Annual_filed2024-03-20.pdf, page: 6, quote: '(Loss) / gain on derivative instruments at fair value through profit or loss 14 (1,689,614) 4,575,269'}
+- {period: FY2022, item: Insurance companies compensation, amount: 1.292, unit: SAR m, pnl_line: Other income, recurring: false, source: 3060_YCC/2023_Annual_filed2024-03-20.pdf,
+  page: 28, quote: 'Insurance companies compensation 185,012 1,292,052'}
+- {period: FY2022, item: Loss on disposal of PP&E (present-value adjustment on the 2021 machinery sale receivable), amount: -1.008, unit: SAR m,
+  pnl_line: Other income, recurring: false, source: 3060_YCC/2022_Annual_filed2023-03-21.pdf, page: 30, quote: '(Loss) / Gain on disposal of property, plant and equipment (*) (1,008,034) 43,698,682'}
+- {period: FY2023, item: Loss on derivative instruments (interest rate swap), amount: -1.690, unit: SAR m, pnl_line: Separate face line, recurring: false,
+  source: 3060_YCC/2024_Annual_filed2025-03-25.pdf, page: 6, quote: 'profit or loss 15 (1,468,609) (1,689,614)'}
+- {period: FY2023, item: Unrealized gain on investment at FVTPL, amount: 0.161, unit: SAR m, pnl_line: Separate face line, recurring: false,
+  source: 3060_YCC/2024_Annual_filed2025-03-25.pdf, page: 33, quote: 'Unrealized gain 214,830 161,356'}
+- {period: FY2023, item: Insurance claim, amount: 0.185, unit: SAR m, pnl_line: Other income, recurring: false, source: 3060_YCC/2024_Annual_filed2025-03-25.pdf,
+  page: 27, quote: 'Insurance claim - 185,012'}
+- {period: FY2023, item: Loss on disposal of property, plant and equipment, amount: -0.028, unit: SAR m, pnl_line: Other income, recurring: false,
+  source: 3060_YCC/2024_Annual_filed2025-03-25.pdf, page: 10, quote: '(Gain) / loss on disposal of property, plant and equipment 12 (6,813,043) 28,055'}
+- {period: FY2024, item: Loss on derivative instruments (interest rate swap), amount: -1.469, unit: SAR m, pnl_line: Separate face line, recurring: false,
+  source: 3060_YCC/2025_Annual_filed2026-03-11.pdf, page: 30, quote: 'the Parent Company recognized fair valuation loss during the year ended 31 December 2025 amounting to 1.02 million (2024: Valuation loss of 1.47 million)'}
+- {period: FY2024, item: Gain on investments at FVTPL (realized 2.076, unrealized 0.215), amount: 2.290, unit: SAR m, pnl_line: Separate face line,
+  recurring: false, source: 3060_YCC/2025_Annual_filed2026-03-11.pdf, page: 6, quote: 'loss (FVTPL) 22.1 200,234 2,290,385'}
+- {period: FY2024, item: Gain on disposal of property, plant and equipment, amount: 6.813, unit: SAR m, pnl_line: Other income, recurring: false,
+  source: 3060_YCC/2025_Annual_filed2026-03-11.pdf, page: 29, quote: '(Loss) / gain on disposal of property, plant and equipment (6,012,580) 6,813,043'}
+- {period: FY2024, item: Gain on adjustment of lease (land lease derecognised), amount: 0.555, unit: SAR m, pnl_line: Not stated (cash flow adjustment),
+  recurring: false, source: 3060_YCC/2024_Annual_filed2025-03-25.pdf, page: 10, quote: 'Gain on adjustment of lease (554,783)'}
+- {period: FY2024, item: Legal (supplier) claim expensed in G&A, amount: -3.81, unit: SAR m, pnl_line: General and administrative expenses, recurring: false,
+  source: 3060_YCC/2025_Annual_filed2026-03-11.pdf, page: 29, quote: 'the others include an expense amounting to 3.81 million recognized against a legal claim that was paid during the year ended 2025.'}
+- {period: FY2025, item: Loss on derivative instruments (interest rate swap), amount: -1.017, unit: SAR m, pnl_line: Separate face line, recurring: false,
+  source: 3060_YCC/2025_Annual_filed2026-03-11.pdf, page: 6, quote: 'profit or loss 15 (1,016,989) (1,468,609)'}
+- {period: FY2025, item: Gain on investments at FVTPL, amount: 0.200, unit: SAR m, pnl_line: Separate face line, recurring: false, source: 3060_YCC/2025_Annual_filed2026-03-11.pdf,
+  page: 6, quote: 'loss (FVTPL) 22.1 200,234 2,290,385'}
+- {period: FY2025, item: Loss on disposal of property, plant and equipment (machinery; no proceeds), amount: -6.013, unit: SAR m, pnl_line: Other income,
+  recurring: false, source: 3060_YCC/2025_Annual_filed2026-03-11.pdf, page: 29, quote: '(Loss) / gain on disposal of property, plant and equipment (6,012,580) 6,813,043',
+  note: 'PP&E note 17 (p.32) shows machinery cost 39,552,870 and accumulated depreciation 33,540,290 under Disposals'}
+- {period: 9M2025, item: Loss on derivative instruments at FVTPL, amount: -0.828, unit: SAR m, pnl_line: Separate face line, recurring: false,
+  source: 3060_YCC/2026_Q3_filed2026-11-10.pdf, page: 8, quote: 'Loss on derivative instruments 300,570 828,049'}
+- {period: 9M2025, item: Gain from investments at FVTPL, amount: 0.198, unit: SAR m, pnl_line: Separate face line, recurring: false, source: 3060_YCC/2026_Q3_filed2026-11-10.pdf,
+  page: 8, quote: 'Gain on investment at FVTPL (927) (197,859)'}
+- {period: 9M2026, item: Loss on derivative instruments at FVTPL, amount: -0.301, unit: SAR m, pnl_line: Separate face line, recurring: false,
+  source: 3060_YCC/2026_Q3_filed2026-11-10.pdf, page: 8, quote: 'Loss on derivative instruments 300,570 828,049'}
+- {period: 9M2026, item: Gain from investments at FVTPL (SAR 927), amount: 0.001, unit: SAR m, pnl_line: Separate face line, recurring: false,
+  source: 3060_YCC/2026_Q3_filed2026-11-10.pdf, page: 14, quote: 'Fair value gain 9.1 927 200,234'}
+restatements:
+- period_restated: FY2022
+  item: Cost of revenue (spare-parts provision moved from other expenses) 696.45 to 704.73; gross profit 284.72 to 276.44
+  from: 696.445
+  to: 704.727
+  unit: SAR m
+  reason: FY2023 annual note 40, comparative figures; profit unchanged
+  source: 3060_YCC/2023_Annual_filed2024-03-20.pdf
+  page: 44
+  quote: 'Provision for spare parts amounted to SR 8.4 million previously included in ‘other expenses’ is now included in “cost of revenue”.'
+- period_restated: FY2023
+  item: Revenue grossed up for transport costs moved to selling expenses, 780.55 to 827.22 (FY2022 not re-presented)
+  from: 780.545
+  to: 827.217
+  unit: SAR m
+  reason: FY2024 annual note 41; no effect on profit
+  source: 3060_YCC/2024_Annual_filed2025-03-25.pdf
+  page: 42
+  quote: 'the comparative figures amounted to SR 46.67 million have also been reclassified to conform to the current year presentation.'
+- period_restated: FY2024
+  item: Revenue +0.62 (transport), finance income +0.98 (unwinding of discounts), software projects 10.19 and carbon credits 6.63 to intangibles
+  from: 876.127
+  to: 876.749
+  unit: SAR m
+  reason: FY2025 annual note 40; no effect on profit, total assets or equity; operating cash flow 232.97 to 239.60, capex 39.86 to 46.50
+  source: 3060_YCC/2025_Annual_filed2026-03-11.pdf
+  page: 45
+  quote: 'The above reclassification errors relate solely to presentation and does not impact total profit, total assets and total equity.'
+- period_restated: FY2025
+  item: 31 December 2025 intangibles and retained earnings -4.69 (capitalised costs that should have been expensed); total assets 3,042.54 to 3,037.85,
+    equity 2,512.36 to 2,507.67. FY2025 profit not restated; FY2025 kept as in the FY2025 annual (sector decision 6)
+  from: 2512.363
+  to: 2507.673
+  unit: SAR m
+  reason: 2026 Q3 note 20 (i)
+  source: 3060_YCC/2026_Q3_filed2026-11-10.pdf
+  page: 18
+  quote: 'identified that some portion related to the capitalization should have been expensed out in the prior period which is ⃀ 4.69 million.'
+- period_restated: 9M2025
+  item: Finance income +0.97 (unwinding of discounts from other income), 1.76 to 2.73
+  from: 1.761
+  to: 2.727
+  unit: SAR m
+  reason: 2026 Q3 note 20 (ii); no effect on profit
+  source: 3060_YCC/2026_Q3_filed2026-11-10.pdf
+  page: 18
+  quote: 'The Group reclassified an amount of 0.97 million related to unwinding discounts from other income to finance income.'
+significant_events:
+- date: '2024'
+  event: Land (surface rental) lease reassessed as outside IFRS 16; right-of-use asset and lease liability reversed, gain 0.55; leases nil from FY2024
+  financial_effect: LEASE_LIAB 5.41 (FY2023) to nil
+  source: 3060_YCC/2024_Annual_filed2025-03-25.pdf
+  page: 32
+  quote: 'the Group re-evaluated the recognition of surface rentals as lease under the scope of IFRS 16 “Leases” and reversed right of use asset'
+- date: '2026'
+  event: Whole statutory reserve of 787.5 transferred - 393.75 to a contractual reserve and 393.75 to retained earnings
+  financial_effect: No effect on total equity
+  source: 3060_YCC/2026_Q3_filed2026-11-10.pdf
+  page: 15
+  quote: 'transfer of the entire statutory reserve balance of ⃀ 787.50 million, comprising ⃀ 393.75 million to be transferred to the contractual reserve'
+- date: '2026-01-01'
+  event: Useful lives of the fourth production line extended (machinery 9-33 to 18-42 years) after an external assessment
+  financial_effect: 9M2026 depreciation 15.60 lower; net profit +3.03
+  source: 3060_YCC/2026_Q3_filed2026-11-10.pdf
+  page: 13
+  quote: 'the Group reviewed the estimated useful lives of property, plant and equipment attributable to the Parent Company’s fourth production line'
+- date: '2026-09-30'
+  event: Inventories of 33.47 written off against an existing spare-parts provision; site-restoration provision raised by 8.89 (capitalised)
+  financial_effect: No profit effect from the write-off
+  source: 3060_YCC/2026_Q3_filed2026-11-10.pdf
+  page: 14
+  quote: 'the Parent Company written off inventories amounting to ⃀ 33.47 million (31 December 2025: Nil), for which the provision had already been recognized.'
+- date: '2026-09-30'
+  event: Short-term financing facilities of 430; 256.85 outstanding (120.20 at end-2025)
+  financial_effect: DEBT 272.4 at 30 September 2026
+  source: 3060_YCC/2026_Q3_filed2026-11-10.pdf
+  page: 15
+  quote: 'As at 30 September 2026, the outstanding amounts of ⃀ 256.85 million (31 December 2025: ⃀ 120.20 million) were classified under current liabilities'
+audit_opinion:
+- period: FY2022
+  opinion: Unmodified (BDO Dr. Mohamed Al-Amri & Co.)
+  emphasis_of_matter: null
+  source: 3060_YCC/2022_Annual_filed2023-03-21.pdf
+  page: 3
+- period: FY2023
+  opinion: Unmodified (BDO Dr. Mohamed Al-Amri & Co.); key audit matter revenue
+  emphasis_of_matter: null
+  source: 3060_YCC/2023_Annual_filed2024-03-20.pdf
+  page: 3
+- period: FY2024
+  opinion: Unmodified (BDO Dr. Mohamed Al-Amri & Co.); key audit matter revenue
+  emphasis_of_matter: null
+  source: 3060_YCC/2024_Annual_filed2025-03-25.pdf
+  page: 3
+- period: FY2025
+  opinion: Unmodified (BDO Dr. Mohamed Al-Amri & Co.); key audit matter revenue
+  emphasis_of_matter: null
+  source: 3060_YCC/2025_Annual_filed2026-03-11.pdf
+  page: 3
+- period: 9M2025
+  opinion: Unmodified review conclusion (BDO Dr. Mohamed Al-Amri & Co.)
+  emphasis_of_matter: null
+  source: 3060_YCC/2025_Q3_filed2025-11-02.pdf
+  page: 3
+- period: 9M2026
+  opinion: Unmodified review conclusion (BDO Dr. Mohamed Al-Amri & Co.)
+  emphasis_of_matter: null
+  source: 3060_YCC/2026_Q3_filed2026-11-10.pdf
+  page: 3
+kpis_in_filings:
+- period: FY2022-9M2026
+  kpi: Production and sales volumes (tonnes), capacity, utilisation and average selling prices
+  value: null
+  unit: count
+  source: 3060_YCC/2025_Annual_filed2026-03-11.pdf
+  page: null
+  status: not found
+  note: Revenue is split by product and by destination only.
+- period: 9M2026
+  kpi: Work-in-process inventory, against 519.30 at 31 December 2025
+  value: 642.769
+  unit: SAR m
+  source: 3060_YCC/2026_Q3_filed2026-11-10.pdf
+  page: 14
+special_extractions:
+- item: EBITDA excluding identified one-offs (we calculate)
+  values: {FY2022: 398.533, FY2023: 314.860, FY2024: 351.253, FY2025: 305.625, 9M2025: 224.422, 9M2026: 193.147}
+  unit: SAR m
+open_questions:
+- Whether the 2.53 supplier-liability reversal (FY2025) is a settlement; the filing does not call it non-recurring, so it is kept in operating income
+  (group decision g14).
+- FY2022 revenue on the gross basis (transport costs not netted) is not disclosed, so FY2023/FY2022 growth on one basis cannot be calculated.
+- The 4.69 of intangible costs restated at 31 December 2025 is not allocated to a year; FY2025 profit is kept as reported.
