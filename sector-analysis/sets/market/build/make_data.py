@@ -216,4 +216,7 @@ o['matrix'] = mx
 import importlib.util
 here = os.path.dirname(os.path.abspath(__file__)); sp = importlib.util.spec_from_file_location('valuation', os.path.join(here, 'valuation.py')); val = importlib.util.module_from_spec(sp); sp.loader.exec_module(val)
 o['val'] = val.build(F, N, S, EX, json.load(open(os.path.join(here, 'valuation_inputs.json'))), o['q'])
+# company by company: share prices, results and valuations
+sp = importlib.util.spec_from_file_location('company', os.path.join(here, 'company.py')); co = importlib.util.module_from_spec(sp); sp.loader.exec_module(co)
+o['co'] = co.agg(co.build(F, N, S, EX, json.load(open(os.path.join(here, 'valuation_inputs.json'))), val, json.load(open(os.path.join(here, 'company_inputs.json')))['one']), val.corr)
 json.dump(o, open(OUT,'w'), ensure_ascii=False, indent=0)

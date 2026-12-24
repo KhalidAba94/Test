@@ -14,6 +14,9 @@ def corr(a, b):
     ma, mb = st.mean(a), st.mean(b)
     return sum((x-ma)*(y-mb) for x, y in zip(a, b)) / math.sqrt(sum((x-ma)**2 for x in a) * sum((y-mb)**2 for y in b))
 
+# companies with a March, July or August year-end: the periods that make up their latest 12 months. 1304 has a September year-end; its own nine months serve.
+ALT = {'7040': ('FY2025', '6M2025', '6M2026'), '1321': ('FY2025', '6M2025', '6M2026'), '4070': ('FY2025', '6M2025', '6M2026'), '4191': ('FY2025', '6M2025', '6M2026'), '4147': ('FY2025', '6M2025', '6M2026'), '4291': ('12M2026',), '4292': ('12M2026',)}
+
 def build(F, N, S, EX, inp, q, short=None):
     P, SH, ENT, DV, CMA = inp['price'], inp['shares'], inp['entry'], inp['div25'], inp['cma_cap']
     T = [t for t in P if t in S]; new = set(ENT); est = [t for t in T if t not in new]
@@ -21,20 +24,21 @@ def build(F, N, S, EX, inp, q, short=None):
         p = P[t][i]
         if p is None or (t in ENT and LAB[i] < ENT[t]['y']): return None
         return p * SH[t][i] / 1e3
-    def g(t, p, m): return None if (t, p) in EX else F[t].get(p, {}).get(m)
-    def ni_p(t, p):                                 # profit for ordinary shareholders
-        v = g(t, p, 'NI_ATTR')
+    TX = {e for e in EX if e[0] != '1304'}            # its shifted nine months stay out of growth rates but are right for a 12-month sum
+    def g(t, p, m, x=EX): return None if (t, p) in x else F[t].get(p, {}).get(m)
+    def ni_p(t, p, x=EX):                                 # profit for ordinary shareholders
+        v = g(t, p, 'NI_ATTR', x)
         if v is None: return None
         if S[t] == 'banks': v -= g(t, p, 'T1_COST') or 0
         return v - SEC_P[p] if t == '5110' else v
     def ttm(t, f):                                  # last 12 months to 30 September 2026 (REITs: to 30 June)
-        a = ('FY2025', 'H1 2025', 'H1 2026') if S[t] == 'reits' else ('FY2025', '9M2025', '9M2026'); x = [f(t, p) for p in a]
-        return None if None in x else x[0] - x[1] + x[2]
+        a = ALT.get(t) or (('FY2025', 'H1 2025', 'H1 2026') if S[t] == 'reits' else ('FY2025', '9M2025', '9M2026')); x = [f(t, p, TX) for p in a]
+        return None if None in x else x[0] if len(x) == 1 else x[0] - x[1] + x[2]
     def ni(t, i): return None if i == 0 else ni_p(t, 'FY' + LAB[i]) if i < 5 else ttm(t, ni_p)
     def eq(t, i):
-        p = 'FY' + LAB[i] if i < 5 else 'H1 2026' if S[t] == 'reits' else '9M2026'; v = F[t].get(p, {}).get('EQ_ORD' if S[t] == 'banks' else 'EQ_ATTR')
+        p = 'FY' + LAB[i] if i < 5 else 'H1 2026' if S[t] == 'reits' else ALT.get(t, ('9M2026',))[-1]; v = F[t].get(p, {}).get('EQ_ORD' if S[t] == 'banks' else 'EQ_ATTR')
         return v - SEC_E[p] if v is not None and t == '5110' else v
-    def ebitda(t, p): u = g(t, p, 'EBITDA_U'); return u if u is not None else g(t, p, 'EBITDA_C')
+    def ebitda(t, p, x=EX): u = g(t, p, 'EBITDA_U', x); return u if u is not None else g(t, p, 'EBITDA_C', x)
     def agg(ts, i, fn):
         x = [(mc(t, i), fn(t, i)) for t in ts]; x = [(a, b) for a, b in x if a and b is not None]; m, e = sum(a for a, _ in x) * 1e3, sum(b for _, b in x)
         return (m / e if e > 0 else None), len(x)
@@ -44,7 +48,7 @@ def build(F, N, S, EX, inp, q, short=None):
         M = E = n = 0
         for t in ts:
             if S[t] in FIN or not mc(t, i): continue
-            e = ebitda(t, 'FY' + LAB[i]) if i < 5 else ttm(t, ebitda); d = F[t].get('FY' + LAB[i] if i < 5 else '9M2026', {}).get('NET_DEBT')
+            e = ebitda(t, 'FY' + LAB[i]) if i < 5 else ttm(t, ebitda); d = F[t].get('FY' + LAB[i] if i < 5 else ALT.get(t, ('9M2026',))[-1], {}).get('NET_DEBT')
             if e is None or d is None: continue
             M += mc(t, i) * 1e3 + d; E += e; n += 1
         return (M / E if E > 0 else None), n

@@ -24,6 +24,11 @@ const NAME = { 1321: "East Pipes", 4014: "Scientific & Medical Equipment", 4147:
   5110: "Saudi Electricity", 2083: "Marafiq", 2080: "GASCO", 2081: "Alkhorayef Water", 4300: "Dar Al Arkan", 4325: "Masar (Umm Al Qura)", 4020: "Al Akaria", 4326: "Almajdiah", 4220: "Emaar Economic City", 4322: "Retal", 4327: "Al Ramz", 4328: "Ladun", 4230: "Red Sea", 4100: "Makkah Construction", 8230: "Al Rajhi Takaful", 8020: "Malath", 8170: "Al-Etihad", 8210: "Bupa Arabia", 6070: "Al-Jouf Agricultural" };
 const X = { bn, pp, pc, sg, n0, mult, nm, SN, order: Object.keys(SN) };
 X.short = (r) => NAME[r.t] || r.n;
+// shorter still, for narrow columns
+const TINY = { 1304: "Al Yamamah Steel", 1320: "Saudi Steel Pipe (SSP)", 1323: "United Carton (UCIC)", 3080: "Eastern Province Cement", 3040: "Qassim Cement", 1202: "MEPCO", 1322: "AMAK", 2200: "Arabian Pipes", 3050: "Southern Prov. Cement", 2300: "Saudi Paper", 1301: "United Wire (Aslak)", 1210: "Basic Chemical (BCI)", 3004: "Northern Region Cement",
+  2001: "Chemanol", 1201: "Takween", 3007: "Zahrat Al Waha (Oasis)", 3005: "Umm Al-Qura Cement", 2180: "FIPCO", 2220: "Maadaniyah", 2150: "Zoujaj Glass", 2360: "Saudi Clay Pipes (SVCP)", 2090: "National Gypsum", 2250: "SIIG", 4110: "BATIC", 4148: "Alwasail Industrial", 4145: "Obeikan Glass", 4141: "Al Omran", 4140: "SIECO", 6019: "Al Masar Al Shamil", 6013: "Development Works Food",
+  4170: "Tourism Enterprise (Shams)", 4180: "Fitaihi Holding", 6060: "Al-Sharqiyah Dev.", 2100: "Wafrah", 6090: "Jazadco", 6040: "TADCO", 6020: "GACO", 4082: "Morabaha Marina", 4130: "Saudi Darb", 4349: "Alinma Hospitality REIT", 4332: "Jadwa REIT Al Haramain", 4150: "Arriyadh Development", 4310: "Knowledge Economic City", 4014: "SMED", 4147: "CGS", 4021: "Canadian Medical", 1111: "Tadawul Group", 1211: "Ma'aden", 4100: "Makkah Constr. (MCDC)", 8260: "Gulf General (GGI)", 6050: "Saudi Fisheries" };
+X.tiny = (r) => TINY[r.t] || X.short(r); X.SS = Object.assign({}, SN, { commercial: "Commercial Services", durables: "Consumer Durables", household: "Household Products", software: "Software", media: "Media" });
 X.sec = Object.fromEntries(Object.entries(D.sectors).map(([k, v]) => [k, Object.values(v)[0]]));
 X.base = (c) => c.base;
 X.sec.materials.ni["9M2025"] = D.np_sector.materials["9M2025"].v;   // same 46 companies as 9M 2026 (Nama has no 2026 results)
@@ -54,19 +59,20 @@ function run(map, usage, shorts) {
   text(s, "December 2026", 0.6, 4.95, 8, 0.3, { fontSize: 13, color: K.white });
   text(s, "Company results: FY2022 to FY2025, and nine months 2026 against nine months 2025. Market data to 30 September 2026, with later data on its own slide.", 0.6, 5.3, 9.0, 0.6, { fontSize: 12, color: K.pale });
   s.addNotes("Built from the 22 final sector workbooks, CMA statistics and dated research. Links in blue jump between the story and the sector pages.");
-  s = L.content("contents", "Contents: the story in five parts, with the sector detail behind it", "Summary", "Contents");
+  s = L.content("contents", "Contents: the story in six parts, with the sector detail behind it", "Summary", "Contents");
   const rows = [["", "Start here", [["exec", "Executive summary"], ["m1", "How the work was done"], ["m2", "How the figures were checked"]]],
     ["01", "The big picture", [["b_index", 0], ["b_years", 0], ["b_trade", 0], ["b_inv", 0], ["b_lead", 0], ["b_heat", 0]]],
     ["02", "Valuation, market value and new listings", [["b_val", 0], ["v_ratios", 0], ["v_pe", 0], ["v_cross", 0], ["v_react", 0], ["v_split", 0], ["v_rerate", 0], ["v_mcap", 0], ["v_lfl", 0], ["v_who", 0], ["b_ipo", 0], ["v_ipo", 0], ["v_nve", 0], ["v_fin", 0]]],
     ["03", "What drove company results", [["r_total", 0], ["r_bridge", 0], ["r_oil", 0], ["r_pet", 0], ["r_bank", 0], ["r_dom", 0], ["r_one", 0], ["r_breadth", 0], ["r_conc", 0], ["r_9m", 0], ["r_9mx", 0], ["r_debt", 0], ["r_match", 0]]],
-    ["04", "The market since 30 September", [["after", 0]]],
-    ["05", "Outlook for 2027", [["o_levers", 0], ["o_views", 0], ["o_sens", 0], ["o_watch", 0]]],
-    ["A", "Appendix", [["a_index", "Sector index: 22 sectors"], ["a_val", 0], ["a_new1", "Companies listed since 2022"], ["a_calc1", "Calculation basis"], ["a_comp", 0], ["a_def", 0], ["a_src1", "Sources"]]]];
-  const hs = [0.42, 0.62, 1.32, 0.9, 0.42, 0.56, 0.62];
+    ["04", "Company by company", [["c_dist", 0], ["c_typ", 0], ["c_top", 0], ["c_bot", 0], ["c_res", 0], ["c_link", 0], ["c_time", 0], ["c_gap", 0], ["c_big", 0], ["c_pe", 0], ["c_start", 0], ["c_roe", 0], ["c_ext", 0], ["c_sec", 0]]],
+    ["05", "The market since 30 September", [["after", 0]]],
+    ["06", "Outlook for 2027", [["o_levers", 0], ["o_views", 0], ["o_sens", 0], ["o_watch", 0]]],
+    ["A", "Appendix", [["a_index", "Sector index: 22 sectors"], ["a_co1", "All companies: price, profit and ratios"], ["a_val", 0], ["a_new1", "Companies listed since 2022"], ["a_calc1", "Calculation basis"], ["a_comp", 0], ["a_def", 0], ["a_src1", "Sources"]]]];
+  const hs = [0.36, 0.44, 0.98, 0.8, 0.98, 0.34, 0.44, 0.44];
   let y = 1.35;
-  rows.forEach(([n, h, it], i) => { L.box(s, 0.45, y, 12.4, hs[i], i % 2 ? K.zebra : K.card); if (n) text(s, n, 0.65, y, 0.7, hs[i], { fontFace: "Georgia", fontSize: 20, color: K.gold, valign: "middle" });
+  rows.forEach(([n, h, it], i) => { L.box(s, 0.45, y, 12.4, hs[i], i % 2 ? K.zebra : K.card); if (n) text(s, n, 0.65, y, 0.7, hs[i], { fontFace: "Georgia", fontSize: 18, color: K.gold, valign: "middle" });
     text(s, h, 1.4, y, 2.7, hs[i], { fontSize: 13, bold: true, color: K.navy, valign: "middle" });
-    text(s, it.flatMap(([id, t], j) => [go(id, `${t || shorts[id] || id} (${L.page(id)})`)].concat(j < it.length - 1 ? [{ text: "   ·   ", options: { color: K.muted } }] : [])), 4.15, y, 8.5, hs[i], { fontSize: 11.5, valign: "middle", paraSpaceAfter: 2 }); y += hs[i] + 0.05; });
+    text(s, it.flatMap(([id, t], j) => [go(id, `${t || shorts[id] || id} (${L.page(id)})`)].concat(j < it.length - 1 ? [{ text: "   ·   ", options: { color: K.muted } }] : [])), 4.1, y, 8.6, hs[i], { fontSize: 10.5, valign: "middle" }); y += hs[i] + 0.045; });
   L.source(s, "Blue text is a link. Every main slide links to the sector pages behind it, and every sector page links back. “Contents” at the foot of each slide returns here.");
   s.addNotes("Numbers in brackets are slide numbers.");
   main(L, D, X); appendix(L, D, X, TXT);

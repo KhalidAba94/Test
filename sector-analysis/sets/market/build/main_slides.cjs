@@ -14,7 +14,7 @@ module.exports = function (L, D, X) {
     ["1", "Gather", ["Annual and interim financial statements that companies filed on the Saudi Exchange, FY2022 to 30 September 2026", "Official market data: Capital Market Authority (CMA) quarterly bulletin and its two datasets, Saudi Central Bank, Ministry of Finance", "Research and market reports: Al Rajhi Capital, Alkhair Capital, Jadwa Investment, SNB Capital, Redwheel, Argaam"]],
     ["2", "Analyse by sector", ["One Excel workbook for each of the 22 Saudi Exchange sectors", "Same measures and definitions for every company: revenue, EBITDA, profit, cash flow, debt", "One-off items listed one by one, so underlying results can be read apart from them"]],
     ["3", "Compare fairly", ["Full years FY2022 to FY2025; then nine months (9M) 2026 against 9M 2025", "Growth uses the same companies in both periods", "Short or shifted financial years are left out and listed in the appendix"]],
-    ["4", "Tell the market story", ["Index and trading from official data; each company's market value from its share price and share count", "Company results from the workbooks, added across sectors", "Market data after 30 September 2026 and views on 2027 are kept on their own slides"]]];
+    ["4", "Tell the market story", ["Index and trading from official data; each company's market value from its share price and share count", "Company results from the workbooks, added across sectors", "Each company's share price set against its own results, from end-2022", "Market data after 30 September 2026 and views on 2027 are kept on their own slides"]]];
   steps.forEach(([n, h, b], i) => { const x = 0.45 + i * 3.14; box(s, x, 1.4, 2.98, 3.62); num(s, x + 0.18, 1.55, n); text(s, h, x + 0.68, 1.55, 2.2, 0.38, { fontSize: 14, bold: true, color: K.navy, valign: "middle" });
     text(s, L.bul(b), x + 0.18, 2.1, 2.64, 2.85, { fontSize: 11.5, paraSpaceAfter: 5 }); });
   [["273", "listed companies and funds", "254 companies and 19 REITs, in 22 sectors"], ["48,604", "figures in the workbooks", "45,616 from filings, 2,988 calculated"], ["2,566", "one-off items recorded", "each with its amount, page and reason"], ["4¾ years", "covered", "FY2022 to FY2025, 9M 2025 and 9M 2026"]]
@@ -27,7 +27,7 @@ module.exports = function (L, D, X) {
     "Analysts compared the core figures of every company and period with the audited or reviewed statements, page by page",
     "Every disclosed figure was then searched for automatically on the filing page it cites, and calculated figures were recomputed",
     "Sector totals are live formulas, tested against a separate calculation",
-    "For this deck, totals were recalculated from the workbooks and compared with the CMA's own market profit (right). Market values, built company by company, are within 0.1% of the CMA total"], { fs: 11.5 });
+    "For this deck, totals were recalculated from the workbooks and compared with the CMA's own market profit (right). Market values, built company by company, are within 0.2% of the CMA total"], { fs: 11.5 });
   card(s, 0.45, 4.17, 6.05, 2.12, "What to keep in mind", [
     "Not every figure was re-checked by a second person. The depth of checking differs by sector and is stated in each workbook",
     "Totals add up listed companies as reported. A listed subsidiary also counts inside its listed parent, as SABIC does inside Aramco",
@@ -39,10 +39,10 @@ module.exports = function (L, D, X) {
   ct(s, 6.75, 3.78, 6.1, "How sources are kept apart in this deck");
   table(s, zebra([[TH("Kind", "left"), TH("Used for", "left"), TH("Where", "left")],
     [TD("Official market data", { bold: true }), TD("Index, trading, market value, investors (CMA)"), TD("Sections 1 and 2")],
-    [TD("Share prices and ratios", { bold: true }), TD("Argaam prices over workbook profit, equity"), TD("Section 2")],
-    [TD("Reported company results", { bold: true }), TD("Company filings, to 30 September 2026"), TD("Section 3 and appendix")],
-    [TD("Later market data", { bold: true }), TD("October to December 2026 only"), TD("Section 4")],
-    [TD("Projections, surveys, opinions", { bold: true }), TD("2027 only, each dated and labelled"), TD("Section 5")]]), 6.75, 4.08, 6.1, [1.95, 2.65, 1.5], 0.31);
+    [TD("Share prices and ratios", { bold: true }), TD("Argaam prices over workbook profit, equity"), TD("Sections 2 and 4")],
+    [TD("Reported company results", { bold: true }), TD("Company filings, to 30 September 2026"), TD("Sections 3, 4, appendix")],
+    [TD("Later market data", { bold: true }), TD("October to December 2026 only"), TD("Section 5")],
+    [TD("Projections, surveys, opinions", { bold: true }), TD("2027 only, each dated and labelled"), TD("Section 6")]]), 6.75, 4.08, 6.1, [1.95, 2.65, 1.5], 0.31);
   text(s, [L.go("a_comp", "Companies left out"), { text: "   ·   " }, L.go("a_calc1", "Headline calculations"), { text: "   ·   " }, L.go("a_val", "Market value and ratios"), { text: "   ·   " }, L.go("a_src1", "Sources")], 6.75, 6.02, 6.1, 0.27, { fontSize: 10.5 });
   source(s, "Source: workbooks (how-to-read sheets); CMA quarterly statistical bulletin, Table 13 (net income of main-market companies). Both exclude REITs.");
   s.addNotes("CMA totals are the sum published for each year in Table 13. Workbook totals are attributable profit of all companies with a comparable full year, excluding REITs.");
@@ -58,6 +58,7 @@ module.exports = function (L, D, X) {
   const m45 = Math.abs(c25.down[0].d + c25.down[1].d);
   const three = c9.up.slice(0, 3).reduce((a, r) => a + r.d, 0) / c9.total;
   const VR = D.val.react.short, VA = D.val.mk.exAS, VB = D.val.bridge[5]; if (Math.abs(VB.new / -(VB.aramco + VB.other) - 0.27) > 0.03) throw new Error("summary: share covered by new listings");
+  const CO = D.co; if (Math.round(CO.dist.med * 100) !== -19) throw new Error("summary: typical share");
   const F6 = [
     ["The index is below where it ended 2021", `TASI closed September 2026 at 10,441, down ${pp(-ch(11282, q["2026Q3"].tasi))} since end-2021. It peaked at 13,820 in May 2022 and lost 12.8% in 2025.`, "b_index"],
     ["The market is cheaper, quieter and more foreign", `The price-earnings ratio fell from 20.6x to 14.5x. Daily trading is ${pp(-ch(q["2024Q1"].adtv, q["2026Q3"].adtv), 0)} below its early-2024 peak. Foreign investors make ${pp(D.inv["2026"].share["Foreign investors"], 0)} of trades, up from 8% in 2021.`, "b_val"],
@@ -66,10 +67,11 @@ module.exports = function (L, D, X) {
     ["Profit fell 35% from FY2022 to FY2025, and two companies explain all of it", `Aramco and SABIC earned SAR ${bn(m45, 0)}bn less. All other companies together earned ${pp(ch(NP.exAramcoSabic.FY2022.v, NP.exAramcoSabic.FY2025.v), 0)} more.`, "r_bridge"],
     ["Growth elsewhere was real, but led by banks", `Bank profit rose ${pp(ch(NP.banks.FY2022.v, NP.banks.FY2025.v), 0)} to SAR ${bn(NP.banks.FY2025.v)}bn. Between 52% and 65% of companies raised profit in each period, and ten companies earned ${pp(D.conc.FY2025.top10, 0)} of all profits in FY2025.`, "r_breadth"],
     ["9M 2026 profit rose 30%, almost all from energy", `Aramco, Bahri and Petro Rabigh gave ${pp(three, 0)} of the rise. Without energy and SABIC, profit slipped ${pp(-ch(NP.exEnergySabic["9M2025"].v, NP.exEnergySabic["9M2026"].v), 1)}.`, "r_9m"],
+    ["The typical share fell 19% since end-2022, and few rose without better profit", `${CO.dist.up} of ${CO.dist.n} shares rose. Where profit improved, ${CO.link.pu.up} of ${CO.link.pu.n} did; where it got worse, ${CO.link.pd.up} of ${CO.link.pd.n}. At the typical company, P/E went from ${CO.typ.y[0].pe.toFixed(1)}x to ${CO.typ.y[4].pe.toFixed(1)}x on unchanged profit.`, "c_dist"],
     ["2027 turns on oil flows and the regional conflict, then rates and foreign ownership", "Official and IMF projections show growth returning as oil output recovers. Fund managers are cautious on the first half and more positive on the full year.", "o_levers"]];
-  F6.forEach(([h, b, id], i) => { const y = 1.33 + i * 0.662; box(s, 3.95, y, 8.9, 0.615, i % 2 ? K.zebra : K.card); num(s, 4.08, y + 0.12, i + 1);
-    text(s, [{ text: h, options: { bold: true, color: K.navy, fontSize: 12, breakLine: true } }, { text: b, options: { fontSize: 10.5 } }], 4.62, y + 0.02, 7.3, 0.575, { valign: "middle" });
-    text(s, [go(id, "Slide " + L.page(id) + " ›")], 11.95, y + 0.02, 0.8, 0.575, { fontSize: 10.5, align: "right", valign: "middle" }); });
+  F6.forEach(([h, b, id], i) => { const y = 1.33 + i * 0.585; box(s, 3.95, y, 8.9, 0.555, i % 2 ? K.zebra : K.card); num(s, 4.06, y + 0.1, i + 1, 0.35);
+    text(s, [{ text: h, options: { bold: true, color: K.navy, fontSize: 11.5, breakLine: true } }, { text: b, options: { fontSize: 10 } }], 4.55, y + 0.01, 7.45, 0.535, { valign: "middle" });
+    text(s, [go(id, "Slide " + L.page(id) + " ›")], 11.98, y + 0.01, 0.78, 0.535, { fontSize: 10.5, align: "right", valign: "middle" }); });
   source(s, "Source: " + SRC_WB + "; CMA quarterly bulletin; Argaam; outlook sources on their slide. The calculation behind each figure is in the appendix.");
   s.addNotes("Profit is net profit attributable to shareholders, added across companies, REITs excluded. 9M figures use companies that reported both nine-month periods.");
 
@@ -333,12 +335,14 @@ module.exports = function (L, D, X) {
   const yd = X.order.filter((k) => D.matrix[k].idx9 != null), ag9 = yd.filter((k) => (D.matrix[k].np9 > 0) === (D.matrix[k].idx9 > 0)).length, div9 = yd.filter((k) => D.matrix[k].np9 > 0 && D.matrix[k].idx9 < 0).length;
   kpi(s, 8.95, 1.35, 3.9, 1.25, `${agree} of 21`, "sectors: price and profit moved the same way", "over the three years to FY2025", K.steel);
   kpi(s, 8.95, 2.72, 3.9, 1.25, `${ag9} of 21`, "in 9M 2026", `${nm(div9, true)} sectors earned more and still fell`, K.goldD);
-  card(s, 8.95, 4.09, 3.9, 2.21, "Reading it", ["Results explained direction, not size: bank profit rose 48%, the bank index 6% (slide " + L.page("v_rerate") + ")", "In 2026 most prices fell whatever companies earned, as conflict, higher rates and thin trading came together", "This is a comparison of directions, not a test of cause"], { fs: 11.5 });
+  card(s, 8.95, 4.09, 3.9, 2.21, "Reading it", ["Results explained direction, not size: bank profit rose 48%, the bank index 6% (slide " + L.page("v_rerate") + ")", "In 2026 most prices fell whatever companies earned, as conflict, higher rates and thin trading came together", "This is a comparison of directions, not a test of cause. Slide " + L.page("c_link") + " does it company by company"], { fs: 11 });
   source(s, `Source: ${SRC_WB}; Argaam and Al Rajhi Capital for index levels. Profit of companies that reported both periods (REITs: 9M column uses H1 2026). Household & Personal Products has no index before 2024.`);
   s.addNotes("Matched profit is used for direction, so a company that joins a sector does not count as growth.");
 
-  // ------------------------------------------------------------------ 3. after September
-  const S3 = "4 The market since 30 September 2026";
+  require("./company_slides.cjs")(L, D, X, { q, ch, SRC_WB });
+
+  // ------------------------------------------------------------------ after September
+  const S3 = "5 The market since 30 September 2026";
   L.section(S3);
   s = content("after", "Market update: TASI has lost another 5% since 30 September, and rates have risen again", S3, "The market since 30 September");
   box(s, 0.45, 1.27, 12.4, 0.36, K.negF, "label band"); text(s, "Market data after the company results cut-off. It is not part of the 9M 2026 comparison.", 0.65, 1.27, 12.0, 0.36, { fontSize: 11.5, bold: true, color: K.goldD, valign: "middle" });
@@ -357,9 +361,9 @@ module.exports = function (L, D, X) {
   s.addNotes("Month-end levels after October are not all published in the sources we could open, so the chart uses dates with a reported close.");
 
   // ------------------------------------------------------------------ 4. outlook
-  const S4 = "5 Outlook for 2027";
+  const S4 = "6 Outlook for 2027";
   L.section(S4);
-  L.divider("d4", "05", "Outlook for 2027", "Views and scenarios. These slides are kept apart from the reported results above", S4);
+  L.divider("d4", "06", "Outlook for 2027", "Views and scenarios. These slides are kept apart from the reported results above", S4);
   s = content("o_levers", "2027 depends on three things: what companies earn, how much trades, and what investors pay", S4, "Three things that decide 2027");
   const rowH = 1.52, LV = [["Earnings", "Total 9M 2026 profit rose 30%, but was flat outside energy and SABIC", ["Oil output recovers: official and IMF projections see growth of 10.9% and 7.9% in 2027", "SABIC is selling its loss-making businesses", "Insurance prices and grid spending still support results"], ["Energy profit falls back if prices drop faster than volumes return", "Higher rates raise finance costs for utilities, REITs, developers", "Advertising and consumer demand stay weak"]],
     ["Liquidity", "SAR 4.3bn a day in Q3 2026, less than half the early-2024 peak", ["A higher foreign ownership limit: 70% of surveyed fund managers call it the main trigger", "All foreign investors can now buy directly (since 1 February 2026)", "Index weights could rise if limits change"], ["No decision on the 49% limit has been announced", "Foreign investors were net sellers in Q3 2026", "Three-month interbank rate near 5.5% competes with shares"]],
