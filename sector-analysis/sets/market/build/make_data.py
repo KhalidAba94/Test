@@ -212,4 +212,8 @@ for k in SEC:
     else: a9 = [t for t in S if S[t]==k and v(t,'9M2025') is not None and v(t,'9M2026') is not None]; d9 = sum(v(t,'9M2026')-v(t,'9M2025') for t in a9)
     mx[k] = {'np': d25, 'n': len(ts), 'a': sum(v(t,'FY2022') for t in ts), 'b': sum(v(t,'FY2025') for t in ts), 'idx': o['idx'][k]['since22'], 'np9': d9, 'n9': len(a9), 'idx9': o['idx'][k]['ytd']}
 o['matrix'] = mx
+# valuation ratios, market value bridge, new against established companies
+import importlib.util
+here = os.path.dirname(os.path.abspath(__file__)); sp = importlib.util.spec_from_file_location('valuation', os.path.join(here, 'valuation.py')); val = importlib.util.module_from_spec(sp); sp.loader.exec_module(val)
+o['val'] = val.build(F, N, S, EX, json.load(open(os.path.join(here, 'valuation_inputs.json'))), o['q'])
 json.dump(o, open(OUT,'w'), ensure_ascii=False, indent=0)

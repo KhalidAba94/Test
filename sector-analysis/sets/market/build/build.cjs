@@ -16,7 +16,7 @@ const W = "zero one two three four five six seven eight nine ten eleven twelve t
 const nm = (n, cap) => { const t = W[n] || String(n); return cap ? t[0].toUpperCase() + t.slice(1) : t; };
 const SN = { energy: "Energy", materials: "Materials", capitalgoods: "Capital Goods", commercial: "Commercial & Professional Services", transportation: "Transportation", durables: "Consumer Durables & Apparel", services: "Consumer Services", media: "Media & Entertainment", retail: "Discretionary Retail", staples: "Staples Retail",
   food: "Food & Beverages", household: "Household & Personal Products", health: "Health Care", pharma: "Pharma", banks: "Banks", finserv: "Financial Services", insurance: "Insurance", software: "Software & Services", telecom: "Telecom", utilities: "Utilities", reits: "REITs", realestate: "Real Estate" };
-const NAME = { 2222: "Saudi Aramco", 4030: "Bahri", 2030: "SARCO", 2010: "SABIC", 1211: "Ma'aden", 2020: "SABIC Agri-Nutrients", 2350: "Saudi Kayan", 2223: "Luberef", 2310: "Sipchem", 2240: "ABI (formerly Zamil)", 2290: "Yansab", 2330: "Advanced", 2060: "Tasnee", 2320: "Al-Babtain Power", 1303: "Electrical Industries", 2370: "MESC", 4146: "Gas Arabian Services", 1214: "Shaker", 2160: "Amiantit", 1212: "Astra Industrial", 4142: "Riyadh Cables",
+const NAME = { 1321: "East Pipes", 4014: "Scientific & Medical Equipment", 4147: "CGS (Gruenenfelder Saady)", 4021: "Canadian Medical (CMCER)", 4143: "Talco", 1324: "Al Rashed and Sons", 2222: "Saudi Aramco", 4030: "Bahri", 2030: "SARCO", 2010: "SABIC", 1211: "Ma'aden", 2020: "SABIC Agri-Nutrients", 2350: "Saudi Kayan", 2223: "Luberef", 2310: "Sipchem", 2240: "ABI (formerly Zamil)", 2290: "Yansab", 2330: "Advanced", 2060: "Tasnee", 2320: "Al-Babtain Power", 1303: "Electrical Industries", 2370: "MESC", 4146: "Gas Arabian Services", 1214: "Shaker", 2160: "Amiantit", 1212: "Astra Industrial", 4142: "Riyadh Cables",
   1834: "SMASCO", 4270: "SPPC", 1831: "Maharah", 1833: "Almawarid", 6004: "Catrion", 1835: "Tamkeen", 1832: "Sadr Logistics", 4260: "Budget Saudi", 4040: "SAPTCO", 4263: "SAL", 2190: "SISCO", 4261: "Theeb", 4265: "Cherry", 4031: "Saudi Ground Services", 4262: "Lumi", 4011: "L'azurde", 2340: "Artex", 2130: "SIDC", 1213: "Naseej",
   1830: "Leejam Sports", 4290: "Al Khaleej Training", 4291: "NCLE", 6015: "Americana", 1810: "Seera", 6017: "Jahez", 4250: "Jabal Omar", 4090: "Taiba", 6002: "Herfy", 4210: "SRMG", 4071: "Al Arabia", 4070: "Tihama", 4200: "Aldrees", 4050: "SASCO", 4003: "eXtra", 4240: "Cenomi Retail", 4008: "SACO", 4194: "Build Station", 4190: "Jarir", 4192: "Al Saif Gallery", 4193: "Nice One",
   4001: "Othaim Markets", 4163: "Al-Dawaa", 4006: "Farm Superstores", 4061: "Anaam", 4160: "Thimar", 4164: "Nahdi", 4161: "BinDawood", 4162: "Almunajem Foods", 2050: "Savola", 2270: "SADAFCO", 2287: "Entaj", 4013: "Al Habib", 4002: "Mouwasat", 4009: "Saudi German Health", 4017: "Fakeeh Care", 4005: "National Medical Care", 4019: "SMC", 2230: "Saudi Chemical", 4004: "Dallah", 4018: "Almoosa", 4007: "Al Hammadi",
@@ -54,30 +54,36 @@ function run(map, usage, shorts) {
   text(s, "December 2026", 0.6, 4.95, 8, 0.3, { fontSize: 13, color: K.white });
   text(s, "Company results: FY2022 to FY2025, and nine months 2026 against nine months 2025. Market data to 30 September 2026, with later data on its own slide.", 0.6, 5.3, 9.0, 0.6, { fontSize: 12, color: K.pale });
   s.addNotes("Built from the 22 final sector workbooks, CMA statistics and dated research. Links in blue jump between the story and the sector pages.");
-  s = L.content("contents", "Contents: the story in four parts, with the sector detail behind it", "Summary", "Contents");
+  s = L.content("contents", "Contents: the story in five parts, with the sector detail behind it", "Summary", "Contents");
   const rows = [["", "Start here", [["exec", "Executive summary"], ["m1", "How the work was done"], ["m2", "How the figures were checked"]]],
-    ["01", "The big picture", [["b_index", 0], ["b_years", 0], ["b_trade", 0], ["b_inv", 0], ["b_val", 0], ["b_lead", 0], ["b_heat", 0], ["b_ipo", 0]]],
-    ["02", "What drove company results", [["r_total", 0], ["r_bridge", 0], ["r_oil", 0], ["r_pet", 0], ["r_bank", 0], ["r_dom", 0], ["r_one", 0], ["r_breadth", 0], ["r_conc", 0], ["r_9m", 0], ["r_9mx", 0], ["r_debt", 0], ["r_match", 0]]],
-    ["03", "The market since 30 September", [["after", 0]]],
-    ["04", "Outlook for 2027", [["o_levers", 0], ["o_views", 0], ["o_sens", 0], ["o_watch", 0]]],
-    ["A", "Appendix", [["a_index", "Sector index: 22 sectors"], ["a_calc1", "Calculation basis"], ["a_comp", 0], ["a_def", 0], ["a_src1", "Sources"]]]];
-  const hs = [0.62, 1.0, 1.3, 0.55, 0.62, 0.62];
+    ["01", "The big picture", [["b_index", 0], ["b_years", 0], ["b_trade", 0], ["b_inv", 0], ["b_lead", 0], ["b_heat", 0]]],
+    ["02", "Valuation, market value and new listings", [["b_val", 0], ["v_ratios", 0], ["v_pe", 0], ["v_cross", 0], ["v_react", 0], ["v_split", 0], ["v_rerate", 0], ["v_mcap", 0], ["v_lfl", 0], ["v_who", 0], ["b_ipo", 0], ["v_ipo", 0], ["v_nve", 0], ["v_fin", 0]]],
+    ["03", "What drove company results", [["r_total", 0], ["r_bridge", 0], ["r_oil", 0], ["r_pet", 0], ["r_bank", 0], ["r_dom", 0], ["r_one", 0], ["r_breadth", 0], ["r_conc", 0], ["r_9m", 0], ["r_9mx", 0], ["r_debt", 0], ["r_match", 0]]],
+    ["04", "The market since 30 September", [["after", 0]]],
+    ["05", "Outlook for 2027", [["o_levers", 0], ["o_views", 0], ["o_sens", 0], ["o_watch", 0]]],
+    ["A", "Appendix", [["a_index", "Sector index: 22 sectors"], ["a_val", 0], ["a_new1", "Companies listed since 2022"], ["a_calc1", "Calculation basis"], ["a_comp", 0], ["a_def", 0], ["a_src1", "Sources"]]]];
+  const hs = [0.42, 0.62, 1.32, 0.9, 0.42, 0.56, 0.62];
   let y = 1.35;
-  rows.forEach(([n, h, it], i) => { L.box(s, 0.45, y, 12.4, hs[i], i % 2 ? K.zebra : K.card); if (n) text(s, n, 0.65, y, 0.7, hs[i], { fontFace: "Georgia", fontSize: 22, color: K.gold, valign: "middle" });
-    text(s, h, 1.4, y, 2.7, hs[i], { fontSize: 14, bold: true, color: K.navy, valign: "middle" });
-    text(s, it.flatMap(([id, t], j) => [go(id, `${t || shorts[id] || id} (${L.page(id)})`)].concat(j < it.length - 1 ? [{ text: "   ·   ", options: { color: K.muted } }] : [])), 4.15, y, 8.5, hs[i], { fontSize: 12, valign: "middle", paraSpaceAfter: 2 }); y += hs[i] + 0.08; });
+  rows.forEach(([n, h, it], i) => { L.box(s, 0.45, y, 12.4, hs[i], i % 2 ? K.zebra : K.card); if (n) text(s, n, 0.65, y, 0.7, hs[i], { fontFace: "Georgia", fontSize: 20, color: K.gold, valign: "middle" });
+    text(s, h, 1.4, y, 2.7, hs[i], { fontSize: 13, bold: true, color: K.navy, valign: "middle" });
+    text(s, it.flatMap(([id, t], j) => [go(id, `${t || shorts[id] || id} (${L.page(id)})`)].concat(j < it.length - 1 ? [{ text: "   ·   ", options: { color: K.muted } }] : [])), 4.15, y, 8.5, hs[i], { fontSize: 11.5, valign: "middle", paraSpaceAfter: 2 }); y += hs[i] + 0.05; });
   L.source(s, "Blue text is a link. Every main slide links to the sector pages behind it, and every sector page links back. “Contents” at the foot of each slide returns here.");
   s.addNotes("Numbers in brackets are slide numbers.");
   main(L, D, X); appendix(L, D, X, TXT);
   return { L, rec };
 }
 // The library repeats paragraph settings before every text run and writes one chart axis element out of order; put both right.
+const LPOS = { "Capital Goods": "b", "Staples Retail": "l", Pharma: "l", "Health Care": "l", Insurance: "l", Transport: "r", "Real Estate": "r", Utilities: "l", REITs: "b", "Financial Services": "l", Food: "b", Materials: "t", Durables: "l", Commercial: "b" };
 async function tidy(f) {
   const JSZip = require("jszip"), z = await JSZip.loadAsync(fs.readFileSync(f)), P = /<a:pPr\b[^>]*?(?:\/>|>[\s\S]*?<\/a:pPr>)/g;
   for (const n of Object.keys(z.files)) {
     if (/^ppt\/slides\/slide\d+\.xml$/.test(n)) z.file(n, (await z.file(n).async("string")).replace(/<a:p>[\s\S]*?<\/a:p>/g, (p) => { let first = true; return p.replace(P, (m, at) => { const keep = first && at === 5; first = false; return keep ? m : ""; }); }));
     if (/^ppt\/charts\/chart\d+\.xml$/.test(n)) z.file(n, (await z.file(n).async("string")).replace(/(<c:noMultiLvlLbl val="\d"\/>)\s*(<c:tickLblSkip val="[^"]*"\/>)/g, "$2$1"));
   }
+  // place each label of the return-on-equity chart where it does not touch its neighbours, and keep the value axis at the left edge
+  for (const n of Object.keys(z.files)) if (/^ppt\/charts\/chart\d+\.xml$/.test(n)) { let x = await z.file(n).async("string"); if (!x.includes("<c:scatterChart>")) continue;
+    x = x.replace(/<c:dLbl>[\s\S]*?<\/c:dLbl>/g, (m) => { const t = (m.match(/<a:t>([^<]*)<\/a:t>/) || [])[1], p = LPOS[(t || "").replace(/&amp;/g, "&")]; return p ? m.replace(/<c:dLblPos val="\w+"\/>/, `<c:dLblPos val="${p}"/>`) : m; });
+    z.file(n, x.replace(/(<c:axPos val="l"\/>[\s\S]*?)<c:tickLblPos val="nextTo"\/>/, "$1<c:tickLblPos val=\"low\"/>")); }
   fs.writeFileSync(f, await z.generateAsync({ type: "nodebuffer", compression: "DEFLATE" }));
 }
 (async () => {
