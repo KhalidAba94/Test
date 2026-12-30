@@ -114,6 +114,7 @@ const PN = ['1  Build', '2  Name and organise', '3  Show', '4  Open'], PD = ['De
 const REG = 'Source: post register, 222 separate ideas from 540 captioned original posts on X, Instagram and TikTok, 11 Dec 2024 to 29 Dec 2026.';
 const GATE = 'https://x.com/aramcostadium/status/2138319399878893604', GATE_READ = 'Opened';
 const BT = { build: [.44, .46, .46, .45, .44, .45, .45, .45, .45], start: [.21, .20, .20, .22, .22, .23, .20, .20, .20], end: [.28, .22, .22, .22, .22, .23, .24, .22, .21] };
+const BTAB = [["–12", "8 Sep 2025", "45%", "8 Sep 2025", "Building it well", "20%", "9 May 2026", "Building it well", "39%"], ["–8", "6 Oct 2025", "44%", "6 Oct 2025", "Building it well", "21%", "6 Jun 2026", "Building it well", "28%"], ["–6", "20 Oct 2025", "46%", "20 Oct 2025", "More than a stadium", "20%", "20 Jun 2026", "Building it well", "22%"], ["–4", "3 Nov 2025", "46%", "3 Nov 2025", "More than a stadium", "20%", "4 Jul 2026", "More than a stadium", "22%"], ["–2", "17 Nov 2025", "45%", "17 Nov 2025", "More than a stadium", "22%", "18 Jul 2026", "More than a stadium", "22%"], ["0", "1 Dec 2025", "44%", "1 Dec 2025", "More than a stadium", "22%", "1 Aug 2026", "More than a stadium", "22%"], ["+2", "15 Dec 2025", "45%", "15 Dec 2025", "More than a stadium", "23%", "15 Aug 2026", "More than a stadium", "23%"], ["+4", "29 Dec 2025", "45%", "29 Dec 2025", "More than a stadium", "20%", "29 Aug 2026", "More than a stadium", "24%"], ["+6", "12 Jan 2026", "45%", "12 Jan 2026", "More than a stadium", "20%", "12 Sep 2026", "More than a stadium", "22%"], ["+8", "26 Jan 2026", "45%", "26 Jan 2026", "More than a stadium", "20%", "26 Sep 2026", "More than a stadium", "21%"], ["+12", "23 Feb 2026", "44%", "23 Feb 2026", "More than a stadium", "20%", "24 Oct 2026", "More than a stadium", "19%"]];
 // ───────────────────────── 1 Cover
 {
   pres.addSection({ title: 'Introduction' }); section = 'Introduction';
@@ -122,8 +123,9 @@ const BT = { build: [.44, .46, .46, .45, .44, .45, .45, .45, .45], start: [.21, 
   s.addImage({ path: A + 'logo_full.png', x: 0.55, y: 0.35, w: 2.85, h: 1.98, altText: 'Saudi Entertainment Ventures logo' });
   T(s, 'Aramco Stadium', { x: 0.55, y: 2.75, w: 5.8, h: 0.7, fontSize: 34, color: K.blue });
   T(s, 'Go-to-market and social media\nassessment', { x: 0.55, y: 3.45, w: 5.8, h: 0.95, fontSize: 20, bold: true, color: K.blue });
-  T(s, 'Including messages, rhythm and flow by phase\n569 posts on X, Instagram and TikTok, Dec 2024 to Dec 2026\n30 December 2026 (data to 29 December)', { x: 0.55, y: 5.2, w: 5.7, h: 0.8, fontSize: 11.5, color: K.muted });
-  s.addNotes('This assessment recounts the raw post data behind the first Aramco Stadium benchmark, adds outside research on the venue’s opening, and reads every post idea in date order to see how the messages and the rhythm were set. The post register and all calculations are in the accompanying workbook. Implications for SEVEN AlHamra are kept to a separate section near the end (slides 31 and 32).');
+  T(s, 'Closes with implications for SEVEN AlHamra', { x: 0.55, y: 4.5, w: 5.7, h: 0.35, fontSize: 14, color: K.teal, bold: true });
+  T(s, 'Messages, rhythm and flow by phase\n569 posts on X, Instagram and TikTok, Dec 2024 to Dec 2026\n30 December 2026 (data to 29 December)', { x: 0.55, y: 5.2, w: 5.7, h: 0.8, fontSize: 11.5, color: K.muted });
+  s.addNotes('This assessment recounts the raw post data behind the first Aramco Stadium benchmark, adds outside research on the venue’s opening, and reads every post idea in date order to see how the messages and the rhythm were set. The post register and all calculations are in the accompanying workbook. Implications for SEVEN AlHamra are kept to a separate section near the end (slides 31 and 32), and slide 33 proposes who would own each measure.');
 }
 // ───────────────────────── 2 Executive summary
 {
@@ -151,7 +153,7 @@ const BT = { build: [.44, .46, .46, .45, .44, .45, .45, .45, .45], start: [.21, 
 }
 // ───────────────────────── Contents
 {
-  const s = slide(null, 'Contents', 'How this assessment is organised', 'Slides 4 to 30 cover Aramco Stadium only. Implications for SEVEN AlHamra are kept to one section, slides 31 and 32.', 'Section names link to the first slide of each section.',
+  const s = slide(null, 'Contents', 'How this assessment is organised', 'Slides 4 to 30 cover Aramco Stadium only. Implications for SEVEN AlHamra are on slides 31 and 32; slide 33 proposes who measures what.', 'Section names link to the first slide of each section.',
     'Readers short of time can take the executive summary, the four phases at a glance (slide 9), the scorecard (slide 30) and the implications (slides 31 and 32).');
   const go = (t, n) => ({ text: t, options: { hyperlink: { slide: n }, color: K.blue } });
   table(s, [['Section', 'The question it answers', 'Slides'],
@@ -163,7 +165,7 @@ const BT = { build: [.44, .46, .46, .45, .44, .45, .45, .45, .45], start: [.21, 
     [go('Launch and audience', 27), 'What happened in the opening weeks, and how did people respond?', '27–29'],
     [go('Scorecard', 30), 'How strong was each part of the go-to-market?', '30'],
     [go('Implications', 31), 'What could this mean for SEVEN AlHamra, and what should be weighed first?', '31–32'],
-    [go('Appendix', 33), 'How were the numbers built, and what should be measured from day one?', '33–34']],
+    [go('Appendix', 33), 'How were the numbers built, and what should be measured from day one?', '33–35']],
     { x: X0, y: 1.72, w: W, colW: [3.1, 7.73, 1.2], fontSize: 14, rowH: [0.46].concat(Array(9).fill(0.49)) });
 }
 // ───────────────────────── 3 Timeline
@@ -213,18 +215,18 @@ const BT = { build: [.44, .46, .46, .45, .44, .45, .45, .45, .45], start: [.21, 
 {
   const s = slide('Social performance', 'Social performance  |  Footprint', 'Three active channels, one empty one, and a similar yield on two',
     'X looks weakest on likes alone. Set against its smaller following, it matches Instagram.',
-    'Source: post register, 30 Dec 2026. Instagram and YouTube rechecked live on 30 Dec; X and TikTok followers as captured. X rows include 12 reposts of other accounts and 4 of its own polls, left out of medians.',
-    'Likes per 1,000 followers uses the November and December median and the current follower count. We cannot calculate it for earlier periods because no follower history is available. LinkedIn engagement was not captured. A Facebook page exists but was not reviewed.');
-  table(s, [['Channel', 'First post read', 'Followers', 'Posts read', 'Median likes, Nov–Dec', 'Likes per 1,000 followers', 'Main use'],
-    ['Instagram', '11 Dec 2024', '80.9K', '233', '609', '7.5', 'Main showcase; reels and visits'],
-    ['X', '11 Dec 2024', '32.6K', '263', '275', '8.4', 'News, conversation, booking links'],
-    ['TikTok', '13 Jun 2026', '95.8K', '73', '353', '3.7', 'Same videos as Instagram, plus one breakout'],
+    'Source: post register; workbook sheet “Accounts”. Followers and TikTok total likes read on 30 Dec 2026. Likes per 1,000 followers is approximate: it sets November and December likes against one follower reading. X rows include 12 reposts of other accounts and 4 of its own polls, left out of medians.',
+    'Likes per 1,000 followers uses the November and December median and the follower count read on 30 December 2026. It is approximate, because the audience may have been smaller when the earlier posts went out. We cannot calculate it for earlier periods, because we have one reading per channel and no history. LinkedIn engagement was not captured. A Facebook page exists but was not reviewed.');
+  table(s, [['Channel', 'First post read', 'Followers, 30 Dec', 'Posts read', 'Median likes, Nov–Dec', 'Likes per 1,000 followers (approx.)', 'Main use'],
+    ['Instagram', '11 Dec 2024', '80.9K', '233', '609', '≈ 7.5', 'Main showcase; reels and visits'],
+    ['X', '11 Dec 2024', '32.6K', '263', '275', '≈ 8.4', 'News, conversation, booking links'],
+    ['TikTok', '13 Jun 2026', '95.8K', '73', '353', '≈ 3.7', 'Same videos as Instagram, plus one breakout'],
     ['LinkedIn', 'Listed from May 2026', 'Not captured', '24 listed', 'Not captured', '–', 'Partnerships, visits, company news'],
     ['YouTube', 'No videos', 'Not captured', '0', '–', '–', 'Channel reserved, not used']],
     { x: X0, y: 1.72, w: W, colW: [1.25, 1.75, 1.35, 1.2, 1.65, 1.75, 3.08], fontSize: 12.5, rowH: [0.62, 0.5, 0.5, 0.5, 0.5, 0.5] });
   card(s, X0, 5.02, 5.92, 1.12, null, [{ text: 'One idea, three posts. ', options: { bold: true, color: K.navy, breakLine: false } }, { text: 'From August, 60 of 98 ideas ran on Instagram, X and TikTok alike.' }], { bodySize: 12.5 });
-  card(s, X0 + 6.11, 5.02, 5.92, 1.12, null, [{ text: 'TikTok leans on one video. ', options: { bold: true, color: K.navy, breakLine: false } }, { text: 'Its August Wi-Fi clip (180.9K likes) is 42% of the account’s 427.9K likes to date.' }], { bodySize: 12.5 });
-  TK(s, 'From August, most ideas ran on all three channels. Instagram and X returned similar likes per follower; TikTok returned about half.');
+  card(s, X0 + 6.11, 5.02, 5.92, 1.12, null, [{ text: 'TikTok leans on one video. ', options: { bold: true, color: K.navy, breakLine: false } }, { text: 'Its August Wi-Fi clip (180.9K likes) is 42% of the account’s 427.9K likes, both read on 30 Dec.' }], { bodySize: 12.5 });
+  TK(s, 'From August, most ideas ran on all three channels. Instagram and X returned roughly similar likes per follower; TikTok about half.');
 }
 // ───────────────────────── 6 Monthly chart
 {
@@ -300,7 +302,7 @@ const HEAT = (v, max) => { const t = Math.min(1, v / max), c = (a, b) => Math.ro
 {
   const s = slide('The story', 'The story  |  How firm are the phases?', 'The 44% is stable; the 22% depends on where the second phase ends',
     'Share held by the largest message when a phase boundary moves earlier or later. Zero is the date used in this assessment.',
-    'Source: workbook sheet “Boundary test” (table E for both dates moved), 222 ideas. Boundaries used: 1 Dec 2025 and 1 Aug 2026. Change the dates in the sheet “Phases” and the phase tables recalculate.',
+    'Source: workbook sheet “Boundary test” (table E for both dates moved), 222 ideas. Boundaries used: 1 Dec 2025 and 1 Aug 2026. All values are on slide 34; the dates can be changed in the sheet “Phases”.',
     'The phase dates are our reading of the timeline, so the shares need this test. The end of the first phase can move eight weeks either way and “Building it well” stays between 44% and 46%. The second phase is less stable. If both of its dates move by up to four weeks, the largest message holds 18% to 25%. If it ends six weeks earlier or more, “Building it well” becomes the largest message again: 28% at eight weeks and 39% at twelve. The reason is that building posts continued until April 2026. Between December and April they were 9 of 22 ideas (41%). Between May and July there were none, and the largest message, more than a stadium, had 8 of 32 (25%), followed by the World Cup and Asian Cup with 7 and visits and partners with 6.');
   const lab = ['8 weeks earlier', '6', '4', '2', '0', '2', '4', '6', '8 weeks later'];
   s.addChart(pres.charts.LINE, [
@@ -591,54 +593,78 @@ phase(3, 'Open: well scripted around events, loose in between', 'Tours and match
 // ───────────────────────── Implications
 {
   const s = slide('Implications for SEVEN AlHamra', 'Implications for SEVEN AlHamra  |  What it could mean', 'What the evidence could mean for SEVEN AlHamra',
-    'One implication for each main finding, with how firmly the evidence supports it. For Marketing to weigh.',
-    'Based on slides 4 to 30. “Firm” = seen directly in the posts. “Partial” = seen, but open to another reading. “Early sign” = few cases.',
-    'This section is separate on purpose: slides 4 to 30 describe Aramco Stadium only. The wording is conditional because one venue, seen from outside, cannot prove what will work for another. The strongest evidence concerns timing and gaps, such as the missing sign-up link in captions and the late visitor guide on social. The weakest concerns causes, above all the effect of the voice.');
+    'Eight findings that could carry over, firmest first. The rating is for the Aramco Stadium finding, not for how well it would work at AlHamra.',
+    'Based on slides 4 to 30; slide numbers in brackets. “Firm” = seen directly in the posts. “Partial” = seen, but open to another reading. “Early sign” = few cases.',
+    'This section is separate on purpose: slides 4 to 30 describe Aramco Stadium only. The wording is conditional because one venue, seen from outside, cannot prove what will work for another. The last column rates how firmly the posts support the finding at Aramco Stadium. It says nothing about fit: a firm finding there can still be a poor match for AlHamra, and that judgement belongs to Marketing. Three scorecard areas are left out. Channel use: the winning channel changed from post to post, and we have only three clear examples (slide 25), so there is no rule to carry over. Countdown: we found one “almost there” and one “see you tomorrow”, so there is no countdown to learn from. Creators and partners: no labelled partnership was found.');
   const C = { Firm: K.green, Partial: 'B26A00', 'Early sign': K.muted };
   const row = (a, b, c) => [a, b, { text: c, options: { bold: true, color: C[c], align: 'center' } }];
-  table(s, [['What Aramco Stadium showed', 'What it could mean for AlHamra', { text: 'Evidence', options: { align: 'center' } }],
-    row('From May to July, corporate, partner and public news overlapped and no message led (slides 10, 11)', 'When several teams have news at once, agreeing which message leads could keep the story clear.', 'Partial'),
-    row('Voice, venue and distribution changed together in August (8)', 'A new voice alone may not repeat the lift. Filming access and media support belong in the same plan.', 'Partial'),
+  table(s, [['What Aramco Stadium showed', 'What it could mean for AlHamra', { text: 'Evidence at Aramco Stadium', options: { align: 'center' } }],
     row('Attention peaked without a call to sign up (15)', 'A register-interest link could be live before the first interior shots.', 'Firm'),
-    row('A phased opening gave several news moments (4, 19)', 'Preview, first guests and grand opening can each be news, if the labels are clear.', 'Firm'),
-    row('More ideas at opening, fewer likes for each (27)', 'One lead idea a day may serve launch week better than several. Track views alongside likes.', 'Partial'),
-    row('On social, the gate guide and gate finder came after the first match (29)', 'Route, parking, prices and hours could be ready before tickets go on sale.', 'Firm'),
-    row('Culture posts beat a typical post, in a small sample (24)', 'Riyadh moments are worth testing early and in small numbers.', 'Early sign'),
-    row('Very large views brought few likes or bookmarks (28)', 'Reporting paid and organic results apart would keep the headline numbers meaningful.', 'Firm')],
-    { x: X0, y: 1.68, w: W, colW: [5.1, 5.63, 1.3], fontSize: 12, firstBold: false, rowH: [0.42].concat(Array(8).fill(0.56)) });
+    row('A phased opening gave several news moments (4, 19)', 'Preview, first guests and grand opening can each be news, if clearly labelled.', 'Firm'),
+    row('On social, gate guide and gate finder came after the first match (29)', 'Route, parking, prices and hours could be ready before tickets go on sale.', 'Firm'),
+    row('Very large views brought few likes or bookmarks (28)', 'Reporting paid and organic apart would keep the headline numbers meaningful.', 'Firm'),
+    row('From May to July, several kinds of news overlapped and no message led (10, 11)', 'When several teams have news at once, agreeing which message leads could keep the story clear.', 'Partial'),
+    row('Voice, venue and distribution changed together in August (8)', 'A new voice alone may not repeat the lift. Filming access and media support belong in the same plan.', 'Partial'),
+    row('More ideas at opening, fewer likes for each (27)', 'One lead idea a day may serve launch week better than several.', 'Partial'),
+    row('Culture posts beat a typical post, in a small sample (24)', 'Riyadh moments are worth testing early and in small numbers.', 'Early sign')],
+    { x: X0, y: 1.62, w: W, colW: [4.95, 5.63, 1.45], fontSize: 11.5, firstBold: false, rowH: [0.44].concat(Array(8).fill(0.455)) });
+  T(s, [{ text: 'Left out: ', options: { bold: true, color: K.navy } }, { text: 'channel use, because the best channel changed from post to post (three clear examples), and countdown, because only two ideas hinted at one. Neither gives a pattern to carry over.' }], { x: X0, y: 5.82, w: W, h: 0.4, fontSize: 11, color: K.body, valign: 'middle' });
+  TK(s, 'The firmest lessons are practical: a sign-up link, clearly labelled opening steps, early visitor help and separate paid reporting.');
 }
 // ───────────────────────── Considerations
 {
   const s = slide('Implications for SEVEN AlHamra', 'Implications for SEVEN AlHamra  |  What to weigh first', 'What to weigh before applying it to AlHamra',
     'A stadium and an entertainment destination go to market differently, so some lessons will travel better than others.',
-    [{ text: 'Sources: ' }, { text: 'Westfield_Benchmark_Learnings_for_SEVEN_AlHamra.pdf, 18 Dec 2026, page 3 (SEVEN’s followers) and page 15 (posting pace); ' }, { text: 'Arab News, 19 Dec 2025', options: { hyperlink: { url: 'https://www.arabnews.com/sport/riyadh-gears-up-for-grand-opening-of-entertainment-destination-seven-al-hamra-2626876' } } }, { text: ' (AlHamra partners). AlHamra’s opening date was not publicly confirmed in the sources reviewed to 30 Dec 2026.' }],
-    'The Westfield comparison appears only on this slide. Page 15 of the Westfield benchmark counts at least 38 Instagram feed posts by Westfield Jeddah from 10 to 17 December 2026, or at least 4.75 a day, and suggests posting daily through launch week. Over the same eight days Aramco Stadium made 14 Instagram posts, five of them on match day. The two do not conflict: daily presence still looks sensible, and the open question is how many separate ideas a day an audience can take in. Response cannot be compared fairly, because the audiences and events differ. Follower counts: SEVEN from its tracker of 3 December, as used in the Westfield benchmark; Aramco Stadium as captured on 30 December. The questions on the right are the ones the evidence raises but cannot answer from outside.');
-  const c = [['The product is different', 'A stadium has a club, fixtures and national tournaments to draw attention. AlHamra offers visits on any day, licensed brands and a Riyadh audience.', K.blue],
-    ['Level on Instagram, not TikTok', 'SEVEN’s followers against Aramco Stadium’s: Instagram 85.5K and 80.9K, X 46.7K and 32.6K, TikTok 13.4K and 95.8K.', K.teal],
-    ['Launch-week pace: Westfield and Aramco Stadium', 'From 10 to 17 December, Westfield Jeddah made at least 38 Instagram posts and Aramco Stadium 14. Neither proves an ideal number.', K.gold],
+    [{ text: 'Sources: followers from public profiles, read on the dates shown (SEVEN’s X count is from its tracker); Westfield_Benchmark_Learnings_for_SEVEN_AlHamra.pdf, 18 Dec 2026, page 15 (posting pace); ' }, { text: 'Arab News, 19 Dec 2025', options: { hyperlink: { url: 'https://www.arabnews.com/sport/riyadh-gears-up-for-grand-opening-of-entertainment-destination-seven-al-hamra-2626876' } } }, { text: ' (AlHamra partners). AlHamra’s opening date was not publicly confirmed in the sources reviewed to 30 Dec 2026.' }],
+    'The owners and dates are our proposals, to be confirmed or changed by Marketing. We do not know SEVEN’s internal structure, so owners are named by function. AlHamra’s opening date is not public, so the dates are set in January 2027 to hold whichever opening date is chosen; if the internal plan is tighter, they should move earlier. The sign-up page needs to be live before the first interior post, which is why it is settled in the same month as filming access. FOLLOWERS: the Instagram and TikTok accounts were read on 30 December for both. SEVEN’s X count is from the tracker reading of 5 December, because X profiles could not be opened from our environment on 30 December. The Westfield benchmark of 18 December used the tracker readings of 5 December: 85.5K on Instagram and 13.4K on TikTok. Aramco Stadium’s TikTok count was 95.8K in the main capture and 96.0K when read again that evening. PACE: the Westfield comparison appears only on this slide. Page 15 of the Westfield benchmark counts at least 38 Instagram feed posts by Westfield Jeddah from 10 to 17 December 2026, or at least 4.75 a day, and suggests posting daily through launch week. Over the same eight days Aramco Stadium made 14 Instagram posts, five of them on match day. The two do not conflict: daily presence still looks sensible, and the open question is how many separate ideas a day an audience can take in. Response cannot be compared fairly, because the audiences and events differ.');
+  const c = [['The product is different', 'A stadium has a club, fixtures and national tournaments. AlHamra offers visits on any day, licensed brands and a Riyadh audience.', K.blue],
+    ['Followers and date read', '', K.teal],
+    ['Launch pace: Westfield, Aramco Stadium', 'From 10 to 17 December, Westfield Jeddah made at least 38 Instagram posts and Aramco Stadium 14. Neither proves an ideal number.', K.gold],
     ['The evidence has limits', 'One venue, seen from outside. Spend, bookings and the content calendar are not public, and causes are not proven.', K.muted]];
-  c.forEach((e, i) => card(s, X0 + (i % 2) * 3.72, 1.72 + Math.floor(i / 2) * 2.4, 3.57, 2.26, e[0], e[1], { bodySize: 12.5, titleSize: 13.5, titleH: i === 2 ? 0.5 : 0.3, accentColor: e[2] }));
-  rect(s, 8.15, 1.72, 4.53, 4.66, K.white, { name: 'questions panel' }); s.addShape(P.RECTANGLE, { x: 8.15, y: 1.72, w: 4.53, h: 0.06, fill: { color: K.navy }, line: { color: K.navy, width: 0 }, objectName: 'card accent' });
-  T(s, 'Questions worth settling early', { x: 8.35, y: 1.92, w: 4.15, h: 0.32, fontSize: 15, bold: true, color: K.navy });
-  ['Which message leads when corporate, partner and public news land in the same week?', 'From when can the inside be filmed, and who approves it?', 'Where will a sign-up link lead, and who will use the list?', 'When will route, prices and hours be final, relative to ticket sales?', 'What needs partner approval, including playful or AI-assisted ideas?', 'How will paid and organic results be reported apart from day one?'].forEach((q, i) => {
-    const y = 2.38 + i * 0.65; s.addShape(P.OVAL, { x: 8.35, y: y + 0.04, w: 0.3, h: 0.3, fill: { color: K.teal }, line: { color: K.teal }, objectName: 'question number' });
-    T(s, String(i + 1), { x: 8.35, y: y + 0.04, w: 0.3, h: 0.3, fontSize: 10, bold: true, color: K.white, align: 'center', valign: 'middle' }); T(s, q, { x: 8.78, y, w: 3.75, h: 0.58, fontSize: 12.5, color: K.ink }); });
+  c.forEach((e, i) => card(s, X0 + (i % 2) * 2.98, 1.66 + Math.floor(i / 2) * 2.29, 2.86, 2.17, e[0], e[1], { bodySize: 11.5, titleSize: 13, titleH: i === 2 ? 0.48 : 0.28, accentColor: e[2] }));
+  const D = (n, d) => [{ text: n, options: { bold: true, breakLine: true } }, { text: d, options: { fontSize: 9.5, color: K.muted } }];
+  table(s, [['', 'SEVEN', 'Aramco'], ['Instagram', { text: D('87.5K', '30 Dec') }, { text: D('80.9K', '30 Dec') }], ['X', { text: D('46.7K', '5 Dec') }, { text: D('32.6K', '30 Dec') }], ['TikTok', { text: D('17.4K', '30 Dec') }, { text: D('95.8K', '30 Dec') }]],
+    { x: X0 + 3.1, y: 2.2, w: 2.62, colW: [1.0, 0.81, 0.81], fontSize: 11, rowH: [0.28, 0.41, 0.41, 0.41] });
+  const px = 6.72, pw = 5.96;
+  T(s, 'Three decisions to settle first', { x: px, y: 1.62, w: pw, h: 0.3, fontSize: 14, bold: true, color: K.blue });
+  table(s, [['Decision', 'Proposed owner', 'Proposed date'],
+    ['Name one lead message for each month to opening, and who decides when news clashes', 'Marketing, with Corporate Communications', '14 Jan 2027'],
+    ['Set the first day for filming inside, and one person to approve it', 'Project and operations team, with Marketing', '14 Jan 2027'],
+    ['Choose the sign-up page and who runs the list, so it is live before the first interior post', 'Marketing, with the digital or CRM team', '21 Jan 2027']],
+    { x: px, y: 1.98, w: pw, colW: [2.92, 1.7, 1.34], fontSize: 11.5, firstBold: false, rowH: [0.36, 0.68, 0.68, 0.68] });
+  rect(s, px, 4.68, pw, 1.43, K.white, { name: 'questions panel' }); s.addShape(P.RECTANGLE, { x: px, y: 4.68, w: pw, h: 0.05, fill: { color: K.navy }, line: { color: K.navy, width: 0 }, objectName: 'card accent' });
+  T(s, 'Questions still open', { x: px + 0.18, y: 4.78, w: pw - 0.3, h: 0.28, fontSize: 13, bold: true, color: K.navy });
+  T(s, ['When will route, prices and hours be final, relative to ticket sales?', 'What needs partner approval, including playful or AI-assisted ideas?', 'How will paid and organic results be reported apart from day one?'].map(q => ({ text: q, options: { bullet: { indent: 12 }, paraSpaceAfter: 4 } })), { x: px + 0.18, y: 5.08, w: pw - 0.36, h: 0.98, fontSize: 12, color: K.ink, valign: 'top' });
+  TK(s, 'Settle the lead message, filming access and the sign-up page first. Owners and dates are proposals for Marketing to confirm.');
 }
 // ───────────────────────── 18 Method
 {
   const s = slide('Appendix', 'Appendix  |  Method, limits and measurement', 'How the numbers were built, and what to measure from day one',
-    'Public data leaves gaps that only the account owner can fill. The six measures below would close them.',
-    'Workbook: Aramco_Stadium_Post_Register_and_Analysis.xlsx. Phase dates can be changed in its sheet “Phases”.',
-    'Figures here differ in places from the first version of this benchmark because the raw files were recounted. The differences are listed line by line in the workbook sheet “V1 check”. Agreement between the two readings, corrected for chance (Cohen’s kappa), is 0.83 for messages and 0.74 for types. The split between “tell” and “show” is the softest part. A spot check of 20 to 30 captions by a person, using the sheet “Ideas in order”, would be worthwhile. Timing and response moved together: the data shows what coincided with the lift, not what caused it. The six measures each answer a question this assessment had to leave open: whether the audience grew or the content improved, which posts sent people to a page, who was interested before tickets existed, what turned into visits, what people wanted to keep, and what was bought rather than earned. They only work if tracking starts with the first post, because most of them cannot be rebuilt later.');
+    'Public data leaves gaps that only the account owner can fill. The six measures below would close them for AlHamra.',
+    'Workbook: Aramco_Stadium_Post_Register_and_Analysis.xlsx. Phase dates can be changed in its sheet “Phases”; follower counts and dates read are in “Accounts”. Owners are proposals, named by function.',
+    'Figures here differ in places from the first version of this benchmark because the raw files were recounted. The differences are listed line by line in the workbook sheet “V1 check”. Agreement between the two readings, corrected for chance (Cohen’s kappa), is 0.83 for messages and 0.74 for types. The split between “tell” and “show” is the softest part. A spot check of 20 to 30 captions by a person, using the sheet “Ideas in order”, would be worthwhile. Timing and response moved together: the data shows what coincided with the lift, not what caused it. The six measures each answer a question this assessment had to leave open: whether the audience grew or the content improved, which posts sent people to a page, who was interested before tickets existed, what turned into visits, what people wanted to keep, and what was bought rather than earned. They only work if tracking starts with the first post, because most of them cannot be rebuilt later. OWNERS for AlHamra are our proposal. Marketing would own four outright: follower growth, link clicks, saves, and paid against organic. Sign-ups would be shared with whoever runs the digital or CRM list. Bookings would belong to the ticketing or commercial team, with Marketing supplying the source of each visit.');
   const o = (c) => ({ bodySize: 11.5, titleSize: 13.5, titleH: 0.28, accentColor: c });
-  card(s, X0, 1.66, 3.88, 2.72, 'How it was built', ['569 posts: X 263, Instagram 233, TikTok 73, from 11 Dec 2024 to 29 Dec 2026. One later post, of 30 Dec, is noted but not counted.', '222 separate ideas, after leaving out 16 reposts and 13 posts with no caption.', 'Medians throughout. The four phases are our reading of the timeline, tested on slide 11.'], o(K.blue));
+  card(s, X0, 1.66, 3.88, 2.72, 'How it was built', ['569 posts: X 263, Instagram 233, TikTok 73, from 11 Dec 2024 to 29 Dec 2026. One later post, of 30 Dec, is noted but not counted.', '222 separate ideas, after leaving out 16 reposts and 13 posts with no caption.', 'Medians throughout. The four phases are our reading of the timeline, tested on slides 11 and 34.'], o(K.blue));
   card(s, X0 + 4.075, 1.66, 3.88, 2.72, 'What we checked', ['Instagram followers, post count and 11 stills: they match, within rounding or a few likes.', 'Messages and types were labelled twice by AI readers, the second time blind. They agree on 85% and 82%.', 'Venue facts against press and official pages, mostly read as search extracts.'], o(K.teal));
-  card(s, X0 + 8.15, 1.66, 3.88, 2.72, 'What we cannot say', ['Likes are missing for 22 TikTok videos, 14 X posts and one Instagram post; bookmarks for 55 of 247 original X posts.', 'Follower history, paid spend, bookings and the content calendar are not public.', 'Text inside images, videos or Stories, and LinkedIn and Facebook results, are not covered.'], o(K.red));
-  T(s, 'What to measure from day one', { x: X0, y: 4.52, w: W, h: 0.3, fontSize: 14, bold: true, color: K.blue });
-  const m = [['Follower growth', 'Daily, by channel. Separates a growing audience from better content.'], ['Link clicks', 'Tagged links on every post. Shows which posts send people on.'], ['Sign-ups', 'By source and date. Shows interest before tickets exist.'], ['Bookings', 'By source and booking date. Connects posts with visits.'], ['Saves', 'Per post and per 1,000 views. Shows what people want to keep.'], ['Paid vs organic', 'Views, response and cost kept apart. Shows what was bought.']];
+  card(s, X0 + 8.15, 1.66, 3.88, 2.72, 'What we cannot say', ['Likes are missing for 22 TikTok videos, 14 X posts and one Instagram post; bookmarks for 55 of 247 original X posts.', 'Followers were read on one day only (30 Dec 2026), so growth is unknown. Paid spend, bookings and the content calendar are not public.', 'Text inside images, videos or Stories, and LinkedIn and Facebook results, are not covered.'], o(K.red));
+  T(s, 'What to measure from day one, and who would own it for AlHamra (proposed)', { x: X0, y: 4.52, w: W, h: 0.3, fontSize: 14, bold: true, color: K.blue });
+  const m = [['Follower growth', 'Daily, by channel. Separates a growing audience from better content.', 'Marketing'], ['Link clicks', 'Tagged links on every post. Shows which posts send people on.', 'Marketing'], ['Sign-ups', 'By source and date. Shows interest before tickets exist.', 'Marketing, with digital or CRM'], ['Bookings', 'By source and booking date. Connects posts with visits.', 'Ticketing; Marketing gives source'], ['Saves', 'Per post and per 1,000 views. Shows what people want to keep.', 'Marketing'], ['Paid vs organic', 'Views, response and cost kept apart. Shows what was bought.', 'Marketing']];
   const mw = 1.88, g = (W - 6 * mw) / 5;
   m.forEach((e, i) => { const x = X0 + i * (mw + g); rect(s, x, 4.9, mw, 1.72, K.white, { name: 'measure card' }); s.addShape(P.RECTANGLE, { x, y: 4.9, w: mw, h: 0.05, fill: { color: K.gold }, line: { color: K.gold, width: 0 }, objectName: 'card accent' });
-    T(s, e[0], { x: x + 0.12, y: 5.04, w: mw - 0.2, h: 0.28, fontSize: 12.5, bold: true, color: K.navy }); T(s, e[1], { x: x + 0.12, y: 5.36, w: mw - 0.22, h: 1.2, fontSize: 11, color: K.body }); });
+    T(s, e[0], { x: x + 0.12, y: 5.04, w: mw - 0.2, h: 0.28, fontSize: 12.5, bold: true, color: K.navy }); T(s, e[1], { x: x + 0.12, y: 5.33, w: mw - 0.2, h: 0.8, fontSize: 10.5, color: K.body });
+    T(s, [{ text: 'Owner: ', options: { color: K.muted } }, { text: e[2], options: { bold: true, color: K.blue } }], { x: x + 0.12, y: 6.17, w: mw - 0.2, h: 0.4, fontSize: 10.5, valign: 'middle' }); });
+}
+// ───────────────────────── Boundary table
+{
+  const s = slide('Appendix', 'Appendix  |  Phase boundary test', 'How the message shares move when a phase starts or ends elsewhere',
+    'Each row moves one boundary and counts the ideas again. The highlighted row uses the dates in this assessment.',
+    'Source: workbook sheets “Phases” (dates) and “Boundary test” (tables A to C, and E for both dates moved). Shares are of post ideas, 222 in total. Shifts are in weeks.',
+    'This is the full table behind slide 11. The first block moves the end of the first phase. The second and third blocks move the start and the end of the second phase, one at a time. When both dates of the second phase move by up to four weeks each, in one-week steps, the largest message holds between 18% and 25%. When the second phase ends six weeks earlier or more, “Building it well” becomes its largest message again. The workbook holds the same tables as live formulas, so any other date can be tried.');
+  const H = (x) => ({ text: x, options: { align: 'center' } }), hl = { fill: { color: K.goldBg }, bold: true };
+  const rows = BTAB.map((r) => r.map((v, j) => ({ text: v, options: Object.assign({ align: j === 4 || j === 7 ? 'left' : 'center' }, r[0] === '0' ? hl : {}) })));
+  table(s, [[H('Shift'), H('First phase ends'), H('Building it well'), H('Second phase starts'), 'Largest message', H('Share'), H('Second phase ends'), 'Largest message', H('Share')]].concat(rows),
+    { x: X0, y: 1.66, w: W, colW: [0.85, 1.35, 1.2, 1.45, 1.83, 0.8, 1.45, 2.3, 0.8], fontSize: 11.5, firstBold: false, rowH: [0.46].concat(Array(11).fill(0.365)) });
+  TK(s, 'The first phase holds at 44–46% for shifts of up to 12 weeks. “Building it well” leads the second unless it runs past late June.');
 }
 // ───────────────────────── 19 Sources
 {
