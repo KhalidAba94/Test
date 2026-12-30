@@ -112,7 +112,7 @@ const ST = {"msg": {"World stage": [13, 13, 0, 4], "Building it well": [44, 17, 
 const PC = [K.navy, K.blue, K.teal, K.gold];
 const PN = ['1  Build', '2  Name and organise', '3  Show', '4  Open'], PD = ['Dec 2024 – Nov 2025', 'Dec 2025 – Jul 2026', 'Aug – Oct 2026', 'Nov – Dec 2026'];
 const REG = 'Source: post register, 222 separate ideas from 540 captioned original posts on X, Instagram and TikTok, 11 Dec 2024 to 29 Dec 2026.';
-const GATE = 'https://x.com/aramcostadium/status/2138319399878893604', GATE_READ = 'Supplied link';
+const GATE = 'https://x.com/aramcostadium/status/2138319399878893604', GATE_READ = 'Opened';
 const BT = { build: [.44, .46, .46, .45, .44, .45, .45, .45, .45], start: [.21, .20, .20, .22, .22, .23, .20, .20, .20], end: [.28, .22, .22, .22, .22, .23, .24, .22, .21] };
 // ───────────────────────── 1 Cover
 {
@@ -134,7 +134,7 @@ const BT = { build: [.44, .46, .46, .45, .44, .45, .45, .45, .45], start: [.21, 
   const rows = [
     ['One message led until April, none from May to July', '“Building it well” held 44% of ideas in the first phase, and 44–46% if its end moves by up to eight weeks. The second phase’s 22% is less firm: 18–25% within four weeks, 28% if it ends eight weeks earlier. Building still led until April (9 of 22 ideas); the scatter sits in May to July.'],
     ['The lift came in August, when three things changed at once', 'Instagram’s monthly median stayed under 215 likes from May to July, then reached 830 in August. A short local voice, a venue ready to film and about 21 times more views per X post came together. That jump suggests paid promotion, which is not confirmed. The voice cannot take the credit alone.'],
-    ['Attention peaked with nothing to sign up for', 'From August to October, the months of highest response, no caption asked people to register, book or follow a link. The first call to book a visit came on 2 November.'],
+    ['Attention peaked without a call to sign up', 'From August to October, the months of highest response, no caption asked people to register, book or follow a link. The first call to book a visit came on 2 November. The website has a newsletter form, but no caption mentions it.'],
     ['The venue opened in steps, with loose days in between', 'Tours, an invited friendly, a lower-tier match, then an official opening expected in January 2027. Only the tours were teased, launched and then repeated. Between events, the daily order of messages looked like a shuffle.'],
     ['Opening brought more ideas and fewer likes for each', 'Ideas rose from about 15 to 27 a month; the median Instagram post fell from 1,193 to 609 likes. On X, views per post fell by 84% while likes and bookmarks per view rose, so the drop there was in views.'],
     ['Large view counts did not mean large response', 'Eight X posts hold 81% of X views. Five are the account’s own: they hold 74% of own-post views, but only 10% of likes and 13% of bookmarks.'],
@@ -196,7 +196,7 @@ const BT = { build: [.44, .46, .46, .45, .44, .45, .45, .45, .45], start: [.21, 
 {
   const s = slide('The go-to-market', 'The go-to-market  |  What was on offer', 'People could win, register or book, except when attention peaked',
     'A giveaway and a business campaign came first. Then no offer appeared in captions from mid-July until the tours in November.',
-    'Sources: Aramco Stadium posts; official tour page (dates and prices, read as a search extract). Partnership leads, bookings and revenue are not public.',
+    'Sources: Aramco Stadium posts; official tour page (dates and prices), read 30 Dec. Partnership leads, bookings and revenue are not public.',
     'The business campaign in June and July ran on X and LinkedIn in Arabic and English and drew few likes, 13 to 102 per X post. That is normal for lead generation and should not be read as failure; lead numbers are not public. Tours: the 6 November post image says tour tickets had sold out and dates were added. On 22 November the account said booking had reopened.');
   table(s, [['When', 'Offer', 'Where it sent people', 'What was visible'],
     ['28 May', 'Repost to win a private visit', 'X post; winners named 4 Jun', '188 likes, 48 replies on X'],
@@ -354,7 +354,7 @@ phase(1, 'Name and organise: many stories, no clear lead', 'Identity, company, t
   [['What carried it', 'Building it well led until April (9 of 22 ideas). From May to July nothing did: the largest message had 8 of 32. Across the whole phase the largest held 22%.'], ['How it was paced', 'By news. The identity reveal was followed by 28 quiet days. On 11 March, four building ideas appeared on one day.'], ['Where the thread slipped', 'The new line, “One destination, endless experiences”, sits in the captions of two ideas (26 December, 5 February). A reworked English version followed in July.']],
   'Building still led until April. From May, identity, tournament, partner and visit news took turns, and none stayed for long.',
   'This is the phase where the flow looks most scattered. The word “endless experiences” returns once more in a caption on 8 August. The line may also have appeared inside videos or images, which we did not transcribe. The partner and hospitality posts of 15 and 17 June and 9 and 13 July ran on X (and LinkedIn), not on Instagram. The “grand opening” hint on 12 July came five months before the first match; the official opening is expected in January 2027.');
-phase(2, 'Show: a new voice, with nothing yet to sign up for', 'Each week something else was ready, told in about four words.',
+phase(2, 'Show: a new voice, without a call to sign up', 'Each week something else was ready, told in about four words.',
   [['4 Aug', '“We turn its summer into winter.”', 'What is ready'], ['11–16 Aug', '“Choose your seat with your eyes closed.” Then two posts on fast Wi-Fi.', 'What is ready'], ['17–20 Aug', '“We installed everything, what is left?” Then: “Our pitch is ready.”', 'What is ready'], ['26 Aug – 6 Sep', '“What does a stadium mean?” Then the sign goes up.', 'More than a stadium'], ['23 Sep – 6 Oct', 'National Day, the cold season, and the Gulf Cup win.', 'One of us'], ['18 Oct', '“Who is coming today?” By night: “You lit up the place.”', 'Game on']],
   [['What carried it', 'What is ready held 36% of ideas: cooling, seats, Wi-Fi, pitch, sign, parking. One benefit at a time, with local life in between (16%).'], ['How it was paced', 'Fifteen ideas a month with no fixed day. Questions and hints reached 23% of ideas, the most of any phase, and were sometimes answered within days.'], ['Where the thread slipped', 'Response was at its highest, and no caption asked people to register, book or follow a link. The first call to book a visit came on 2 November.']],
   'The highest response of the two years came in the phase whose captions carried no link and no call to book.',
@@ -552,19 +552,20 @@ phase(3, 'Open: well scripted around events, loose in between', 'Tours and match
 {
   const s = slide('Launch and audience', 'Launch and audience  |  Service', 'People asked how to get in; a guide and a tool came after the first match',
     'A simple question started the biggest conversation on X. On social, practical answers arrived close to, or after, the first match.',
-    [{ text: 'Source: post register; visible comments in 11 stills. Signed out, only a few comments show per post, so replies may exist that we could not see. Comments paraphrased; one is from the first benchmark. The data stops at 29 Dec: the ' }, { text: '30 Dec post', options: { hyperlink: { url: GATE } } }, { text: ' is noted here but not counted in any figure.' }],
-    'The 1 November post asked “Want to visit our stadium before everyone?” and booking opened the next day. The visitor video went up at 10:28 on 11 December; kick-off was listed as 14:40. The full gate guide followed on 29 December and drew 404 bookmarks on X, 1.9 for every 1,000 views against a typical 0.39, a sign that people wanted to keep it. On 30 December at 20:00 Saudi time the account posted a gates challenge: a web app where fans pick their neighbourhood and see their gate and route. It is the first post in the set that answers a practical matchday question with a tool. The time comes from the post ID. We could not open the post from our environment, so the description is the reviewer’s. It came after the data was captured, so its response is not measured. No account reply appears in the comments visible in the stills, but we cannot prove none exists. We did not check what the website offered visitors before the match.');
+    [{ text: 'Source: post register; visible comments in 11 stills, paraphrased (one from the first benchmark; replies may exist that we could not see); aramcostadium.com, read 30 Dec. The data stops at 29 Dec: the ' }, { text: '30 Dec post', options: { hyperlink: { url: GATE } } }, { text: ' is noted here but not counted in any figure.' }],
+    'The 1 November post asked “Want to visit our stadium before everyone?” and booking opened the next day. The visitor video went up at 10:28 on 11 December; kick-off was listed as 14:40. The full gate guide followed on 29 December and drew 404 bookmarks on X, 1.9 for every 1,000 views against a typical 0.39, a sign that people wanted to keep it. On 30 December at 20:00 Saudi time the account posted a gates challenge: a web app where fans pick their neighbourhood and see their gate and route. It is the first post in the set that answers a practical matchday question with a tool. We read the post itself: “Booked your ticket? The gates challenge helps you know which gate to enter from. Try it here.” The detail about neighbourhoods and routes was supplied with the link; we did not open the app. It came after the data was captured, so its response is not measured. No account reply appears in the comments visible in the stills, but we cannot prove none exists. The website, checked on 30 December, was ahead of social. Its tour page links to a map with drop-off and parking (file dated 12 November), a list of prohibited items (file dated 9 November), rules and an FAQ. The separate Plan Visit page had a title and no content, and no Arabic version. File dates are the ones the server reports, so earlier versions may have existed.');
   rect(s, X0, 1.72, 3.7, 4.42, K.white, { name: 'conversation card' });
   s.addImage({ path: A + 'tours.jpg', x: X0 + 0.72, y: 1.86, w: 2.26, h: 2.83, altText: 'Instagram image announcing that tour tickets sold out and dates were extended' });
   T(s, '“Tour tickets sold out, but we extended them for you”', { x: X0 + 0.2, y: 4.8, w: 3.3, h: 0.5, fontSize: 12.5, bold: true, color: K.navy }); T(s, 'Instagram, 6 November: 1,661 likes, 57 comments', { x: X0 + 0.2, y: 5.38, w: 3.3, h: 0.5, fontSize: 11, color: K.muted });
-  card(s, 4.55, 1.72, 3.55, 4.42, 'What people said', ['How do I get in, and do I need to book?', 'Tour prices feel high.', 'I found no tickets for any day.', 'I would love to watch a match there.', 'Pride: a world-class stadium for the Eastern Province.'].map(t => ({ text: t, options: { bullet: { indent: 12 } } })), { bodySize: 13.5, titleH: 0.36, accentColor: K.teal });
+  card(s, 4.55, 1.72, 3.55, 2.72, 'What people said', ['How do I get in, and do I need to book?', 'Tour prices feel high.', 'I found no tickets for any day.', 'I would love to watch a match there.', 'Pride: a world-class stadium for the Eastern Province.'].map(t => ({ text: t, options: { bullet: { indent: 12 } } })), { bodySize: 13, titleH: 0.34, accentColor: K.teal });
+  card(s, 4.55, 4.56, 3.55, 1.58, 'On the website', 'The tour page links to a parking and drop-off map dated 12 Nov. The separate Plan Visit page was empty on 30 Dec.', { bodySize: 12.5, titleSize: 13.5, titleH: 0.3, accentColor: K.blue });
   const D = (d) => ({ text: d + ': ', options: { bold: true, color: K.blue, breakLine: false } });
   card(s, 8.3, 1.72, 4.38, 4.42, 'When answers came', [
     D('1 Nov'), { text: '“Want to visit before everyone?” draws 659 replies on X.' }, D('2 Nov'), { text: 'booking opens.' },
     D('11 Dec, 10:28'), { text: 'visitor video, about four hours before kick-off.' },
     D('29 Dec'), { text: 'full guide to the gates, 18 days after the first match. 1,277 likes and 404 bookmarks on X.' },
     D('30 Dec'), { text: 'the “gates challenge”, a web app: pick your neighbourhood, see your gate and route. The first matchday answer in the form of a tool.' }], { bodySize: 13, titleH: 0.36, accentColor: K.gold });
-  TK(s, 'Practical help followed the questions. It moved from a video to a guide to a tool within three weeks of the first match.');
+  TK(s, 'On social, practical help followed the questions. It moved from a video to a guide to a tool within three weeks of the first match.');
 }
 // ───────────────────────── 15 Scorecard
 {
@@ -578,12 +579,12 @@ phase(3, 'Open: well scripted around events, loose in between', 'Tours and match
     row('Phased opening', 'Strong', 'Tours, test match, lower tier, then official opening. Each step was news in its own right.'),
     row('Brand voice', 'Strong', 'Short, local and consistent from August; 74% to 82% of captions at six words or fewer. Rates the voice, not its effect.'),
     row('Local relevance', 'Good', 'Six of seven culture ideas beat a typical post. Small sample: 4.5 times over 16 posts, 3.9 without the game parody.'),
-    row('Booking path', 'Good', 'Own pages and webook from November, but no sign-up link at the August–October peak.'),
+    row('Booking path', 'Good', 'Own pages and webook from November, but no sign-up link in captions at the August–October peak.'),
     row('Message flow', 'Mixed', 'One of three hand-offs between phases was both signalled and followed through.'),
     row('Channel use', 'Mixed', 'Mostly the same post everywhere, although winners differed by channel. YouTube is empty.'),
     row('Countdown', 'Mixed', 'One “almost there” (1 Dec) and one “see you tomorrow” (10 Dec); no dated series found.'),
     row('Launch-week pacing', 'Mixed', 'At least seven ideas on the first match day. Likes per post halved across the opening weeks; on X, views fell too.'),
-    row('Visitor information', 'Mixed', 'Late, then better: video four hours before the first match, gate guide on 29 Dec, gate-finder app on 30 Dec.'),
+    row('Visitor information', 'Mixed', 'Late on social, then better: video four hours before the first match, gate guide on 29 Dec, gate-finder app on 30 Dec. The website’s tour page links to a map dated 12 Nov.'),
     row('Creators and partners', 'Not visible', 'No labelled partnership found; some fan, player and event interviews.')],
     { x: X0, y: 1.68, w: W, colW: [2.5, 1.5, 8.03], fontSize: 12, rowH: 0.45 });
 }
@@ -592,16 +593,16 @@ phase(3, 'Open: well scripted around events, loose in between', 'Tours and match
   const s = slide('Implications for SEVEN AlHamra', 'Implications for SEVEN AlHamra  |  What it could mean', 'What the evidence could mean for SEVEN AlHamra',
     'One implication for each main finding, with how firmly the evidence supports it. For Marketing to weigh.',
     'Based on slides 4 to 30. “Firm” = seen directly in the posts. “Partial” = seen, but open to another reading. “Early sign” = few cases.',
-    'This section is separate on purpose: slides 4 to 30 describe Aramco Stadium only. The wording is conditional because one venue, seen from outside, cannot prove what will work for another. The strongest evidence concerns timing and gaps, such as the missing sign-up link and the late visitor guide. The weakest concerns causes, above all the effect of the voice.');
+    'This section is separate on purpose: slides 4 to 30 describe Aramco Stadium only. The wording is conditional because one venue, seen from outside, cannot prove what will work for another. The strongest evidence concerns timing and gaps, such as the missing sign-up link in captions and the late visitor guide on social. The weakest concerns causes, above all the effect of the voice.');
   const C = { Firm: K.green, Partial: 'B26A00', 'Early sign': K.muted };
   const row = (a, b, c) => [a, b, { text: c, options: { bold: true, color: C[c], align: 'center' } }];
   table(s, [['What Aramco Stadium showed', 'What it could mean for AlHamra', { text: 'Evidence', options: { align: 'center' } }],
     row('From May to July, corporate, partner and public news overlapped and no message led (slides 10, 11)', 'When several teams have news at once, agreeing which message leads could keep the story clear.', 'Partial'),
     row('Voice, venue and distribution changed together in August (8)', 'A new voice alone may not repeat the lift. Filming access and media support belong in the same plan.', 'Partial'),
-    row('Attention peaked with nothing to sign up for (15)', 'A register-interest link could be live before the first interior shots.', 'Firm'),
+    row('Attention peaked without a call to sign up (15)', 'A register-interest link could be live before the first interior shots.', 'Firm'),
     row('A phased opening gave several news moments (4, 19)', 'Preview, first guests and grand opening can each be news, if the labels are clear.', 'Firm'),
     row('More ideas at opening, fewer likes for each (27)', 'One lead idea a day may serve launch week better than several. Track views alongside likes.', 'Partial'),
-    row('The gate guide and gate finder came after the first match (29)', 'Route, parking, prices and hours could be ready before tickets go on sale.', 'Firm'),
+    row('On social, the gate guide and gate finder came after the first match (29)', 'Route, parking, prices and hours could be ready before tickets go on sale.', 'Firm'),
     row('Culture posts beat a typical post, in a small sample (24)', 'Riyadh moments are worth testing early and in small numbers.', 'Early sign'),
     row('Very large views brought few likes or bookmarks (28)', 'Reporting paid and organic results apart would keep the headline numbers meaningful.', 'Firm')],
     { x: X0, y: 1.68, w: W, colW: [5.1, 5.63, 1.3], fontSize: 12, firstBold: false, rowH: [0.42].concat(Array(8).fill(0.56)) });
@@ -642,7 +643,7 @@ phase(3, 'Open: well scripted around events, loose in between', 'Tours and match
 // ───────────────────────── 19 Sources
 {
   const s = slide('Appendix', 'Appendix  |  Sources', 'Outside sources for venue and market facts',
-    'Links are live in both files. “Extract” means read through search results, not opened in full.', 'Post-level links are in the workbook, sheet “Posts”.', 'Single-source facts, such as attendance, are kept to the notes and marked there.');
+    'Links are live in both files. “Opened” means we read the page. “Extract” means read through search results.', 'Post-level links are in the workbook, sheet “Posts”.', 'Single-source facts, such as attendance, are kept to the notes and marked there.');
   const L = (t, u) => ({ text: t, options: { hyperlink: { url: u }, color: K.blue } });
   table(s, [['Fact', 'Source', 'Read as'],
     ['Construction complete, 9 Dec 2026; phased attendance', L('Saudi Press Agency', 'https://www.spa.gov.sa/en/N2747363'), 'Extract'],
@@ -650,7 +651,7 @@ phase(3, 'Open: well scripted around events, loose in between', 'Tours and match
     ['Official opening expected January 2027', L('Populous, the stadium’s architect', 'https://populous.com/article/aramco-stadium-completes-as-first-new-venue-in-saudi-arabias-2034-fifa-world-cup-programme'), 'Extract'],
     ['First official match, 11 Dec 2026', L('beIN Sports', 'https://www.beinsports.com/en-us/soccer/articles/saudi-arabia-inaugurates-aramco-stadium-first-venue-for-the-2034-world-cup-2026-12-11'), 'Extract'],
     ['Asian Cup sponsorship and stadium name, 6 May 2026', L('Inside World Football', 'https://www.insideworldfootball.com/2026/05/06/aramco-fuels-asian-cup-2027-sponsorship-roster-takes-new-al-khobar-stadium-naming-rights/'), 'Extract'],
-    ['Tour dates and prices', L('Aramco Stadium website', 'https://www.aramcostadium.com/en/events-and-tickets/events/2026/the-aramco-stadium-tour'), 'Extract'],
+    ['Tour dates, prices and visitor map', L('Aramco Stadium website', 'https://www.aramcostadium.com/en/events-and-tickets/the-aramco-stadium-tour'), 'Opened'],
     ['Construction start announced, July 2024', L('Sabq', 'https://sabq.org/article/yJBwhRf'), 'Extract'],
     ['Gate-finder post, 30 Dec 2026 (after the data)', L('Aramco Stadium on X', 'https://x.com/aramcostadium/status/2138319399878893604'), GATE_READ]],
     { x: X0, y: 1.72, w: W, colW: [5.6, 4.83, 1.6], fontSize: 12, rowH: 0.47 });
