@@ -129,7 +129,7 @@ const chartText = { catAxisLabelFontFace: '+mn-lt', valAxisLabelFontFace: '+mn-l
   const rows = [
     ['The lift came in August, not with the big announcements', 'After the May sponsorship news and the June TikTok launch, the median Instagram post stayed near 140 likes. In August to October it reached 1,193.', 'Switch to a playful voice when AlHamra can be shown, whatever the corporate calendar says.'],
     ['Local life travelled further than venue news', 'Posts on winter, rain and late nights earned 4.5 times the likes of a typical post. Teasers earned no more than a typical post.', 'Give AlHamra a Riyadh voice: weekends, school breaks, family plans. Teasers can support it.'],
-    ['Opening nearly doubled the ideas and halved the response', 'Separate post ideas rose from about 15 to 28 a month. The median Instagram post fell from 1,193 to 609 likes, and the median X post from 857 to 275.', 'In launch week, give each day one lead post and let everything else support it.'],
+    ['Opening nearly doubled the ideas and halved the response', 'Separate post ideas rose from about 15 to 27 a month. The median Instagram post fell from 1,193 to 609 likes, and the median X post from 857 to 275.', 'In launch week, give each day one lead post and let everything else support it.'],
     ['The venue opened in steps, each with an offer', 'Paid tours, an invited friendly, a lower-tier first match, then an official opening expected in January 2027.', 'Separate preview, first guests and grand opening, and give each its own booking link.'],
     ['Large view counts did not mean large response', 'Eight X posts hold 81% of the views on the account’s X page, with a tenth or less of the usual likes per view.', 'Report paid and organic results apart, and judge launches by replies, saves and bookings.'],
   ];
@@ -204,7 +204,7 @@ const chartText = { catAxisLabelFontFace: '+mn-lt', valAxisLabelFontFace: '+mn-l
     ['LinkedIn', 'Listed from May 2026', 'Not captured', '24 listed', 'Not captured', '–', 'Partnerships, visits, company news'],
     ['YouTube', 'No videos', 'Not captured', '0', '–', '–', 'Channel reserved, not used']],
     { x: X0, y: 1.72, w: W, colW: [1.25, 1.75, 1.35, 1.2, 1.65, 1.75, 3.08], fontSize: 12.5, rowH: [0.62, 0.5, 0.5, 0.5, 0.5, 0.5] });
-  card(s, X0, 5.02, 5.92, 1.12, null, [{ text: 'One idea, three posts. ', options: { bold: true, color: K.navy, breakLine: false } }, { text: 'From August, 57 of 100 ideas ran on Instagram, X and TikTok alike.' }], { bodySize: 12.5 });
+  card(s, X0, 5.02, 5.92, 1.12, null, [{ text: 'One idea, three posts. ', options: { bold: true, color: K.navy, breakLine: false } }, { text: 'From August, 59 of 97 ideas ran on Instagram, X and TikTok alike.' }], { bodySize: 12.5 });
   card(s, X0 + 6.11, 5.02, 5.92, 1.12, null, [{ text: 'TikTok leans on one video. ', options: { bold: true, color: K.navy, breakLine: false } }, { text: 'Its August Wi-Fi clip (180.9K likes) is 42% of the account’s 427.9K likes to date.' }], { bodySize: 12.5 });
   SO(s, 'Compare channels by yield per follower before moving effort. Reserve every channel name, and open each one once it has a plan.');
 }
@@ -232,7 +232,7 @@ const chartText = { catAxisLabelFontFace: '+mn-lt', valAxisLabelFontFace: '+mn-l
     'Why not credit the voice alone? Short captions were already 39% of Instagram posts in May to July with little effect. Within August to October, short Instagram captions had a median of 1,225 likes against 706 for longer ones. Within November and December the order reversed, 609 against 727. On X, views per post rose about 19 times between May–July and August–October while likes per 1,000 views stayed at 3.2. More people saw the posts; they did not like them more readily. The cause of the extra views (paid support, the algorithm, new followers) cannot be seen from public data.');
   table(s, [['Median per post', 'Dec 2024 – Apr 2026', 'May – Jul 2026', 'Aug – Oct 2026', 'Nov – Dec 2026'],
     ['Instagram likes', '99', '139', '1,193', '609'], ['X likes', '39', '47', '857', '275'], ['X views', '13,375', '12,539', '240,146', '38,066'], ['X likes per 1,000 views', '2.6', '3.2', '3.2', '5.4'], ['Instagram comments', '2', '2', '23', '14'],
-    ['Short Instagram captions', '2%', '39%', '74%', '82%'], ['English-only posts', '29%', '27%', '0%', '0%'], ['New ideas a month', '6', '13', '15', '28']],
+    ['Short Instagram captions', '2%', '39%', '74%', '82%'], ['English-only posts', '29%', '27%', '0%', '0%'], ['New ideas a month', '5', '10', '15', '27']],
     { x: X0, y: 1.72, w: 7.75, colW: [2.15, 1.5, 1.3, 1.4, 1.4], fontSize: 12, rowH: 0.48, hlCol: 3 });
   card(s, 8.65, 1.72, 4.03, 1.36, 'Voice', 'Short colloquial Arabic replaced long bilingual notices. English-only twins stopped after 20 July.', { bodySize: 12, titleH: 0.3 });
   card(s, 8.65, 3.2, 4.03, 1.36, 'Venue', 'Seats were in, the pitch was laid in August and the sign went up in September. There was something to show.', { bodySize: 12, titleH: 0.3, accentColor: K.teal });
@@ -405,7 +405,7 @@ const chartText = { catAxisLabelFontFace: '+mn-lt', valAxisLabelFontFace: '+mn-l
     'Every post, calculation and source is in the accompanying workbook.',
     'Workbook: Aramco_Stadium_Post_Register_and_Analysis.xlsx.',
     'Figures here differ in places from the first version of this benchmark because the raw files were recounted. The differences are listed line by line in the workbook sheet “V1 check”.');
-  card(s, X0, 1.72, 3.88, 4.42, 'How it was built', ['569 posts from the project’s Drive folder: X 263, Instagram 233, TikTok 73; captured 30 Dec 2026.', 'Matching posts grouped into 239 separate ideas, leaving out reposts and 13 posts with no caption.', 'Topics assigned by hand from captions.', 'Medians throughout, so single hits do not distort the picture.'], { bodySize: 14 });
+  card(s, X0, 1.72, 3.88, 4.42, 'How it was built', ['569 posts from the project’s Drive folder: X 263, Instagram 233, TikTok 73; captured 30 Dec 2026.', 'Matching posts grouped into 220 separate ideas, leaving out reposts and 13 posts with no caption.', 'Topics assigned by hand from captions.', 'Medians throughout, so single hits do not distort the picture.'], { bodySize: 14 });
   card(s, X0 + 4.075, 1.72, 3.88, 4.42, 'What we rechecked', ['Instagram followers and post count, live on 30 Dec: they match.', '11 stills against the file’s likes and comments: they match, within rounding or a few likes.', 'Venue facts against press and official pages. Most were read as search extracts because the pages could not be opened from our environment.'], { bodySize: 14, accentColor: K.teal });
   card(s, X0 + 8.15, 1.72, 3.88, 4.42, 'What we cannot say', ['Likes for 22 of 73 TikTok videos, 14 X posts and one Instagram post are missing.', 'No follower history, so growth cannot be separated from content.', 'Paid spend, bookings, sales and private replies are not public.', 'LinkedIn and Facebook performance was not measured.'], { bodySize: 14, accentColor: K.red });
   band(s, 'READ WITH CARE', 'Timing and response moved together. The data shows what coincided with the lift, not what caused it.');
