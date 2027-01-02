@@ -1,8 +1,9 @@
 """Cross-sector data for the Saudi market deck.
 Usage: python3 -I make_data.py <fact.json> <tabs dir> <cma_equities.xlsx> <out.json>
-fact.json: ticker -> period -> metric -> SAR m, read from the Data/Derived sheets of the 22 final sector workbooks.
-tabs dir : one JSON per workbook with its sector sheets.
+fact.json: ticker -> period -> metric -> SAR m, read from the 22 final sector workbooks by facts.py.
+tabs dir : one JSON per workbook with its sector sheets, also from facts.py.
 Market series typed here come from the CMA quarterly bulletin (Table 11, 13, 25, 27), Argaam year-end tables, Alkhair Capital and Al Rajhi Capital reports (source ids in SRC).
+Dates: market prices and indices run to the close of 31 December 2026; company results run to 30 September 2026; the CMA series run to the third quarter of 2026, the last one published.
 """
 import json, sys, os, collections, openpyxl
 FACT, TABS, CMA, OUT = sys.argv[1:5]
@@ -144,37 +145,41 @@ o['value_year'] = {y: sum(r['value'] for r in o['q'] if r['q'].startswith(y)) fo
 o['value_9m25'] = sum(qd[x]['value'] for x in ('2025Q1','2025Q2','2025Q3'))
 MON = {'2022': [12272,12590,13090,13734,12922,11523,12199,12283,11405,11668,10897,10478], '2023': [10793,10103,10590,11308,11014,11459,11692,11491,11056,10690,11177,11967],
        '2024': [11797,12631,12402,12395,11503,11680,12110,12145,12226,12022,11641,12037], '2025': [12415,12112,12025,11672,10990,11164,10920,10697,11503,11656,10591,10491],
-       '2026': [11382.08,10709.04,11249.54,11187.66,11077.91,10799.92,10589.72,11127.08,10440.64]}
+       '2026': [11382.08,10709.04,11249.54,11187.66,11077.91,10799.92,10589.72,11127.08,10440.64,9921.50,10121.91,9781.99]}
 M = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split()
 o['monthly'] = [['Dec 21', 11282]] + [[f'{M[i]} {y[2:]}', x] for y, xs in MON.items() for i, x in enumerate(xs)]
-# ---------------------------------------------------------------- sector indices (Argaam year-end levels 2021-2025; Al Rajhi Capital YTD at 30 Sep 2026)
-IDX = '''energy 5515 5427 6218 5300 4545 6.7
-materials 7344 6290 6352 5568 4943 -4.4
-capitalgoods 7545 5226 9929 15171 14930 -7.0
-commercial 4444 3436 5559 4900 4035 -17.1
-transportation 5234 4541 6339 7068 4936 -22.9
-durables 6349 4225 5024 5413 3536 -12.5
-services 4640 3690 4940 4847 3522 -6.9
-media 23254 21496 24526 31920 16205 -54.2
-retail 9847 7174 8526 7523 7437 -4.2
-staples 9122 8541 9678 8368 5704 -12.5
-food 4836 4640 5608 6013 4347 -3.2
-health 7315 9110 12026 11754 9868 -12.7
-pharma 5191 2873 4857 4957 4373 1.3
-banks 12221 11542 12201 12263 12255 2.4
-finserv 6829 6361 6650 7733 5404 -14.5
-insurance 5990 5317 8472 10622 7447 11.1
-software 28654 35888 68579 81623 58137 -12.6
-telecom 7278 6389 7720 7867 8763 -1.5
-utilities 5933 7174 9938 13777 7283 -7.0
-reits 4612 3975 3668 3173 2922 -7.2
-realestate 3171 2500 3049 3675 2877 1.9
-TASI 11282 10478 11967 12037 10491 -0.5'''
+# ---------------------------------------------------------------- sector indices (Argaam year-end levels 2021-2026; last column: Al Rajhi Capital change from end-2025 to 30 Sep 2026)
+IDX = '''energy 5515 5427 6218 5300 4545 5058.61 6.7
+materials 7344 6290 6352 5568 4943 4350.01 -4.4
+capitalgoods 7545 5226 9929 15171 14930 11079.13 -7.0
+commercial 4444 3436 5559 4900 4035 2670.43 -17.1
+transportation 5234 4541 6339 7068 4936 3377.35 -22.9
+durables 6349 4225 5024 5413 3536 2734.14 -12.5
+services 4640 3690 4940 4847 3522 2991.15 -6.9
+media 23254 21496 24526 31920 16205 5583.34 -54.2
+retail 9847 7174 8526 7523 7437 6656.13 -4.2
+staples 9122 8541 9678 8368 5704 4576.4 -12.5
+food 4836 4640 5608 6013 4347 3847.49 -3.2
+health 7315 9110 12026 11754 9868 7277.81 -12.7
+pharma 5191 2873 4857 4957 4373 3674.85 1.3
+banks 12221 11542 12201 12263 12255 11477.72 2.4
+finserv 6829 6361 6650 7733 5404 4228.68 -14.5
+insurance 5990 5317 8472 10622 7447 8264.7 11.1
+software 28654 35888 68579 81623 58137 50831.49 -12.6
+telecom 7278 6389 7720 7867 8763 8160.59 -1.5
+utilities 5933 7174 9938 13777 7283 6821.01 -7.0
+reits 4612 3975 3668 3173 2922 2350.21 -7.2
+realestate 3171 2500 3049 3675 2877 2606.41 1.9
+TASI 11282 10478 11967 12037 10491 9781.99 -0.5'''
 o['idx'] = {}
 for r in IDX.split('\n'):
-    k, *x = r.split(); x = [float(a) for a in x]; L = x[:5]
-    o['idx'][k] = {'lev': L, 'chg': {y: L[i+1]/L[i]-1 for i, y in enumerate(('2022','2023','2024','2025'))}, 'ytd': x[5]/100, 'cum': L[4]*(1+x[5]/100)/L[0]-1, 'since22': L[4]/L[1]-1, 'since22_sep': L[4]*(1+x[5]/100)/L[1]-1}
-o['idx']['household'] = {'lev': [None,None,None,5041,4568], 'chg': {'2022': None,'2023': None,'2024': None,'2025': 4568/5041-1}, 'ytd': None, 'cum': None, 'since22': None, 'since22_sep': None}
+    k, *x = r.split(); x = [float(a) for a in x]; L = x[:6]
+    o['idx'][k] = {'lev': L, 'chg': {y: L[i+1]/L[i]-1 for i, y in enumerate(('2022','2023','2024','2025','2026'))}, 'ytd9': x[6]/100, 'q4': L[5]/(L[4]*(1+x[6]/100))-1, 'cum': L[5]/L[0]-1, 'since22': L[4]/L[1]-1, 'since22_ye': L[5]/L[1]-1}
+o['idx']['TASI'].update(ytd9=10440.64/10490.69-1, q4=9781.99/10440.64-1); o['idx']['TASI']['chg']['2026'] = 9781.99/10490.69-1   # exact closes
+o['idx']['household'] = {'lev': [None,None,None,5041,4568,4585.64], 'chg': {'2022': None,'2023': None,'2024': None,'2025': 4568/5041-1,'2026': 4585.64/4568-1}, 'ytd9': None, 'q4': None, 'cum': None, 'since22': None, 'since22_ye': None}
+# ---------------------------------------------------------------- the 2026 close (Argaam, 31 December 2026), until the CMA publishes its fourth-quarter bulletin
+o['ye'] = {'date': '2026-12-31', 'tasi': 9781.99, 'day': 0.0017, 'adtv': 4490, 'adtv_y': {'2024': 7450, '2025': 5180, '2026': 4490}, 'adtv_q4': 3370, 'sessions': 249, 'value': 4490*249, 'mcap': 9191.23, 'pe_exA': 17.02, 'pb_exA': 1.72, 'dy_exA': 0.0357,
+           'under3': {'2025': 14, '2026': 42, 'q4': 28}, 'high': [11589.05, '15 April'], 'low': [9439, '25 October'], 'pe_arc': {'sep': 15.7, 'dec': 14.1, 'sep_x': 17.7, 'dec_x': 17.0}, 'repo': 4.75, 'saibor': {'sep': 5.54, 'dec': 5.87}, 'brent': {'sep': 104, 'oct': 118, 'nov': 96, 'dec30': 87, 'dec': 90.33}}
 # ---------------------------------------------------------------- investors: CMA Table 27 (workbook to Q2 2026; Q3 2026 from the bulletin, page 34)
 import re
 ws = openpyxl.load_workbook(CMA, data_only=True).worksheets[17]; T = {}
@@ -210,7 +215,7 @@ for k in SEC:
     d25 = sum(v(t,'FY2025')-v(t,'FY2022') for t in ts)
     if k == 'reits': a9 = [t for t in S if S[t]==k and F[t].get('H1 2025',{}).get('NI_ATTR') is not None and F[t].get('H1 2026',{}).get('NI_ATTR') is not None]; d9 = sum(F[t]['H1 2026']['NI_ATTR']-F[t]['H1 2025']['NI_ATTR'] for t in a9)
     else: a9 = [t for t in S if S[t]==k and v(t,'9M2025') is not None and v(t,'9M2026') is not None]; d9 = sum(v(t,'9M2026')-v(t,'9M2025') for t in a9)
-    mx[k] = {'np': d25, 'n': len(ts), 'a': sum(v(t,'FY2022') for t in ts), 'b': sum(v(t,'FY2025') for t in ts), 'idx': o['idx'][k]['since22'], 'np9': d9, 'n9': len(a9), 'idx9': o['idx'][k]['ytd']}
+    mx[k] = {'np': d25, 'n': len(ts), 'a': sum(v(t,'FY2022') for t in ts), 'b': sum(v(t,'FY2025') for t in ts), 'idx': o['idx'][k]['since22'], 'np9': d9, 'n9': len(a9), 'idx9': o['idx'][k]['ytd9'], 'idx26': o['idx'][k]['chg']['2026']}
 o['matrix'] = mx
 # valuation ratios, market value bridge, new against established companies
 import importlib.util
@@ -219,4 +224,19 @@ o['val'] = val.build(F, N, S, EX, json.load(open(os.path.join(here, 'valuation_i
 # company by company: share prices, results and valuations
 sp = importlib.util.spec_from_file_location('company', os.path.join(here, 'company.py')); co = importlib.util.module_from_spec(sp); sp.loader.exec_module(co)
 o['co'] = co.agg(co.build(F, N, S, EX, json.load(open(os.path.join(here, 'valuation_inputs.json'))), val, json.load(open(os.path.join(here, 'company_inputs.json')))['one']), val.corr)
+# fourth quarter of 2026 on its own: prices and market values at 30 September against 31 December
+import statistics as st
+inp = json.load(open(os.path.join(here, 'valuation_inputs.json'))); P, SH, SP, SS, EN = inp['price'], inp['shares'], inp['sep']['price'], inp['sep']['shares'], inp['entry']
+m0 = {t: SP[t]*SS[t]/1e3 for t in P}; m1 = {t: P[t][5]*SH[t][5]/1e3 for t in P}; r = {t: P[t][5]/SP[t]-1 for t in P}; y1 = {t: P[t][5]/P[t][4]-1 for t in P if P[t][4] and not (t in EN and EN[t]['y'] == '2026')}
+m25 = {t: P[t][4]*SH[t][4]/1e3 for t in y1}; C = [t for t in P if S[t] != 'reits']; grp = lambda f, d: sum(d[t] for t in d if f(t))
+o['q4'] = {'px': r, 'pe_exAS': None, 'total': [sum(m0.values()), sum(m1.values())], 'aramco': [m0['2222'], m1['2222']], 'banks': [grp(lambda t: S[t] == 'banks', m0), grp(lambda t: S[t] == 'banks', m1)], 'rest': [grp(lambda t: t != '2222', m0), grp(lambda t: t != '2222', m1)],
+           'year': {'total': [inp['cma_cap'][4], inp['cma_cap'][5]], 'aramco': [m25['2222'], m1['2222']]}, 'up': sum(r[t] > 0 for t in C), 'down': sum(r[t] < 0 for t in C), 'n': len(C), 'med': st.median(r[t] for t in C), 'px_aramco': r['2222'],
+           'best': [{'t': t, 'n': N[t], 's': S[t], 'r': r[t], 'mv': m1[t]} for t in sorted(C, key=lambda t: -r[t])[:5]], 'worst': [{'t': t, 'n': N[t], 's': S[t], 'r': r[t], 'mv': m1[t]} for t in sorted(C, key=lambda t: r[t])[:5]],
+           'moves': [{'t': t, 'n': N[t], 's': S[t], 'd': m1[t]-m0[t], 'r': r[t]} for t in sorted(P, key=lambda t: -abs(m1[t]-m0[t]))[:10]],
+           'y_up': sum(y1[t] > 0 for t in y1 if S[t] != 'reits'), 'y_n': sum(S[t] != 'reits' for t in y1), 'y_med': st.median(y1[t] for t in y1 if S[t] != 'reits'), 'y_down20': sum(y1[t] <= -.2 for t in y1 if S[t] != 'reits'), 'y_down40': sum(y1[t] <= -.4 for t in y1 if S[t] != 'reits')}
+hh = o['idx']['household']; hh['q4'] = r['4165']; hh['ytd9'] = (1+hh['chg']['2026'])/(1+hh['q4'])-1   # a sector of one company: its index follows the Almajed Oud share price (same change in 2025 and 2026)
+assert all(abs(hh['chg'][y] - (P['4165'][i]/P['4165'][i-1]-1)) < 2e-4 for y, i in (('2025', 4), ('2026', 5)))
+i2 = json.loads(json.dumps(inp))   # the ratio without Aramco and SABIC on September prices, same twelve-month profit
+for t in P: i2['price'][t][5], i2['shares'][t][5] = SP[t], SS[t]
+i2['cma_cap'][5] = inp['sep']['cma_cap']; o['q4']['pe_exAS'] = val.build(F, N, S, EX, i2, o['q'])['mk']['exAS']['pe'][5]
 json.dump(o, open(OUT,'w'), ensure_ascii=False, indent=0)

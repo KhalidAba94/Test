@@ -7,7 +7,7 @@ const THEME = {
 };
 const K = { navy: "14213D", ink: "1F2937", steel: "2A5B8F", steelL: "A8B3C4", gold: "C0843A", goldL: "D9C29C", goldD: "9A6420", teal: "2F9E8A", purple: "7C5CA8",
             card: "F3F4F6", zebra: "F9FAFB", total: "E9EEF5", line: "E5E7EB", muted: "6B7280", foot: "9CA3AF", pale: "C9CED8", posF: "E4ECF5", negF: "F6EADB", white: "FFFFFF" };
-const FOOTER = "Saudi stock market since 2022  |  Company results to 30 September 2026  |  December 2026";
+const FOOTER = "Saudi stock market since 2022  |  Results to 30 September 2026, prices to 31 December 2026  |  January 2027";
 const CM = [0.03, 0.06, 0.03, 0.06];
 const F = "+mn-lt";
 

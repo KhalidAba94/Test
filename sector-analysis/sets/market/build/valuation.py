@@ -1,7 +1,7 @@
 """Valuation ratios, market value bridge and new-against-established comparison for the Saudi market deck.
 Usage: called by make_data.py. Inputs: company facts from the 22 workbooks and valuation_inputs.json
 (prices adjusted for splits and bonus issues, share counts on the same basis, listing year and route, offer prices, dividends paid in FY2025).
-Market value = price x shares. It ties to the CMA main-market total within 0.1% at each of the six dates.
+Market value = price x shares. It ties to the published main-market total (CMA to end-2025, Argaam for 31 December 2026) within 0.2% at each of the six dates.
 """
 import json, math, statistics as st, collections
 LAB = ['2021', '2022', '2023', '2024', '2025', '2026']
@@ -75,7 +75,7 @@ def build(F, N, S, EX, inp, q, short=None):
                 'up': [len(up), st.mean(x[1] for x in up), sum(x[1] > 0 for x in up)], 'dn': [len(dn), st.mean(x[1] for x in dn), sum(x[1] < 0 for x in dn)], 'c_start': corr([x[0] for x in s12], [x[1] for x in s12]), 'n_start': len(s12),
                 'thirds': [{'lo': a[0][0], 'hi': a[-1][0], 'avg': st.mean(z[1] for z in a), 'up': sum(z[1] > 0 for z in a), 'n': len(a)} for a in (so[:k], so[k:len(so)-k], so[len(so)-k:])]}
     o['react'] = {'short': rx(q), 'long': rx(inp['long_q'])}
-    # sectors: market value of the same companies, end-2022 to 30 September 2026, split into profit and P/E
+    # sectors: market value of the same companies, end-2022 to 31 December 2026, split into profit and P/E
     rr = {}
     for k in secs:
         L = [t for t in T if S[t] == k and mc(t, 1) and mc(t, 5) and ni(t, 1) is not None and ni(t, 5) is not None]

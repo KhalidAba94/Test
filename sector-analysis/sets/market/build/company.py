@@ -1,5 +1,5 @@
 """Company-by-company data for the Saudi market deck: share price against results, averages, and valuations.
-Usage: called by make_data.py after valuation.py: agg(build(...)). Window: end-2022 (the first date with a price and a full year of profit) to 30 September 2026.
+Usage: called by make_data.py after valuation.py: agg(build(...)). Window: end-2022 (the first date with a price and a full year of profit) to 31 December 2026 for prices.
 Results: FY2022 against the last 12 months to 30 September 2026. Companies with a March, July, August or September year-end use their own latest 12 months.
 Profit and equity are for ordinary shareholders, as in valuation.py. REITs are kept in the company list and left out of the averages.
 """

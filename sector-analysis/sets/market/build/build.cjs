@@ -56,8 +56,8 @@ function run(map, usage, shorts) {
   let s = L.cover("cover", "The Saudi stock market since 2022", "Summary");
   text(s, "MARKET AND COMPANY RESULTS REVIEW", 0.6, 1.0, 8, 0.3, { fontSize: 12, bold: true, color: K.gold, charSpacing: 1 });
   s.addText("What moved the index, what drove company profits, and what to watch in 2027", { placeholder: "body" });
-  text(s, "December 2026", 0.6, 4.95, 8, 0.3, { fontSize: 13, color: K.white });
-  text(s, "Company results: FY2022 to FY2025, and nine months 2026 against nine months 2025. Market data to 30 September 2026, with later data on its own slide.", 0.6, 5.3, 9.0, 0.6, { fontSize: 12, color: K.pale });
+  text(s, "January 2027", 0.6, 4.95, 8, 0.3, { fontSize: 13, color: K.white });
+  text(s, "Company results: FY2022 to FY2025, and nine months 2026 against nine months 2025. Share prices, indices and market values: to the close of 31 December 2026.", 0.6, 5.3, 9.0, 0.6, { fontSize: 12, color: K.pale });
   s.addNotes("Built from the 22 final sector workbooks, CMA statistics and dated research. Links in blue jump between the story and the sector pages.");
   s = L.content("contents", "Contents: the story in six parts, with the sector detail behind it", "Summary", "Contents");
   const rows = [["", "Start here", [["exec", "Executive summary"], ["m1", "How the work was done"], ["m2", "How the figures were checked"]]],
@@ -65,7 +65,7 @@ function run(map, usage, shorts) {
     ["02", "Valuation, market value and new listings", [["b_val", 0], ["v_ratios", 0], ["v_pe", 0], ["v_cross", 0], ["v_react", 0], ["v_split", 0], ["v_rerate", 0], ["v_mcap", 0], ["v_lfl", 0], ["v_who", 0], ["b_ipo", 0], ["v_ipo", 0], ["v_nve", 0], ["v_fin", 0]]],
     ["03", "What drove company results", [["r_total", 0], ["r_bridge", 0], ["r_oil", 0], ["r_pet", 0], ["r_bank", 0], ["r_dom", 0], ["r_one", 0], ["r_breadth", 0], ["r_conc", 0], ["r_9m", 0], ["r_9mx", 0], ["r_debt", 0], ["r_match", 0]]],
     ["04", "Company by company", [["c_dist", 0], ["c_typ", 0], ["c_top", 0], ["c_bot", 0], ["c_res", 0], ["c_link", 0], ["c_time", 0], ["c_gap", 0], ["c_big", 0], ["c_pe", 0], ["c_start", 0], ["c_roe", 0], ["c_ext", 0], ["c_sec", 0]]],
-    ["05", "The market since 30 September", [["after", 0]]],
+    ["05", "The fourth quarter of 2026", [["after", 0], ["q_sec", 0]]],
     ["06", "Outlook for 2027", [["o_levers", 0], ["o_views", 0], ["o_sens", 0], ["o_watch", 0]]],
     ["A", "Appendix", [["a_index", "Sector index: 22 sectors"], ["a_co1", "All companies: price, profit and ratios"], ["a_val", 0], ["a_new1", "Companies listed since 2022"], ["a_calc1", "Calculation basis"], ["a_comp", 0], ["a_def", 0], ["a_src1", "Sources"]]]];
   const hs = [0.36, 0.44, 0.98, 0.8, 0.98, 0.34, 0.44, 0.44];
@@ -79,7 +79,7 @@ function run(map, usage, shorts) {
   return { L, rec };
 }
 // The library repeats paragraph settings before every text run and writes one chart axis element out of order; put both right.
-const LPOS = { "Capital Goods": "b", "Staples Retail": "l", Pharma: "l", "Health Care": "l", Insurance: "l", Transport: "r", "Real Estate": "r", Utilities: "l", REITs: "b", "Financial Services": "l", Food: "b", Materials: "t", Durables: "l", Commercial: "b" };
+const LPOS = { "Capital Goods": "r", Telecom: "l", "Staples Retail": "l", Pharma: "l", "Health Care": "l", Insurance: "l", Transport: "r", "Real Estate": "r", Utilities: "l", REITs: "b", "Financial Services": "l", Food: "b", Materials: "t", Durables: "l", Commercial: "r" };
 async function tidy(f) {
   const JSZip = require("jszip"), z = await JSZip.loadAsync(fs.readFileSync(f)), P = /<a:pPr\b[^>]*?(?:\/>|>[\s\S]*?<\/a:pPr>)/g;
   for (const n of Object.keys(z.files)) {
