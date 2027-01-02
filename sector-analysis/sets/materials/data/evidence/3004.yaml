@@ -1,0 +1,385 @@
+# Evidence from Northern Region Cement Company filings. Facts only; page = physical PDF page; amounts in SAR m (the filings print SAR).
+# There is no usable XBRL (the only file is from 2016): every figure is read from the PDFs; the FY2022 annual is scanned (OCR).
+ticker: '3004'
+company: Northern Region Cement Company
+perimeter_changes:
+- event: Sale of the 50% associate Cement Experts Development (Jordan), which indirectly holds Pioneer (Iraq) and its 26-year contract to rehabilitate
+    and operate the Kubaisa cement plant, to AMP Global Trading
+  type: disposal
+  date: '2024-02-07'
+  consideration: 206.25
+  revenue_contribution: null
+  profit_contribution: 45.448
+  pro_forma_revenue: null
+  period: FY2024
+  unit: SAR m
+  source: 3004_NORTHERN_CEMENT/2024_Annual_filed2025-03-19.pdf
+  page: 37
+  quote: the Group realized gain from this sale transaction amounted to SAR 45.4 million
+  note: Equity-accounted, so no revenue left the group. Share of results 29.51 (FY2022) and 41.45 (FY2023), outside our operating income; carrying
+    value 160.8 at sale; proceeds 206.25 in the FY2024 investing cash flow (FY2025 annual p.10). The gain is a one-off inside our operating income.
+- event: 50% of Sarh Zamzam Investment and Industrial Projects Rehabilitation (Jordan) bought by the parent; the other 50% was held by Northern Cement
+    Jordan and was transferred to the parent in 2024
+  type: acquisition
+  date: 2023-Q4
+  consideration: 1.125
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2023
+  unit: SAR m
+  source: 3004_NORTHERN_CEMENT/2025_Annual_filed2026-03-18.pdf
+  page: 13
+  quote: the Company acquired 50% of Sarh Zamzam Investment and Industrial Projects Rehabilitation Company "Sarh Zamzam", registered in Amman
+  note: Below the 0.5% materiality threshold (3.1 of FY2022 revenue). Sarh Zamzam holds 10% of the Basra plant company.
+- event: Stake in Northern Cement Jordan raised from 99.38% to 99.45% (direct and indirect)
+  type: acquisition
+  date: '2025'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 3004_NORTHERN_CEMENT/2025_Annual_filed2026-03-18.pdf
+  page: 12
+  quote: increase in the ownership percentage from 99.38 to 99.45 (direct and indirect).
+  note: Consolidated before and after; only the minority share changed (NI_NCI 0.06 in FY2025).
+- event: New subsidiaries Northern Region Cement Investment Company (Saudi Arabia, capital 0.1) and Northern Region Cement Company Egypt (capital 0.12),
+    set up in 2023, not operating in the period covered
+  type: new_subsidiary
+  date: '2023'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 3004_NORTHERN_CEMENT/2025_Annual_filed2026-03-18.pdf
+  page: 13
+  quote: in the Egypt for the purpose of establishing and operating a plant for the production of Ordinary Portland Cement
+- event: Northern Cement Company - Syria (99.49% at end-2025, held through Al-Fayhaa Cement, Jordan) started selling in 2026; on 3 August 2026 its
+    ownership was moved to Northern Region Cement Investment Company (Saudi Arabia)
+  type: new_subsidiary
+  date: '2026-08-03'
+  consideration: null
+  revenue_contribution: 21.378
+  profit_contribution: 0.377
+  pro_forma_revenue: null
+  period: 9M2026
+  unit: SAR m
+  source: 3004_NORTHERN_CEMENT/2026_Q3_filed2026-11-12.pdf
+  page: 10
+  quote: On 3 August 2026, the Parent Company transferred the ownership of Northern Cement Company - Syria from Al-Fayhaa Cement Company
+  note: Already consolidated in 2025 (9M2025 net loss 0.248, total assets 49.0 at end-2025, no sales); 9M2026 segment sales 21.378 before eliminations
+    (segment note p.13). When and how the group obtained it is not stated in the filings read.
+segments:
+- {period: FY2022, segment: Saudi Arabia, basis: geographic, revenue: 487.765, profit: 112.023, unit: SAR m, source: 3004_NORTHERN_CEMENT/2023_Annual_filed2024-03-28.pdf,
+  page: 44}
+- {period: FY2022, segment: Jordan, basis: geographic, revenue: 243.781, profit: 32.289, unit: SAR m, source: 3004_NORTHERN_CEMENT/2023_Annual_filed2024-03-28.pdf,
+  page: 44}
+- {period: FY2022, segment: Iraq, basis: geographic, revenue: 129.135, profit: 4.429, unit: SAR m, source: 3004_NORTHERN_CEMENT/2023_Annual_filed2024-03-28.pdf,
+  page: 44}
+- {period: FY2022, segment: Eliminations, basis: geographic, revenue: -242.723, profit: -36.291, unit: SAR m, source: 3004_NORTHERN_CEMENT/2023_Annual_filed2024-03-28.pdf,
+  page: 44}
+- {period: FY2023, segment: Saudi Arabia, basis: geographic, revenue: 394.993, profit: 56.259, unit: SAR m, source: 3004_NORTHERN_CEMENT/2024_Annual_filed2025-03-19.pdf,
+  page: 44}
+- {period: FY2023, segment: Jordan, basis: geographic, revenue: 308.513, profit: 18.749, unit: SAR m, source: 3004_NORTHERN_CEMENT/2024_Annual_filed2025-03-19.pdf,
+  page: 44}
+- {period: FY2023, segment: Iraq, basis: geographic, revenue: 137.748, profit: 13.164, unit: SAR m, source: 3004_NORTHERN_CEMENT/2024_Annual_filed2025-03-19.pdf,
+  page: 44}
+- {period: FY2023, segment: Eliminations, basis: geographic, revenue: -151.701, profit: -31.778, unit: SAR m, source: 3004_NORTHERN_CEMENT/2024_Annual_filed2025-03-19.pdf,
+  page: 44}
+- {period: FY2024, segment: Saudi Arabia, basis: geographic, revenue: 391.577, profit: 100.879, unit: SAR m, source: 3004_NORTHERN_CEMENT/2025_Annual_filed2026-03-18.pdf,
+  page: 43}
+- {period: FY2024, segment: Jordan, basis: geographic, revenue: 259.326, profit: 10.267, unit: SAR m, source: 3004_NORTHERN_CEMENT/2025_Annual_filed2026-03-18.pdf,
+  page: 43}
+- {period: FY2024, segment: Iraq, basis: geographic, revenue: 130.348, profit: 12.967, unit: SAR m, source: 3004_NORTHERN_CEMENT/2025_Annual_filed2026-03-18.pdf,
+  page: 43}
+- {period: FY2024, segment: Eliminations, basis: geographic, revenue: -158.731, profit: -23.234, unit: SAR m, source: 3004_NORTHERN_CEMENT/2025_Annual_filed2026-03-18.pdf,
+  page: 43}
+- {period: FY2025, segment: Saudi Arabia, basis: geographic, revenue: 455.396, profit: 56.062, unit: SAR m, source: 3004_NORTHERN_CEMENT/2025_Annual_filed2026-03-18.pdf,
+  page: 43}
+- {period: FY2025, segment: Jordan, basis: geographic, revenue: 275.999, profit: 10.441, unit: SAR m, source: 3004_NORTHERN_CEMENT/2025_Annual_filed2026-03-18.pdf,
+  page: 43}
+- {period: FY2025, segment: Iraq, basis: geographic, revenue: 108.536, profit: 10.542, unit: SAR m, source: 3004_NORTHERN_CEMENT/2025_Annual_filed2026-03-18.pdf,
+  page: 43}
+- {period: FY2025, segment: Eliminations, basis: geographic, revenue: -156.413, profit: -20.919, unit: SAR m, source: 3004_NORTHERN_CEMENT/2025_Annual_filed2026-03-18.pdf,
+  page: 43}
+- {period: 9M2025, segment: Saudi Arabia, basis: geographic, revenue: 326.162, profit: 18.765, unit: SAR m, source: 3004_NORTHERN_CEMENT/2026_Q3_filed2026-11-12.pdf,
+  page: 13}
+- {period: 9M2025, segment: Jordan, basis: geographic, revenue: 202.812, profit: 8.906, unit: SAR m, source: 3004_NORTHERN_CEMENT/2026_Q3_filed2026-11-12.pdf,
+  page: 13}
+- {period: 9M2025, segment: Iraq, basis: geographic, revenue: 78.275, profit: 9.686, unit: SAR m, source: 3004_NORTHERN_CEMENT/2026_Q3_filed2026-11-12.pdf,
+  page: 13}
+- {period: 9M2025, segment: Syria, basis: geographic, revenue: 0.0, profit: -0.248, unit: SAR m, source: 3004_NORTHERN_CEMENT/2026_Q3_filed2026-11-12.pdf,
+  page: 13}
+- {period: 9M2025, segment: Eliminations, basis: geographic, revenue: -104.583, profit: null, unit: SAR m, source: 3004_NORTHERN_CEMENT/2026_Q3_filed2026-11-12.pdf,
+  page: 13}
+- {period: 9M2026, segment: Saudi Arabia, basis: geographic, revenue: 452.886, profit: 37.174, unit: SAR m, source: 3004_NORTHERN_CEMENT/2026_Q3_filed2026-11-12.pdf,
+  page: 13}
+- {period: 9M2026, segment: Jordan, basis: geographic, revenue: 211.635, profit: 5.921, unit: SAR m, source: 3004_NORTHERN_CEMENT/2026_Q3_filed2026-11-12.pdf,
+  page: 13}
+- {period: 9M2026, segment: Iraq, basis: geographic, revenue: 106.303, profit: 11.424, unit: SAR m, source: 3004_NORTHERN_CEMENT/2026_Q3_filed2026-11-12.pdf,
+  page: 13}
+- {period: 9M2026, segment: Syria, basis: geographic, revenue: 21.378, profit: 0.377, unit: SAR m, source: 3004_NORTHERN_CEMENT/2026_Q3_filed2026-11-12.pdf,
+  page: 13}
+- {period: 9M2026, segment: Eliminations, basis: geographic, revenue: -93.69, profit: null, unit: SAR m, source: 3004_NORTHERN_CEMENT/2026_Q3_filed2026-11-12.pdf,
+  page: 13}
+revenue_drivers:
+- period: FY2022
+  driver: Revenue by product (FY2023 annual presentation); FY2022 also had pozzolana 0.177
+  value: null
+  unit: SAR m
+  source: 3004_NORTHERN_CEMENT/2023_Annual_filed2024-03-28.pdf
+  page: 45
+  quote: Clinker 431,939,003 342,280,712
+  note: 'FY2022: clinker 342.281, cement 121.311, white cement 114.485, white clinker 39.704.'
+- period: FY2023
+  driver: 'Revenue by product, FY2023 annual: clinker 431.939, cement 109.953, white cement 102.825, white clinker 44.836. The FY2024 annual re-presents
+    FY2023 as cement 508.916, white cement 150.123, clinker 30.514; the two splits do not agree.'
+  value: 689.553
+  unit: SAR m
+  source: 3004_NORTHERN_CEMENT/2023_Annual_filed2024-03-28.pdf
+  page: 45
+  quote: White Clinker 44,836,463 39,704,208
+- period: FY2024
+  driver: 'Revenue by product, FY2024 annual: cement 426.127, white cement 196.393, clinker nil'
+  value: 622.52
+  unit: SAR m
+  source: 3004_NORTHERN_CEMENT/2024_Annual_filed2025-03-19.pdf
+  page: 45
+  quote: White Cement 196,393,125 150,123,499
+- period: FY2025
+  driver: 'Revenue by product: ordinary Portland cement 451.716 (429.662), white cement 237.042 (202.343), less discounts 5.241 (9.485)'
+  value: 683.518
+  unit: SAR m
+  source: 3004_NORTHERN_CEMENT/2025_Annual_filed2026-03-18.pdf
+  page: 40
+  quote: Ordinary Portland Cement 451,715,981 429,661,579
+- period: FY2025
+  driver: Customs clearance and transportation in selling expenses (FY2024 23.675)
+  value: 31.452
+  unit: SAR m
+  source: 3004_NORTHERN_CEMENT/2025_Annual_filed2026-03-18.pdf
+  page: 41
+  quote: Custom clearance and Transportation expenses 31,451,663 23,675,072
+- period: FY2025
+  driver: Capital work in progress aims to raise capacity and efficiency of existing lines and use alternative fuels; completion expected in 2026;
+    capitalised borrowing costs 10.0 (7.7)
+  value: 10.0
+  unit: SAR m
+  source: 3004_NORTHERN_CEMENT/2025_Annual_filed2026-03-18.pdf
+  page: 30
+  quote: Capital work in progress mainly represents projects aimed at increasing the production capacity and operational efficiency of the existing
+    production lines
+- period: FY2024
+  driver: Machinery depreciation moved to the unit-of-production method from 1 January 2024 because of reduced heavy fuel oil supply and unplanned
+    shutdowns; depreciation 15.155 against 45.124 on the straight-line method (difference 29.968)
+  value: 29.968
+  unit: SAR m
+  source: 3004_NORTHERN_CEMENT/2024_Annual_filed2025-03-19.pdf
+  page: 34
+  quote: fluctuations due to the temporary reduction in the heavy fuel oil supply and unplanned shutdowns.
+- period: 9M2026
+  driver: Baghdad cement plant rehabilitation (25-year contract, addendum 26 March 2025); 106.509 moved from capital work in progress to a "plant
+    rehabilitation" intangible on 1 April 2026, amortised over 26 years
+  value: 106.509
+  unit: SAR m
+  source: 3004_NORTHERN_CEMENT/2026_Q3_filed2026-11-12.pdf
+  page: 14
+  quote: an amount of SAR 106,509,339 was transferred from "Capital work in progress" under property, plant and equipment to "Plant rehabilitation"
+- period: FY2025
+  driver: Basra cement plant (Iraq) operated under a 26-year rehabilitation, operation and production-sharing agreement from completion of rehabilitation
+    (1 September 2018)
+  value: null
+  unit: SAR m
+  source: 3004_NORTHERN_CEMENT/2025_Annual_filed2026-03-18.pdf
+  page: 33
+  quote: to rehabilitate and operate the Basra Cement Plant for a period of 26 years from the date of completion of
+one_offs:
+- period: FY2023
+  item: Capital loss on sale of property, plant and equipment
+  amount: -0.11
+  unit: SAR m
+  pnl_line: Separate face line in operating results
+  recurring: false
+  source: 3004_NORTHERN_CEMENT/2023_Annual_filed2024-03-28.pdf
+  page: 8
+  quote: Capital loss from sale of property, plant & equipment 6 (109,620) -
+- period: FY2024
+  item: Gain on disposal of the associate Cement Experts Development
+  amount: 45.448
+  unit: SAR m
+  pnl_line: Separate face line (gain on disposal of associate)
+  recurring: false
+  source: 3004_NORTHERN_CEMENT/2025_Annual_filed2026-03-18.pdf
+  page: 10
+  quote: Gain from disposal of investment in an associate 11 - (45,447,576)
+- period: FY2024
+  item: Gain on sale of property, plant and equipment (FY2025 annual presentation; the FY2024 annual printed 0.085)
+  amount: 0.281
+  unit: SAR m
+  pnl_line: Other income (note 28)
+  recurring: false
+  source: 3004_NORTHERN_CEMENT/2025_Annual_filed2026-03-18.pdf
+  page: 41
+  quote: Gain on sale of property, plant and equipment 5,698 280,741
+- period: FY2025
+  item: Gain on sale of property, plant and equipment
+  amount: 0.006
+  unit: SAR m
+  pnl_line: Other income (note 28)
+  recurring: false
+  source: 3004_NORTHERN_CEMENT/2025_Annual_filed2026-03-18.pdf
+  page: 41
+  quote: Gain on sale of property, plant and equipment 5,698 280,741
+- period: 9M2025
+  item: Capital gains on sale of property, plant and equipment
+  amount: 0.023
+  unit: SAR m
+  pnl_line: Other income (cash flow adjustment)
+  recurring: false
+  source: 3004_NORTHERN_CEMENT/2026_Q3_filed2026-11-12.pdf
+  page: 7
+  quote: Capital gains (1,479) )22,790(
+- period: 9M2026
+  item: Capital gains on sale of property, plant and equipment
+  amount: 0.0015
+  unit: SAR m
+  pnl_line: Other income (cash flow adjustment)
+  recurring: false
+  source: 3004_NORTHERN_CEMENT/2026_Q3_filed2026-11-12.pdf
+  page: 7
+  quote: Capital gains (1,479) )22,790(
+restatements:
+- period_restated: FY2022
+  item: Cost of revenue (other income of 8.533 netted into cost of revenue, no note)
+  from: 402.463
+  to: 393.93
+  unit: SAR m
+  reason: Re-presented in the FY2023 annual comparative without a note; gross profit 224.0 as re-presented
+  source: 3004_NORTHERN_CEMENT/2023_Annual_filed2024-03-28.pdf
+  page: 8
+  quote: Cost of revenue (488,184,305) (393,930,091)
+- period_restated: FY2023
+  item: Cost of revenue (24.9 moved to selling expenses), operating cash flow (finance cost paid moved to financing) and capex
+  from: 488.184
+  to: 463.277
+  unit: SAR m
+  reason: FY2024 annual note 33 (reclassification of comparatives); CFO 124.029 to 178.384, capex 170.448 to 166.765
+  source: 3004_NORTHERN_CEMENT/2024_Annual_filed2025-03-19.pdf
+  page: 51
+  quote: Certain comparative figures for the year ended 31 December 2023 have been reclassified in line with the
+- period_restated: FY2024
+  item: Cost of revenue (selling expenses of 30.9 moved into cost of revenue, G&A +2.7) and capex
+  from: 389.768
+  to: 423.367
+  unit: SAR m
+  reason: FY2025 annual note 36 (reclassification); capex 220.040 to 212.359
+  source: 3004_NORTHERN_CEMENT/2025_Annual_filed2026-03-18.pdf
+  page: 48
+  quote: Cost of sales (389,768,248) (33,598,868) (423,367,116)
+- period_restated: 9M2025
+  item: Capex 100.578 to 96.670; G&A and other income each raised by 1.291 (no profit effect)
+  from: 100.578
+  to: 96.67
+  unit: SAR m
+  reason: Re-presented as the 2026 Q3 comparative (note 20); FY2025 is not re-presented
+  source: 3004_NORTHERN_CEMENT/2026_Q3_filed2026-11-12.pdf
+  page: 20
+  quote: General and administrative expenses 28,143,989 1,291,000 29,434,989
+significant_events:
+- date: '2023'
+  event: Prior-year zakat provision charged in FY2023 (2014-2019 assessments of 96.75 reduced to 58.35 by settlement; FY2022 prior-year charge 8.0)
+  financial_effect: Zakat and income tax 57.9 in FY2023, below PBT
+  source: 3004_NORTHERN_CEMENT/2023_Annual_filed2024-03-28.pdf
+  page: 43
+  quote: Zakat Provision for prior years (B) 40,046,788 8,000,000
+- date: '2024-02-07'
+  event: Board decision to sell the 50% associate Cement Experts Development for 206; gain 45.4
+  financial_effect: One-off gain inside our operating income in FY2024; share of associate results (41.4 in FY2023) ends
+  source: 3004_NORTHERN_CEMENT/2024_Annual_filed2025-03-19.pdf
+  page: 37
+  quote: based on the decision of the board of directors' meeting held on February 7, 2024, the Group disposed its entire shares
+- date: '2025-03-26'
+  event: Contract addendum for the rehabilitation and operation of the Baghdad cement plant (25 years); 106.5 moved to intangible assets on 1 April
+    2026
+  financial_effect: Amortisation 0.81 in 9M2026; revenue from the plant not disclosed
+  source: 3004_NORTHERN_CEMENT/2026_Q3_filed2026-11-12.pdf
+  page: 14
+  quote: The nature of this addition relates to a cement plant in Baghdad,
+- date: '2026'
+  event: Syria segment reports first sales (21.4 in 9M2026)
+  financial_effect: Segment net profit 0.4 in 9M2026 (loss 0.2 in 9M2025)
+  source: 3004_NORTHERN_CEMENT/2026_Q3_filed2026-11-12.pdf
+  page: 13
+  quote: Sales, net 452,885,811 211,635,296 106,302,975 21,378,011 (93,690,031) 698,512,062
+- date: '2025-12-31'
+  event: Legal claim of 9.68 against Northern Cement Jordan; dismissed in 2024, under appeal; not provided
+  financial_effect: Contingent liability
+  source: 3004_NORTHERN_CEMENT/2025_Annual_filed2026-03-18.pdf
+  page: 42
+  quote: The court dismissed the case in 2024, and the plaintiffs appealed to the Court of Appeal.
+audit_opinion:
+- period: FY2022
+  opinion: Unmodified (Al-Kharashi & Co., licence 456)
+  emphasis_of_matter: null
+  source: 3004_NORTHERN_CEMENT/2022_Annual_filed2023-03-23.pdf
+  page: 3
+- period: FY2023
+  opinion: Unmodified (Al-Kharashi & Co., licence 456)
+  emphasis_of_matter: null
+  source: 3004_NORTHERN_CEMENT/2023_Annual_filed2024-03-28.pdf
+  page: 3
+- period: FY2024
+  opinion: Unmodified (RSM Allied Accountants, licence 435)
+  emphasis_of_matter: null
+  source: 3004_NORTHERN_CEMENT/2024_Annual_filed2025-03-19.pdf
+  page: 3
+- period: FY2025
+  opinion: Unmodified (RSM Allied Accountants, licence 706); key audit matters include goodwill (506.9) and existence of inventories
+  emphasis_of_matter: null
+  source: 3004_NORTHERN_CEMENT/2025_Annual_filed2026-03-18.pdf
+  page: 3
+- period: 9M2026
+  opinion: Unmodified review conclusion (RSM Allied Accountants, licence 706)
+  emphasis_of_matter: null
+  source: 3004_NORTHERN_CEMENT/2026_Q3_filed2026-11-12.pdf
+  page: 3
+kpis_in_filings:
+- period: FY2022-9M2026
+  kpi: Production and sales volumes (tonnes of clinker, grey and white cement), capacity, utilisation and average selling prices
+  value: null
+  unit: count
+  source: 3004_NORTHERN_CEMENT/2025_Annual_filed2026-03-18.pdf
+  page: null
+  status: not found
+  note: The statements give revenue by product and by country (segment), customs and transport cost and capital work in progress only.
+special_extractions:
+- item: Associate results outside our operating income
+  source: 3004_NORTHERN_CEMENT/2023_Annual_filed2024-03-28.pdf p.8; 3004_NORTHERN_CEMENT/2024_Annual_filed2025-03-19.pdf p.37
+  note: Share of results of Cement Experts Development 29.51 (FY2022) and 41.45 (FY2023), SHARE_JV, excluded from our operating income; dividends received
+    from it 36.34 in 2023. Sold in 2024 (gain 45.45, a one-off inside operating income).
+- item: Other income kept in operating income (not one-offs)
+  source: 3004_NORTHERN_CEMENT/2025_Annual_filed2026-03-18.pdf p.41; 3004_NORTHERN_CEMENT/2024_Annual_filed2025-03-19.pdf p.46
+  note: 'FY2025: reversal of liabilities 4.999 (not described as non-recurring), export development subsidy 3.0, foreign currency translation differences
+    1.255, scrap 1.911, rental 0.452. FY2024: foreign currency 5.101, rental 1.355, other 3.968 (3.772 in the FY2025 presentation). The FX note does
+    not say whether the differences arise on trade or financing balances.'
+- item: Provisions kept in operating income
+  source: 3004_NORTHERN_CEMENT/2025_Annual_filed2026-03-18.pdf p.8; 3004_NORTHERN_CEMENT/2023_Annual_filed2024-03-28.pdf p.8
+  note: Impairment of prepayments 9.467 (FY2022; a provision on advances, not IMPAIR_CF); impairment of other debit balances 3.84 (FY2024) and 3.25
+    (FY2025); ECL 0.476 (FY2022), 0.141 (FY2023), 0.95 (FY2024), 0.53 (FY2025); ECL reversal 2.0 (FY2022).
+- item: Finance cost basis
+  source: 3004_NORTHERN_CEMENT/2025_Annual_filed2026-03-18.pdf p.41, p.30
+  note: Finance cost includes long-term loan costs (56.95 in FY2025), interest on employee benefits (0.96), site-restoration unwinding (0.21) and
+    leases (0.27). Borrowing costs of 10.0 (FY2025) and 7.7 (FY2024) were capitalised into capital work in progress. No deposit income is printed
+    (FIN_INC blank).
+open_questions:
+- How and when the group obtained Northern Cement Company - Syria (consolidated with no sales in 2025, 21.4 of sales in 9M2026), and whether Syria
+  is treated as hyperinflationary (no IAS 29 disclosure seen).
+- The revenue added by the Baghdad plant (in the Iraq segment from 2026) is not disclosed.
+- The FY2023 product split differs between the FY2023 annual (clinker 431.9) and the FY2024 annual (cement 508.9, clinker 30.5).
+- The FY2024 gain on sale of PP&E is 0.085 in the FY2024 annual (labelled "loss" but positive) and 0.281 in the FY2025 annual; the total of other
+  income is the same.
+- Whether the FX gains (5.1 in FY2024, 1.3 in FY2025) arise on financing balances.

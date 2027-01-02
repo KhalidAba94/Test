@@ -1,0 +1,288 @@
+ticker: '2370'
+headline: >-
+  Revenue rose every year, from SAR 814m (FY2022) to SAR 1,482m (FY2025), 22.1% a year, and by 41.8% in 9M 2026 (SAR 1,560m), with the
+  UAE plant growing fastest. MESC moved from a net loss of SAR 11.8m in FY2022 to a net profit of SAR 102m in FY2025, but margins have
+  slipped since FY2024 (gross margin 17.6% in FY2024, 16.0% in FY2025 and 14.1% in 9M 2026) and growth is being financed with bank
+  debt: operating cash flow was -SAR 190m in 9M 2026 and borrowings reached SAR 413m at 30 September 2026 (SAR 176m at end-2025).
+lfl_basis:
+  definition_used: >-
+    Standard bridge on IFRS revenue as reported. Perimeter, FX, hyperinflation and accounting steps are none identified in every comparison:
+    the group is MESC (Saudi Arabia) and its 100% UAE subsidiary MESC Ras Al-Khaimah, held throughout; the Jordanian companies were
+    deconsolidated in 2017 and written off, so their transfers to the bank syndicate (April 2023, December 2024) moved no revenue; sales are
+    in riyals and dirhams, both pegged to the US dollar; and the FY2024 and 9M 2025 reclassifications changed cost of sales and finance cost,
+    not revenue. New capacity is not determinable because no volumes, capacity or new-line revenue are disclosed. Organic growth therefore
+    equals reported growth (13.8%, 23.4%, 29.6% and 41.8%); metal prices are part of it and cannot be separated.
+  perimeter_changes:
+  - event: MESC for Medium and High Voltage Cables (Jordan) shares transferred to the bank syndicate
+    date: '2023-04-12'
+    effect: not consolidated since October 2017; no revenue effect
+    source: 2370_MESC/2023_Annual_filed2024-03-14.pdf p.12
+  - event: MESC Jordan (19.9%, zero fair value) written off after the settlement clearance letter
+    date: '2024-12-16'
+    effect: investment, not a subsidiary; no revenue effect
+    source: 2370_MESC/2025_Annual_filed2026-04-20.pdf p.12
+  capacity_changes:
+  - event: UAE segment revenue rose from SAR 312.6m (FY2022) to SAR 699.0m (FY2025) and from SAR 522.6m to SAR 857.1m in 9M 2026
+    date: FY2023-9M2026
+    effect: capacity or new lines not described or quantified (not determinable)
+    source: 2370_MESC/2025_Annual_filed2026-04-20.pdf p.42; 2370_MESC/2026_Q3_filed2026-11-19.pdf p.14
+  fx_exposure: >-
+    Revenue is earned in Saudi Arabia and the UAE (UAE segment SAR 699.0m before eliminations in FY2025). The dirham and the riyal are both
+    pegged to the US dollar, so there is no translation effect. Copper, aluminium and lead purchases are hedged with commodity forwards.
+  price_volume_support: >-
+    Not determinable. The filings give revenue and profit before zakat by country and the copper hedge book (1,625 tonnes at SAR 40,385-40,579
+    a tonne at end-2025 against 2,000 tonnes at SAR 34,601 a year earlier), but no sales tonnes, kilometres or selling prices.
+  confidence: >-
+    High for the perimeter, FX, hyperinflation and accounting steps (none identified); new capacity and the price/volume split are not
+    determinable in every period.
+  uncertain: >-
+    How much of the growth came from higher copper and aluminium prices passed through to customers rather than more cable sold.
+price_volume:
+- period: FY2023 vs FY2022
+  text: >-
+    Revenue rose SAR 112m (+13.8%). Saudi segment revenue rose 10.8% (SAR 557.4m to SAR 617.5m) and UAE 20.6% (SAR 312.6m to SAR 376.9m).
+    No volumes or prices are given.
+  basis: disclosed (segments); price/volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 2370_MESC/2023_Annual_filed2024-03-14.pdf p.38; 2370_MESC/2024_Annual_filed2025-05-19.pdf p.40
+  refs:
+  - 2370-FY2023-REV
+  - 2370-FY2022-REV
+- period: FY2024 vs FY2023
+  text: >-
+    Revenue rose SAR 217m (+23.4%). Saudi segment revenue rose 24.8% to SAR 770.3m and UAE 16.6% to SAR 439.6m. The hedge book at end-2024
+    covered 2,000 tonnes of copper at SAR 34,601 a tonne; sales tonnes are not disclosed.
+  basis: disclosed (segments, hedge book); split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 2370_MESC/2025_Annual_filed2026-04-20.pdf p.36, p.42
+  refs:
+  - 2370-FY2024-REV
+  - 2370-FY2023-REV
+- period: FY2025 vs FY2024
+  text: >-
+    Revenue rose SAR 338m (+29.6%). UAE segment revenue rose 59.0% to SAR 699.0m and Saudi 18.6% to SAR 913.3m; sales between the two rose
+    to SAR 130.3m (SAR 66.0m). Copper hedged at end-2025 was priced at SAR 40,385-40,579 a tonne against SAR 34,601 a year earlier, which
+    points to higher metal costs, but the filing does not split revenue into price and volume.
+  basis: disclosed (segments, hedge book); split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 2370_MESC/2025_Annual_filed2026-04-20.pdf p.36, p.42
+  refs:
+  - 2370-FY2025-REV
+  - 2370-FY2024-REV
+- period: 9M 2026 vs 9M 2025
+  text: >-
+    Revenue rose SAR 460m (+41.8%). UAE segment revenue rose 64.0% (SAR 522.6m to SAR 857.1m) and Saudi 30.6% (SAR 671.3m to SAR 876.6m).
+    No volumes or prices are given.
+  basis: disclosed (segments); split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 2370_MESC/2026_Q3_filed2026-11-19.pdf p.14
+  refs:
+  - 2370-9M2026-REV
+  - 2370-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: >-
+      Revenue +13.8% to SAR 927m. Gross profit doubled (+102.9%) to SAR 152m and the gross margin rose to 16.4% (9.2%). Credit-loss lines
+      were small: a SAR 2.4m charge on trade receivables against a SAR 6.4m reversal in FY2022, and SAR 1.2m for late delivery in both years;
+      inventory write-downs were SAR 2.9m (SAR 1.6m). EBITDA rose 115.5% to SAR 96.2m; EBITDA margin 10.4% (5.5%). Saudi profit before zakat
+      rose to SAR 58.3m (SAR 21.8m) and the UAE turned a profit of SAR 7.7m (loss of SAR 2.2m). Finance cost rose to SAR 12.0m (SAR 6.9m).
+      Zakat fell to SAR 16.6m from SAR 30.9m, which had included SAR 21.0m for previous years (SAR 6.4m in FY2023). Net profit SAR 48.9m
+      against a loss of SAR 11.8m; net margin 5.3%; ROE 13.9%. Operating cash flow was SAR 81.6m and debt fell to SAR 9.0m (SAR 98.8m).
+    source: 2370_MESC/2023_Annual_filed2024-03-14.pdf p.9 (P&L), p.11 (cash flow), p.35 (zakat), p.38 (segments)
+    refs:
+    - 2370-FY2023-REV
+    - 2370-FY2022-REV
+    - 2370-FY2023-GP
+    - 2370-FY2023-EBITDA_C
+    - 2370-FY2023-FIN_COST
+    - 2370-FY2023-ZAKAT_TAX
+    - 2370-FY2022-ZAKAT_TAX
+    - 2370-FY2023-NI_ATTR
+    - 2370-FY2023-CFO
+    - 2370-FY2023-DEBT
+  - period: FY2024
+    driver: >-
+      Revenue +23.4% to SAR 1,144m. Gross profit rose 32.0% to SAR 201m and the gross margin to 17.6% (on the restated basis, which moved
+      SAR 5.7m of finance charges on material purchases out of cost of sales). Inventory write-downs rose to SAR 7.6m and late-delivery
+      provisions to SAR 1.7m. EBITDA rose 44.7% to SAR 139m; EBITDA margin 12.2%, the best year in the period. EBITDA includes a SAR 1.3m gain
+      on equipment sales (one-off); excluding it we calculate EBITDA rose 43.4% to SAR 138m. Finance cost (restated) rose to SAR 14.7m. Net
+      profit +86.0% to SAR 91.0m; net margin 8.0%; ROE 21.6%. Operating cash flow was -SAR 45.5m as receivables and inventories grew, and
+      debt rose to SAR 85.7m; net debt to EBITDA 0.5x.
+    source: 2370_MESC/2025_Annual_filed2026-04-20.pdf p.8 (P&L), p.10 (cash flow), p.41 (finance cost), p.46 (note 28); 2370_MESC/2024_Annual_filed2025-05-19.pdf
+      p.9, p.11
+    refs:
+    - 2370-FY2024-REV
+    - 2370-FY2024-GP
+    - 2370-FY2024-EBITDA_C
+    - 2370-FY2024-OPINC
+    - 2370-FY2024-FIN_COST
+    - 2370-FY2024-NI_ATTR
+    - 2370-FY2024-CFO
+    - 2370-FY2024-DEBT
+    - 2370-FY2024-NET_DEBT
+  - period: FY2025
+    driver: >-
+      Revenue +29.6% to SAR 1,482m, led by the UAE segment (+59.0%). Gross profit rose 18.3% to SAR 237m but the gross margin fell to 16.0%:
+      cost of sales carries a SAR 12.9m provision for late delivery to clients (SAR 1.7m in FY2024; the cash flow calls it an impairment of
+      retention receivables, note 10-3) and inventory write-downs of SAR 11.9m (SAR 7.6m); the trade-receivable charge was SAR 3.2m (SAR 3.0m).
+      Selling costs rose 28.2% to SAR 36.7m (sales commissions SAR 14.2m against SAR 8.2m) and G&A to SAR 63.4m (SAR 51.8m), including bank
+      charges of SAR 10.7m. EBITDA rose 13.2% to SAR 158m; EBITDA margin 10.6%. Finance cost rose to SAR 20.5m as loan interest rose to SAR
+      9.4m (SAR 3.0m). Net profit +11.7% to SAR 102m; net margin 6.9%; ROE 20.3%. Operating cash flow was SAR 5.0m; debt doubled to SAR 176m
+      (including a SAR 51.5m five-year UAE loan) and net debt to EBITDA rose to 0.9x. Copper hedges gained SAR 11.9m in other comprehensive
+      income.
+    source: 2370_MESC/2025_Annual_filed2026-04-20.pdf p.8 (P&L), p.10 (cash flow), p.34 (note 10-3), p.36-37 (hedges, loans), p.41 (expenses,
+      finance cost), p.42 (segments)
+    refs:
+    - 2370-FY2025-REV
+    - 2370-FY2025-GP
+    - 2370-FY2025-COGS
+    - 2370-FY2025-EBITDA_C
+    - 2370-FY2025-OPINC
+    - 2370-FY2025-FIN_COST
+    - 2370-FY2025-NI_ATTR
+    - 2370-FY2025-CFO
+    - 2370-FY2025-DEBT
+    - 2370-FY2025-NET_DEBT
+  - period: 9M2026
+    driver: >-
+      Revenue +41.8% to SAR 1,560m (UAE segment +64.0%, Saudi +30.6%). Gross profit rose 32.1% to SAR 220m, but the gross margin fell to 14.1%
+      (15.1%); the delayed-delivery provision was SAR 6.2m (SAR 4.3m) and inventory write-downs SAR 4.4m (SAR 3.2m). Selling costs rose to
+      SAR 43.6m (SAR 26.3m). EBITDA rose 25.9% to SAR 137m; EBITDA margin 8.8% (9.9%). Finance cost rose to SAR 24.2m (SAR 14.3m). Net profit
+      +21.4% to SAR 84.2m; net margin 5.4%; ROE 19.8% (annualised). Operating cash flow was -SAR 190m (-SAR 6.1m): trade receivables rose by
+      SAR 322m and inventories by SAR 116m, partly offset by SAR 103m more trade payables. Short-term facilities funded the gap, so borrowings
+      rose to SAR 413m (SAR 131m at 30 Sep 2025) and net debt to EBITDA to 2.1x on annualised EBITDA.
+    source: 2370_MESC/2026_Q3_filed2026-11-19.pdf p.5 (P&L), p.7 (cash flow), p.12 (loans), p.14 (segments), p.15 (note 13)
+    refs:
+    - 2370-9M2026-REV
+    - 2370-9M2025-REV
+    - 2370-9M2026-GP
+    - 2370-9M2026-EBITDA_C
+    - 2370-9M2025-EBITDA_C
+    - 2370-9M2026-FIN_COST
+    - 2370-9M2026-NI_ATTR
+    - 2370-9M2026-CFO
+    - 2370-9M2025-CFO
+    - 2370-9M2026-DEBT
+    - 2370-9M2025-DEBT
+    - 2370-9M2026-NET_DEBT
+  one_offs:
+  - item: Capital gain on sale of property, plant and equipment
+    period: FY2022
+    amount_sar_m: 0.050
+    line: Other income (cash-flow adjustment)
+    source: 2370_MESC/2023_Annual_filed2024-03-14.pdf p.11
+    tax_nci: 'No minority interests, but the zakat effect is not disclosed: not determinable, profit kept as reported'
+  - item: Capital gain on sale of property, plant and equipment
+    period: FY2023
+    amount_sar_m: 0.025
+    line: Other income (cash-flow adjustment)
+    source: 2370_MESC/2023_Annual_filed2024-03-14.pdf p.11
+    tax_nci: 'No minority interests, but the zakat effect is not disclosed: not determinable, profit kept as reported'
+  - item: Capital gain on sale of property, plant and equipment
+    period: FY2024
+    amount_sar_m: 1.262
+    line: Other income (cash-flow adjustment)
+    source: 2370_MESC/2025_Annual_filed2026-04-20.pdf p.10
+    tax_nci: 'No minority interests, but the zakat effect is not disclosed: not determinable, profit kept as reported'
+  - item: Capital gain on sale of property, plant and equipment
+    period: FY2025
+    amount_sar_m: 0.055
+    line: Other income (cash-flow adjustment)
+    source: 2370_MESC/2025_Annual_filed2026-04-20.pdf p.10
+    tax_nci: 'No minority interests, but the zakat effect is not disclosed: not determinable, profit kept as reported'
+  - item: Gain on sale of property, plant and equipment
+    period: 9M2026
+    amount_sar_m: 0.102
+    line: Other income (cash-flow adjustment)
+    source: 2370_MESC/2026_Q3_filed2026-11-19.pdf p.7
+    tax_nci: 'No minority interests, but the zakat effect is not disclosed: not determinable, profit kept as reported'
+developments:
+- date: '2023-04-12'
+  category: M&A
+  text: >-
+    The shares of MESC for Medium and High Voltage Cables (Jordan), deconsolidated in 2017, passed to the Jordanian bank syndicate under the
+    settlement agreement. On 16 December 2024 MESC received the clearance letter releasing it from all claims on its Jordanian investments,
+    and the 19.9% MESC Jordan stake was written off; the company reports no financial effect.
+  source: 2370_MESC/2023_Annual_filed2024-03-14.pdf p.12; 2370_MESC/2025_Annual_filed2026-04-20.pdf p.12
+- date: '2025'
+  category: financing
+  text: >-
+    MESC resumed cash dividends: SAR 40m paid in 2025, SAR 24m for the first half of 2026 (paid 9 July 2026) and SAR 24m for the second half
+    of 2026 declared on 3 November 2026.
+  source: 2370_MESC/2025_Annual_filed2026-04-20.pdf p.10; 2370_MESC/2026_Q3_filed2026-11-19.pdf p.13, p.16
+- date: '2025'
+  category: financing
+  text: >-
+    The UAE subsidiary borrowed SAR 51.5m from a local bank (EIBOR plus a margin, 20 quarterly instalments) to repay the parent's loan to it;
+    SAR 45.1m was outstanding at 30 September 2026.
+  source: 2370_MESC/2025_Annual_filed2026-04-20.pdf p.37; 2370_MESC/2026_Q3_filed2026-11-19.pdf p.12
+- date: '2026-04-06'
+  category: governance
+  text: The FY2025 accounts were audited by Professional Consultants Company (unmodified opinion), replacing Al-Kharashi & Co. (Mazars).
+  source: 2370_MESC/2025_Annual_filed2026-04-20.pdf p.3
+- date: '2026-09-30'
+  category: financing
+  text: >-
+    Borrowings reached SAR 413m (short-term bank facilities and borrowing SAR 368m, UAE term loan SAR 45.1m), up from SAR 176m at end-2025.
+    They funded working capital: receivables rose by SAR 322m and inventories by SAR 116m in 9M 2026. Letters of credit and guarantees rose to
+    SAR 396m (SAR 279m at end-2025).
+  source: 2370_MESC/2026_Q3_filed2026-11-19.pdf p.7, p.12, p.14
+- date: '2026-10-26'
+  category: operations
+  text: >-
+    Electricity and water tariffs rise from 1 January 2027; the company says production costs may be affected and has not quantified the effect.
+  source: 2370_MESC/2026_Q3_filed2026-11-19.pdf p.16
+what_it_means:
+  improved: >-
+    Scale and profitability: revenue grew 22.1% a year from FY2022 to FY2025 and 41.8% in 9M 2026; EBITDA rose from SAR 44.7m (FY2022) to SAR
+    158m (FY2025), and the company went from a net loss to a net profit of SAR 102m, with ROE of 20.3% in FY2025. The UAE business turned from
+    a loss in FY2022 to SAR 19.4m of profit before zakat in FY2025.
+  weakened: >-
+    Margins and cash: the gross margin fell from 17.6% (FY2024) to 16.0% (FY2025) and 14.1% (9M 2026), and the EBITDA margin from 12.2% to
+    8.8%. Operating cash flow was negative in FY2024 (-SAR 45.5m) and 9M 2026 (-SAR 190m), so debt rose from SAR 9.0m at end-2023 to SAR 413m
+    at 30 September 2026 and finance cost to SAR 24.2m in nine months.
+  why: >-
+    Growth came from both countries, fastest in the UAE, and needed large amounts of receivables and inventory financed with short-term bank
+    lines. Late-delivery penalties and inventory write-downs, larger selling commissions and higher interest absorbed part of the gain in gross
+    profit.
+  uncertain: >-
+    The split between metal-price pass-through and volume; how quickly the SAR 908m of net trade receivables (current SAR 844m, non-current SAR 63.8m)
+    at 30 September 2026 turn into cash; and the effect of the 2027 energy tariff increase and of Gulf geopolitical tensions, which the company has not quantified.
+confidence_overall: Medium
+data_notes:
+- >-
+  MESC files PDF statements only (no XBRL), so every figure was read from the PDFs; the FY2022 annual is a scanned document. Auditors:
+  Al-Kharashi & Co. (Mazars) for FY2022-FY2024 and Professional Consultants Company for FY2025, all unmodified; interim reviews unmodified.
+- >-
+  FY2024 restatement (FY2025 annual note 28, p.46): finance charges on material purchases of SAR 5.73m moved from cost of sales to finance cost
+  (finance cost SAR 8.94m to SAR 14.67m), the SAR 1.70m late-delivery provision moved into cost of sales and SAR 1.53m of salaries moved to G&A;
+  we calculate cost of sales fell by SAR 5.56m, so gross profit rose from SAR 195.2m to SAR 200.8m. Profit before zakat is unchanged (SAR 104.8m).
+  FY2023 and earlier were not restated, so FY2023 cost of sales may still hold some purchase finance charges (FY2023 finance cost already held
+  SAR 6.85m of them): the FY2023 to FY2024 gross margin comparison is on slightly different bases. The 2026 Q3 interim (note 13) likewise moved
+  the 9M 2025 delayed-delivery provision (SAR 4.28m) into cost of sales.
+- >-
+  Cash-flow basis break: finance cost paid is inside operating cash flow in FY2022 (SAR 2.92m) and FY2023 (SAR 3.46m) but in financing from
+  FY2024 (restated FY2024 SAR 6.77m; FY2025 SAR 9.42m; 9M 2025 SAR 3.04m; 9M 2026 SAR 6.12m). FY2024 operating cash flow was restated from
+  -SAR 52.2m to -SAR 45.5m and 9M 2025 from -SAR 9.1m to -SAR 6.1m. On the earlier basis (after interest paid) we calculate operating cash flow
+  of -SAR 52.2m (FY2024), -SAR 4.4m (FY2025) and -SAR 196.0m (9M 2026), so CFO is not comparable between FY2023 and later years.
+- >-
+  Finance cost includes finance charges on material purchases (SAR 9.51m FY2025, SAR 10.29m FY2024 restated) and employee-benefit interest;
+  bank charges (SAR 10.65m FY2025, SAR 9.59m FY2024) sit in G&A, outside finance cost. MESC has no finance income line and no associates, so our
+  operating income is profit before zakat plus finance cost; it includes other income (SAR 1.53m FY2025, SAR 2.05m FY2024).
+- >-
+  Zakat: the FY2022 charge of SAR 30.9m includes SAR 21.0m for previous years and FY2023 includes SAR 6.4m; these sit below profit before zakat
+  and are drivers, not one-offs. The 2015-2018 assessment (SAR 38.5m) is paid in instalments until August 2026.
+- >-
+  Credit losses and provisions stay in operating income. Trade receivables: FY2022 reversal SAR 6.45m; then SAR 2.40m, 2.95m, 3.19m (FY2023-FY2025),
+  SAR 2.39m (9M 2025), SAR 2.38m (9M 2026). Late-delivery provision: SAR 1.20m, 1.20m, 1.70m, 12.88m (FY2022-FY2025), SAR 4.28m and 6.25m (9M
+  2025, 9M 2026). The FY2025 charge of SAR 12.88m is labelled "impairment loss on retention receivables" in the cash flow but is the late-delivery
+  provision of note 10-3 (balance SAR 21.8m); it distorts FY2025: without it and the SAR 1.70m of FY2024 we calculate EBITDA of SAR 170.5m in
+  FY2025 (11.5% of revenue) against SAR 141.0m in FY2024 (+21.0%). Inventory write-downs: SAR 1.60m, 2.90m, 7.61m, 11.87m, SAR 3.20m, 4.37m.
+- >-
+  One-offs are only property, plant and equipment disposal gains (SAR 0.05m, 0.02m, 1.26m, 0.06m in FY2022-FY2025; nil in 9M 2025; SAR 0.10m in
+  9M 2026). EBITDA excluding one-offs (we calculate): FY2022 SAR 44.6m, FY2023 SAR 96.2m, FY2024 SAR 138.0m, FY2025 SAR 157.6m, 9M 2025 SAR
+  109.1m, 9M 2026 SAR 137.2m. There are no minority interests; the zakat effect is not disclosed, so net profit is not adjusted.
+- >-
+  9M ROE and net debt to EBITDA are on annualised profit and EBITDA. Net debt includes lease liabilities (SAR 10.7m at 30 September 2026).
+  Debt excludes the derivative position (asset SAR 10.8m at end-2025, SAR 5.7m at 30 September 2026).

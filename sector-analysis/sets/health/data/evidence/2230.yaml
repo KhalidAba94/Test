@@ -1,0 +1,785 @@
+# Evidence from Saudi Chemical Holding Company filings. Facts only; page = physical PDF page; amounts in SAR m (the filings print SAR '000) unless a unit says otherwise.
+# The FY2022 and FY2023 annuals and some FY2025 pages are scanned: figures read by OCR and checked against printed totals.
+ticker: '2230'
+company: Saudi Chemical Holding Company
+perimeter_changes:
+- event: No acquisition, disposal or deconsolidation of a business in FY2022-9M2026; the operating subsidiaries (SCCL explosives, SITCO Pharma,
+    CCCIL, AJA Pharma, Suez International Nitrate in Egypt) are unchanged
+  type: null
+  date: null
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2022-9M2026
+  unit: SAR m
+  source: 2230_CHEMICAL/2025_Annual_filed2026-03-15.pdf
+  page: 14
+  quote: null
+  status: not found
+- event: 'Care Supply Chain for Logistic Services (CSC): 50% joint venture registered on 11 December 2022 (transport, warehousing and distribution),
+    equity-accounted'
+  type: new_subsidiary
+  date: '2022-12-11'
+  consideration: 0.25
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2022
+  unit: SAR m
+  source: 2230_CHEMICAL/2023_Annual_filed2024-03-17.pdf
+  page: 37
+  quote: with an ownership interest of 50%. The Joint Venture has been incorporated as per Saudi Regulations and registered in Riyadh
+  note: 'A joint venture, not a subsidiary: share of profit 3.9 (FY2023) and loss 7.7 (FY2024) below operating profit; investment written down
+    (JV loss provision 3.5).'
+- event: Rights to manufacture, market and distribute one medicine in Saudi Arabia bought in 2022 (intangible 138.8), made and supplied by AJA
+    Pharma
+  type: acquisition
+  date: '2022'
+  consideration: 138.82
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2022
+  unit: SAR m
+  source: 2230_CHEMICAL/2025_Annual_filed2026-03-15.pdf
+  page: 35
+  quote: Represents the acquisition of rights of manufacturing, marketing, and distribution of one medicine product in Saudi Arabia.
+  note: An asset purchase, not a business combination; in CAPEX (intangibles 140.2 in FY2022). Revenue from the product is not given.
+- event: Sihavita Holding Company and XND Holding Company set up in 2024 for an internal reorganisation (CCCIL and AJA Pharma moved to Sihavita
+    for nil consideration, then moved back by board resolution)
+  type: new_subsidiary
+  date: '2024'
+  consideration: 0.0
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2024
+  unit: SAR m
+  source: 2230_CHEMICAL/2025_Annual_filed2026-03-15.pdf
+  page: 15
+  quote: During 2024, the Group established two holding companies “Sihavita Holding Company” and “Xnd Holding Company”,
+  note: Internal; no effect on consolidated revenue.
+segments:
+- period: FY2022
+  segment: Explosives
+  basis: operating
+  revenue: 324.178
+  profit: 49.967
+  unit: SAR m
+  source: 2230_CHEMICAL/2023_Annual_filed2024-03-17.pdf
+  page: 32
+  note: External revenue; profit = segment (comprehensive) income as printed. Ammonium nitrate is the plant in Egypt; all other segments are in
+    Saudi Arabia.
+- period: FY2022
+  segment: Medicine and medical supplies
+  basis: operating
+  revenue: 3360.887
+  profit: 60.538
+  unit: SAR m
+  source: 2230_CHEMICAL/2023_Annual_filed2024-03-17.pdf
+  page: 32
+  note: Inter-segment revenue 86.8.
+- period: FY2022
+  segment: Production of ammonium nitrate (Egypt)
+  basis: 'operating (geographic: Egypt)'
+  revenue: 10.803
+  profit: 0.285
+  unit: SAR m
+  source: 2230_CHEMICAL/2023_Annual_filed2024-03-17.pdf
+  page: 32
+  note: Inter-segment revenue 66.8.
+- period: FY2023
+  segment: Explosives
+  basis: operating
+  revenue: 505.657
+  profit: 85.774
+  unit: SAR m
+  source: 2230_CHEMICAL/2024_Annual_filed2025-03-12.pdf
+  page: 32
+  note: External revenue; profit = segment (comprehensive) income as printed. Ammonium nitrate is the plant in Egypt; all other segments are in
+    Saudi Arabia.
+- period: FY2023
+  segment: Medicine and medical supplies
+  basis: operating
+  revenue: 4349.191
+  profit: 116.589
+  unit: SAR m
+  source: 2230_CHEMICAL/2024_Annual_filed2025-03-12.pdf
+  page: 32
+  note: Inter-segment revenue 123.9.
+- period: FY2023
+  segment: Production of ammonium nitrate (Egypt)
+  basis: 'operating (geographic: Egypt)'
+  revenue: 0.0
+  profit: 1.466
+  unit: SAR m
+  source: 2230_CHEMICAL/2024_Annual_filed2025-03-12.pdf
+  page: 32
+  note: No external revenue; inter-segment revenue 94.2.
+- period: FY2024
+  segment: Explosives
+  basis: operating
+  revenue: 375.9
+  profit: 40.748
+  unit: SAR m
+  source: 2230_CHEMICAL/2025_Annual_filed2026-03-15.pdf
+  page: 32
+  note: External revenue; profit = segment (comprehensive) income as printed. Ammonium nitrate is the plant in Egypt; all other segments are in
+    Saudi Arabia.
+- period: FY2024
+  segment: Medicine and medical supplies
+  basis: operating
+  revenue: 5974.272
+  profit: 254.072
+  unit: SAR m
+  source: 2230_CHEMICAL/2025_Annual_filed2026-03-15.pdf
+  page: 32
+  note: Inter-segment revenue 137.4.
+- period: FY2024
+  segment: Production of ammonium nitrate (Egypt)
+  basis: 'operating (geographic: Egypt)'
+  revenue: 25.112
+  profit: -0.032
+  unit: SAR m
+  source: 2230_CHEMICAL/2025_Annual_filed2026-03-15.pdf
+  page: 32
+  note: Inter-segment revenue 58.6; segment assets 168.1.
+- period: FY2025
+  segment: Explosives
+  basis: operating
+  revenue: 394.997
+  profit: 22.141
+  unit: SAR m
+  source: 2230_CHEMICAL/2025_Annual_filed2026-03-15.pdf
+  page: 32
+  note: Segment ECL release 2.2.
+- period: FY2025
+  segment: Medicine and medical supplies
+  basis: operating
+  revenue: 6447.165
+  profit: 306.181
+  unit: SAR m
+  source: 2230_CHEMICAL/2025_Annual_filed2026-03-15.pdf
+  page: 32
+  note: Inter-segment revenue 271.5; segment ECL charge 65.3.
+- period: FY2025
+  segment: Production of ammonium nitrate (Egypt)
+  basis: 'operating (geographic: Egypt)'
+  revenue: 38.512
+  profit: -0.042
+  unit: SAR m
+  source: 2230_CHEMICAL/2025_Annual_filed2026-03-15.pdf
+  page: 32
+  note: Inter-segment revenue 58.3; segment assets 86.4.
+- period: 9M2025
+  segment: Explosives
+  basis: operating
+  revenue: 284.774
+  profit: 14.604
+  unit: SAR m
+  source: 2230_CHEMICAL/2026_Q3_filed2026-11-06.pdf
+  page: 20-21
+  note: External revenue; profit = segment (comprehensive) income as printed. Ammonium nitrate is the plant in Egypt; all other segments are in
+    Saudi Arabia.
+- period: 9M2025
+  segment: Medicine and medical supplies
+  basis: operating
+  revenue: 4880.188
+  profit: 229.577
+  unit: SAR m
+  source: 2230_CHEMICAL/2026_Q3_filed2026-11-06.pdf
+  page: 20-21
+- period: 9M2025
+  segment: Production of ammonium nitrate (Egypt)
+  basis: 'operating (geographic: Egypt)'
+  revenue: 32.451
+  profit: 1.271
+  unit: SAR m
+  source: 2230_CHEMICAL/2026_Q3_filed2026-11-06.pdf
+  page: 20-21
+- period: 9M2026
+  segment: Explosives
+  basis: operating
+  revenue: 308.723
+  profit: -6.529
+  unit: SAR m
+  source: 2230_CHEMICAL/2026_Q3_filed2026-11-06.pdf
+  page: 20-21
+  note: Q3 2026 explosives revenue 117.0 (108.5).
+- period: 9M2026
+  segment: Medicine and medical supplies
+  basis: operating
+  revenue: 4949.09
+  profit: 243.524
+  unit: SAR m
+  source: 2230_CHEMICAL/2026_Q3_filed2026-11-06.pdf
+  page: 20-21
+- period: 9M2026
+  segment: Production of ammonium nitrate (Egypt)
+  basis: 'operating (geographic: Egypt)'
+  revenue: 8.78
+  profit: -1.205
+  unit: SAR m
+  source: 2230_CHEMICAL/2026_Q3_filed2026-11-06.pdf
+  page: 20-21
+revenue_drivers:
+- period: FY2022
+  driver: Revenue from government customers
+  value: 1525.861
+  unit: SAR m
+  source: 2230_CHEMICAL/2023_Annual_filed2024-03-17.pdf
+  page: 45
+  quote: null
+  note: Non-government 2,170.0 (we calculate as total less government).
+- period: FY2023
+  driver: Revenue from government customers (as first reported)
+  value: 2376.552
+  unit: SAR m
+  source: 2230_CHEMICAL/2023_Annual_filed2024-03-17.pdf
+  page: 45
+  quote: null
+  note: Re-split to 1,890.7 in the FY2024 annual comparative (p45); total revenue unchanged.
+- period: FY2023
+  driver: Revenue from government customers (as re-presented in the FY2024 annual)
+  value: 1890.71
+  unit: SAR m
+  source: 2230_CHEMICAL/2024_Annual_filed2025-03-12.pdf
+  page: 45
+  quote: null
+- period: FY2024
+  driver: Revenue from government customers
+  value: 2217.863
+  unit: SAR m
+  source: 2230_CHEMICAL/2025_Annual_filed2026-03-15.pdf
+  page: 45
+  quote: Government 2,482,279 2,217,863
+  note: Non-government 4,157.4.
+- period: FY2025
+  driver: Revenue from government customers
+  value: 2482.279
+  unit: SAR m
+  source: 2230_CHEMICAL/2025_Annual_filed2026-03-15.pdf
+  page: 45
+  quote: Government 2,482,279 2,217,863
+  note: Non-government 4,398.4; sale of goods 6,826.8 and services 53.9 (6,336.6 and 38.7 in FY2024).
+- period: 9M2025
+  driver: Revenue from government customers
+  value: 1880.443
+  unit: SAR m
+  source: 2230_CHEMICAL/2026_Q3_filed2026-11-06.pdf
+  page: 17
+  quote: Government 502,755 633,910 1,729,641 1,880,443
+  note: Non-government 3,317.0; services 36.4.
+- period: 9M2026
+  driver: Revenue from government customers
+  value: 1729.641
+  unit: SAR m
+  source: 2230_CHEMICAL/2026_Q3_filed2026-11-06.pdf
+  page: 17
+  quote: Government 502,755 633,910 1,729,641 1,880,443
+  note: Non-government 3,537.0 (+6.6%); government -8.0%; services 65.8. Q3 2026 revenue 1,697.5 against 1,788.1.
+- period: FY2025
+  driver: Expected credit loss charge on trade receivables
+  value: 63.117
+  unit: SAR m
+  source: 2230_CHEMICAL/2025_Annual_filed2026-03-15.pdf
+  page: 10
+  quote: null
+  note: FY2024 105.7; FY2023 63.9 and FY2022 48.3 (FY2023 annual p10); 9M2025 58.0 and 9M2026 41.5 (2026 Q3 p5). Allowance 281.3 at end-2025 (268.3)
+    after write-offs of 50.1 (p38); 322.9 at 30 September 2026 (p15).
+- period: FY2025
+  driver: Share of trade receivables due from Saudi government institutions
+  value: 64
+  unit: '%'
+  source: 2230_CHEMICAL/2025_Annual_filed2026-03-15.pdf
+  page: 37
+  quote: Trade receivables from Saudi government institutions represent 64% of the total trade receivables as on 31 December
+  note: 62% at end-2024. The 2026 Q3 interim gives 64% at 30 September 2026 and 66% at 31 December 2025 (p15).
+- period: FY2025
+  driver: Provision for inventories (charge)
+  value: 14.278
+  unit: SAR m
+  source: 2230_CHEMICAL/2025_Annual_filed2026-03-15.pdf
+  page: 13
+  quote: null
+  note: 24.3 (FY2024), 28.1 (FY2023), 27.0 (FY2022 restated; 20.3 first reported), 8.8 (9M2025), reversal 3.0 (9M2026); inventory written off
+    22.4 (FY2025) and 12.1 (FY2024).
+- period: FY2024
+  driver: Provision for advances to supplier (general and administrative expenses)
+  value: 31.214
+  unit: SAR m
+  source: 2230_CHEMICAL/2025_Annual_filed2026-03-15.pdf
+  page: 46
+  quote: Provision for Advances to Supplier - 31,214
+  note: 0.9 in FY2023 (FY2024 annual p46); reversal of 1.5 in FY2025 (p38); 1.8 charged in 9M2026 (2026 Q3 p7).
+- period: FY2025
+  driver: Marketing support received (other income)
+  value: 6.365
+  unit: SAR m
+  source: 2230_CHEMICAL/2025_Annual_filed2026-03-15.pdf
+  page: 47
+  quote: Marketing support 6,365 -
+  note: Nil in FY2024. Kept in operating income (not described as one-time).
+- period: FY2022
+  driver: Foreign currency exchange losses (face of income statement)
+  value: 12.454
+  unit: SAR m
+  source: 2230_CHEMICAL/2023_Annual_filed2024-03-17.pdf
+  page: 10
+  quote: Foreign currency exchange losses (5,152) (12,454)
+  note: 5.2 (FY2023), 0.8 (FY2024), gain 0.006 (FY2025). The notes do not link them to financing balances.
+one_offs:
+- period: FY2022
+  item: Revaluation gain on derivative financial instruments (profit-rate swaps, no hedge accounting)
+  amount: 4.198
+  unit: SAR m
+  pnl_line: Revaluation gains on derivative financial instruments (below operating profit)
+  recurring: false
+  source: 2230_CHEMICAL/2023_Annual_filed2024-03-17.pdf
+  page: 10
+  quote: Revaluation (loss) gains on derivative financial instruments 10 (2,418) 4,198
+- period: FY2022
+  item: Unutilized accruals written back
+  amount: 1.703
+  unit: SAR m
+  pnl_line: Other income, net
+  recurring: false
+  source: 2230_CHEMICAL/2023_Annual_filed2024-03-17.pdf
+  page: 47
+  quote: Unutilized accruals - 1,703
+  note: The FY2022 annual (p46) describes other income as including SR 1.6 million reimbursement of a penalty; registered once.
+- period: FY2022
+  item: Loss on disposal of property, plant and equipment
+  amount: 0.196
+  unit: SAR m
+  pnl_line: Other income, net
+  recurring: false
+  source: 2230_CHEMICAL/2023_Annual_filed2024-03-17.pdf
+  page: 47
+  quote: Gain / (loss) on disposal of property, plant and equipment (Note 6) 830 (196)
+  note: 0.238 in the FY2022 annual cash flow (p13).
+- period: FY2023
+  item: Revaluation loss on derivative financial instruments
+  amount: 2.418
+  unit: SAR m
+  pnl_line: Revaluation (loss) gains on derivative financial instruments
+  recurring: false
+  source: 2230_CHEMICAL/2023_Annual_filed2024-03-17.pdf
+  page: 10
+  quote: Revaluation (loss) gains on derivative financial instruments 10 (2,418) 4,198
+- period: FY2023
+  item: Gain on disposal of property, plant and equipment
+  amount: 0.83
+  unit: SAR m
+  pnl_line: Other (expenses) income, net
+  recurring: false
+  source: 2230_CHEMICAL/2023_Annual_filed2024-03-17.pdf
+  page: 47
+  quote: Gain / (loss) on disposal of property, plant and equipment (Note 6) 830 (196)
+- period: FY2024
+  item: Revaluation gain on derivative financial instruments
+  amount: 0.16
+  unit: SAR m
+  pnl_line: Revaluation gain on derivative financial instruments
+  recurring: false
+  source: 2230_CHEMICAL/2025_Annual_filed2026-03-15.pdf
+  page: 13
+  quote: Revaluation gain on derivative financial instruments 9 (329) ( 160)
+- period: FY2024
+  item: Loss on disposal of property, plant and equipment
+  amount: 0.058
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 2230_CHEMICAL/2025_Annual_filed2026-03-15.pdf
+  page: 47
+  quote: Loss on disposal of property, plant and equipment (Note 6) (743) (58)
+- period: FY2024
+  item: Loss on disposal of lease
+  amount: 0.536
+  unit: SAR m
+  pnl_line: Other income / operating expenses (cash-flow add-back)
+  recurring: false
+  source: 2230_CHEMICAL/2025_Annual_filed2026-03-15.pdf
+  page: 13
+  quote: Loss on disposal of lease 536
+- period: FY2025
+  item: Revaluation gain on derivative financial instruments
+  amount: 0.329
+  unit: SAR m
+  pnl_line: Revaluation gain on derivative financial instruments
+  recurring: false
+  source: 2230_CHEMICAL/2025_Annual_filed2026-03-15.pdf
+  page: 13
+  quote: Revaluation gain on derivative financial instruments 9 (329) ( 160)
+- period: FY2025
+  item: Loss on disposal of property, plant and equipment
+  amount: 0.743
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 2230_CHEMICAL/2025_Annual_filed2026-03-15.pdf
+  page: 47
+  quote: Loss on disposal of property, plant and equipment (Note 6) (743) (58)
+- period: FY2025
+  item: Government penalties
+  amount: 7.559
+  unit: SAR m
+  pnl_line: Selling and distribution expenses
+  recurring: false
+  source: 2230_CHEMICAL/2025_Annual_filed2026-03-15.pdf
+  page: 46
+  quote: Government Penalties 7,559 -
+  note: Authority and cause not given; penalties accrued 10.3 at end-2025 (5.1 at end-2024), p43.
+- period: 9M2025
+  item: Revaluation loss on derivative financial instruments
+  amount: 1.414
+  unit: SAR m
+  pnl_line: Revaluation on derivative financial instruments
+  recurring: false
+  source: 2230_CHEMICAL/2026_Q3_filed2026-11-06.pdf
+  page: 14
+  quote: null
+  note: The 9M2025 cash-flow add-back prints 1.179 (p7).
+- period: 9M2026
+  item: Revaluation gain on derivative financial instruments
+  amount: 5.619
+  unit: SAR m
+  pnl_line: Revaluation on derivative financial instruments
+  recurring: false
+  source: 2230_CHEMICAL/2026_Q3_filed2026-11-06.pdf
+  page: 14
+  quote: null
+restatements:
+- period_restated: FY2022
+  item: Finance costs (FIN_COST)
+  from: 58.027
+  to: 58.432
+  unit: SAR m
+  reason: Finance income (0.405) shown on its own line instead of netted; note 35 gives no amounts.
+  source: 2230_CHEMICAL/2023_Annual_filed2024-03-17.pdf
+  page: 10, 53
+  quote: Certain comparative figures for the previous year have been reclassified to conform to the current year’s
+- period_restated: FY2022
+  item: Finance income (FIN_INC)
+  from: null
+  to: 0.405
+  unit: SAR m
+  reason: Shown separately for the first time.
+  source: 2230_CHEMICAL/2023_Annual_filed2024-03-17.pdf
+  page: 10
+  quote: null
+- period_restated: FY2022
+  item: Depreciation and amortisation in the cash flow (DA_CF)
+  from: 45.315
+  to: 45.037
+  unit: SAR m
+  reason: Amortisation 2.382 to 2.104, the figure in the FY2022 intangibles note.
+  source: 2230_CHEMICAL/2023_Annual_filed2024-03-17.pdf
+  page: 13
+  quote: null
+- period_restated: FY2022
+  item: Operating cash flow (CFO)
+  from: 715.809
+  to: 707.148
+  unit: SAR m
+  reason: 8.507 of outflow moved from capex into the accrued-expenses movement; 0.403 from lease principal to finance cost paid.
+  source: 2230_CHEMICAL/2023_Annual_filed2024-03-17.pdf
+  page: 13
+  quote: null
+- period_restated: FY2022
+  item: Capital expenditure (CAPEX)
+  from: 268.566
+  to: 260.058
+  unit: SAR m
+  reason: PP&E and CWIP purchases 128.316 to 7.580 + 112.229; intangibles 140.250 to 140.249.
+  source: 2230_CHEMICAL/2023_Annual_filed2024-03-17.pdf
+  page: 13
+  quote: null
+- period_restated: FY2023
+  item: Revenue from government customers
+  from: 2376.552
+  to: 1890.71
+  unit: SAR m
+  reason: Re-split between government and non-government customers in the FY2024 annual; no reason given; total revenue unchanged.
+  source: 2230_CHEMICAL/2024_Annual_filed2025-03-12.pdf
+  page: 45
+  quote: null
+- period_restated: FY2024
+  item: Cost of revenues (COGS)
+  from: 5500.101
+  to: 5522.417
+  unit: SAR m
+  reason: 22.316 moved from selling and distribution expenses (note 35).
+  source: 2230_CHEMICAL/2025_Annual_filed2026-03-15.pdf
+  page: 53
+  quote: Cost of sales 5,500,101 22,316 5,522,417
+- period_restated: FY2024
+  item: Gross profit (GP)
+  from: 875.183
+  to: 852.867
+  unit: SAR m
+  reason: Same reclassification (note 35); operating profit unchanged.
+  source: 2230_CHEMICAL/2025_Annual_filed2026-03-15.pdf
+  page: 10, 53
+  quote: null
+- period_restated: 9M2025
+  item: Cost of revenues (COGS)
+  from: 4523.184
+  to: 4550.52
+  unit: SAR m
+  reason: 27.336 moved from selling and distribution expenses (note 16).
+  source: 2230_CHEMICAL/2026_Q3_filed2026-11-06.pdf
+  page: 21
+  quote: Cost of revenues 4,523,184 27,336 4,550,520
+- period_restated: 9M2025
+  item: Gross profit (GP)
+  from: 674.229
+  to: 646.893
+  unit: SAR m
+  reason: Same reclassification (note 16).
+  source: 2230_CHEMICAL/2026_Q3_filed2026-11-06.pdf
+  page: 5, 21
+  quote: null
+- period_restated: 9M2025
+  item: Finance costs (FIN_COST)
+  from: 79.399
+  to: 78.271
+  unit: SAR m
+  reason: 1.128 moved into general and administrative expenses (112.853 to 113.981); not itemised.
+  source: 2230_CHEMICAL/2026_Q3_filed2026-11-06.pdf
+  page: 5
+  quote: null
+significant_events:
+- date: '2022'
+  event: Finance costs capitalised into the Hail pharmaceutical plant and the Riyadh explosives plant
+  financial_effect: 12.1 capitalised (5.4 in 2021); 2.7 in 2023; nil in 2024
+  source: 2230_CHEMICAL/2022_Annual_filed2023-03-23.pdf
+  page: 33
+  quote: The finance costs included in the qualified assets' costs during the year ended 31 December 2022 amounted to SR 12,1 million
+- date: '2023-06-21'
+  event: Extraordinary General Assembly approved a ten-for-one share split (843.2 million shares of SR 1)
+  financial_effect: No change in capital (843.2)
+  source: 2230_CHEMICAL/2023_Annual_filed2024-03-17.pdf
+  page: 39
+  quote: the Extraordinary General Assembly approved the recommendation of the Board of Directors to split the nominal value of the share from
+    SR 10 per share
+- date: '2023'
+  event: 'Zakat: final assessments to 2020 claimed SR 25m more; the Group accepted ZATCA''s settlement of SR 14.6m for 2015-2020'
+  financial_effect: In the zakat line (below PBT)
+  source: 2230_CHEMICAL/2023_Annual_filed2024-03-17.pdf
+  page: 45
+  quote: However, the Group has accepted ZATCA’s settlement of SR 14.6 million for the years 2015 to 2020.
+- date: '2024-01-02'
+  event: Explosion in a reactor at the Atshanah factory of Saudi Chemical Company Limited (non-adjusting event)
+  financial_effect: Preliminary estimate of damage and losses about SR 10m; no amount later identified as a separate line
+  source: 2230_CHEMICAL/2023_Annual_filed2024-03-17.pdf
+  page: 53
+  quote: preliminary estimates indicate potential physical damage and associated losses of approximately SR 10 million.
+- date: '2024'
+  event: Fuzes line (Riyadh explosives factory) and Sterile line (Hail) started production
+  financial_effect: 220.5 of capital work in progress capitalised
+  source: 2230_CHEMICAL/2024_Annual_filed2025-03-12.pdf
+  page: 33
+  quote: Accordingly, capital work-in-progress amounting to SR 220.5 million has been capitalized during the year.
+- date: '2025-11-06'
+  event: SCCL obtained an additional SIDF financing facility of 50m for working capital, repayable in one payment in November 2027
+  financial_effect: Debt; grant component recognised as a government grant
+  source: 2230_CHEMICAL/2025_Annual_filed2026-03-15.pdf
+  page: 39-40
+  quote: SCCL obtained an additional financing facility of 50 million to support working capital requirements.
+- date: '2025-12-31'
+  event: Capital work in progress 497.1, mainly the new Riyadh explosives factory, expected to start production in 2026
+  financial_effect: Capital commitments 36.3 (15.1 at end-2024)
+  source: 2230_CHEMICAL/2025_Annual_filed2026-03-15.pdf
+  page: 33, 52
+  quote: The plant is expected to commence production during the year ending 31 December 2026.
+- date: '2026'
+  event: TNT line of the Riyadh explosives factory completed and cleared; remaining lines expected to start in 2026
+  financial_effect: 348.9 capitalised from capital work in progress; capital commitments 57.9
+  source: 2230_CHEMICAL/2026_Q3_filed2026-11-06.pdf
+  page: 13, 19
+  quote: capital work-in-progress amounting to 348.9 million has been capitalized during the period.
+- date: '2026'
+  event: The company reports that regional geopolitical developments affected supply-chain cost and availability, without a material effect
+  financial_effect: Not quantified
+  source: 2230_CHEMICAL/2026_Q3_filed2026-11-06.pdf
+  page: 12
+  quote: while supply chain has been impacted in terms of cost and availability, these developments have not had a material impact
+- date: '2026'
+  event: Dividend of SR 0.10 a share paid
+  financial_effect: 84.3 paid in 9M2026 (42.2 a year in FY2022-FY2023)
+  source: 2230_CHEMICAL/2026_Q3_filed2026-11-06.pdf
+  page: 21
+  quote: null
+audit_opinion:
+- period: FY2022
+  opinion: Unmodified (Ernst & Young Professional Services)
+  emphasis_of_matter: None
+  source: 2230_CHEMICAL/2022_Annual_filed2023-03-23.pdf
+  page: 3
+- period: FY2023
+  opinion: Unmodified (Ernst & Young Professional Services)
+  emphasis_of_matter: None
+  source: 2230_CHEMICAL/2023_Annual_filed2024-03-17.pdf
+  page: 3
+- period: FY2024
+  opinion: Unmodified (Ernst & Young Professional Services)
+  emphasis_of_matter: None
+  source: 2230_CHEMICAL/2024_Annual_filed2025-03-12.pdf
+  page: 3
+- period: FY2025
+  opinion: Unmodified (Ernst & Young Professional Services)
+  emphasis_of_matter: None
+  source: 2230_CHEMICAL/2025_Annual_filed2026-03-15.pdf
+  page: 3
+  note: 'Key audit matters: goodwill impairment (469.8), allowance on trade receivables, inventory provision (p3-6).'
+- period: 9M2025
+  opinion: Review conclusion unmodified (Ernst & Young)
+  emphasis_of_matter: None
+  source: 2230_CHEMICAL/2025_Q3_filed2025-11-06.pdf
+  page: 3
+- period: 9M2026
+  opinion: Review conclusion unmodified (Ernst & Young)
+  emphasis_of_matter: None
+  source: 2230_CHEMICAL/2026_Q3_filed2026-11-06.pdf
+  page: 3
+kpis_in_filings:
+- period: FY2024
+  kpi: Share of trade receivables due from Saudi government institutions
+  value: 62
+  unit: '%'
+  source: 2230_CHEMICAL/2025_Annual_filed2026-03-15.pdf
+  page: 37
+- period: FY2025
+  kpi: Share of trade receivables due from Saudi government institutions
+  value: 64
+  unit: '%'
+  source: 2230_CHEMICAL/2025_Annual_filed2026-03-15.pdf
+  page: 37
+- period: 9M2026
+  kpi: Share of trade receivables due from Saudi government and government-related institutions
+  value: 64
+  unit: '%'
+  source: 2230_CHEMICAL/2026_Q3_filed2026-11-06.pdf
+  page: 15
+- period: FY2025
+  kpi: Capital commitments
+  value: 36.3
+  unit: SAR m
+  source: 2230_CHEMICAL/2025_Annual_filed2026-03-15.pdf
+  page: 52
+- period: 9M2026
+  kpi: Capital commitments
+  value: 57.9
+  unit: SAR m
+  source: 2230_CHEMICAL/2026_Q3_filed2026-11-06.pdf
+  page: 19
+- period: FY2025
+  kpi: Capital work in progress
+  value: 497.145
+  unit: SAR m
+  source: 2230_CHEMICAL/2025_Annual_filed2026-03-15.pdf
+  page: 33
+- period: FY2024
+  kpi: Expense relating to short-term leases
+  value: 3.597
+  unit: SAR m
+  source: 2230_CHEMICAL/2025_Annual_filed2026-03-15.pdf
+  page: 41
+- period: FY2025
+  kpi: Expense relating to short-term leases
+  value: 0.854
+  unit: SAR m
+  source: 2230_CHEMICAL/2025_Annual_filed2026-03-15.pdf
+  page: 41
+special_extractions:
+- item: FY2024 operating cash flow of -260.2 from the working-capital lines
+  period: FY2024
+  source: 2230_CHEMICAL/2025_Annual_filed2026-03-15.pdf
+  page: 13
+  values:
+    profit_before_zakat_plus_non_cash_items: 632.58
+    inventories: -704.183
+    trade_receivables: -805.108
+    prepayments_and_other_assets: 19.205
+    trade_payables: 709.736
+    accrued_expenses: 16.529
+    related_party: -7.633
+    cash_used_in_operations: -138.874
+    eosb_paid: -5.065
+    zakat_paid: -30.373
+    finance_cost_paid: -85.838
+    cfo: -260.15
+  quote: Inventories 223,576 (704,183)
+  note: 'Funded by short-term Islamic loans (+408.6 net, financing). Scanned page: figures checked against the subtotals.'
+- item: FY2025 operating cash flow working-capital lines
+  period: FY2025
+  source: 2230_CHEMICAL/2025_Annual_filed2026-03-15.pdf
+  page: 13
+  values:
+    inventories: 223.576
+    trade_receivables: -237.047
+    prepayments: -57.482
+    trade_payables: 92.024
+    accrued_expenses: -20.862
+    related_party: -11.846
+    cash_from_operations: 627.876
+    finance_cost_paid: -93.64
+    cfo: 490.659
+- item: 9M2026 operating cash flow working-capital lines
+  period: 9M2026
+  source: 2230_CHEMICAL/2026_Q3_filed2026-11-06.pdf
+  page: 7
+  values:
+    inventories: -55.675
+    trade_receivables: -259.882
+    prepayments: -156.814
+    trade_payables: 263.529
+    accrued_expenses: 21.223
+    related_parties: 3.126
+    cash_from_operations: 237.388
+    finance_cost_paid: -46.686
+    zakat_paid: -46.447
+    lease_principal: -11.131
+    cfo: 141.28
+- item: Lease payments (principal in financing; interest in finance costs)
+  source: 2230_CHEMICAL/2025_Annual_filed2026-03-15.pdf; 2230_CHEMICAL/2023_Annual_filed2024-03-17.pdf; 2230_CHEMICAL/2026_Q3_filed2026-11-06.pdf
+  page: 40-41; 13; 7
+  values:
+    FY2022_principal: 2.739
+    FY2023_principal: 2.526
+    FY2024_total_payments: 1.294
+    FY2024_interest: 0.425
+    FY2025_total_payments: 15.499
+    FY2025_interest: 2.597
+    FY2025_principal: 12.881
+    9M2025_principal: 15.505
+    9M2026_principal: 11.131
+  note: Above 5% of CFO only in 9M2026 (7.9%).
+- item: Finance costs by type FY2025
+  period: FY2025
+  source: 2230_CHEMICAL/2025_Annual_filed2026-03-15.pdf
+  page: 46
+  values:
+    short_term_loans: 56.613
+    long_term_loans: 24.902
+    SIDF: 9.836
+    EOSB_interest: 3.459
+    lease_interest: 2.597
+- item: 'Derivatives: profit-rate swaps at fair value through profit or loss, nominal 700m, no hedge accounting'
+  source: 2230_CHEMICAL/2025_Annual_filed2026-03-15.pdf
+  page: 37
+  quote: Derivatives do not meet the criteria for hedge accounting.
+open_questions:
+- 'FY2022 other income: the FY2022 annual (note 27, p46) describes SR 1.6m reimbursement of a penalty, while the FY2023 annual re-presentation
+  (note 28, p47) shows unutilized accruals of 1.703; we registered one settlement-type one-off of 1.703.'
+- '9M2025 derivative loss: 1.414 in the income statement and note (2026 Q3 p5, p14) but 1.179 as the cash-flow add-back (p7).'
+- 9M2025 lease principal (15.5) is above the FY2025 full-year figure (12.9); the interim figures are kept as printed.
+- The share of receivables from government institutions at 31 December 2025 is 64% in the FY2025 annual (p37) and 66% in the 2026 Q3 interim (p15).
+- FY2023 revenue from government customers is 2,376.6 in the FY2023 annual and 1,890.7 in the FY2024 comparative; no reason is given.
+- AJA Pharma started making and supplying the purchased medicine in June 2023 according to the FY2024 annual (p35) but June 2024 according to
+  the FY2025 annual (p35).
+- The FY2024 annual expected the remaining Riyadh lines in 2025; the FY2025 annual and 2026 Q3 interim move this to 2026. No reason is given.
+- The cause of the FY2025 government penalties (7.6) and the authority are not given.

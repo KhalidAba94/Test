@@ -1,0 +1,485 @@
+# Evidence from Thimar Development Holding Company filings (company under a court-approved financial reorganisation). Facts only; page = physical PDF page; amounts in SAR m (the filings print SAR) unless a unit says otherwise.
+ticker: '4160'
+company: Thimar Development Holding Company
+perimeter_changes:
+- event: Wasmi and Thimar Meat Company (now Thamrah Fresh One-Person Company), 100%, registered
+  type: new_subsidiary
+  date: '2022-12-21'
+  consideration: null
+  revenue_contribution: 0.0
+  profit_contribution: 0.0
+  pro_forma_revenue: null
+  period: FY2022
+  unit: SAR m
+  source: 4160_THIMAR/2026_Q3_filed2026-11-05.pdf
+  page: 9
+  quote: Its authorized capital has amounted to SAR 25000 The capital has not been deposited, and the company has not commenced any activity until date.
+  note: 'Dormant: no revenue, no capital paid in.'
+- event: Thimar Wasmi Agricultural Markets Company (associate) liquidated; the group received its share
+  type: disposal
+  date: FY2023
+  consideration: 0.847
+  revenue_contribution: 0.0
+  profit_contribution: 0.847
+  pro_forma_revenue: null
+  period: FY2023
+  unit: SAR m
+  source: 4160_THIMAR/2023_Annual_filed2024-03-13.pdf
+  page: 50
+  quote: The Group received an amount of 847,395 SAR represented by its share of the indebtedness owed by Thimar Wasmi Agricultural Markets Company
+  note: Booked in other income as revenue from liquidation of associate companies; registered as one-off O-4160-05.
+- event: Abrag Thimar Real Estate Development and Investment Company, 100%, registered
+  type: new_subsidiary
+  date: '2024-03-13'
+  consideration: null
+  revenue_contribution: 0.0
+  profit_contribution: 0.0
+  pro_forma_revenue: null
+  period: FY2024
+  unit: SAR m
+  source: 4160_THIMAR/2026_Q3_filed2026-11-05.pdf
+  page: 9
+  quote: (2) Abrag Thimar Real Estate Development and Investment Company. (the company) is a one-person Limited Liability Company.
+  note: 'Dormant: no revenue.'
+segments:
+- period: FY2022-9M2026
+  segment: null
+  basis: operating
+  revenue: null
+  profit: null
+  unit: SAR m
+  source: 4160_THIMAR/2026_Q3_filed2026-11-05.pdf
+  page: 6
+  status: not found
+  note: 'No segment note: the group has no trading activity and reports nil revenue in every period; all assets in Saudi Arabia.'
+revenue_drivers:
+- period: FY2024
+  driver: Revenue (nil); unrealised gains on fund units shown above gross profit
+  value: 1.794
+  unit: SAR m
+  source: 4160_THIMAR/2024_Annual_filed2025-04-09.pdf
+  page: 10
+  quote: Unrealized gains from investments at FVTPL 12 1,794,000 -
+  prior_year_value: 0.0
+  note: Revenue line is nil in every period FY2022-9M2026. Scanned page read by OCR.
+- period: FY2025
+  driver: Net gains from investments at FVTPL above gross profit (realised 1.292, unrealised -0.444, fund dividend 0.240); cost of revenue 0.380 not explained
+  value: 1.088
+  unit: SAR m
+  source: 4160_THIMAR/2025_Annual_filed2026-04-07.pdf
+  page: 33
+  quote: the dividends were included in net gains from investments at fair value through profit or loss
+  prior_year_value: 1.794
+  note: Gross profit 0.708. Dividend 0.240 from the Square Business Development Fund is a driver, not a one-off.
+- period: 9M2026
+  driver: Gain on sale of Square Business Development Fund units (only item above gross profit)
+  value: 0.858
+  unit: SAR m
+  source: 4160_THIMAR/2026_Q3_filed2026-11-05.pdf
+  page: 17
+  quote: 5,742,000 as at 31 December 2025, resulting in a gain of SAR 858,000
+  prior_year_value: 0.0
+  note: Revenue nil (9M2025 nil).
+- period: FY2022-9M2026
+  driver: Supplier income (rebates, display or promotional income)
+  value: null
+  unit: SAR m
+  source: 4160_THIMAR/2026_Q3_filed2026-11-05.pdf
+  page: 6
+  quote: null
+  status: not found
+  note: No trading activity.
+one_offs:
+- period: FY2022
+  item: Key money received for the Refrigerator and Al Mabast sites (shown as revenue from liquidation of associate companies in the FY2023 annual) [O-4160-01]
+  amount: 3.8
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 4160_THIMAR/2023_Annual_filed2024-03-13.pdf
+  page: 50
+  quote: Revenue from liquidation of associate companies * 847,395 3,800,000
+  note: Labelled key money in the FY2022 annual (p.59).
+- period: FY2022
+  item: Gain on sale of property, plant and equipment [O-4160-02]
+  amount: 0.015
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 4160_THIMAR/2023_Annual_filed2024-03-13.pdf
+  page: 50
+  quote: Capital gains from the sale of property, plant and equipment ** 251,144 14,500
+- period: FY2023
+  item: Gain on modification of financial liabilities rescheduled under the reorganisation plan [O-4160-03]
+  amount: 7.313
+  unit: SAR m
+  pnl_line: Impact of cash flow adjustments for financial liabilities
+  recurring: false
+  source: 4160_THIMAR/2023_Annual_filed2024-03-13.pdf
+  page: 50
+  quote: resulting in a modification impact of the contractual cash flows amounting to 7.3 million recognized in the statement of profit or loss
+- period: FY2023
+  item: Exemption from prior-year fines payable to a government entity [O-4160-04]
+  amount: 1.235
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 4160_THIMAR/2023_Annual_filed2024-03-13.pdf
+  page: 50
+  quote: Fines exemption gains **** 1,234,909 -
+- period: FY2023
+  item: Receipt on liquidation of the associate Thimar Wasmi Agricultural Markets [O-4160-05]
+  amount: 0.847
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 4160_THIMAR/2023_Annual_filed2024-03-13.pdf
+  page: 50
+  quote: The Group received an amount of 847,395 SAR represented by its share of the indebtedness owed by Thimar Wasmi Agricultural Markets Company
+- period: FY2023
+  item: Gain on sale of cars [O-4160-06]
+  amount: 0.251
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 4160_THIMAR/2023_Annual_filed2024-03-13.pdf
+  page: 50
+  quote: Resulting in capital gains amounting to 251,144.
+- period: FY2023
+  item: Gain on sale of assets held for sale [O-4160-07]
+  amount: 0.019
+  unit: SAR m
+  pnl_line: Not named
+  recurring: false
+  source: 4160_THIMAR/2023_Annual_filed2024-03-13.pdf
+  page: 13
+  quote: Gains on sale of assets available for sale )19,124( -
+- period: FY2024
+  item: Unrealised gains on fund units at FVTPL [O-4160-08]
+  amount: 1.794
+  unit: SAR m
+  pnl_line: Above gross profit
+  recurring: false
+  source: 4160_THIMAR/2024_Annual_filed2025-04-09.pdf
+  page: 10
+  quote: Unrealized gains from investments at FVTPL 12 1,794,000 -
+  note: Scanned page, OCR.
+- period: FY2024
+  item: Reversal of related-party provision (collection of 1.757 of a receivable fully provided in 2021) [O-4160-09]
+  amount: 1.757
+  unit: SAR m
+  pnl_line: Own line
+  recurring: false
+  source: 4160_THIMAR/2024_Annual_filed2025-04-09.pdf
+  page: 37
+  quote: Related party Receivables 1,756,778 -
+- period: FY2024
+  item: Exemption from prior-year fines [O-4160-10]
+  amount: 5.328
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 4160_THIMAR/2024_Annual_filed2025-04-09.pdf
+  page: 45
+  quote: Fines exemption gains * 5,328,382 1,234,909
+- period: FY2024
+  item: Labour-court ruling in a case filed by a former board member [O-4160-11]
+  amount: 1.739
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 4160_THIMAR/2024_Annual_filed2025-04-09.pdf
+  page: 45
+  quote: Revenue from court’s rulings ** 1,738,761 -
+- period: FY2024
+  item: Modification expense on rescheduled financial liabilities [O-4160-12]
+  amount: 2.26
+  unit: SAR m
+  pnl_line: Impact of cash flow adjustments for financial liabilities
+  recurring: false
+  source: 4160_THIMAR/2024_Annual_filed2025-04-09.pdf
+  page: 10
+  quote: Impact of cash flow adjustments for financial liabilities 22 (2,260,096) 7,312,523
+  note: Scanned page, OCR.
+- period: FY2025
+  item: Realised gain on sale of the Yamamah Plus Serviced Apartments stake [O-4160-13]
+  amount: 1.292
+  unit: SAR m
+  pnl_line: Net gains from investments at FVTPL (above gross profit)
+  recurring: false
+  source: 4160_THIMAR/2025_Annual_filed2026-04-07.pdf
+  page: 10
+  quote: Net gains from fair value investments through profit or loss 19 (1,292,000) -
+  note: Stake received on 25 May 2025 for the Yamamah City Center fund units; sold 30 December 2025 for SR 8.9m (p.33).
+- period: FY2025
+  item: Unrealised loss on Square Business Development Fund units [O-4160-14]
+  amount: 0.444
+  unit: SAR m
+  pnl_line: Net gains from investments at FVTPL (above gross profit)
+  recurring: false
+  source: 4160_THIMAR/2025_Annual_filed2026-04-07.pdf
+  page: 33
+  quote: resulting in unrealized losses from the fair value remeasurement of investments through profit or loss of SAR 444,000
+- period: FY2025
+  item: Net gain on disposal of property, plant and equipment (real estate sold for 7.904) [O-4160-15]
+  amount: 0.79
+  unit: SAR m
+  pnl_line: Own line
+  recurring: false
+  source: 4160_THIMAR/2025_Annual_filed2026-04-07.pdf
+  page: 29
+  quote: These transactions resulted in gains of SAR 804,733 and losses of SAR 14,500
+- period: FY2025
+  item: Court ruling obliging a local bank to pay the company [O-4160-16]
+  amount: 6.763
+  unit: SAR m
+  pnl_line: Other revenue
+  recurring: false
+  source: 4160_THIMAR/2025_Annual_filed2026-04-07.pdf
+  page: 39
+  quote: which obligates a local bank to pay the Company an amount of SAR 6,762,690 as per judicial rulings
+- period: FY2025
+  item: Modification expense on rescheduled financial liabilities [O-4160-17]
+  amount: 1.889
+  unit: SAR m
+  pnl_line: Impact of cash flow modifications for financial liabilities
+  recurring: false
+  source: 4160_THIMAR/2025_Annual_filed2026-04-07.pdf
+  page: 39
+  quote: the Group recognized an expense of SAR 1,888,540 resulting from the cash flow adjustment of financial liabilities
+- period: FY2025
+  item: Capital increase costs written off after the SR 195m rights issue was not approved [O-4160-18]
+  amount: 2.536
+  unit: SAR m
+  pnl_line: General and administrative expenses
+  recurring: false
+  source: 4160_THIMAR/2025_Annual_filed2026-04-07.pdf
+  page: 38
+  quote: Capital increase expenses 2,536,304 -
+  note: EGM of 22 January 2026 did not approve the issue (p.46).
+- period: 9M2025
+  item: Court ruling obliging a local bank to pay the company [O-4160-19]
+  amount: 6.763
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 4160_THIMAR/2026_Q3_filed2026-11-05.pdf
+  page: 20
+  quote: Revenue arising from court judgments - 6,762,690
+- period: 9M2025
+  item: Modification expense on rescheduled financial liabilities [O-4160-20]
+  amount: 1.447
+  unit: SAR m
+  pnl_line: Impact of cash flow modifications for financial liabilities
+  recurring: false
+  source: 4160_THIMAR/2026_Q3_filed2026-11-05.pdf
+  page: 8
+  quote: Impact of adjustment of cash flows of financial liabilities 16 1,323,516 1,447,368
+- period: 9M2025
+  item: Loss on disposal of property, plant and equipment [O-4160-21]
+  amount: 0.008
+  unit: SAR m
+  pnl_line: Own line
+  recurring: false
+  source: 4160_THIMAR/2026_Q3_filed2026-11-05.pdf
+  page: 8
+  quote: Losses on disposal of property, plant and equipment 7,971 8,085
+- period: 9M2026
+  item: Gain on sale of Square Business Development Fund units [O-4160-22]
+  amount: 0.858
+  unit: SAR m
+  pnl_line: Net gains from investments at FVTPL (above gross profit)
+  recurring: false
+  source: 4160_THIMAR/2026_Q3_filed2026-11-05.pdf
+  page: 17
+  quote: 5,742,000 as at 31 December 2025, resulting in a gain of SAR 858,000
+- period: 9M2026
+  item: Modification expense on rescheduled financial liabilities [O-4160-23]
+  amount: 1.324
+  unit: SAR m
+  pnl_line: Impact of cash flow modifications for financial liabilities
+  recurring: false
+  source: 4160_THIMAR/2026_Q3_filed2026-11-05.pdf
+  page: 20
+  quote: During the period ended 30 September 2026, the Group recognized an expense of SAR 1,323,516
+- period: 9M2026
+  item: Loss on disposal of property, plant and equipment [O-4160-24]
+  amount: 0.008
+  unit: SAR m
+  pnl_line: Own line
+  recurring: false
+  source: 4160_THIMAR/2026_Q3_filed2026-11-05.pdf
+  page: 8
+  quote: Losses on disposal of property, plant and equipment 7,971 8,085
+restatements:
+- period_restated: FY2022
+  item: Total equity at 31 December 2022, first restatement (2023 Q2 interim)
+  from: -99.145
+  to: -96.707
+  unit: SAR m
+  reason: Previous years adjustments of +2.438 (settlements of payables and accruals; claims provision reversed), note 20
+  source: 4160_THIMAR/2023_Q2_filed2023-08-20.pdf
+  page: 9
+  quote: Previous years adjustments - - - - 2,437,567 2,437,567
+- period_restated: FY2022
+  item: Total equity at 31 December 2022, restatement in the FY2023 annual (replaces the interim one)
+  from: -99.145
+  to: -100.507
+  unit: SAR m
+  reason: 'Prior-year obligations not previously recognised: trade payables +3.198, accruals +2.342, claims provision -3.932, related parties -0.191, prepayments
+    +0.074; FY2022 loss -4.705 to -2.956 (note 29)'
+  source: 4160_THIMAR/2023_Annual_filed2024-03-13.pdf
+  page: 60
+  quote: The Group's management reflects the impact of prior years adjustments due to actual obligations not previously recognized
+significant_events:
+- date: '2023-03-02'
+  event: Suspension of trading in the shares lifted
+  financial_effect: null
+  source: 4160_THIMAR/2023_Q2_filed2023-08-20.pdf
+  page: 27
+  quote: starting from March 2, 2023, due to the end of the reasons for suspension and trading outside the platform.
+- date: '2023-09-11'
+  event: CMA approved the SR 150m rights issue (capital SR 100m to SR 250m); proceeds 150.0 less issue costs 18.3 received in 2023
+  financial_effect: 150.0
+  source: 4160_THIMAR/2023_Annual_filed2024-03-13.pdf
+  page: 43
+  quote: Company’s request to increase its capital via rights-issue of SAR 150,000,000.
+- date: '2024-06-04'
+  event: EGM approved reducing capital from SR 250m to SR 65m to absorb SR 185m of accumulated losses (with a proposed SR 195m rights issue after the reduction)
+  financial_effect: null
+  source: 4160_THIMAR/2024_Annual_filed2025-04-09.pdf
+  page: 27
+  quote: with the aim of Reorganization the company’s capital to extinguish an amount of (185,000,000 riyals) of accumulated losses.
+- date: '2025-09-18'
+  event: Banking disputes committee upheld a ruling obliging a local bank to pay the company SR 6.76m, collected after the ruling
+  financial_effect: 6.763
+  source: 4160_THIMAR/2025_Annual_filed2026-04-07.pdf
+  page: 39
+  quote: the First Department of Banking Violations and Disputes – Riyadh issued its decision upholding the decision dated 10 February 2025
+- date: '2025-12-30'
+  event: Sold the 22% stake in Yamamah Plus Serviced Apartments (received for the Yamamah City Center fund units on 25 May 2025) for SR 8.9m
+  financial_effect: 1.292
+  source: 4160_THIMAR/2025_Annual_filed2026-04-07.pdf
+  page: 33
+  quote: On 30 December 2025, the Group sold its entire stake in Yamamah Plus Serviced Apartments Company for a total of SAR 8,900,000
+- date: '2026-01-22'
+  event: EGM did not approve the SR 195m rights issue; board cut from seven to five members and remuneration policy reduced
+  financial_effect: -2.536
+  source: 4160_THIMAR/2025_Annual_filed2026-04-07.pdf
+  page: 46
+  quote: a rights issue of 19.5 million shares, valued at SAR 195 million, was not approved.
+- date: '2026-02-11'
+  event: Sold the Al-Kharj (Haradh Road) agricultural land and warehouses, carrying amount 5.016, for net 4.9
+  financial_effect: null
+  source: 4160_THIMAR/2025_Annual_filed2026-04-07.pdf
+  page: 46
+  quote: The property had a carrying amount of SAR 5,016,333 as of 31 December 2025 (Note 6) and was sold for net proceeds of SAR 4,900,000.
+- date: '2026-05-14'
+  event: Accrual of Board and committee remuneration stopped (announced 20 May 2026)
+  financial_effect: null
+  source: 4160_THIMAR/2026_Q3_filed2026-11-05.pdf
+  page: 16
+  quote: On 20 May 2026, the Group announced its decision to cease accruing remuneration for members of the Board of Directors
+- date: '2026-07-07'
+  event: Board recommended a rights issue to raise capital from SR 65m to SR 130m; application filed with the CMA on 1 October 2026
+  financial_effect: null
+  source: 4160_THIMAR/2026_Q3_filed2026-11-05.pdf
+  page: 13
+  quote: to increase the Company’s share capital from SAR 65,000,000 to SAR 130,000,000 through a rights issue.
+- date: '2026-09-30'
+  event: 'Reorganisation plan: about SR 90.7m (78%) of SR 117m of obligations paid; SR 3.2m third instalment to a bank unpaid'
+  financial_effect: null
+  source: 4160_THIMAR/2026_Q3_filed2026-11-05.pdf
+  page: 13
+  quote: The total amounts paid up to 30 September 2026 amounted to approximately SAR 90.7 million, representing approximately 78% of the total plan obligations
+audit_opinion:
+- period: FY2022
+  opinion: Qualified (predecessor auditor)
+  emphasis_of_matter: Qualifications include an unaudited investee (National Company for Fresh Fruit Products) and unverified balances; emphasis on losses
+    exceeding capital (p.6)
+  source: 4160_THIMAR/2022_Annual_filed2023-04-02.pdf
+  page: 3
+- period: FY2023
+  opinion: Unmodified
+  emphasis_of_matter: Material uncertainty related to going concern; emphasis on the financial reorganisation procedure (court judgment of 7 April 2021);
+    predecessor qualifications addressed (p.6)
+  source: 4160_THIMAR/2023_Annual_filed2024-03-13.pdf
+  page: 4
+- period: FY2024
+  opinion: Unmodified
+  emphasis_of_matter: Material uncertainty related to going concern; emphasis on the financial reorganisation procedure
+  source: 4160_THIMAR/2024_Annual_filed2025-04-09.pdf
+  page: 4
+- period: FY2025
+  opinion: Unmodified
+  emphasis_of_matter: Material uncertainty related to going concern; emphasis of matter (scanned report, OCR)
+  source: 4160_THIMAR/2025_Annual_filed2026-04-07.pdf
+  page: 3
+- period: 9M2025
+  opinion: Review conclusion unmodified
+  emphasis_of_matter: Material uncertainty related to going concern; emphasis of matter (scanned report, OCR)
+  source: 4160_THIMAR/2025_Q3_filed2025-10-29.pdf
+  page: 3
+- period: 9M2026
+  opinion: Review conclusion unmodified
+  emphasis_of_matter: Material uncertainty related to going concern; emphasis on the reorganisation trustee (scanned report, OCR)
+  source: 4160_THIMAR/2026_Q3_filed2026-11-05.pdf
+  page: 3
+kpis_in_filings:
+- period: 9M2026
+  kpi: Accumulated losses as % of share capital
+  value: 152
+  unit: '%'
+  source: 4160_THIMAR/2026_Q3_filed2026-11-05.pdf
+  page: 13
+  quote: its accumulated losses as at that date amounted to SAR 98,613,150, representing 152% of the Group’s share capital of SAR 65,000,000.
+- period: FY2022-9M2026
+  kpi: Stores, selling area, like-for-like sales
+  value: null
+  unit: count
+  source: 4160_THIMAR/2026_Q3_filed2026-11-05.pdf
+  page: 6
+  status: not found
+  note: No trading activity.
+special_extractions:
+- item: 'Lease of the head office (Al-Shuhada, Riyadh), 17 June 2024 to 16 June 2027, total SR 1.466m: the only lease'
+  period: FY2024-9M2026
+  amount: 0.43
+  unit: SAR m
+  source: 4160_THIMAR/2025_Annual_filed2026-04-07.pdf
+  page: 30
+  quote: Paid during the year 430,074
+  note: Lease payments 0.428 (FY2024), 0.430 (FY2025), 0.215 (9M2025), 0.215 (9M2026); none before June 2024. Short-term rent 0.238 (FY2022), 0.237 (FY2023),
+    0.220 (FY2024) in G&A.
+- item: Equity bridge out of negative equity
+  period: FY2023
+  amount: 31.139
+  unit: SAR m
+  source: 4160_THIMAR/2023_Annual_filed2024-03-13.pdf
+  page: 10
+  quote: Total Equity 31,139,349 (100,507,142) (129,331,082)
+  note: -100.507 + rights issue 150.000 - issue costs 18.342 - loss 6.530 + OCI 6.518 = 31.139 (we calculate the bridge from the equity statement p.12).
+- item: Biological assets
+  period: FY2022-9M2026
+  amount: null
+  unit: SAR m
+  source: 4160_THIMAR/2026_Q3_filed2026-11-05.pdf
+  page: 9
+  quote: null
+  status: not found
+  note: No livestock or crops; the meat subsidiary never started.
+open_questions:
+- question: FY2025 cost of revenue of 0.380 and other revenue of 0.568 are not explained in the notes; neither is registered as a one-off.
+  source: 4160_THIMAR/2025_Annual_filed2026-04-07.pdf
+  page: 8
+- question: '9M2025 "gains from negotiated receivables" of 0.496 in other income: not described as non-recurring; not registered.'
+  source: 4160_THIMAR/2026_Q3_filed2026-11-05.pdf
+  page: 20
+- question: FY2022 3.8 was labelled key money for the Refrigerator and Al Mabast sites in the FY2022 annual but "revenue from liquidation of associate companies"
+    in the FY2023 comparatives.
+  source: 4160_THIMAR/2023_Annual_filed2024-03-13.pdf
+  page: 50
+- question: The FY2022 auditor report heads a qualified opinion but its responsibilities paragraph refers to a "Basis for Disclaimer of Opinion"; we record
+    it as qualified.
+  source: 4160_THIMAR/2022_Annual_filed2023-04-02.pdf
+  page: 8

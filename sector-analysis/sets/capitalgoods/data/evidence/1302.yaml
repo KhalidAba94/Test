@@ -1,0 +1,704 @@
+# Evidence from Bawan Company filings. Facts only; page = physical PDF page (printed page + 2); amounts in SAR m (the filings print SAR thousands).
+ticker: '1302'
+company: Bawan Company
+perimeter_changes:
+- event: Bina Holding for Industrial Investments sold (discontinued operation)
+  type: discontinued
+  date: '2023-07-01'
+  consideration: 76.7
+  revenue_contribution: 267.622
+  profit_contribution: 16.194
+  pro_forma_revenue: null
+  period: FY2022
+  unit: SAR m
+  source: 1302_BAWAN/2023_Annual_filed2024-03-07.pdf
+  page: 46
+  quote: to sell its entire equity stake in Bina Holding, one of its subsidiaries, for a total value of SR 76.7 million.
+  note: 'Effective date 1 Jul 2023. FY2022 re-presented in the FY2023 annual: Bina revenue 267.6, cost of revenue 224.4, profit before zakat 17.3, profit
+    16.2 moved to discontinued operations (p.47). 1H 2023: revenue 95.2, loss 5.4; gain on sale 2.9; total discontinued result FY2023 -2.5.'
+- event: Bawan Electric Company liquidated
+  type: deconsolidation
+  date: '2023'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2023
+  unit: SAR m
+  source: 1302_BAWAN/2023_Annual_filed2024-03-07.pdf
+  page: 14
+  quote: BEC has been liquidated during 2023.
+  note: In voluntary liquidation since 27 Oct 2021; no revenue in FY2022-FY2023.
+- event: Additional 4.5% of Utec-Saudi and USSG bought by Bawan Engineering (minority now 10%)
+  type: acquisition
+  date: '2024-01-01'
+  consideration: 20.0
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2024
+  unit: SAR m
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf
+  page: 18
+  quote: Bawan Engineering, signed an agreement to acquire additional 4.5% shareholding in Utec-Saudi and USSG against total consideration of SR 20 million.
+  note: 'Both companies were already consolidated: an equity transaction with no revenue effect.'
+- event: Petronash Holding (80%, UAE oil and gas process equipment) acquired through Petronash Holding SPV
+  type: acquisition
+  date: '2025-02-12'
+  consideration: 509.591
+  revenue_contribution: 1002.075
+  profit_contribution: 25.854
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf
+  page: 74
+  quote: Accordingly, the consolidation of the newly acquired subsidiary started from February 13, 2025.
+  note: Consideration 509.6 = upfront 300.5 + present value of contingent earn-outs 209.1 (headline valuation USD 175m; earn-outs up to USD 60m over 2024-2026).
+    Net assets at fair value 742.9, minority 106.9, Bawan share 636.0, bargain purchase gain 126.5 (p.75). Revenue since acquisition 1,002.1 (oil and gas
+    segment p.65; minority-interest note p.67). profit_contribution is the Petronash subgroup net profit in the minority note (profit before zakat 43.9)
+    before the purchase-price amortisation of 116.4, which sits in the Other segment. Put option on the remaining 20% after FY2027, purchase mandatory after
+    FY2028.
+segments:
+- period: FY2022
+  segment: Metal and wood
+  basis: operating
+  revenue: 2389.482
+  profit: 135.035
+  unit: SAR m
+  source: 1302_BAWAN/2023_Annual_filed2024-03-07.pdf
+  page: 44
+- period: FY2022
+  segment: Electrical
+  basis: operating
+  revenue: 608.642
+  profit: 27.432
+  unit: SAR m
+  source: 1302_BAWAN/2023_Annual_filed2024-03-07.pdf
+  page: 44
+- period: FY2022
+  segment: Plastic
+  basis: operating
+  revenue: 366.134
+  profit: 20.434
+  unit: SAR m
+  source: 1302_BAWAN/2023_Annual_filed2024-03-07.pdf
+  page: 44
+- period: FY2022
+  segment: Other
+  basis: operating
+  revenue: null
+  profit: -20.983
+  unit: SAR m
+  source: 1302_BAWAN/2023_Annual_filed2024-03-07.pdf
+  page: 44
+- period: FY2023
+  segment: Metal and wood
+  basis: operating
+  revenue: 2367.349
+  profit: 75.012
+  unit: SAR m
+  source: 1302_BAWAN/2024_Annual_filed2025-04-15.pdf
+  page: 46
+- period: FY2023
+  segment: Electrical
+  basis: operating
+  revenue: 637.755
+  profit: 58.047
+  unit: SAR m
+  source: 1302_BAWAN/2024_Annual_filed2025-04-15.pdf
+  page: 46
+- period: FY2023
+  segment: Plastic
+  basis: operating
+  revenue: 346.709
+  profit: 21.532
+  unit: SAR m
+  source: 1302_BAWAN/2024_Annual_filed2025-04-15.pdf
+  page: 46
+- period: FY2023
+  segment: Other
+  basis: operating
+  revenue: null
+  profit: -4.107
+  unit: SAR m
+  source: 1302_BAWAN/2024_Annual_filed2025-04-15.pdf
+  page: 46
+- period: FY2024
+  segment: Metal and wood
+  basis: operating
+  revenue: 1995.414
+  profit: 55.592
+  unit: SAR m
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf
+  page: 66
+- period: FY2024
+  segment: Electrical
+  basis: operating
+  revenue: 647.122
+  profit: 51.867
+  unit: SAR m
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf
+  page: 66
+- period: FY2024
+  segment: Plastic
+  basis: operating
+  revenue: 377.668
+  profit: 24.148
+  unit: SAR m
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf
+  page: 66
+- period: FY2024
+  segment: Other
+  basis: operating
+  revenue: null
+  profit: -19.801
+  unit: SAR m
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf
+  page: 66
+- period: FY2025
+  segment: Oil and gas equipment (Petronash)
+  basis: operating
+  revenue: 1002.075
+  profit: 159.454
+  unit: SAR m
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf
+  page: 65
+- period: FY2025
+  segment: Metal and wood
+  basis: operating
+  revenue: 1809.077
+  profit: 35.653
+  unit: SAR m
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf
+  page: 65
+- period: FY2025
+  segment: Electrical
+  basis: operating
+  revenue: 854.122
+  profit: 61.537
+  unit: SAR m
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf
+  page: 65
+- period: FY2025
+  segment: Plastic
+  basis: operating
+  revenue: 404.376
+  profit: 22.853
+  unit: SAR m
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf
+  page: 65
+- period: FY2025
+  segment: Other
+  basis: operating
+  revenue: null
+  profit: -73.492
+  unit: SAR m
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf
+  page: 65
+- period: 9M2025
+  segment: Oil and gas equipment (Petronash)
+  basis: operating
+  revenue: 655.499
+  profit: 78.691
+  unit: SAR m
+  source: 1302_BAWAN/2026_Q3_filed2026-11-09.pdf
+  page: 21
+- period: 9M2025
+  segment: Metal and wood
+  basis: operating
+  revenue: 1348.919
+  profit: 32.629
+  unit: SAR m
+  source: 1302_BAWAN/2026_Q3_filed2026-11-09.pdf
+  page: 21
+- period: 9M2025
+  segment: Electrical
+  basis: operating
+  revenue: 654.811
+  profit: 56.656
+  unit: SAR m
+  source: 1302_BAWAN/2026_Q3_filed2026-11-09.pdf
+  page: 21
+- period: 9M2025
+  segment: Plastic
+  basis: operating
+  revenue: 306.07
+  profit: 22.107
+  unit: SAR m
+  source: 1302_BAWAN/2026_Q3_filed2026-11-09.pdf
+  page: 21
+- period: 9M2025
+  segment: Other
+  basis: operating
+  revenue: null
+  profit: 13.469
+  unit: SAR m
+  source: 1302_BAWAN/2026_Q3_filed2026-11-09.pdf
+  page: 21
+- period: 9M2026
+  segment: Oil and gas equipment (Petronash)
+  basis: operating
+  revenue: 965.055
+  profit: 147.088
+  unit: SAR m
+  source: 1302_BAWAN/2026_Q3_filed2026-11-09.pdf
+  page: 21
+- period: 9M2026
+  segment: Metal and wood
+  basis: operating
+  revenue: 1127.552
+  profit: 60.418
+  unit: SAR m
+  source: 1302_BAWAN/2026_Q3_filed2026-11-09.pdf
+  page: 21
+- period: 9M2026
+  segment: Electrical
+  basis: operating
+  revenue: 414.015
+  profit: -0.874
+  unit: SAR m
+  source: 1302_BAWAN/2026_Q3_filed2026-11-09.pdf
+  page: 21
+- period: 9M2026
+  segment: Plastic
+  basis: operating
+  revenue: 367.956
+  profit: 28.341
+  unit: SAR m
+  source: 1302_BAWAN/2026_Q3_filed2026-11-09.pdf
+  page: 21
+- period: 9M2026
+  segment: Other
+  basis: operating
+  revenue: null
+  profit: -131.109
+  unit: SAR m
+  source: 1302_BAWAN/2026_Q3_filed2026-11-09.pdf
+  page: 21
+- period: FY2025
+  segment: Saudi Arabia
+  basis: geographic
+  revenue: 3897.035
+  profit: null
+  unit: SAR m
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf
+  page: 66
+- period: FY2025
+  segment: United Arab Emirates
+  basis: geographic
+  revenue: 123.379
+  profit: null
+  unit: SAR m
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf
+  page: 66
+- period: FY2025
+  segment: Other countries
+  basis: geographic
+  revenue: 49.236
+  profit: null
+  unit: SAR m
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf
+  page: 66
+- period: 9M2025
+  segment: Saudi Arabia
+  basis: geographic
+  revenue: 2884.793
+  profit: null
+  unit: SAR m
+  source: 1302_BAWAN/2026_Q3_filed2026-11-09.pdf
+  page: 22
+- period: 9M2025
+  segment: United Arab Emirates
+  basis: geographic
+  revenue: 41.334
+  profit: null
+  unit: SAR m
+  source: 1302_BAWAN/2026_Q3_filed2026-11-09.pdf
+  page: 22
+- period: 9M2025
+  segment: Other countries
+  basis: geographic
+  revenue: 39.172
+  profit: null
+  unit: SAR m
+  source: 1302_BAWAN/2026_Q3_filed2026-11-09.pdf
+  page: 22
+- period: 9M2026
+  segment: Saudi Arabia
+  basis: geographic
+  revenue: 2621.21
+  profit: null
+  unit: SAR m
+  source: 1302_BAWAN/2026_Q3_filed2026-11-09.pdf
+  page: 22
+- period: 9M2026
+  segment: United Arab Emirates
+  basis: geographic
+  revenue: 223.322
+  profit: null
+  unit: SAR m
+  source: 1302_BAWAN/2026_Q3_filed2026-11-09.pdf
+  page: 22
+- period: 9M2026
+  segment: Other countries
+  basis: geographic
+  revenue: 30.046
+  profit: null
+  unit: SAR m
+  source: 1302_BAWAN/2026_Q3_filed2026-11-09.pdf
+  page: 22
+revenue_drivers:
+- period: FY2025
+  driver: Petronash revenue since consolidation (13 Feb 2025)
+  value: 1002.075
+  unit: SAR m
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf
+  page: 67
+  quote: Revenue 416,581 583,509 484,335 100,182 1,002,075
+- period: FY2025
+  driver: Customers with 10% or more of revenue
+  value: 2
+  unit: count
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf
+  page: 66
+  quote: 'Two customers contributed 10% or more of the Group''s revenue during the year ended December 31, 2025 (December 31, 2024: one customer).'
+- period: 9M2026
+  driver: 'Revenue recognised over time (9M 2025: 326.9)'
+  value: 603.538
+  unit: SAR m
+  source: 1302_BAWAN/2026_Q3_filed2026-11-09.pdf
+  page: 20
+  quote: Over time 118,215 144,125 603,538 326,875
+- period: 9M2026
+  driver: 'Company EBITDA by segment total (9M 2025: 325.2, excluding the bargain purchase gain)'
+  value: 362.789
+  unit: SAR m
+  source: 1302_BAWAN/2026_Q3_filed2026-11-09.pdf
+  page: 21
+  quote: EBITDA 205,717 83,753 20,699 67,371 (14,751) 362,789
+- period: FY2025
+  driver: Company EBITDA (segment note; bargain purchase gain added back); FY2024 228.2
+  value: 449.161
+  unit: SAR m
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf
+  page: 65
+  quote: While calculating EBITDA, bargain purchase gain of SR 126.45 million has been added back to the profit for the year
+- period: FY2025
+  driver: Order backlog acquired with Petronash (intangible asset at fair value)
+  value: 180.564
+  unit: SAR m
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf
+  page: 75
+  quote: Acquired contract order backlog 180,564
+one_offs:
+- period: FY2022
+  item: Gain on disposal of financial assets at FVTPL
+  amount: 5.724
+  unit: SAR m
+  pnl_line: Face line above profit before zakat (continuing operations)
+  recurring: false
+  source: 1302_BAWAN/2023_Annual_filed2024-03-07.pdf
+  page: 8
+  quote: Gain on disposal of investments in financial assets at FVTPL 10 10,396 5,724
+- period: FY2022
+  item: Fair-value loss on financial assets at FVTPL
+  amount: -2.266
+  unit: SAR m
+  pnl_line: Face line
+  recurring: false
+  source: 1302_BAWAN/2023_Annual_filed2024-03-07.pdf
+  page: 8
+  quote: Fair value gain / (loss) on investment in financial assets at FVTPL 10 44 (2,266)
+- period: FY2023
+  item: Gain on disposal of financial assets at FVTPL
+  amount: 10.396
+  unit: SAR m
+  pnl_line: Face line
+  recurring: false
+  source: 1302_BAWAN/2023_Annual_filed2024-03-07.pdf
+  page: 8
+  quote: Gain on disposal of investments in financial assets at FVTPL 10 10,396 5,724
+- period: FY2023
+  item: Fair-value gain on financial assets at FVTPL
+  amount: 0.044
+  unit: SAR m
+  pnl_line: Face line
+  recurring: false
+  source: 1302_BAWAN/2023_Annual_filed2024-03-07.pdf
+  page: 8
+  quote: Fair value gain / (loss) on investment in financial assets at FVTPL 10 44 (2,266)
+- period: FY2024
+  item: Gain on disposal of financial assets at FVTPL
+  amount: 3.486
+  unit: SAR m
+  pnl_line: Face line
+  recurring: false
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf
+  page: 12
+  quote: Gain on disposal of investments in financial assets at FVTPL 10 2,233 3,486
+- period: FY2024
+  item: Fair-value gain on financial assets at FVTPL
+  amount: 0.002
+  unit: SAR m
+  pnl_line: Face line
+  recurring: false
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf
+  page: 12
+  quote: Fair value gain on investment in financial assets at FVTPL 10 - 2
+- period: FY2024
+  item: Gain on disposal of property and equipment
+  amount: 1.268
+  unit: SAR m
+  pnl_line: Other income (cash-flow adjustment)
+  recurring: false
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf
+  page: 15
+  quote: Gain on disposal of property, plant and equipment (2,792) (1,268)
+- period: FY2024
+  item: Gain on derecognition of right-of-use assets and lease liabilities
+  amount: 0.258
+  unit: SAR m
+  pnl_line: Other income (cash-flow adjustment)
+  recurring: false
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf
+  page: 15
+  quote: Gain on derecognition / remeasurement of right-of-use assets and lease ... (795) (258)
+- period: FY2025
+  item: Bargain purchase gain on the acquisition of Petronash
+  amount: 126.452
+  unit: SAR m
+  pnl_line: Face line above profit before zakat
+  recurring: false
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf
+  page: 75
+  quote: Total consideration (509,591) Bargain purchase gain 126,452
+- period: FY2025
+  item: Gain on disposal of financial assets at FVTPL
+  amount: 2.233
+  unit: SAR m
+  pnl_line: Face line
+  recurring: false
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf
+  page: 12
+  quote: Gain on disposal of investments in financial assets at FVTPL 10 2,233 3,486
+- period: FY2025
+  item: Gain on disposal of property and equipment
+  amount: 2.792
+  unit: SAR m
+  pnl_line: Other income (cash-flow adjustment)
+  recurring: false
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf
+  page: 15
+  quote: Gain on disposal of property, plant and equipment (2,792) (1,268)
+- period: FY2025
+  item: Gain on derecognition and remeasurement of right-of-use assets
+  amount: 0.795
+  unit: SAR m
+  pnl_line: Other income (cash-flow adjustment)
+  recurring: false
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf
+  page: 15
+  quote: Gain on derecognition / remeasurement of right-of-use assets and lease ... (795) (258)
+- period: 9M2025
+  item: Bargain purchase gain (restated comparative)
+  amount: 126.452
+  unit: SAR m
+  pnl_line: Face line above profit before zakat
+  recurring: false
+  source: 1302_BAWAN/2026_Q3_filed2026-11-09.pdf
+  page: 27
+  quote: Bargain purchase gain on business combinations - 126,452 126,452
+- period: 9M2025
+  item: Gain on disposal of financial assets at FVTPL
+  amount: 2.218
+  unit: SAR m
+  pnl_line: Face line
+  recurring: false
+  source: 1302_BAWAN/2026_Q3_filed2026-11-09.pdf
+  page: 6
+  quote: assets at FVTPL - 196 107 2,218
+- period: 9M2025
+  item: Gain on derecognition of right-of-use assets
+  amount: 0.232
+  unit: SAR m
+  pnl_line: Other income (cash-flow adjustment)
+  recurring: false
+  source: 1302_BAWAN/2026_Q3_filed2026-11-09.pdf
+  page: 8
+  quote: Gain on derecognition of right-of-use-assets - (232)
+- period: 9M2025
+  item: Gain on disposal of property and equipment
+  amount: 2.666
+  unit: SAR m
+  pnl_line: Other income (cash-flow adjustment)
+  recurring: false
+  source: 1302_BAWAN/2026_Q3_filed2026-11-09.pdf
+  page: 8
+  quote: Gain on disposal of property, plant and equipment (2,621) (2,666)
+- period: 9M2026
+  item: Gain on disposal of financial assets at FVTPL
+  amount: 0.107
+  unit: SAR m
+  pnl_line: Face line
+  recurring: false
+  source: 1302_BAWAN/2026_Q3_filed2026-11-09.pdf
+  page: 6
+  quote: assets at FVTPL - 196 107 2,218
+- period: 9M2026
+  item: Gain on disposal of property and equipment
+  amount: 2.621
+  unit: SAR m
+  pnl_line: Other income (cash-flow adjustment)
+  recurring: false
+  source: 1302_BAWAN/2026_Q3_filed2026-11-09.pdf
+  page: 8
+  quote: Gain on disposal of property, plant and equipment (2,621) (2,666)
+restatements:
+- period_restated: FY2022
+  item: Revenue (continuing operations)
+  from: 3631.88
+  to: 3364.258
+  unit: SAR m
+  reason: Bina Holding re-presented as a discontinued operation (FY2023 annual note 23)
+  source: 1302_BAWAN/2023_Annual_filed2024-03-07.pdf
+  page: 47
+  quote: Revenue 95,189 267,622
+- period_restated: FY2022
+  item: Profit before zakat (continuing operations)
+  from: 199.103
+  to: 181.782
+  unit: SAR m
+  reason: Same re-presentation; discontinued profit 16.2 below continuing profit
+  source: 1302_BAWAN/2023_Annual_filed2024-03-07.pdf
+  page: 47
+  quote: Net (loss) / income from discontinued operations (5,394) 16,194
+- period_restated: FY2023
+  item: Operating cash flow
+  from: 288.934
+  to: 286.544
+  unit: SAR m
+  reason: Finance cost capitalised in property, plant and equipment (2.4) shown as non-cash; capex 102.8 to 100.4
+  source: 1302_BAWAN/2024_Annual_filed2025-04-15.pdf
+  page: 58
+  quote: Finance cost capitalized in property, plant and equipment 4,331 2,390
+- period_restated: FY2024
+  item: Cost of revenue / gross profit
+  from: 368.971
+  to: 333.896
+  unit: SAR m
+  reason: Transport costs of 35.1 moved from selling and distribution to cost of revenue (gross profit shown); profit unchanged
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf
+  page: 82
+  quote: prior year transportation costs amounting to SR 35.1 million, have been reclassified from selling and distribution expenses to cost of revenue
+- period_restated: 9M2025
+  item: Profit for the period
+  from: 152.942
+  to: 203.552
+  unit: SAR m
+  reason: 'Final Petronash purchase price allocation: bargain gain 126.5 recognised, amortisation and depreciation of 76.0 added; IFRS 3 measurement-period
+    adjustment'
+  source: 1302_BAWAN/2026_Q3_filed2026-11-09.pdf
+  page: 27
+  quote: Profit for the period 152,942 50,610 203,552
+- period_restated: 9M2025
+  item: Equity attributable to shareholders at 30 Sep 2025
+  from: 961.433
+  to: 1100.576
+  unit: SAR m
+  reason: Same purchase price allocation
+  source: 1302_BAWAN/2026_Q3_filed2026-11-09.pdf
+  page: 28
+  quote: Equity attributable to shareholders of the Company 961,433 139,143 1,100,576
+significant_events:
+- date: '2023-07-01'
+  event: Sale of Bina Holding (effective date); gain 2.9 in discontinued operations
+  financial_effect: Revenue base reduced by 267.6 a year (FY2022)
+  source: 1302_BAWAN/2023_Annual_filed2024-03-07.pdf
+  page: 46
+  quote: the approved effective date for the sale transaction shall be July 1, 2023.
+- date: '2024-10-27'
+  event: Share purchase agreement for 80% of Petronash; SR 394m placed in escrow at end-2024, funded by an acquisition loan
+  financial_effect: FY2024 cash 424.9 includes 394.4 of restricted escrow; DEBT 886.8
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf
+  page: 55
+  quote: As at December 31, 2024, the Group held restricted cash balances of SR 394 million (USD 105 million) in an escrow
+- date: '2024'
+  event: Acquisition costs for Petronash expensed
+  financial_effect: 3.9 in FY2024 general and administrative expenses
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf
+  page: 75
+  quote: Acquisition related costs amounting to SR 3.9 million were incurred during the year ended December 31, 2024
+- date: '2025-02-12'
+  event: Petronash control obtained; consolidated from 13 Feb 2025; first earn-out of SR 75m paid in 2025
+  financial_effect: Revenue +1,002.1 in FY2025; bargain gain 126.5; payables to minority 271.3 at end-2025
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf
+  page: 69, 74
+  quote: Purchase consideration payable 23.1 75,000 64,102 139,102
+- date: '2025-02-12'
+  event: Put option for the remaining 20% of Petronash
+  financial_effect: Put liability 132.2 at end-2025, outside DEBT
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf
+  page: 74
+  quote: the put option allows the NCI to sell its interest to Bawan following the release of Petronash's audited financial statements for financial year
+    2027.
+- date: 2025-12
+  event: Petronash purchase price allocation finalised; 9M 2025 comparatives restated (not an IAS 8 error)
+  financial_effect: 9M 2025 profit +50.6, equity +139.1
+  source: 1302_BAWAN/2026_Q3_filed2026-11-09.pdf
+  page: 26
+  quote: These adjustments are measurement period adjustments under IFRS 3 and do not constitute a correction of a prior period error
+- date: '2026-09-30'
+  event: Payables to the Petronash minority shareholder
+  financial_effect: 207.8 (non-current 137.5, current 70.3), outside DEBT
+  source: 1302_BAWAN/2026_Q3_filed2026-11-09.pdf
+  page: 5
+  quote: Payable to NCI 15.6 137,496 196,255
+audit_opinion:
+- period: FY2022
+  opinion: Unmodified (PKF Al-Bassam)
+  emphasis_of_matter: null
+  source: 1302_BAWAN/2022_Annual_filed2023-03-09.pdf
+  page: 3
+- period: FY2023
+  opinion: Unmodified (PKF Al-Bassam)
+  emphasis_of_matter: null
+  source: 1302_BAWAN/2023_Annual_filed2024-03-07.pdf
+  page: 3
+- period: FY2024
+  opinion: Unmodified (PKF Al-Bassam)
+  emphasis_of_matter: null
+  source: 1302_BAWAN/2024_Annual_filed2025-04-15.pdf
+  page: 3
+- period: FY2025
+  opinion: Unmodified (Ernst & Young); key audit matters include revenue recognition and the Petronash acquisition; other-matter paragraph on the change
+    of auditor
+  emphasis_of_matter: null
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf
+  page: 3-8
+kpis_in_filings:
+- period: FY2022-9M2026
+  kpi: Volumes (tonnes of steel, wood or plastic sold), capacity, order backlog
+  value: null
+  unit: tonnes / SAR m
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf
+  page: null
+  status: not found
+  note: Only segment and geographic revenue, revenue by timing and the acquired backlog intangible (180.6 at fair value) are given.
+special_extractions:
+- item: Payables to the Petronash minority (consideration payable and put liability), outside DEBT
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf p.69; 1302_BAWAN/2025_Q3_filed2025-11-11.pdf p.5; 1302_BAWAN/2026_Q3_filed2026-11-09.pdf p.5
+  note: '31 Dec 2025: consideration payable 139.1 (current 75.0) + put liability 132.2 = 271.3. 30 Sep 2025 (provisional): 192.1 + 75.0 = 267.1. 30 Sep
+    2026: 137.5 + 70.3 = 207.8.'
+- item: Finance costs FY2025 by type
+  source: 1302_BAWAN/2025_Annual_filed2026-04-16.pdf p.72
+  note: Short-term borrowings 52.5, long-term 28.9, employee benefits 4.6, leases 4.2, unwinding of consideration payable 5.0, unwinding of related-party
+    financial asset 6.9, letters of credit and guarantee charges 7.3, other 3.4; total 112.7.
+- item: FIN_INC (interest on the Bina sale receivable inside other income)
+  source: 1302_BAWAN/2024_Annual_filed2025-04-15.pdf p.53; 1302_BAWAN/2025_Annual_filed2026-04-16.pdf p.72
+  note: FY2023 2.1, FY2024 3.0, FY2025 0.4.
+open_questions:
+- Revenue of Petronash for 1 Jan-12 Feb 2026 (the weeks not in 9M 2025) is not given, so the 9M 2026 perimeter step cannot be measured.
+- FY2022 and FY2023 cash-flow gains on property and equipment (0.97 and 0.39) and the FY2023 right-of-use derecognition loss (0.15) include Bina, and the
+  split between continuing and discontinued operations is not given; they are not registered as one-offs.
+- The zakat effect and the minority share of the bargain purchase gain are not disclosed.

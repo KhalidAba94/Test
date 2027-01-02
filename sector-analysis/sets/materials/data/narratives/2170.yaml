@@ -1,0 +1,344 @@
+ticker: '2170'
+headline: Alujain went from an attributable loss of SAR 834m in FY2025, when it wrote off SAR 1,320m on the NATPET polypropylene business (goodwill SAR
+  1,205m) after a turnaround year with a gross loss, to an attributable profit of SAR 133m in 9M 2026 as polypropylene prices rose. Since May 2024 LyondellBasell
+  (Basell) owns 35% of NATPET and buys most of its output, and the PP/PDH project is still under construction, so free cash flow has been negative since
+  FY2024.
+lfl_basis:
+  definition_used: 'Standard bridge on IFRS revenue. NATPET is consolidated throughout: raising the stake to 98.64% in 2023, selling 35% to Basell on 30
+    May 2024 and moving LNIC under NATPET in November 2024 were transactions with minorities, so they change NI_NCI, not revenue. The one perimeter step
+    is Zain Industries (home care), sold on 31 July 2023: we calculate organic growth of -26.7% for FY2023 and +12.3% for FY2024 without it. For 9M 2026
+    the company has re-presented 9M 2025 without IRIC (geosynthetics, deconsolidated on 31 August 2026), so both periods are on the same continuing basis.
+    FX and new capacity are not determinable: sales moved largely to euros from 2024 and no volumes are published.'
+  perimeter_changes:
+  - event: Sale of Zain Industries (home-care products)
+    date: '2023-07-31'
+    effect: -10.3 for FY2023/FY2022 and -11.6 for FY2024/FY2023 (calculated)
+    source: 2170_ALUJAIN/2023_Annual_filed2024-03-28.pdf p.13, p.47, p.49
+  - event: Sale of 35% of NATPET to Basell International Holdings for SAR 1,879m; gain of SAR 535m taken to equity
+    date: '2024-05-30'
+    effect: none for revenue (NATPET stays a subsidiary); minorities take 35% of NATPET results from then
+    source: 2170_ALUJAIN/2025_Annual_filed2026-03-30.pdf p.41
+  - event: IRIC diluted to 50% (joint venture with Beaulieu Fibres International); discontinued operation
+    date: '2026-08-31'
+    effect: 'none for 9M2026/9M2025: 9M 2025 re-presented (revenue SAR 975m to SAR 886m)'
+    source: 2170_ALUJAIN/2026_Q3_filed2026-11-05.pdf p.8, p.19, p.25
+  capacity_changes:
+  - event: Planned turnaround of the Yanbu polypropylene complex
+    date: '2025'
+    effect: production and sales temporarily lower; not quantified
+    source: 2170_ALUJAIN/2025_Annual_filed2026-03-30.pdf p.34
+  - event: PP/PDH project (more than 600,000 tonnes a year of polypropylene and derivatives, about 25,000 tonnes of hydrogen)
+    date: 2024-2026
+    effect: 'under construction: capital work in progress SAR 1,434m at 30 September 2026; no revenue yet'
+    source: 2170_ALUJAIN/2025_Annual_filed2026-03-30.pdf p.35; 2170_ALUJAIN/2026_Q3_filed2026-11-05.pdf p.15
+  fx_exposure: Until 2023 sales were in riyals and US dollars (pegged). From 2024 much of the polypropylene is sold in euros; in FY2025 the company reports
+    that the majority of sales were in euros. The euro effect on revenue is not disclosed (not determinable); a SAR 12.0m FX gain on euro receivables in
+    FY2025 is in other operating income.
+  price_volume_support: Not determinable. The filings give polypropylene revenue but no tonnes, prices or utilisation.
+  confidence: Medium for the perimeter steps; FX, capacity and the price/volume split are not determinable.
+  uncertain: How much of the 9M 2026 recovery is price rather than volume after the 2025 turnaround, and how large the euro effect is.
+price_volume:
+- period: FY2023 vs FY2022
+  text: Polypropylene revenue fell from SAR 1,761m to SAR 1,271m (-27.8%). The filings give no volumes or prices, so the split is not determinable.
+  basis: not determinable
+  confidence: Not determinable
+  source: 2170_ALUJAIN/2023_Annual_filed2024-03-28.pdf p.47
+  refs:
+  - 2170-FY2023-REV
+  - 2170-FY2022-REV
+- period: FY2025 vs FY2024
+  text: Polypropylene revenue fell from SAR 1,445m to SAR 1,187m after provisional-price deductions of SAR 15.8m (SAR 0.3m). The company reports that the
+    2025 turnaround temporarily cut production and sales; it does not quantify volumes.
+  basis: not determinable
+  confidence: Not determinable
+  source: 2170_ALUJAIN/2025_Annual_filed2026-03-30.pdf p.34, p.49
+  refs:
+  - 2170-FY2025-REV
+  - 2170-FY2024-REV
+- period: 9M2026 vs 9M2025
+  text: Polypropylene revenue rose from SAR 886m to SAR 1,268m (+43.2%). Management attributes the improvement mainly to higher selling prices after the
+    regional geopolitical conflict; no volumes are given, so the split is not determinable.
+  basis: not determinable
+  confidence: Not determinable
+  source: 2170_ALUJAIN/2026_Q3_filed2026-11-05.pdf p.15, p.19
+  refs:
+  - 2170-9M2026-REV
+  - 2170-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: 'Revenue fell 26.9% to SAR 1,397m. Polypropylene sales fell from SAR 1,761m to SAR 1,271m and Zain was sold in July; we calculate organic growth
+      of -26.7%. Gross profit fell 42.3% to SAR 233m; gross margin 16.7% (21.1%). After we move an SAR 8.3m write-off of plant into impairments (data notes),
+      EBITDA is SAR 277m. Operating income was SAR 19.6m, helped by a SAR 4.2m gain on selling Zain (one-off), and finance cost rose to SAR 68.1m. The attributable
+      loss was SAR 82.2m; net margin -5.9%, ROE -2.9%. Minorities still took SAR 30.0m of profit: the petrochemical segment earned SAR 111m before zakat
+      while unallocated costs were SAR 129m. Operating cash flow rose 17.4% to SAR 417m; capex was SAR 192m.'
+    source: 2170_ALUJAIN/2023_Annual_filed2024-03-28.pdf p.8 (P&L), p.11 (cash flow), p.32 (PP&E), p.47 (revenue), p.49 (Zain), p.50 (segments)
+    refs:
+    - 2170-FY2023-REV
+    - 2170-FY2023-GP
+    - 2170-FY2023-EBITDA_C
+    - 2170-FY2023-OPINC
+    - 2170-FY2023-FIN_COST
+    - 2170-FY2023-NI_ATTR
+    - 2170-FY2023-NI_NCI
+    - 2170-FY2023-CFO
+    - 2170-FY2023-CAPEX
+    - 2170-FY2022-GP
+  - period: FY2024
+    driver: Revenue rose 11.4% to SAR 1,555m (we calculate +12.3% without Zain). From mid-2024 Basell and LyondellBasell companies bought part of the polypropylene
+      (SAR 309m). Gross profit fell 1.9% to SAR 229m; gross margin 14.7%. EBITDA was SAR 295m; EBITDA margin 18.9%. It includes a SAR 27.0m reversal of
+      provisions no longer required (separate line, not a one-off) and SAR 2.4m of insurance income (one-off). Below EBITDA, the customer relationships
+      from the NATPET purchase were amortised (SAR 54.8m) and impaired (SAR 156.8m), with SAR 3.0m on precious metals, so operating income was a loss of
+      SAR 105m. Debt fell from SAR 1,088m to SAR 10.9m in the year the SAR 1,879m Basell consideration was received; finance cost fell to SAR 43.4m and
+      finance income rose to SAR 33.9m. Zakat of SAR 4.1m is after a SAR 30.1m prior-year reversal. Of the SAR 100m net loss, minorities (35% of NATPET
+      from 30 May 2024) took SAR 49.6m, leaving an attributable loss of SAR 50.7m; net margin -3.3%, ROE -1.6%. Operating cash flow fell 60.0% to SAR 167m
+      and capex rose to SAR 597m, so free cash flow was -SAR 431m.
+    source: 2170_ALUJAIN/2025_Annual_filed2026-03-30.pdf p.10 (P&L), p.12 (cash flow), p.41 (NATPET), p.51 (other income), p.53 (segments), p.55 (related
+      parties), p.66 (zakat reversal)
+    refs:
+    - 2170-FY2024-REV
+    - 2170-FY2024-GP
+    - 2170-FY2024-EBITDA_C
+    - 2170-FY2024-IMPAIR_CF
+    - 2170-FY2024-OPINC
+    - 2170-FY2024-DEBT
+    - 2170-FY2024-FIN_COST
+    - 2170-FY2024-FIN_INC
+    - 2170-FY2024-ZAKAT_TAX
+    - 2170-FY2024-NI
+    - 2170-FY2024-NI_NCI
+    - 2170-FY2024-NI_ATTR
+    - 2170-FY2024-CFO
+    - 2170-FY2024-CAPEX
+    - 2170-FY2024-FCF
+    - 2170-FY2023-DEBT
+  - period: FY2025
+    driver: Revenue fell 16.3% to SAR 1,302m. The company reports that a planned turnaround of the Yanbu complex temporarily cut production and sales; polypropylene
+      revenue fell to SAR 1,187m after SAR 15.8m of provisional-price deductions. Gross profit turned to a loss of SAR 49.6m; gross margin -3.8%. EBITDA
+      fell 35.2% to SAR 191m; EBITDA margin 14.7%. It includes a SAR 12.0m FX gain on euro receivables (operating), SAR 4.5m of fund dividends and SAR 15.2m
+      of fair-value gains on the fund and Tier 1 sukuk (one-off). The company treated the gross loss as an impairment indicator for NATPET and wrote off
+      SAR 1,205m of goodwill and SAR 113.5m of plant (IMPAIR_CF SAR 1,320m), so operating income was a loss of SAR 1,323m. Of the SAR 1,310m net loss, minorities
+      took SAR 476m; the attributable loss was SAR 834m; net margin -64.1%, ROE -27.8%. Operating cash flow rose 6.7% to SAR 178m and capex was SAR 469m;
+      the group ended the year with net cash of SAR 133m.
+    source: 2170_ALUJAIN/2025_Annual_filed2026-03-30.pdf p.10 (P&L), p.12 (cash flow), p.34 (turnaround, impairment), p.37 (goodwill), p.49 (revenue), p.51
+      (other income)
+    refs:
+    - 2170-FY2025-REV
+    - 2170-FY2025-GP
+    - 2170-FY2025-EBITDA_C
+    - 2170-FY2025-IMPAIR_CF
+    - 2170-FY2025-OPINC
+    - 2170-FY2025-NI
+    - 2170-FY2025-NI_NCI
+    - 2170-FY2025-NI_ATTR
+    - 2170-FY2025-CFO
+    - 2170-FY2025-CAPEX
+    - 2170-FY2025-NET_DEBT
+  - period: 9M2026
+    driver: Revenue rose 44.0% to SAR 1,276m (continuing operations; IRIC is out of both periods). Management attributes the rise mainly to higher selling
+      prices after the regional geopolitical conflict, partly offset by higher feedstock costs; 9M 2025 also held the turnaround. Gross profit rose to SAR
+      228m from SAR 24.6m; gross margin 17.9% (2.8%). EBITDA rose 130.7% to SAR 290m; EBITDA margin 22.7% (14.2%), operating margin 13.6%. Depreciation
+      fell to SAR 117m (SAR 144m), partly because useful lives were extended from 1 January 2026 (SAR 28m lower). Fair-value gains on investments fell to
+      SAR 4.6m (SAR 12.1m; one-offs) and fund dividends were SAR 6.7m (SAR 3.0m). Net profit of SAR 185m includes SAR 17.6m from the discontinued IRIC (with
+      a SAR 4.2m gain on losing control); minorities took SAR 52.3m and attributable profit rose to SAR 133m (SAR 11.6m); net margin 10.4%, ROE 7.0% (annualised).
+      Operating cash flow rose to SAR 215m (SAR 61.7m) but capex was SAR 509m; net debt was SAR 128m, net debt / EBITDA 0.3x (annualised).
+    source: 2170_ALUJAIN/2026_Q3_filed2026-11-05.pdf p.5 (P&L), p.7 (cash flow), p.14 (useful lives), p.15 (geopolitical), p.19 (revenue), p.25 (IRIC)
+    refs:
+    - 2170-9M2026-REV
+    - 2170-9M2026-GP
+    - 2170-9M2026-EBITDA_C
+    - 2170-9M2026-OPINC
+    - 2170-9M2026-DA_CF
+    - 2170-9M2026-NI
+    - 2170-9M2026-NI_NCI
+    - 2170-9M2026-NI_ATTR
+    - 2170-9M2026-CFO
+    - 2170-9M2026-CAPEX
+    - 2170-9M2026-NET_DEBT
+    - 2170-9M2025-REV
+    - 2170-9M2025-GP
+    - 2170-9M2025-EBITDA_C
+    - 2170-9M2025-DA_CF
+    - 2170-9M2025-NI_ATTR
+    - 2170-9M2025-CFO
+  one_offs:
+  - item: Insurance income (other income)
+    period: FY2022
+    amount_sar_m: 11.596
+    line: Other income
+    source: 2170_ALUJAIN/2023_Annual_filed2024-03-28.pdf p.11
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Loss on disposal of property, plant and equipment (loss)
+    period: FY2022
+    amount_sar_m: 0.171
+    line: Other operating expenses
+    source: 2170_ALUJAIN/2023_Annual_filed2024-03-28.pdf p.11
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Fair-value loss on listed shares at FVTPL (Saudi Aramco shares) (loss)
+    period: FY2022
+    amount_sar_m: 0.001
+    line: Fair value loss on investment at FVTPL
+    source: 2170_ALUJAIN/2023_Annual_filed2024-03-28.pdf p.39
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of subsidiary (Zain Industries, sold 31 July 2023)
+    period: FY2023
+    amount_sar_m: 4.245
+    line: Gain on disposal of a subsidiary (separate line)
+    source: 2170_ALUJAIN/2023_Annual_filed2024-03-28.pdf p.8, p.49
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Gain on sale of property, plant and equipment (proceeds on fully depreciated items)
+    period: FY2023
+    amount_sar_m: 0.091
+    line: Other (expense) / income (inside loss on disposal of PP&E, net)
+    source: 2170_ALUJAIN/2023_Annual_filed2024-03-28.pdf p.11, p.32
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Insurance income
+    period: FY2023
+    amount_sar_m: 0.621
+    line: Other (expense) / income
+    source: 2170_ALUJAIN/2023_Annual_filed2024-03-28.pdf p.11
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Fair-value gain on listed shares at FVTPL
+    period: FY2023
+    amount_sar_m: 0.006
+    line: Fair value gain on re-measurement of investment at FVTPL
+    source: 2170_ALUJAIN/2023_Annual_filed2024-03-28.pdf p.39
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Insurance income (other operating income)
+    period: FY2024
+    amount_sar_m: 2.402
+    line: Other operating income
+    source: 2170_ALUJAIN/2025_Annual_filed2026-03-30.pdf p.51
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Impairment of financial assets at FVTPL (Lygos Inc. preference shares written down to nil) (loss)
+    period: FY2024
+    amount_sar_m: 1.969
+    line: Impairment loss on financial assets at FVTPL (separate line)
+    source: 2170_ALUJAIN/2025_Annual_filed2026-03-30.pdf p.10
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Fair-value gain on financial assets at FVTPL
+    period: FY2024
+    amount_sar_m: 0.049
+    line: Fair value gain on financial assets at FVTPL (separate line)
+    source: 2170_ALUJAIN/2025_Annual_filed2026-03-30.pdf p.10, p.42
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Fair-value gain on financial assets at FVTPL (mutual fund and Tier 1 sukuk)
+    period: FY2025
+    amount_sar_m: 15.246
+    line: Fair value gain on financial assets at FVTPL (separate line)
+    source: 2170_ALUJAIN/2025_Annual_filed2026-03-30.pdf p.10, p.42
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Fair-value adjustment on a Shari’ah-compliant euro forward (FVTPL, no hedge accounting)
+    period: FY2025
+    amount_sar_m: 0.331
+    line: Other operating income
+    source: 2170_ALUJAIN/2025_Annual_filed2026-03-30.pdf p.51, p.46
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Fair-value gain on financial assets at FVTPL
+    period: 9M2025
+    amount_sar_m: 12.094
+    line: Fair value gain on financial assets at FVTPL (separate line)
+    source: 2170_ALUJAIN/2026_Q3_filed2026-11-05.pdf p.5, p.7
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Fair-value adjustment on derivative financial instrument (euro forward) (loss)
+    period: 9M2025
+    amount_sar_m: 0.148
+    line: Other operating income / expenses
+    source: 2170_ALUJAIN/2026_Q3_filed2026-11-05.pdf p.7
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Fair-value gain on financial assets at FVTPL
+    period: 9M2026
+    amount_sar_m: 4.589
+    line: Fair value gain on financial assets at FVTPL (separate line)
+    source: 2170_ALUJAIN/2026_Q3_filed2026-11-05.pdf p.5, p.7
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Fair-value adjustment on derivative financial instrument (euro forward)
+    period: 9M2026
+    amount_sar_m: 0.059
+    line: Other operating income / expenses
+    source: 2170_ALUJAIN/2026_Q3_filed2026-11-05.pdf p.7
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+developments:
+- date: '2023-07-31'
+  category: M&A
+  text: Sold its 98.75% stake in Zain Industries (home-care products) for SAR 15.6m; gain SAR 4.2m.
+  source: 2170_ALUJAIN/2023_Annual_filed2024-03-28.pdf p.13, p.49
+- date: 2023-11
+  category: M&A
+  text: Raised its NATPET stake from 76.40% to 98.64% during 2023, partly by swapping Alujain treasury shares for NATPET shares in November 2023; 98.75%
+    in January 2024.
+  source: 2170_ALUJAIN/2023_Annual_filed2024-03-28.pdf p.42, p.56
+- date: '2024-05-30'
+  category: M&A
+  text: Completed the sale of 35% of NATPET to Basell International Holdings (LyondellBasell) for SAR 1,879m, agreed on 16 January 2024; the SAR 535m gain
+    went to equity. Basell and LyondellBasell companies now buy most of NATPET's polypropylene (SAR 1,030m in FY2025).
+  source: 2170_ALUJAIN/2023_Annual_filed2024-03-28.pdf p.56; 2170_ALUJAIN/2025_Annual_filed2026-03-30.pdf p.41, p.55
+- date: '2024-11-17'
+  category: strategy
+  text: Transferred LNIC, the company building the PP/PDH project, to NATPET, so Basell shares 35% of the project.
+  source: 2170_ALUJAIN/2025_Annual_filed2026-03-30.pdf p.41
+- date: '2025'
+  category: operations
+  text: Planned turnaround and maintenance shutdown of the Yanbu polypropylene complex; production and sales temporarily lower.
+  source: 2170_ALUJAIN/2025_Annual_filed2026-03-30.pdf p.34
+- date: '2025-12-31'
+  category: event
+  text: 'Impairment of the NATPET business after the FY2025 gross loss: goodwill SAR 1,205m and property, plant and equipment SAR 113.5m. Customer relationships
+    had already been impaired by SAR 156.8m in FY2024.'
+  source: 2170_ALUJAIN/2025_Annual_filed2026-03-30.pdf p.34, p.37, p.53
+- date: '2026-01-01'
+  category: event
+  text: Useful lives of plant and machinery extended from 3-30 to 3-37 years; 9M 2026 depreciation SAR 28m lower.
+  source: 2170_ALUJAIN/2026_Q3_filed2026-11-05.pdf p.14
+- date: '2026-08-31'
+  category: M&A
+  text: IRIC (geosynthetics) became a 50:50 joint venture with Beaulieu Fibres International through a capital subscription signed on 16 July 2026; IRIC
+    is now equity-accounted and shown as a discontinued operation.
+  source: 2170_ALUJAIN/2026_Q3_filed2026-11-05.pdf p.8, p.25
+- date: 2024-2026
+  category: capacity
+  text: 'PP/PDH project (more than 600,000 tonnes a year of polypropylene and derivatives, about 25,000 tonnes of hydrogen; estimated cost about SAR 7.5bn
+    in the FY2023 annual): capital work in progress SAR 976m at end-2025 and SAR 1,434m at 30 September 2026.'
+  source: 2170_ALUJAIN/2023_Annual_filed2024-03-28.pdf p.38; 2170_ALUJAIN/2025_Annual_filed2026-03-30.pdf p.35; 2170_ALUJAIN/2026_Q3_filed2026-11-05.pdf
+    p.15
+what_it_means:
+  improved: 'Polypropylene margins recovered in 9M 2026: gross margin 17.9% against 2.8%, EBITDA SAR 290m and attributable profit SAR 133m. The 2024 Basell
+    deal brought SAR 1,879m of cash and a buyer for most of the output, and the group repaid its debt.'
+  weakened: FY2025 ended with an attributable loss of SAR 834m after SAR 1,320m of impairments, which shows that management expects lower cash flows from
+    NATPET than it paid for. Free cash flow has been negative since FY2024 (-SAR 294m in 9M 2026) as the PP/PDH project absorbs cash, and net debt is back
+    to SAR 128m. Minorities now take 35% of NATPET's results.
+  why: 'Profit depends on the spread between polypropylene prices and propylene and propane feedstock costs, and on plant uptime: the 2025 turnaround and
+    weak spreads produced a gross loss, and higher prices after the regional conflict reversed it in 2026.'
+  uncertain: When the PP/PDH project starts and what it earns; how much of the 2026 recovery is price rather than volume; how long the higher prices last;
+    and the size of the euro effect on revenue.
+confidence_overall: Medium
+data_notes:
+- 'Correction: FY2023 IMPAIR_CF 8.278 (PP&E note 6: write-off of cost 10.553 less accumulated depreciation 2.275; FY2023 annual p.32). The
+  cash flow (p.11) shows a net "loss on disposal of property, plant and equipment" of 8.187, which is that write-off less a 0.091 gain on selling fully
+  depreciated items (one-off). After the rebuild FY2023 EBITDA is SAR 277m (SAR 269m before); we calculate an FY2023 EBITDA margin of 19.8%, EBITDA growth
+  of -32.7% in FY2023 and +6.4% in FY2024, and FY2023 net debt / EBITDA of 2.7x.'
+- 'Write-off or disposal labels conflict twice: in FY2023 (cash-flow "loss on disposal" against a PP&E-note write-off) and in FY2025, where the cash flow
+  and PP&E note 5 call SAR 1.745m a write-off and note 27 calls it a loss on disposal. Per the sector rule both write-offs are in IMPAIR_CF.'
+- EBITDA excluding one-offs we calculate as SAR 400m (FY2022), SAR 272m (FY2023), SAR 294m (FY2024), SAR 175m (FY2025), SAR 114m (9M 2025) and SAR 285m
+  (9M 2026); that is an EBITDA margin of 13.5% in FY2025, 12.8% in 9M 2025 and 22.4% in 9M 2026. FY2022 other income of SAR 63.0m is not broken down (scanned
+  FY2022 annual); only SAR 11.6m of insurance income in it is identified.
+- 'Restatements: FY2022 profit and the 31 December 2021 and 2022 balance sheets restated in the FY2023 annual (note 42: customer relationships separated
+  from NATPET goodwill, amortisation SAR 54.75m a year; emphasis of matter in the audit report). FY2021 is the restated 1 January 2022 balance sheet. FY2023
+  finance cost includes SAR 0.95m moved from G&A in the FY2024 annual. FY2024 re-presented in the FY2025 annual (note 36): gross profit -SAR 1.4m, total
+  assets -SAR 34.4m (precious-metal depreciation offset), operating cash flow SAR 198m to SAR 167m; the SAR 27.0m reversal of provisions is a separate line
+  and the SAR 30.1m prior-year zakat reversal is netted in the zakat line.'
+- 9M 2025 is re-presented in the 2026 Q3 interim without IRIC (revenue SAR 975m to SAR 886m; profit before zakat SAR 15.6m to SAR 4.3m), but FY2025 still
+  includes IRIC (geotextile revenue SAR 108m), so a Q4 2025 derived from FY2025 less 9M 2025 is not on one basis.
+- Provisional-price adjustments stay in revenue and EBITDA (FY2024 -SAR 0.3m, FY2025 -SAR 15.8m, 9M 2025 -SAR 13.8m, 9M 2026 -SAR 10.4m). The euro forward
+  (FVTPL, no hedge accounting) is booked in other operating income and its fair-value result is a one-off (FY2025 SAR 0.3m gain).
+- 'Kept in operating income and not one-offs: FX gain on euro receivables SAR 12.0m (FY2025), dividend income from the fund SAR 4.5m (FY2025), SAR 3.0m
+  (9M 2025) and SAR 6.7m (9M 2026), HRDF support SAR 0.7m (FY2025), the FY2024 reversal of provisions SAR 27.0m. Expected credit losses were SAR 4.1m in
+  FY2023 (SAR 0.5m in FY2022); inventory provisions SAR 2.3m (FY2023), SAR 0.9m (FY2024).'
+- Operating cash flow is after finance cost paid (SAR 63.9m in FY2024, SAR 8.1m in FY2025). The FY2023 annual moved finance income received out of operating
+  cash flow, so FY2022 CFO is SAR 355m (SAR 358m first published).
+- 9M 2026 depreciation is SAR 28m lower because of the change in useful lives from 1 January 2026; EBITDA is not affected but operating income and profit
+  are.
+- 'NI_NCI: minorities held 23.6% of NATPET at end-2022 and 1.4% at end-2023, then 35% from 30 May 2024; they took SAR 476m of the FY2025 loss and SAR 52.3m
+  of the 9M 2026 profit.'
+- The FY2022 and FY2024 annuals are scanned and were read by OCR (FY2024 pages 1-15 only; later FY2024 figures come from the FY2025 annual comparatives).
+  Alujain held SABIC shares (SAR 0.09m at end-2022), sold in 2023 (cross-holdings file).

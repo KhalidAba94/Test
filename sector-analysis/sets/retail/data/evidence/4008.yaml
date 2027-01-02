@@ -1,0 +1,614 @@
+# Evidence from SACO filings. Facts only; page = physical PDF page; amounts in SAR m (the filings print SAR) unless a unit says otherwise.
+ticker: '4008'
+company: Saudi Company for Hardware (SACO)
+perimeter_changes:
+- event: No acquisition, disposal of a business, discontinued operation or held-for-sale group in FY2022-9M2026; the group is SACO and its 100% subsidiary Medscan
+    Terminal Company (logistics) in every period
+  type: new_subsidiary
+  status: not found
+  date: null
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2022-9M2026
+  unit: SAR m
+  source: 4008_SACO/2025_Annual_filed2026-03-10.pdf
+  page: 12
+  quote: Medscan Terminal Company Limited (the “Company”) is a single Shareholder limited liability Company
+  note: Ownership 100% at 31 Dec 2024 and 2025 (note 1). Searched every annual and interim note 1; type set to new_subsidiary only because the schema requires a type.
+- event: 'Release and settlement agreement with ACE International Hardware Holdings (AIH): the FVOCI stake of 22,022 shares (2.3%) handed back to AIH and set against
+    payables'
+  type: disposal
+  date: '2026-01-13'
+  consideration: 8.671163
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: 9M2026
+  unit: SAR m
+  source: 4008_SACO/2026_Q3_filed2026-11-12.pdf
+  page: 19
+  quote: On January 13, 2026, the Group entered into a Release and Settlement Agreement with AIH resulting in the disposal of its entire investment in AIH.
+  note: USD 105 per share, USD 2,312,310 (SAR 8,671,163), applied against outstanding payables; a non-cash transaction in the cash flow (p8). An equity investment
+    at FVOCI with no revenue; results go to OCI, so it is neither a perimeter step nor a one-off.
+segments:
+- period: FY2022
+  segment: Sales and services (retail and wholesale of goods, delivery and installation)
+  basis: operating
+  revenue: 1108.307736
+  profit: -105.923061
+  unit: SAR m
+  source: 4008_SACO/2023_Annual_filed2024-03-12.pdf
+  page: 47
+  note: Profit = loss from operations as in the FY2023 annual (other income shown below it).
+- period: FY2022
+  segment: Logistics services (Medscan), external revenue
+  basis: operating
+  revenue: 28.230417
+  profit: -1.828059
+  unit: SAR m
+  source: 4008_SACO/2023_Annual_filed2024-03-12.pdf
+  page: 47
+  note: Total segment revenue 55.1m including 26.9m inter-segment.
+- period: FY2023
+  segment: Sales and services
+  basis: operating
+  revenue: 909.230932
+  profit: -39.885902
+  unit: SAR m
+  source: 4008_SACO/2024_Annual_filed2025-03-12.pdf
+  page: 45
+  note: Profit = loss from operations as re-presented in the FY2024 annual (other income included); FY2023 annual showed -48.15m (p46).
+- period: FY2023
+  segment: Logistics services (Medscan), external revenue
+  basis: operating
+  revenue: 20.888526
+  profit: -0.187611
+  unit: SAR m
+  source: 4008_SACO/2024_Annual_filed2025-03-12.pdf
+  page: 45
+  note: Total segment revenue 40.3m including 19.4m inter-segment.
+- period: FY2024
+  segment: Sales and services
+  basis: operating
+  revenue: 951.288214
+  profit: 12.694583
+  unit: SAR m
+  source: 4008_SACO/2025_Annual_filed2026-03-10.pdf
+  page: 45
+- period: FY2024
+  segment: Logistics services (Medscan), external revenue
+  basis: operating
+  revenue: 42.351794
+  profit: 5.223845
+  unit: SAR m
+  source: 4008_SACO/2025_Annual_filed2026-03-10.pdf
+  page: 45
+  note: Total segment revenue 86.4m.
+- period: FY2025
+  segment: Sales and services
+  basis: operating
+  revenue: 1026.970784
+  profit: 20.877524
+  unit: SAR m
+  source: 4008_SACO/2025_Annual_filed2026-03-10.pdf
+  page: 44
+  note: Profit from operations excludes the 42.2m investment-property gain shown below operating income.
+- period: FY2025
+  segment: Logistics services (Medscan), external revenue
+  basis: operating
+  revenue: 40.135746
+  profit: 6.646033
+  unit: SAR m
+  source: 4008_SACO/2025_Annual_filed2026-03-10.pdf
+  page: 44
+  note: Total segment revenue 77.0m including 36.8m inter-segment.
+- period: 9M2025
+  segment: Sales and services
+  basis: operating
+  revenue: 744.103522
+  profit: 20.996828
+  unit: SAR m
+  source: 4008_SACO/2026_Q3_filed2026-11-12.pdf
+  page: 20-21
+- period: 9M2025
+  segment: Logistics services (Medscan), external revenue
+  basis: operating
+  revenue: 32.000171
+  profit: 6.093428
+  unit: SAR m
+  source: 4008_SACO/2026_Q3_filed2026-11-12.pdf
+  page: 20-21
+- period: 9M2026
+  segment: Sales and services
+  basis: operating
+  revenue: 669.739755
+  profit: 3.154942
+  unit: SAR m
+  source: 4008_SACO/2026_Q3_filed2026-11-12.pdf
+  page: 20-21
+- period: 9M2026
+  segment: Logistics services (Medscan), external revenue
+  basis: operating
+  revenue: 18.676964
+  profit: -5.40797
+  unit: SAR m
+  source: 4008_SACO/2026_Q3_filed2026-11-12.pdf
+  page: 20-21
+revenue_drivers:
+- period: FY2022
+  driver: Sales of goods 1,105.0 (retail 1,082.1, wholesale 22.9); service revenue 3.3; logistics revenue 28.2
+  value: 1136.538153
+  unit: SAR m
+  source: 4008_SACO/2023_Annual_filed2024-03-12.pdf
+  page: 45
+  quote: Retail sales 884,937,708 1,082,110,917
+- period: FY2023
+  driver: Sales of goods 906.4 (retail 884.9, wholesale 21.5); service revenue 2.8; logistics revenue 20.9
+  value: 930.119458
+  unit: SAR m
+  source: 4008_SACO/2023_Annual_filed2024-03-12.pdf
+  page: 45
+  quote: Sales of goods, net 906,398,785 1,104,963,951
+- period: FY2024
+  driver: Sales of goods 950.4 (retail 927.8, wholesale 22.7); logistics revenue 42.4
+  value: 993.640008
+  unit: SAR m
+  source: 4008_SACO/2024_Annual_filed2025-03-12.pdf
+  page: 43
+  quote: Retail sales 927,790,312 884,937,708
+- period: FY2025
+  driver: Sales of goods 1,026.3 (retail 1,001.4, wholesale 25.0); service revenue 0.6; logistics revenue 40.1
+  value: 1067.10653
+  unit: SAR m
+  source: 4008_SACO/2025_Annual_filed2026-03-10.pdf
+  page: 43
+  quote: null
+  note: 'Retail 1,001,373,461 (FY2024: 927,790,312); wholesale 24,968,549 (22,656,460) per note 23.'
+- period: FY2023
+  driver: Cost of goods sold (merchandise) 576.2 against 695.6 in FY2022; cost of revenue also holds ROU depreciation 57.1 (66.7), depreciation 34.5 (36.1), salaries
+    128.1 (134.5)
+  value: 576.217908
+  unit: SAR m
+  source: 4008_SACO/2023_Annual_filed2024-03-12.pdf
+  page: 47
+  quote: Cost of goods sold 576,217,908 695,562,568
+- period: FY2025
+  driver: Cost of goods sold 595.8 (FY2024 575.6); ROU depreciation 53.5 (52.4); depreciation 44.6 (32.6); salaries 128.5 (127.0)
+  value: 595.752248
+  unit: SAR m
+  source: 4008_SACO/2025_Annual_filed2026-03-10.pdf
+  page: 45
+  quote: Cost of goods sold 595,752,248 575,582,170
+- period: FY2022
+  driver: 'Inventory: slow-moving allowance 38.5 and shrinkage 5.4 (net 43.9 in cost of revenue)'
+  value: 43.914624
+  unit: SAR m
+  source: 4008_SACO/2022_Annual_filed2023-03-26.pdf
+  page: 11
+  quote: Loss from shrinkage and inventory shortages 5,437,193 11,427,932
+- period: FY2023
+  driver: 'Inventory: allowance reversal 45.0 against shrinkage written off 34.4 (net credit 10.6 in cost of revenue)'
+  value: -10.599023
+  unit: SAR m
+  source: 4008_SACO/2023_Annual_filed2024-03-12.pdf
+  page: 11, 38
+  quote: (Reversal)/ allowance of provision for slow moving 9 (44,980,290) 38,477,431
+  note: '"During the year 2023 shrinkage amounting to SAR 34.4 million was written off directly from the inventory" (p38); allowance 49.6m at end-2023 (94.6m at end-2022).'
+- period: FY2024
+  driver: Inventory provision reversal 5.6; inventories rose 136.9 in the cash flow
+  value: -5.589253
+  unit: SAR m
+  source: 4008_SACO/2024_Annual_filed2025-03-12.pdf
+  page: 11
+  quote: Reversal provision for slow moving items and inventory shortages 10 (5,589,253) (10,599,023)
+- period: FY2025
+  driver: Inventory provision charge 7.7
+  value: 7.667545
+  unit: SAR m
+  source: 4008_SACO/2025_Annual_filed2026-03-10.pdf
+  page: 45
+  quote: Provision / (reversal) for slow moving items and inventory shortages 7,667,545 (5,589,253)
+- period: 9M2026
+  driver: Inventory provision 5.2 (9M2025 5.9)
+  value: 5.223988
+  unit: SAR m
+  source: 4008_SACO/2026_Q3_filed2026-11-12.pdf
+  page: 8
+  quote: null
+- period: FY2022
+  driver: Rent concession under IFRS 16 credited to profit (normal operations, not a one-off)
+  value: 2.292125
+  unit: SAR m
+  source: 4008_SACO/2022_Annual_filed2023-03-26.pdf
+  page: 11
+  quote: Lease concession — IFRS16 5 (2,292,125) (1,052,675)
+- period: FY2022
+  driver: 'Short-term lease and leasehold expenses in cost of revenue 14.3 (FY2023 6.4) plus rental expenses in G&A 7.1 (FY2023 2.2): rent outside IFRS 16, inside
+    EBITDA'
+  value: 14.286293
+  unit: SAR m
+  source: 4008_SACO/2023_Annual_filed2024-03-12.pdf
+  page: 47, 48
+  quote: short term lease and leasehold expenses 6,416,857 14,286,293
+- period: FY2025
+  driver: Short-term, variable lease and utilities expenses in cost of revenue 19.6 (FY2024 23.4) plus rental and leasehold expenses in G&A 2.6 (1.8)
+  value: 19.622118
+  unit: SAR m
+  source: 4008_SACO/2025_Annual_filed2026-03-10.pdf
+  page: 45, 46
+  quote: Short term, variable lease and utilities expenses 19,622,118 23,363,818
+- period: FY2023
+  driver: Advertisement and promotion 18.3 (FY2022 37.0)
+  value: 18.272121
+  unit: SAR m
+  source: 4008_SACO/2023_Annual_filed2024-03-12.pdf
+  page: 48
+  quote: Advertisement and promotion 18,272,121 37,018,836
+- period: FY2025
+  driver: Vendor contributions are deducted from the cost of purchases (supplier support inside gross profit)
+  value: null
+  unit: SAR m
+  source: 4008_SACO/2025_Annual_filed2026-03-10.pdf
+  page: 26
+  quote: null
+one_offs:
+- recurring: false
+  unit: SAR m
+  period: FY2022
+  item: Gain on lease modification (gain)
+  amount: 6.185277
+  pnl_line: Operating loss (line not named; cash-flow adjustment)
+  source: 4008_SACO/2022_Annual_filed2023-03-26.pdf
+  page: 11
+  quote: Gain on lease modification (6,185,277) (5,232,069)
+  note: Includes any effect of the Jeddah land lease termination (ROU and liability of SR 136m each derecognised; no separate gain or loss disclosed).
+- recurring: false
+  unit: SAR m
+  period: FY2022
+  item: Loss on disposal of property and equipment (loss)
+  amount: 2.974567
+  pnl_line: Operating loss (cash-flow adjustment)
+  source: 4008_SACO/2022_Annual_filed2023-03-26.pdf
+  page: 11
+  quote: Loss on disposal of property and equipment 2,974,567 3,551,118
+- recurring: false
+  unit: SAR m
+  period: FY2023
+  item: Gain on lease modification / lease disposal (gain)
+  amount: 13.950823
+  pnl_line: Operating loss (cash-flow adjustment)
+  source: 4008_SACO/2023_Annual_filed2024-03-12.pdf
+  page: 11
+  quote: Gain on lease modification (13,950,823) (6,185,277)
+  note: 'Leases terminated or changed to variable payments: ROU 52.1m and liabilities 43.3m derecognised (p32). Called "Gain on lease disposal" in the FY2024 annual
+    cash flow.'
+- recurring: false
+  unit: SAR m
+  period: FY2023
+  item: Loss on disposal of property and equipment (loss)
+  amount: 6.004496
+  pnl_line: Operating loss (cash-flow adjustment)
+  source: 4008_SACO/2023_Annual_filed2024-03-12.pdf
+  page: 11
+  quote: Loss on disposal of property and equipment 6,004,496 2,974,567
+- recurring: false
+  unit: SAR m
+  period: FY2024
+  item: Loss on disposal of property and equipment and intangible assets (loss)
+  amount: 0.153453
+  pnl_line: Operating income (cash-flow adjustment)
+  source: 4008_SACO/2024_Annual_filed2025-03-12.pdf
+  page: 11
+  quote: Loss on disposal of property and equipment and intangible assets 153,453 6,004,496
+- recurring: false
+  unit: SAR m
+  period: FY2025
+  item: Gain on sale of investment property (Al-Mashael warehouse, Riyadh), net (gain)
+  amount: 42.220856
+  pnl_line: Separate line below the company's operating income, above finance cost
+  source: 4008_SACO/2025_Annual_filed2026-03-10.pdf
+  page: 9, 32
+  quote: gain on disposal of SAR 42.2 million, recognised in the Group’s consolidated statement of profit or loss
+  note: Cash flow adds back 47,411,523 (p11) = proceeds 140,425,000 less carrying amount 93,013,477; the 5.19m difference to the 42,220,856 income-statement gain
+    is not explained.
+- recurring: false
+  unit: SAR m
+  period: FY2025
+  item: Gain on disposal of property and equipment and intangible assets (gain)
+  amount: 0.770153
+  pnl_line: Operating income (cash-flow adjustment)
+  source: 4008_SACO/2025_Annual_filed2026-03-10.pdf
+  page: 11
+  quote: (770,153) 153,453
+  note: OCR page; label read as "(Gain) / loss on disposal of property and equipment and intangible assets".
+- recurring: false
+  unit: SAR m
+  period: FY2025
+  item: Loss on lease de-recognition (loss)
+  amount: 0.165473
+  pnl_line: Operating income (cash-flow adjustment)
+  source: 4008_SACO/2025_Annual_filed2026-03-10.pdf
+  page: 11
+  quote: Loss on lease de-recognition
+- recurring: false
+  unit: SAR m
+  period: 9M2025
+  item: Gain on sale of investment property (gain)
+  amount: 42.220856
+  pnl_line: Separate line below the company's operating profit
+  source: 4008_SACO/2026_Q3_filed2026-11-12.pdf
+  page: 6, 8
+  quote: Gain from the sale of investment property - (47,411,523)
+  note: Income statement shows 42,220,856 (p6); the cash flow 47,411,523.
+- recurring: false
+  unit: SAR m
+  period: 9M2025
+  item: Gain on disposal of property and equipment (gain)
+  amount: 0.599524
+  pnl_line: Operating profit (cash-flow adjustment)
+  source: 4008_SACO/2026_Q3_filed2026-11-12.pdf
+  page: 8
+  quote: Gain on disposal of property and equipment, and intangible assets (1,299) (599,524)
+- recurring: false
+  unit: SAR m
+  period: 9M2025
+  item: Loss on lease de-recognition (loss)
+  amount: 0.165473
+  pnl_line: Operating profit (cash-flow adjustment)
+  source: 4008_SACO/2026_Q3_filed2026-11-12.pdf
+  page: 8
+  quote: Loss on lease de-recognition - 165,473
+- recurring: false
+  unit: SAR m
+  period: 9M2026
+  item: Gain on disposal of property and equipment (gain)
+  amount: 0.001299
+  pnl_line: Operating loss (cash-flow adjustment)
+  source: 4008_SACO/2026_Q3_filed2026-11-12.pdf
+  page: 8
+  quote: Gain on disposal of property and equipment, and intangible assets (1,299) (599,524)
+restatements:
+- period_restated: FY2023
+  item: Net cash from operating activities (CFO)
+  from: 134.332634
+  to: 114.773576
+  unit: SAR m
+  reason: Interest paid on lease liabilities (19,559,058) moved from financing to operating activities; comparatives reclassified (FY2024 annual note 36), profit
+    unchanged
+  source: 4008_SACO/2024_Annual_filed2025-03-12.pdf
+  page: 11, 52
+  quote: Interest paid on lease liabilities (19,387,299) (19,559,058)
+- period_restated: FY2023
+  item: Operating loss (other income moved above operating loss)
+  from: -48.495525
+  to: -40.073513
+  unit: SAR m
+  reason: 'Presentation only: other income (8.42m) now inside operating income/(loss); no effect on profit'
+  source: 4008_SACO/2024_Annual_filed2025-03-12.pdf
+  page: 9
+  quote: Operating Income / (loss) 17,918,428 (40,073,513)
+- period_restated: FY2025
+  item: Total assets at 31 Dec 2025 in the 2026 Q3 comparative
+  from: 1075.944124
+  to: 1074.979073
+  unit: SAR m
+  reason: The 2026 Q3 balance sheet nets the fully provided SAR 965,051 due from Telal Jeddah (related party); FY2025 kept as in the FY2025 annual (sector rule)
+  source: 4008_SACO/2026_Q3_filed2026-11-12.pdf
+  page: 18, 21
+  quote: null
+significant_events:
+- date: '2022-05-15'
+  event: 'Jeddah land lease (partly owned by related party Samaual Taha Bakhsh) terminated: ROU asset and lease liability of SR 136m each derecognised; SR 6.4m of
+    costs recoverable from the lessor (Telal Jeddah)'
+  financial_effect: null
+  source: 4008_SACO/2022_Annual_filed2023-03-26.pdf
+  page: 32
+  quote: signed a lease termination agreement on 15 May 2022 which resulted in a derecognition of the related right-of-use assets amounting to SR 136 million
+- date: '2022-04-01'
+  event: 'Lease terms reassessed (renewal options not to be used): ROU assets and lease liabilities each cut by SR 102m'
+  financial_effect: null
+  source: 4008_SACO/2022_Annual_filed2023-03-26.pdf
+  page: 32
+  quote: This resulted in a decrease in the right of use assets of SR 102 million and a decrease in the lease liabilities
+- date: '2022-05-13'
+  event: Partial fire at Mall of Dhahran; the SACO store was not reached and reopened on 7 June 2022 (no loss reported)
+  financial_effect: null
+  source: 4008_SACO/2022_Annual_filed2023-03-26.pdf
+  page: 56
+  quote: did not reach its store and the Company has reopened the store on 7 June 2022.
+- date: '2022'
+  event: 'Impairment of 33 store CGUs: SR 29.7m (ROU 19.5m, PP&E 10.2m), shown above gross profit; FY2023 SR 8.2m (ROU 5.2m, PP&E 3.0m); none in FY2024 or FY2025'
+  financial_effect: -29.735366
+  source: 4008_SACO/2022_Annual_filed2023-03-26.pdf
+  page: 9
+  quote: Impairment loss on non-financial assets 5,6 (29,735,366) (14,830,584)
+- date: '2023-02-15'
+  event: Store in Al-Aziziyah, Riyadh, closed (leased stores 33 to 32)
+  financial_effect: null
+  source: 4008_SACO/2022_Annual_filed2023-03-26.pdf
+  page: 56
+  quote: On February 15, 2023, the Group announced the closure of its store in Al-Aziziyah neighborhood in Riyadh city for business reasons.
+- date: '2023'
+  event: 'Leases terminated or changed to variable payments: ROU 52.1m and liabilities 43.3m derecognised'
+  financial_effect: 13.950823
+  source: 4008_SACO/2023_Annual_filed2024-03-12.pdf
+  page: 32
+  quote: a number of contract leases have been terminated and /or modified changing the payment structure to be variable
+- date: '2024-05-16'
+  event: EGM transferred the statutory reserve of SAR 24.5m to accumulated losses
+  financial_effect: null
+  source: 4008_SACO/2025_Annual_filed2026-03-10.pdf
+  page: 43
+  quote: 24,504,713 was transferred to accumulated losses.
+- date: '2024'
+  event: Treasury shares bought for SAR 4.13m (SAR 0.52m in 2023); SAR 4.65m held at end-2024 and end-2025
+  financial_effect: -4.134318
+  source: 4008_SACO/2025_Annual_filed2026-03-10.pdf
+  page: 12
+  quote: Purchased during the year - 4,134,318
+- date: '2025-07-14'
+  event: Al-Mashael warehouse (investment property) sold to a third party for SAR 140.43m; carrying amount SAR 93.0m
+  financial_effect: 42.220856
+  source: 4008_SACO/2025_Annual_filed2026-03-10.pdf
+  page: 32
+  quote: On 14 July 2025, the Group management signed and completed the sale of its warehouse in Al-Mashael
+- date: '2025'
+  event: All bank borrowings repaid (short-term 123.2m net, long-term 25.0m); debt nil at end-2025 against 148.2m at end-2024
+  financial_effect: -148.15313
+  source: 4008_SACO/2025_Annual_filed2026-03-10.pdf
+  page: 11
+  quote: Change in short-term borrowings, net (123,153,130) 103,153,070
+- date: '2026-03-03'
+  event: Board approved a cash dividend of SAR 8.95m (SAR 0.25 per share); SAR 8.94m paid in 9M2026
+  financial_effect: -8.951737
+  source: 4008_SACO/2026_Q3_filed2026-11-12.pdf
+  page: 21
+  quote: proposed and approved a cash dividend distribution to Company’s shareholders totaling SAR 8,951,737
+- date: '2026-03-05'
+  event: EGM approved buying back 224,448 shares as treasury shares; 192,596 bought in 9M2026 (SAR 4.63m), 318,148 held at 30 Sep 2026
+  financial_effect: -4.626348
+  source: 4008_SACO/2026_Q3_filed2026-11-12.pdf
+  page: 9
+  quote: Board of Directors to purchase 224,448 of Company’s shares and retain them as treasury shares.
+- date: 2026-11
+  event: Geopolitical developments monitored; no material impact on the 9M2026 statements
+  financial_effect: null
+  source: 4008_SACO/2026_Q3_filed2026-11-12.pdf
+  page: 21
+  quote: These developments have not had a material impact on Group's
+audit_opinion:
+- period: FY2022
+  opinion: 'Unmodified (KPMG); other matter: FY2021 audited by another auditor'
+  emphasis_of_matter: null
+  source: 4008_SACO/2022_Annual_filed2023-03-26.pdf
+  page: 3
+- period: FY2023
+  opinion: Unmodified (KPMG); key audit matters on impairment
+  emphasis_of_matter: null
+  source: 4008_SACO/2023_Annual_filed2024-03-12.pdf
+  page: 3
+- period: FY2024
+  opinion: Unmodified (KPMG); key audit matters on impairment
+  emphasis_of_matter: null
+  source: 4008_SACO/2024_Annual_filed2025-03-12.pdf
+  page: 3
+- period: FY2025
+  opinion: 'Unmodified (KPMG); key audit matters: goodwill impairment (Medscan, SAR 22.4m) and impairment of other non-financial assets'
+  emphasis_of_matter: null
+  source: 4008_SACO/2025_Annual_filed2026-03-10.pdf
+  page: 3
+- period: 9M2025
+  opinion: Review conclusion unmodified (KPMG)
+  emphasis_of_matter: null
+  source: 4008_SACO/2025_Q3_filed2025-11-06.pdf
+  page: 3
+- period: 9M2026
+  opinion: Review conclusion unmodified (KPMG)
+  emphasis_of_matter: null
+  source: 4008_SACO/2026_Q3_filed2026-11-12.pdf
+  page: 3
+kpis_in_filings:
+- period: FY2021
+  kpi: Leased stores at 31 Dec 2021 (plus one franchise store in Tabuk)
+  value: 33
+  unit: count
+  source: 4008_SACO/2022_Annual_filed2023-03-26.pdf
+  page: 13
+- period: FY2022
+  kpi: Leased stores at 31 Dec 2022
+  value: 33
+  unit: count
+  source: 4008_SACO/2023_Annual_filed2024-03-12.pdf
+  page: 13
+- period: FY2023
+  kpi: Leased stores at 31 Dec 2023
+  value: 32
+  unit: count
+  source: 4008_SACO/2024_Annual_filed2025-03-12.pdf
+  page: 12
+- period: FY2024
+  kpi: Leased stores at 31 Dec 2024
+  value: 32
+  unit: count
+  source: 4008_SACO/2025_Annual_filed2026-03-10.pdf
+  page: 12
+- period: FY2025
+  kpi: Leased stores at 31 Dec 2025
+  value: 32
+  unit: count
+  source: 4008_SACO/2025_Annual_filed2026-03-10.pdf
+  page: 12
+- period: 9M2025
+  kpi: Leased stores at 30 Sep 2025
+  value: 32
+  unit: count
+  source: 4008_SACO/2025_Q3_filed2025-11-06.pdf
+  page: 9
+- period: 9M2026
+  kpi: Leased stores at 30 Sep 2026
+  value: 32
+  unit: count
+  source: 4008_SACO/2026_Q3_filed2026-11-12.pdf
+  page: 9
+- period: FY2022
+  kpi: Pre-tax discount rate (WACC) used for store impairment testing
+  value: 10.15
+  unit: '%'
+  source: 4008_SACO/2022_Annual_filed2023-03-26.pdf
+  page: 33
+- period: FY2023
+  kpi: Pre-tax discount rate (WACC) used for store impairment testing
+  value: 10.4
+  unit: '%'
+  source: 4008_SACO/2023_Annual_filed2024-03-12.pdf
+  page: 33
+- period: FY2023
+  kpi: 'Allowance for slow-moving inventory at year-end (FY2022: 94.6)'
+  value: 49.620015
+  unit: SAR m
+  source: 4008_SACO/2023_Annual_filed2024-03-12.pdf
+  page: 38
+- period: FY2025
+  kpi: Treasury shares held at year-end (cost)
+  value: 4.650375
+  unit: SAR m
+  source: 4008_SACO/2025_Annual_filed2026-03-10.pdf
+  page: 12
+special_extractions:
+- item: Lease interest paid by year (operating cash flow from FY2023 after the FY2024 reclassification; financing in the FY2022 annual)
+  values:
+    FY2022: 26.44 (interest expense on lease liabilities, inside payment of lease liabilities 75.37 in financing)
+    FY2023: 19.559058
+    FY2024: 19.387299
+    FY2025: 16.839967
+  unit: SAR m
+  source: 4008_SACO/2022_Annual_filed2023-03-26.pdf; 4008_SACO/2024_Annual_filed2025-03-12.pdf; 4008_SACO/2025_Annual_filed2026-03-10.pdf
+  page: 11; 11; 11
+- item: Gross profit before the store impairment printed above gross profit
+  values:
+    FY2022: 67.62 + 29.74 = 97.35
+    FY2023: 104.09 + 8.18 = 112.28
+  unit: SAR m
+  source: 4008_SACO/2023_Annual_filed2024-03-12.pdf
+  page: 9
+- item: Rent outside IFRS 16 (cost of revenue + G&A)
+  values:
+    FY2022: 14.29 + 7.09
+    FY2023: 6.42 + 2.25
+    FY2024: 23.36 (incl. utilities) + 1.76
+    FY2025: 19.62 (incl. utilities) + 2.62
+  unit: SAR m
+  source: 4008_SACO/2023_Annual_filed2024-03-12.pdf; 4008_SACO/2025_Annual_filed2026-03-10.pdf
+  page: 47-48; 45-46
+open_questions:
+- 'Al-Mashael warehouse: the income statement and note 7 give a net gain of 42.2m, the cash flow adds back 47.4m (proceeds 140.4m less carrying amount 93.0m). The
+  5.19m gap is not explained; probably selling costs or taxes netted in the income-statement figure.'
+- The 2026 Q3 interim gives no reason for the 11.3% fall in 9M2026 revenue (Q3 alone -17.9%) or for the logistics segment turning to an operating loss (-5.4m against
+  +6.1m).
+- 'FY2022 lease interest paid is not printed separately: the FY2022 cash flow shows one line "Payment of lease liabilities" (75.4m) in financing; the 26.4m lease
+  interest expense is used as a proxy for interest paid.'
+- Other income (20.3m FY2025, 22.4m FY2024) is not analysed in the notes; it may include items such as supplier support or rental income whose recurrence cannot be
+  checked.
+- 'FY2022 lease modification gain (6.2m): the FY2022 annual does not say whether the Jeddah land lease termination contributed to it.'

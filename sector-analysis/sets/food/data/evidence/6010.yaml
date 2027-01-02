@@ -1,0 +1,745 @@
+ticker: '6010'
+company: National Agricultural Development Company (NADEC)
+perimeter_changes:
+- event: Additional 4.87% of Arabian Mills (then a joint venture through the Second Milling Company acquisition) bought; stake 10% to 14.87%
+  type: investment (equity-accounted)
+  date: '2023'
+  consideration: 40.295
+  revenue_contribution: null
+  profit_contribution: 21.736
+  pro_forma_revenue: null
+  period: FY2023
+  unit: SAR m
+  source: 6010_NADEC/2023_Annual_filed2024-02-21.pdf
+  page: 31
+  quote: to purchase 2,500,000 shares, representing 4.87% amounting to SR 36,990,691 wherein the Company paid SR 40,294,921,
+  note: 'Equity-accounted: no revenue in NADEC. Share of results 21.736 in FY2023 (SHARE_JV).'
+- event: 'Arabian Mills IPO: NADEC sold 30% of its shares and lost joint control; the retained 10.41% is held at FVOCI'
+  type: disposal (partial) and loss of joint control
+  date: '2024-10-08'
+  consideration: 145.268
+  revenue_contribution: null
+  profit_contribution: 356.513
+  pro_forma_revenue: null
+  period: FY2024
+  unit: SAR m
+  source: 6010_NADEC/2024_Annual_filed2025-03-02.pdf
+  page: 31
+  quote: NADEC has agreed to sell 30% of shares held by NADEC in Arabian Mills. Accordingly, 30% of investment held in Arabian
+  note: Gain 356.513 (103.190 on the shares sold, 253.324 on remeasuring the rest); proceeds 145.268 (cash flow p12). 'Starting from 8th October 2024, Arabian
+    Mills no longer joint venture' (p43). No revenue effect.
+- event: NADEC Management Company set up (100%); the seeds company NSPC raised to 100% but not yet operating
+  type: new subsidiaries (no operations)
+  date: '2024'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2024
+  unit: SAR m
+  source: 6010_NADEC/2024_Annual_filed2025-03-02.pdf
+  page: 13
+  quote: During 2024, the Group established NADEC Management Company as a fully owned subsidiary, to provide management services and consultation.
+  note: NSPC 'didn't commence any operational activities' at 31 December 2024 (p13).
+- event: AlRaie National Livestock Company set up as a 51% joint venture with United Feed Company (sheep and goats, meat)
+  type: new joint venture
+  date: '2024'
+  consideration: 2.55
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2024
+  unit: SAR m
+  source: 6010_NADEC/2024_Annual_filed2025-03-02.pdf
+  page: 31
+  quote: NADEC's ownership stake will be equivalent to 51% of the company's capital and paid capital of SR 2,550,000.
+  note: Further 35.7 invested in 2025; share of losses 4.709 (FY2025) and 15.017 (9M2026 to 31 May).
+- event: NADEC Hilton Company set up as a 51% joint venture with Hilton Food Group (red-meat processing in Haradh)
+  type: new joint venture
+  date: '2025'
+  consideration: 6.12
+  revenue_contribution: null
+  profit_contribution: -0.05
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 6010_NADEC/2025_Annual_filed2026-02-04.pdf
+  page: 31
+  quote: Haradh with ownership 51% of the company’s capital and paid capital of 6,120,000.
+  note: A further 18.87 invested in 9M2026 (2026 Q3 p18).
+- event: 'Closure of foreign operations: currency translation reserve recycled to profit'
+  type: closure
+  date: '2025'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: 3.57
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 6010_NADEC/2025_Annual_filed2026-02-04.pdf
+  page: 12
+  quote: Reclassification of currency translation on closure of foreign operations (3,570,471) -
+  note: The filings do not name the operations closed or give their revenue; the FY2024 PP&E write-off of 7.2 related 'primarily' to the Sudan and Qatar
+    branches (FY2024 annual p28). Recorded in the nine months to September 2025 (2025 Q3 p18).
+- event: 'Control of AlRaie National Livestock Company obtained: additional 49% bought (51% to 100%)'
+  type: acquisition (step acquisition)
+  date: '2026-05-31'
+  consideration: 23.687
+  revenue_contribution: 9.6
+  profit_contribution: -4.1
+  pro_forma_revenue: 2712.0
+  period: 9M2026
+  unit: SAR m
+  source: 6010_NADEC/2026_Q3_filed2026-10-21.pdf
+  page: 19
+  quote: On 31 May 2026, the Group acquired an additional 49% equity interest in AlRaie National Livestock Company, increasing its ownership from 51% to
+    100%
+  note: Fair value of the 51% held before 18.281; net assets 35.844; goodwill 6.124 (provisional). AlRaie contributed revenue 9.6 and a loss of 4.1; pro
+    forma 9M2026 revenue 2,712m and profit 179.9m (p19). Guarantee liabilities of 80.7 and 81.4 derecognised against a right to below-market ADF financing
+    of 166.7, net loss 4.566 in financing cost (p20).
+segments:
+- period: FY2022
+  segment: Dairy and Beverages
+  basis: operating (external revenue; profit = segment profit before zakat)
+  revenue: 2584.034
+  profit: 157.863
+  unit: SAR m
+  source: 6010_NADEC/2022_Annual_filed2023-02-21.pdf
+  page: 26
+- period: FY2022
+  segment: Agriculture
+  basis: operating (external revenue; profit = segment profit before zakat)
+  revenue: 110.214
+  profit: -56.368
+  unit: SAR m
+  source: 6010_NADEC/2022_Annual_filed2023-02-21.pdf
+  page: 26
+- period: FY2023
+  segment: Dairy and Beverages (protein inside it)
+  basis: operating (external revenue; profit = segment profit before zakat)
+  revenue: 3080.102
+  profit: 255.937
+  unit: SAR m
+  source: 6010_NADEC/2023_Annual_filed2024-02-21.pdf
+  page: 25
+- period: FY2023
+  segment: Agriculture
+  basis: operating (external revenue; profit = segment profit before zakat)
+  revenue: 116.864
+  profit: 34.328
+  unit: SAR m
+  source: 6010_NADEC/2023_Annual_filed2024-02-21.pdf
+  page: 25
+- period: FY2024
+  segment: Dairy and Beverages
+  basis: operating (external revenue; profit = segment profit before zakat)
+  revenue: 2971.08
+  profit: 501.096
+  unit: SAR m
+  source: 6010_NADEC/2024_Annual_filed2025-03-02.pdf
+  page: 24
+- period: FY2024
+  segment: Agriculture (includes the Arabian Mills gain 356.5)
+  basis: operating (external revenue; profit = segment profit before zakat)
+  revenue: 69.033
+  profit: 352.968
+  unit: SAR m
+  source: 6010_NADEC/2024_Annual_filed2025-03-02.pdf
+  page: 24
+- period: FY2024
+  segment: Protein
+  basis: operating (external revenue; profit = segment profit before zakat)
+  revenue: 180.287
+  profit: -26.932
+  unit: SAR m
+  source: 6010_NADEC/2024_Annual_filed2025-03-02.pdf
+  page: 24
+- period: FY2025
+  segment: Dairy and Beverages
+  basis: operating (external revenue; profit = segment profit before zakat)
+  revenue: 2979.972
+  profit: 532.33
+  unit: SAR m
+  source: 6010_NADEC/2025_Annual_filed2026-02-04.pdf
+  page: 24
+- period: FY2025
+  segment: Agriculture
+  basis: operating (external revenue; profit = segment profit before zakat)
+  revenue: 246.831
+  profit: -99.188
+  unit: SAR m
+  source: 6010_NADEC/2025_Annual_filed2026-02-04.pdf
+  page: 24
+- period: FY2025
+  segment: Protein
+  basis: operating (external revenue; profit = segment profit before zakat)
+  revenue: 300.175
+  profit: 3.983
+  unit: SAR m
+  source: 6010_NADEC/2025_Annual_filed2026-02-04.pdf
+  page: 24
+- period: 9M2025
+  segment: Dairy and Beverages
+  basis: operating (external revenue; profit = segment profit before zakat)
+  revenue: 2281.999
+  profit: 401.54
+  unit: SAR m
+  source: 6010_NADEC/2026_Q3_filed2026-10-21.pdf
+  page: 14
+- period: 9M2025
+  segment: Agriculture
+  basis: operating (external revenue; profit = segment profit before zakat)
+  revenue: 186.136
+  profit: -44.862
+  unit: SAR m
+  source: 6010_NADEC/2026_Q3_filed2026-10-21.pdf
+  page: 14
+- period: 9M2025
+  segment: Protein
+  basis: operating (external revenue; profit = segment profit before zakat)
+  revenue: 217.39
+  profit: 4.652
+  unit: SAR m
+  source: 6010_NADEC/2026_Q3_filed2026-10-21.pdf
+  page: 14
+- period: 9M2026
+  segment: Dairy and Beverages
+  basis: operating (external revenue; profit = segment profit before zakat)
+  revenue: 2243.108
+  profit: 253.434
+  unit: SAR m
+  source: 6010_NADEC/2026_Q3_filed2026-10-21.pdf
+  page: 14
+- period: 9M2026
+  segment: Agriculture
+  basis: operating (external revenue; profit = segment profit before zakat)
+  revenue: 93.36
+  profit: -54.566
+  unit: SAR m
+  source: 6010_NADEC/2026_Q3_filed2026-10-21.pdf
+  page: 14
+- period: 9M2026
+  segment: Protein (includes AlRaie from 31 May 2026)
+  basis: operating (external revenue; profit = segment profit before zakat)
+  revenue: 367.56
+  profit: 9.86
+  unit: SAR m
+  source: 6010_NADEC/2026_Q3_filed2026-10-21.pdf
+  page: 14
+- period: FY2022
+  segment: Saudi Arabia
+  basis: geographic
+  revenue: 2399.686
+  profit: null
+  unit: SAR m
+  source: 6010_NADEC/2023_Annual_filed2024-02-21.pdf
+  page: 25
+- period: FY2022
+  segment: Other countries
+  basis: geographic
+  revenue: 294.562
+  profit: null
+  unit: SAR m
+  source: 6010_NADEC/2023_Annual_filed2024-02-21.pdf
+  page: 25
+- period: FY2023
+  segment: Saudi Arabia
+  basis: geographic
+  revenue: 2829.357
+  profit: null
+  unit: SAR m
+  source: 6010_NADEC/2024_Annual_filed2025-03-02.pdf
+  page: 25
+- period: FY2023
+  segment: Other countries
+  basis: geographic
+  revenue: 367.61
+  profit: null
+  unit: SAR m
+  source: 6010_NADEC/2024_Annual_filed2025-03-02.pdf
+  page: 25
+- period: FY2024
+  segment: Saudi Arabia
+  basis: geographic
+  revenue: 2915.986
+  profit: null
+  unit: SAR m
+  source: 6010_NADEC/2024_Annual_filed2025-03-02.pdf
+  page: 25
+- period: FY2024
+  segment: Other countries
+  basis: geographic
+  revenue: 304.415
+  profit: null
+  unit: SAR m
+  source: 6010_NADEC/2024_Annual_filed2025-03-02.pdf
+  page: 25
+- period: FY2025
+  segment: Saudi Arabia
+  basis: geographic
+  revenue: 3058.39
+  profit: null
+  unit: SAR m
+  source: 6010_NADEC/2025_Annual_filed2026-02-04.pdf
+  page: 25
+- period: FY2025
+  segment: Other GCC countries
+  basis: geographic
+  revenue: 323.278
+  profit: null
+  unit: SAR m
+  source: 6010_NADEC/2025_Annual_filed2026-02-04.pdf
+  page: 25
+- period: FY2025
+  segment: Other countries
+  basis: geographic
+  revenue: 145.311
+  profit: null
+  unit: SAR m
+  source: 6010_NADEC/2025_Annual_filed2026-02-04.pdf
+  page: 25
+- period: 9M2025
+  segment: Saudi Arabia
+  basis: geographic
+  revenue: 2324.188
+  profit: null
+  unit: SAR m
+  source: 6010_NADEC/2026_Q3_filed2026-10-21.pdf
+  page: 15
+- period: 9M2025
+  segment: Other GCC countries
+  basis: geographic
+  revenue: 246.801
+  profit: null
+  unit: SAR m
+  source: 6010_NADEC/2026_Q3_filed2026-10-21.pdf
+  page: 15
+- period: 9M2025
+  segment: Other countries
+  basis: geographic
+  revenue: 114.536
+  profit: null
+  unit: SAR m
+  source: 6010_NADEC/2026_Q3_filed2026-10-21.pdf
+  page: 15
+- period: 9M2026
+  segment: Saudi Arabia
+  basis: geographic
+  revenue: 2343.013
+  profit: null
+  unit: SAR m
+  source: 6010_NADEC/2026_Q3_filed2026-10-21.pdf
+  page: 15
+- period: 9M2026
+  segment: Other GCC countries
+  basis: geographic
+  revenue: 246.921
+  profit: null
+  unit: SAR m
+  source: 6010_NADEC/2026_Q3_filed2026-10-21.pdf
+  page: 15
+- period: 9M2026
+  segment: Other countries
+  basis: geographic
+  revenue: 114.094
+  profit: null
+  unit: SAR m
+  source: 6010_NADEC/2026_Q3_filed2026-10-21.pdf
+  page: 15
+revenue_drivers:
+- period: FY2023-FY2024
+  driver: 'Revenue by type: dairy and beverages 2,969.5 (FY2023 2,995.2), protein 180.3 (14.4), agricultural products 69.0 (116.9), heifers and bulls 1.6
+    (70.5). The Protein operation started late in Q4 2023; bulls are now used in Protein and sold as fresh meat.'
+  value: 180.287
+  unit: SAR m
+  source: 6010_NADEC/2024_Annual_filed2025-03-02.pdf
+  page: 25
+  quote: Protein revenue 180,287,335 14,395,137
+- period: FY2024
+  driver: Bulls moved into the new Protein segment.
+  value: 55.48
+  unit: SAR m
+  source: 6010_NADEC/2024_Annual_filed2025-03-02.pdf
+  page: 32
+  quote: the Company’s biological assets-bulls represents the bulls that being consumed in the new business segment; Protein, which will be slaughtered
+    and sold as Fresh Meat
+  note: 'Bulls held at 31 December 2024: 55.480 (28.930 a year earlier).'
+- period: FY2025
+  driver: 'Revenue from government entities 189.5 (FY2024: nil); protein revenue 300.2 (180.3); agriculture external revenue 246.8 (69.0).'
+  value: 189.5
+  unit: SAR m
+  source: 6010_NADEC/2025_Annual_filed2026-02-04.pdf
+  page: 44
+  quote: 'the Group had recorded revenue by 189.5 million from government entities (for the year ended 31 December 2024: Nil).'
+  note: The filings do not say what was sold to government entities.
+- period: FY2022-FY2025
+  driver: 'Recurring feed subsidies credited in cost of sales: 34.3 (FY2022), 18.9 (FY2023), 17.3 (FY2024), 18.3 (FY2025); 9M2026 34.1 (9M2025 15.9, 2026
+    Q3 p15). Not one-offs.'
+  value: 18.342
+  unit: SAR m
+  source: 6010_NADEC/2025_Annual_filed2026-02-04.pdf
+  page: 26
+  quote: Government subsidies ** (18,342,190) (17,326,398)
+  note: FY2022-FY2023 from FY2023 annual p26.
+- period: FY2025
+  driver: Export grant from the Saudi Export Development Authority 6.0 in other income (recurring-type support, not a one-off); HRDF 2.7 (2.8).
+  value: 6.0
+  unit: SAR m
+  source: 6010_NADEC/2025_Annual_filed2026-02-04.pdf
+  page: 27
+  quote: the Group received a grant of 6 million from Saudi Export Development Authority. This grant is received for the export sales
+- period: FY2024-FY2025
+  driver: 'Losses on sale of biological assets (culled cows) stay in EBITDA: 53.0 (FY2024), 42.5 (FY2025); 34.2 (9M2025), 32.0 (9M2026). FY2022-FY2023 combined
+    PP&E and biological losses 33.4 and 48.5. Net FX gain 4.4 (FY2025) against loss 5.2 (FY2024) in other gains/losses, not split by type.'
+  value: 42.465
+  unit: SAR m
+  source: 6010_NADEC/2025_Annual_filed2026-02-04.pdf
+  page: 27
+  quote: Loss on sale of biological assets 42,465,435 53,022,257
+- period: 9M2026
+  driver: 'Materials consumed 1,524.5 (1,369.7) and subcontract charges 26.8 (13.7) in cost of revenue; gross margin fell. Inventory note: lower animal
+    feed and traded goods.'
+  value: 1524.535
+  unit: SAR m
+  source: 6010_NADEC/2026_Q3_filed2026-10-21.pdf
+  page: 21
+  quote: decreased animal feed, traded goods due to higher sales in protein.
+  note: The only explanatory remark in the 2026 Q3 interim; cost lines from p15.
+- period: 9M2026
+  driver: Impairment allowance on receivables fell from 129.4 to 58.4 (reversal 71.0 in profit or loss); the filing gives no reason.
+  value: 70.994
+  unit: SAR m
+  source: 6010_NADEC/2026_Q3_filed2026-10-21.pdf
+  page: 9
+  quote: (Reversal of impairment losses) / Impairment losses on trade receivables and other receivables, net (70,993,981) 7,141,154
+  note: Not a one-off under the sector rule (expected credit losses stay in operating income).
+one_offs:
+- period: FY2022
+  item: Provision for other receivables and prepayments shown under 'Non-recurring items'
+  amount: 7.1
+  unit: SAR m
+  pnl_line: Non-recurring items (face of profit or loss)
+  recurring: false
+  source: 6010_NADEC/2022_Annual_filed2023-02-21.pdf
+  page: 10
+  quote: Provision for Other Receivables and Prepayments 22 (7,100,197) (64,947,419)
+- period: FY2023
+  item: GFSA grant for animal feed consumed in previous years
+  amount: 19.459
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 6010_NADEC/2023_Annual_filed2024-02-21.pdf
+  page: 27
+  quote: This grant is received for the animal feeds (Soya and corn) consumed in previous years
+- period: FY2023
+  item: Compensation from Arabian Mills for cancelling NADEC's distribution and marketing contracts (line not named)
+  amount: 10.0
+  unit: SAR m
+  pnl_line: Not named (inside operating income)
+  recurring: false
+  source: 6010_NADEC/2023_Annual_filed2024-02-21.pdf
+  page: 42
+  quote: Compensation for Cancelation
+  note: 'Related-party note: compensation for cancellation of contract, 10,000,000 received in 2023.'
+- period: FY2024
+  item: Gain from reclassification of the Arabian Mills joint venture to FVOCI
+  amount: 356.513
+  unit: SAR m
+  pnl_line: Own face line above profit before zakat
+  recurring: false
+  source: 6010_NADEC/2025_Annual_filed2026-02-04.pdf
+  page: 9
+  quote: Gain from the reclassification of a joint venture to an investment atFVOCI 19.1 - 356,513,453
+- period: FY2024
+  item: Insurance claims income
+  amount: 4.413
+  unit: SAR m
+  pnl_line: Other income (note 11)
+  recurring: false
+  source: 6010_NADEC/2025_Annual_filed2026-02-04.pdf
+  page: 27
+  quote: Insurance claims income 1,095,403 4,412,795
+- period: FY2024
+  item: 'Gain on sale of PP&E (calculated: 6.578 net loss line less the 7.231 write-off reclassified into it)'
+  amount: 0.653
+  unit: SAR m
+  pnl_line: Other gains / (losses), net
+  recurring: false
+  source: 6010_NADEC/2025_Annual_filed2026-02-04.pdf
+  page: 45
+  quote: Write off/ impairment losses on property, plant and equipment reclassified to other gains/ losses.
+- period: FY2025
+  item: Gain on sale of PP&E
+  amount: 14.564
+  unit: SAR m
+  pnl_line: Other gains / (losses), net
+  recurring: false
+  source: 6010_NADEC/2025_Annual_filed2026-02-04.pdf
+  page: 27
+  quote: (Gain) / Loss on sale of property, plant and equipment, net (14,564,248) 6,577,794
+- period: FY2025
+  item: Currency translation reserve recycled on closure of foreign operations
+  amount: 3.57
+  unit: SAR m
+  pnl_line: Not named
+  recurring: false
+  source: 6010_NADEC/2025_Annual_filed2026-02-04.pdf
+  page: 12
+  quote: Reclassification of currency translation on closure of foreign operations (3,570,471) -
+- period: FY2025
+  item: Insurance claims income
+  amount: 1.095
+  unit: SAR m
+  pnl_line: Other income (note 11)
+  recurring: false
+  source: 6010_NADEC/2025_Annual_filed2026-02-04.pdf
+  page: 27
+  quote: Insurance claims income 1,095,403 4,412,795
+- period: 9M2025
+  item: Gain on sale of PP&E
+  amount: 4.754
+  unit: SAR m
+  pnl_line: Not split in the interim; cash-flow adjustment
+  recurring: false
+  source: 6010_NADEC/2026_Q3_filed2026-10-21.pdf
+  page: 9
+  quote: (Gain) on sale of property, plant and equipment - (4,754,011)
+- period: FY2023
+  item: Zakat reversal for previous years (below PBT; not registered)
+  amount: 26.0
+  unit: SAR m
+  pnl_line: Zakat
+  recurring: false
+  source: 6010_NADEC/2023_Annual_filed2024-02-21.pdf
+  page: 10
+  quote: Zakat reversal related to previous years 32 26,000,000 -
+- period: 9M2026
+  item: Zakat reversals for previous periods (below PBT; not registered)
+  amount: 9.23
+  unit: SAR m
+  pnl_line: Zakat
+  recurring: false
+  source: 6010_NADEC/2026_Q3_filed2026-10-21.pdf
+  page: 6
+  quote: Zakat reversals for previous periods 27 9,230,000 - 9,230,000 3,700,000
+  note: 'FY2025: 3.7.'
+- period: 9M2026
+  item: Net loss on derecognising AlRaie guarantee liabilities against the ADF financing right (in financing cost, outside our operating income; not registered)
+  amount: 4.566
+  unit: SAR m
+  pnl_line: Financing cost
+  recurring: false
+  source: 6010_NADEC/2026_Q3_filed2026-10-21.pdf
+  page: 20
+  quote: The net difference of 4.566 million was recognized as a loss within the financing cost
+restatements:
+- period_restated: FY2023 (in the FY2024 annual)
+  item: Receivables and payables netted; bulls moved to current biological assets; PP&E to intangibles; treasury income split from other income
+  from:
+    TA: 5109.76
+  to:
+    TA: 5052.458
+  unit: SAR m
+  reason: Management 'considers a more accurate presentation to reflect their related nature' (note 39)
+  source: 6010_NADEC/2024_Annual_filed2025-03-02.pdf
+  page: 44
+  quote: 'the Group reclassified some balances as shown below which management considers a more accurate presentation to reflect their related nature:'
+- period_restated: FY2024 (in the FY2025 annual)
+  item: Cash flow reclassified (herd additions and capex advances in investing); capex advances to long-term prepayments; lease accruals; other income and
+    other gains/losses re-split; PP&E write-off moved to other gains/losses
+  from:
+    CFO: 670.02
+    LEASE_LIAB: 39.413
+  to:
+    CFO: 763.209
+    LEASE_LIAB: 39.048
+  unit: SAR m
+  reason: Comparatives reclassified under IAS 8 (note 43); no line-by-line reason for the cash-flow change
+  source: 6010_NADEC/2025_Annual_filed2026-02-04.pdf
+  page: 45
+  quote: Net cash generated from operating activities 670,020,048 93,189,238 763,209,286
+significant_events:
+- date: '2023'
+  event: 'Rights issue of SR 2bn: share capital 1,016.4 to 3,016.4'
+  financial_effect: Net proceeds 1,985.7; borrowings repaid (DEBT 1,525.5 at FY2022 to 376.4 at FY2023)
+  source: 6010_NADEC/2023_Annual_filed2024-02-21.pdf
+  page: 12
+  quote: Issue of new right issue shares (note 24) 2,000,000,000 - - - (14,306,078) 1,985,693,922
+- date: '2024-10-08'
+  event: Arabian Mills listed; NADEC sold 30% of its holding and keeps 10.41% at FVOCI
+  financial_effect: Gain 356.513 in FY2024; fair value 262.0 at FY2024, 206.7 at FY2025, 201.4 at 30 September 2026
+  source: 6010_NADEC/2024_Annual_filed2025-03-02.pdf
+  page: 43
+  quote: Starting from 8th October 2024, Arabian Mills no longer joint venture.
+- date: '2025-04-17'
+  event: Statutory reserve of 193.8 transferred to retained earnings
+  financial_effect: Equity reclassification only
+  source: 6010_NADEC/2025_Q3_filed2025-10-28.pdf
+  page: 18
+  quote: transferring the balance of the statutory reserve as at 31 December 2024 amounting to 193,787,812 to the retained earnings.
+- date: '2025'
+  event: Treasury shares bought for the employees' long-term incentive programme
+  financial_effect: 21.4 cash outflow (financing)
+  source: 6010_NADEC/2025_Q3_filed2025-10-28.pdf
+  page: 18
+  quote: the Group has completed the purchases of its own shares with an amount of 21.4 million
+- date: '2025'
+  event: Financial guarantee to the Agricultural Development Fund for AlRaie's loan (to NADEC's 51% share)
+  financial_effect: Guarantee liability 82.1 at FY2025 (non-cash; added to the JV carrying amount 85.0); not in DEBT
+  source: 6010_NADEC/2026_Q3_filed2026-10-21.pdf
+  page: 18
+  quote: the Group has provided financial guarantee to Agricultural Development Fund (ADF) in respect of loan granted to AlRaie National Livestock Company
+- date: '2026-05-31'
+  event: AlRaie becomes a 100% subsidiary
+  financial_effect: Cash paid 23.7; goodwill 6.1; revenue contribution 9.6; net loss on guarantee derecognition 4.566 in financing cost
+  source: 6010_NADEC/2026_Q3_filed2026-10-21.pdf
+  page: 19
+  quote: AlRaie contributed revenue of 9.6 million and loss of 4.1 million to the Group’s results.
+- date: 2020-2022
+  event: 'Haradh land: Supreme Court cancelled title deed No. 87 in a dispute with Saudi Aramco; provision 2.5 booked in 2022'
+  financial_effect: Provision 2.5 (2022); no essential operations on the disputed land
+  source: 6010_NADEC/2025_Annual_filed2026-02-04.pdf
+  page: 29
+  quote: Accordingly, the Group recorded a provision of 2.5 million during year 2022.
+- date: '2025'
+  event: Auditor change from Ernst & Young (FY2022-FY2024) to KPMG (FY2025 and interims from 2025)
+  financial_effect: None
+  source: 6010_NADEC/2025_Annual_filed2026-02-04.pdf
+  page: 5
+  quote: audited by another auditor who expressed an unmodified opinion on those consolidated financial statements on 2nd Ramadan 1446H
+audit_opinion:
+- period: FY2022
+  opinion: 'Unmodified (Ernst & Young); other matter: FY2021 audited by another auditor; key audit matters on biological assets and revenue'
+  emphasis_of_matter: none
+  source: 6010_NADEC/2022_Annual_filed2023-02-21.pdf
+  page: 3
+- period: FY2023
+  opinion: Unmodified (Ernst & Young); key audit matters on biological assets measurement and revenue
+  emphasis_of_matter: none
+  source: 6010_NADEC/2023_Annual_filed2024-02-21.pdf
+  page: 3-5
+- period: FY2024
+  opinion: Unmodified (Ernst & Young); key audit matter on revenue recognition
+  emphasis_of_matter: none
+  source: 6010_NADEC/2024_Annual_filed2025-03-02.pdf
+  page: 3-4
+- period: FY2025
+  opinion: 'Unmodified (KPMG); key audit matter on revenue; other matter: FY2024 audited by another auditor'
+  emphasis_of_matter: none
+  source: 6010_NADEC/2025_Annual_filed2026-02-04.pdf
+  page: 3-5
+- period: 9M2025
+  opinion: Review conclusion unmodified (KPMG); other matter on prior-period auditor
+  emphasis_of_matter: none
+  source: 6010_NADEC/2025_Q3_filed2025-10-28.pdf
+  page: 3-4
+- period: 9M2026
+  opinion: Review conclusion unmodified (KPMG)
+  emphasis_of_matter: none
+  source: 6010_NADEC/2026_Q3_filed2026-10-21.pdf
+  page: 3-4
+kpis_in_filings:
+- period: FY2022-9M2026
+  kpi: Herd size (cows), milk volumes, production capacity, number of outlets or routes
+  value: null
+  unit: count
+  source: 6010_NADEC/2025_Annual_filed2026-02-04.pdf
+  page: null
+  status: not found
+  note: The statements value the herd at cost and give no head counts or volumes.
+special_extractions:
+- name: Herd additions (biological assets, non-current) and capex advances inside CAPEX; FCF without herd additions (we calculate)
+  unit: SAR m
+  values:
+    FY2022:
+      CAPEX: 303.703
+      note: one line 'PP&E and biological assets' 281.1 plus intangibles 22.6; herd additions not split (older basis, without capex advances)
+    FY2023:
+      CAPEX: 294.096
+      note: one line 292.1 plus intangibles 2.0; herd not split
+    FY2024:
+      CAPEX: 387.115
+      herd_additions: 184.871
+      capex_advances: 11.152
+      FCF: 376.094
+      FCF_excl_herd: 560.965
+      source: FY2025 annual p12
+    FY2025:
+      CAPEX: 660.409
+      herd_additions: 184.126
+      capex_advances: 90.936
+      FCF: 95.045
+      FCF_excl_herd: 279.171
+      source: FY2025 annual p12
+    9M2025:
+      CAPEX: 400.848
+      herd_additions: 117.205
+      FCF: 54.911
+      FCF_excl_herd: 172.116
+      source: 2026 Q3 p9
+    9M2026:
+      CAPEX: 380.819
+      herd_additions: 79.169
+      capex_advances_net: -0.437
+      FCF: -305.049
+      FCF_excl_herd: -225.88
+      source: 2026 Q3 p9
+- name: Lease payments (financing; CFO is before all interest paid) and FCF after leases (we calculate)
+  unit: SAR m
+  values:
+    FY2022:
+      lease_payments_total: 19.7
+      note: single line
+    FY2023:
+      lease_payments_total: 20.798
+      note: single line
+    FY2024:
+      principal: 15.824
+      interest: 1.756
+      FCF_after_leases: 358.514
+    FY2025:
+      principal: 42.036
+      interest: 14.5
+      FCF_after_leases: 38.509
+      note: lease additions 292.8 in FY2025 (vehicles and trucks 207.7)
+    9M2025:
+      principal: 38.833
+      interest: 11.527
+      FCF_after_leases: 4.551
+    9M2026:
+      principal: 56.008
+      interest: 13.116
+      FCF_after_leases: -374.173
+- name: Financing income split
+  unit: SAR m
+  values:
+    FY2024:
+      term_deposits: 91.416
+      total: 91.416
+    FY2025:
+      term_deposits: 98.195
+      financial_guarantee_amortisation: 2.882
+      total: 101.077
+      source: FY2025 annual p27
+- name: 9M2026 calculated EBITDA without the receivables-allowance reversal (we calculate)
+  unit: SAR m
+  values:
+    9M2026:
+      EBITDA_C: 450.845
+      ECL_reversal: 70.994
+      EBITDA_excl_reversal: 379.851
+      margin_excl_reversal_pct: 14.0
+    9M2025:
+      EBITDA_C: 538.122
+      ECL_charge: 7.141
+open_questions:
+- The FY2024 protein revenue increase (14.4 to 180.3) partly replaces 'heifers and bulls revenue' (70.5 to 1.6); the filings do not split new capacity from
+  reclassified animal sales.
+- The foreign operations closed in 2025 (FCTR recycled 3.6) are not named and their revenue is not printed.
+- FY2022 and FY2023 disposal results on PP&E are not separable from culling losses (one combined line, 33.4 and 48.5), so PP&E disposal one-offs for those
+  years are not determinable.
+- FY2025 financing income includes financial-guarantee amortisation of 2.9 (AlRaie), kept in FIN_INC as printed; it is not interest income.
+- The 9M2026 reversal of the receivables allowance (71.0, allowance 129.4 to 58.4) is not explained in the interim.
+- The FY2024 cash-flow reclassification (note 43) gives totals only; the line-by-line reasons are not stated.
+- The 9M2025 interim recorded the FCTR recycling (3.6) in equity but its cash flow does not show it, so 9M2025 has no matching one-off.

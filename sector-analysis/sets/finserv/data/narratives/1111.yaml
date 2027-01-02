@@ -1,0 +1,401 @@
+ticker: '1111'
+headline: >-
+  Saudi Tadawul Group runs the Saudi stock exchange, the securities depository, the clearing house and a data and technology business.
+  Revenue rose from SAR 1,090m in FY2022 to SAR 1,261m in FY2025, with a peak of SAR 1,447m in FY2024, and fell 5.8% to SAR 909m in
+  9M 2026. Profit attributable to shareholders went from SAR 425m in FY2022 to SAR 396m in FY2025 (SAR 622m in FY2024) and fell 34.6%
+  to SAR 196m in 9M 2026. The value of shares traded decides the result: the daily average rose 39.4% in 2024, then fell 30.6% in 2025
+  and 11.1% in 9M 2026, while costs kept rising. The group has more cash than debt: net cash was SAR 1,764m at end-2025 and SAR 1,055m
+  at 30 September 2026, after dividends, a share buy-back and new ten-year leases.
+lfl_basis:
+  definition_used: >-
+    Standard bridge on reported operating revenue, which includes the net income earned on collateral of clearing participants. Direct
+    Financial Network Company (DirectFN), bought on 7 May 2023, is the only business that changes the comparison: SAR 34.0m in FY2023
+    (printed) and SAR 25.7m in FY2024 (calculated from two printed figures). All segments operate in Saudi Arabia, and no step for currency,
+    hyperinflation or accounting changes was found.
+  perimeter_changes:
+  - event: 51% of DirectFN bought for SAR 118m, fully consolidated
+    date: '2023-05-07'
+    effect: SAR 34m of revenue and a loss of SAR 17.7m in FY2023; SAR 59.7m of revenue had it been owned all year
+    source: 1111_TADAWUL_GROUP/2023_Annual_filed2024-03-11.pdf p.55-56
+  - event: Remaining 49% of DirectFN bought for SAR 220.5m
+    date: '2025-02-03'
+    effect: 'None on revenue: already consolidated in full'
+    source: 1111_TADAWUL_GROUP/2025_Annual_filed2026-03-12.pdf p.22, p.24
+  - event: 32.6% of Gulf Mercantile Exchange bought for SAR 107m
+    date: '2024-06-26'
+    effect: 'None on revenue: equity-accounted joint venture'
+    source: 1111_TADAWUL_GROUP/2024_Annual_filed2025-03-01.pdf p.35-36
+  - event: 20% of Regional Voluntary Carbon Market Company (SAR 35.0m in 2022, SAR 45.0m in 2024)
+    date: '2022-10-25'
+    effect: 'None on revenue: equity-accounted associate'
+    source: 1111_TADAWUL_GROUP/2024_Annual_filed2025-03-01.pdf p.35
+  capacity_changes:
+  - event: New ten-year leases in the head-office tower, mainly for a data centre
+    date: '2026'
+    effect: Revenue not given
+    source: 1111_TADAWUL_GROUP/2026_Q3_filed2026-10-26.pdf p.28, p.40
+  fx_exposure: >-
+    No significant exposure, the company says. Its segments operate only in Saudi Arabia and its transactions are mainly in riyals and
+    US dollars. DirectFN has small subsidiaries in the United Arab Emirates, Kuwait, Sri Lanka and Pakistan; their revenue is not printed.
+  price_volume_support: >-
+    Good for FY2024, FY2025 and 9M 2026: average daily value traded, and revenue linked and not linked to it, are printed in the investor
+    bulletins or the announcements. For FY2022 and FY2023 only the daily value traded is available. Fee rates are not printed.
+  confidence: >-
+    High for FY2023, FY2025 and 9M 2026; Medium for FY2024, where DirectFN's revenue for the first four months of 2024 is not printed.
+  uncertain: How much DirectFN grew between the first months of 2023 and the same months of 2024.
+price_volume:
+- period: FY2023 vs FY2022
+  text: >-
+    Revenue fell 1.6% to SAR 1,073m, or 4.7% without DirectFN's SAR 34m. Average daily value traded fell 22.4% to SAR 5.4bn, trading
+    services revenue 21.7% to SAR 243m and post-trade services 11.0% to SAR 500m. Net income on collateral of clearing participants
+    rose to SAR 69.9m from SAR 18.8m; without it revenue fell 6.4% (we calculate). Data and technology services rose 64.2% to SAR 164m,
+    and about half of that increase came from DirectFN. The filings give no reasons for these changes.
+  basis: disclosed (revenue by service, value traded, DirectFN revenue); growth rates calculated
+  confidence: High for the amounts; no company explanation
+  source: >-
+    1111_TADAWUL_GROUP/2023_Annual_filed2024-03-11.pdf p.41, p.55; 1111_TADAWUL_GROUP/2024_Annual_filed2025-03-01.pdf p.46; 1111_TADAWUL_GROUP/2025_Annual_filed2026-03-12.pdf
+    p.5
+  refs:
+  - 1111-FY2023-REV
+  - 1111-FY2022-REV
+- period: FY2024 vs FY2023
+  text: >-
+    Revenue rose 34.8% to SAR 1,447m, or 32.4% leaving out DirectFN's first four months (SAR 25.7m, we calculate). The company names
+    a 39.4% rise in trading values, to SAR 7.5bn a day: trading services rose 40.1% to SAR 341m and post-trade services 31.0% to SAR
+    655m. Net income on clearing collateral rose 54.5% to SAR 108m; without it revenue rose 33.5% (we calculate). Listing services rose
+    27.3% to SAR 113m. The company puts growth in revenue not linked to trading at 29.4%; it was SAR 692m, against SAR 754m linked to
+    trading.
+  basis: disclosed (revenue by service, value traded, linked and not linked revenue); DirectFN step calculated
+  confidence: High for the amounts; Medium for the DirectFN step
+  source: >-
+    1111_TADAWUL_GROUP/2024_Annual_filed2025-03-01.pdf p.46; 1111_TADAWUL_GROUP/2023_Annual_filed2024-03-11.pdf p.55; 1111_TADAWUL_GROUP/2025_Annual_filed2026-03-12.pdf
+    p.5, p.57; FY2024 results announcement (Saudi Exchange, 2 March 2025, as republished by Argaam)
+  refs:
+  - 1111-FY2024-REV
+  - 1111-FY2023-REV
+- period: FY2025 vs FY2024
+  text: >-
+    Revenue fell 12.8% to SAR 1,261m. The company names a 30.6% fall in average daily value traded, to SAR 5.2bn: revenue linked to
+    trading fell 31.5% to SAR 517m, while revenue not linked to it rose 7.6% to SAR 745m, 59.0% of the total (47.9%). Trading services
+    fell 31.2% to SAR 234m and post-trade services 17.3% to SAR 542m. Listing services rose 13.6% to SAR 129m and data and technology
+    services 13.3% to SAR 249m. Net income on clearing collateral fell 12.6% to SAR 94.3m.
+  basis: disclosed (revenue by service, value traded, linked and not linked revenue); growth rates calculated
+  confidence: High
+  source: >-
+    1111_TADAWUL_GROUP/2025_Annual_filed2026-03-12.pdf p.4-9, p.57; FY2025 results announcement (Saudi Exchange, 2 March 2026, as republished
+    by Argaam)
+  refs:
+  - 1111-FY2025-REV
+  - 1111-FY2024-REV
+- period: 9M2026 vs 9M2025
+  text: >-
+    Revenue fell 5.8% to SAR 909m. Average daily value traded fell 11.1% to SAR 4.9bn. Revenue linked to trading fell 13.8% to SAR 349m
+    and revenue not linked to it was flat at SAR 560m (we add up the printed quarters). Trading services fell 14.4% to SAR 158m, post-trade
+    services 3.9% to SAR 398m and listing services 14.3% to SAR 82.3m. Net income on clearing collateral fell 16.7% to SAR 59.0m. Data
+    and technology services rose 5.8% to SAR 201m, which the company puts down to co-location services and market information; DirectFN's
+    revenue fell 3.3% to SAR 68.3m.
+  basis: >-
+    disclosed (revenue by service, value traded, quarterly linked and not linked revenue); growth rates calculated
+  confidence: High
+  source: >-
+    1111_TADAWUL_GROUP/2026_Q3_filed2026-10-26.pdf p.5, p.7-9, p.37; 1111_TADAWUL_GROUP/2026_Q2_filed2026-07-27.pdf p.5; 1111_TADAWUL_GROUP/2026_Q1_filed2026-04-27.pdf
+    p.5; 9M 2026 results announcement (Saudi Exchange, 26 October 2026, as republished by Argaam)
+  refs:
+  - 1111-9M2026-REV
+  - 1111-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: >-
+      Revenue fell 1.6% while costs rose. Operating costs, general and administrative expenses and credit losses together rose 15.5%
+      to SAR 744m: salaries to SAR 371m (SAR 307m), technology and network to SAR 95.9m (SAR 67.1m), depreciation and amortisation to
+      SAR 74.8m (SAR 63.2m). DirectFN, included from 7 May, added SAR 34m of revenue and a loss of SAR 17.7m. The filings give no reason
+      for the cost increase. We calculate operating income down 26.1% to SAR 331m (operating margin 30.9%) and EBITDA down 20.6% to
+      SAR 406m (EBITDA margin 37.9%). Investment income more than doubled to SAR 127m (SAR 56.0m): income on the group's own time deposits
+      was SAR 105m (SAR 21.7m). Associates lost SAR 17.2m (SAR 9.9m): Tadawul Real Estate Company lost SAR 26.9m, partly offset by a
+      reversal of an earlier impairment of SAR 20.9m, and Regional Voluntary Carbon Market Company lost SAR 11.2m. Net profit attributable
+      to shareholders fell 8.1% to SAR 390m (ROE 12.3%); without the reversal it fell 13.1%.
+    source: >-
+      1111_TADAWUL_GROUP/2023_Annual_filed2024-03-11.pdf p.9, p.11, p.31, p.41-42, p.55; 1111_TADAWUL_GROUP/2024_Annual_filed2025-03-01.pdf
+      p.34
+    refs:
+    - 1111-FY2023-REV
+    - 1111-FY2023-OPINC
+    - 1111-FY2023-EBITDA_C
+    - 1111-FY2023-DA_CF
+    - 1111-FY2022-DA_CF
+    - 1111-FY2023-FIN_INC
+    - 1111-FY2022-FIN_INC
+    - 1111-FY2023-SHARE_JV
+    - 1111-FY2022-SHARE_JV
+    - 1111-FY2023-NI_ATTR
+    - 1111-FY2022-NI_ATTR
+  - period: FY2024
+    driver: >-
+      Revenue rose 34.8% and spending 18.3% to SAR 880m. The company gives two reasons for the higher spending: a full year of DirectFN
+      and more staff. Salaries were SAR 461m (SAR 371m) and the yearly fee to the Capital Market Authority SAR 130m (SAR 122m). We calculate
+      operating income up 72.0% to SAR 570m (operating margin 39.4%) and EBITDA up 60.3% to SAR 651m (EBITDA margin 45.0%). Investment
+      income rose 19.0% to SAR 151m, but its make-up changed: gains on investments, mostly funds, were SAR 80.7m (SAR 9.2m), while income
+      on time deposits halved to SAR 51.1m (SAR 105m). Finance cost was SAR 10.7m (SAR 4.2m) after the first borrowing on the Al Rajhi
+      facility. Associates and the joint venture lost SAR 29.7m (SAR 17.2m, after the SAR 20.9m reversal): Regional Voluntary Carbon
+      Market Company SAR 15.1m, Tadawul Real Estate Company SAR 13.7m and Gulf Mercantile Exchange SAR 1.0m. Net profit attributable
+      to shareholders rose 59.4% to SAR 622m (ROE 18.7%), or 68.4% leaving the reversal out of FY2023.
+    source: >-
+      1111_TADAWUL_GROUP/2024_Annual_filed2025-03-01.pdf p.9, p.11, p.34-36, p.46-47; FY2024 results announcement (Saudi Exchange, 2
+      March 2025, as republished by Argaam)
+    refs:
+    - 1111-FY2024-REV
+    - 1111-FY2024-OPINC
+    - 1111-FY2024-EBITDA_C
+    - 1111-FY2024-FIN_INC
+    - 1111-FY2023-FIN_INC
+    - 1111-FY2024-FIN_COST
+    - 1111-FY2023-FIN_COST
+    - 1111-FY2024-SHARE_JV
+    - 1111-FY2023-SHARE_JV
+    - 1111-FY2024-NI_ATTR
+    - 1111-FY2023-NI_ATTR
+  - period: FY2025
+    driver: >-
+      Revenue fell 12.8% while spending rose 6.6% to SAR 939m. The company names system maintenance, depreciation and amortisation,
+      and staff costs after hiring, without amounts for each. Depreciation and amortisation explains most of the rise: SAR 116m (SAR
+      81.0m). SAR 35.0m of it is depreciation of leased offices (SAR 7.1m), because the fit-out of the head office was completed in
+      2025 and its lease cost is no longer added to assets. Salaries rose 2.5% to SAR 472m. We calculate operating income down 43.6%
+      to SAR 322m (operating margin 25.5%) and EBITDA down 32.8% to SAR 437m (EBITDA margin 34.7%). Investment income rose 16.6% to
+      SAR 176m, 38.8% of profit before zakat: income on time deposits was SAR 124m (SAR 51.1m) and gains on investments SAR 29.4m (SAR
+      80.7m). Finance cost rose to SAR 43.3m (SAR 10.7m): SAR 28.3m on borrowings (SAR 6.2m), SAR 7.8m on leases (nil) and SAR 2.0m
+      on the unpaid part of the DirectFN price. Associates and the joint venture lost SAR 0.7m (SAR 29.7m), as Tadawul Real Estate Company
+      made a profit of SAR 14.2m for the group. Net profit attributable to shareholders fell 36.4% to SAR 396m (ROE 11.4%).
+    source: >-
+      1111_TADAWUL_GROUP/2025_Annual_filed2026-03-12.pdf p.4, p.20, p.22, p.45-48, p.57-59; FY2025 results announcement (Saudi Exchange,
+      2 March 2026, as republished by Argaam)
+    refs:
+    - 1111-FY2025-REV
+    - 1111-FY2025-DA_CF
+    - 1111-FY2024-DA_CF
+    - 1111-FY2025-OPINC
+    - 1111-FY2025-EBITDA_C
+    - 1111-FY2025-FIN_INC
+    - 1111-FY2024-FIN_INC
+    - 1111-FY2025-PBT
+    - 1111-FY2025-FIN_COST
+    - 1111-FY2024-FIN_COST
+    - 1111-FY2025-SHARE_JV
+    - 1111-FY2024-SHARE_JV
+    - 1111-FY2025-NI_ATTR
+    - 1111-FY2024-NI_ATTR
+  - period: 9M2026
+    driver: >-
+      Revenue fell 5.8% and spending rose 7.5% to SAR 770m; without depreciation and amortisation, spending rose 1.6%. Depreciation
+      and amortisation rose 54.3% to SAR 124m (SAR 80.3m), an increase of SAR 43.6m against SAR 55.6m of lost revenue; SAR 50.5m of
+      it is on leased offices (SAR 21.7m). We calculate operating income down 43.1% to SAR 142m (operating margin 15.6%) and EBITDA
+      down 19.3% to SAR 266m (EBITDA margin 29.2%). Capital markets profit before zakat fell 26.5% to SAR 97.5m and post-trade profit
+      20.0% to SAR 145m; data and technology was flat at SAR 46.5m. Investment income fell 12.9% to SAR 115m, 48.8% of profit before
+      zakat, with income on time deposits at SAR 81.2m (SAR 92.0m). Finance cost rose 19.8% to SAR 38.2m: SAR 14.8m on leases (SAR 5.3m)
+      and SAR 17.3m on borrowings (SAR 21.4m). Associates and the joint venture added SAR 17.4m (a loss of SAR 1.8m), with SAR 26.1m
+      from Tadawul Real Estate Company (SAR 10.2m). Net profit attributable to shareholders fell 34.6% to SAR 196m (ROE 7.9%, annualised).
+      The third quarter was weaker: profit fell 41.8% to SAR 48.1m on revenue down 8.1%.
+    source: >-
+      1111_TADAWUL_GROUP/2026_Q3_filed2026-10-26.pdf p.4, p.16, p.18, p.26, p.28, p.37-40, p.42; 1111_TADAWUL_GROUP/2025_Q3_filed2025-10-26.pdf
+      p.17; 9M 2026 results announcement (Saudi Exchange, 26 October 2026, as republished by Argaam)
+    refs:
+    - 1111-9M2026-REV
+    - 1111-9M2025-REV
+    - 1111-9M2026-DA_CF
+    - 1111-9M2025-DA_CF
+    - 1111-9M2026-OPINC
+    - 1111-9M2026-EBITDA_C
+    - 1111-9M2026-FIN_INC
+    - 1111-9M2025-FIN_INC
+    - 1111-9M2026-PBT
+    - 1111-9M2026-FIN_COST
+    - 1111-9M2025-FIN_COST
+    - 1111-9M2026-SHARE_JV
+    - 1111-9M2025-SHARE_JV
+    - 1111-9M2026-NI_ATTR
+    - 1111-9M2025-NI_ATTR
+  one_offs: []
+developments:
+- date: '2022-10-25'
+  category: strategy
+  text: >-
+    Set up Regional Voluntary Carbon Market Company with the Public Investment Fund, which holds 80%; the group holds 20% and has put
+    in SAR 80.0m. Its share of losses was SAR 39.0m from FY2023 to FY2025 and SAR 7.4m in 9M 2026. Carried at SAR 33.6m at 30 September
+    2026.
+  source: >-
+    1111_TADAWUL_GROUP/2023_Annual_filed2024-03-11.pdf p.31; 1111_TADAWUL_GROUP/2024_Annual_filed2025-03-01.pdf p.35; 1111_TADAWUL_GROUP/2025_Annual_filed2026-03-12.pdf
+    p.46; 1111_TADAWUL_GROUP/2026_Q3_filed2026-10-26.pdf p.26
+- date: '2022-11-13'
+  category: event
+  text: >-
+    The Public Investment Fund sold a further 10% of the group and holds 60%. It had sold 30% at the listing on 8 December 2021. The
+    group received no money from either sale.
+  source: 1111_TADAWUL_GROUP/2024_Annual_filed2025-03-01.pdf p.13
+- date: '2023-05-07'
+  category: M&A
+  text: >-
+    Bought 51% of DirectFN, a financial technology and data company, for SAR 118m. Revenue was SAR 78.0m in FY2024, SAR 86.1m in FY2025
+    and SAR 68.3m in 9M 2026 (SAR 70.6m). Goodwill is SAR 65.5m; the yearly test found no impairment.
+  source: >-
+    1111_TADAWUL_GROUP/2023_Annual_filed2024-03-11.pdf p.55-56; 1111_TADAWUL_GROUP/2024_Annual_filed2025-03-01.pdf p.60-61; 1111_TADAWUL_GROUP/2025_Annual_filed2026-03-12.pdf
+    p.9, p.44-45; 1111_TADAWUL_GROUP/2026_Q3_filed2026-10-26.pdf p.9, p.26
+- date: '2024-02-01'
+  category: financing
+  text: >-
+    Signed an Islamic facility of SAR 500m with Al Rajhi Bank to pay for acquisitions. SAR 388m was outstanding at end-2025 and SAR
+    315m at 30 September 2026. The rate is three-month SAIBOR plus a margin.
+  source: >-
+    1111_TADAWUL_GROUP/2023_Annual_filed2024-03-11.pdf p.54; 1111_TADAWUL_GROUP/2025_Annual_filed2026-03-12.pdf p.55; 1111_TADAWUL_GROUP/2026_Q3_filed2026-10-26.pdf
+    p.35
+- date: '2024-06-26'
+  category: M&A
+  text: >-
+    Bought 32.6% of Gulf Mercantile Exchange (formerly Dubai Mercantile Exchange) for SAR 107m. The other holders may sell their 59.8%
+    to the group: a liability of SAR 42.2m at 30 September 2026. The group's share of losses is SAR 4.4m since the purchase. Carried
+    at SAR 148m, with no impairment.
+  source: >-
+    1111_TADAWUL_GROUP/2024_Annual_filed2025-03-01.pdf p.35-36; 1111_TADAWUL_GROUP/2025_Annual_filed2026-03-12.pdf p.47, p.54; 1111_TADAWUL_GROUP/2026_Q3_filed2026-10-26.pdf
+    p.26, p.34
+- date: '2025-02-03'
+  category: M&A
+  text: >-
+    Bought the remaining 49% of DirectFN for SAR 220.5m. SAR 175.5m was paid in 2025; the rest is deferred and carried at SAR 39.2m
+    at 30 September 2026.
+  source: >-
+    1111_TADAWUL_GROUP/2025_Annual_filed2026-03-12.pdf p.22, p.24; 1111_TADAWUL_GROUP/2026_Q3_filed2026-10-26.pdf p.35
+- date: '2025'
+  category: event
+  text: >-
+    Agreed with the Saudi Central Bank to cancel the purchase of part of a property in King Abdullah Financial District. The advance
+    of SAR 77.5m was refunded in the third quarter of 2025.
+  source: >-
+    1111_TADAWUL_GROUP/2025_Annual_filed2026-03-12.pdf p.50; 1111_TADAWUL_GROUP/2025_Q3_filed2025-10-26.pdf p.19
+- date: '2026-02-01'
+  category: regulation
+  text: >-
+    The main market opened to all categories of foreign investors, and the qualified foreign investor status was ended. The company
+    gives no amount for the effect.
+  source: >-
+    1111_TADAWUL_GROUP/2025_Annual_filed2026-03-12.pdf p.3; 1111_TADAWUL_GROUP/2026_Q1_filed2026-04-27.pdf p.2-3
+- date: '2026'
+  category: capacity
+  text: >-
+    Leased more floors in the head-office tower for ten years from its associate Tadawul Real Estate Company, mainly for a data centre.
+    This added SAR 472m of lease liabilities.
+  source: 1111_TADAWUL_GROUP/2026_Q3_filed2026-10-26.pdf p.28, p.40
+- date: '2026-09-15'
+  category: event
+  text: >-
+    Completed a buy-back of 1,220,000 shares for SAR 152m for the employee share plan. No shares had been granted by 30 September 2026.
+  source: 1111_TADAWUL_GROUP/2026_Q3_filed2026-10-26.pdf p.32
+- date: '2026'
+  category: mix
+  text: >-
+    New launches in 2026: a framework for special purpose acquisition companies on the parallel market, changes to derivatives contracts
+    and margins, and WAMID Analytics. No revenue is given for them.
+  source: 1111_TADAWUL_GROUP/2026_Q3_filed2026-10-26.pdf p.2-3
+what_it_means:
+  improved: >-
+    A larger share of revenue no longer depends on trading, partly because trading revenue fell: revenue not linked to traded value
+    was 59.0% of the total in FY2025 (47.9% in FY2024) and 61.6% in 9M 2026 (58.0%). Data and technology revenue rose every year, to
+    SAR 249m in FY2025 from SAR 100m in FY2022, partly through DirectFN. Tadawul Real Estate Company moved from losses to a contribution
+    of SAR 26.1m in 9M 2026.
+  weakened: >-
+    Spending rose 45.7% from FY2022 to FY2025 against revenue growth of 15.7%, so the EBITDA margin went from 46.9% to 34.7%, and to
+    29.2% in 9M 2026. Investment income now supports the result: 48.8% of profit before zakat in 9M 2026, against 11.4% in FY2022. Net
+    cash fell to SAR 1,055m at 30 September 2026 from SAR 1,764m at end-2025: lease liabilities rose by SAR 425m, and the period included
+    dividends of SAR 276m and a buy-back of SAR 152m.
+  why: >-
+    Revenue moves with the value of shares traded, and spending did not follow it down. In FY2025 daily value traded fell 30.6% and
+    revenue linked to trading fell by SAR 238m, while spending rose by SAR 58.1m. Depreciation and amortisation rose by SAR 34.8m in
+    FY2025 and SAR 43.6m in 9M 2026. Most of both increases is on leased offices: the head office was completed in 2025, and new floors
+    were leased in 2026.
+  uncertain: >-
+    The filings do not print fee rates, the revenue of the new data centre, or DirectFN's profit after 2023. They do not say for whom
+    the SAR 112m of cash held for dividend distribution at 30 September 2026 is kept. It lifts nine-month free cash flow.
+confidence_overall: >-
+  High for the figures: every one was read in the audited annuals or reviewed interims. High for the reasons from FY2024 on, which come
+  from the company's bulletins and announcements. Low for the reasons in FY2023, because the filings give none and the announcement
+  could not be retrieved.
+data_notes:
+- >-
+  Income statement as grouped here: revenue is the printed operating revenue. Operating income is profit before zakat, plus finance
+  cost, less investment income and the share of results of associates. It therefore includes other income and the fair-value change
+  of the put options on Gulf Mercantile Exchange (a gain of SAR 1.5m in FY2024, a loss of SAR 4.1m in FY2025, a loss of SAR 2.7m in
+  9M 2025 and a gain of SAR 5.9m in 9M 2026). The company's own operating profit was SAR 566m in FY2024, SAR 323m in FY2025 and SAR
+  139m in 9M 2026.
+- >-
+  Calculated EBITDA is operating income plus depreciation and amortisation. The company prints its own EBITDA, which is slightly different:
+  SAR 647m in FY2024, SAR 439m in FY2025 and SAR 263m in 9M 2026 (SAR 329m in 9M 2025).
+- >-
+  Investment income includes gains on funds and other investments and dividends, not only interest: SAR 31.9m in FY2022, SAR 10.0m in
+  FY2023, SAR 83.5m in FY2024, SAR 32.1m in FY2025, SAR 23.4m in 9M 2025 and SAR 23.5m in 9M 2026. All of it is outside calculated EBITDA.
+- >-
+  Headline free cash flow is operating cash flow less capex, before deducting lease cash flows classified in financing: SAR 371m, SAR
+  254m, SAR 411m and SAR 321m in FY2022 to FY2025, and SAR 224m in 9M 2026 (SAR 310m). Lease payments were SAR 12.3m, SAR 68.8m, SAR
+  58.4m and SAR 69.4m, and SAR 70.4m in 9M 2026 (SAR 12.3m). After them free cash flow was SAR 359m, SAR 185m, SAR 353m and SAR 252m,
+  and SAR 153m in 9M 2026 (SAR 298m). The nine-month comparison depends on when rent is paid: SAR 57.1m of the FY2025 payments fell
+  in the fourth quarter. Finance cost paid is in financing at every date and income on the group's own deposits is in investing, so
+  free cash flow contains neither. Income on clearing collateral is inside operating cash flow.
+- >-
+  Free cash flow has two items that do not recur. FY2025 and 9M 2025 include the SAR 77.5m refund of a property advance: without it
+  free cash flow was SAR 244m in FY2025 (down 40.8% instead of 21.9%) and SAR 233m in 9M 2025. 9M 2026 includes SAR 112m held for dividend
+  distribution (note 13.2 on page 32 of the third-quarter interim, with the same amount in other payables on page 35): without it free
+  cash flow was SAR 112m (we calculate).
+- >-
+  FY2025 lease payments of SAR 69.4m add two printed lines of the cash flow statement, principal and finance cost on leases. The lease
+  note (p.52) and note 35.6 (p.69) of the FY2025 annual give the same total.
+- >-
+  Net cash is cash plus the group's own time deposits over three months, less borrowings and lease liabilities. Money of clearing participants
+  is on its own lines and is in neither cash nor net debt: assets of SAR 4,061m at end-2022, SAR 3,527m at end-2023, SAR 4,409m at end-2024,
+  SAR 3,802m at end-2025 and SAR 3,845m at 30 September 2026, with liabilities SAR 10.4m to SAR 27.1m lower. Total assets without these
+  balances were SAR 3,629m, SAR 4,138m, SAR 4,732m, SAR 4,836m and SAR 5,090m (we calculate).
+- >-
+  Cash includes SAR 16.5m deposited with the Saudi Central Bank that is not available for operations. At 30 September 2026 it also includes
+  the SAR 112m held for dividend distribution.
+- >-
+  Funds and other investments at fair value are left out of net cash: SAR 619m at end-2022, SAR 269m at end-2023, SAR 984m at end-2024,
+  SAR 486m at end-2025 and SAR 609m at 30 September 2026. Sukuk at amortised cost were SAR 157m at the last date. Moving money between
+  funds and deposits changes net cash without any cash being earned: this explains much of the fall in 2024 and of the rise in 2025.
+- >-
+  FY2022 revenue is the restated SAR 1,090m (first reported SAR 1,071m): the FY2023 annual moved SAR 18.8m of income on clearing collateral
+  from investment income to revenue. On the first-reported figure FY2023 revenue would show growth of 0.1% instead of a fall of 1.6%.
+- >-
+  End-2023 equity is the restated SAR 3,157m (first reported SAR 3,129m): the purchase accounting of DirectFN was completed in May 2024.
+  Profit for 2023 did not change.
+- >-
+  End-2021 cash is the later SAR 86.2m; the 2022 first-quarter interim showed SAR 76.2m, with a SAR 10.0m deposit at the Saudi Central
+  Bank on another line. The FY2021 annual is not in the archive.
+- >-
+  The 2026 third-quarter interim moved SAR 6.5m of 9M 2025 costs from general and administrative expenses to operating costs (SAR 434m
+  to SAR 441m). Gross profit for 9M 2025 is therefore SAR 524m instead of SAR 531m. Revenue, operating profit and net profit are unchanged.
+  The filing gives no reason beyond conforming to the current presentation.
+- >-
+  Average daily value traded and revenue linked to trading come from the group's investor bulletins, which are bound into the FY2025
+  annual and the 2026 interims. Revenue linked to trading is not printed for FY2022 and FY2023. From the company's 29.4% growth rate,
+  revenue not linked to trading was about SAR 535m in FY2023 (we calculate).
+- >-
+  The clearing house first held collateral for the equities market in 2022: its deposits for that market at the Saudi Central Bank were
+  SAR 3,030m at end-2022 and nil a year earlier.
+- >-
+  Two commitments to buy shares from other holders are liabilities outside borrowings, so net cash does not count them. For the remaining
+  49% of DirectFN it was SAR 175m at end-2023 and SAR 187m at end-2024; it ended with the purchase in 2025, which left a deferred price
+  of SAR 37.5m at end-2025 and SAR 39.2m at 30 September 2026. For Gulf Mercantile Exchange it was SAR 44.1m at end-2024, SAR 48.1m
+  at end-2025 and SAR 42.2m at 30 September 2026.
+- >-
+  Related parties: revenue from related parties was SAR 324m in FY2025 (SAR 421m). The head office is leased from the associate Tadawul
+  Real Estate Company.
+- >-
+  The loan notes describe no covenants, and no breach is mentioned. Capital commitments were SAR 72.1m at 30 September 2026.
+- >-
+  Audit: Ernst & Young gave an unmodified opinion for FY2022 to FY2025, with no emphasis of matter. The key audit matter is revenue
+  recognition. The 2021 figures were audited by another firm, also without qualification. The interims are reviewed, not audited, without
+  modification.
+- >-
+  Zakat: assessments for 2021 to 2023 are final with no extra charge. For 2024 an additional SAR 4.4m was assessed, and 2025 is under
+  review (2026 third-quarter interim, p.37).
+- >-
+  Another company in this workbook, Derayah Financial, is a clearing participant: it had SAR 144m deposited with the group's clearing
+  house, Muqassa, at end-2025 and SAR 86.5m at 30 September 2026 (4084_DERAYAH/2025_Annual_filed2026-03-31.pdf p.37; 4084_DERAYAH/2026_Q3_filed2026-11-17.pdf
+  p.18).
+- Parts of the FY2023 annual and the main statements of the annuals and interims are scanned page images.

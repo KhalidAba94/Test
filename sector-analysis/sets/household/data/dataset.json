@@ -1,0 +1,5409 @@
+{
+ "Household": {
+  "config": {
+   "name": "Household & Personal Products",
+   "slug": "household",
+   "template": "corporate",
+   "archive": "Household",
+   "top_line": "REV",
+   "top_line_name": "Revenue",
+   "profit": "NI_ATTR",
+   "constituents": {
+    "4165": {
+     "name": "Almajed Oud",
+     "sub_industry": "Perfumes, oud and incense (manufacturing and retail)",
+     "short": "Almajed Oud",
+     "legal_name": "Almajed Oud Company",
+     "ratio_labels": {
+      "GP_M": "Gross margin (\u2016 9M columns on the 2026 cost basis: break, see note)"
+     },
+     "ratio_notes": {
+      "GP_M": "Basis break: the 2026 Q3 interim moved SAR 26.473m of 9M 2025 operating costs from cost of revenue to selling and marketing, so 9M 2025 and 9M 2026 gross margins (69.0%) are on a new basis and are not comparable with FY2022\u2013FY2025 (65.5% in FY2025). The transfer did not change net profit or cash flow."
+     },
+     "cell_notes": {
+      "GP_M|9M2025": "Basis break: the 2026 Q3 interim moved SAR 26.473m of 9M 2025 operating costs from cost of revenue to selling and marketing, so 9M 2025 and 9M 2026 gross margins (69.0%) are on a new basis and are not comparable with FY2022\u2013FY2025 (65.5% in FY2025). The transfer did not change net profit or cash flow.",
+      "GP_M|9M2026": "Basis break: the 2026 Q3 interim moved SAR 26.473m of 9M 2025 operating costs from cost of revenue to selling and marketing, so 9M 2025 and 9M 2026 gross margins (69.0%) are on a new basis and are not comparable with FY2022\u2013FY2025 (65.5% in FY2025). The transfer did not change net profit or cash flow."
+     },
+     "bridge_memos": [
+      {
+       "label": "like-for-like store sales, as disclosed (store sales, not IFRS revenue)",
+       "values": {
+        "FY2025/FY2024": "+16% (SAR 919m vs 790m)"
+       },
+       "note": "Company measure from its FY2025 earnings call presentation (17 February 2026), slide 15; not part of the bridge. Revenue from new stores is not quantified."
+      }
+     ]
+    }
+   },
+   "table_metrics": [
+    "REV",
+    "GP",
+    "OPINC",
+    "EBITDA_C",
+    "EBITDA_U",
+    "NI_ATTR",
+    "CFO",
+    "CAPEX",
+    "FCF",
+    "LEASE_PAY",
+    "FCF_AL",
+    "DEBT",
+    "LEASE_LIAB",
+    "CASH",
+    "NET_DEBT",
+    "TA",
+    "EQ_ATTR"
+   ],
+   "ratios": {
+    "GP_M": [
+     "GP",
+     "REV_M",
+     "Gross margin"
+    ],
+    "EBITDA_M": [
+     "EBITDA_C",
+     "REV_M",
+     "EBITDA margin (calculated)"
+    ],
+    "EBITDA_M_U": [
+     "EBITDA_U",
+     "REV_M",
+     "EBITDA margin excl. identified one-offs"
+    ],
+    "OP_M": [
+     "OPINC",
+     "REV_M",
+     "Operating margin"
+    ],
+    "NET_M": [
+     "NI_ATTR",
+     "REV_M",
+     "Net margin (attributable)"
+    ],
+    "ROE": [
+     "NI_ATTR",
+     "avg:EQ_ATTR",
+     "Return on equity (attributable; YTD annualised)"
+    ],
+    "CAPEX_INT": [
+     "CAPEX",
+     "REV_M",
+     "Capex / revenue"
+    ],
+    "ND_EBITDA": [
+     "NET_DEBT",
+     "ann:EBITDA_C",
+     "Net debt / EBITDA (x; 9M EBITDA annualised)"
+    ]
+   },
+   "classification_note": "Constituents = the one company the Saudi Exchange classifies in Household & Personal Products at the analysis date, which matches the archive's folder and coverage index. Almajed Oud reports to 31 December. With one company, sector totals are that company's figures.",
+   "code": "HPP",
+   "fy2021_balance_only": true,
+   "ratio_labels": {
+    "GP_M": "Gross margin (\u2016 9M columns on the 2026 cost basis: break, see note)"
+   },
+   "cell_notes": {
+    "GP_M|9M2025": "Basis break: the 2026 Q3 interim moved SAR 26.473m of 9M 2025 operating costs from cost of revenue to selling and marketing, so 9M 2025 and 9M 2026 gross margins (69.0%) are on a new basis and are not comparable with FY2022\u2013FY2025 (65.5% in FY2025). The transfer did not change net profit or cash flow.",
+    "GP_M|9M2026": "Basis break: the 2026 Q3 interim moved SAR 26.473m of 9M 2025 operating costs from cost of revenue to selling and marketing, so 9M 2025 and 9M 2026 gross margins (69.0%) are on a new basis and are not comparable with FY2022\u2013FY2025 (65.5% in FY2025). The transfer did not change net profit or cash flow."
+   }
+  },
+  "tickers": [
+   "4165"
+  ],
+  "companies": {
+   "4165": {
+    "name": "Almajed Oud",
+    "sub_industry": "Perfumes, oud and incense (manufacturing and retail)",
+    "legal_name": "Almajed Oud Company",
+    "series": {
+     "EBITDA_C": {
+      "FY2022": {
+       "v": 225.248453,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "loc": "OPINC + D&A (cash-flow) + impairment add-backs (cash-flow)",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      },
+      "FY2023": {
+       "v": 275.671096,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-13.xls | 4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "loc": "OPINC + D&A (cash-flow) + impairment add-backs (cash-flow)",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      },
+      "FY2024": {
+       "v": 299.47316,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf | 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "OPINC + D&A (cash-flow) + impairment add-backs (cash-flow)",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      },
+      "FY2025": {
+       "v": 372.598238,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf | 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "OPINC + D&A (cash-flow) + impairment add-backs (cash-flow)",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      },
+      "9M2025": {
+       "v": 293.036619,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf | 4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "OPINC + D&A (cash-flow) + impairment add-backs (cash-flow)",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      },
+      "9M2026": {
+       "v": 310.490169,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf | 4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "OPINC + D&A (cash-flow) + impairment add-backs (cash-flow)",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      }
+     },
+     "CAPEX": {
+      "FY2022": {
+       "v": 59.523456,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "loc": "PDF p.8",
+       "pdf": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "pages": "8",
+       "label": "Additions to property and equipment 58,959,232 + Additions to intangible assets 564,224",
+       "orig": 59.523456,
+       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds FY2022 (the FY2022 and FY2023 annuals and the 2024 Q1 interim were filed as PDF only with the October 2024 listing; the first XBRL file is the 2024 Q2 interim). Read from the FY2022 comparative column of the FY2023 annual PDF, the latest filing presenting FY2022. Cash purchases of PP&E and intangibles; non-cash PP&E additions of 9,056,401 (bought from the affiliate Khalta for Perfumes via the related-party account) are excluded, as in the statement.",
+       "trace": "pdf_override_page",
+       "review": "confirmed_components (p.8 of 2023_Annual_filed2024-10-01.pdf)"
+      },
+      "FY2023": {
+       "v": 58.1934,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-13.xls",
+       "loc": "XBRL xls section 300700, row(s) 228,233",
+       "pdf": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "pages": "11",
+       "label": "Purchase of property, plant and equipment + Expenditure on other intangible assets",
+       "orig": 58.1934,
+       "note": "",
+       "trace": "components_found",
+       "review": "confirmed (p.11 of 2024_Annual_filed2025-03-18.pdf)"
+      },
+      "FY2024": {
+       "v": 42.981,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "XBRL xls section 300700, row(s) 227,232",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "11",
+       "label": "Purchase of property, plant and equipment + Expenditure on other intangible assets",
+       "orig": 42.981,
+       "note": "",
+       "trace": "components_found",
+       "review": "confirmed (p.11 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "FY2025": {
+       "v": 34.6187,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "XBRL xls section 300700, row(s) 227,232",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "11",
+       "label": "Purchase of property, plant and equipment + Expenditure on other intangible assets",
+       "orig": 34.6187,
+       "note": "",
+       "trace": "components_found",
+       "review": "confirmed (p.11 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "9M2025": {
+       "v": 25.6436,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300700, row(s) 207,208",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "8",
+       "label": "Purchase of property, plant and equipment + Expenditure on other intangible assets",
+       "orig": 25.6436,
+       "note": "",
+       "trace": "components_found",
+       "review": "confirmed (p.8 of 2026_Q3_filed2026-11-07.pdf)"
+      },
+      "9M2026": {
+       "v": 32.2671,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300700, row(s) 207",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "8",
+       "label": "Purchase of property, plant and equipment",
+       "orig": 32.2671,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.8 of 2026_Q3_filed2026-11-07.pdf)"
+      }
+     },
+     "PBT": {
+      "FY2022": {
+       "v": 132.942979,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "loc": "PDF p.6",
+       "pdf": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "pages": "6",
+       "label": "Profit for the year before Zakat",
+       "orig": 132.942979,
+       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds FY2022 (the FY2022 and FY2023 annuals and the 2024 Q1 interim were filed as PDF only with the October 2024 listing; the first XBRL file is the 2024 Q2 interim). Read from the FY2022 comparative column of the FY2023 annual PDF, the latest filing presenting FY2022.",
+       "trace": "pdf_override_confirmed",
+       "review": ""
+      },
+      "FY2023": {
+       "v": 156.9093,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-13.xls",
+       "loc": "XBRL xls section 300400, row(s) 128",
+       "pdf": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "pages": "9",
+       "label": "Profit (loss) before zakat and income tax from continuing operations",
+       "orig": 156.9093,
+       "note": "",
+       "trace": "later_filing",
+       "review": "confirmed (p.9 of 2024_Annual_filed2025-03-18.pdf)"
+      },
+      "FY2024": {
+       "v": 165.9208,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "XBRL xls section 300400, row(s) 126",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "9",
+       "label": "Profit (loss) before zakat and income tax from continuing operations",
+       "orig": 165.9208,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.9 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "FY2025": {
+       "v": 231.0379,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "XBRL xls section 300400, row(s) 126",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "9",
+       "label": "Profit (loss) before zakat and income tax from continuing operations",
+       "orig": 231.0379,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.9 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "9M2025": {
+       "v": 185.9701,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300400, row(s) 123",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "5",
+       "label": "Profit (loss) before zakat and income tax from continuing operations",
+       "orig": 185.9701,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.5 of 2026_Q3_filed2026-11-07.pdf)"
+      },
+      "9M2026": {
+       "v": 194.1621,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300400, row(s) 123",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "5",
+       "label": "Profit (loss) before zakat and income tax from continuing operations",
+       "orig": 194.1621,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.5 of 2026_Q3_filed2026-11-07.pdf)"
+      }
+     },
+     "IMPAIR_CF": {
+      "FY2023": {
+       "v": 0.0,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "loc": "PDF p.11",
+       "pdf": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "pages": "11",
+       "label": "No impairment of non-financial assets in the cash-flow statement",
+       "orig": 0.0,
+       "note": "OVERRIDE: XBRL value 0.1111 is the expected-credit-loss charge on trade receivables (111,100), which is excluded from IMPAIR_CF; no impairment of PP&E, right-of-use assets or intangibles is printed. FY2024 annual is scanned: value read from the OCR cache and checked on the page image and against the printed totals. (XBRL value was 0.1111)",
+       "trace": "pdf_override_page",
+       "review": "confirmed (p.11 of 2024_Annual_filed2025-03-18.pdf)"
+      },
+      "FY2024": {
+       "v": 0.0,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "loc": "PDF p.11",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "11",
+       "label": "No impairment of non-financial assets in the cash-flow statement",
+       "orig": 0.0,
+       "note": "OVERRIDE: XBRL value -0.1348 is the expected-credit-loss lines on trade receivables (-162,779) and related parties (+27,938), which are excluded from IMPAIR_CF; no impairment of PP&E, right-of-use assets or intangibles is printed. (XBRL value was -0.1348)",
+       "trace": "pdf_override_page",
+       "review": "confirmed (p.11 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "FY2025": {
+       "v": 0.0,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "loc": "PDF p.11",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "11",
+       "label": "No impairment of non-financial assets in the cash-flow statement",
+       "orig": 0.0,
+       "note": "OVERRIDE: XBRL value 0.1279 is the expected-credit-loss lines on trade receivables (155,830) and related parties (-27,938), which are excluded from IMPAIR_CF; no impairment of PP&E, right-of-use assets or intangibles is printed. (XBRL value was 0.1279)",
+       "trace": "pdf_override_page",
+       "review": "confirmed (p.11 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "9M2025": {
+       "v": 0.0,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "loc": "PDF p.7",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "7",
+       "label": "No impairment of non-financial assets in the cash-flow statement",
+       "orig": 0.0,
+       "note": "OVERRIDE: XBRL value 0.2441 is the expected-credit-loss lines on trade receivables (215,568) and related parties (28,525), which are excluded from IMPAIR_CF; no impairment of PP&E, right-of-use assets or intangibles is printed. (XBRL value was 0.2441)",
+       "trace": "pdf_override_page",
+       "review": "confirmed (p.7 of 2026_Q3_filed2026-11-07.pdf)"
+      },
+      "9M2026": {
+       "v": 0.0,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "loc": "PDF p.7",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "7",
+       "label": "No impairment of non-financial assets in the cash-flow statement",
+       "orig": 0.0,
+       "note": "OVERRIDE: XBRL value 0.7368 is the expected-credit-loss allowance on trade receivables (736,818), which is excluded from IMPAIR_CF; no impairment of PP&E, right-of-use assets or intangibles is printed. (XBRL value was 0.7368)",
+       "trace": "pdf_override_page",
+       "review": "confirmed (p.7 of 2026_Q3_filed2026-11-07.pdf)"
+      }
+     },
+     "FCF": {
+      "FY2022": {
+       "v": 177.298844,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "loc": "CFO - capex",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      },
+      "FY2023": {
+       "v": 111.084,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-13.xls",
+       "loc": "CFO - capex",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      },
+      "FY2024": {
+       "v": 177.6489,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "CFO - capex",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      },
+      "FY2025": {
+       "v": 403.9406,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "CFO - capex",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      },
+      "9M2025": {
+       "v": 348.5079,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "CFO - capex",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      },
+      "9M2026": {
+       "v": 347.1158,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "CFO - capex",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      }
+     },
+     "CFO": {
+      "FY2022": {
+       "v": 236.8223,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "loc": "PDF p.8",
+       "pdf": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "pages": "8",
+       "label": "Net cash flows generated from operating activities",
+       "orig": 236.121805,
+       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds FY2022 (the FY2022 and FY2023 annuals and the 2024 Q1 interim were filed as PDF only with the October 2024 listing; the first XBRL file is the 2024 Q2 interim). Read from the FY2022 comparative column of the FY2023 annual PDF, the latest filing presenting FY2022. Re-presented in the FY2023 annual: originally 236,121,805 (FY2022 annual p8); +700,495 (+0.30%) = cash reclassified from prepayments 877,968 (FY2023 annual note 32, p37) less FVOCI dividends 177,473 moved to investing; below the 0.5% threshold, so D.",
+       "trace": "pdf_override_confirmed",
+       "review": ""
+      },
+      "FY2023": {
+       "v": 169.2774,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-13.xls",
+       "loc": "XBRL xls section 300700, row(s) 226",
+       "pdf": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "pages": "11",
+       "label": "Net cash flows from (used in) operating activities",
+       "orig": 169.2774,
+       "note": "",
+       "trace": "later_filing",
+       "review": "confirmed (p.11 of 2024_Annual_filed2025-03-18.pdf)"
+      },
+      "FY2024": {
+       "v": 220.6299,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "XBRL xls section 300700, row(s) 225",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "11",
+       "label": "Net cash flows from (used in) operating activities",
+       "orig": 220.6299,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.11 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "FY2025": {
+       "v": 438.5593,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "XBRL xls section 300700, row(s) 225",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "11",
+       "label": "Net cash flows from (used in) operating activities",
+       "orig": 438.5593,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.11 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "9M2025": {
+       "v": 374.1515,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300700, row(s) 204",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "7",
+       "label": "Net cash flows from (used in) operating activities",
+       "orig": 374.1515,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.7 of 2026_Q3_filed2026-11-07.pdf)"
+      },
+      "9M2026": {
+       "v": 379.3829,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300700, row(s) 204",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "7",
+       "label": "Net cash flows from (used in) operating activities",
+       "orig": 379.3829,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.7 of 2026_Q3_filed2026-11-07.pdf)"
+      }
+     },
+     "NI": {
+      "FY2022": {
+       "v": 125.346716,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "loc": "PDF p.6",
+       "pdf": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "pages": "6",
+       "label": "Net profit for the year",
+       "orig": 125.346716,
+       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds FY2022 (the FY2022 and FY2023 annuals and the 2024 Q1 interim were filed as PDF only with the October 2024 listing; the first XBRL file is the 2024 Q2 interim). Read from the FY2022 comparative column of the FY2023 annual PDF, the latest filing presenting FY2022.",
+       "trace": "pdf_override_confirmed",
+       "review": ""
+      },
+      "FY2023": {
+       "v": 148.6773,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-13.xls",
+       "loc": "XBRL xls section 300400, row(s) 132",
+       "pdf": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "pages": "9",
+       "label": "Profit (loss) for period",
+       "orig": 148.6773,
+       "note": "",
+       "trace": "ocr_other",
+       "review": "confirmed (p.9 of 2024_Annual_filed2025-03-18.pdf)"
+      },
+      "FY2024": {
+       "v": 156.9585,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "XBRL xls section 300400, row(s) 130",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "9",
+       "label": "Profit (loss) for period",
+       "orig": 156.9585,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.9 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "FY2025": {
+       "v": 217.6055,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "XBRL xls section 300400, row(s) 130",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "9",
+       "label": "Profit (loss) for period",
+       "orig": 217.6055,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.9 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "9M2025": {
+       "v": 175.3378,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300400, row(s) 127",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "5",
+       "label": "Profit (loss) for period",
+       "orig": 175.3378,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.5 of 2026_Q3_filed2026-11-07.pdf)"
+      },
+      "9M2026": {
+       "v": 182.2048,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300400, row(s) 127",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "5",
+       "label": "Profit (loss) for period",
+       "orig": 182.2048,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.5 of 2026_Q3_filed2026-11-07.pdf)"
+      }
+     },
+     "DEBT": {
+      "FY2021": {
+       "v": 0.0,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2022_Annual_filed2024-10-01.pdf",
+       "loc": "PDF p.5,8,34",
+       "pdf": "4165_ALMAJED_OUD/2022_Annual_filed2024-10-01.pdf",
+       "pages": "5,8,34",
+       "label": "No borrowings on the statement of financial position (no loans line at 31 Dec 2021)",
+       "orig": null,
+       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds 31 Dec 2021 (opening balance sheet). Read from the 2021 comparative column of the FY2022 annual PDF (latest filing presenting it; the FY2021 annual itself is not in the archive). No loan or Murabaha line on the balance sheet; the 2021 cash flow statement shows no loan drawings or repayments and the liquidity table (note 24, p34) lists only trade payables, other payables and lease liabilities. Borrowings are nil.",
+       "trace": "pdf_override_page",
+       "review": "confirmed (p.5,8,34 of 2022_Annual_filed2024-10-01.pdf)"
+      },
+      "FY2022": {
+       "v": 0.0,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "loc": "PDF p.5,8,35",
+       "pdf": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "pages": "5,8,35",
+       "label": "No borrowings on the statement of financial position at 31 Dec 2022",
+       "orig": 0.0,
+       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds FY2022 (the FY2022 and FY2023 annuals and the 2024 Q1 interim were filed as PDF only with the October 2024 listing; the first XBRL file is the 2024 Q2 interim). Read from the FY2022 comparative column of the FY2023 annual PDF, the latest filing presenting FY2022. No loans line at 31 Dec 2022; the 49,000,000 short-term loan drawn in 2022 was repaid within the year (cash flow p8) and the liquidity table (note 27, p35) lists no loans. Due to related parties 27,667,849 (Khalta for Perfumes, an affiliate; unsecured, non-interest-bearing, settled through operating cash flow in 2023) is not a borrowing.",
+       "trace": "pdf_override_page",
+       "review": "confirmed (p.5,8,35 of 2023_Annual_filed2024-10-01.pdf)"
+      },
+      "FY2023": {
+       "v": 45.0,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-13.xls",
+       "loc": "XBRL xls section 300200, row(s) 80",
+       "pdf": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "pages": "8,42",
+       "label": "Short term borrowings",
+       "orig": 45.0,
+       "note": "",
+       "trace": "ocr_statement",
+       "review": "confirmed (p.8,42 of 2024_Annual_filed2025-03-18.pdf)"
+      },
+      "FY2024": {
+       "v": 0.0,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-13.xls",
+       "loc": "XBRL xls section 300200, row(s) 80",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "8",
+       "label": "Short term borrowings",
+       "orig": 0.0,
+       "note": "",
+       "trace": "too_small",
+       "review": "confirmed (p.8 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "FY2025": {
+       "v": 0.0,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "loc": "PDF p.8,12",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "8,12",
+       "label": "No borrowings on the statement of financial position (no loans line at 31 Dec 2025)",
+       "orig": 0.0,
+       "note": "OVERRIDE: DEBT missing in facts.csv. No loan or Murabaha borrowing line on the balance sheet and no drawings or repayments in 2025 (financing cash flow p12); borrowings are nil. A SAR 200m Sharia-compliant facility approved on 16 Oct 2025 was undrawn (2025 Q3 interim note 22).",
+       "trace": "pdf_override_page",
+       "review": "confirmed (p.8,12 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "9M2025": {
+       "v": 0.0,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Q3_filed2025-11-02.pdf",
+       "loc": "PDF p.4,8",
+       "pdf": "4165_ALMAJED_OUD/2025_Q3_filed2025-11-02.pdf",
+       "pages": "4,8",
+       "label": "No borrowings on the statement of financial position (no loans line at 30 Sep 2025)",
+       "orig": 0.0,
+       "note": "OVERRIDE: DEBT missing in facts.csv. No loan or Murabaha borrowing line on the 30 Sep 2025 balance sheet and no drawings or repayments in the nine months (financing cash flow p8); borrowings are nil.",
+       "trace": "pdf_override_page",
+       "review": "confirmed (p.4,8 of 2025_Q3_filed2025-11-02.pdf)"
+      },
+      "9M2026": {
+       "v": 0.0,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "loc": "PDF p.4,8",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "4,8",
+       "label": "No borrowings on the statement of financial position (no loans line at 30 Sep 2026)",
+       "orig": 0.0,
+       "note": "OVERRIDE: DEBT missing in facts.csv. No loan or Murabaha borrowing line on the 30 Sep 2026 balance sheet and no drawings or repayments in the nine months (financing cash flow p8: lease payments and dividends only); borrowings are nil.",
+       "trace": "pdf_override_page",
+       "review": "confirmed (p.4,8 of 2026_Q3_filed2026-11-07.pdf)"
+      }
+     },
+     "LEASE_PAY": {
+      "FY2022": {
+       "v": 63.372,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "loc": "PDF p.8",
+       "pdf": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "pages": "8",
+       "label": "Lease liabilities paid (63,372,144)",
+       "orig": 63.372,
+       "note": "OVERRIDE: Lease payments in financing activities read from the cash-flow statement: Lease liabilities paid (63,372,144). Lease interest is inside the financing lease line, not in operating cash flow, so it is deducted once here. 2022 comparative column in SAR, financing total ties; there is no interest paid line in operating, and the lease line is the full payment including interest as in later notes 6.2.",
+       "trace": "pdf_override_page",
+       "review": "confirmed (p.8 of 2023_Annual_filed2024-10-01.pdf)"
+      },
+      "FY2023": {
+       "v": 83.924,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "loc": "PDF p.11",
+       "pdf": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "pages": "11",
+       "label": "Lease liabilities paid (83,923,506)",
+       "orig": 83.924,
+       "note": "OVERRIDE: Lease payments in financing activities read from the cash-flow statement: Lease liabilities paid (83,923,506). Lease interest is inside the financing lease line, not in operating cash flow, so it is deducted once here. 2023 comparative column in SAR from OCR, financing total ties; the lease line is the full payment including interest, with no interest paid line in operating. (XBRL value was 83.9235)",
+       "trace": "pdf_override_page",
+       "review": "confirmed (p.11 of 2024_Annual_filed2025-03-18.pdf)"
+      },
+      "FY2024": {
+       "v": 95.959,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "loc": "PDF p.11",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "11",
+       "label": "Lease liabilities paid (95,958,563)",
+       "orig": 95.959,
+       "note": "OVERRIDE: Lease payments in financing activities read from the cash-flow statement: Lease liabilities paid (95,958,563). Lease interest is inside the financing lease line, not in operating cash flow, so it is deducted once here. 2024 comparative column in SAR; note 6.2 shows this equals total lease payments including lease interest of 12,016,803, and no interest is paid in operating. (XBRL value was 95.9586)",
+       "trace": "pdf_override_page",
+       "review": "confirmed (p.11 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "FY2025": {
+       "v": 103.903,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "loc": "PDF p.11",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "11",
+       "label": "Lease liabilities paid (103,903,243)",
+       "orig": 103.903,
+       "note": "OVERRIDE: Lease payments in financing activities read from the cash-flow statement: Lease liabilities paid (103,903,243). Lease interest is inside the financing lease line, not in operating cash flow, so it is deducted once here. Statement in SAR, financing total ties; note 6.2 shows this equals total lease payments including lease interest of 13,865,211, and no interest is paid in operating. (XBRL value was 103.9032)",
+       "trace": "pdf_override_page",
+       "review": "confirmed (p.11 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "9M2025": {
+       "v": 82.6287,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300700, row(s) 212",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "8",
+       "label": "Repayments of finance lease liabilities",
+       "orig": 82.6287,
+       "note": "",
+       "trace": "text_statement",
+       "review": ""
+      },
+      "9M2026": {
+       "v": 103.9413,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300700, row(s) 212",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "8",
+       "label": "Repayments of finance lease liabilities",
+       "orig": 103.9413,
+       "note": "",
+       "trace": "text_statement",
+       "review": ""
+      }
+     },
+     "EQ_ATTR": {
+      "FY2021": {
+       "v": 289.977699,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2022_Annual_filed2024-10-01.pdf",
+       "loc": "PDF p.5,7",
+       "pdf": "4165_ALMAJED_OUD/2022_Annual_filed2024-10-01.pdf",
+       "pages": "5,7",
+       "label": "Total Equity (no non-controlling interests; the company had no subsidiaries)",
+       "orig": null,
+       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds 31 Dec 2021 (opening balance sheet). Read from the 2021 comparative column of the FY2022 annual PDF (latest filing presenting it; the FY2021 annual itself is not in the archive).",
+       "trace": "pdf_override_confirmed",
+       "review": ""
+      },
+      "FY2022": {
+       "v": 317.756888,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "loc": "PDF p.5,7",
+       "pdf": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "pages": "5,7",
+       "label": "Total Equity (no non-controlling interests)",
+       "orig": 317.756888,
+       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds FY2022 (the FY2022 and FY2023 annuals and the 2024 Q1 interim were filed as PDF only with the October 2024 listing; the first XBRL file is the 2024 Q2 interim). Read from the FY2022 comparative column of the FY2023 annual PDF, the latest filing presenting FY2022.",
+       "trace": "pdf_override_confirmed",
+       "review": ""
+      },
+      "FY2023": {
+       "v": 377.260776,
+       "prov": "R",
+       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "loc": "PDF p.8,53",
+       "pdf": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "pages": "8,53",
+       "label": "Total Equity (31 December 2023, Restated; no non-controlling interests)",
+       "orig": 427.260776,
+       "note": "OVERRIDE: Value already right but flagged D in facts.csv: restated in the FY2024 annual (note 34, p53) for the SAR 50,000,000 dividend approved on 28 Dec 2023; originally 427,260,776 (FY2023 annual p5); -11.7%, so R. FY2024 annual is scanned: value read from the OCR cache and checked on the page image and against the printed totals. (XBRL value was 377.2608)",
+       "trace": "pdf_override_page",
+       "review": "confirmed (p.8,53 of 2024_Annual_filed2025-03-18.pdf)"
+      },
+      "FY2024": {
+       "v": 468.1885,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "XBRL xls section 300200, row(s) 103",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "8",
+       "label": "Equity attributable to owners of parent",
+       "orig": 468.1885,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.8 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "FY2025": {
+       "v": 584.254,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300200, row(s) 100",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "8",
+       "label": "Equity attributable to owners of parent",
+       "orig": 584.254,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.8 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "9M2025": {
+       "v": 541.9205,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300200, row(s) 100",
+       "pdf": "4165_ALMAJED_OUD/2025_Q3_filed2025-11-02.pdf",
+       "pages": "4",
+       "label": "Equity attributable to owners of parent",
+       "orig": 541.9205,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.4 of 2025_Q3_filed2025-11-02.pdf)"
+      },
+      "9M2026": {
+       "v": 663.5573,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300200, row(s) 100",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "4",
+       "label": "Equity attributable to owners of parent",
+       "orig": 663.5573,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.4 of 2026_Q3_filed2026-11-07.pdf)"
+      }
+     },
+     "NET_DEBT": {
+      "FY2021": {
+       "v": 165.758651,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2022_Annual_filed2024-10-01.pdf",
+       "loc": "DEBT + LEASE_LIAB - CASH",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      },
+      "FY2022": {
+       "v": 204.864316,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "loc": "DEBT + LEASE_LIAB - CASH",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      },
+      "FY2023": {
+       "v": 209.4545,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-13.xls",
+       "loc": "DEBT + LEASE_LIAB - CASH",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      },
+      "FY2024": {
+       "v": 193.5384,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-13.xls | 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "DEBT + LEASE_LIAB - CASH",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      },
+      "FY2025": {
+       "v": -27.0957,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf | 4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "DEBT + LEASE_LIAB - CASH",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      },
+      "9M2025": {
+       "v": 9.6205,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2025_Q3_filed2025-11-02.pdf | 4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "DEBT + LEASE_LIAB - CASH",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      },
+      "9M2026": {
+       "v": -163.0827,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf | 4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "DEBT + LEASE_LIAB - CASH",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      }
+     },
+     "GP": {
+      "FY2022": {
+       "v": 377.425398,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "loc": "PDF p.6",
+       "pdf": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "pages": "6",
+       "label": "Gross Profit",
+       "orig": 377.425398,
+       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds FY2022 (the FY2022 and FY2023 annuals and the 2024 Q1 interim were filed as PDF only with the October 2024 listing; the first XBRL file is the 2024 Q2 interim). Read from the FY2022 comparative column of the FY2023 annual PDF, the latest filing presenting FY2022.",
+       "trace": "pdf_override_confirmed",
+       "review": ""
+      },
+      "FY2023": {
+       "v": 512.8673,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-13.xls",
+       "loc": "XBRL xls section 300400, row(s) 119",
+       "pdf": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "pages": "9,54",
+       "label": "Gross profit (loss)",
+       "orig": 510.63952,
+       "note": "",
+       "trace": "not_found",
+       "review": "confirmed (p.9,54 of 2024_Annual_filed2025-03-18.pdf)"
+      },
+      "FY2024": {
+       "v": 609.6955,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "XBRL xls section 300400, row(s) 117",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "9",
+       "label": "Gross profit (loss)",
+       "orig": 609.6955,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.9 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "FY2025": {
+       "v": 723.2519,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "XBRL xls section 300400, row(s) 117",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "9",
+       "label": "Gross profit (loss)",
+       "orig": 723.2519,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.9 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "9M2025": {
+       "v": 587.4928,
+       "prov": "R",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300400, row(s) 114",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "5,19",
+       "label": "Gross profit (loss)",
+       "orig": 561.019856,
+       "note": "Restatement/reclassification note: Reclassified in the 2026 Q3 interim (note 22, reclassification of comparative figures): the group reassessed 'certain costs related to operating activities' and moved 26,472,903 of them from cost of revenue to selling and marketing expenses for the nine months to 30 September 2025 (third quarter 2025: 10,284,373), to improve presentation and match the presentation of the current period. Cost of revenue falls from 290,252,049 to 263,779,146 and selling and marketing rises from 328,967,494 to 355,440,397; gross profit therefore rises from 561,019,856 to 587,492,759 (gross margin 65.9% to 69.0%); no effect on net profit, total equity or cash flows. FY2022-FY2025 annual figures are not re-presented. [4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf p.19]",
+       "trace": "text_statement",
+       "review": "confirmed (p.5,19 of 2026_Q3_filed2026-11-07.pdf)"
+      },
+      "9M2026": {
+       "v": 654.2511,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300400, row(s) 114",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "5",
+       "label": "Gross profit (loss)",
+       "orig": 654.2511,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.5 of 2026_Q3_filed2026-11-07.pdf)"
+      }
+     },
+     "EBITDA_U": {
+      "FY2022": {
+       "v": 226.149508,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "loc": "EBITDA_C less identified one-off gains / plus one-off losses in operating income (O-4165-01, O-4165-02, O-4165-03)",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      },
+      "FY2023": {
+       "v": 275.907459,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-13.xls | 4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "loc": "EBITDA_C less identified one-off gains / plus one-off losses in operating income (O-4165-04, O-4165-05, O-4165-06, O-4165-07)",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      },
+      "FY2024": {
+       "v": 303.927161,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf | 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "EBITDA_C less identified one-off gains / plus one-off losses in operating income (O-4165-08, O-4165-09, O-4165-10, O-4165-11, O-4165-12)",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      },
+      "FY2025": {
+       "v": 370.51283,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf | 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "EBITDA_C less identified one-off gains / plus one-off losses in operating income (O-4165-13, O-4165-14, O-4165-15)",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      },
+      "9M2025": {
+       "v": 291.608659,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf | 4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "EBITDA_C less identified one-off gains / plus one-off losses in operating income (O-4165-16, O-4165-17, O-4165-18)",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      },
+      "9M2026": {
+       "v": 309.300087,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf | 4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "EBITDA_C less identified one-off gains / plus one-off losses in operating income (O-4165-19, O-4165-20, O-4165-21)",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      }
+     },
+     "OPINC": {
+      "FY2022": {
+       "v": 140.577253,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "loc": "PBT + finance costs - finance income - share of results of JVs/associates",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      },
+      "FY2023": {
+       "v": 169.1609,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-13.xls",
+       "loc": "PBT + finance costs - finance income - share of results of JVs/associates",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      },
+      "FY2024": {
+       "v": 179.459525,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf | 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "PBT + finance costs - finance income - share of results of JVs/associates",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      },
+      "FY2025": {
+       "v": 240.813728,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf | 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "PBT + finance costs - finance income - share of results of JVs/associates",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      },
+      "9M2025": {
+       "v": 194.469833,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf | 4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "PBT + finance costs - finance income - share of results of JVs/associates",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      },
+      "9M2026": {
+       "v": 197.05567,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf | 4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "PBT + finance costs - finance income - share of results of JVs/associates",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_ok",
+       "review": ""
+      }
+     },
+     "DA_CF": {
+      "FY2022": {
+       "v": 84.6712,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "loc": "PDF p.8",
+       "pdf": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "pages": "8",
+       "label": "Depreciation of property and equipment 23,210,027 + Amortization of Right-of-use Assets 60,739,893 + Amortization of intangible assets 721,280",
+       "orig": 84.6712,
+       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds FY2022 (the FY2022 and FY2023 annuals and the 2024 Q1 interim were filed as PDF only with the October 2024 listing; the first XBRL file is the 2024 Q2 interim). Read from the FY2022 comparative column of the FY2023 annual PDF, the latest filing presenting FY2022. All depreciation and amortisation add-backs, including right-of-use assets.",
+       "trace": "pdf_override_page",
+       "review": "confirmed_components (p.8 of 2023_Annual_filed2024-10-01.pdf)"
+      },
+      "FY2023": {
+       "v": 106.510196,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "loc": "PDF p.11",
+       "pdf": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "pages": "11",
+       "label": "Depreciation of Property, Plant and Equipment 28,360,967 + Amortization of Right-of-use Assets 77,287,771 + Amortization of intangible assets 861,458",
+       "orig": 106.510196,
+       "note": "OVERRIDE: XBRL value 29.2224 held only PP&E depreciation and intangible amortisation and missed the right-of-use amortisation (77,287,771). Same three lines in the FY2023 annual p8. FY2024 annual is scanned: value read from the OCR cache and checked on the page image and against the printed totals. (XBRL value was 29.2224)",
+       "trace": "pdf_override_page",
+       "review": "confirmed_components (p.11 of 2024_Annual_filed2025-03-18.pdf)"
+      },
+      "FY2024": {
+       "v": 120.013635,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "loc": "PDF p.11",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "11",
+       "label": "Depreciation of Property, Plant and Equipment 33,513,732 + Amortization of Right-of-use Assets 86,074,146 + Amortization of intangible assets 425,757",
+       "orig": 120.013635,
+       "note": "OVERRIDE: XBRL value 33.9395 held only PP&E depreciation and intangible amortisation and missed the right-of-use amortisation (86,074,146). (XBRL value was 33.9395)",
+       "trace": "pdf_override_page",
+       "review": "confirmed_components (p.11 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "FY2025": {
+       "v": 131.78451,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "loc": "PDF p.11",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "11",
+       "label": "Depreciation of Property, Plant and Equipment 33,582,391 + Depreciation of Investment properties 9,835 + Amortization of Right-of-use Assets 97,863,099 + Amortization of intangible assets 329,185",
+       "orig": 131.78451,
+       "note": "OVERRIDE: XBRL value 33.9116 held only PP&E depreciation and intangible amortisation and missed the right-of-use amortisation (97,863,099) and investment-property depreciation (9,835). (XBRL value was 33.9116)",
+       "trace": "pdf_override_page",
+       "review": "confirmed_components (p.11 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "9M2025": {
+       "v": 98.566786,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "loc": "PDF p.7",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "7",
+       "label": "Depreciation of property, plant and equipment 25,282,967 + Depreciation of investment properties 4,918 + Amortization of right-of-use assets 73,031,941 + Amortization of intangible Assets 246,960",
+       "orig": 98.566786,
+       "note": "OVERRIDE: XBRL value 25.5299 held only PP&E depreciation and intangible amortisation and missed the right-of-use amortisation (73,031,941) and investment-property depreciation (4,918). Same lines in the 2025 Q3 interim p7. (XBRL value was 25.5299)",
+       "trace": "pdf_override_page",
+       "review": "confirmed_components (p.7 of 2026_Q3_filed2026-11-07.pdf)"
+      },
+      "9M2026": {
+       "v": 113.434499,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "loc": "PDF p.7",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "7",
+       "label": "Depreciation of property, plant and equipment 25,984,085 + Depreciation of investment properties 14,752 + Amortization of right-of-use assets 87,197,207 + Amortization of intangible Assets 238,455",
+       "orig": 113.434499,
+       "note": "OVERRIDE: XBRL value 26.2225 held only PP&E depreciation and intangible amortisation and missed the right-of-use amortisation (87,197,207) and investment-property depreciation (14,752). (XBRL value was 26.2225)",
+       "trace": "pdf_override_page",
+       "review": "confirmed_components (p.7 of 2026_Q3_filed2026-11-07.pdf)"
+      }
+     },
+     "FCF_AL": {
+      "FY2022": {
+       "v": 113.926844,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "loc": "CFO - capex - lease cash flows classified in financing",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_rule",
+       "review": ""
+      },
+      "FY2023": {
+       "v": 27.16,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-13.xls | 4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "loc": "CFO - capex - lease cash flows classified in financing",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_rule",
+       "review": ""
+      },
+      "FY2024": {
+       "v": 81.6899,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf | 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "CFO - capex - lease cash flows classified in financing",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_rule",
+       "review": ""
+      },
+      "FY2025": {
+       "v": 300.0376,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf | 4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "CFO - capex - lease cash flows classified in financing",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_rule",
+       "review": ""
+      },
+      "9M2025": {
+       "v": 265.8792,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "CFO - capex - lease cash flows classified in financing",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_rule",
+       "review": ""
+      },
+      "9M2026": {
+       "v": 243.1745,
+       "prov": "C",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "CFO - capex - lease cash flows classified in financing",
+       "pdf": "",
+       "pages": "",
+       "label": "",
+       "orig": null,
+       "note": "",
+       "trace": "calculated_rule",
+       "review": ""
+      }
+     },
+     "REV": {
+      "FY2022": {
+       "v": 588.38274,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "loc": "PDF p.6,36",
+       "pdf": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "pages": "6,36",
+       "label": "Revenue (total; segment note 31: domestic 562,759,519 + GCC 25,623,221)",
+       "orig": 588.38274,
+       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds FY2022 (the FY2022 and FY2023 annuals and the 2024 Q1 interim were filed as PDF only with the October 2024 listing; the first XBRL file is the 2024 Q2 interim). Read from the FY2022 comparative column of the FY2023 annual PDF, the latest filing presenting FY2022.",
+       "trace": "pdf_override_confirmed",
+       "review": ""
+      },
+      "FY2023": {
+       "v": 772.457166,
+       "prov": "R",
+       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "loc": "PDF p.9,53,54",
+       "pdf": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "pages": "9,54",
+       "label": "Revenue (Reclassified; note 33 segment: KSA 692,254,651 + GCC 80,202,515)",
+       "orig": 767.023097,
+       "note": "OVERRIDE: Value already right but flagged D in facts.csv: the FY2024 annual reclassified FY2023 (note 35, p54): revenue previously 767,023,097 (FY2023 annual p6) + 5,434,069 ('revenue from operating for others', earlier in other income, moved into revenue); +0.71%, so R. FY2024 annual is scanned: value read from the OCR cache and checked on the page image and against the printed totals. (XBRL value was 772.4572)",
+       "trace": "pdf_override_page",
+       "review": "confirmed (p.9,54 of 2024_Annual_filed2025-03-18.pdf)"
+      },
+      "FY2024": {
+       "v": 926.002,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "XBRL xls section 300400, row(s) 115",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "9,45",
+       "label": "Revenue",
+       "orig": 926.002,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.9,45 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "FY2025": {
+       "v": 1103.5022,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "XBRL xls section 300400, row(s) 115",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "9,45",
+       "label": "Revenue",
+       "orig": 1103.5022,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.9,45 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "9M2025": {
+       "v": 851.2719,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300400, row(s) 112",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "5,17",
+       "label": "Revenue",
+       "orig": 851.2719,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.5,17 of 2026_Q3_filed2026-11-07.pdf)"
+      },
+      "9M2026": {
+       "v": 948.5993,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300400, row(s) 112",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "5,17",
+       "label": "Revenue",
+       "orig": 948.5993,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.5,17 of 2026_Q3_filed2026-11-07.pdf)"
+      }
+     },
+     "LEASE_LIAB": {
+      "FY2021": {
+       "v": 172.748121,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2022_Annual_filed2024-10-01.pdf",
+       "loc": "PDF p.5,34",
+       "pdf": "4165_ALMAJED_OUD/2022_Annual_filed2024-10-01.pdf",
+       "pages": "25",
+       "label": "Lease Liabilities (non-current) 127,001,922 + Current portion of lease liabilities 45,746,199",
+       "orig": null,
+       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds 31 Dec 2021 (opening balance sheet). Read from the 2021 comparative column of the FY2022 annual PDF (latest filing presenting it; the FY2021 annual itself is not in the archive).",
+       "trace": "pdf_override_confirmed",
+       "review": ""
+      },
+      "FY2022": {
+       "v": 227.622001,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "loc": "PDF p.5,35",
+       "pdf": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "pages": "5,35",
+       "label": "Lease Liabilities (non-current) 159,962,290 + Current portion of lease liabilities 67,659,711",
+       "orig": 227.622001,
+       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds FY2022 (the FY2022 and FY2023 annuals and the 2024 Q1 interim were filed as PDF only with the October 2024 listing; the first XBRL file is the 2024 Q2 interim). Read from the FY2022 comparative column of the FY2023 annual PDF, the latest filing presenting FY2022.",
+       "trace": "pdf_override_confirmed",
+       "review": ""
+      },
+      "FY2023": {
+       "v": 218.5243,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-13.xls",
+       "loc": "XBRL xls section 300200, row(s) 91,83",
+       "pdf": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "pages": "8,36",
+       "label": "Finance leases, non-current + Finance lease, current",
+       "orig": 218.5243,
+       "note": "",
+       "trace": "later_filing",
+       "review": "confirmed (p.8,36 of 2024_Annual_filed2025-03-18.pdf)"
+      },
+      "FY2024": {
+       "v": 223.1875,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "XBRL xls section 300200, row(s) 90,83",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "8,37",
+       "label": "Finance leases, non-current + Finance lease, current",
+       "orig": 223.1875,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.8,37 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "FY2025": {
+       "v": 206.6592,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300200, row(s) 87,80",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "8,37",
+       "label": "Finance leases, non-current + Finance lease, current",
+       "orig": 206.6592,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.8,37 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "9M2025": {
+       "v": 206.5698,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300200, row(s) 87,80",
+       "pdf": "4165_ALMAJED_OUD/2025_Q3_filed2025-11-02.pdf",
+       "pages": "4",
+       "label": "Finance leases, non-current + Finance lease, current",
+       "orig": 206.5698,
+       "note": "",
+       "trace": "components_found",
+       "review": "confirmed (p.4 of 2025_Q3_filed2025-11-02.pdf)"
+      },
+      "9M2026": {
+       "v": 222.0086,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300200, row(s) 87,80",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "4",
+       "label": "Finance leases, non-current + Finance lease, current",
+       "orig": 222.0086,
+       "note": "",
+       "trace": "components_found",
+       "review": "confirmed (p.4 of 2026_Q3_filed2026-11-07.pdf)"
+      }
+     },
+     "NI_ATTR": {
+      "FY2022": {
+       "v": 125.346716,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "loc": "PDF p.6,34",
+       "pdf": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "pages": "6,34",
+       "label": "Net profit for the year; note 25 (EPS): profit for the year attributable to the shareholders of the company 125,346,716",
+       "orig": 125.346716,
+       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds FY2022 (the FY2022 and FY2023 annuals and the 2024 Q1 interim were filed as PDF only with the October 2024 listing; the first XBRL file is the 2024 Q2 interim). Read from the FY2022 comparative column of the FY2023 annual PDF, the latest filing presenting FY2022. Stand-alone company with no subsidiaries: all profit is attributable to shareholders.",
+       "trace": "pdf_override_confirmed",
+       "review": ""
+      },
+      "FY2023": {
+       "v": 148.6773,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-13.xls",
+       "loc": "XBRL xls section 300400, row(s) 134",
+       "pdf": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "pages": "9,46",
+       "label": "Profit (loss), attributable to equity holders of parent company",
+       "orig": 148.6773,
+       "note": "",
+       "trace": "ocr_other",
+       "review": "confirmed (p.9,46 of 2024_Annual_filed2025-03-18.pdf)"
+      },
+      "FY2024": {
+       "v": 156.9585,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "XBRL xls section 300400, row(s) 132",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "9,47",
+       "label": "Profit (loss), attributable to equity holders of parent company",
+       "orig": 156.9585,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.9,47 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "FY2025": {
+       "v": 217.6055,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "XBRL xls section 300400, row(s) 132",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "9,47",
+       "label": "Profit (loss), attributable to equity holders of parent company",
+       "orig": 217.6055,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.9,47 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "9M2025": {
+       "v": 175.3378,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300400, row(s) 129",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "5,17",
+       "label": "Profit (loss), attributable to equity holders of parent company",
+       "orig": 175.3378,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.5,17 of 2026_Q3_filed2026-11-07.pdf)"
+      },
+      "9M2026": {
+       "v": 182.2048,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300400, row(s) 129",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "5,17",
+       "label": "Profit (loss), attributable to equity holders of parent company",
+       "orig": 182.2048,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.5,17 of 2026_Q3_filed2026-11-07.pdf)"
+      }
+     },
+     "CASH": {
+      "FY2021": {
+       "v": 6.98947,
+       "prov": "R",
+       "src": "4165_ALMAJED_OUD/2022_Annual_filed2024-10-01.pdf",
+       "loc": "PDF p.5,8,35",
+       "pdf": "4165_ALMAJED_OUD/2022_Annual_filed2024-10-01.pdf",
+       "pages": "5,8,35",
+       "label": "Cash at banks (= cash and cash equivalents at the end of the year in the cash flow statement)",
+       "orig": null,
+       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds 31 Dec 2021 (opening balance sheet). Read from the 2021 comparative column of the FY2022 annual PDF (latest filing presenting it; the FY2021 annual itself is not in the archive). Reclassified in the FY2022 annual (note 28, p35): cash at banks as previously reported 7,385,930, less 396,460 reclassified (to prepayments and payables); -5.4%, so R.",
+       "trace": "pdf_override_confirmed",
+       "review": ""
+      },
+      "FY2022": {
+       "v": 22.757685,
+       "prov": "R",
+       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "loc": "PDF p.5,29,37",
+       "pdf": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "pages": "5,29,37",
+       "label": "Cash and Cash Equivalents (note 13: cash in branches 3,500,138 + cash at banks 19,257,547)",
+       "orig": 21.879717,
+       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds FY2022 (the FY2022 and FY2023 annuals and the 2024 Q1 interim were filed as PDF only with the October 2024 listing; the first XBRL file is the 2024 Q2 interim). Read from the FY2022 comparative column of the FY2023 annual PDF, the latest filing presenting FY2022. Reclassified in the FY2023 annual (note 32, p37): 877,968 moved from prepayments into cash; originally 'Cash at banks' 21,879,717 (FY2022 annual p5); +4.0%, so R.",
+       "trace": "pdf_override_confirmed",
+       "review": ""
+      },
+      "FY2023": {
+       "v": 54.0698,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-13.xls",
+       "loc": "XBRL xls section 300200, row(s) 63",
+       "pdf": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "pages": "8,41",
+       "label": "Bank balances and cash",
+       "orig": 54.0698,
+       "note": "",
+       "trace": "ocr_statement",
+       "review": "confirmed (p.8,41 of 2024_Annual_filed2025-03-18.pdf)"
+      },
+      "FY2024": {
+       "v": 29.6491,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "XBRL xls section 300200, row(s) 64",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "8,42",
+       "label": "Bank balances and cash",
+       "orig": 29.6491,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.8,42 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "FY2025": {
+       "v": 233.7549,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300200, row(s) 61",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "8,42",
+       "label": "Bank balances and cash",
+       "orig": 233.7549,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.8,42 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "9M2025": {
+       "v": 196.9493,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300200, row(s) 61",
+       "pdf": "4165_ALMAJED_OUD/2025_Q3_filed2025-11-02.pdf",
+       "pages": "4,14",
+       "label": "Bank balances and cash",
+       "orig": 196.9493,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.4,14 of 2025_Q3_filed2025-11-02.pdf)"
+      },
+      "9M2026": {
+       "v": 385.0913,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300200, row(s) 61",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "4,14",
+       "label": "Bank balances and cash",
+       "orig": 385.0913,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.4,14 of 2026_Q3_filed2026-11-07.pdf)"
+      }
+     },
+     "TA": {
+      "FY2021": {
+       "v": 498.805882,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2022_Annual_filed2024-10-01.pdf",
+       "loc": "PDF p.5",
+       "pdf": "4165_ALMAJED_OUD/2022_Annual_filed2024-10-01.pdf",
+       "pages": "5",
+       "label": "Total Assets",
+       "orig": null,
+       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds 31 Dec 2021 (opening balance sheet). Read from the 2021 comparative column of the FY2022 annual PDF (latest filing presenting it; the FY2021 annual itself is not in the archive).",
+       "trace": "pdf_override_confirmed",
+       "review": ""
+      },
+      "FY2022": {
+       "v": 633.029253,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "loc": "PDF p.5",
+       "pdf": "4165_ALMAJED_OUD/2023_Annual_filed2024-10-01.pdf",
+       "pages": "5",
+       "label": "Total Assets",
+       "orig": 633.029253,
+       "note": "OVERRIDE: Missing in facts.csv: no XBRL file in the archive holds FY2022 (the FY2022 and FY2023 annuals and the 2024 Q1 interim were filed as PDF only with the October 2024 listing; the first XBRL file is the 2024 Q2 interim). Read from the FY2022 comparative column of the FY2023 annual PDF, the latest filing presenting FY2022.",
+       "trace": "pdf_override_confirmed",
+       "review": ""
+      },
+      "FY2023": {
+       "v": 769.8126,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-13.xls",
+       "loc": "XBRL xls section 300200, row(s) 76",
+       "pdf": "4165_ALMAJED_OUD/2024_Annual_filed2025-03-18.pdf",
+       "pages": "8,53",
+       "label": "Total assets",
+       "orig": 771.754191,
+       "note": "",
+       "trace": "later_filing",
+       "review": "confirmed (p.8,53 of 2024_Annual_filed2025-03-18.pdf)"
+      },
+      "FY2024": {
+       "v": 793.7335,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.xls",
+       "loc": "XBRL xls section 300200, row(s) 77",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "8",
+       "label": "Total assets",
+       "orig": 793.7335,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.8 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "FY2025": {
+       "v": 905.9235,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300200, row(s) 74",
+       "pdf": "4165_ALMAJED_OUD/2025_Annual_filed2026-02-11.pdf",
+       "pages": "8",
+       "label": "Total assets",
+       "orig": 905.9235,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.8 of 2025_Annual_filed2026-02-11.pdf)"
+      },
+      "9M2025": {
+       "v": 899.0498,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300200, row(s) 74",
+       "pdf": "4165_ALMAJED_OUD/2025_Q3_filed2025-11-02.pdf",
+       "pages": "4",
+       "label": "Total assets",
+       "orig": 899.0498,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.4 of 2025_Q3_filed2025-11-02.pdf)"
+      },
+      "9M2026": {
+       "v": 1150.0609,
+       "prov": "D",
+       "src": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.xls",
+       "loc": "XBRL xls section 300200, row(s) 74",
+       "pdf": "4165_ALMAJED_OUD/2026_Q3_filed2026-11-07.pdf",
+       "pages": "4",
+       "label": "Total assets",
+       "orig": 1150.0609,
+       "note": "",
+       "trace": "text_statement",
+       "review": "confirmed (p.4 of 2026_Q3_filed2026-11-07.pdf)"
+      }
+     }
+    },
+    "growth": {
+     "REV": {
+      "FY2023/FY2022": 0.3128481063193662,
+      "FY2024/FY2023": 0.19877456091850143,
+      "FY2025/FY2024": 0.19168446720417442,
+      "9M2026/9M2025": 0.11433174288966907,
+      "CAGR_2022_2025": 0.23321204996489664
+     },
+     "GP": {
+      "FY2023/FY2022": 0.358857413194011,
+      "FY2024/FY2023": 0.18879776503590695,
+      "FY2025/FY2024": 0.1862510056249389,
+      "9M2026/9M2025": 0.11363254153923252,
+      "CAGR_2022_2025": 0.24208929985645478
+     },
+     "OPINC": {
+      "FY2023/FY2022": 0.20333052745026947,
+      "FY2024/FY2023": 0.060880646768845637,
+      "FY2025/FY2024": 0.3418832352308967,
+      "9M2026/9M2025": 0.013296854119271062,
+      "CAGR_2022_2025": 0.19652578708470902
+     },
+     "EBITDA_C": {
+      "FY2023/FY2022": 0.2238534486183572,
+      "FY2024/FY2023": 0.08634225475709667,
+      "FY2025/FY2024": 0.24417907100589575,
+      "9M2026/9M2025": 0.05956098613054239,
+      "CAGR_2022_2025": 0.18265932364871595
+     },
+     "EBITDA_U": {
+      "FY2023/FY2022": 0.22002237121824741,
+      "FY2024/FY2023": 0.10155471005225714,
+      "FY2025/FY2024": 0.2190842989514845,
+      "9M2026/9M2025": 0.06066839050893891,
+      "CAGR_2022_2025": 0.178878918192658
+     },
+     "NI_ATTR": {
+      "FY2023/FY2022": 0.186128402438561,
+      "FY2024/FY2023": 0.05569915515011359,
+      "FY2025/FY2024": 0.38638875881204293,
+      "9M2026/9M2025": 0.03916440151524658,
+      "CAGR_2022_2025": 0.20185563101805726
+     },
+     "CFO": {
+      "FY2023/FY2022": -0.2852134279584313,
+      "FY2024/FY2023": 0.30336300061319466,
+      "FY2025/FY2024": 0.9877600452159931,
+      "9M2026/9M2025": 0.013982036688346744,
+      "CAGR_2022_2025": 0.22801001903594775
+     },
+     "CAPEX": {
+      "FY2023/FY2022": -0.022345073511860658,
+      "FY2024/FY2023": -0.26141108785532374,
+      "FY2025/FY2024": -0.19455806053837754,
+      "9M2026/9M2025": 0.2582905676270102,
+      "CAGR_2022_2025": -0.1652798986474332
+     },
+     "FCF": {
+      "FY2023/FY2022": -0.37346461209865534,
+      "FY2024/FY2023": 0.5992303121961757,
+      "FY2025/FY2024": 1.2738142482165666,
+      "9M2026/9M2025": -0.00399445751444949,
+      "CAGR_2022_2025": 0.3158423726890407
+     },
+     "LEASE_PAY": {
+      "FY2023/FY2022": 0.3243072650381873,
+      "FY2024/FY2023": 0.14340355559792184,
+      "FY2025/FY2024": 0.08278535624589667,
+      "9M2026/9M2025": 0.25793217126736834,
+      "CAGR_2022_2025": 0.17917127532636146
+     },
+     "FCF_AL": {
+      "FY2023/FY2022": -0.7616014009832486,
+      "FY2024/FY2023": 2.0077282768777613,
+      "FY2025/FY2024": 2.672884897643405,
+      "9M2026/9M2025": -0.08539479583209231,
+      "CAGR_2022_2025": 0.3809666970103196
+     },
+     "DEBT": {
+      "FY2023/FY2022": "n.m.",
+      "FY2024/FY2023": -1.0,
+      "FY2025/FY2024": "n.m.",
+      "9M2026/9M2025": "n.m.",
+      "CAGR_2022_2025": "n.m."
+     },
+     "LEASE_LIAB": {
+      "FY2023/FY2022": -0.0399684606937446,
+      "FY2024/FY2023": 0.02133950320399136,
+      "FY2025/FY2024": -0.07405567068048169,
+      "9M2026/9M2025": 0.0747389018143021,
+      "CAGR_2022_2025": -0.03169203925100028
+     },
+     "CASH": {
+      "FY2023/FY2022": 1.3758919239808445,
+      "FY2024/FY2023": -0.4516513839518548,
+      "FY2025/FY2024": 6.884047070568752,
+      "9M2026/9M2025": 0.9552813845999961,
+      "CAGR_2022_2025": 1.173756434240265
+     },
+     "NET_DEBT": {
+      "FY2023/FY2022": 0.02240597137473177,
+      "FY2024/FY2023": -0.07598834114330322,
+      "FY2025/FY2024": "n.m.",
+      "9M2026/9M2025": "n.m.",
+      "CAGR_2022_2025": "n.m."
+     },
+     "TA": {
+      "FY2023/FY2022": 0.21607745037337156,
+      "FY2024/FY2023": 0.03107366650013277,
+      "FY2025/FY2024": 0.14134467047189014,
+      "9M2026/9M2025": 0.2791959911453181,
+      "CAGR_2022_2025": 0.12691004114326399
+     },
+     "EQ_ATTR": {
+      "FY2023/FY2022": 0.18726230727687643,
+      "FY2024/FY2023": 0.2410208794141906,
+      "FY2025/FY2024": 0.24790335516570794,
+      "9M2026/9M2025": 0.22445506305814256,
+      "CAGR_2022_2025": 0.22509257288310636
+     }
+    },
+    "ratios": {
+     "GP_M": {
+      "FY2022": 0.6414623889205179,
+      "FY2023": 0.6639427046237021,
+      "FY2024": 0.6584170444556277,
+      "FY2025": 0.6554150050629713,
+      "9M2025": 0.6901353139930967,
+      "9M2026": 0.6897022799827071
+     },
+     "EBITDA_M": {
+      "FY2022": 0.38282641159732184,
+      "FY2023": 0.3568755759332291,
+      "FY2024": 0.3234044418910543,
+      "FY2025": 0.3376506526221697,
+      "9M2025": 0.3442338681683255,
+      "9M2026": 0.32731435601944886
+     },
+     "EBITDA_M_U": {
+      "FY2022": 0.3843578212372443,
+      "FY2023": 0.3571815644208808,
+      "FY2024": 0.3282143677875426,
+      "FY2025": 0.33576084397475603,
+      "9M2025": 0.342556425273758,
+      "9M2026": 0.32605978836374855
+     },
+     "OP_M": {
+      "FY2022": 0.23892144252905856,
+      "FY2023": 0.2189906540397089,
+      "FY2024": 0.19380036436206405,
+      "FY2025": 0.21822677653021447,
+      "9M2025": 0.2284462026762542,
+      "9M2026": 0.20773330741441617
+     },
+     "NET_M": {
+      "FY2022": 0.2130360180177957,
+      "FY2023": 0.19247319663029702,
+      "FY2024": 0.16950125377698969,
+      "FY2025": 0.19719534768485286,
+      "9M2025": 0.20597155855843474,
+      "9M2026": 0.19207772976429563
+     },
+     "ROE": {
+      "FY2022": 0.41250479627548337,
+      "FY2023": 0.4278374714804371,
+      "FY2024": 0.3713019916288863,
+      "FY2025": 0.4135247293795148,
+      "9M2025": 0.4628881305548873,
+      "9M2026": 0.3893853715434911
+     },
+     "CAPEX_INT": {
+      "FY2022": 0.10116451750437139,
+      "FY2023": 0.07533543937632393,
+      "FY2024": 0.04641566648884128,
+      "FY2025": 0.0313716637810056,
+      "9M2025": 0.030123865242115945,
+      "9M2026": 0.03401552162224872
+     },
+     "ND_EBITDA": {
+      "FY2022": 0.9095037647161998,
+      "FY2023": 0.7597985535632652,
+      "FY2024": 0.6462629238626927,
+      "FY2025": -0.07272095580870676,
+      "9M2025": 0.024622775899554042,
+      "9M2026": -0.3939320378288692
+     }
+    }
+   }
+  },
+  "sector": {
+   "largest_by_top_line_FY2025": "4165",
+   "largest_by_profit_FY2025": "4165",
+   "all": {
+    "REV": {
+     "totals": {
+      "FY2022": {
+       "v": 588.38274,
+       "n": 1,
+       "missing": []
+      },
+      "FY2023": {
+       "v": 772.457166,
+       "n": 1,
+       "missing": []
+      },
+      "FY2024": {
+       "v": 926.002,
+       "n": 1,
+       "missing": []
+      },
+      "FY2025": {
+       "v": 1103.5022,
+       "n": 1,
+       "missing": []
+      },
+      "9M2025": {
+       "v": 851.2719,
+       "n": 1,
+       "missing": []
+      },
+      "9M2026": {
+       "v": 948.5993,
+       "n": 1,
+       "missing": []
+      }
+     },
+     "growth": {
+      "FY2023/FY2022": {
+       "growth": 0.3128481063193662,
+       "cur": 772.457166,
+       "prior": 588.38274,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.3128481063193662
+       }
+      },
+      "FY2024/FY2023": {
+       "growth": 0.19877456091850143,
+       "cur": 926.002,
+       "prior": 772.457166,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.19877456091850135
+       }
+      },
+      "FY2025/FY2024": {
+       "growth": 0.19168446720417442,
+       "cur": 1103.5022,
+       "prior": 926.002,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.19168446720417445
+       }
+      },
+      "9M2026/9M2025": {
+       "growth": 0.11433174288966907,
+       "cur": 948.5993,
+       "prior": 851.2719,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.11433174288966899
+       }
+      },
+      "CAGR_2022_2025": {
+       "cagr": 0.23321204996489664,
+       "sample": [
+        "4165"
+       ]
+      }
+     }
+    },
+    "GP": {
+     "totals": {
+      "FY2022": {
+       "v": 377.425398,
+       "n": 1,
+       "missing": []
+      },
+      "FY2023": {
+       "v": 512.8673,
+       "n": 1,
+       "missing": []
+      },
+      "FY2024": {
+       "v": 609.6955,
+       "n": 1,
+       "missing": []
+      },
+      "FY2025": {
+       "v": 723.2519,
+       "n": 1,
+       "missing": []
+      },
+      "9M2025": {
+       "v": 587.4928,
+       "n": 1,
+       "missing": []
+      },
+      "9M2026": {
+       "v": 654.2511,
+       "n": 1,
+       "missing": []
+      }
+     },
+     "growth": {
+      "FY2023/FY2022": {
+       "growth": 0.358857413194011,
+       "cur": 512.8673,
+       "prior": 377.425398,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.35885741319401093
+       }
+      },
+      "FY2024/FY2023": {
+       "growth": 0.18879776503590695,
+       "cur": 609.6955,
+       "prior": 512.8673,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.18879776503590703
+       }
+      },
+      "FY2025/FY2024": {
+       "growth": 0.1862510056249389,
+       "cur": 723.2519,
+       "prior": 609.6955,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.1862510056249389
+       }
+      },
+      "9M2026/9M2025": {
+       "growth": 0.11363254153923252,
+       "cur": 654.2511,
+       "prior": 587.4928,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.11363254153923243
+       }
+      },
+      "CAGR_2022_2025": {
+       "cagr": 0.24208929985645478,
+       "sample": [
+        "4165"
+       ]
+      }
+     }
+    },
+    "OPINC": {
+     "totals": {
+      "FY2022": {
+       "v": 140.577253,
+       "n": 1,
+       "missing": []
+      },
+      "FY2023": {
+       "v": 169.1609,
+       "n": 1,
+       "missing": []
+      },
+      "FY2024": {
+       "v": 179.459525,
+       "n": 1,
+       "missing": []
+      },
+      "FY2025": {
+       "v": 240.813728,
+       "n": 1,
+       "missing": []
+      },
+      "9M2025": {
+       "v": 194.469833,
+       "n": 1,
+       "missing": []
+      },
+      "9M2026": {
+       "v": 197.05567,
+       "n": 1,
+       "missing": []
+      }
+     },
+     "growth": {
+      "FY2023/FY2022": {
+       "growth": 0.20333052745026947,
+       "cur": 169.1609,
+       "prior": 140.577253,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.2033305274502695
+       }
+      },
+      "FY2024/FY2023": {
+       "growth": 0.060880646768845637,
+       "cur": 179.459525,
+       "prior": 169.1609,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.06088064676884561
+       }
+      },
+      "FY2025/FY2024": {
+       "growth": 0.3418832352308967,
+       "cur": 240.813728,
+       "prior": 179.459525,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.34188323523089664
+       }
+      },
+      "9M2026/9M2025": {
+       "growth": 0.013296854119271062,
+       "cur": 197.05567,
+       "prior": 194.469833,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.013296854119271024
+       }
+      },
+      "CAGR_2022_2025": {
+       "cagr": 0.19652578708470902,
+       "sample": [
+        "4165"
+       ]
+      }
+     }
+    },
+    "EBITDA_C": {
+     "totals": {
+      "FY2022": {
+       "v": 225.248453,
+       "n": 1,
+       "missing": []
+      },
+      "FY2023": {
+       "v": 275.671096,
+       "n": 1,
+       "missing": []
+      },
+      "FY2024": {
+       "v": 299.47316,
+       "n": 1,
+       "missing": []
+      },
+      "FY2025": {
+       "v": 372.598238,
+       "n": 1,
+       "missing": []
+      },
+      "9M2025": {
+       "v": 293.036619,
+       "n": 1,
+       "missing": []
+      },
+      "9M2026": {
+       "v": 310.490169,
+       "n": 1,
+       "missing": []
+      }
+     },
+     "growth": {
+      "FY2023/FY2022": {
+       "growth": 0.2238534486183572,
+       "cur": 275.671096,
+       "prior": 225.248453,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.22385344861835726
+       }
+      },
+      "FY2024/FY2023": {
+       "growth": 0.08634225475709667,
+       "cur": 299.47316,
+       "prior": 275.671096,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.08634225475709659
+       }
+      },
+      "FY2025/FY2024": {
+       "growth": 0.24417907100589575,
+       "cur": 372.598238,
+       "prior": 299.47316,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.24417907100589573
+       }
+      },
+      "9M2026/9M2025": {
+       "growth": 0.05956098613054239,
+       "cur": 310.490169,
+       "prior": 293.036619,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.0595609861305423
+       }
+      },
+      "CAGR_2022_2025": {
+       "cagr": 0.18265932364871595,
+       "sample": [
+        "4165"
+       ]
+      }
+     }
+    },
+    "EBITDA_U": {
+     "totals": {
+      "FY2022": {
+       "v": 226.149508,
+       "n": 1,
+       "missing": []
+      },
+      "FY2023": {
+       "v": 275.907459,
+       "n": 1,
+       "missing": []
+      },
+      "FY2024": {
+       "v": 303.927161,
+       "n": 1,
+       "missing": []
+      },
+      "FY2025": {
+       "v": 370.51283,
+       "n": 1,
+       "missing": []
+      },
+      "9M2025": {
+       "v": 291.608659,
+       "n": 1,
+       "missing": []
+      },
+      "9M2026": {
+       "v": 309.300087,
+       "n": 1,
+       "missing": []
+      }
+     },
+     "growth": {
+      "FY2023/FY2022": {
+       "growth": 0.22002237121824741,
+       "cur": 275.907459,
+       "prior": 226.149508,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.22002237121824744
+       }
+      },
+      "FY2024/FY2023": {
+       "growth": 0.10155471005225714,
+       "cur": 303.927161,
+       "prior": 275.907459,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.10155471005225702
+       }
+      },
+      "FY2025/FY2024": {
+       "growth": 0.2190842989514845,
+       "cur": 370.51283,
+       "prior": 303.927161,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.2190842989514846
+       }
+      },
+      "9M2026/9M2025": {
+       "growth": 0.06066839050893891,
+       "cur": 309.300087,
+       "prior": 291.608659,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.060668390508939005
+       }
+      },
+      "CAGR_2022_2025": {
+       "cagr": 0.178878918192658,
+       "sample": [
+        "4165"
+       ]
+      }
+     }
+    },
+    "NI_ATTR": {
+     "totals": {
+      "FY2022": {
+       "v": 125.346716,
+       "n": 1,
+       "missing": []
+      },
+      "FY2023": {
+       "v": 148.6773,
+       "n": 1,
+       "missing": []
+      },
+      "FY2024": {
+       "v": 156.9585,
+       "n": 1,
+       "missing": []
+      },
+      "FY2025": {
+       "v": 217.6055,
+       "n": 1,
+       "missing": []
+      },
+      "9M2025": {
+       "v": 175.3378,
+       "n": 1,
+       "missing": []
+      },
+      "9M2026": {
+       "v": 182.2048,
+       "n": 1,
+       "missing": []
+      }
+     },
+     "growth": {
+      "FY2023/FY2022": {
+       "growth": 0.186128402438561,
+       "cur": 148.6773,
+       "prior": 125.346716,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.1861284024385609
+       }
+      },
+      "FY2024/FY2023": {
+       "growth": 0.05569915515011359,
+       "cur": 156.9585,
+       "prior": 148.6773,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.055699155150113595
+       }
+      },
+      "FY2025/FY2024": {
+       "growth": 0.38638875881204293,
+       "cur": 217.6055,
+       "prior": 156.9585,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.3863887588120428
+       }
+      },
+      "9M2026/9M2025": {
+       "growth": 0.03916440151524658,
+       "cur": 182.2048,
+       "prior": 175.3378,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.03916440151524668
+       }
+      },
+      "CAGR_2022_2025": {
+       "cagr": 0.20185563101805726,
+       "sample": [
+        "4165"
+       ]
+      }
+     }
+    },
+    "CFO": {
+     "totals": {
+      "FY2022": {
+       "v": 236.8223,
+       "n": 1,
+       "missing": []
+      },
+      "FY2023": {
+       "v": 169.2774,
+       "n": 1,
+       "missing": []
+      },
+      "FY2024": {
+       "v": 220.6299,
+       "n": 1,
+       "missing": []
+      },
+      "FY2025": {
+       "v": 438.5593,
+       "n": 1,
+       "missing": []
+      },
+      "9M2025": {
+       "v": 374.1515,
+       "n": 1,
+       "missing": []
+      },
+      "9M2026": {
+       "v": 379.3829,
+       "n": 1,
+       "missing": []
+      }
+     },
+     "growth": {
+      "FY2023/FY2022": {
+       "growth": -0.2852134279584313,
+       "cur": 169.2774,
+       "prior": 236.8223,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": -0.2852134279584313
+       }
+      },
+      "FY2024/FY2023": {
+       "growth": 0.30336300061319466,
+       "cur": 220.6299,
+       "prior": 169.2774,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.3033630006131946
+       }
+      },
+      "FY2025/FY2024": {
+       "growth": 0.9877600452159931,
+       "cur": 438.5593,
+       "prior": 220.6299,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.987760045215993
+       }
+      },
+      "9M2026/9M2025": {
+       "growth": 0.013982036688346744,
+       "cur": 379.3829,
+       "prior": 374.1515,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.013982036688346853
+       }
+      },
+      "CAGR_2022_2025": {
+       "cagr": 0.22801001903594775,
+       "sample": [
+        "4165"
+       ]
+      }
+     }
+    },
+    "CAPEX": {
+     "totals": {
+      "FY2022": {
+       "v": 59.523456,
+       "n": 1,
+       "missing": []
+      },
+      "FY2023": {
+       "v": 58.1934,
+       "n": 1,
+       "missing": []
+      },
+      "FY2024": {
+       "v": 42.981,
+       "n": 1,
+       "missing": []
+      },
+      "FY2025": {
+       "v": 34.6187,
+       "n": 1,
+       "missing": []
+      },
+      "9M2025": {
+       "v": 25.6436,
+       "n": 1,
+       "missing": []
+      },
+      "9M2026": {
+       "v": 32.2671,
+       "n": 1,
+       "missing": []
+      }
+     },
+     "growth": {
+      "FY2023/FY2022": {
+       "growth": -0.022345073511860658,
+       "cur": 58.1934,
+       "prior": 59.523456,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": -0.022345073511860703
+       }
+      },
+      "FY2024/FY2023": {
+       "growth": -0.26141108785532374,
+       "cur": 42.981,
+       "prior": 58.1934,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": -0.26141108785532374
+       }
+      },
+      "FY2025/FY2024": {
+       "growth": -0.19455806053837754,
+       "cur": 34.6187,
+       "prior": 42.981,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": -0.19455806053837751
+       }
+      },
+      "9M2026/9M2025": {
+       "growth": 0.2582905676270102,
+       "cur": 32.2671,
+       "prior": 25.6436,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.25829056762701025
+       }
+      },
+      "CAGR_2022_2025": {
+       "cagr": -0.1652798986474332,
+       "sample": [
+        "4165"
+       ]
+      }
+     }
+    },
+    "FCF": {
+     "totals": {
+      "FY2022": {
+       "v": 177.298844,
+       "n": 1,
+       "missing": []
+      },
+      "FY2023": {
+       "v": 111.084,
+       "n": 1,
+       "missing": []
+      },
+      "FY2024": {
+       "v": 177.6489,
+       "n": 1,
+       "missing": []
+      },
+      "FY2025": {
+       "v": 403.9406,
+       "n": 1,
+       "missing": []
+      },
+      "9M2025": {
+       "v": 348.5079,
+       "n": 1,
+       "missing": []
+      },
+      "9M2026": {
+       "v": 347.1158,
+       "n": 1,
+       "missing": []
+      }
+     },
+     "growth": {
+      "FY2023/FY2022": {
+       "growth": -0.37346461209865534,
+       "cur": 111.084,
+       "prior": 177.298844,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": -0.3734646120986553
+       }
+      },
+      "FY2024/FY2023": {
+       "growth": 0.5992303121961757,
+       "cur": 177.6489,
+       "prior": 111.084,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.5992303121961758
+       }
+      },
+      "FY2025/FY2024": {
+       "growth": 1.2738142482165666,
+       "cur": 403.9406,
+       "prior": 177.6489,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 1.2738142482165666
+       }
+      },
+      "9M2026/9M2025": {
+       "growth": -0.00399445751444949,
+       "cur": 347.1158,
+       "prior": 348.5079,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": -0.003994457514449537
+       }
+      },
+      "CAGR_2022_2025": {
+       "cagr": 0.3158423726890407,
+       "sample": [
+        "4165"
+       ]
+      }
+     }
+    },
+    "LEASE_PAY": {
+     "totals": {
+      "FY2022": {
+       "v": 63.372,
+       "n": 1,
+       "missing": []
+      },
+      "FY2023": {
+       "v": 83.924,
+       "n": 1,
+       "missing": []
+      },
+      "FY2024": {
+       "v": 95.959,
+       "n": 1,
+       "missing": []
+      },
+      "FY2025": {
+       "v": 103.903,
+       "n": 1,
+       "missing": []
+      },
+      "9M2025": {
+       "v": 82.6287,
+       "n": 1,
+       "missing": []
+      },
+      "9M2026": {
+       "v": 103.9413,
+       "n": 1,
+       "missing": []
+      }
+     },
+     "growth": {
+      "FY2023/FY2022": {
+       "growth": 0.3243072650381873,
+       "cur": 83.924,
+       "prior": 63.372,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.3243072650381873
+       }
+      },
+      "FY2024/FY2023": {
+       "growth": 0.14340355559792184,
+       "cur": 95.959,
+       "prior": 83.924,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.14340355559792187
+       }
+      },
+      "FY2025/FY2024": {
+       "growth": 0.08278535624589667,
+       "cur": 103.903,
+       "prior": 95.959,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.08278535624589671
+       }
+      },
+      "9M2026/9M2025": {
+       "growth": 0.25793217126736834,
+       "cur": 103.9413,
+       "prior": 82.6287,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.2579321712673684
+       }
+      },
+      "CAGR_2022_2025": {
+       "cagr": 0.17917127532636146,
+       "sample": [
+        "4165"
+       ]
+      }
+     }
+    },
+    "FCF_AL": {
+     "totals": {
+      "FY2022": {
+       "v": 113.926844,
+       "n": 1,
+       "missing": []
+      },
+      "FY2023": {
+       "v": 27.16,
+       "n": 1,
+       "missing": []
+      },
+      "FY2024": {
+       "v": 81.6899,
+       "n": 1,
+       "missing": []
+      },
+      "FY2025": {
+       "v": 300.0376,
+       "n": 1,
+       "missing": []
+      },
+      "9M2025": {
+       "v": 265.8792,
+       "n": 1,
+       "missing": []
+      },
+      "9M2026": {
+       "v": 243.1745,
+       "n": 1,
+       "missing": []
+      }
+     },
+     "growth": {
+      "FY2023/FY2022": {
+       "growth": -0.7616014009832486,
+       "cur": 27.16,
+       "prior": 113.926844,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": -0.7616014009832486
+       }
+      },
+      "FY2024/FY2023": {
+       "growth": 2.0077282768777613,
+       "cur": 81.6899,
+       "prior": 27.16,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 2.0077282768777613
+       }
+      },
+      "FY2025/FY2024": {
+       "growth": 2.672884897643405,
+       "cur": 300.0376,
+       "prior": 81.6899,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 2.672884897643405
+       }
+      },
+      "9M2026/9M2025": {
+       "growth": -0.08539479583209231,
+       "cur": 243.1745,
+       "prior": 265.8792,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": -0.08539479583209228
+       }
+      },
+      "CAGR_2022_2025": {
+       "cagr": 0.3809666970103196,
+       "sample": [
+        "4165"
+       ]
+      }
+     }
+    },
+    "DEBT": {
+     "totals": {
+      "FY2022": {
+       "v": 0.0,
+       "n": 1,
+       "missing": []
+      },
+      "FY2023": {
+       "v": 45.0,
+       "n": 1,
+       "missing": []
+      },
+      "FY2024": {
+       "v": 0.0,
+       "n": 1,
+       "missing": []
+      },
+      "FY2025": {
+       "v": 0.0,
+       "n": 1,
+       "missing": []
+      },
+      "9M2025": {
+       "v": 0.0,
+       "n": 1,
+       "missing": []
+      },
+      "9M2026": {
+       "v": 0.0,
+       "n": 1,
+       "missing": []
+      }
+     },
+     "growth": {
+      "FY2023/FY2022": {
+       "growth": "n.m.",
+       "cur": 45.0,
+       "prior": 0.0,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {}
+      },
+      "FY2024/FY2023": {
+       "growth": -1.0,
+       "cur": 0.0,
+       "prior": 45.0,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": -1.0
+       }
+      },
+      "FY2025/FY2024": {
+       "growth": "n.m.",
+       "cur": 0.0,
+       "prior": 0.0,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {}
+      },
+      "9M2026/9M2025": {
+       "growth": "n.m.",
+       "cur": 0.0,
+       "prior": 0.0,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {}
+      },
+      "CAGR_2022_2025": {
+       "cagr": "n.m.",
+       "sample": [
+        "4165"
+       ]
+      }
+     }
+    },
+    "LEASE_LIAB": {
+     "totals": {
+      "FY2022": {
+       "v": 227.622001,
+       "n": 1,
+       "missing": []
+      },
+      "FY2023": {
+       "v": 218.5243,
+       "n": 1,
+       "missing": []
+      },
+      "FY2024": {
+       "v": 223.1875,
+       "n": 1,
+       "missing": []
+      },
+      "FY2025": {
+       "v": 206.6592,
+       "n": 1,
+       "missing": []
+      },
+      "9M2025": {
+       "v": 206.5698,
+       "n": 1,
+       "missing": []
+      },
+      "9M2026": {
+       "v": 222.0086,
+       "n": 1,
+       "missing": []
+      }
+     },
+     "growth": {
+      "FY2023/FY2022": {
+       "growth": -0.0399684606937446,
+       "cur": 218.5243,
+       "prior": 227.622001,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": -0.03996846069374463
+       }
+      },
+      "FY2024/FY2023": {
+       "growth": 0.02133950320399136,
+       "cur": 223.1875,
+       "prior": 218.5243,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.02133950320399145
+       }
+      },
+      "FY2025/FY2024": {
+       "growth": -0.07405567068048169,
+       "cur": 206.6592,
+       "prior": 223.1875,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": -0.07405567068048166
+       }
+      },
+      "9M2026/9M2025": {
+       "growth": 0.0747389018143021,
+       "cur": 222.0086,
+       "prior": 206.5698,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.07473890181430207
+       }
+      },
+      "CAGR_2022_2025": {
+       "cagr": -0.03169203925100028,
+       "sample": [
+        "4165"
+       ]
+      }
+     }
+    },
+    "CASH": {
+     "totals": {
+      "FY2022": {
+       "v": 22.757685,
+       "n": 1,
+       "missing": []
+      },
+      "FY2023": {
+       "v": 54.0698,
+       "n": 1,
+       "missing": []
+      },
+      "FY2024": {
+       "v": 29.6491,
+       "n": 1,
+       "missing": []
+      },
+      "FY2025": {
+       "v": 233.7549,
+       "n": 1,
+       "missing": []
+      },
+      "9M2025": {
+       "v": 196.9493,
+       "n": 1,
+       "missing": []
+      },
+      "9M2026": {
+       "v": 385.0913,
+       "n": 1,
+       "missing": []
+      }
+     },
+     "growth": {
+      "FY2023/FY2022": {
+       "growth": 1.3758919239808445,
+       "cur": 54.0698,
+       "prior": 22.757685,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 1.3758919239808445
+       }
+      },
+      "FY2024/FY2023": {
+       "growth": -0.4516513839518548,
+       "cur": 29.6491,
+       "prior": 54.0698,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": -0.45165138395185483
+       }
+      },
+      "FY2025/FY2024": {
+       "growth": 6.884047070568752,
+       "cur": 233.7549,
+       "prior": 29.6491,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 6.8840470705687515
+       }
+      },
+      "9M2026/9M2025": {
+       "growth": 0.9552813845999961,
+       "cur": 385.0913,
+       "prior": 196.9493,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.955281384599996
+       }
+      },
+      "CAGR_2022_2025": {
+       "cagr": 1.173756434240265,
+       "sample": [
+        "4165"
+       ]
+      }
+     }
+    },
+    "NET_DEBT": {
+     "totals": {
+      "FY2022": {
+       "v": 204.864316,
+       "n": 1,
+       "missing": []
+      },
+      "FY2023": {
+       "v": 209.4545,
+       "n": 1,
+       "missing": []
+      },
+      "FY2024": {
+       "v": 193.5384,
+       "n": 1,
+       "missing": []
+      },
+      "FY2025": {
+       "v": -27.0957,
+       "n": 1,
+       "missing": []
+      },
+      "9M2025": {
+       "v": 9.6205,
+       "n": 1,
+       "missing": []
+      },
+      "9M2026": {
+       "v": -163.0827,
+       "n": 1,
+       "missing": []
+      }
+     },
+     "growth": {
+      "FY2023/FY2022": {
+       "growth": 0.02240597137473177,
+       "cur": 209.4545,
+       "prior": 204.864316,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.02240597137473172
+       }
+      },
+      "FY2024/FY2023": {
+       "growth": -0.07598834114330322,
+       "cur": 193.5384,
+       "prior": 209.4545,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": -0.0759883411433032
+       }
+      },
+      "FY2025/FY2024": {
+       "growth": "n.m.",
+       "cur": -27.0957,
+       "prior": 193.5384,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": -1.1400016740863828
+       }
+      },
+      "9M2026/9M2025": {
+       "growth": "n.m.",
+       "cur": -163.0827,
+       "prior": 9.6205,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {}
+      },
+      "CAGR_2022_2025": {
+       "cagr": "n.m.",
+       "sample": [
+        "4165"
+       ]
+      }
+     }
+    },
+    "TA": {
+     "totals": {
+      "FY2022": {
+       "v": 633.029253,
+       "n": 1,
+       "missing": []
+      },
+      "FY2023": {
+       "v": 769.8126,
+       "n": 1,
+       "missing": []
+      },
+      "FY2024": {
+       "v": 793.7335,
+       "n": 1,
+       "missing": []
+      },
+      "FY2025": {
+       "v": 905.9235,
+       "n": 1,
+       "missing": []
+      },
+      "9M2025": {
+       "v": 899.0498,
+       "n": 1,
+       "missing": []
+      },
+      "9M2026": {
+       "v": 1150.0609,
+       "n": 1,
+       "missing": []
+      }
+     },
+     "growth": {
+      "FY2023/FY2022": {
+       "growth": 0.21607745037337156,
+       "cur": 769.8126,
+       "prior": 633.029253,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.2160774503733715
+       }
+      },
+      "FY2024/FY2023": {
+       "growth": 0.03107366650013277,
+       "cur": 793.7335,
+       "prior": 769.8126,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.031073666500132727
+       }
+      },
+      "FY2025/FY2024": {
+       "growth": 0.14134467047189014,
+       "cur": 905.9235,
+       "prior": 793.7335,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.14134467047189003
+       }
+      },
+      "9M2026/9M2025": {
+       "growth": 0.2791959911453181,
+       "cur": 1150.0609,
+       "prior": 899.0498,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.279195991145318
+       }
+      },
+      "CAGR_2022_2025": {
+       "cagr": 0.12691004114326399,
+       "sample": [
+        "4165"
+       ]
+      }
+     }
+    },
+    "EQ_ATTR": {
+     "totals": {
+      "FY2022": {
+       "v": 317.756888,
+       "n": 1,
+       "missing": []
+      },
+      "FY2023": {
+       "v": 377.260776,
+       "n": 1,
+       "missing": []
+      },
+      "FY2024": {
+       "v": 468.1885,
+       "n": 1,
+       "missing": []
+      },
+      "FY2025": {
+       "v": 584.254,
+       "n": 1,
+       "missing": []
+      },
+      "9M2025": {
+       "v": 541.9205,
+       "n": 1,
+       "missing": []
+      },
+      "9M2026": {
+       "v": 663.5573,
+       "n": 1,
+       "missing": []
+      }
+     },
+     "growth": {
+      "FY2023/FY2022": {
+       "growth": 0.18726230727687643,
+       "cur": 377.260776,
+       "prior": 317.756888,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.18726230727687646
+       }
+      },
+      "FY2024/FY2023": {
+       "growth": 0.2410208794141906,
+       "cur": 468.1885,
+       "prior": 377.260776,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.24102087941419054
+       }
+      },
+      "FY2025/FY2024": {
+       "growth": 0.24790335516570794,
+       "cur": 584.254,
+       "prior": 468.1885,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.24790335516570794
+       }
+      },
+      "9M2026/9M2025": {
+       "growth": 0.22445506305814256,
+       "cur": 663.5573,
+       "prior": 541.9205,
+       "sample": [
+        "4165"
+       ],
+       "excluded": [],
+       "contrib": {
+        "4165": 0.2244550630581425
+       }
+      },
+      "CAGR_2022_2025": {
+       "cagr": 0.22509257288310636,
+       "sample": [
+        "4165"
+       ]
+      }
+     }
+    }
+   },
+   "ex_largest": {
+    "REV": {
+     "totals": {
+      "FY2022": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2023": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2024": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2025": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "9M2025": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "9M2026": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      }
+     },
+     "growth": {
+      "FY2023/FY2022": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "FY2024/FY2023": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "FY2025/FY2024": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "9M2026/9M2025": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "CAGR_2022_2025": {
+       "cagr": null,
+       "sample": []
+      }
+     }
+    },
+    "GP": {
+     "totals": {
+      "FY2022": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2023": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2024": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2025": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "9M2025": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "9M2026": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      }
+     },
+     "growth": {
+      "FY2023/FY2022": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "FY2024/FY2023": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "FY2025/FY2024": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "9M2026/9M2025": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "CAGR_2022_2025": {
+       "cagr": null,
+       "sample": []
+      }
+     }
+    },
+    "OPINC": {
+     "totals": {
+      "FY2022": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2023": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2024": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2025": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "9M2025": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "9M2026": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      }
+     },
+     "growth": {
+      "FY2023/FY2022": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "FY2024/FY2023": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "FY2025/FY2024": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "9M2026/9M2025": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "CAGR_2022_2025": {
+       "cagr": null,
+       "sample": []
+      }
+     }
+    },
+    "EBITDA_C": {
+     "totals": {
+      "FY2022": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2023": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2024": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2025": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "9M2025": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "9M2026": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      }
+     },
+     "growth": {
+      "FY2023/FY2022": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "FY2024/FY2023": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "FY2025/FY2024": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "9M2026/9M2025": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "CAGR_2022_2025": {
+       "cagr": null,
+       "sample": []
+      }
+     }
+    },
+    "EBITDA_U": {
+     "totals": {
+      "FY2022": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2023": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2024": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2025": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "9M2025": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "9M2026": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      }
+     },
+     "growth": {
+      "FY2023/FY2022": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "FY2024/FY2023": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "FY2025/FY2024": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "9M2026/9M2025": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "CAGR_2022_2025": {
+       "cagr": null,
+       "sample": []
+      }
+     }
+    },
+    "NI_ATTR": {
+     "totals": {
+      "FY2022": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2023": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2024": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2025": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "9M2025": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "9M2026": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      }
+     },
+     "growth": {
+      "FY2023/FY2022": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "FY2024/FY2023": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "FY2025/FY2024": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "9M2026/9M2025": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "CAGR_2022_2025": {
+       "cagr": null,
+       "sample": []
+      }
+     }
+    },
+    "CFO": {
+     "totals": {
+      "FY2022": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2023": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2024": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2025": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "9M2025": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "9M2026": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      }
+     },
+     "growth": {
+      "FY2023/FY2022": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "FY2024/FY2023": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "FY2025/FY2024": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "9M2026/9M2025": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "CAGR_2022_2025": {
+       "cagr": null,
+       "sample": []
+      }
+     }
+    },
+    "CAPEX": {
+     "totals": {
+      "FY2022": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2023": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2024": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2025": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "9M2025": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "9M2026": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      }
+     },
+     "growth": {
+      "FY2023/FY2022": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "FY2024/FY2023": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "FY2025/FY2024": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "9M2026/9M2025": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "CAGR_2022_2025": {
+       "cagr": null,
+       "sample": []
+      }
+     }
+    },
+    "FCF": {
+     "totals": {
+      "FY2022": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2023": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2024": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2025": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "9M2025": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "9M2026": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      }
+     },
+     "growth": {
+      "FY2023/FY2022": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "FY2024/FY2023": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "FY2025/FY2024": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "9M2026/9M2025": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "CAGR_2022_2025": {
+       "cagr": null,
+       "sample": []
+      }
+     }
+    },
+    "LEASE_PAY": {
+     "totals": {
+      "FY2022": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2023": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2024": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2025": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "9M2025": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "9M2026": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      }
+     },
+     "growth": {
+      "FY2023/FY2022": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "FY2024/FY2023": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "FY2025/FY2024": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "9M2026/9M2025": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "CAGR_2022_2025": {
+       "cagr": null,
+       "sample": []
+      }
+     }
+    },
+    "FCF_AL": {
+     "totals": {
+      "FY2022": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2023": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2024": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2025": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "9M2025": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "9M2026": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      }
+     },
+     "growth": {
+      "FY2023/FY2022": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "FY2024/FY2023": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "FY2025/FY2024": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "9M2026/9M2025": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "CAGR_2022_2025": {
+       "cagr": null,
+       "sample": []
+      }
+     }
+    },
+    "DEBT": {
+     "totals": {
+      "FY2022": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2023": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2024": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2025": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "9M2025": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "9M2026": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      }
+     },
+     "growth": {
+      "FY2023/FY2022": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "FY2024/FY2023": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "FY2025/FY2024": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "9M2026/9M2025": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "CAGR_2022_2025": {
+       "cagr": null,
+       "sample": []
+      }
+     }
+    },
+    "LEASE_LIAB": {
+     "totals": {
+      "FY2022": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2023": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2024": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2025": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "9M2025": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "9M2026": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      }
+     },
+     "growth": {
+      "FY2023/FY2022": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "FY2024/FY2023": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "FY2025/FY2024": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "9M2026/9M2025": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "CAGR_2022_2025": {
+       "cagr": null,
+       "sample": []
+      }
+     }
+    },
+    "CASH": {
+     "totals": {
+      "FY2022": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2023": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2024": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2025": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "9M2025": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "9M2026": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      }
+     },
+     "growth": {
+      "FY2023/FY2022": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "FY2024/FY2023": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "FY2025/FY2024": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "9M2026/9M2025": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "CAGR_2022_2025": {
+       "cagr": null,
+       "sample": []
+      }
+     }
+    },
+    "NET_DEBT": {
+     "totals": {
+      "FY2022": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2023": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2024": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2025": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "9M2025": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "9M2026": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      }
+     },
+     "growth": {
+      "FY2023/FY2022": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "FY2024/FY2023": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "FY2025/FY2024": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "9M2026/9M2025": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "CAGR_2022_2025": {
+       "cagr": null,
+       "sample": []
+      }
+     }
+    },
+    "TA": {
+     "totals": {
+      "FY2022": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2023": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2024": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2025": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "9M2025": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "9M2026": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      }
+     },
+     "growth": {
+      "FY2023/FY2022": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "FY2024/FY2023": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "FY2025/FY2024": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "9M2026/9M2025": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "CAGR_2022_2025": {
+       "cagr": null,
+       "sample": []
+      }
+     }
+    },
+    "EQ_ATTR": {
+     "totals": {
+      "FY2022": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2023": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2024": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "FY2025": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "9M2025": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      },
+      "9M2026": {
+       "v": null,
+       "n": 0,
+       "missing": []
+      }
+     },
+     "growth": {
+      "FY2023/FY2022": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "FY2024/FY2023": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "FY2025/FY2024": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "9M2026/9M2025": {
+       "growth": null,
+       "cur": null,
+       "prior": null,
+       "sample": [],
+       "excluded": [],
+       "contrib": {}
+      },
+      "CAGR_2022_2025": {
+       "cagr": null,
+       "sample": []
+      }
+     }
+    }
+   },
+   "ratios_all": {
+    "GP_M": {
+     "FY2022": {
+      "v": 0.6414623889205179,
+      "n": 1,
+      "excluded": []
+     },
+     "FY2023": {
+      "v": 0.6639427046237021,
+      "n": 1,
+      "excluded": []
+     },
+     "FY2024": {
+      "v": 0.6584170444556277,
+      "n": 1,
+      "excluded": []
+     },
+     "FY2025": {
+      "v": 0.6554150050629713,
+      "n": 1,
+      "excluded": []
+     },
+     "9M2025": {
+      "v": 0.6901353139930967,
+      "n": 1,
+      "excluded": []
+     },
+     "9M2026": {
+      "v": 0.6897022799827071,
+      "n": 1,
+      "excluded": []
+     }
+    },
+    "EBITDA_M": {
+     "FY2022": {
+      "v": 0.38282641159732184,
+      "n": 1,
+      "excluded": []
+     },
+     "FY2023": {
+      "v": 0.3568755759332291,
+      "n": 1,
+      "excluded": []
+     },
+     "FY2024": {
+      "v": 0.3234044418910543,
+      "n": 1,
+      "excluded": []
+     },
+     "FY2025": {
+      "v": 0.3376506526221697,
+      "n": 1,
+      "excluded": []
+     },
+     "9M2025": {
+      "v": 0.3442338681683255,
+      "n": 1,
+      "excluded": []
+     },
+     "9M2026": {
+      "v": 0.32731435601944886,
+      "n": 1,
+      "excluded": []
+     }
+    },
+    "EBITDA_M_U": {
+     "FY2022": {
+      "v": 0.3843578212372443,
+      "n": 1,
+      "excluded": []
+     },
+     "FY2023": {
+      "v": 0.3571815644208808,
+      "n": 1,
+      "excluded": []
+     },
+     "FY2024": {
+      "v": 0.3282143677875426,
+      "n": 1,
+      "excluded": []
+     },
+     "FY2025": {
+      "v": 0.33576084397475603,
+      "n": 1,
+      "excluded": []
+     },
+     "9M2025": {
+      "v": 0.342556425273758,
+      "n": 1,
+      "excluded": []
+     },
+     "9M2026": {
+      "v": 0.32605978836374855,
+      "n": 1,
+      "excluded": []
+     }
+    },
+    "OP_M": {
+     "FY2022": {
+      "v": 0.23892144252905856,
+      "n": 1,
+      "excluded": []
+     },
+     "FY2023": {
+      "v": 0.2189906540397089,
+      "n": 1,
+      "excluded": []
+     },
+     "FY2024": {
+      "v": 0.19380036436206405,
+      "n": 1,
+      "excluded": []
+     },
+     "FY2025": {
+      "v": 0.21822677653021447,
+      "n": 1,
+      "excluded": []
+     },
+     "9M2025": {
+      "v": 0.2284462026762542,
+      "n": 1,
+      "excluded": []
+     },
+     "9M2026": {
+      "v": 0.20773330741441617,
+      "n": 1,
+      "excluded": []
+     }
+    },
+    "NET_M": {
+     "FY2022": {
+      "v": 0.2130360180177957,
+      "n": 1,
+      "excluded": []
+     },
+     "FY2023": {
+      "v": 0.19247319663029702,
+      "n": 1,
+      "excluded": []
+     },
+     "FY2024": {
+      "v": 0.16950125377698969,
+      "n": 1,
+      "excluded": []
+     },
+     "FY2025": {
+      "v": 0.19719534768485286,
+      "n": 1,
+      "excluded": []
+     },
+     "9M2025": {
+      "v": 0.20597155855843474,
+      "n": 1,
+      "excluded": []
+     },
+     "9M2026": {
+      "v": 0.19207772976429563,
+      "n": 1,
+      "excluded": []
+     }
+    },
+    "ROE": {
+     "FY2022": {
+      "v": 0.41250479627548337,
+      "n": 1,
+      "excluded": []
+     },
+     "FY2023": {
+      "v": 0.4278374714804371,
+      "n": 1,
+      "excluded": []
+     },
+     "FY2024": {
+      "v": 0.3713019916288863,
+      "n": 1,
+      "excluded": []
+     },
+     "FY2025": {
+      "v": 0.4135247293795148,
+      "n": 1,
+      "excluded": []
+     },
+     "9M2025": {
+      "v": 0.4628881305548873,
+      "n": 1,
+      "excluded": []
+     },
+     "9M2026": {
+      "v": 0.3893853715434911,
+      "n": 1,
+      "excluded": []
+     }
+    },
+    "CAPEX_INT": {
+     "FY2022": {
+      "v": 0.10116451750437139,
+      "n": 1,
+      "excluded": []
+     },
+     "FY2023": {
+      "v": 0.07533543937632393,
+      "n": 1,
+      "excluded": []
+     },
+     "FY2024": {
+      "v": 0.04641566648884128,
+      "n": 1,
+      "excluded": []
+     },
+     "FY2025": {
+      "v": 0.0313716637810056,
+      "n": 1,
+      "excluded": []
+     },
+     "9M2025": {
+      "v": 0.030123865242115945,
+      "n": 1,
+      "excluded": []
+     },
+     "9M2026": {
+      "v": 0.03401552162224872,
+      "n": 1,
+      "excluded": []
+     }
+    },
+    "ND_EBITDA": {
+     "FY2022": {
+      "v": 0.9095037647161998,
+      "n": 1,
+      "excluded": []
+     },
+     "FY2023": {
+      "v": 0.7597985535632652,
+      "n": 1,
+      "excluded": []
+     },
+     "FY2024": {
+      "v": 0.6462629238626927,
+      "n": 1,
+      "excluded": []
+     },
+     "FY2025": {
+      "v": -0.07272095580870676,
+      "n": 1,
+      "excluded": []
+     },
+     "9M2025": {
+      "v": 0.024622775899554042,
+      "n": 1,
+      "excluded": []
+     },
+     "9M2026": {
+      "v": -0.3939320378288692,
+      "n": 1,
+      "excluded": []
+     }
+    }
+   },
+   "ratios_ex_largest": {
+    "GP_M": {
+     "FY2022": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     },
+     "FY2023": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     },
+     "FY2024": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     },
+     "FY2025": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     },
+     "9M2025": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     },
+     "9M2026": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     }
+    },
+    "EBITDA_M": {
+     "FY2022": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     },
+     "FY2023": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     },
+     "FY2024": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     },
+     "FY2025": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     },
+     "9M2025": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     },
+     "9M2026": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     }
+    },
+    "EBITDA_M_U": {
+     "FY2022": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     },
+     "FY2023": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     },
+     "FY2024": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     },
+     "FY2025": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     },
+     "9M2025": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     },
+     "9M2026": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     }
+    },
+    "OP_M": {
+     "FY2022": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     },
+     "FY2023": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     },
+     "FY2024": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     },
+     "FY2025": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     },
+     "9M2025": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     },
+     "9M2026": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     }
+    },
+    "NET_M": {
+     "FY2022": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     },
+     "FY2023": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     },
+     "FY2024": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     },
+     "FY2025": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     },
+     "9M2025": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     },
+     "9M2026": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     }
+    },
+    "ROE": {
+     "FY2022": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     },
+     "FY2023": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     },
+     "FY2024": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     },
+     "FY2025": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     },
+     "9M2025": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     },
+     "9M2026": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     }
+    },
+    "CAPEX_INT": {
+     "FY2022": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     },
+     "FY2023": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     },
+     "FY2024": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     },
+     "FY2025": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     },
+     "9M2025": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     },
+     "9M2026": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     }
+    },
+    "ND_EBITDA": {
+     "FY2022": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     },
+     "FY2023": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     },
+     "FY2024": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     },
+     "FY2025": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     },
+     "9M2025": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     },
+     "9M2026": {
+      "v": null,
+      "n": 0,
+      "excluded": []
+     }
+    }
+   },
+   "shares": {
+    "REV": {
+     "FY2022": {
+      "4165": 1.0
+     },
+     "FY2023": {
+      "4165": 1.0
+     },
+     "FY2024": {
+      "4165": 1.0
+     },
+     "FY2025": {
+      "4165": 1.0
+     },
+     "9M2025": {
+      "4165": 1.0
+     },
+     "9M2026": {
+      "4165": 1.0
+     }
+    },
+    "NI_ATTR": {
+     "FY2022": {
+      "4165": 1.0
+     },
+     "FY2023": {
+      "4165": 1.0
+     },
+     "FY2024": {
+      "4165": 1.0
+     },
+     "FY2025": {
+      "4165": 1.0
+     },
+     "9M2025": {
+      "4165": 1.0
+     },
+     "9M2026": {
+      "4165": 1.0
+     }
+    }
+   },
+   "hhi": {
+    "REV": {
+     "FY2022": 10000.0,
+     "FY2023": 10000.0,
+     "FY2024": 10000.0,
+     "FY2025": 10000.0,
+     "9M2025": 10000.0,
+     "9M2026": 10000.0
+    },
+    "NI_ATTR": {
+     "FY2022": 10000.0,
+     "FY2023": 10000.0,
+     "FY2024": 10000.0,
+     "FY2025": 10000.0,
+     "9M2025": 10000.0,
+     "9M2026": 10000.0
+    }
+   },
+   "profit_makers_total": {
+    "FY2022": 125.346716,
+    "FY2023": 148.6773,
+    "FY2024": 156.9585,
+    "FY2025": 217.6055,
+    "9M2025": 175.3378,
+    "9M2026": 182.2048
+   },
+   "ytd_not_9m": {},
+   "short_fy": {}
+  },
+  "periods": [
+   "FY2022",
+   "FY2023",
+   "FY2024",
+   "FY2025",
+   "9M2025",
+   "9M2026"
+  ],
+  "pairs": [
+   "FY2023/FY2022",
+   "FY2024/FY2023",
+   "FY2025/FY2024",
+   "9M2026/9M2025"
+  ]
+ }
+}

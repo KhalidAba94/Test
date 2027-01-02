@@ -1,0 +1,800 @@
+# Evidence from SADAFCO filings. Facts only; page = physical PDF page; amounts in SAR m (the filings print SAR '000) unless a unit says otherwise. Negative one-off amounts are gains. FY2022 = year to 31 March 2023 (XBRL only); FY2023 = nine months April-December 2023.
+ticker: '2270'
+company: Saudia Dairy and Foodstuff Company (SADAFCO)
+perimeter_changes:
+- event: Sadafco Jordan, Sadafco Kuwait and Sadafco Bahrain to be liquidated; presented as discontinued operations (IFRS 5)
+  type: discontinued
+  date: '2025-12-25'
+  consideration: null
+  revenue_contribution: -65.41
+  profit_contribution: -10.599
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+  page: 49
+  quote: the Group’s Board resolved to voluntarily liquidate its foreign subsidiaries in Jordan, Kuwait and Bahrain and transitioned the operations to distribution model
+  note: 'Discontinued revenue 65.4 (FY2025) and 105.2 (FY2024), loss before zakat 10.6 and 9.6; FY2024 re-presented. Held for sale at end-2025: assets 30.3, liabilities 6.6 (p50).'
+- event: Discontinued operations in the nine months (9M2025 re-presented)
+  type: discontinued
+  date: '2025-12-25'
+  consideration: null
+  revenue_contribution: -5.982
+  profit_contribution: -3.822
+  pro_forma_revenue: null
+  period: 9M2026
+  unit: SAR m
+  source: 2270_SADAFCO/2026_Q3_filed2026-11-09.pdf
+  page: 23
+  quote: 'Following table presents the financial performance of discontinued operation for the following periods:'
+  note: 9M2025 discontinued revenue 52.3, loss 5.3; 9M2026 revenue 6.0, loss 3.8.
+- event: SADAFCO Qatar W.L.L. (75%) put into voluntary liquidation and deconsolidated
+  type: deconsolidation
+  date: '2024-11-17'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: -1.891
+  pro_forma_revenue: null
+  period: FY2024
+  unit: SAR m
+  source: 2270_SADAFCO/2024_Annual_filed2025-03-25.pdf
+  page: 32
+  quote: the Group will no longer control SADAFCO Qatar W.L.L. and therefore the Group will no longer consolidate SADAFCO Qatar W.L.L.
+  note: Loss on loss of control 1.9 (cash flow p11). Qatar revenue up to deconsolidation is not printed; it is not part of the discontinued-operations re-presentation. Liquidation completed 7 November 2025 (FY2025 p33).
+- event: Remaining 24% of the Mlekoma group (Poland) bought under the non-controlling-interest put option
+  type: null
+  date: '2023'
+  consideration: 88.967
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2023
+  unit: SAR m
+  source: 2270_SADAFCO/2024_Annual_filed2025-03-25.pdf
+  page: 32
+  quote: the Group acquired an additional 24% interest in “Mlekoma group” under non- controlling interest put option agreement
+  note: Equity transaction (financing outflow 89.0, cash flow p11); no perimeter change. Ownership 76% to 100%.
+- event: 37% associate Mlekoma Dairy Sp. z o.o. held for sale at end-2023 and sold in 2024
+  type: disposal
+  date: '2024'
+  consideration: null
+  revenue_contribution: 0.0
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2024
+  unit: SAR m
+  source: 2270_SADAFCO/2024_Annual_filed2025-03-25.pdf
+  page: 32
+  quote: During the year ended December 31, 2024, the Group has disposed of its 37% shareholding in Mlekoma Dairy Sp. z o.o.
+  note: Equity-accounted (no revenue); remeasurement loss 0.1 in 9M2023 (IMPAIR_CF).
+- event: No acquisition of a business found in FY2022-9M2026
+  type: null
+  date: null
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2022-9M2026
+  unit: SAR m
+  source: 2270_SADAFCO/2026_Q3_filed2026-11-09.pdf
+  page: 15
+  quote: null
+  status: not found
+segments:
+- period: FY2022
+  segment: Drinks
+  basis: operating
+  revenue: 1553.064
+  profit: 217.636
+  unit: SAR m
+  source: 2270_SADAFCO/2022_Annual_filed2023-06-22_XBRLperiod2022-04-01to2023-03-31_FYE-Mar2023_mislabelledByExchangeAs2024Annual.xls
+  page: null
+  note: Year to 31 March 2023; XBRL segment note (no PDF in the archive). Profit = profit before zakat and income tax.
+- period: FY2022
+  segment: Non-drinks
+  basis: operating
+  revenue: 1094.949
+  profit: 91.562
+  unit: SAR m
+  source: 2270_SADAFCO/2022_Annual_filed2023-06-22_XBRLperiod2022-04-01to2023-03-31_FYE-Mar2023_mislabelledByExchangeAs2024Annual.xls
+  page: null
+  note: Year to 31 March 2023; XBRL segment note (no PDF in the archive). Profit = profit before zakat and income tax.
+- period: FY2022
+  segment: Unallocated
+  basis: operating
+  revenue: null
+  profit: 29.919
+  unit: SAR m
+  source: 2270_SADAFCO/2022_Annual_filed2023-06-22_XBRLperiod2022-04-01to2023-03-31_FYE-Mar2023_mislabelledByExchangeAs2024Annual.xls
+  page: null
+  note: Year to 31 March 2023; XBRL segment note (no PDF in the archive). Profit = profit before zakat and income tax.
+- period: FY2023
+  segment: Drinks
+  basis: operating
+  revenue: 1229.15
+  profit: 219.59
+  unit: SAR m
+  source: 2270_SADAFCO/2024_Annual_filed2025-03-25.pdf
+  page: 54
+  note: Revenue from external customers; profit = profit before zakat and income tax. Nine months April-December 2023.
+- period: FY2023
+  segment: Non-drinks
+  basis: operating
+  revenue: 882.33
+  profit: 98.811
+  unit: SAR m
+  source: 2270_SADAFCO/2024_Annual_filed2025-03-25.pdf
+  page: 54
+  note: Revenue from external customers; profit = profit before zakat and income tax. Nine months April-December 2023.
+- period: FY2023
+  segment: Unallocated
+  basis: operating
+  revenue: null
+  profit: 31.459
+  unit: SAR m
+  source: 2270_SADAFCO/2024_Annual_filed2025-03-25.pdf
+  page: 54
+  note: Revenue from external customers; profit = profit before zakat and income tax. Nine months April-December 2023.
+- period: FY2024
+  segment: Drinks
+  basis: operating
+  revenue: 1558.525
+  profit: 279.112
+  unit: SAR m
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+  page: 53
+  note: Revenue from external customers; profit = profit before zakat and income tax. Re-presented for discontinued operations.
+- period: FY2024
+  segment: Non-drinks
+  basis: operating
+  revenue: 1299.127
+  profit: 183.823
+  unit: SAR m
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+  page: 53
+  note: Revenue from external customers; profit = profit before zakat and income tax. Re-presented for discontinued operations.
+- period: FY2024
+  segment: Unallocated
+  basis: operating
+  revenue: null
+  profit: 53.76
+  unit: SAR m
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+  page: 53
+  note: Revenue from external customers; profit = profit before zakat and income tax. Re-presented for discontinued operations.
+- period: FY2025
+  segment: Drinks
+  basis: operating
+  revenue: 1614.118
+  profit: 255.128
+  unit: SAR m
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+  page: 52
+  note: Revenue from external customers; profit = profit before zakat and income tax.
+- period: FY2025
+  segment: Non-drinks
+  basis: operating
+  revenue: 1385.282
+  profit: 112.051
+  unit: SAR m
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+  page: 52
+  note: Revenue from external customers; profit = profit before zakat and income tax.
+- period: FY2025
+  segment: Unallocated
+  basis: operating
+  revenue: null
+  profit: 146.223
+  unit: SAR m
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+  page: 52
+  note: Revenue from external customers; profit = profit before zakat and income tax.
+- period: 9M2025
+  segment: Drinks
+  basis: operating
+  revenue: 1215.415
+  profit: 211.715
+  unit: SAR m
+  source: 2270_SADAFCO/2026_Q3_filed2026-11-09.pdf
+  page: 14
+  note: Revenue from external customers; profit = profit before zakat and income tax. Re-presented for discontinued operations.
+- period: 9M2025
+  segment: Non-drinks
+  basis: operating
+  revenue: 1102.74
+  profit: 98.74
+  unit: SAR m
+  source: 2270_SADAFCO/2026_Q3_filed2026-11-09.pdf
+  page: 14
+  note: Revenue from external customers; profit = profit before zakat and income tax. Re-presented for discontinued operations.
+- period: 9M2025
+  segment: Unallocated
+  basis: operating
+  revenue: null
+  profit: 142.742
+  unit: SAR m
+  source: 2270_SADAFCO/2026_Q3_filed2026-11-09.pdf
+  page: 14
+  note: Revenue from external customers; profit = profit before zakat and income tax. Re-presented for discontinued operations.
+- period: 9M2026
+  segment: Drinks
+  basis: operating
+  revenue: 1178.24
+  profit: 126.227
+  unit: SAR m
+  source: 2270_SADAFCO/2026_Q3_filed2026-11-09.pdf
+  page: 14
+  note: Revenue from external customers; profit = profit before zakat and income tax.
+- period: 9M2026
+  segment: Non-drinks
+  basis: operating
+  revenue: 987.853
+  profit: 112.03
+  unit: SAR m
+  source: 2270_SADAFCO/2026_Q3_filed2026-11-09.pdf
+  page: 14
+  note: Revenue from external customers; profit = profit before zakat and income tax.
+- period: 9M2026
+  segment: Unallocated
+  basis: operating
+  revenue: null
+  profit: 15.848
+  unit: SAR m
+  source: 2270_SADAFCO/2026_Q3_filed2026-11-09.pdf
+  page: 14
+  note: Revenue from external customers; profit = profit before zakat and income tax.
+- period: FY2024
+  segment: Saudi Arabia
+  basis: geographic
+  revenue: 2327.506
+  profit: null
+  unit: SAR m
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+  page: 53
+- period: FY2024
+  segment: Poland
+  basis: geographic
+  revenue: 355.862
+  profit: null
+  unit: SAR m
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+  page: 53
+- period: FY2024
+  segment: Other GCC countries
+  basis: geographic
+  revenue: 60.993
+  profit: null
+  unit: SAR m
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+  page: 53
+- period: FY2024
+  segment: Others
+  basis: geographic
+  revenue: 113.291
+  profit: null
+  unit: SAR m
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+  page: 53
+- period: FY2025
+  segment: Saudi Arabia
+  basis: geographic
+  revenue: 2316.323
+  profit: null
+  unit: SAR m
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+  page: 53
+- period: FY2025
+  segment: Poland
+  basis: geographic
+  revenue: 461.867
+  profit: null
+  unit: SAR m
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+  page: 53
+- period: FY2025
+  segment: Other GCC countries
+  basis: geographic
+  revenue: 90.906
+  profit: null
+  unit: SAR m
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+  page: 53
+- period: FY2025
+  segment: Others
+  basis: geographic
+  revenue: 130.304
+  profit: null
+  unit: SAR m
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+  page: 53
+- period: 9M2025
+  segment: Saudi Arabia
+  basis: geographic
+  revenue: 1774.024
+  profit: null
+  unit: SAR m
+  source: 2270_SADAFCO/2026_Q3_filed2026-11-09.pdf
+  page: 15
+- period: 9M2025
+  segment: Poland
+  basis: geographic
+  revenue: 373.007
+  profit: null
+  unit: SAR m
+  source: 2270_SADAFCO/2026_Q3_filed2026-11-09.pdf
+  page: 15
+- period: 9M2025
+  segment: Other GCC countries
+  basis: geographic
+  revenue: 66.433
+  profit: null
+  unit: SAR m
+  source: 2270_SADAFCO/2026_Q3_filed2026-11-09.pdf
+  page: 15
+- period: 9M2025
+  segment: Others
+  basis: geographic
+  revenue: 104.691
+  profit: null
+  unit: SAR m
+  source: 2270_SADAFCO/2026_Q3_filed2026-11-09.pdf
+  page: 15
+- period: 9M2026
+  segment: Saudi Arabia
+  basis: geographic
+  revenue: 1764.736
+  profit: null
+  unit: SAR m
+  source: 2270_SADAFCO/2026_Q3_filed2026-11-09.pdf
+  page: 15
+- period: 9M2026
+  segment: Poland
+  basis: geographic
+  revenue: 210.28
+  profit: null
+  unit: SAR m
+  source: 2270_SADAFCO/2026_Q3_filed2026-11-09.pdf
+  page: 15
+- period: 9M2026
+  segment: Other GCC countries
+  basis: geographic
+  revenue: 65.007
+  profit: null
+  unit: SAR m
+  source: 2270_SADAFCO/2026_Q3_filed2026-11-09.pdf
+  page: 15
+- period: 9M2026
+  segment: Others
+  basis: geographic
+  revenue: 126.07
+  profit: null
+  unit: SAR m
+  source: 2270_SADAFCO/2026_Q3_filed2026-11-09.pdf
+  page: 15
+revenue_drivers:
+- period: FY2022-9M2026
+  driver: Volumes, prices, capacity and utilisation
+  value: null
+  unit: SAR m
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+  page: 52
+  quote: null
+  note: Not printed in any filing in the archive (no directors' report pages).
+- period: 9M2025
+  driver: Company explanation of revenue growth (nine months to September 2025, as first reported)
+  value: null
+  unit: text
+  source: 2270_SADAFCO/2025_Q3_filed2025-11-05.pdf
+  page: 14
+  quote: Growth was primarily driven by increases across the Group’s key sales channels, reflecting its continued focus on expansion.
+- period: 9M2025
+  driver: Company explanation of the Q3 2025 gross margin decline
+  value: null
+  unit: text
+  source: 2270_SADAFCO/2025_Q3_filed2025-11-05.pdf
+  page: 14
+  quote: it declined during the three-month quarter ended September 30, 2025, mainly due to higher raw material prices.
+- period: 9M2026
+  driver: Company explanation of lower revenue
+  value: null
+  unit: text
+  source: 2270_SADAFCO/2026_Q3_filed2026-11-09.pdf
+  page: 15
+  quote: Revenue for the nine-month period ended September 30, 2026, was lower compared with the corresponding period, mainly reflecting lower sales in the international market.
+- period: 9M2026
+  driver: Higher buffer stocks and supplier prepayments because of the regional situation
+  value: null
+  unit: text
+  source: 2270_SADAFCO/2026_Q3_filed2026-11-09.pdf
+  page: 15
+  quote: higher payments to suppliers for inventory purchases to maintain higher buffer stock levels amid the ongoing regional situation.
+- period: FY2025
+  driver: Material costs in cost of revenue
+  value: 1645.568
+  unit: SAR m
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+  page: 48
+  quote: Material costs 1,645,568 1,402,727
+  note: 'FY2024 (re-presented) 1,402.7: +17.3% against revenue +5.0%.'
+- period: FY2025
+  driver: Advertising and sales promotion (selling and distribution)
+  value: 104.707
+  unit: SAR m
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+  page: 48
+  quote: Advertising and sales promotion 104,707 144,188
+  note: FY2024 144.2.
+- period: FY2025
+  driver: Change in useful lives of production lines to be replaced by end-2026
+  value: 2.22
+  unit: SAR m
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+  page: 36
+  quote: The impact of the adjustment amounted to Saudi Riyals 2.22 million on the cost of revenue for the current year.
+- period: FY2025
+  driver: (Reversal of provision)/provision for inventories
+  value: -20.18
+  unit: SAR m
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+  page: 11
+  quote: (Reversal of provision)/ provision for inventories 10 (20,180) 29,526
+  note: FY2024 charge 29.5; FY2023 (9M) 7.7; FY2022 21.8 (XBRL). Operating item, not a one-off.
+- period: 9M2026
+  driver: Reversal of provision for inventories
+  value: -26.395
+  unit: SAR m
+  source: 2270_SADAFCO/2026_Q3_filed2026-11-09.pdf
+  page: 8
+  quote: Reversal of provision for inventories 9 (26,395) (9,498)
+  note: '9M2025: reversal 9.5.'
+- period: FY2025
+  driver: Finance income on Murabaha and other certificates (FIN_INC)
+  value: 31.555
+  unit: SAR m
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+  page: 48
+  quote: Finance income on Murabaha and other certificates 31,555 39,211
+- period: FY2025
+  driver: Finance income on financial assets at FVTPL (sukuk; outside FIN_INC, one-off)
+  value: 2.445
+  unit: SAR m
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+  page: 48
+  quote: Finance income on financial assets at FVTPL 2,445 10,476
+- period: FY2023
+  driver: Finance income split (nine months)
+  value: 31.897
+  unit: SAR m
+  source: 2270_SADAFCO/2024_Annual_filed2025-03-25.pdf
+  page: 49
+  quote: Finance income on long term investments 10,476 808
+  note: Murabaha 31.9 and long-term investments (FVTPL sukuk) 0.8 in the nine months to December 2023.
+- period: FY2025
+  driver: Sukuk held at fair value through profit or loss (not ST_DEP)
+  value: 38.904
+  unit: SAR m
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+  page: 40
+  quote: The Group invested Saudi Riyals 38 million in Tier 1 Sukuks, issued by Al Rajhi Bank
+  note: FY2024 87.1 (including Emkan 50m, sold at par in 2025).
+- period: FY2023
+  driver: Finance cost on NCI put option (inside finance costs, outside our operating income)
+  value: 16.162
+  unit: SAR m
+  source: 2270_SADAFCO/2024_Annual_filed2025-03-25.pdf
+  page: 50
+  quote: Finance cost on NCI put option -- 16,162
+  note: 'FY2022: net change in fair value of the put option 39.7 (XBRL note 32), most of finance costs 50.0.'
+- period: FY2025
+  driver: Foreign-exchange sensitivity of profit before zakat
+  value: 1.75
+  unit: SAR m
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+  page: 56
+  quote: Every 1% increase or decrease in exchange rate with all other variables held constant will (decrease) or increase
+  note: '1% move: (1.75)/1.34 (2024: 0.89). Average rate 1.003 riyals per zloty in 2025 against 0.941 in 2024.'
+- period: FY2025
+  driver: Payment of initial direct costs on new land and building leases (investing; not in CAPEX)
+  value: 20.395
+  unit: SAR m
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+  page: 11
+  quote: Payment of initial direct costs on lease 7 (20,395) -
+  note: 9M2025 20.0, 9M2026 3.0 (2026 Q3 p8). Lease payments 18.2 (FY2025) and 15.3 (FY2024), about 4% of CFO (note 7, p38).
+- period: FY2022-9M2026
+  driver: Biological assets and government support
+  value: null
+  unit: SAR m
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+  page: 48
+  quote: null
+  note: None at SADAFCO.
+one_offs:
+- period: FY2022
+  item: '[O-2270-01] Gain on disposal of property, plant and equipment'
+  amount: -1.03
+  unit: SAR m
+  pnl_line: Inside operating profit
+  recurring: false
+  source: 2270_SADAFCO/2022_Annual_filed2023-06-22_XBRLperiod2022-04-01to2023-03-31_FYE-Mar2023_mislabelledByExchangeAs2024Annual.xls
+  page: null
+  quote: null
+  note: 'XBRL cash-flow adjustment 1,030; PP&E note: disposals at cost 13,919, accumulated depreciation 13,605, proceeds 1,344.'
+- period: FY2023
+  item: '[O-2270-02] Gain on disposal of property, plant and equipment'
+  amount: -0.364
+  unit: SAR m
+  pnl_line: Inside operating profit
+  recurring: false
+  source: 2270_SADAFCO/2024_Annual_filed2025-03-25.pdf
+  page: 11
+  quote: Gain on disposal of property, plant and equipment 6 (1,383) (364)
+- period: FY2023
+  item: '[O-2270-03] Finance income on long-term investments (FVTPL sukuk)'
+  amount: -0.808
+  unit: SAR m
+  pnl_line: Finance income (moved to operating income by override)
+  recurring: false
+  source: 2270_SADAFCO/2024_Annual_filed2025-03-25.pdf
+  page: 49
+  quote: Finance income on long term investments 10,476 808
+- period: FY2024
+  item: '[O-2270-04] Loss on loss of control of SADAFCO Qatar'
+  amount: 1.891
+  unit: SAR m
+  pnl_line: Inside operating profit
+  recurring: false
+  source: 2270_SADAFCO/2024_Annual_filed2025-03-25.pdf
+  page: 11
+  quote: Loss recognised on loss of control in a subsidiary 5 1,891
+- period: FY2024
+  item: '[O-2270-05] Gain on disposal of property, plant and equipment'
+  amount: -1.383
+  unit: SAR m
+  pnl_line: Inside operating profit
+  recurring: false
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+  page: 11
+  quote: Gain on disposal of property, plant and equipment 6 (715) (1,383)
+- period: FY2024
+  item: '[O-2270-06] Finance income on financial assets at FVTPL (sukuk)'
+  amount: -10.476
+  unit: SAR m
+  pnl_line: Finance income (moved to operating income by override)
+  recurring: false
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+  page: 48
+  quote: Finance income on financial assets at FVTPL 2,445 10,476
+- period: FY2025
+  item: '[O-2270-07] Gain on sale of Riyadh property held for sale (former warehouse)'
+  amount: -107.417
+  unit: SAR m
+  pnl_line: Other operating income
+  recurring: false
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+  page: 48
+  quote: Gain on sale of property (note 24.1) 107,417 -
+  note: Consideration 110.25, carrying value 2.83 (2025 Q3 note 14.1).
+- period: FY2025
+  item: '[O-2270-08] Gain on disposal of property, plant and equipment'
+  amount: -0.715
+  unit: SAR m
+  pnl_line: Inside operating profit
+  recurring: false
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+  page: 11
+  quote: Gain on disposal of property, plant and equipment 6 (715) (1,383)
+- period: FY2025
+  item: '[O-2270-09] Finance income on financial assets at FVTPL (sukuk)'
+  amount: -2.445
+  unit: SAR m
+  pnl_line: Finance income (moved to operating income by override)
+  recurring: false
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+  page: 48
+  quote: Finance income on financial assets at FVTPL 2,445 10,476
+- period: 9M2025
+  item: '[O-2270-10] Gain on sale of Riyadh property held for sale (former warehouse)'
+  amount: -107.417
+  unit: SAR m
+  pnl_line: Other operating income
+  recurring: false
+  source: 2270_SADAFCO/2025_Q3_filed2025-11-05.pdf
+  page: 19
+  quote: Gain on sale of asset classified as held for sale 107,417
+- period: 9M2025
+  item: '[O-2270-11] Loss on disposal of property, plant and equipment'
+  amount: 0.37
+  unit: SAR m
+  pnl_line: Inside operating profit
+  recurring: false
+  source: 2270_SADAFCO/2026_Q3_filed2026-11-09.pdf
+  page: 8
+  quote: (Gain)/ loss on disposal of property, plant and equipment (815) 370
+- period: 9M2026
+  item: '[O-2270-12] Gain on disposal of property, plant and equipment'
+  amount: -0.815
+  unit: SAR m
+  pnl_line: Inside operating profit
+  recurring: false
+  source: 2270_SADAFCO/2026_Q3_filed2026-11-09.pdf
+  page: 8
+  quote: (Gain)/ loss on disposal of property, plant and equipment (815) 370
+- period: FY2025
+  item: 'Impairment of PP&E (ice-cream factory, production lines, depots), 16.4 of which 0.5 discontinued: in IMPAIR_CF, not a one-off'
+  amount: 16.359
+  unit: SAR m
+  pnl_line: Cost of revenue 14.97, selling and distribution 0.85, discontinued 0.54
+  recurring: false
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+  page: 37
+  quote: Accordingly, the total impairment loss recognised during the year amounted to Saudi Riyals 16.36 million.
+- period: FY2023
+  item: 'Goodwill impairment (Mlekoma) 15.8 and disposal-group remeasurement 0.1: in IMPAIR_CF, not one-offs'
+  amount: 15.901
+  unit: SAR m
+  pnl_line: Other expenses
+  recurring: false
+  source: 2270_SADAFCO/2024_Annual_filed2025-03-25.pdf
+  page: 49
+  quote: Impairment loss on goodwill -- 15,753
+restatements:
+- period_restated: FY2024
+  item: Revenue, cost of revenue, gross profit, finance costs and PBT re-presented for discontinued operations
+  from: 2962.882
+  to: 2857.652
+  unit: SAR m
+  reason: Jordan, Kuwait and Bahrain presented as discontinued (FY2025 annual note 27).
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+  page: 49
+  quote: presented as ‘discontinued operations’ under IFRS 5
+- period_restated: 9M2025
+  item: Revenue re-presented for discontinued operations
+  from: 2370.481
+  to: 2318.155
+  unit: SAR m
+  reason: Same discontinued operations (2026 Q3 note 15.2); PBT 447.9 to 453.2.
+  source: 2270_SADAFCO/2026_Q3_filed2026-11-09.pdf
+  page: 23
+  quote: Revenue - 16,194 5,982 52,326
+- period_restated: FY2023
+  item: 'Cash from operations: finance costs paid reclassified to financing'
+  from: 554.711
+  to: 558.584
+  unit: SAR m
+  reason: Comparatives reclassified in the FY2024 annual (note 2.2).
+  source: 2270_SADAFCO/2024_Annual_filed2025-03-25.pdf
+  page: 13
+  quote: Certain comparatives have been reclassified to conform to the current year’s presentation.
+significant_events:
+- date: '2023-08-22'
+  event: Year-end moved from 31 March to 31 December; FY2023 is the nine months April-December 2023
+  financial_effect: Periods not comparable
+  source: 2270_SADAFCO/2024_Annual_filed2025-03-25.pdf
+  page: 12
+  quote: the shareholders of the Group approved the recommendation to change the fiscal year-end from March 31 to December 31.
+- date: 2025-Q3
+  event: Sale of a vacated Riyadh warehouse property held for sale
+  financial_effect: Gain 107.4 in other operating income
+  source: 2270_SADAFCO/2025_Q3_filed2025-11-05.pdf
+  page: 19
+  quote: which was originally used for warehousing operations, and later vacated
+- date: '2025'
+  event: Impairment of PP&E after a new ice-cream facility was commissioned, production strategy changes and depot rationalisation
+  financial_effect: Impairment 16.4
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+  page: 36
+  quote: the ice-cream factory CGU, where changes in the use of certain assets were identified following the commissioning of a new facility;
+- date: '2025-12-25'
+  event: Board decision to liquidate the Jordan, Kuwait and Bahrain subsidiaries and move to a distributor model
+  financial_effect: Discontinued operations; FY2024 and 9M2025 re-presented
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+  page: 49
+  quote: The process of disposals are expected to be completed within one year.
+- date: '2026'
+  event: Lands and machinery no longer in use (32.9) classified as held for sale; no impairment
+  financial_effect: null
+  source: 2270_SADAFCO/2026_Q3_filed2026-11-09.pdf
+  page: 24
+  quote: approved a plan to dispose of certain lands and machinery that ceased to be in use for operating activities.
+- date: '2026-05-19'
+  event: Shareholders approved a buy-back of up to 2,709,627 shares (18 months)
+  financial_effect: null
+  source: 2270_SADAFCO/2026_Q3_filed2026-11-09.pdf
+  page: 21
+  quote: buy-back of up to 2,709,627 shares of the Company to be held as treasury shares on May 19, 2026.
+- date: '2024-11-17'
+  event: Voluntary liquidation of SADAFCO Qatar approved
+  financial_effect: Loss on loss of control 1.9
+  source: 2270_SADAFCO/2024_Annual_filed2025-03-25.pdf
+  page: 32
+  quote: mutually approved a voluntary liquidation and agreed on the distribution of assets.
+audit_opinion:
+- period: FY2022
+  opinion: not available
+  emphasis_of_matter: not available
+  source: 2270_SADAFCO/2022_Annual_filed2023-06-22_XBRLperiod2022-04-01to2023-03-31_FYE-Mar2023_mislabelledByExchangeAs2024Annual.xls
+  page: null
+  note: No annual report PDF for the year to March 2023 in the archive; XBRL only.
+  status: not found
+- period: FY2024
+  opinion: Unmodified (KPMG)
+  emphasis_of_matter: Change in reporting period (comparative nine months not comparable)
+  source: 2270_SADAFCO/2024_Annual_filed2025-03-25.pdf
+  page: 3
+  quote: As a result, the comparative information presented is not comparable. Our opinion is not modified in respect of this matter.
+- period: FY2025
+  opinion: Unmodified (PricewaterhouseCoopers)
+  emphasis_of_matter: none
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+  page: 3
+  note: 'Key audit matter: revenue recognition.'
+- period: 9M2025
+  opinion: Review conclusion, unmodified (PricewaterhouseCoopers)
+  emphasis_of_matter: none
+  source: 2270_SADAFCO/2025_Q3_filed2025-11-05.pdf
+  page: 3
+- period: 9M2026
+  opinion: Review conclusion, unmodified (PricewaterhouseCoopers)
+  emphasis_of_matter: none
+  source: 2270_SADAFCO/2026_Q3_filed2026-11-09.pdf
+  page: 3
+kpis_in_filings:
+- period: FY2022-9M2026
+  kpi: Volumes, capacity, utilisation, prices
+  value: null
+  unit: count
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+  page: 52
+  status: not found
+  note: Only segment and geographic revenue are printed.
+special_extractions:
+- table: Depreciation and impairment, continuing operations (SAR m)
+  note: DA_CF and IMPAIR_CF overrides use the continuing figures (segment note).
+  rows:
+  - period: FY2024
+    ppe_dep_total: 102.536
+    ppe_dep_discontinued: 2.541
+    rou_dep_total: 12.3
+    rou_dep_discontinued: 1.491
+    amortisation: 0.031
+    continuing_da: 110.835
+    source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+    page: 36,39,51
+  - period: FY2025
+    ppe_dep_total: 103.731
+    ppe_dep_discontinued: 1.526
+    rou_dep_total: 14.163
+    rou_dep_discontinued: 0.614
+    amortisation: 1.58
+    continuing_da: 117.334
+    impairment_total: 16.359
+    impairment_discontinued: 0.537
+    source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+    page: 36,37,39,51
+  - period: 9M2025
+    cash_flow_da: 83.344
+    segment_da: 81.739
+    source: 2270_SADAFCO/2026_Q3_filed2026-11-09.pdf
+    page: 8,14
+  - period: 9M2026
+    cash_flow_da: 95.424
+    segment_da: 95.332
+    source: 2270_SADAFCO/2026_Q3_filed2026-11-09.pdf
+    page: 8,14
+open_questions:
+- question: The FY2025 cash flow adds back right-of-use depreciation of 13.9 while the lease note prints 14.2 (13.5 continuing + 0.6 discontinued); the 0.25 gap is not explained.
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+  page: 11,39
+- question: SADAFCO Qatar revenue for January-November 2024 is not printed, so the FY2025/FY2024 perimeter step cannot be measured.
+  source: 2270_SADAFCO/2024_Annual_filed2025-03-25.pdf
+  page: 32
+- question: Lease terminations in FY2025 removed right-of-use assets of 0.65 and lease liabilities of 0.90, implying a gain of about 0.25 that is not printed; not registered as a one-off.
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+  page: 38
+- question: The interims print finance income as one line (18.1 in 9M2026, 27.7 in 9M2025) without the Murabaha/FVTPL split, so FVTPL sukuk income stays in 9M FIN_INC.
+  source: 2270_SADAFCO/2026_Q3_filed2026-11-09.pdf
+  page: 5
+- question: Initial direct costs paid on new land and building leases (20.4 in FY2025) are in investing cash flow but are not PP&E additions; they are left out of CAPEX.
+  source: 2270_SADAFCO/2025_Annual_filed2026-02-17.pdf
+  page: 11,38

@@ -1,0 +1,403 @@
+# Evidence from Saudi Steel Pipes Company filings. Facts only; page = physical PDF page; amounts in SAR m (the filings print SAR).
+# The primary statements of the annuals (p.7-10) and of the 2026 Q3 interim (p.4-7) are scanned: read by OCR and checked against totals.
+ticker: '1320'
+company: Saudi Steel Pipes Company
+perimeter_changes:
+- event: Control of Global Pipe Company (GPC) obtained by buying a further 22.27% (35% associate before, 57.27% after)
+  type: acquisition
+  date: '2023-05-17'
+  consideration: 23.639
+  revenue_contribution: 541.178
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2023
+  unit: SAR m
+  source: 1320_SSP/2023_Annual_filed2024-03-03.pdf
+  page: 28
+  quote: On May 17, 2023, the Company further acquired 22.27% of the shares of GPC for a purchase price of $6.3 million
+  note: 'Consolidated from 17 May 2023. The revenue contribution is GPC revenue in the non-controlling interest note (p.39, 17 May to 31 Dec 2023,
+    before intra-group eliminations; total comprehensive income 103.0). Pro forma net income "would not have changed materially" (p.28). Net assets
+    at fair value 299.6, bargain purchase gain 40.3, loss on derecognising the old 35% stake 9.7, net cash paid 15.4, acquisition costs 1.2 in admin
+    expenses. SSP also took on part of EEW''s corporate guarantees (exposure SR 268m at end-2023).'
+- event: GPC revenue for the period after control (non-controlling interest note, GPC 42.73% minority)
+  type: acquisition
+  date: '2023-05-17'
+  consideration: null
+  revenue_contribution: 541.178
+  profit_contribution: 102.964
+  pro_forma_revenue: null
+  period: FY2023
+  unit: SAR m
+  source: 1320_SSP/2023_Annual_filed2024-03-03.pdf
+  page: 39
+  quote: Revenue 541,178,263
+  note: Profit contribution is GPC total comprehensive income in the same table. GPC full-year revenue was 429.4 in FY2022 (as an associate, A22
+    p.32), 927.3 in FY2024 (A24 p.38) and 960.3 in FY2025 (A25 p.37). GPC's revenue for 1 January to 16 May 2023 is not disclosed.
+- event: TSM Arabia (process equipment, 100%) presented as discontinued since its main operating assets were sold in 2021
+  type: discontinued
+  date: '2021'
+  consideration: null
+  revenue_contribution: 0.0
+  profit_contribution: -0.685
+  pro_forma_revenue: null
+  period: FY2022
+  unit: SAR m
+  source: 1320_SSP/2022_Annual_filed2023-02-23.pdf
+  page: 48
+  quote: Revenue - 2,619,584
+  note: Discontinued revenue nil in FY2022 (2.6 in FY2021). Results of discontinued operations were -0.685 (FY2022), -0.200 (FY2023), +0.091
+    (FY2024) and -0.067 (FY2025), below profit before zakat of continuing operations.
+- event: TSM Arabia deconsolidated after the board resolved to liquidate it (loss of control)
+  type: deconsolidation
+  date: '2025-04-30'
+  consideration: null
+  revenue_contribution: 0.0
+  profit_contribution: -0.067
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 1320_SSP/2025_Annual_filed2026-03-01.pdf
+  page: 11
+  quote: As a result, TSM was deconsolidated from the Group’s consolidated financial statements effective from April 30, 2025.
+  note: 'Note 25 (p.47): "the Company and GPC constitute 100% of the revenue and operations of the Group". TSM had no revenue in FY2022-FY2025, so
+    the comparatives needed no re-presentation of revenue.'
+segments:
+- {period: FY2022, segment: Saudi Arabia, basis: geographic, revenue: 377.971, profit: null, unit: SAR m, source: 1320_SSP/2023_Annual_filed2024-03-03.pdf,
+  page: 46}
+- {period: FY2022, segment: Other countries, basis: geographic, revenue: 369.652, profit: null, unit: SAR m, source: 1320_SSP/2023_Annual_filed2024-03-03.pdf,
+  page: 46}
+- {period: FY2023, segment: Saudi Arabia, basis: geographic, revenue: 1010.162, profit: null, unit: SAR m, source: 1320_SSP/2023_Annual_filed2024-03-03.pdf,
+  page: 46}
+- {period: FY2023, segment: Other countries, basis: geographic, revenue: 324.546, profit: null, unit: SAR m, source: 1320_SSP/2023_Annual_filed2024-03-03.pdf,
+  page: 46}
+- {period: FY2024, segment: Saudi Arabia, basis: geographic, revenue: 1488.726, profit: null, unit: SAR m, source: 1320_SSP/2025_Annual_filed2026-03-01.pdf,
+  page: 45}
+- {period: FY2024, segment: Other countries, basis: geographic, revenue: 141.463, profit: null, unit: SAR m, source: 1320_SSP/2025_Annual_filed2026-03-01.pdf,
+  page: 45}
+- {period: FY2025, segment: Saudi Arabia, basis: geographic, revenue: 1360.825, profit: null, unit: SAR m, source: 1320_SSP/2025_Annual_filed2026-03-01.pdf,
+  page: 45}
+- {period: FY2025, segment: Other countries, basis: geographic, revenue: 51.429, profit: null, unit: SAR m, source: 1320_SSP/2025_Annual_filed2026-03-01.pdf,
+  page: 45}
+- {period: 9M2025, segment: Saudi Arabia, basis: geographic, revenue: 990.336, profit: null, unit: SAR m, source: 1320_SSP/2026_Q3_filed2026-11-12.pdf,
+  page: 14}
+- {period: 9M2025, segment: Other countries, basis: geographic, revenue: 40.687, profit: null, unit: SAR m, source: 1320_SSP/2026_Q3_filed2026-11-12.pdf,
+  page: 14}
+- {period: 9M2026, segment: Saudi Arabia, basis: geographic, revenue: 937.84, profit: null, unit: SAR m, source: 1320_SSP/2026_Q3_filed2026-11-12.pdf,
+  page: 14}
+- {period: 9M2026, segment: Other countries, basis: geographic, revenue: 16.977, profit: null, unit: SAR m, source: 1320_SSP/2026_Q3_filed2026-11-12.pdf,
+  page: 14}
+revenue_drivers:
+- period: FY2023
+  driver: GPC revenue from 17 May to 31 December 2023 (consolidated subsidiary, 42.73% minority), before intra-group eliminations
+  value: 541.178
+  unit: SAR m
+  source: 1320_SSP/2023_Annual_filed2024-03-03.pdf
+  page: 39
+  quote: Revenue 541,178,263
+- period: FY2024
+  driver: GPC revenue, full year (FY2023 post-acquisition period 541.2)
+  value: 927.3
+  unit: SAR m
+  source: 1320_SSP/2024_Annual_filed2025-03-02.pdf
+  page: 38
+  quote: Revenue 927,299,742 541,178,263
+- period: FY2025
+  driver: GPC revenue, full year (FY2024 927.3)
+  value: 960.257
+  unit: SAR m
+  source: 1320_SSP/2025_Annual_filed2026-03-01.pdf
+  page: 37
+  quote: Revenue 960,257,435 927,299,742
+- period: FY2022
+  driver: GPC revenue while a 35% associate (not consolidated; FY2021 203.9)
+  value: 429.426
+  unit: SAR m
+  source: 1320_SSP/2022_Annual_filed2023-02-23.pdf
+  page: 32
+  quote: Revenue 429,426,314 203,949,750
+- period: FY2023
+  driver: 'Share of revenue from one major customer and one major related party (FY2022: 77%)'
+  value: 76.0
+  unit: '%'
+  source: 1320_SSP/2023_Annual_filed2024-03-03.pdf
+  page: 46
+  quote: Revenue from one major customer and one major related party accounted for 76% of the total revenue for the year (2022:77%).
+- period: FY2025
+  driver: 'Share of revenue from two major customers and one major related party (FY2024: 70%)'
+  value: 84.0
+  unit: '%'
+  source: 1320_SSP/2025_Annual_filed2026-03-01.pdf
+  page: 45
+  quote: Revenue from two major customers and one major related party accounted for 84% of the total revenue for the year (2024:70%).
+- period: 9M2026
+  driver: 'Share of revenue from three major customers and two major related parties (9M2025: 89%, three customers and one related party)'
+  value: 91.0
+  unit: '%'
+  source: 1320_SSP/2026_Q3_filed2026-11-12.pdf
+  page: 14
+  quote: Revenue from three major customers and two major related parties accounted for 91% of the total revenue for the period
+- period: FY2023
+  driver: 'Sales to Tenaris Global Services Uruguay, an affiliate of the Tenaris shareholder (FY2022: 341.6)'
+  value: 234.913
+  unit: SAR m
+  source: 1320_SSP/2023_Annual_filed2024-03-03.pdf
+  page: 45
+  quote: Tenaris Global Services Uruguay Sales, net 234,912,996 341,559,943
+- period: FY2025
+  driver: 'Sales to Tenaris affiliates: Tenaris Global Services S.A 4.1 (FY2024: 77.7), Tenaris Global Services and Investments S.A.R.L. 46.2 (24.3),
+    Tenaris Saudi Arabia 5.8 (nil); total 56.2 (102.0)'
+  value: 56.16
+  unit: SAR m
+  source: 1320_SSP/2025_Annual_filed2026-03-01.pdf
+  page: 43
+  quote: Tenaris Global Services S.A Sales 4,105,626 77,689,494
+- period: FY2025
+  driver: 'Raw material consumed, net, in cost of revenue (FY2024: 858.4; FY2023: 774.2; FY2022: 489.6)'
+  value: 757.33
+  unit: SAR m
+  source: 1320_SSP/2025_Annual_filed2026-03-01.pdf
+  page: 46
+  quote: Raw material consumed, net 757,329,759 858,433,862
+- period: FY2025
+  driver: 'Claims in selling, marketing and distribution expenses (FY2024: 17.0; none shown in FY2023)'
+  value: 21.781
+  unit: SAR m
+  source: 1320_SSP/2025_Annual_filed2026-03-01.pdf
+  page: 46
+  quote: Claims 21,781,181 16,977,048
+- period: 9M2026
+  driver: Exports are a non-material part of the business; regional geopolitical developments had no material adverse impact
+  value: null
+  unit: SAR m
+  source: 1320_SSP/2026_Q3_filed2026-11-12.pdf
+  page: 18
+  quote: nor on the Group’s exports which represented a non-material portion of its overall business.
+one_offs:
+- period: FY2022
+  item: Gain on disposal of property, plant and equipment
+  amount: 0.021
+  unit: SAR m
+  pnl_line: Other income, net
+  recurring: false
+  source: 1320_SSP/2023_Annual_filed2024-03-03.pdf
+  page: 47
+  quote: Gain on disposal of property, plant and equipment 45,177 20,784
+- period: FY2023
+  item: Gain on bargain purchase of GPC
+  amount: 40.331
+  unit: SAR m
+  pnl_line: Gain on bargain purchase (separate line above finance charges)
+  recurring: false
+  source: 1320_SSP/2023_Annual_filed2024-03-03.pdf
+  page: 29
+  quote: Gain on bargain purchase 40,331
+- period: FY2023
+  item: Loss on derecognition of GPC as an associate (remeasurement of the 35% stake to fair value)
+  amount: -9.675
+  unit: SAR m
+  pnl_line: Loss on derecognition of associate (separate line above finance charges)
+  recurring: false
+  source: 1320_SSP/2023_Annual_filed2024-03-03.pdf
+  page: 29
+  quote: FV loss resulted from the derecognition of associate (9,675)
+- period: FY2023
+  item: Gain on disposal of property, plant and equipment
+  amount: 0.045
+  unit: SAR m
+  pnl_line: Other income, net
+  recurring: false
+  source: 1320_SSP/2023_Annual_filed2024-03-03.pdf
+  page: 47
+  quote: Gain on disposal of property, plant and equipment 45,177 20,784
+- period: FY2024
+  item: Gain on disposal of property, plant and equipment
+  amount: 0.104
+  unit: SAR m
+  pnl_line: Other income, net
+  recurring: false
+  source: 1320_SSP/2025_Annual_filed2026-03-01.pdf
+  page: 46
+  quote: Gain on disposal of property, plant and equipment 63,614 104,348
+- period: FY2025
+  item: Lands settlement compensation (sellers paid SR 211.5m to unwind the 2010 land purchase)
+  amount: 53.633
+  unit: SAR m
+  pnl_line: Lands settlement compensation (below operating income, above finance charges)
+  recurring: false
+  source: 1320_SSP/2025_Annual_filed2026-03-01.pdf
+  page: 53
+  quote: an aggregate amount of 211.5 million in cash which resulted in recording a net settlement compensation of ⃀ 53.6 million.
+- period: FY2025
+  item: Gain on disposal of property, plant and equipment
+  amount: 0.064
+  unit: SAR m
+  pnl_line: Other income, net
+  recurring: false
+  source: 1320_SSP/2025_Annual_filed2026-03-01.pdf
+  page: 46
+  quote: Gain on disposal of property, plant and equipment 63,614 104,348
+- period: 9M2025
+  item: Lands settlement compensation
+  amount: 53.633
+  unit: SAR m
+  pnl_line: Lands settlement compensation
+  recurring: false
+  source: 1320_SSP/2026_Q3_filed2026-11-12.pdf
+  page: 5
+  quote: Lands settlement compensation 16 - - - 53,632,986
+- period: 9M2026
+  item: Gain on disposal of property, plant and equipment
+  amount: 0.174
+  unit: SAR m
+  pnl_line: Other income, net (cash-flow add-back)
+  recurring: false
+  source: 1320_SSP/2026_Q3_filed2026-11-12.pdf
+  page: 7
+  quote: Gain on disposal of property, plant and equipment (173,998) -
+restatements:
+- period_restated: FY2024
+  item: Finance charges, net (FIN_COST)
+  from: 43.013
+  to: 44.937
+  unit: SAR m
+  reason: Finance charges of 0.752 moved out of cost of revenue and 1.172 out of administrative expenses; profit unchanged (note 29)
+  source: 1320_SSP/2025_Annual_filed2026-03-01.pdf
+  page: 53
+  quote: Cost of revenue Finance charges, net 752,076
+- period_restated: 9M2025
+  item: Finance charges, net (FIN_COST)
+  from: 25.145
+  to: 26.694
+  unit: SAR m
+  reason: Finance charges of 0.607 moved out of cost of revenue and 0.942 out of administrative expenses; profit unchanged (note 18)
+  source: 1320_SSP/2026_Q3_filed2026-11-12.pdf
+  page: 18
+  quote: Cost of revenue Finance charges, net 202,284 606,758
+significant_events:
+- date: '2021'
+  event: Electronic title deeds of land plots in Dammam (cost SR 157.9m, 811,284 sqm, bought February 2010) became inactive after a court order
+  financial_effect: Emphasis of matter in the FY2022, FY2023 and FY2024 audit reports; settled in April 2025
+  source: 1320_SSP/2022_Annual_filed2023-02-23.pdf
+  page: 54
+  quote: the electronic title deeds to plots of land owned by the Group had become inactive due to cancellation by a court order.
+- date: '2023-05-17'
+  event: Control of Global Pipe Company (57.27%); bargain purchase gain 40.3 and loss on the old stake 9.7
+  financial_effect: GPC consolidated from 17 May 2023 (revenue 541.2 to year end); borrowings of 460.6 taken on at acquisition
+  source: 1320_SSP/2023_Annual_filed2024-03-03.pdf
+  page: 28
+  quote: The Company has started to consolidate GPC’s balances and results of operations from May 17, 2023.
+- date: '2023-12-31'
+  event: GPC new production line substantially complete (capital work in progress SR 234.9m), in testing and commissioning, operations expected in 2024
+  financial_effect: SR 269.3m moved from capital work in progress to fixed assets in FY2024 (A24 p.31); revenue from the line not disclosed
+  source: 1320_SSP/2023_Annual_filed2024-03-03.pdf
+  page: 32
+  quote: The new production line is under testing and commissioning phase and GPC management is expected to start the operations during 2024.
+- date: '2024-06-30'
+  event: Transfer from capital work in progress mainly for a newly commissioned three-roll bending facility
+  financial_effect: not quantified in revenue
+  source: 1320_SSP/2024_Q2_filed2024-08-08.pdf
+  page: 10
+  quote: the transfer from capital work-in-progress represents mainly cost related to the newly commissioned three roll bending facility.
+- date: '2024'
+  event: GPC breached some loan covenants and obtained a waiver from the banks
+  financial_effect: Management says no impact on the repayment schedules
+  source: 1320_SSP/2024_Annual_filed2025-03-02.pdf
+  page: 39
+  quote: During the year, GPC has breached some of the covenants and obtained a waiver from the banks
+- date: '2024'
+  event: The SR 30m corporate guarantee given to an investee company in prior years was called and paid (provision made before FY2022)
+  financial_effect: Cash outflow in FY2024; no profit effect in FY2022-FY2025
+  source: 1320_SSP/2024_Annual_filed2025-03-02.pdf
+  page: 40
+  quote: During the year, the guarantee was called and the Company
+- date: '2025-04-28'
+  event: Land settlement with the sellers; purchase unwound, SR 211.5m received in cash
+  financial_effect: Net settlement compensation 53.6 in FY2025 (separate line above finance charges); proceeds 211.5 in investing cash flow
+  source: 1320_SSP/2025_Annual_filed2026-03-01.pdf
+  page: 53
+  quote: On April 28, 2025, the Company concluded a settlement with the sellers of the plots of land
+- date: '2025-04-30'
+  event: TSM Arabia deconsolidated on liquidation
+  financial_effect: Discontinued loss 0.067 in FY2025; no revenue effect
+  source: 1320_SSP/2025_Annual_filed2026-03-01.pdf
+  page: 11
+  quote: As a result, TSM was deconsolidated from the Group’s consolidated financial statements effective from April 30, 2025.
+- date: '2025-06-03'
+  event: Dividends for 2024 approved and paid by June 2025, regular SR 50.5m (SR 1 a share) plus extraordinary SR 149.1m (SR 2.95 a share)
+  financial_effect: Dividends paid 199.6 in FY2025 (37.5 in FY2024)
+  source: 1320_SSP/2026_Q3_filed2026-11-12.pdf
+  page: 17
+  quote: extraordinary cash dividends from retained earnings amounting to ⃀ 149.1 million (⃀ 2.95 per share)
+- date: '2025-09-08'
+  event: Statutory reserve of SR 75.8m transferred to retained earnings (bylaws amended by the EGM)
+  financial_effect: Within equity; no profit effect
+  source: 1320_SSP/2025_Annual_filed2026-03-01.pdf
+  page: 36
+  quote: to transfer the statutory reserve balance amounting to ⃀ 75,799,387 to retained earnings.
+- date: '2026-06-25'
+  event: Regular dividend for 2025 of SR 37.9m (SR 0.75 a share) approved and paid before 30 September 2026
+  financial_effect: Dividends paid 37.9 in 9M2026
+  source: 1320_SSP/2026_Q3_filed2026-11-12.pdf
+  page: 17
+  quote: the Board of Directors recommended regular cash dividends of ⃀ 37.9 million (⃀ 0.75 per share) for the year ended December 31, 2025
+audit_opinion:
+- period: FY2022
+  opinion: Unmodified (Dr. Mohamed Al-Amri & Co., BDO)
+  emphasis_of_matter: Inactive electronic title deeds of land plots (note 30); opinion not modified in respect of this matter
+  source: 1320_SSP/2022_Annual_filed2023-02-23.pdf
+  page: 3
+- period: FY2023
+  opinion: Unmodified (Dr. Mohamed Al-Amri & Co., BDO)
+  emphasis_of_matter: Inactive electronic title deeds of land plots (note 31); opinion not modified in respect of this matter
+  source: 1320_SSP/2023_Annual_filed2024-03-03.pdf
+  page: 3
+- period: FY2024
+  opinion: Unmodified (Dr. Mohamed Al-Amri & Co., BDO)
+  emphasis_of_matter: Inactive electronic title deeds of land plots (note 30); opinion not modified in respect of this matter
+  source: 1320_SSP/2024_Annual_filed2025-03-02.pdf
+  page: 3
+- period: FY2025
+  opinion: Unmodified (Dr. Mohamed Al-Amri & Co., BDO)
+  emphasis_of_matter: null
+  source: 1320_SSP/2025_Annual_filed2026-03-01.pdf
+  page: 3
+- period: 9M2026
+  opinion: Unmodified review conclusion (Dr. Mohamed Al-Amri & Co.)
+  emphasis_of_matter: null
+  source: 1320_SSP/2026_Q3_filed2026-11-12.pdf
+  page: 3
+kpis_in_filings:
+- period: FY2022-9M2026
+  kpi: Volumes (tonnes), capacity, utilisation, average selling prices, order backlog, steel-price pass-through
+  value: null
+  unit: count
+  source: 1320_SSP/2025_Annual_filed2026-03-01.pdf
+  page: null
+  status: not found
+  note: The statements give revenue by region (Saudi Arabia, other countries), customer concentration, related-party sales, GPC revenue in the
+    minority-interest note and raw material consumed only.
+special_extractions:
+- item: Finance charges, net (FIN_COST) basis
+  source: 1320_SSP/2025_Annual_filed2026-03-01.pdf p.46-47; 1320_SSP/2022_Annual_filed2023-02-23.pdf p.48
+  note: 'Finance charges include bank charges and fees. FY2025: borrowings 24.31, bank charges 8.03, leases 0.46, other (end-of-service interest)
+    2.07 = 34.86. FY2024: 32.26, 10.35, 0.40, 1.92 = 44.94 (as re-presented). FY2022: borrowings 10.87, bank charges 2.96, leases 0.20, employee-loan
+    unwinding -0.22.'
+- item: Finance income (FIN_INC) basis
+  source: 1320_SSP/2025_Annual_filed2026-03-01.pdf p.8 (OCR), p.10 (OCR); 1320_SSP/2026_Q3_filed2026-11-12.pdf p.5, p.7 (OCR)
+  note: 'Income-statement "interest income" / "finance income": FY2023 2.38, FY2024 1.26, FY2025 4.03, 9M2025 3.40, 9M2026 3.12; nil in FY2022.
+    The cash-flow add-backs are much smaller (FY2025 0.05, FY2024 0.47, 9M2026 0.08, 9M2025 0.18).'
+- item: Items kept in operating income (not one-offs)
+  source: 1320_SSP/2025_Annual_filed2026-03-01.pdf p.46; 1320_SSP/2023_Annual_filed2024-03-03.pdf p.47; 1320_SSP/2026_Q3_filed2026-11-12.pdf p.5, p.7
+  note: 'Expected credit losses: FY2022 charge 0.58, FY2023 charge 2.04, FY2024 reversal 1.08, FY2025 reversal 0.82, 9M2025 reversal 0.81, 9M2026
+    charge 8.56. Slow-moving inventory: FY2022 reversal 3.88, FY2023 allowance 4.08, FY2024 reversal 3.11, FY2025 reversal 1.95. "Other, net"
+    in other income 0.38 (FY2022), 5.15 (FY2023), 3.67 (FY2024), 11.55 (FY2025), not described. Indemnity cost in admin 6.68 (FY2024). FX differences
+    are not shown separately.'
+- item: Impairment and write-off
+  source: 1320_SSP/2023_Annual_filed2024-03-03.pdf p.10 (OCR)
+  note: FY2022 PP&E write-off 0.114 is in IMPAIR_CF (not a one-off). Chemical Development Company (20%, at fair value through profit or loss) is
+    fully impaired, with no movement in FY2022-9M2026.
+open_questions:
+- GPC revenue for 1 January to 16 May 2024 (the months not owned in the FY2023 comparison) is not disclosed, so the FY2024 perimeter step is not determinable.
+- Intra-group sales between SSP and GPC after 17 May 2023 are not disclosed; GPC revenue in the minority-interest note may be before eliminations.
+- The zakat effect of the land settlement and the tax effect and minority share of the GPC acquisition results are not disclosed.
+- '"Other, net" in other income rose to SR 11.6m in FY2025 (SR 3.7m in FY2024) without explanation.'

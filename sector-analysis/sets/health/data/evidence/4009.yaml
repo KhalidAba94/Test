@@ -1,0 +1,926 @@
+# Evidence from Middle East Healthcare Company (Saudi German Health) filings. Facts only; page = physical PDF page; amounts in SAR m (the filings print SAR) unless a unit says otherwise.
+ticker: '4009'
+company: Middle East Healthcare Company (Saudi German Health)
+perimeter_changes:
+- event: No acquisition, disposal, deconsolidation or discontinued operation of a business found in FY2022-9M2026; one consolidated
+    subsidiary (National Hail Company for Healthcare) throughout, plus hospital branches
+  type: null
+  date: null
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2022-9M2026
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2026_Q3_filed2026-11-16.pdf
+  page: 8
+  quote: null
+  status: not found
+- event: Stake in National Hail Company for Healthcare (NHC, already a subsidiary) raised from 47% to 53.89%
+  type: null
+  date: 2022-Q2
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2022
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2022_Annual_filed2023-03-06.pdf
+  page: 41
+  quote: During the second quarter of financial year 2022, the Parent Company increased its stake in the subsidiary from 47% to 53.89%.
+  note: Change in ownership of a consolidated subsidiary (NCI +7.8 in equity); no perimeter effect on revenue. NHC revenue 146.0 (FY2022),
+    177.3 (FY2023), 184.9 (FY2024), 221.9 (FY2025), before intra-group eliminations.
+- event: 'Associate Al Sobh Investment Holding (22.41%): agreement of 30 September 2022 to invest 70; advances of 10 (21 August 2023),
+    51 (2024) and 9 (2025); shares issued 14 April 2024; its hospital opened (soft opening) in October 2025'
+  type: acquisition
+  date: '2024-04-14'
+  consideration: 70.0
+  revenue_contribution: 0.0
+  profit_contribution: -13.857
+  pro_forma_revenue: null
+  period: FY2023-FY2025
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2025_Annual_filed2026-03-04.pdf
+  page: 35
+  quote: On 30 September 2022, the Group signed agreement with Al Sobh Investment Holding Limited to invest a total amount of 70 million.
+  note: Equity-accounted, so no revenue is consolidated. Share of loss -0.52 (FY2024), -13.86 (FY2025), -2.59 (9M2025), -18.52 (9M2026).
+    The payments are on the investing line "Advance for investment" / "Investment in an associate" (A23 p12; A25 p12; Q326 p7), not
+    in CAPEX. Associate FY2025 revenue 4.7 and loss 55.8 (A25 p36).
+- event: 'Two new wholly owned subsidiaries approved 21 December 2025: Viva Radix Company (pharmacy management, capital 0.1) and Saudi
+    German Health for Medical Care and Services (capital 1.0)'
+  type: new_subsidiary
+  date: '2025-12-21'
+  consideration: 1.1
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: 9M2026
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2025_Annual_filed2026-03-04.pdf
+  page: 58
+  quote: approved the establishment of two wholly owned limited liability companies
+  note: 'Newly formed (Viva Radix registered 18 January 2026); both listed as 100% subsidiaries at 30 September 2026 (Q326 p8). Start-ups,
+    not acquisitions: no perimeter step.'
+segments:
+- period: FY2022
+  segment: Inpatient services
+  basis: product
+  revenue: 1238.98
+  profit: 437.968
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2022_Annual_filed2023-03-06.pdf
+  page: 32
+  note: Profit = segment gross profit; operating expenses are not allocated.
+- period: FY2022
+  segment: Outpatient services
+  basis: product
+  revenue: 587.88
+  profit: 177.209
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2022_Annual_filed2023-03-06.pdf
+  page: 32
+- period: FY2022
+  segment: Pharmacy sales
+  basis: product
+  revenue: 313.54
+  profit: 53.976
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2022_Annual_filed2023-03-06.pdf
+  page: 32
+- period: FY2022
+  segment: Others
+  basis: product
+  revenue: 11.345
+  profit: 10.855
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2022_Annual_filed2023-03-06.pdf
+  page: 32
+- period: FY2023
+  segment: Inpatient services
+  basis: product
+  revenue: 1545.329
+  profit: 643.174
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2024_Annual_filed2025-03-10.pdf
+  page: 31
+  note: FY2023 restated (note 38); revenue and gross profit are unchanged by the restatement.
+- period: FY2023
+  segment: Outpatient services
+  basis: product
+  revenue: 740.194
+  profit: 281.085
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2024_Annual_filed2025-03-10.pdf
+  page: 31
+- period: FY2023
+  segment: Pharmacy sales
+  basis: product
+  revenue: 361.061
+  profit: 84.006
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2024_Annual_filed2025-03-10.pdf
+  page: 31
+- period: FY2023
+  segment: Others
+  basis: product
+  revenue: 6.587
+  profit: 6.145
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2024_Annual_filed2025-03-10.pdf
+  page: 31
+- period: FY2024
+  segment: Inpatient services
+  basis: product
+  revenue: 1628.121
+  profit: 679.481
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2025_Annual_filed2026-03-04.pdf
+  page: 32
+- period: FY2024
+  segment: Outpatient services
+  basis: product
+  revenue: 852.683
+  profit: 334.746
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2025_Annual_filed2026-03-04.pdf
+  page: 32
+- period: FY2024
+  segment: Pharmacy sales
+  basis: product
+  revenue: 393.245
+  profit: 93.527
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2025_Annual_filed2026-03-04.pdf
+  page: 32
+- period: FY2024
+  segment: Others
+  basis: product
+  revenue: 8.77
+  profit: 6.143
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2025_Annual_filed2026-03-04.pdf
+  page: 32
+- period: FY2025
+  segment: Inpatient services
+  basis: product
+  revenue: 1722.671
+  profit: 681.613
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2025_Annual_filed2026-03-04.pdf
+  page: 32
+  note: As first reported (FY2025 annual); not restated for the 2026 note 24 errors.
+- period: FY2025
+  segment: Outpatient services
+  basis: product
+  revenue: 968.934
+  profit: 372.648
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2025_Annual_filed2026-03-04.pdf
+  page: 32
+- period: FY2025
+  segment: Pharmacy sales
+  basis: product
+  revenue: 407.745
+  profit: 103.057
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2025_Annual_filed2026-03-04.pdf
+  page: 32
+- period: FY2025
+  segment: Others
+  basis: product
+  revenue: 3.283
+  profit: 2.725
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2025_Annual_filed2026-03-04.pdf
+  page: 32
+- period: 9M2025
+  segment: Inpatient services
+  basis: product
+  revenue: 1278.149
+  profit: 515.869
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2026_Q3_filed2026-11-16.pdf
+  page: 25
+  note: 'IFRS 18 re-presented (note 3.1) and restated (note 24): cost of revenue 16.76 lower than first reported.'
+- period: 9M2025
+  segment: Outpatient services
+  basis: product
+  revenue: 701.318
+  profit: 271.92
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2026_Q3_filed2026-11-16.pdf
+  page: 25
+- period: 9M2025
+  segment: Pharmacy sales
+  basis: product
+  revenue: 311.028
+  profit: 83.313
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2026_Q3_filed2026-11-16.pdf
+  page: 25
+- period: 9M2025
+  segment: Others
+  basis: product
+  revenue: 2.954
+  profit: 2.441
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2026_Q3_filed2026-11-16.pdf
+  page: 25
+- period: 9M2026
+  segment: Inpatient services
+  basis: product
+  revenue: 1433.911
+  profit: 514.326
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2026_Q3_filed2026-11-16.pdf
+  page: 25
+- period: 9M2026
+  segment: Outpatient services
+  basis: product
+  revenue: 740.396
+  profit: 229.716
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2026_Q3_filed2026-11-16.pdf
+  page: 25
+- period: 9M2026
+  segment: Pharmacy sales
+  basis: product
+  revenue: 299.935
+  profit: 58.947
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2026_Q3_filed2026-11-16.pdf
+  page: 25
+- period: 9M2026
+  segment: Others
+  basis: product
+  revenue: 13.658
+  profit: 8.965
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2026_Q3_filed2026-11-16.pdf
+  page: 25
+revenue_drivers:
+- period: FY2022
+  driver: Foreign business = management fees on the Dubai and Cairo hospitals, share of revenue
+  value: 0.41
+  unit: '%'
+  source: 4009_SAUDI_GERMAN_HEALTH/2022_Annual_filed2023-03-06.pdf
+  page: 32
+  quote: Business in other countries represent management fees on Dubai and Cairo Hospitals which represent 0.41% of total revenue
+- period: FY2025
+  driver: Foreign business = management fees on the Dubai and Cairo hospitals, share of revenue (also 0.17% in FY2024, A24 p31)
+  value: 0.17
+  unit: '%'
+  source: 4009_SAUDI_GERMAN_HEALTH/2025_Annual_filed2026-03-04.pdf
+  page: 32
+  quote: countries represent management fees on Dubai and Cairo Hospitals which represent 0.17% of total revenue
+- period: 9M2026
+  driver: Foreign business = management fees on the Dubai and Cairo hospitals, share of revenue; all operating assets in Saudi Arabia
+  value: 0.41
+  unit: '%'
+  source: 4009_SAUDI_GERMAN_HEALTH/2026_Q3_filed2026-11-16.pdf
+  page: 25
+  quote: All of the Group’s operating assets and principal markets of activity are located in the Kingdom of Saudi Arabia.
+- period: FY2022-9M2026
+  driver: 'Beds, admissions, outpatient visits, occupancy, revenue per patient and revenue by payer: not printed in any filing'
+  value: null
+  unit: count
+  source: 4009_SAUDI_GERMAN_HEALTH/2025_Annual_filed2026-03-04.pdf
+  page: 32
+  quote: null
+  status: not found
+- period: FY2022-9M2026
+  driver: 'Medical rejections deducted from revenue: estimated through rejection rates (revenue net of expected rejections); amounts
+    not printed'
+  value: null
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2025_Annual_filed2026-03-04.pdf
+  page: 19
+  quote: recognized when the services are rendered to the patient net off any discount or rebates and expected rejections by the insurance
+    companies
+  note: The FY2024 and FY2025 auditors name the rejection-rate estimate in the revenue key audit matter (A24 p4; A25 p4).
+- period: FY2023
+  driver: 'Staff salaries and benefits in cost of revenue (FY2022: 810.4)'
+  value: 905.98
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2023_Annual_filed2024-04-03.pdf
+  page: 48
+  quote: Staff salaries and benefits 905,980,243 810,436,022
+- period: FY2025
+  driver: 'Staff salaries and benefits in cost of revenue (FY2024: 985.8)'
+  value: 1089.288
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2025_Annual_filed2026-03-04.pdf
+  page: 51
+  quote: Staff salaries and benefits 1,089,287,848 985,820,268
+- period: FY2023
+  driver: 'Medicines and disposal supplies in cost of revenue (FY2022: 446.3)'
+  value: 452.279
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2023_Annual_filed2024-04-03.pdf
+  page: 48
+  quote: Medicines and disposal supplies 452,278,907 446,265,740
+- period: FY2025
+  driver: 'Medicines and disposal supplies in cost of revenue (FY2024: 482.2)'
+  value: 516.159
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2025_Annual_filed2026-03-04.pdf
+  page: 51
+  quote: Medicines and disposal supplies 516,159,282 482,235,489
+- period: FY2025
+  driver: 'Advertisement and marketing (FY2024: 56.8; FY2023: 41.3; FY2022: 22.8, A23 p48)'
+  value: 84.948
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2025_Annual_filed2026-03-04.pdf
+  page: 51
+  quote: Advertisement and marketing 84,948,203 56,793,363
+- period: FY2025
+  driver: 'Revenue of the subsidiary National Hail Company for Healthcare (FY2024: 184.9), before eliminations'
+  value: 221.938
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2025_Annual_filed2026-03-04.pdf
+  page: 40
+  quote: Revenue 221,937,796 184,927,267
+- period: FY2025
+  driver: 'Receivables due from government and insurance entities, share of trade receivables (FY2024: 92%; FY2023: 98%; FY2022: 97%,
+    A23 p35)'
+  value: 90
+  unit: '%'
+  source: 4009_SAUDI_GERMAN_HEALTH/2025_Annual_filed2026-03-04.pdf
+  page: 36
+  quote: approximately 90% of the Group’s accounts receivable’s balance was due from various governmental
+- period: 9M2026
+  driver: 'Cost of inventories recognised (9M2025: 373)'
+  value: 417
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2026_Q3_filed2026-11-16.pdf
+  page: 17
+  quote: 'period ended 30 September 2026 amounted to 417 million (30 September 2025: 373 million).'
+- period: FY2022
+  driver: Expected credit loss charge on trade receivables (in G&A)
+  value: 1.57
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2023_Annual_filed2024-04-03.pdf
+  page: 36
+  quote: Charge during the year (note 27) 32,069,738 1,569,508
+- period: FY2023
+  driver: Expected credit loss charge on trade receivables (in G&A)
+  value: 32.07
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2023_Annual_filed2024-04-03.pdf
+  page: 36
+  quote: Charge during the year (note 27) 32,069,738 1,569,508
+- period: FY2024
+  driver: Expected credit loss reversal on trade receivables (in G&A)
+  value: -29.047
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2024_Annual_filed2025-03-10.pdf
+  page: 50
+  quote: (Reversal) / allowance for expected credit losses (note 10) (29,047,204) 32,069,738
+- period: FY2025
+  driver: Expected credit loss charge on trade receivables, as first reported (restated to 190.66 in the 2026 Q3 interim, p16)
+  value: 6.384
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2025_Annual_filed2026-03-04.pdf
+  page: 12
+  quote: Charge / (Reversal) of allowance for expected credit losses 9 6,384,333 (29,047,204)
+- period: 9M2025
+  driver: Impairment of reinstated trade receivables and other assets, restated (0.36 first reported plus 184.17 restatement)
+  value: 184.53
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2026_Q3_filed2026-11-16.pdf
+  page: 4
+  quote: Impairment of reinstated trade receivables and other assets 6&16 - (134,156,610) (3,361,912) (184,530,318)
+- period: 9M2026
+  driver: Impairment of reinstated trade receivables and other assets (on an amount due from a related party; trade receivable ECL nil)
+  value: 3.362
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2026_Q3_filed2026-11-16.pdf
+  page: 16
+  quote: Charge during the period/year - 190,657,522
+  note: The trade receivable allowance is unchanged at 504.25 in 9M2026; the 3.36 relates to other assets due from Bait Al Batterjee
+    Medical Company (note 16, p21-22).
+- period: FY2025
+  driver: 'Short-term lease expense in cost of revenue (FY2024: 4.85); below 5% of calculated EBITDA'
+  value: 8.138
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2025_Annual_filed2026-03-04.pdf
+  page: 39
+  quote: Expense relating to short term leases (included in cost of revenue) 8,137,814 4,845,367
+- period: FY2024
+  driver: Deferred government-grant income released to finance cost (MOF interest-free loan); FY2025 2.43
+  value: 1.331
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2025_Annual_filed2026-03-04.pdf
+  page: 43
+  quote: Transferred to consolidated statement of profit or loss (note 31) (2,433,615) (1,331,075)
+one_offs:
+- period: FY2022
+  item: Loss on disposal of property and equipment
+  amount: -1.979
+  unit: SAR m
+  pnl_line: Other income, net
+  recurring: false
+  source: 4009_SAUDI_GERMAN_HEALTH/2022_Annual_filed2023-03-06.pdf
+  page: 12
+  quote: Loss on disposal of property and equipment 28 1,978,636 1,675,514
+- period: FY2023
+  item: Loss on disposal of property and equipment
+  amount: -0.755
+  unit: SAR m
+  pnl_line: Other income, net
+  recurring: false
+  source: 4009_SAUDI_GERMAN_HEALTH/2024_Annual_filed2025-03-10.pdf
+  page: 50
+  quote: Gain / (Loss) on disposal of property and equipment 19,063,065 (755,348)
+- period: FY2023
+  item: Fair value gain on derivative financial instruments (interest-rate derivatives not designated as hedges; added by the FY2023
+    restatement)
+  amount: 7.85
+  unit: SAR m
+  pnl_line: Other income, net
+  recurring: false
+  source: 4009_SAUDI_GERMAN_HEALTH/2024_Annual_filed2025-03-10.pdf
+  page: 50
+  quote: Fair value gain on derivative financial instruments 2,272,929 7,850,350
+- period: FY2023
+  item: 'Provision for claims: ZATCA withholding-tax and zakat claims for 2015-2020 charged to G&A (20.0 first reported plus 18.53 restatement)'
+  amount: -38.531
+  unit: SAR m
+  pnl_line: General and administrative expenses
+  recurring: false
+  source: 4009_SAUDI_GERMAN_HEALTH/2024_Annual_filed2025-03-10.pdf
+  page: 50
+  quote: Provision for claims - 38,531,203
+  note: Prior-year tax items booked inside operating income (note 38.1, p56). The other 152.46 of the restatement is in the zakat line
+    (below PBT).
+- period: FY2024
+  item: Gain on zakat liability restructure (instalment plan with ZATCA discounted at 6.25%)
+  amount: 45.451
+  unit: SAR m
+  pnl_line: Other income, net
+  recurring: false
+  source: 4009_SAUDI_GERMAN_HEALTH/2024_Annual_filed2025-03-10.pdf
+  page: 50
+  quote: Gain on zakat liability restructure (note 26) 45,450,835 -
+  note: 'Settlement with a government authority: 152.46 payable over 12 years in 48 instalments, NPV 107.0 (A24 p46).'
+- period: FY2024
+  item: Gain on disposal of property and equipment
+  amount: 19.063
+  unit: SAR m
+  pnl_line: Other income, net
+  recurring: false
+  source: 4009_SAUDI_GERMAN_HEALTH/2024_Annual_filed2025-03-10.pdf
+  page: 50
+  quote: Gain / (Loss) on disposal of property and equipment 19,063,065 (755,348)
+- period: FY2024
+  item: Fair value gain on derivative financial instruments (not hedge-accounted)
+  amount: 2.273
+  unit: SAR m
+  pnl_line: Other income, net
+  recurring: false
+  source: 4009_SAUDI_GERMAN_HEALTH/2024_Annual_filed2025-03-10.pdf
+  page: 50
+  quote: Fair value gain on derivative financial instruments 2,272,929 7,850,350
+- period: FY2025
+  item: Gain on disposal of property and equipment, mainly a former staff residential building sold on 23 March 2025 for 122 (net book
+    value 8)
+  amount: 113.26
+  unit: SAR m
+  pnl_line: Other income, net
+  recurring: false
+  source: 4009_SAUDI_GERMAN_HEALTH/2025_Annual_filed2026-03-04.pdf
+  page: 52
+  quote: Gain on disposal of property and equipment (note 6) 113,259,737 19,063,065
+- period: FY2025
+  item: Gain on derivative financial instruments (not hedge-accounted)
+  amount: 11.573
+  unit: SAR m
+  pnl_line: Other income, net
+  recurring: false
+  source: 4009_SAUDI_GERMAN_HEALTH/2025_Annual_filed2026-03-04.pdf
+  page: 12
+  quote: Gain on derivative financial instruments 30 (11,572,756) (2,272,929)
+- period: FY2025
+  item: Gain on termination of lease liabilities
+  amount: 1.445
+  unit: SAR m
+  pnl_line: Inside operating income (line not named; cash-flow add-back)
+  recurring: false
+  source: 4009_SAUDI_GERMAN_HEALTH/2025_Annual_filed2026-03-04.pdf
+  page: 12
+  quote: Gain on termination of lease liabilities (1,444,995)
+- period: 9M2025
+  item: Gain on disposal of property and equipment (the staff building sale)
+  amount: 114.532
+  unit: SAR m
+  pnl_line: Other operating income, net (IFRS 18)
+  recurring: false
+  source: 4009_SAUDI_GERMAN_HEALTH/2026_Q3_filed2026-11-16.pdf
+  page: 7
+  quote: Loss / (Gain) on disposal of property and equipment & intangible assets 351,235 (114,532,178)
+- period: 9M2026
+  item: Loss on disposal of property and equipment and intangible assets
+  amount: -0.351
+  unit: SAR m
+  pnl_line: Other operating income, net (IFRS 18)
+  recurring: false
+  source: 4009_SAUDI_GERMAN_HEALTH/2026_Q3_filed2026-11-16.pdf
+  page: 7
+  quote: Loss / (Gain) on disposal of property and equipment & intangible assets 351,235 (114,532,178)
+- period: 9M2025
+  item: Derivative fair-value gain 9.23 (moved from other income to finance costs under IFRS 18); outside our operating income, so not
+    registered
+  amount: 9.23
+  unit: SAR m
+  pnl_line: Finance costs (IFRS 18 re-presentation)
+  recurring: false
+  source: 4009_SAUDI_GERMAN_HEALTH/2026_Q3_filed2026-11-16.pdf
+  page: 11
+  quote: Finance costs have been re‑classified and presented within the financing category
+  note: 'First reported in other income (2025 Q3 interim p24). 9M2026: a 3.51 derivative loss inside finance costs (Q326 p20).'
+restatements:
+- period_restated: FY2023
+  item: Profit before zakat
+  from: 201.618
+  to: 190.937
+  unit: SAR m
+  reason: ZATCA claims for 2015-2020 provided (18.53 in G&A) and derivatives not previously recognised (gain 7.85), FY2024 annual note
+    38
+  source: 4009_SAUDI_GERMAN_HEALTH/2024_Annual_filed2025-03-10.pdf
+  page: 56
+  quote: PROFIT BEFORE ZAKAT 201,617,511 (10,680,853) 190,936,658
+- period_restated: FY2023
+  item: Zakat expense and provision for claims
+  from: 17.983
+  to: 170.44
+  unit: SAR m
+  reason: Additional provision of 171 for ZATCA assessments 2015-2020 (152.46 zakat; 18.53 withholding tax in G&A), note 38.1
+  source: 4009_SAUDI_GERMAN_HEALTH/2024_Annual_filed2025-03-10.pdf
+  page: 56
+  quote: it was determined that a provision should have been recognized during the year ended 31 December 2023, for an additional amount
+    of SAR 171 million
+- period_restated: FY2023
+  item: Net profit for the year
+  from: 183.635
+  to: 20.497
+  unit: SAR m
+  reason: Note 38.1 and 38.2
+  source: 4009_SAUDI_GERMAN_HEALTH/2024_Annual_filed2025-03-10.pdf
+  page: 56
+  quote: Net profit for the year 183,634,539 (163,137,993) 20,496,546
+- period_restated: FY2023
+  item: Derivative financial instruments (liability), 31 December 2023
+  from: 0.0
+  to: 28.481
+  unit: SAR m
+  reason: Fair value of interest-rate derivatives not recognised in FY2022-FY2023 (IFRS 9), note 38.2
+  source: 4009_SAUDI_GERMAN_HEALTH/2024_Annual_filed2025-03-10.pdf
+  page: 56
+  quote: This review identified that the fair value of these financial instruments had not been recognized in the financial statements
+- period_restated: FY2023
+  item: Retained earnings, 31 December 2023
+  from: 377.411
+  to: 177.942
+  unit: SAR m
+  reason: Note 38 (-199.47)
+  source: 4009_SAUDI_GERMAN_HEALTH/2024_Annual_filed2025-03-10.pdf
+  page: 56
+  quote: Retained Earnings 377,410,906 (199,469,112) 177,941,794
+- period_restated: FY2022 (opening 1 January 2023)
+  item: Retained earnings, 1 January 2023 (third balance sheet only)
+  from: 242.688
+  to: 206.357
+  unit: SAR m
+  reason: Derivative liability of 36.33 at 1 January 2023, note 38.2; FY2022 profit and cash flow not restated, so FY2022 is kept as
+    first reported
+  source: 4009_SAUDI_GERMAN_HEALTH/2024_Annual_filed2025-03-10.pdf
+  page: 57
+  quote: Retained earnings 38.2 242,688,046 (36,331,118) 206,356,928
+- period_restated: FY2025 (31 December 2025)
+  item: Retained earnings
+  from: 725.606
+  to: 331.283
+  unit: SAR m
+  reason: 'Prior-period errors: PP&E overstated (-398.33), receivables understated (+428.38) with ECL allowance (-428.38); NCI -4.01.
+    2026 Q3 note 24'
+  source: 4009_SAUDI_GERMAN_HEALTH/2026_Q3_filed2026-11-16.pdf
+  page: 27
+  quote: Retained earnings 725,605,702 (394,323,061) 331,282,641
+- period_restated: FY2025 (31 December 2025)
+  item: Property and equipment
+  from: 2973.3
+  to: 2574.968
+  unit: SAR m
+  reason: 2026 Q3 note 24
+  source: 4009_SAUDI_GERMAN_HEALTH/2026_Q3_filed2026-11-16.pdf
+  page: 27
+  quote: The errors resulted in an overstatement of property and equipment, with a corresponding understatement of receivables and of
+    the related expected credit loss allowance
+- period_restated: FY2025 (31 December 2025)
+  item: Expected credit loss allowance on trade receivables
+  from: 75.866
+  to: 504.251
+  unit: SAR m
+  reason: Receivables reinstated gross (+428.38) and fully provided; FY2025 ECL charge restated to 190.66 (first reported 6.38)
+  source: 4009_SAUDI_GERMAN_HEALTH/2026_Q3_filed2026-11-16.pdf
+  page: 16
+  quote: Charge during the period/year - 190,657,522
+- period_restated: FY2024 (1 January 2025)
+  item: Retained earnings
+  from: 478.188
+  to: 244.041
+  unit: SAR m
+  reason: PP&E -238.45, receivables +244.11, ECL -244.11; NCI -4.30. 2026 Q3 note 24
+  source: 4009_SAUDI_GERMAN_HEALTH/2026_Q3_filed2026-11-16.pdf
+  page: 27
+  quote: Retained earnings 478,188,261 (234,147,510) 244,040,751
+- period_restated: 9M2025
+  item: Profit for the period
+  from: 272.141
+  to: 104.731
+  unit: SAR m
+  reason: Cost of revenue 16.76 lower (depreciation) and impairment of reinstated receivables 184.17, 2026 Q3 note 24
+  source: 4009_SAUDI_GERMAN_HEALTH/2026_Q3_filed2026-11-16.pdf
+  page: 27
+  quote: Profit for the period 272,140,579 (167,409,387) 104,731,192
+- period_restated: 9M2025
+  item: Net cash generated from operating activities
+  from: 537.254
+  to: 353.086
+  unit: SAR m
+  reason: 184.17 of payments moved from investing (PP&E additions) to operating, note 24
+  source: 4009_SAUDI_GERMAN_HEALTH/2026_Q3_filed2026-11-16.pdf
+  page: 27
+  quote: Net cash generated from operating activities 537,253,571 (184,167,828) 353,085,743
+- period_restated: 9M2025
+  item: 'Presentation under IFRS 18 (early adopted): revenue -0.39; cost of revenue +18.47 moved from selling (18.45) and G&A (2.43);
+    other income moved into operating profit; derivative gain 9.23 moved to finance costs'
+  from: 2293.841
+  to: 2293.45
+  unit: SAR m
+  reason: IFRS 18 re-presentation, 2026 Q3 note 3.1
+  source: 4009_SAUDI_GERMAN_HEALTH/2026_Q3_filed2026-11-16.pdf
+  page: 11
+  quote: Other income, net has been re‑classified as other operating income, net within the operating category
+- period_restated: FY2025 (31 December 2025), first version
+  item: Property and equipment and retained earnings (2026 Q2 interim version)
+  from: 2973.3
+  to: 2575.709
+  unit: SAR m
+  reason: The 2026 Q2 interim restated only PP&E and retained earnings (-397.59; -238.72 at 1 January 2025); the Q3 interim replaced
+    these amounts
+  source: 4009_SAUDI_GERMAN_HEALTH/2026_Q2_filed2026-08-19.pdf
+  page: 27
+  quote: Property and equipment 2,973,300,487 (397,591,429) 2,575,709,058
+significant_events:
+- date: '2016-03-29'
+  event: Shares listed on the Saudi Exchange (before our periods)
+  financial_effect: null
+  source: 4009_SAUDI_GERMAN_HEALTH/2026_Q3_filed2026-11-16.pdf
+  page: 8
+  quote: the Company’s shares were listed on the Saudi Exchange (Tadawul) on 20 Jumada Al‑Thani 1437H (corresponding to 29 March 2016)
+- date: '2022'
+  event: 'Capital work in progress: new hospital in Makkah, Riyadh hospital expansion, Dammam staff accommodation, renovations; expected
+    completion by 30 June 2023. Borrowing costs capitalised 10.8 (FY2022) and 9.4 (FY2021)'
+  financial_effect: 10.811
+  source: 4009_SAUDI_GERMAN_HEALTH/2022_Annual_filed2023-03-06.pdf
+  page: 36
+  quote: the progress billings for the construction of a new hospital in Makkah, expansion of a hospital in Riyadh, staff accommodation
+    in Dammam
+- date: '2023'
+  event: 533.97 transferred from capital work in progress to buildings and equipment in FY2023 (45.70 in FY2022)
+  financial_effect: 533.968
+  source: 4009_SAUDI_GERMAN_HEALTH/2023_Annual_filed2024-04-03.pdf
+  page: 12
+  quote: Transfer of assets from CWIP to Property and equippfent 7 533,968,154 45,699,041
+  note: 'Non-cash note to the cash flow (OCR text, spelling as read). PP&E note p.33 transfers row: buildings +453.70, medical equipment
+    +37.39, furniture +19.33, CWIP -533.97.'
+- date: '2023-10-09'
+  event: Branch registration Saudi German Hospital - Bisha (beds and opening date not printed)
+  financial_effect: null
+  source: 4009_SAUDI_GERMAN_HEALTH/2026_Q3_filed2026-11-16.pdf
+  page: 8
+  quote: Saudi German Hospital - Bisha 5903509753 24 Rabi Al-Awwal 1445H 9 October 2023
+- date: FY2023-FY2025
+  event: 'Borrowing costs capitalised into CWIP (digitalisation and hospital expansion projects): 8.0 (FY2023), 11.7 (FY2024), 11.0
+    (FY2025)'
+  financial_effect: 11.018
+  source: 4009_SAUDI_GERMAN_HEALTH/2025_Annual_filed2026-03-04.pdf
+  page: 35
+  quote: 'The amount of borrowing costs capitalized during the year ended 31 December 2025 was 11.0 million (2024: 11.7 million).'
+- date: 9M2026
+  event: 'Borrowing costs capitalised 9.25 (9M2025: 8.71); CWIP 459.1 at 30 September 2026 (320.2 at end-2025): hospital renovations
+    and digitalisation'
+  financial_effect: 9.252
+  source: 4009_SAUDI_GERMAN_HEALTH/2026_Q3_filed2026-11-16.pdf
+  page: 15
+  quote: CWIP mainly contains the progress payments for renovations of several hospitals’ buildings and digitalization projects at different
+    locations.
+- date: '2024-01-14'
+  event: Sukuk Series I of 1,000 issued (programme 1,500), 7.2% a year, five years; 8.38 repurchased in 2025
+  financial_effect: 1000.0
+  source: 4009_SAUDI_GERMAN_HEALTH/2025_Annual_filed2026-03-04.pdf
+  page: 43
+  quote: The Sukuk Issuance bears a return of 7.2% per annum payable quarterly in arrears.
+- date: '2024'
+  event: Instalment plan agreed with ZATCA for zakat and withholding-tax differences 2015-2020 (152.46 over 12 years, 48 instalments);
+    gain on restructure 45.45; other financial liabilities 103.8 (FY2024), 97.7 (FY2025), 92.9 (30 September 2026)
+  financial_effect: 45.451
+  source: 4009_SAUDI_GERMAN_HEALTH/2025_Annual_filed2026-03-04.pdf
+  page: 47
+  quote: instalment plan to settle the Zakat and withholding tax differences for the years 2015 to 2020 (note 24) over 12 years
+- date: '2025-03-23'
+  event: Former staff residential building sold for 122 (net book value 8); gain 113 in other income
+  financial_effect: 113.26
+  source: 4009_SAUDI_GERMAN_HEALTH/2025_Annual_filed2026-03-04.pdf
+  page: 34
+  quote: sold a building that used to be employee residential building with a net book value of 8 million, at a price of 122 million
+- date: 2025-10
+  event: Associate Al Sobh hospital began operations (soft opening)
+  financial_effect: -13.857
+  source: 4009_SAUDI_GERMAN_HEALTH/2025_Annual_filed2026-03-04.pdf
+  page: 36
+  quote: commenced its commercial operations in October 2025 as a soft opening.
+- date: FY2024-9M2026
+  event: 'Construction and renovation by International Hospital Construction Company (entity under common control): 224.6 (FY2024),
+    80.2 (FY2025), 97.1 (9M2026, 61.2 in 9M2025)'
+  financial_effect: 80.25
+  source: 4009_SAUDI_GERMAN_HEALTH/2025_Annual_filed2026-03-04.pdf
+  page: 49
+  quote: International Hospital Construction Company Entity under common control Construction and renovation 80,249,754 224,565,029
+- date: 2025/2026
+  event: Dividends paid 46.02 (0.50 a share) in 2025 and again in 9M2026; none paid in FY2022-FY2024
+  financial_effect: 46.02
+  source: 4009_SAUDI_GERMAN_HEALTH/2026_Q3_filed2026-11-16.pdf
+  page: 7
+  quote: Dividend paid (46,020,000) (46,020,000)
+- date: '2026'
+  event: Auditor changed from Ernst & Young (FY2022-FY2025 and the 2026 Q1 review) to Dr. Mohamed Al-Amri & Co. (BDO) from the 2026
+    Q2 review
+  financial_effect: null
+  source: 4009_SAUDI_GERMAN_HEALTH/2026_Q3_filed2026-11-16.pdf
+  page: 3
+  quote: The consolidated financial statement of the Group for the year ended 31 December 2025 were audited by another auditor who expressed
+    unmodified opinion
+- date: '2026'
+  event: 'Derivatives (interest-rate, not hedge-accounted, FVTPL): notional 1,800 at end-2025 and 1,125 at 30 September 2026; liability
+    14.6 and 18.1'
+  financial_effect: 3.509
+  source: 4009_SAUDI_GERMAN_HEALTH/2026_Q3_filed2026-11-16.pdf
+  page: 20
+  quote: not formally designated as hedging instruments under IFRS 9; accordingly, they are classified and measured at fair value through
+    profit or loss (FVTPL)
+- date: '2026'
+  event: 'Geopolitical developments: company cannot estimate the effect; going concern basis remains appropriate'
+  financial_effect: null
+  source: 4009_SAUDI_GERMAN_HEALTH/2026_Q3_filed2026-11-16.pdf
+  page: 28
+  quote: it is not practicable to reliably estimate the full financial effect of these geopolitical events on future periods.
+audit_opinion:
+- period: FY2022
+  opinion: Unmodified (Ernst & Young, Jeddah)
+  emphasis_of_matter: null
+  source: 4009_SAUDI_GERMAN_HEALTH/2022_Annual_filed2023-03-06.pdf
+  page: 3
+  quote: In our opinion, the accompanying consolidated financial statements present fairly, in all material respects
+- period: FY2023
+  opinion: 'QUALIFIED (Ernst & Young): ZATCA claims of SR 111.5m for 2015-2018 not provided for'
+  emphasis_of_matter: null
+  source: 4009_SAUDI_GERMAN_HEALTH/2023_Annual_filed2024-04-03.pdf
+  page: 3
+  quote: claiming additional Zakat and withholding tax liabilities of SR 111.5 million in respect of the assessment for the years from
+    2015 to 2018
+  note: 'Basis: "We are, therefore, unable to determine whether any adjustments are necessary" to current or prior years’ zakat charges.
+    The FY2024 annual then restated FY2023 for these claims (note 38.1).'
+- period: FY2024
+  opinion: 'Unmodified (Ernst & Young); key audit matters: revenue recognition (rejection rates) and ECL on trade receivables'
+  emphasis_of_matter: null
+  source: 4009_SAUDI_GERMAN_HEALTH/2024_Annual_filed2025-03-10.pdf
+  page: 3
+  quote: In our opinion, the accompanying consolidated financial statements present fairly, in all material respects
+- period: FY2025
+  opinion: 'Unmodified (Ernst & Young, signed 4 March 2026); key audit matters: revenue recognition and ECL on trade receivables'
+  emphasis_of_matter: Related-party transactions and balances with entities under common control (note 26)
+  source: 4009_SAUDI_GERMAN_HEALTH/2025_Annual_filed2026-03-04.pdf
+  page: 3
+  quote: Without qualifying our opinion, we draw attention to Note 26 to the consolidated financial statements, which describes transactions
+    and balances with related parties
+- period: 9M2025
+  opinion: Unmodified review conclusion (Ernst & Young)
+  emphasis_of_matter: null
+  source: 4009_SAUDI_GERMAN_HEALTH/2025_Q3_filed2025-11-09.pdf
+  page: 3
+  quote: Based on our review, nothing has come to our attention that causes us to believe that the accompanying
+- period: 3M2026
+  opinion: Unmodified review conclusion (Ernst & Young, 11 May 2026)
+  emphasis_of_matter: null
+  source: 4009_SAUDI_GERMAN_HEALTH/2026_Q1_filed2026-05-11.pdf
+  page: 3
+  quote: nothing has come to our attention that causes us to believe that the accompanying interim condensed consolidated financial
+    statements are not prepared
+  note: Image page, read by OCR.
+- period: 6M2026
+  opinion: QUALIFIED review conclusion (Dr. Mohamed Al-Amri & Co.) on the restatement of comparatives
+  emphasis_of_matter: null
+  source: 4009_SAUDI_GERMAN_HEALTH/2026_Q2_filed2026-08-19.pdf
+  page: 3
+  quote: The restatement includes adjustments relating to property and equipment, depreciation expense, trade receivables, the related
+    expected credit loss allowance, and retained earnings.
+  note: 'Same basis as the 9M2026 conclusion: unable to obtain sufficient appropriate review evidence on certain elements of the restatement.'
+- period: 9M2026
+  opinion: QUALIFIED review conclusion (Dr. Mohamed Al-Amri & Co., BDO, 15 November 2026)
+  emphasis_of_matter: Related-party transactions and balances with entities under common control (note 16)
+  source: 4009_SAUDI_GERMAN_HEALTH/2026_Q3_filed2026-11-16.pdf
+  page: 3
+  quote: we were unable to obtain sufficient appropriate review evidence to evaluate certain elements of the restatement and the related
+    effects on the comparative financial information
+  note: 'OCR page. The EoM reads: "We draw attention to Note (16) ... which describes transactions and balances with related parties
+    provided by entities under common control".'
+kpis_in_filings:
+- period: FY2022-9M2026
+  kpi: 'Hospital branches: Jeddah, Riyadh, Aseer, Madinah, Dammam, Makkah (CR 2018), Hai Jamaa (CR 2020), Hail, Bisha (CR 2023); Beverly
+    and Abha clinics; subsidiary NHC'
+  value: null
+  unit: count
+  source: 4009_SAUDI_GERMAN_HEALTH/2026_Q3_filed2026-11-16.pdf
+  page: 8
+  note: Branch list with registration dates only; no beds, visits or occupancy.
+- period: FY2022-9M2026
+  kpi: Beds, occupancy, inpatient admissions, outpatient visits
+  value: null
+  unit: count
+  source: 4009_SAUDI_GERMAN_HEALTH/2025_Annual_filed2026-03-04.pdf
+  page: 32
+  status: not found
+- period: FY2025
+  kpi: Trade receivables gross (third parties 2,083.81 plus related parties 8.46), as first reported
+  value: 2092.27
+  unit: SAR m
+  source: 4009_SAUDI_GERMAN_HEALTH/2025_Annual_filed2026-03-04.pdf
+  page: 36
+  note: ECL allowance 75.87 as first reported (69.48 at end-2024); 504.25 after the 2026 restatement (Q326 p.16).
+special_extractions:
+- item: Lease liability payments (principal plus interest, financing activities)
+  unit: SAR m
+  values:
+    FY2022: 14.387
+    FY2023: 19.059
+    FY2024: 26.02
+    FY2025: 30.938
+    9M2025: 35.254
+    9M2026: 21.116
+  source: 4009_SAUDI_GERMAN_HEALTH/2023_Annual_filed2024-04-03.pdf p.38; 4009_SAUDI_GERMAN_HEALTH/2025_Annual_filed2026-03-04.pdf p.38;
+    4009_SAUDI_GERMAN_HEALTH/2026_Q3_filed2026-11-16.pdf p.7
+  quote: Payments made during the year (30,938,273) (26,019,739)
+- item: Borrowing costs capitalised
+  unit: SAR m
+  values:
+    FY2022: 10.811
+    FY2023: 8.015
+    FY2024: 11.739
+    FY2025: 11.018
+    9M2025: 8.709
+    9M2026: 9.252
+  source: 4009_SAUDI_GERMAN_HEALTH/2023_Annual_filed2024-04-03.pdf p.12; 4009_SAUDI_GERMAN_HEALTH/2025_Annual_filed2026-03-04.pdf p.13;
+    4009_SAUDI_GERMAN_HEALTH/2026_Q3_filed2026-11-16.pdf p.7
+  quote: Borrowing costs capitalized during the period 5 9,252,239 8,708,646
+- item: Finance charges paid (financing activities; CFO is before interest paid)
+  unit: SAR m
+  values:
+    FY2022: 69.642
+    FY2023: 157.93
+    FY2024: 186.179
+    FY2025: 189.201
+    9M2025: 125.446
+    9M2026: 124.471
+  source: 4009_SAUDI_GERMAN_HEALTH/2023_Annual_filed2024-04-03.pdf p.12; 4009_SAUDI_GERMAN_HEALTH/2025_Annual_filed2026-03-04.pdf p.12;
+    4009_SAUDI_GERMAN_HEALTH/2026_Q3_filed2026-11-16.pdf p.7
+  quote: Financial charges paid (124,470,904) (125,446,039)
+- item: Advance for investment / investment in associate (investing, not CAPEX)
+  unit: SAR m
+  values:
+    FY2023: 10.0
+    FY2024: 51.0
+    FY2025: 9.0
+    9M2025: 9.0
+  source: 4009_SAUDI_GERMAN_HEALTH/2023_Annual_filed2024-04-03.pdf p.12; 4009_SAUDI_GERMAN_HEALTH/2025_Annual_filed2026-03-04.pdf p.12;
+    4009_SAUDI_GERMAN_HEALTH/2026_Q3_filed2026-11-16.pdf p.7
+  quote: Advance for investment (9,000,000) (51,000,000)
+- item: 'PP&E additions in FY2025: 455.16 first reported (cash flow and PP&E note) against 270.99 in the restated movement of the 2026
+    Q3 interim'
+  unit: SAR m
+  values:
+    FY2025_first_reported: 455.155
+    FY2025_restated_note: 270.987
+  source: 4009_SAUDI_GERMAN_HEALTH/2025_Annual_filed2026-03-04.pdf p.33; 4009_SAUDI_GERMAN_HEALTH/2026_Q3_filed2026-11-16.pdf p.15
+  quote: Additions during the period/year 218,751,847 270,987,458
+open_questions:
+- The 2026 Q3 interim says the review of the FY2024-FY2025 errors is ongoing and further adjustments may be required; no restated FY2024
+  or FY2025 income statement or cash flow has been published, so FY2024-FY2025 stay as first reported (Q326 p27).
+- 'The Q2 and Q3 2026 interims give different restatement amounts (Q2: PP&E and retained earnings -397.59 at end-2025; Q3: PP&E -398.33
+  with receivables +428.38, ECL -428.38, retained earnings -394.32, NCI -4.01). The FY2025 cash-flow effect is not given; the 184.17
+  PP&E-additions difference matches the 9M2025 reclassification from investing to operating.'
+- No beds, admissions, visits, occupancy or hospital opening dates are printed; the Bisha branch (CR 9 October 2023) and the Makkah
+  hospital (CWIP in 2022) have no capacity or opening figures in the filings.
+- FY2023 inventory line in the cash flow reads "(Write off)/ charge for slow moving and obsolete inventories (11,499,854)" (OCR page);
+  the provision fell from 18.50 to 7.00 (A23 p36). Whether this was a P&L reversal or a utilisation is not stated.

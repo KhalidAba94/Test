@@ -1,0 +1,111 @@
+{
+ "Commercial": {
+  "name": "Commercial & Professional Services",
+  "slug": "commercial",
+  "template": "corporate",
+  "archive": "Commercial",
+  "top_line": "REV",
+  "top_line_name": "Revenue",
+  "profit": "NI_ATTR",
+  "constituents": {
+   "1831": {
+    "name": "Maharah Human Resources",
+    "sub_industry": "Manpower and staffing",
+    "short": "Maharah"
+   },
+   "1832": {
+    "name": "Sadr Logistics Services",
+    "sub_industry": "Logistics and warehousing",
+    "short": "Sadr"
+   },
+   "1833": {
+    "name": "Almawarid Manpower",
+    "sub_industry": "Manpower and staffing",
+    "short": "Almawarid"
+   },
+   "1834": {
+    "name": "Saudi Manpower Solutions (SMASCO)",
+    "sub_industry": "Manpower and staffing",
+    "short": "SMASCO"
+   },
+   "1835": {
+    "name": "Tamkeen Human Resources",
+    "sub_industry": "Manpower and staffing",
+    "short": "Tamkeen",
+    "legal_name": "Tamkeen Human Resources Company"
+   },
+   "4270": {
+    "name": "Saudi Printing and Packaging (SPPC)",
+    "sub_industry": "Printing and packaging",
+    "short": "SPPC"
+   },
+   "6004": {
+    "name": "Catrion Catering Holding",
+    "sub_industry": "Catering and retail (airline and institutional)",
+    "short": "Catrion"
+   }
+  },
+  "table_metrics": [
+   "REV",
+   "GP",
+   "OPINC",
+   "EBITDA_C",
+   "EBITDA_U",
+   "NI_ATTR",
+   "CFO",
+   "CAPEX",
+   "FCF",
+   "DEBT",
+   "LEASE_LIAB",
+   "CASH",
+   "NET_DEBT",
+   "TA",
+   "EQ_ATTR"
+  ],
+  "ratios": {
+   "GP_M": [
+    "GP",
+    "REV_M",
+    "Gross margin"
+   ],
+   "EBITDA_M": [
+    "EBITDA_C",
+    "REV_M",
+    "EBITDA margin (calculated)"
+   ],
+   "EBITDA_M_U": [
+    "EBITDA_U",
+    "REV_M",
+    "EBITDA margin excl. identified one-offs"
+   ],
+   "OP_M": [
+    "OPINC",
+    "REV_M",
+    "Operating margin"
+   ],
+   "NET_M": [
+    "NI_ATTR",
+    "REV_M",
+    "Net margin (attributable)"
+   ],
+   "ROE": [
+    "NI_ATTR",
+    "avg:EQ_ATTR",
+    "Return on equity (attributable; YTD annualised)"
+   ],
+   "CAPEX_INT": [
+    "CAPEX",
+    "REV_M",
+    "Capex / revenue"
+   ],
+   "ND_EBITDA": [
+    "NET_DEBT",
+    "ann:EBITDA_C",
+    "Net debt / EBITDA (x; 9M EBITDA annualised)"
+   ]
+  },
+  "classification_note": "Constituents = the seven companies the Saudi Exchange classifies in Commercial & Professional Services at the analysis date, which matches the archive's folder and coverage index.",
+  "code": "CPS",
+  "fy2021_balance_only": true
+ }
+}

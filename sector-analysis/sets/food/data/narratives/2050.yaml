@@ -1,0 +1,475 @@
+ticker: '2050'
+headline: 'Savola''s reported revenue fell from SAR 28,055m in FY2022 to SAR 23,046m in FY2024, mainly because Iran, Sudan and Turkey became discontinued
+  operations, then rose 13.2% to SAR 26,081m in FY2025 with USCE consolidated. FY2024 profit is dominated by a one-off gain of SAR 11,555m on handing its
+  whole 34.52% Almarai stake to shareholders: attributable profit was SAR 9,974m, against SAR 874m in FY2025. We calculate EBITDA excluding one-offs of
+  SAR 2,315m (FY2023), SAR 2,072m (FY2024) and SAR 2,298m (FY2025). In 9M 2026 revenue rose 3.1% and calculated EBITDA 4.1%, but attributable profit fell
+  22.2%: zakat and income tax were a SAR 154m charge against a SAR 97m credit in 9M 2025, which included a SAR 247.3m reversal of prior-year zakat accruals.'
+lfl_basis:
+  definition_used: 'Standard bridge on revenue from continuing operations, each year taken from the latest filing that presents it: FY2022 from the FY2023
+    annual, FY2023 from the FY2024 annual, FY2024 and FY2025 from the FY2025 annual, 9M2025 and 9M2026 from the 2026 Q3 interim. Because the exits were
+    re-presented in stages, FY2023/FY2022 and FY2024/FY2023 compare different perimeters: the FY2022 revenue of Iran and Sudan and the FY2023 revenue of
+    Kugu (Turkey) are not printed, so those perimeter steps are not determinable and we show the same-basis growth from the earlier filing as a sensitivity
+    (-4.4% for FY2023 and -0.7% for FY2024, against -13.9% and -4.6% reported). USCE''s revenue after consolidation on 31 December 2024 is not printed in
+    the financial statements; Savola''s FY2025 investor presentation (11 March 2026) gives its contribution as SAR 1,563m in revenue by geography before intra-group eliminations (not revenue by business), while consolidated revenue is after eliminations. The two bases are not reconciled, so we do not subtract SAR 1,563m from consolidated revenue and
+    FY2025/FY2024 like-for-like growth is not determinable either. Hyperinflation (IAS 29) steps are measured on the continuing basis only: -31.8 (FY2023/FY2022) and -37.6
+    (FY2024/FY2023), Turkey only. Price and mix changes are part of like-for-like growth.'
+  perimeter_changes:
+  - event: Iran (sold) and Sudan (abandoned) shown as discontinued operations
+    date: '2024-12-31'
+    effect: FY2023 re-presented without Iran (revenue 2,519.9) and Sudan (148.9); FY2022 not re-presented, so FY2023/FY2022 perimeter step not determinable
+    source: 2050_SAVOLA_GROUP/2024_Annual_filed2025-03-15.pdf p.76, p.78
+  - event: USCE (United Sugar Company of Egypt) consolidated after a step acquisition to 53.28%
+    date: '2024-12-31'
+    effect: 'In FY2025 revenue, not in FY2024; its revenue is not printed (as an associate: 1,893.8 in 2024, 100%)'
+    source: 2050_SAVOLA_GROUP/2024_Annual_filed2025-03-15.pdf p.57, p.67
+  - event: Kugu (Turkey) swapped for 15% of Tiryaki; discontinued operation
+    date: '2025'
+    effect: FY2024 re-presented without Kugu (revenue 941.1); FY2023 still includes it (revenue not printed); 9M2025 re-presented (Kugu 756.4, we calculate)
+    source: 2050_SAVOLA_GROUP/2025_Annual_filed2026-03-09.pdf p.77
+  - event: Sale of Savola Morocco and United Edible Oils
+    date: '2023'
+    effect: Consideration 41.4; below the 140.3 threshold
+    source: 2050_SAVOLA_GROUP/2023_Annual_filed2024-03-26.pdf p.66
+  - event: Sudan operations sold (already discontinued)
+    date: '2026'
+    effect: No effect on continuing revenue; gain 42.6 in discontinued operations
+    source: 2050_SAVOLA_GROUP/2026_Q3_filed2026-11-09.pdf p.16
+  - event: Al Mehbaj Al Shamiya acquired (spices, related party)
+    date: '2026-07-12'
+    effect: Consideration 11.4; revenue not printed; below the 97.6 threshold
+    source: 2050_SAVOLA_GROUP/2026_Q3_filed2026-11-09.pdf p.33
+  - event: Almarai stake (associate) distributed to shareholders
+    date: '2024-12-12'
+    effect: Equity-accounted, so no revenue effect; gain 11,554.7 in FY2024
+    source: 2050_SAVOLA_GROUP/2024_Annual_filed2025-03-15.pdf p.58
+  capacity_changes:
+  - event: Store, restaurant and plant additions
+    date: FY2022-9M2026
+    effect: 'not determinable: the statements give no store or restaurant counts, selling area, volumes or capacity; capital work in progress relates to
+      the construction and upgrade of supermarkets and hypermarkets and of production and logistics facilities'
+    source: 2050_SAVOLA_GROUP/2023_Annual_filed2024-03-26.pdf p.48
+  fx_exposure: Egypt is the main non-pegged exposure (revenue SR 3.9bn in FY2022, 4.2bn in FY2023, 3.8bn in FY2024, 5.7bn in FY2025; 9M2026 4.4bn against
+    4.3bn); the Egyptian pound was devalued in March 2024 (the company said a review of hyperinflation accounting for Egypt 'may be triggered'; the later
+    filings apply IAS 29 only to Turkey). Iran, Sudan and Turkey (IAS 29) are discontinued. The filings give revenue by region only in rounded billions,
+    with no exchange rates or constant-currency figures, so FX steps are not determinable.
+  price_volume_support: Not determinable. The statements give segment revenue but no volumes, prices, store counts or same-store sales.
+  confidence: Low for FY2023/FY2022 and FY2024/FY2023 (mixed perimeters); Medium for FY2025/FY2024 (USCE not quantified); Medium-High for 9M2026/9M2025
+    (same perimeter, FX not determinable)
+  uncertain: How much of the FY2025 increase comes from USCE after intra-group eliminations (SAR 1,563m in revenue by geography before eliminations, FY2025 investor presentation); the size of the Egyptian pound effect; the FY2022 revenue of Iran and Sudan and the FY2023
+    revenue of Kugu.
+price_volume:
+- period: 9M 2026 vs 9M 2025
+  text: Revenue rose SAR 606m (3.1%). Food processing external revenue rose 7.0% to SAR 10,272m; retail (Panda) was almost flat at SAR 8,534m (-0.3%); Herfy
+    fell 4.7% to SAR 762m and frozen food rose 0.5% to SAR 565m. By region, Egypt revenue was SR 4.4bn (4.3bn). Against first-reported 9M 2025 revenue,
+    which still included Kugu, the change would be -0.7%. No volumes or prices are disclosed.
+  basis: disclosed (segment revenue); price and volume not determinable
+  confidence: High for the amounts; split not determinable
+  source: 2050_SAVOLA_GROUP/2026_Q3_filed2026-11-09.pdf p.28-29 (segment note, read by OCR), p.6
+  refs:
+  - 2050-9M2026-REV
+  - 2050-9M2025-REV
+- period: FY2025 vs FY2024
+  text: Revenue rose SAR 3,035m (13.2%). Food processing external revenue rose 22.0% to SAR 12,943m, including USCE from 31 December 2024 (SAR 1,563m in revenue by geography before intra-group eliminations, per Savola's FY2025 investor presentation; the amount after eliminations is not given);
+    retail rose 6.6% to SAR 11,323m, frozen food 5.5% to SAR 758m, and Herfy fell 4.1% to SAR 1,057m. Egypt revenue rose to SR 5.7bn (3.8bn). The company
+    gives no reasons.
+  basis: disclosed (segment revenue); USCE share not determinable
+  confidence: High for the amounts; split not determinable
+  source: 2050_SAVOLA_GROUP/2025_Annual_filed2026-03-09.pdf p.90-91
+  refs:
+  - 2050-FY2025-REV
+  - 2050-FY2024-REV
+- period: FY2024 vs FY2023
+  text: 'Revenue fell SAR 1,104m (4.6%), but FY2024 (FY2025 annual) excludes Kugu while FY2023 (FY2024 annual) includes it. On the FY2024 annual''s basis,
+    with Kugu in both years, revenue fell 0.7%: food processing -3.8% to SAR 11,547m, retail +2.8% to SAR 10,620m, Herfy -4.0% to SAR 1,102m and frozen
+    food +6.4% to SAR 718m. Egypt revenue fell to SR 3.8bn (4.2bn) in the year of the March 2024 devaluation. No volumes or prices are disclosed.'
+  basis: disclosed (segment revenue, FY2024 annual basis); split not determinable
+  confidence: High for the amounts; split not determinable
+  source: 2050_SAVOLA_GROUP/2024_Annual_filed2025-03-15.pdf p.92-93, p.93 (note 33.1), p.96
+  refs:
+  - 2050-FY2024-REV
+  - 2050-FY2023-REV
+- period: FY2023 vs FY2022
+  text: 'Revenue fell SAR 3,905m (13.9%), but FY2023 (FY2024 annual) excludes Iran and Sudan (SAR 2,669m of FY2023 revenue) while FY2022 includes them.
+    On the FY2023 annual''s basis, with both in both years, revenue fell 4.4%: food processing -8.9% to SAR 14,669m, while retail rose 2.1% to SAR 10,326m
+    and frozen food 7.7% to SAR 675m; Herfy fell 5.4% to SAR 1,148m. The company gives no reasons. The company reports that hyperinflation adjustments added
+    SAR 9.0m to FY2023 revenue against SAR 423.6m to FY2022, mostly in Iran and Sudan.'
+  basis: disclosed (segment revenue, FY2023 annual basis); split not determinable
+  confidence: High for the amounts; split not determinable
+  source: 2050_SAVOLA_GROUP/2023_Annual_filed2024-03-26.pdf p.78-79, p.82
+  refs:
+  - 2050-FY2023-REV
+  - 2050-FY2022-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: Revenue fell 13.9% to SAR 24,150m on mixed perimeters (-4.4% on the FY2023 annual's basis, see price and volume). Gross profit rose 3.5% to
+      SAR 5,046m and gross margin rose to 20.9% (FY2022 17.4%). Selling and distribution costs were SAR 2,931m and administrative costs SAR 870m on the
+      FY2024 annual's basis (FY2022 SAR 2,956m and SAR 975m, including Iran and Sudan). Impairments, outside calculated EBITDA, were a net reversal of SAR
+      130m, including a SAR 160m reversal on the plant of a food-processing subsidiary whose results, the company says, 'have shown consistent considerable
+      improvement', and a SAR 75m impairment of Bayara goodwill. Our operating income rose 29.5% to SAR 1,362m, operating margin 5.6%. Calculated EBITDA
+      rose 10.7% to SAR 2,296m, EBITDA margin 9.5% (FY2022 7.4%); excluding one-offs (mainly a SAR 56.8m loss on commodity futures, less SAR 37.6m of disposal
+      and investment gains) we calculate it rose 13.5% to SAR 2,315m. Share of results of associates was SAR 719m (SAR 661m); the note gives Savola's share
+      of Almarai's profit and total comprehensive income as SAR 729m (SAR 439m). Finance costs rose to SAR 966m (SAR 752m). Attributable profit rose 21.1%
+      to SAR 899m; net margin 3.7%; ROE 10.8%. Operating cash flow rose 49.5% to SAR 1,539m even though FY2023 is after lease interest paid (SAR 201m) and
+      FY2022 is before it; free cash flow was SAR 624m (SAR 165m).
+    source: 2050_SAVOLA_GROUP/2024_Annual_filed2025-03-15.pdf p.10 (P&L), p.14 (cash flow), p.93 (segments); 2050_SAVOLA_GROUP/2023_Annual_filed2024-03-26.pdf
+      p.9, p.55 (Almarai), p.84-85 (impairment)
+    refs:
+    - 2050-FY2023-REV
+    - 2050-FY2023-GP
+    - 2050-FY2023-OPINC
+    - 2050-FY2023-EBITDA_C
+    - 2050-FY2023-EBITDA_U
+    - 2050-FY2022-EBITDA_U
+    - 2050-FY2023-IMPAIR_CF
+    - 2050-FY2023-SHARE_JV
+    - 2050-FY2023-FIN_COST
+    - 2050-FY2023-NI_ATTR
+    - 2050-FY2023-CFO
+    - 2050-FY2023-FCF
+  - period: FY2024
+    driver: 'FY2024 profit is dominated by the one-off gain of SAR 11,555m on distributing the whole Almarai stake to shareholders on 12 December 2024.
+      Revenue fell 4.6% to SAR 23,046m on mixed perimeters (-0.7% with Kugu in both years). Gross margin was 21.0% (20.9%). Impairments were SAR 386m, against
+      a net reversal of SAR 130m: food processing SAR 307m and frozen food SAR 76m; for the whole group, intangible assets and goodwill SAR 254m, plant
+      SAR 118m and right-of-use assets SAR 18m. A further SAR 139m loss arose on remeasuring USCE when Savola took control. Calculated EBITDA was SAR 13,479m,
+      EBITDA margin 58.5%; excluding one-offs we calculate SAR 2,072m, down 10.5%, EBITDA margin 9.0% (FY2023 9.6%). Savola''s share of Almarai''s profit
+      up to the distribution was SAR 658m. Finance costs were SAR 993m (SAR 966m, which included Kugu). Discontinued operations lost SAR 1,440m (Iran SAR
+      1,122m, Sudan SAR 260m, Turkey SAR 58m), after SAR 1,563m of currency translation losses released from reserves on the Iran sale and the Sudan exit.
+      Attributable profit was SAR 9,974m; net margin 43.3% and ROE 153.2% are distorted by the gain. After a SAR 6bn rights issue, borrowings fell to SAR
+      3,404m (SAR 8,644m) and net debt to SAR 4,214m. Operating cash flow fell 26.0% to SAR 1,140m; free cash flow was SAR 366m.'
+    source: 2050_SAVOLA_GROUP/2024_Annual_filed2025-03-15.pdf p.10, p.58 (Almarai), p.67-68 (USCE), p.97 (impairment); 2050_SAVOLA_GROUP/2025_Annual_filed2026-03-09.pdf
+      p.11 (P&L as re-presented), p.77 (discontinued), p.91 (segments)
+    refs:
+    - 2050-FY2024-REV
+    - 2050-FY2024-GP
+    - 2050-FY2024-OPINC
+    - 2050-FY2024-EBITDA_C
+    - 2050-FY2024-EBITDA_U
+    - 2050-FY2023-EBITDA_U
+    - 2050-FY2024-IMPAIR_CF
+    - 2050-FY2024-SHARE_JV
+    - 2050-FY2024-FIN_COST
+    - 2050-FY2024-NI_ATTR
+    - 2050-FY2024-DEBT
+    - 2050-FY2024-NET_DEBT
+    - 2050-FY2024-CFO
+    - 2050-FY2024-FCF
+  - period: FY2025
+    driver: 'Revenue rose 13.2% to SAR 26,081m, led by food processing (+22.0%, including USCE) and retail (+6.6%). Gross margin fell to 19.5% (21.0%).
+      Selling and distribution costs rose to SAR 3,200m (SAR 2,970m) and administrative costs fell to SAR 820m (SAR 902m). Other operating income was SAR
+      91.8m (SAR 1.0m), including other income of SAR 69.5m (an expense of SAR 10.7m in FY2024), which the company says includes a reversal of accruals
+      no longer expected to result in an outflow but without giving the amount, and a SAR 18.2m gain on commodity futures. With Almarai gone, share of results
+      fell to SAR 51.8m (SAR 809m). Calculated EBITDA fell 82.9% to SAR 2,300m (EBITDA margin 8.8%) because FY2024 held the Almarai gain; excluding one-offs
+      we calculate it rose 10.9% to SAR 2,298m, EBITDA margin 8.8% (9.0%). As a sensitivity only, if the whole SAR 69.5m other income line were also excluded
+      it would be SAR 2,228m, up 7.5% (we calculate). Finance costs fell to SAR 481m (SAR 993m) as borrowing charges fell to SAR 232m (SAR 527m) after the
+      repayments; finance income of SAR 205m includes SAR 49.7m from settling the USCE put. Zakat was a net reversal of SAR 217m: the company reports that
+      ZATCA''s final assessment for 2024 led to the reversal of SAR 247.3m of prior-year zakat accruals. Attributable profit was SAR 874m (-91.2%); net
+      margin 3.4%; ROE 17.3%. Operating cash flow fell 6.2% to SAR 1,069m and free cash flow was SAR 210m, or -SAR 319m after lease principal payments of
+      SAR 530m (lease interest of SAR 197m is already inside operating cash flow). Net debt was SAR 4,889m (net debt to EBITDA 2.1x, on calculated EBITDA).'
+    source: 2050_SAVOLA_GROUP/2025_Annual_filed2026-03-09.pdf p.11 (P&L), p.15 (cash flow), p.90-91 (segments), p.93 (note 38), p.100 (note 41); 2050_SAVOLA_GROUP/2025_Q3_filed2025-11-05.pdf
+      p.26 (zakat)
+    refs:
+    - 2050-FY2025-REV
+    - 2050-FY2025-GP
+    - 2050-FY2025-OPINC
+    - 2050-FY2025-EBITDA_C
+    - 2050-FY2025-EBITDA_U
+    - 2050-FY2024-EBITDA_U
+    - 2050-FY2025-SHARE_JV
+    - 2050-FY2025-FIN_COST
+    - 2050-FY2025-FIN_INC
+    - 2050-FY2025-ZAKAT_TAX
+    - 2050-FY2025-NI_ATTR
+    - 2050-FY2025-CFO
+    - 2050-FY2025-FCF
+    - 2050-FY2025-NET_DEBT
+  - period: 9M2026
+    driver: Revenue rose 3.1% to SAR 20,134m, led by food processing (+7.0%), with retail flat. Gross margin was 19.2% (19.4%). Administrative costs fell
+      to SAR 554m (SAR 605m) and selling and distribution costs to SAR 2,390m (SAR 2,409m); impairments at Herfy were a SAR 2.3m reversal against a SAR
+      38.3m charge; other operating income fell to SAR 32.8m (SAR 123m). Our operating income rose 11.1% to SAR 933m, operating margin 4.6%. Calculated
+      EBITDA rose 4.1% to SAR 1,849m, EBITDA margin 9.2% (9.1%); excluding one-offs we calculate it rose 3.7% to SAR 1,862m. Finance costs were SAR 362m
+      (SAR 374m) and finance income SAR 119m (SAR 163m, which included SAR 40.2m from the USCE put). Zakat and income tax were a SAR 154m charge against
+      a SAR 96.7m credit in 9M 2025, when SAR 247.3m of prior-year zakat accruals were reversed after ZATCA's final assessment for 2024; discontinued operations
+      added SAR 43.6m, mostly the SAR 42.6m gain on selling Sudan. Attributable profit fell 22.2% to SAR 530m; net margin 2.6%; ROE 12.9% (annualised).
+      Operating cash flow rose to SAR 1,469m (SAR 526m) as payments to suppliers and of accrued liabilities fell (trade payables -SAR 380m against -SAR
+      662m; accrued and other liabilities -SAR 127m against -SAR 642m); the interim gives no reason. Free cash flow was SAR 914m (SAR 2.0m) and SAR 468m
+      after lease principal payments of SAR 447m. Net debt was SAR 4,614m (net debt to EBITDA 1.9x, on annualised calculated EBITDA).
+    source: 2050_SAVOLA_GROUP/2026_Q3_filed2026-11-09.pdf p.6 (P&L), p.10 (cash flow), p.28-29 (segments); 2050_SAVOLA_GROUP/2025_Q3_filed2025-11-05.pdf
+      p.26 (zakat)
+    refs:
+    - 2050-9M2026-REV
+    - 2050-9M2026-GP
+    - 2050-9M2026-OPINC
+    - 2050-9M2026-EBITDA_C
+    - 2050-9M2026-EBITDA_U
+    - 2050-9M2025-EBITDA_U
+    - 2050-9M2026-FIN_COST
+    - 2050-9M2026-FIN_INC
+    - 2050-9M2026-ZAKAT_TAX
+    - 2050-9M2025-ZAKAT_TAX
+    - 2050-9M2026-NI_ATTR
+    - 2050-9M2026-CFO
+    - 2050-9M2026-FCF
+    - 2050-9M2026-NET_DEBT
+  one_offs:
+  - item: Gain on sale of investments (KECD stake sold to Taiba, completed 29 December 2022)
+    period: FY2022
+    amount_sar_m: 41.871
+    direction: gain
+    line: Own face line 'Gain on sale of investments', above profit before zakat; inside our operating income
+    source: 2050_SAVOLA_GROUP/2023_Annual_filed2024-03-26.pdf p.9,57
+    tax_nci: 'Zakat or tax effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Loss on sale of property, plant and equipment (cash-flow add-back 33,863 less software written off 23,900)
+    period: FY2022
+    amount_sar_m: 9.963
+    direction: loss
+    line: Not named in profit or loss (cash-flow add-back); inside our operating income
+    source: 2050_SAVOLA_GROUP/2023_Annual_filed2024-03-26.pdf p.13
+    tax_nci: 'Zakat or tax effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Gain on re-measurement of other commodity futures (inside the face line Finance income)
+    period: FY2022
+    amount_sar_m: 2.377
+    direction: gain
+    line: Finance income as printed; moved into our operating income (not interest income)
+    source: 2050_SAVOLA_GROUP/2023_Annual_filed2024-03-26.pdf p.86
+    tax_nci: 'Zakat or tax effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Gain on sale of assets and liabilities classified as held for sale (Morocco subsidiary and United Edible Oils)
+    period: FY2023
+    amount_sar_m: 18.677
+    direction: gain
+    line: Own face line, above profit before zakat; inside our operating income
+    source: 2050_SAVOLA_GROUP/2024_Annual_filed2025-03-15.pdf p.10
+    tax_nci: 'Zakat or tax effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of property, plant and equipment
+    period: FY2023
+    amount_sar_m: 17.521
+    direction: gain
+    line: Other operating income (note 38, FY2023 as re-presented)
+    source: 2050_SAVOLA_GROUP/2024_Annual_filed2025-03-15.pdf p.95
+    tax_nci: 'Zakat or tax effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Gain on FVTPL investments
+    period: FY2023
+    amount_sar_m: 1.436
+    direction: gain
+    line: Other operating income (note 38, FY2023 as re-presented)
+    source: 2050_SAVOLA_GROUP/2024_Annual_filed2025-03-15.pdf p.95
+    tax_nci: 'Zakat or tax effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Loss on re-measurement of other commodity futures
+    period: FY2023
+    amount_sar_m: 56.755
+    direction: loss
+    line: Other operating income (note 38; first reported in finance cost)
+    source: 2050_SAVOLA_GROUP/2024_Annual_filed2025-03-15.pdf p.95
+    tax_nci: 'Zakat or tax effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Gain on distribution of the investment in Almarai (in-kind dividend of the 34.52% stake)
+    period: FY2024
+    amount_sar_m: 11554.662
+    direction: gain
+    line: Own face line 'Gain on distribution of investment in equity-accounted investee', above profit before zakat
+    source: 2050_SAVOLA_GROUP/2024_Annual_filed2025-03-15.pdf p.10,58
+    tax_nci: 'Zakat or tax effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Loss on derecognition of USCE as an equity-accounted investee (step acquisition to control)
+    period: FY2024
+    amount_sar_m: 139.001
+    direction: loss
+    line: Own face line 'Loss on derecognition of investment in equity-accounted investee', above profit before zakat
+    source: 2050_SAVOLA_GROUP/2024_Annual_filed2025-03-15.pdf p.10,67-68
+    tax_nci: 'Zakat or tax effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Loss on disposal of property, plant and equipment
+    period: FY2024
+    amount_sar_m: 1.045
+    direction: loss
+    line: Other operating income (note 38)
+    source: 2050_SAVOLA_GROUP/2025_Annual_filed2026-03-09.pdf p.93
+    tax_nci: 'Zakat or tax effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Loss on FVTPL investments
+    period: FY2024
+    amount_sar_m: 18.496
+    direction: loss
+    line: Other operating income (note 38)
+    source: 2050_SAVOLA_GROUP/2025_Annual_filed2026-03-09.pdf p.93
+    tax_nci: 'Zakat or tax effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Gain on re-measurement of other commodity futures
+    period: FY2024
+    amount_sar_m: 10.659
+    direction: gain
+    line: Other operating income (note 38)
+    source: 2050_SAVOLA_GROUP/2025_Annual_filed2026-03-09.pdf p.93
+    tax_nci: 'Zakat or tax effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Loss on disposal / write-off of property, plant and equipment and software
+    period: FY2025
+    amount_sar_m: 11.065
+    direction: loss
+    line: Other operating income (note 38)
+    source: 2050_SAVOLA_GROUP/2025_Annual_filed2026-03-09.pdf p.93
+    tax_nci: 'Zakat or tax effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Loss on FVTPL investments
+    period: FY2025
+    amount_sar_m: 4.764
+    direction: loss
+    line: Other operating income (note 38)
+    source: 2050_SAVOLA_GROUP/2025_Annual_filed2026-03-09.pdf p.93
+    tax_nci: 'Zakat or tax effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Gain on re-measurement of other commodity futures
+    period: FY2025
+    amount_sar_m: 18.214
+    direction: gain
+    line: Other operating income (note 38)
+    source: 2050_SAVOLA_GROUP/2025_Annual_filed2026-03-09.pdf p.93
+    tax_nci: 'Zakat or tax effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Loss on sale / write-off of property, plant and equipment and intangibles
+    period: 9M2025
+    amount_sar_m: 7.567
+    direction: loss
+    line: Not split in the interim profit or loss (cash-flow add-back)
+    source: 2050_SAVOLA_GROUP/2026_Q3_filed2026-11-09.pdf p.10
+    tax_nci: 'Zakat or tax effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Loss on FVTPL investments
+    period: 9M2025
+    amount_sar_m: 11.3
+    direction: loss
+    line: Not split in the interim profit or loss (cash-flow add-back)
+    source: 2050_SAVOLA_GROUP/2026_Q3_filed2026-11-09.pdf p.10
+    tax_nci: 'Zakat or tax effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Loss on sale / write-off of property, plant and equipment and intangibles
+    period: 9M2026
+    amount_sar_m: 13.896
+    direction: loss
+    line: Not split in the interim profit or loss (cash-flow add-back)
+    source: 2050_SAVOLA_GROUP/2026_Q3_filed2026-11-09.pdf p.10
+    tax_nci: 'Zakat or tax effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Gain on FVTPL investments
+    period: 9M2026
+    amount_sar_m: 0.567
+    direction: gain
+    line: Not split in the interim profit or loss (cash-flow add-back)
+    source: 2050_SAVOLA_GROUP/2026_Q3_filed2026-11-09.pdf p.10
+    tax_nci: 'Zakat or tax effect and minority share not disclosed: not determinable, profit kept as reported'
+developments:
+- date: '2022-12-29'
+  category: M&A
+  text: Sold its stakes in Knowledge Economic City (KEC) and its developer (KECD) to Taiba Investment Company for SAR 459m in cash; the KECD gain of SAR
+    41.9m is in profit (one-off) and the KEC gain of SAR 39m in OCI.
+  source: 2050_SAVOLA_GROUP/2023_Annual_filed2024-03-26.pdf p.57
+- date: '2023'
+  category: M&A
+  text: Sold Savola Morocco (net consideration SAR 41.4m) and United Edible Oils; gain on assets held for sale SAR 18.7m.
+  source: 2050_SAVOLA_GROUP/2023_Annual_filed2024-03-26.pdf p.66
+- date: '2024-08-25'
+  category: financing
+  text: Shareholders approved a SAR 6bn rights issue (capital SAR 5.3bn to SAR 11.3bn). In FY2024 the company repaid SAR 5,783m of long-term borrowings
+    and bought back its whole SAR 1bn sukuk due July 2026; borrowings fell from SAR 8,644m to SAR 3,404m.
+  source: 2050_SAVOLA_GROUP/2024_Annual_filed2025-03-15.pdf p.69, p.75
+- date: '2024-12-12'
+  category: ownership
+  text: 'The whole 34.52% stake in Almarai (2280, in this sector) went to Savola''s shareholders: a capital reduction of SAR 8,340m (833,980,684 shares
+    cancelled; capital SAR 11.3bn to SAR 3bn) and an in-kind dividend measured at SAR 12,750m. Carrying amount derecognised SAR 9,084m; fair value at settlement
+    SAR 21.1bn; gain SAR 11,554.7m (one-off). Stake 34.52% to nil. The residual Almarai shares (withheld for tax, held for the employee share plan, or held
+    as fiduciary for certificate holders) are carried at fair value.'
+  source: 2050_SAVOLA_GROUP/2024_Annual_filed2025-03-15.pdf p.13, p.56, p.58-59
+- date: '2024-12-31'
+  category: M&A
+  text: Sold the Iran subsidiaries (SAR 705m), abandoned Savola Sudan, and took control of USCE (stake 33.82% to 53.28% for SAR 59.9m; loss of SAR 139.0m
+    on remeasurement). Discontinued operations lost SAR 1,440m in FY2024.
+  source: 2050_SAVOLA_GROUP/2024_Annual_filed2025-03-15.pdf p.67, p.76, p.78; 2050_SAVOLA_GROUP/2025_Annual_filed2026-03-09.pdf p.77
+- date: '2025'
+  category: M&A
+  text: Swapped Kugu (Turkey) for 15% of Tiryaki Anadolu (consideration SAR 274.6m; gain SAR 34.0m in discontinued operations) and settled the put liability
+    to EBRD over USCE shares (SAR 343.3m); the difference, SAR 49.7m gross and SAR 40.2m net, is in finance income.
+  source: 2050_SAVOLA_GROUP/2025_Annual_filed2026-03-09.pdf p.21, p.77
+- date: '2025'
+  category: audit
+  text: Deloitte replaced KPMG as auditor from FY2025; all opinions and review conclusions FY2022-9M2026 are unmodified with no emphasis of matter.
+  source: 2050_SAVOLA_GROUP/2025_Annual_filed2026-03-09.pdf p.3-5
+- date: '2025'
+  category: financing
+  text: Bought Saudi Ministry of Finance sukuk due 27 July 2027 (SAR 523.9m), carried at amortised cost outside cash and deposits (SAR 524.8m at the end
+    of 2025).
+  source: 2050_SAVOLA_GROUP/2026_Q3_filed2026-11-09.pdf p.22
+- date: '2026'
+  category: M&A
+  text: Sold the Sudan operations for SAR 52.5m (gain SAR 42.6m in discontinued operations).
+  source: 2050_SAVOLA_GROUP/2026_Q3_filed2026-11-09.pdf p.16
+- date: '2026-07-12'
+  category: M&A
+  text: Bought Al Mehbaj Al Shamiya (spices, a related party) through Bayara for SAR 11.4m, subject to ratification by the general assembly.
+  source: 2050_SAVOLA_GROUP/2026_Q3_filed2026-11-09.pdf p.33
+- date: '2026'
+  category: dividends
+  text: Paid a FY2025 dividend of SAR 510m (SAR 1.7 a share); an interim dividend of SAR 210m (SAR 0.7 a share) was approved on 4 November 2026.
+  source: 2050_SAVOLA_GROUP/2026_Q3_filed2026-11-09.pdf p.22
+- date: FY2022-9M2026
+  category: group structure
+  text: Herfy Food Services (49% owned, the largest shareholder) is consolidated; Herfy is listed outside this sector, so its figures appear here only inside
+    Savola's.
+  source: 2050_SAVOLA_GROUP/2025_Annual_filed2026-03-09.pdf p.17
+what_it_means:
+  improved: 'After leaving Iran, Sudan and Turkey and handing Almarai to shareholders, Savola has much less debt: borrowings fell from SAR 8,644m (FY2023)
+    to SAR 1,894m (FY2025) and finance costs from SAR 966m to SAR 481m. Revenue grew 13.2% in FY2025 and 3.1% in 9M 2026, and calculated EBITDA excluding
+    one-offs rose 10.9% in FY2025 (7.5% if the whole SAR 69.5m other income line is also excluded, a sensitivity) and 3.7% in 9M 2026.'
+  weakened: 'The Almarai share of profit (SAR 439m-729m a year in FY2022-FY2024) has gone, so attributable profit in FY2025 (SAR 874m) was below FY2023
+    (SAR 899m, with Almarai) even with much lower finance costs and a SAR 217m net zakat credit; 9M 2026 attributable profit fell 22.2%. Margins are thin:
+    EBITDA margin 8.8% excluding one-offs in FY2025. Free cash flow is small: after lease principal payments it was -SAR 117m in FY2024 and -SAR 319m in
+    FY2025, with total lease payments of SAR 660m-730m a year (mostly Panda stores).'
+  why: 'The exits and the distribution changed the group: the company reports discontinued-operation losses of SAR 1,440m in FY2024, after SAR 1,563m of
+    translation losses released from reserves, and a SAR 11,555m gain on the Almarai distribution. Borrowings fell from SAR 8,644m to SAR 3,404m in FY2024,
+    the year of the SAR 6bn rights issue, and borrowing charges fell from SAR 527m to SAR 232m in FY2025. The filings give no reasons for segment revenue
+    changes.'
+  uncertain: USCE's contribution to FY2025 growth; the Egyptian pound effect; the FY2022 and FY2023 revenue of the operations later discontinued; what the
+    SAR 69.5m other income line contains; commodity-futures results that swing between years.
+confidence_overall: Medium
+data_notes:
+- 'Corrections (DA_CF and IMPAIR_CF exclude discontinued operations where the filing prints the split): FY2023 DA_CF 1,123.1 to 1,064.6
+  and IMPAIR_CF -111.9 to -130.2 (FY2024 annual p.10, p.93, p.97); FY2024 DA_CF 1,155.0 to 1,099.9 and IMPAIR_CF 390.4 to 386.4 (FY2025 annual p.91); FY2025
+  DA_CF 1,198.4 to 1,190.0 (FY2025 annual p.90); 9M2025 DA_CF 906.5 to 899.0 (2026 Q3 p.29, read by OCR). FY2022 FIN_INC 75.2 to 72.8 (commission on deposits
+  only; the 2.4 commodity-futures gain moved into operating income, FY2023 annual p.86) and FY2022 IMPAIR_CF -65.2 to -41.3 (software write-off of 23.9
+  added; FY2023 annual p.13, FY2022 annual note 35.1 p.83). Calculated EBITDA moves accordingly (FY2023 2,296 against 2,373 before the correction).'
+- 'Calculated EBITDA with and without one-offs (we calculate): FY2022 2,074 and 2,039; FY2023 2,296 and 2,315; FY2024 13,479 and 2,072 (the Almarai gain
+  of 11,554.7 and the USCE loss of 139.0 dominate); FY2025 2,300 and 2,298; 9M2025 1,777 and 1,796; 9M2026 1,849 and 1,862. EBITDA margin excluding one-offs:
+  7.3%, 9.6%, 9.0%, 8.8%, 9.2% and 9.2%.'
+- 'FY2025 other income (note 38) was 69.5, against an expense of 10.7 in FY2024. Note 38.1 says it includes a reversal of accruals no longer expected to
+  result in an outflow but gives no amount, so it is not registered as a one-off and stays in calculated EBITDA. Sensitivity only (we calculate): excluding
+  the whole line, FY2025 calculated EBITDA would be 2,230.6 (8.6% of revenue) instead of 2,300.1, and EBITDA excluding one-offs 2,228.2 (8.5% of revenue,
+  +7.5% on FY2024) instead of 2,297.7 (+10.9%) (FY2025 annual p.93).'
+- 'Bases: FY2022 includes Iran, Sudan and Turkey; FY2023 includes Turkey but not Iran or Sudan; FY2024 onward and both nine-month periods exclude all three.
+  FY2023/FY2022 and FY2024/FY2023 growth therefore compares different perimeters. Same-basis growth from the earlier filing: FY2023 revenue -4.4% (FY2023
+  annual), FY2024 -0.7% (FY2024 annual).'
+- '9M2025 is restated in the 2026 Q3 interim for the Kugu disposal: revenue 20,284.4 to 19,528.0, gross profit 3,899.7 to 3,793.7, PBT 606.9 to 659.7, finance
+  cost 491.1 to 373.6, finance income 168.4 to 162.8, zakat and tax credit 111.3 to 96.7. On the first-reported basis 9M2026 revenue growth would be -0.7%
+  instead of +3.1%. FY2025 (FY2025 annual) already excludes Kugu, so the two are consistent.'
+- 'Other restatements: FY2022 CFO 1,104.6 to 1,029.4 (deposit income moved to investing) and FIN_COST 785.2 to 751.5 (33.7 of bank commission moved to selling
+  and distribution); FY2023 CFO 1,720.0 to 1,539.4 (lease interest moved into operating, FVTPL loss added back); FY2023 EQ_ATTR 8,451.4 to 8,397.1 with
+  NCI 54.3 higher and total equity unchanged, for which the filings give no reason (FY2024 annual p.9). Reasons file lists each with pages.'
+- 'CFO basis break: FY2022 CFO is before lease interest (lease interest was inside the single financing line ''payment of lease liabilities'', 677.3); from
+  FY2023 lease interest paid is in operating cash flow (201.2, 178.4, 196.6; 9M 156.7 and 166.6). Loan interest paid is in operating cash flow in all years.'
+- 'Leases (mostly Panda stores; lease liabilities 3,523-3,952): lease payments principal plus interest 677.3 (FY2022, one line), 477.6 + 201.2 (FY2023),
+  482.2 + 178.4 (FY2024), 529.6 + 196.6 (FY2025), 414.0 + 156.7 (9M2025), 446.5 + 166.6 (9M2026), 42-68% of CFO in each period except 9M2025, when they
+  were 109% of CFO. Free cash flow after leases (we calculate; FCF less lease principal from FY2023, when lease interest is already in CFO, and less the
+  whole lease payment in FY2022): -511.9, 146.3, -116.7, -319.4, -412.1 and 467.7.'
+- FIN_INC is kept as printed from FY2023. FY2025 finance income 205.2 = commission on deposits 145.7 + gain on settling the USCE put liability 49.7 + settlement
+  discount 9.9 (FY2025 annual p.100); 9M2025 finance income 162.8 includes the put settlement gain of 40.2 (net); the 9M2026 interim gives no split (119.3).
+  The put gains are financing items outside our operating income.
+- FY2022 FIN_COST (751.5) includes a 18.1 loss on 'other commodity futures' that from FY2023 sits in other operating income (FY2023 annual p.86); FIN_COST
+  is taken as printed, so on the later presentation FY2022 operating income and calculated EBITDA would be 18.1 lower (we calculate).
+- 'ST_DEP: FY2025 53.5 (term deposits over three months) kept; 9M2026 left blank because the interim combines term deposits and treasury bills with the
+  Ministry of Finance sukuk in investments at amortised cost (665.2). FY2021 CASH 787.4 is calculated. The MOF sukuk (524.8 at FY2025) is outside CASH and
+  ST_DEP.'
+- DEBT is current plus non-current loans and borrowings including overdrafts and accrued financial charges; FY2023 as restated in the FY2024 annual includes
+  56.8 of accrued financial charges. The exchange XBRL carried only the non-current line, so DEBT is taken from the statements.
+- 'SHARE_JV is as printed (share of results of equity-accounted investees, net of zakat and tax): 660.6, 718.8, 808.6, 51.8; 9M 30.9 and 30.3. Almarai''s
+  share of profit and total comprehensive income inside it: 439.3 (FY2022), 728.7 (FY2023), 658.0 (FY2024 to 12 December). Investments segment profit: 470.9,
+  376.7, 11,593.7, 282.2; 9M 362.5 and 13.2.'
+- 'Cross-holding: until 12 December 2024 Savola held 34.52% of Almarai (2280), also in this sector. Sector totals add both companies'' own figures, so Almarai''s
+  profit is counted in Almarai and again, as Savola''s share, in Savola''s net profit; the FY2024 distribution gain is only in Savola''s. Savola''s Panda
+  also bought goods from Almarai (797.9 in 2023; 840.2 in 2024 to 12 December). See the cross-holdings rows.'
+- 'Zakat items below PBT (drivers only): 9M2025 zakat reversal of 247.3 of prior-year accruals after ZATCA''s final assessment for 2024 (2025 Q3 p.26);
+  FY2025 net zakat credit 217.4. Attributable profit for FY2025 and 9M2025 is higher because of them.'
+- 'Hyperinflation: the printed IAS 29 revenue effects (FY2022 +423.6, FY2023 +9.0, FY2024 -606.8, FY2025 +52.5) mix operations later discontinued; only
+  Turkey''s effect (69.4, 37.6) is in continuing revenue as used here.'
+- 'Segments (segment net profit or loss as each latest filing reports it, after zakat, tax and minority interests): food processing 404.9 (FY2022), 451.6
+  (FY2023), -1,651.0 (FY2024, including discontinued operations of -1,440.2), 480.9 (FY2025), 273.6 (9M2025), 454.0 (9M2026); retail (Panda) -158.2, 46.7,
+  154.2, 115.0, 72.2, 15.5; food services (Herfy, 49% owned and consolidated, listed outside this sector) -1.1, 8.4, -116.5, -77.5, -65.8, 2.1; frozen food
+  53.5, 58.2, -33.0, 45.7, 37.9, 44.8; investments 470.9, 376.7, 11,593.7, 282.2, 362.5, 13.2 (FY2023 annual p.79, FY2024 annual p.93, FY2025 annual p.90-91,
+  2026 Q3 p.28-29).'
+- Commodity futures not in hedge relationships are treated as one-offs (FY2022 gain 2.4 in finance income, FY2023 loss 56.8, FY2024 gain 10.7, FY2025 gain
+  18.2); hedged raw-sugar inventory and firm commitments stay in EBITDA.

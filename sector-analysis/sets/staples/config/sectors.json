@@ -1,0 +1,125 @@
+{
+ "Staples": {
+  "name": "Consumer Staples Distribution & Retail",
+  "slug": "staples",
+  "template": "corporate",
+  "archive": "Staples",
+  "top_line": "REV",
+  "top_line_name": "Revenue",
+  "profit": "NI_ATTR",
+  "constituents": {
+   "4001": {
+    "name": "Abdullah Al Othaim Markets",
+    "sub_industry": "Supermarkets and hypermarkets (with wholesale)",
+    "short": "Othaim",
+    "legal_name": "Abdullah Al Othaim Markets Company"
+   },
+   "4006": {
+    "name": "Saudi Marketing Company (Farm Superstores)",
+    "sub_industry": "Supermarkets",
+    "short": "Farm",
+    "legal_name": "Saudi Marketing Company"
+   },
+   "4061": {
+    "name": "Anaam International Holding Group",
+    "sub_industry": "Food trading, livestock and agriculture",
+    "short": "Anaam",
+    "legal_name": "Anaam International Holding Group Company"
+   },
+   "4160": {
+    "name": "Thimar Development Holding",
+    "sub_industry": "Meat production and food trading",
+    "short": "Thimar",
+    "legal_name": "Thimar Development Holding Company"
+   },
+   "4161": {
+    "name": "BinDawood Holding",
+    "sub_industry": "Supermarkets and hypermarkets",
+    "short": "BinDawood",
+    "legal_name": "BinDawood Holding Company"
+   },
+   "4162": {
+    "name": "Almunajem Foods",
+    "sub_industry": "Food wholesale and distribution",
+    "short": "Almunajem",
+    "legal_name": "Almunajem Foods Company"
+   },
+   "4163": {
+    "name": "Al-Dawaa Medical Services",
+    "sub_industry": "Pharmacy retail",
+    "short": "Aldawaa",
+    "legal_name": "Al-Dawaa Medical Services Company"
+   },
+   "4164": {
+    "name": "Nahdi Medical",
+    "sub_industry": "Pharmacy retail and health care",
+    "short": "Nahdi",
+    "legal_name": "Nahdi Medical Company"
+   }
+  },
+  "table_metrics": [
+   "REV",
+   "GP",
+   "OPINC",
+   "EBITDA_C",
+   "EBITDA_U",
+   "NI_ATTR",
+   "CFO",
+   "CAPEX",
+   "FCF",
+   "LEASE_PAY",
+   "FCF_AL",
+   "DEBT",
+   "LEASE_LIAB",
+   "CASH",
+   "NET_DEBT",
+   "TA",
+   "EQ_ATTR"
+  ],
+  "ratios": {
+   "GP_M": [
+    "GP",
+    "REV_M",
+    "Gross margin"
+   ],
+   "EBITDA_M": [
+    "EBITDA_C",
+    "REV_M",
+    "EBITDA margin (calculated)"
+   ],
+   "EBITDA_M_U": [
+    "EBITDA_U",
+    "REV_M",
+    "EBITDA margin excl. identified one-offs"
+   ],
+   "OP_M": [
+    "OPINC",
+    "REV_M",
+    "Operating margin"
+   ],
+   "NET_M": [
+    "NI_ATTR",
+    "REV_M",
+    "Net margin (attributable)"
+   ],
+   "ROE": [
+    "NI_ATTR",
+    "avg:EQ_ATTR",
+    "Return on equity (attributable; YTD annualised)"
+   ],
+   "CAPEX_INT": [
+    "CAPEX",
+    "REV_M",
+    "Capex / revenue"
+   ],
+   "ND_EBITDA": [
+    "NET_DEBT",
+    "ann:EBITDA_C",
+    "Net debt / EBITDA (x; 9M EBITDA annualised)"
+   ]
+  },
+  "classification_note": "Constituents = the 8 companies the Saudi Exchange classifies in Consumer Staples Distribution & Retail at the analysis date, which matches the archive's folder and coverage index. All eight report to 31 December.",
+  "code": "STA",
+  "fy2021_balance_only": true
+ }
+}

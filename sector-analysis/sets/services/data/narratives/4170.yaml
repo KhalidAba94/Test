@@ -1,0 +1,388 @@
+ticker: '4170'
+headline: >-
+  Shams runs a single resort, the Palm Beach Resort in Dammam, on municipality land leased until May 2029. Revenue stayed at SAR 9-10m
+  a year (SAR 10.2m in FY2022, SAR 9.3m in FY2025, SAR 6.8m in 9M 2026) and the resort made an operating loss in every period (SAR 16.6m
+  in FY2025, we calculate). Results depend on interest on the SAR 502m raised in the December 2022 rights issue: finance income of SAR
+  31.0m gave a profit of SAR 6.4m in FY2024, but after SAR 273m went into a hotel fund and listed shares it fell to SAR 14.9m and the
+  company lost SAR 11.5m in FY2025 and SAR 10.1m in 9M 2026. It has no debt; the shareholders did not approve the FY2025 auditor's report.
+lfl_basis:
+  definition_used: >-
+    Reported revenue of one resort in Saudi Arabia, with no subsidiaries, associates or foreign operations, so like-for-like growth
+    equals reported growth. Room rate, chalet and service-fee changes are part of like-for-like growth. No perimeter, FX, hyperinflation
+    or new-capacity step exists in any comparison, and no accounting step: the FY2023 annual reclassified the FY2022 comparatives (note
+    24) and the FY2025 annual reclassified FY2024 costs only (note 27). Revenue growth is n.m. from FY2024/FY2023 on because the base-year
+    revenue is below SAR 10m (growth FY2023/FY2022 -5.4%).
+  perimeter_changes:
+  - event: No acquisition, disposal or new subsidiary in FY2022-9M2026; single segment (Palm Beach Resort)
+    date: FY2022-9M2026
+    effect: none
+    source: 4170_TECO/2023_Annual_filed2024-04-04.pdf p.32
+  capacity_changes:
+  - event: >-
+      No new hotel, chalets or outlets reported; capital spending SAR 7.6m (FY2022), SAR 4.2m (FY2023), SAR 0.5m (FY2024), SAR 1.2m
+      (FY2025), SAR 0.4m (9M2026)
+    date: FY2022-9M2026
+    effect: none
+    source: 4170_TECO/2025_Annual_filed2026-04-07.pdf p.11; 4170_TECO/2026_Q3_filed2026-11-09.pdf p.7
+  - event: >-
+      10-year lease of a hotel signed after 30 September 2026 (rent SAR 2.8-3.3m a year); a second hotel proposed at SAR 5m a year
+    date: 2026-10
+    effect: outside the periods covered
+    source: 4170_TECO/2026_Q3_filed2026-11-09.pdf p.17
+  fx_exposure: 'None: all revenue is earned in Saudi Arabia in riyals (geographic note: Saudi Arabia only).'
+  price_volume_support: >-
+    Not determinable: the filings give revenue by stream (daily rent or rooms, chalets and annual rent, services fees, food and beverages)
+    but no room counts, occupancy, average rates or visitor numbers.
+  confidence: High for the absence of bridge steps; price and volume not determinable.
+  uncertain: >-
+    How much of the revenue changes is rate or occupancy; what happens to the resort when the land lease ends on 14 May 2029.
+price_volume:
+- period: FY2023 vs FY2022
+  text: >-
+    Revenue fell 5.4% to SAR 9.6m (SAR 10.2m): daily rent fell to SAR 5.1m (SAR 5.9m), while services and other fees rose to SAR 3.9m
+    (SAR 3.8m) and annual rent to SAR 0.6m (SAR 0.5m). No occupancy or rates are given.
+  basis: disclosed (revenue by stream)
+  confidence: Medium
+  source: 4170_TECO/2023_Annual_filed2024-04-04.pdf p.9, p.26
+  refs:
+  - 4170-FY2023-REV
+  - 4170-FY2022-REV
+- period: FY2024 vs FY2023
+  text: >-
+    Revenue rose to SAR 10.0m (SAR 9.6m); the growth rate is n.m. because revenue is below SAR 10m. Daily rent rose to SAR 5.5m (SAR
+    5.1m) and services and other fees to SAR 4.0m (SAR 3.9m); annual rent fell to SAR 0.4m (SAR 0.6m). No occupancy or rates are given.
+  basis: disclosed (revenue by stream)
+  confidence: Medium
+  source: 4170_TECO/2024_Annual_filed2025-04-06.pdf p.28; 4170_TECO/2025_Annual_filed2026-04-07.pdf p.9
+  refs:
+  - 4170-FY2024-REV
+  - 4170-FY2023-REV
+- period: FY2025 vs FY2024
+  text: >-
+    Revenue fell to SAR 9.3m (SAR 10.0m); the growth rate is n.m. (revenue below SAR 10m). Rooms revenue rose to SAR 5.8m (SAR 5.5m)
+    and food and beverages to SAR 1.1m (SAR 0.4m), while chalet rent and other revenue fell to SAR 2.5m (SAR 4.0m). No occupancy or
+    rates are given.
+  basis: disclosed (revenue by stream)
+  confidence: Medium
+  source: 4170_TECO/2025_Annual_filed2026-04-07.pdf p.29
+  refs:
+  - 4170-FY2025-REV
+  - 4170-FY2024-REV
+- period: 9M2026 vs 9M2025
+  text: >-
+    Revenue rose to SAR 6.8m (SAR 6.5m); the growth rate is n.m. (revenue below SAR 10m). Rooms revenue fell to SAR 3.7m (SAR 4.0m)
+    and food and beverages to SAR 1.2m (SAR 1.5m), while services fees and other revenue rose to SAR 1.9m (SAR 1.0m), mostly in the
+    third quarter. No occupancy or rates are given.
+  basis: disclosed (revenue by stream)
+  confidence: Medium
+  source: 4170_TECO/2026_Q3_filed2026-11-09.pdf p.15, p.5
+  refs:
+  - 4170-9M2026-REV
+  - 4170-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: >-
+      Revenue fell 5.4% to SAR 9.6m while cost of revenue rose to SAR 13.8m (SAR 10.6m), so the gross loss widened to SAR 4.2m (SAR
+      0.4m); margins are n.m. because revenue is below SAR 10m (FY2022 gross margin -4.1%). General and administrative expenses were
+      SAR 10.3m (SAR 9.9m) and expected credit losses a SAR 4.5m charge against a SAR 2.4m reversal. The Palm Beach Resort was impaired
+      by SAR 38.8m (value in use at an 11.2% discount rate; outside EBITDA) and a SAR 0.9m legal-claims provision was booked, against
+      a SAR 2.0m reversal in FY2022 (both one-offs). We calculate an operating loss of SAR 59.9m (SAR 7.3m) and EBITDA of -SAR 13.9m
+      (-SAR 0.9m); excluding one-offs -SAR 13.1m (-SAR 2.9m). Interest on time deposits from the rights-issue cash rose to SAR 29.2m
+      (SAR 0.6m), and zakat to SAR 13.5m (SAR 0.5m) as that cash entered the zakat base. Net loss SAR 44.2m (SAR 7.2m); ROE -8.4%. Operating
+      cash flow was SAR 11.2m, including SAR 27.8m of interest received.
+    source: >-
+      4170_TECO/2023_Annual_filed2024-04-04.pdf p.9, p.11, p.24; 4170_TECO/2024_Annual_filed2025-04-06.pdf p.9
+    refs:
+    - 4170-FY2023-REV
+    - 4170-FY2023-COGS
+    - 4170-FY2023-GP
+    - 4170-FY2023-IMPAIR_CF
+    - 4170-FY2023-OPINC
+    - 4170-FY2023-EBITDA_C
+    - 4170-FY2023-EBITDA_U
+    - 4170-FY2022-EBITDA_U
+    - 4170-FY2023-FIN_INC
+    - 4170-FY2023-ZAKAT_TAX
+    - 4170-FY2023-NI_ATTR
+    - 4170-FY2023-CFO
+  - period: FY2024
+    driver: >-
+      Revenue was SAR 10.0m and cost of revenue SAR 11.8m (as reclassified in the FY2025 annual; SAR 8.9m first reported), a gross loss
+      of SAR 1.9m. Depreciation fell to SAR 1.7m (SAR 7.1m) after the 2023 impairment. One-offs were a SAR 0.4m legal-claims provision
+      and a SAR 1.3m fair-value loss on listed shares. We calculate an operating loss of SAR 14.5m and EBITDA of -SAR 12.7m; excluding
+      one-offs -SAR 11.0m. Finance income of SAR 31.0m turned this into a profit before zakat of SAR 16.5m; after SAR 10.2m of zakat,
+      net profit was SAR 6.4m; ROE 1.3%. Operating cash flow was SAR 12.5m. SAR 249m went into a SEDCO Capital real-estate fund (a hotel
+      on the Al Khobar corniche, fair value through OCI) and SAR 24.0m into listed shares, so cash fell to SAR 255m (SAR 517m).
+    source: >-
+      4170_TECO/2025_Annual_filed2026-04-07.pdf p.9, p.11, p.35; 4170_TECO/2024_Annual_filed2025-04-06.pdf p.9
+    refs:
+    - 4170-FY2024-REV
+    - 4170-FY2024-COGS
+    - 4170-FY2024-GP
+    - 4170-FY2024-DA_CF
+    - 4170-FY2024-OPINC
+    - 4170-FY2024-EBITDA_C
+    - 4170-FY2024-EBITDA_U
+    - 4170-FY2024-FIN_INC
+    - 4170-FY2024-PBT
+    - 4170-FY2024-NI_ATTR
+    - 4170-FY2024-CFO
+    - 4170-FY2024-CASH
+  - period: FY2025
+    driver: >-
+      Revenue fell to SAR 9.3m while cost of revenue rose to SAR 13.9m (SAR 11.8m), with employee costs of SAR 7.4m (SAR 6.1m), so the
+      gross loss widened to SAR 4.6m (SAR 1.9m). Selling and administrative expenses fell to SAR 9.8m (SAR 10.6m) and expected credit
+      losses were a SAR 0.4m reversal. The listed shares lost SAR 2.7m (a one-off). We calculate an operating loss of SAR 16.6m and
+      EBITDA of -SAR 14.4m; excluding one-offs -SAR 11.8m. With less cash on deposit, finance income fell to SAR 14.9m (SAR 31.0m),
+      giving a loss before zakat of SAR 1.7m; zakat of SAR 9.8m took the net loss to SAR 11.5m; ROE -2.3%. Operating cash flow was -SAR
+      4.7m after SAR 10.0m of zakat paid. The hotel fund lost a further SAR 6.6m of fair value through OCI.
+    source: 4170_TECO/2025_Annual_filed2026-04-07.pdf p.9, p.11, p.29-30
+    refs:
+    - 4170-FY2025-REV
+    - 4170-FY2025-COGS
+    - 4170-FY2025-GP
+    - 4170-FY2025-OPINC
+    - 4170-FY2025-EBITDA_C
+    - 4170-FY2025-EBITDA_U
+    - 4170-FY2025-FIN_INC
+    - 4170-FY2025-PBT
+    - 4170-FY2025-ZAKAT_TAX
+    - 4170-FY2025-NI_ATTR
+    - 4170-FY2025-CFO
+  - period: 9M2026
+    driver: >-
+      Revenue rose to SAR 6.8m (SAR 6.5m) and cost of revenue fell to SAR 9.5m (SAR 10.1m), so the gross loss narrowed to SAR 2.7m (SAR
+      3.7m). General and administrative expenses rose to SAR 8.3m (SAR 6.2m), offset in part by a SAR 1.2m reversal of expected credit
+      losses. The listed shares produced a realised loss of SAR 3.2m and an unrealised loss of SAR 0.3m (one-offs), against a SAR 0.5m
+      gain in 9M 2025, plus SAR 0.6m of dividends. We calculate an operating loss of SAR 13.0m (SAR 9.6m) and EBITDA of -SAR 11.4m (-SAR
+      8.0m); excluding one-offs -SAR 7.9m (-SAR 8.6m). Finance income fell to SAR 9.6m (SAR 11.2m), so the loss before zakat was SAR
+      3.4m (profit SAR 1.6m); zakat of SAR 6.8m (SAR 5.0m) gave a net loss of SAR 10.1m (SAR 3.4m); annualised ROE -2.8% (-0.9%). Operating
+      cash flow was -SAR 18.7m (-SAR 4.4m) after SAR 18.1m of zakat paid.
+    source: 4170_TECO/2026_Q3_filed2026-11-09.pdf p.5, p.7, p.14
+    refs:
+    - 4170-9M2026-REV
+    - 4170-9M2026-COGS
+    - 4170-9M2026-GP
+    - 4170-9M2026-OPINC
+    - 4170-9M2025-OPINC
+    - 4170-9M2026-EBITDA_C
+    - 4170-9M2026-EBITDA_U
+    - 4170-9M2025-EBITDA_U
+    - 4170-9M2026-FIN_INC
+    - 4170-9M2026-PBT
+    - 4170-9M2026-ZAKAT_TAX
+    - 4170-9M2026-NI_ATTR
+    - 4170-9M2026-CFO
+  one_offs:
+  - item: Reversal of provision for claims (gain)
+    period: FY2022
+    amount_sar_m: 1.973
+    line: Reversal of provision for claims (face)
+    source: 4170_TECO/2023_Annual_filed2024-04-04.pdf p.9
+    tax_nci: >-
+      No minorities (all profit attributable to shareholders); zakat effect not disclosed: not determinable, profit kept as reported
+  - item: Gain on sale of property and equipment (gain)
+    period: FY2022
+    amount_sar_m: 0.03
+    line: Other income, net
+    source: 4170_TECO/2023_Annual_filed2024-04-04.pdf p.11
+    tax_nci: >-
+      No minorities (all profit attributable to shareholders); zakat effect not disclosed: not determinable, profit kept as reported
+  - item: Provision for legal claims (loss)
+    period: FY2023
+    amount_sar_m: 0.88
+    line: Provision for legal claims (face)
+    source: 4170_TECO/2023_Annual_filed2024-04-04.pdf p.9
+    tax_nci: >-
+      No minorities (all profit attributable to shareholders); zakat effect not disclosed: not determinable, profit kept as reported
+  - item: Provision for legal claims (loss)
+    period: FY2024
+    amount_sar_m: 0.434
+    line: Provision for legal claims (face)
+    source: 4170_TECO/2025_Annual_filed2026-04-07.pdf p.9, p.11
+    tax_nci: >-
+      No minorities (all profit attributable to shareholders); zakat effect not disclosed: not determinable, profit kept as reported
+  - item: Fair value loss on financial assets at fair value through profit or loss (loss)
+    period: FY2024
+    amount_sar_m: 1.286
+    line: Fair value loss on financial assets at FVTPL (face)
+    source: 4170_TECO/2025_Annual_filed2026-04-07.pdf p.9
+    tax_nci: >-
+      No minorities (all profit attributable to shareholders); zakat effect not disclosed: not determinable, profit kept as reported
+  - item: Gain on sale of property and equipment (gain)
+    period: FY2024
+    amount_sar_m: 0.006
+    line: Other income, net
+    source: 4170_TECO/2025_Annual_filed2026-04-07.pdf p.9, p.11
+    tax_nci: >-
+      No minorities (all profit attributable to shareholders); zakat effect not disclosed: not determinable, profit kept as reported
+  - item: Fair value loss on financial assets at fair value through profit or loss (loss)
+    period: FY2025
+    amount_sar_m: 2.658
+    line: Fair value loss on financial assets at FVTPL (face)
+    source: 4170_TECO/2025_Annual_filed2026-04-07.pdf p.9
+    tax_nci: >-
+      No minorities (all profit attributable to shareholders); zakat effect not disclosed: not determinable, profit kept as reported
+  - item: Gain on sale of property and equipment (gain)
+    period: FY2025
+    amount_sar_m: 0.022
+    line: Other income, net
+    source: 4170_TECO/2025_Annual_filed2026-04-07.pdf p.9, p.11
+    tax_nci: >-
+      No minorities (all profit attributable to shareholders); zakat effect not disclosed: not determinable, profit kept as reported
+  - item: Gain on sale of property and equipment (gain)
+    period: 9M2025
+    amount_sar_m: 0.022
+    line: Gain on sale of property and equipment (face)
+    source: 4170_TECO/2026_Q3_filed2026-11-09.pdf p.5
+    tax_nci: >-
+      No minorities (all profit attributable to shareholders); zakat effect not disclosed: not determinable, profit kept as reported
+  - item: Unrealised gain from fair value remeasurement on financial assets at FVTPL (gain)
+    period: 9M2025
+    amount_sar_m: 0.52
+    line: Unrealised gain on financial assets at FVTPL (face)
+    source: 4170_TECO/2026_Q3_filed2026-11-09.pdf p.5
+    tax_nci: >-
+      No minorities (all profit attributable to shareholders); zakat effect not disclosed: not determinable, profit kept as reported
+  - item: Realised loss from financial assets at FVTPL (loss)
+    period: 9M2026
+    amount_sar_m: 3.193
+    line: Realised loss from financial assets at FVTPL (face)
+    source: 4170_TECO/2026_Q3_filed2026-11-09.pdf p.5
+    tax_nci: >-
+      No minorities (all profit attributable to shareholders); zakat effect not disclosed: not determinable, profit kept as reported
+  - item: Unrealised loss from fair value remeasurement on financial assets at FVTPL (loss)
+    period: 9M2026
+    amount_sar_m: 0.281
+    line: Unrealised loss on financial assets at FVTPL (face)
+    source: 4170_TECO/2026_Q3_filed2026-11-09.pdf p.5
+    tax_nci: >-
+      No minorities (all profit attributable to shareholders); zakat effect not disclosed: not determinable, profit kept as reported
+developments:
+- date: '2021'
+  category: financing
+  text: >-
+    Share capital was cut from SAR 101.5m to SAR 52.6m to absorb SAR 48.9m of accumulated losses (no profit effect).
+  source: 4170_TECO/2022_Annual_filed2023-04-04.pdf p.10
+- date: 2022-12
+  category: financing
+  text: >-
+    Rights issue of SAR 525.7m (EGM 20 November 2022; cash received 22 December 2022); SAR 23.2m of costs were charged to accumulated
+    losses, leaving SAR 502m net. Share capital became SAR 578.2m and equity SAR 551m (SAR 55.4m).
+  source: 4170_TECO/2022_Annual_filed2023-04-04.pdf p.10; 4170_TECO/2023_Annual_filed2024-04-04.pdf p.8
+- date: '2023'
+  category: event
+  text: >-
+    The Palm Beach Resort was impaired by SAR 38.8m to its value in use (11.2% discount rate, no terminal growth); not a one-off. The
+    head-office land and building was reclassified from investment property to property and equipment for 2022 (prior-year adjustment,
+    no profit effect) and moved back to investment property in 2024 when the head office was vacated.
+  source: 4170_TECO/2023_Annual_filed2024-04-04.pdf p.24, p.32
+- date: '2024'
+  category: strategy
+  text: >-
+    SAR 243.8m (plus SAR 5.6m of costs) went into a closed SEDCO Capital fund building a five-star hotel on the Al Khobar corniche,
+    held at fair value through OCI (SAR 233.7m at end-2025 and 30 September 2026), and SAR 24.0m into listed shares at fair value through
+    profit or loss.
+  source: >-
+    4170_TECO/2026_Q3_filed2026-11-09.pdf p.13; 4170_TECO/2025_Annual_filed2026-04-07.pdf p.11; 4170_TECO/2024_Annual_filed2025-04-06.pdf
+    p.4
+- date: '2024'
+  category: operations
+  text: >-
+    A three-year office lease, the first lease on the balance sheet (lease liability SAR 0.24m at end-2024, nil at 30 September 2026).
+  source: 4170_TECO/2025_Annual_filed2026-04-07.pdf p.25; 4170_TECO/2026_Q3_filed2026-11-09.pdf p.17
+- date: '2025-10-16'
+  category: financing
+  text: >-
+    The EGM changed the nominal value of a share from SAR 0.5 to SAR 10 (1,156,472,460 shares became 57,823,623); share capital unchanged
+    at SAR 578.2m.
+  source: 4170_TECO/2026_Q3_filed2026-11-09.pdf p.14
+- date: '2026-06-04'
+  category: regulation
+  text: >-
+    The ordinary general assembly did not approve the auditor's report on the FY2025 financial statements (Maham Professional Services,
+    unmodified opinion dated 31 March 2026). A new auditor (Alzoman, Alfahad & Alhajjaj) reviewed the 2026 Q3 interim with an unmodified
+    conclusion and states both facts as other matters; the reason for the vote is not given. The 2026 Q3 statements are signed by a
+    new chairman and chief executive.
+  source: >-
+    4170_TECO/2026_Q3_filed2026-11-09.pdf p.3, p.5; 4170_TECO/2025_Annual_filed2026-04-07.pdf p.3, p.7, p.9
+- date: '2026'
+  category: financing
+  text: SAR 18.1m of zakat was paid in 9M 2026; zakat is agreed with ZATCA up to 2024.
+  source: 4170_TECO/2026_Q3_filed2026-11-09.pdf p.14
+- date: 2026-10
+  category: capacity
+  text: >-
+    After 30 September 2026 the company signed a 10-year lease of a hotel (rent SAR 2.8-3.3m a year) and proposed a long-term lease
+    of another hotel at SAR 5m a year, as part of a hospitality expansion strategy.
+  source: 4170_TECO/2026_Q3_filed2026-11-09.pdf p.17
+- date: '2029-05-14'
+  category: event
+  text: >-
+    The 40-year municipality land lease under the Palm Beach Resort ends on 14 May 2029; the contract does not say whether it can be
+    renewed.
+  source: 4170_TECO/2025_Annual_filed2026-04-07.pdf p.12
+what_it_means:
+  improved: >-
+    The December 2022 rights issue left the company with no debt and SAR 230m of cash at 30 September 2026, plus a hotel-fund stake
+    of SAR 234m; interest income turned FY2024 into a profit of SAR 6.4m. Rooms revenue rose to SAR 5.8m in FY2025 (SAR 5.5m) and the
+    gross loss narrowed to SAR 2.7m in 9M 2026 (SAR 3.7m).
+  weakened: >-
+    The resort lost money at the operating level in every period (SAR 16.6m in FY2025 and SAR 13.0m in 9M 2026, we calculate) and revenue
+    never passed SAR 10.2m. Finance income fell from SAR 31.0m (FY2024) to SAR 14.9m (FY2025) as cash moved into the fund and listed
+    shares, so the company was back in loss (ROE -2.3% in FY2025, annualised ROE -2.8% in 9M 2026).
+  why: >-
+    Running costs of one resort (cost of revenue SAR 13.9m and administrative costs SAR 9.1m in FY2025) exceed its revenue, and the
+    resort was impaired by SAR 38.8m in 2023. Profit therefore depends on interest from the rights-issue cash; moving that cash into
+    the hotel fund, which pays nothing through profit or loss so far, cut it.
+  uncertain: >-
+    The shareholders did not approve the FY2025 auditor's report and the auditor changed, with no reason given; the land lease under
+    the only resort ends in May 2029 without a renewal clause; the value of the unlisted hotel fund; and whether the hotel leases signed
+    after September 2026 add profit.
+confidence_overall: Medium
+data_notes:
+- >-
+  TECO has no borrowings, loans or overdrafts at any date (DEBT 0), and no leases before 2024 (LEASE_LIAB 0 for FY2021-FY2023; the only
+  lease is a three-year office lease: SAR 0.24m at end-2024, SAR 0.13m at end-2025, nil at 30 September 2026). Net debt is negative
+  in every period (net cash SAR 510m at end-2022, SAR 249m at end-2025, SAR 230m at 30 September 2026), so net debt / EBITDA is n.m.;
+  EBITDA is negative too. Time deposits (average rate 5.9% in 2025) are inside cash.
+- >-
+  There is no finance-cost line: lease interest (SAR 14,707 FY2024, SAR 9,659 FY2025, SAR 7,827 9M2025, SAR 1,860 9M2026) and interest
+  on the end-of-service obligation (SAR 59,136 FY2023, SAR 64,598 FY2024, SAR 71,360 FY2025) stay in operating expenses. FIN_COST is
+  0 for FY2023 and FY2024 (the XBRL had tagged the legal-claims provisions as finance cost) and blank for the other periods. FIN_INC
+  is interest on time deposits; in the FY2022 annual it sat inside 'other gains' (SAR 0.79m) and the FY2023 annual shows SAR 0.60m separately.
+  The 2025 Q3 XBRL tagged 9M2025 finance income as SAR 0.54m; the PDF figure (SAR 11.2m) is used.
+- >-
+  Margins and most growth rates are n.m. from FY2023 because revenue is below SAR 10m (SAR 9.6m, SAR 10.0m, SAR 9.3m, and SAR 6.5m and
+  SAR 6.8m in 9M). FY2022 levels: gross margin -4.1%, EBITDA margin -9.2%, operating margin -72.1%, net margin -71.2%. ROE: -2.4% (FY2022),
+  -8.4%, 1.3%, -2.3%, and -0.9% and -2.8% annualised in 9M 2025 and 9M 2026.
+- >-
+  Reclassifications kept as filed: the FY2023 annual reclassified the FY2022 comparatives (note 24): revenue SAR 10.0m to SAR 10.2m,
+  cost of revenue SAR 8.9m to SAR 10.6m, gross profit SAR 1.1m to -SAR 0.4m, with the head-office land and building moved from investment
+  property to property and equipment (SAR 6.5m at 1 January 2022, SAR 6.3m at 31 December 2022); the loss was unchanged. The FY2025
+  annual moved SAR 2.9m of FY2024 costs into cost of revenue (note 27): gross profit SAR 1.1m became a gross loss of SAR 1.9m.
+- >-
+  EBITDA excluding one-offs (we calculate): -SAR 2.9m (FY2022), -SAR 13.1m (FY2023), -SAR 11.0m (FY2024), -SAR 11.8m (FY2025), -SAR
+  8.6m (9M2025) and -SAR 7.9m (9M2026). One-offs: legal-claims provisions and their reversal, fair-value results on listed shares and
+  small disposal gains. Expected credit losses stay in EBITDA (reversal SAR 2.4m FY2022, charge SAR 4.5m FY2023 and SAR 0.3m FY2024,
+  reversals SAR 0.4m FY2025, SAR 0.4m 9M2025 and SAR 1.2m 9M2026), as does the SAR 0.6m dividend on listed shares in 9M2026. The legal-claims
+  provision on the balance sheet was SAR 5.6m at end-2025.
+- >-
+  Operating cash flow is after interest received (SAR 27.8m FY2023, SAR 30.0m FY2024, SAR 14.3m FY2025, SAR 9.6m 9M2026) and zakat paid;
+  before interest received we calculate FY2025 CFO of -SAR 19.0m. FY2023 zakat of SAR 13.5m is high because the rights-issue cash entered
+  the zakat base.
+- >-
+  Accumulated losses against share capital of SAR 578.2m (we calculate): SAR 30.3m (5.2%) at end-2022, SAR 74.6m (12.9%) at end-2023,
+  SAR 68.3m (11.8%) at end-2024, SAR 80.1m (13.9%) at end-2025, SAR 71.8m (12.4%) at 30 September 2025 and SAR 90.4m (15.6%) at 30 September
+  2026: below the 20% Companies Law threshold. No going-concern uncertainty is reported. The 2021 capital reduction (SAR 101.5m to SAR
+  52.6m) absorbed earlier losses.
+- >-
+  Audit: Al Kharashi & Co. (FY2022, unmodified), Maham Professional Services (FY2023-FY2025, unmodified with key audit matters on the
+  resort impairment and on the real-estate fund), Alzoman, Alfahad & Alhajjaj (2026 Q3 review, unmodified conclusion). The shareholders
+  did not approve the FY2025 auditor's report at the OGM of 4 June 2026; the reason is not given.
+- >-
+  The FY2022-FY2024 annuals and the Q3 interims are scanned PDFs read by OCR and checked against printed totals (the FY2022 auditor's
+  report page was read from an image). The hotel fund (fair value through OCI) lost SAR 9.1m (FY2024) and SAR 6.6m (FY2025) through
+  OCI, outside profit. No minorities: profit attributable equals net profit. No room counts, occupancy, rates or visitor numbers are
+  printed.

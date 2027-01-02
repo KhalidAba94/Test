@@ -1,0 +1,206 @@
+{
+ "Pharma": {
+  "template": "corporate",
+  "top_line": "REV",
+  "top_line_name": "Revenue",
+  "profit": "NI_ATTR",
+  "table_metrics": [
+   "REV",
+   "GP",
+   "OPINC",
+   "EBITDA_C",
+   "EBITDA_U",
+   "NI_ATTR",
+   "CFO",
+   "CAPEX",
+   "FCF",
+   "LEASE_PAY",
+   "FCF_AL",
+   "DEBT",
+   "LEASE_LIAB",
+   "CASH",
+   "NET_DEBT",
+   "TA",
+   "EQ_ATTR"
+  ],
+  "ratios": {
+   "GP_M": [
+    "GP",
+    "REV_M",
+    "Gross margin"
+   ],
+   "EBITDA_M": [
+    "EBITDA_C",
+    "REV_M",
+    "EBITDA margin (calculated)"
+   ],
+   "EBITDA_M_U": [
+    "EBITDA_U",
+    "REV_M",
+    "EBITDA margin excl. identified one-offs"
+   ],
+   "OP_M": [
+    "OPINC",
+    "REV_M",
+    "Operating margin"
+   ],
+   "NET_M": [
+    "NI_ATTR",
+    "REV_M",
+    "Net margin (attributable)"
+   ],
+   "ROE": [
+    "NI_ATTR",
+    "avg:EQ_ATTR",
+    "Return on equity (attributable; YTD annualised)"
+   ],
+   "CAPEX_INT": [
+    "CAPEX",
+    "REV_M",
+    "Capex / revenue"
+   ],
+   "ND_EBITDA": [
+    "NET_DEBT",
+    "ann:EBITDA_C",
+    "Net debt / EBITDA (x; 9M EBITDA annualised)"
+   ]
+  },
+  "fy2021_balance_only": true,
+  "name": "Pharma, Biotech & Life Science",
+  "slug": "pharma",
+  "archive": "Pharma",
+  "code": "PH",
+  "constituents": {
+   "2070": {
+    "name": "Saudi Pharmaceutical Industries and Medical Appliances (SPIMACO)",
+    "sub_industry": "Pharmaceutical manufacturing and distribution",
+    "short": "SPIMACO",
+    "legal_name": "Saudi Pharmaceutical Industries and Medical Appliances Corporation",
+    "cell_notes": {
+     "ROE|FY2022": "FY2022 loss as reported against the restated end-2022 equity (1 January 2023 column of the FY2024 annual). On first-reported equity: -9.8%.",
+     "ROE|FY2023": "Opening equity is the restated SAR 1,452.4m (first reported SAR 1,539.5m). On the first-reported opening equity: -3.48%."
+    },
+    "linked_tables": [
+     {
+      "title": "Earnings bridge, 9M 2025 to 9M 2026: what moved attributable profit (SAR m)",
+      "first": "",
+      "cols": [
+       "9M 2025",
+       "9M 2026",
+       "Effect on profit"
+      ],
+      "rows": [
+       {
+        "label": "Profit attributable to shareholders",
+        "cells": [
+         "={2070-9M2025-NI_ATTR}",
+         "={2070-9M2026-NI_ATTR}",
+         "={r0c1}-{r0c0}"
+        ],
+        "bold": true,
+        "src": "Data sheet"
+       },
+       {
+        "label": "  Result on property disposals (gain; loss negative)",
+        "cells": [
+         29.42,
+         -0.398,
+         "={r1c1}-{r1c0}"
+        ],
+        "src": "One_offs; 2070_SPIMACO/2026_Q3_filed2026-11-05.pdf p.9, p.20. The 9M 2025 gain is the exceptional item in the company's announcement"
+       },
+       {
+        "label": "  Credit losses on financial assets (charge)",
+        "cells": [
+         -14.716,
+         -44.178,
+         "={r2c1}-{r2c0}"
+        ],
+        "src": "2070_SPIMACO/2026_Q3_filed2026-11-05.pdf p.6"
+       },
+       {
+        "label": "  Deferred tax (credit; charge negative)",
+        "cells": [
+         5.092,
+         -23.025,
+         "={r3c1}-{r3c0}"
+        ],
+        "src": "2070_SPIMACO/2026_Q3_filed2026-11-05.pdf p.6; SAR 23m derecognised after a non-Saudi shareholder sold its stake (note 1)"
+       },
+       {
+        "label": "  Zakat and current income tax (charge)",
+        "cells": [
+         -19.077,
+         -33.243,
+         "={r4c1}-{r4c0}"
+        ],
+        "src": "2070_SPIMACO/2026_Q3_filed2026-11-05.pdf p.6"
+       },
+       {
+        "label": "  Gross profit",
+        "cells": [
+         "={2070-9M2025-GP}",
+         "={2070-9M2026-GP}",
+         "={r5c1}-{r5c0}"
+        ],
+        "src": "Data sheet"
+       },
+       {
+        "label": "  Finance costs, net of finance income",
+        "cells": [
+         "={2070-9M2025-FIN_INC}-{2070-9M2025-FIN_COST}",
+         "={2070-9M2026-FIN_INC}-{2070-9M2026-FIN_COST}",
+         "={r6c1}-{r6c0}"
+        ],
+        "src": "Data sheet"
+       },
+       {
+        "label": "  Share of results of associates and joint ventures",
+        "cells": [
+         "={2070-9M2025-SHARE_JV}",
+         "={2070-9M2026-SHARE_JV}",
+         "={r7c1}-{r7c0}"
+        ],
+        "src": "Data sheet"
+       },
+       {
+        "label": "  Operating expenses, other income without the disposals, and minority share",
+        "cells": [
+         "={r0c0}-SUM({r1c0}:{r7c0})",
+         "={r0c1}-SUM({r1c1}:{r7c1})",
+         "={r8c1}-{r8c0}"
+        ],
+        "src": "Balancing line: what remains after the lines above"
+       },
+       {
+        "label": "Check: effects add up to the change in profit",
+        "cells": [
+         "",
+         "",
+         "=SUM({r1c2}:{r8c2})-{r0c2}"
+        ],
+        "src": "Zero when the bridge ties"
+       }
+      ],
+      "note": "Each line is before its zakat, tax and minority effect, which the filing does not give by line, except the two tax lines. The gain on disposals, the credit losses and the deferred tax together explain SAR 87.4m of lower profit; higher gross profit and lower finance costs offset part of it."
+     }
+    ]
+   },
+   "4015": {
+    "name": "Jamjoom Pharmaceuticals Factory",
+    "sub_industry": "Pharmaceutical manufacturing (Saudi Arabia and Egypt)",
+    "short": "Jamjoom Pharma",
+    "legal_name": "Jamjoom Pharmaceuticals Factory Company"
+   },
+   "4016": {
+    "name": "Middle East Pharmaceutical Industries (Avalon Pharma)",
+    "sub_industry": "Pharmaceutical and personal-care manufacturing",
+    "short": "Avalon Pharma",
+    "legal_name": "Middle East Pharmaceutical Industries Company"
+   }
+  },
+  "classification_note": "Constituents = the 3 companies the Saudi Exchange classifies in Pharma, Biotech & Life Science at the analysis date, which match the archive's folders and coverage index. All report to 31 December. Jamjoom Pharma listed in June 2023 and Avalon Pharma in February 2024; their earlier years are from the statements they filed with the exchange at or after listing.",
+  "split_data": true,
+  "restatement_note": "How the entries reconcile. The previous edition listed 28 entries above the 0.5% threshold or on another basis (19 threshold cases and nine basis exceptions) and seven smaller changes. Eight of the nine basis exceptions now show the first-reported figure and its page, read from the first filing; seven of them are above 0.5% and are marked R, one (SPIMACO's FY2022 gross profit) is below it. The ninth, SPIMACO's FY2023 finance income, stays a basis exception because the first filing does not print that line; it is marked R in the Data sheet because the later filing reclassified it. Added: SPIMACO's restated end-2022 equity (attributable and total) and total assets, its FY2023 revenue and lease payments, Jamjoom's FY2022 and FY2023 operating cash flow and lease payments, and Avalon's FY2022 operating cash flow."
+ }
+}

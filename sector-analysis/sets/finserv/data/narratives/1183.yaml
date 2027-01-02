@@ -1,0 +1,324 @@
+ticker: "1183"
+headline: >-
+  SHL Finance, called Saudi Home Loans until 2023, finances homes in Saudi Arabia through long leases, mostly at
+  fixed rates, and since 2022 more and more through murabaha (financing by resale at a mark-up), also for small
+  businesses and consumers. It borrows at floating rates, so the cost of its borrowings decides the result: funding
+  cost went from 4.10% in FY2022 to 7.71% in FY2024 and 6.11% in 9M 2026. Profit attributable to shareholders fell
+  from SAR 95.9m in FY2022 to SAR 2.3m in FY2023 and recovered to SAR 50.7m in FY2025. FY2022 is a high base: it
+  held a one-off gain of SAR 31.1m on an interest rate swap, a net release of SAR 21.5m of credit-loss provisions
+  and a tax refund of SAR 10.9m. In 9M 2026 profit rose 36.9% to SAR 46.9m on cheaper funding and a larger book,
+  while operating expenses rose 28.6%. Borrowings were SAR 3,214m at 30 September 2026, 1.85 times equity.
+lfl_basis:
+  definition_used: >-
+    Bridge on total operating income as we calculate it: finance income less finance charges, plus fees and other
+    income. All business is in Saudi Arabia and in riyals, so there is no currency or hyperinflation step, and the
+    company bought and sold no business. Growth of the financing book counts as existing business. Two small sets
+    of leases were sold, in 2022 and 2025; only 9M 2026 has a step for this, which we estimate at SAR -1.1m. The
+    results of the interest rate swap in FY2022 to FY2024 are one-offs, shown apart and not in the bridge.
+  perimeter_changes:
+    - event: Finance leases of SAR 39.0m sold to the Saudi Real Estate Refinance Company
+      date: "2022"
+      effect: At most about 0.5% of total operating income (we calculate)
+      source: 1183_SHL/2023_Annual_filed2024-03-13.pdf p.40
+    - event: Finance leases of SAR 61.6m sold to the Saudi Real Estate Refinance Company
+      date: "2025"
+      effect: About SAR -1.1m of total operating income in 9M 2026, estimated from the average lease rate less funding
+        cost
+      source: 1183_SHL/2025_Annual_filed2026-03-11.pdf p.39, p.42; 1183_SHL/2025_Q3_filed2025-11-03.pdf p.23
+  capacity_changes:
+    - event: Licences for small-business and consumer finance
+      date: "2023"
+      effect: Part of the growth of murabaha; income from these products is not shown apart
+      source: 1183_SHL/2023_Annual_filed2024-03-13.pdf p.12
+  fx_exposure: >-
+    None on business: all activities are in Saudi Arabia and in riyals. The interest rate swap cancelled in January
+    2024 was tied to a US dollar rate.
+  price_volume_support: >-
+    Good for the book as a whole: average receivables and financing yield separate volume from rate. The annual
+    filings give income by product, the number of contracts and new financing; the interims do not give income by
+    product.
+  confidence: High for FY2023 to FY2025; Medium for 9M 2026.
+  uncertain: >-
+    Which quarter of 2025 the leases were sold in. The interims of 2025 mention no sale, so the estimate assumes
+    the fourth quarter.
+price_volume:
+  - period: FY2023 vs FY2022
+    text: >-
+      Finance income rose 13.8% to SAR 298m, nearly all from rate: the financing yield rose to 7.2% from 6.4%, while
+      average net receivables grew 1.2%. Income from leases was SAR 270m (SAR 250m) and from murabaha SAR 27.9m
+      (SAR 11.7m). Lease contracts fell to 5,957 from 6,429; murabaha contracts rose to 806 from 342.
+    basis: disclosed (income by product, contracts); averages, yield and growth calculated
+    confidence: High
+    source: 1183_SHL/2023_Annual_filed2024-03-13.pdf p.35, p.38, p.48
+    refs: [1183-FY2023-SCI_GROSS, 1183-FY2023-LOANS, 1183-FY2022-SCI_GROSS, 1183-FY2022-LOANS]
+  - period: FY2024 vs FY2023
+    text: >-
+      Finance income rose 17.6% to SAR 350m. The financing yield rose to 8.2% from 7.2% and average net receivables
+      grew 2.6%. Murabaha income more than doubled to SAR 63.1m; lease income rose 6.5% to SAR 287m. Lease contracts
+      fell to 5,733, murabaha contracts rose to 976. The company names higher lending rates and a larger portfolio.
+    basis: disclosed (income by product, contracts); averages, yield and growth calculated
+    confidence: High
+    source: >-
+      1183_SHL/2024_Annual_filed2025-03-17.pdf p.37, p.40, p.61; 1183_SHL/2025_Annual_filed2026-03-11.pdf p.49;
+      FY2024 results announcement (Saudi Exchange, 11 March 2025, as republished by Argaam)
+    refs: [1183-FY2024-SCI_GROSS, 1183-FY2024-LOANS, 1183-FY2023-SCI_GROSS, 1183-FY2023-LOANS]
+  - period: FY2025 vs FY2024
+    text: >-
+      Finance income rose 12.1% to SAR 393m, all of it from murabaha: SAR 108m against SAR 63.1m, while lease income
+      slipped 0.8% to SAR 285m. The financing yield rose to 8.8% from 8.2% and average net receivables grew 4.5%.
+      New murabaha was SAR 680m (SAR 332m) and new leases SAR 254m (SAR 413m). The company names higher profit rates
+      on new loans.
+    basis: disclosed (income by product, new financing); averages, yield and growth calculated
+    confidence: High
+    source: >-
+      1183_SHL/2025_Annual_filed2026-03-11.pdf p.49, p.60-62; FY2025 results announcement (Saudi Exchange, 5 March
+      2026, as republished by Argaam)
+    refs: [1183-FY2025-SCI_GROSS, 1183-FY2025-LOANS, 1183-FY2024-SCI_GROSS, 1183-FY2024-LOANS]
+  - period: 9M2026 vs 9M2025
+    text: >-
+      Finance income rose 11.6% to SAR 323m. The financing yield rose to 9.2% from 8.7% and average net receivables
+      grew 5.4%. Net receivables reached SAR 4,815m, 5.4% above end-2025: murabaha grew by SAR 558m to SAR 1,893m
+      while leases shrank by SAR 313m to SAR 2,923m. Murabaha contracts rose to 3,830 from 1,608 at end-2025.
+    basis: disclosed (receivables by product, contracts); averages, yield and growth calculated
+    confidence: High
+    source: >-
+      1183_SHL/2026_Q3_filed2026-11-04.pdf p.5, p.12, p.14; 9M 2026 results announcement (Saudi Exchange, 29 October
+      2026, as republished by Argaam)
+    refs: [1183-9M2026-SCI_GROSS, 1183-9M2026-LOANS, 1183-9M2025-SCI_GROSS, 1183-9M2025-LOANS, 1183-FY2025-LOANS]
+profit_and_margin:
+  drivers:
+    - period: FY2023
+      driver: >-
+        Funding cost took most of the profit. Finance income grew by SAR 36.1m, but finance charges grew by SAR
+        81.1m to SAR 188m on almost unchanged borrowings: funding cost went to 7.20% from 4.10%. Net financing income
+        fell 29.1% to SAR 110m and the net financing margin to 2.7% from 3.8%. Fees and other income fell to SAR
+        5.3m from SAR 37.3m, because the interest rate swap went from a gain of SAR 31.1m to a loss of SAR 4.2m.
+        Total operating income fell 40.0% to SAR 115m, or 25.9% without the swap. Operating expenses were flat at
+        SAR 116m. The net release of credit-loss provisions shrank to SAR 3.7m from SAR 21.5m; the company explains
+        the releases of both years by better collateral values, better collections and a smaller lease book. Profit
+        before zakat and tax fell 97.0% to SAR 2.9m; without the swap results in both years it was SAR 7.1m against
+        SAR 66.8m, down 89.4% (we calculate). Profit attributable to shareholders was SAR 2.3m (SAR 95.9m, helped
+        by a tax refund of SAR 10.9m). Nine-month profit had been SAR 9.8m, so the fourth quarter was a loss of
+        SAR 7.5m, when the swap turned from a gain of SAR 5.2m to the loss for the year. The results announcement
+        could not be retrieved.
+      source: >-
+        1183_SHL/2023_Annual_filed2024-03-13.pdf p.9, p.40, p.48-49, p.57, p.59; 1183_SHL/2022_Annual_filed2023-03-15.pdf
+        p.9, p.56; 1183_SHL/2023_Q3_filed2023-11-06.pdf p.5
+      refs: [1183-FY2023-SCI_GROSS, 1183-FY2023-SCE, 1183-FY2023-NSCI, 1183-FY2023-OTHER_OI, 1183-FY2023-TOI, 1183-FY2023-OPEX_PRE,
+        1183-FY2023-IMPAIR_TOTAL, 1183-FY2023-PBT, 1183-FY2023-NI_ATTR, 1183-FY2022-OTHER_OI, 1183-FY2022-TOI, 1183-FY2022-IMPAIR_TOTAL,
+        1183-FY2022-PBT, 1183-FY2022-NI_ATTR]
+    - period: FY2024
+      driver: >-
+        Income caught up with funding cost. Finance income grew by SAR 52.6m, while finance charges grew by SAR
+        21.4m to SAR 209m (funding cost 7.71%). Net financing income rose 28.4% to SAR 141m and the net financing
+        margin to 3.3%. Fees and other income was SAR 6.8m (SAR 5.3m) after a last swap loss of SAR 0.9m. Total
+        operating income rose 28.3% to SAR 148m. Operating expenses rose 2.9% to SAR 120m. Credit losses were again
+        a net release, SAR 5.4m, equal to 0.13% of average receivables: leases released SAR 10.1m, of which SAR
+        2.0m came with repossessions, and murabaha cost SAR 3.6m. Profit before zakat and tax rose to SAR 33.9m
+        from SAR 2.9m; without the swap losses it was SAR 34.8m against SAR 7.1m. Profit attributable to shareholders
+        was SAR 26.5m (SAR 2.3m).
+      source: >-
+        1183_SHL/2024_Annual_filed2025-03-17.pdf p.37, p.42, p.61, p.63; 1183_SHL/2025_Annual_filed2026-03-11.pdf
+        p.10, p.63; FY2024 results announcement (Saudi Exchange, 11 March 2025, as republished by Argaam)
+      refs: [1183-FY2024-SCI_GROSS, 1183-FY2024-SCE, 1183-FY2024-NSCI, 1183-FY2024-OTHER_OI, 1183-FY2024-TOI, 1183-FY2024-OPEX_PRE,
+        1183-FY2024-IMPAIR_TOTAL, 1183-FY2024-PBT, 1183-FY2024-NI_ATTR, 1183-FY2023-OTHER_OI, 1183-FY2023-PBT, 1183-FY2023-NI_ATTR]
+    - period: FY2025
+      driver: >-
+        Funding became cheaper while the book kept growing. Finance charges fell 4.3% to SAR 200m although average
+        borrowings grew 4.4%: funding cost was 7.07% (7.71%). Net financing income rose 36.4% to SAR 193m and the
+        net financing margin to 4.3%. Fees and other income rose to SAR 12.0m from SAR 6.8m: application fees SAR
+        4.7m (SAR 2.4m), a gain of about SAR 1.0m on leases sold, and no more swap loss. Total operating income
+        rose 38.3% to SAR 205m. Operating expenses rose 7.6% to SAR 129m: general and administrative SAR 101m (SAR
+        92.5m), selling and marketing SAR 6.6m (SAR 3.6m). Credit losses turned to a charge of SAR 14.9m from a
+        release of SAR 5.4m (cost of risk 0.33%). SAR 3.6m was on leases, which the company puts down to weaker
+        performance of its commercial portfolio; SAR 8.3m on murabaha, put down to growth and more overdue balances;
+        SAR 3.6m was a write-down of repossessed homes. Profit before zakat and tax rose 80.5% to SAR 61.2m, or
+        75.6% without the swap loss of FY2024 (we calculate). Profit attributable to shareholders rose 91.0% to
+        SAR 50.7m, with SAR 1.6m of tax credit for earlier years.
+      source: >-
+        1183_SHL/2025_Annual_filed2026-03-11.pdf p.10, p.42, p.49, p.60-61, p.63; FY2025 results announcement (Saudi
+        Exchange, 5 March 2026, as republished by Argaam)
+      refs: [1183-FY2025-SCI_GROSS, 1183-FY2025-SCE, 1183-FY2025-NSCI, 1183-FY2025-OTHER_OI, 1183-FY2025-TOI, 1183-FY2025-OPEX_PRE,
+        1183-FY2025-IMPAIR_TOTAL, 1183-FY2025-PBT, 1183-FY2025-NI_ATTR, 1183-FY2024-SCE, 1183-FY2024-OTHER_OI, 1183-FY2024-IMPAIR_TOTAL]
+    - period: 9M2026
+      driver: >-
+        Cheaper funding again added most. Finance income grew by SAR 33.6m and finance charges fell by SAR 10.8m
+        to SAR 140m, although average borrowings grew 7.2%: funding cost was 6.11% (7.06%). Net financing income
+        rose 32.0% to SAR 183m and the net financing margin to 5.2% from 4.2%. Total operating income rose 30.6%
+        to SAR 192m. Operating expenses rose 28.6% to SAR 120m: staff SAR 55.0m (SAR 46.4m), software support SAR
+        7.8m (SAR 2.9m), sales commission SAR 6.7m (SAR 3.7m) and an item called others, SAR 11.1m (SAR 3.6m), which
+        the filing does not explain. Credit losses were SAR 13.5m (SAR 13.1m; cost of risk 0.38%), but their make-up
+        changed: murabaha SAR 12.9m (SAR 1.3m), leases SAR 2.1m (SAR 10.0m), repossessed homes SAR 0.4m (SAR 2.7m)
+        and a release of SAR 1.8m on insurance claims. The company links the provisions to growth of the portfolio.
+        Profit before zakat and tax rose 43.8% to SAR 58.6m and profit attributable to shareholders 36.9% to SAR
+        46.9m. The third quarter brought SAR 11.6m, against SAR 8.3m a year earlier and SAR 16.5m in the second
+        quarter: finance charges rose to SAR 49.4m from SAR 45.8m and general and administrative costs to SAR 33.2m
+        from SAR 29.6m.
+      source: >-
+        1183_SHL/2026_Q3_filed2026-11-04.pdf p.5, p.18; 1183_SHL/2026_Q2_filed2026-08-05.pdf p.5; 9M 2026 results
+        announcement (Saudi Exchange, 29 October 2026, as republished by Argaam)
+      refs: [1183-9M2026-SCI_GROSS, 1183-9M2026-SCE, 1183-9M2026-NSCI, 1183-9M2026-OTHER_OI, 1183-9M2026-TOI, 1183-9M2026-OPEX_PRE,
+        1183-9M2026-IMPAIR_TOTAL, 1183-9M2026-PBT, 1183-9M2026-NI_ATTR, 1183-9M2025-SCE, 1183-9M2025-TOI, 1183-9M2025-OPEX_PRE,
+        1183-9M2025-IMPAIR_TOTAL, 1183-9M2025-PBT, 1183-9M2025-NI_ATTR]
+  one_offs:
+    - item: Fair-value gain on an interest rate swap without hedge accounting
+      period: FY2022
+      amount_sar_m: 31.132519
+      line: Fair value of derivative (in fees and other income)
+      source: 1183_SHL/2023_Annual_filed2024-03-13.pdf p.9, p.40
+      tax_nci: >-
+        The filing gives no zakat or tax effect and there are no minority shareholders: not determinable, profit
+        kept as reported
+    - item: Fair-value loss on the interest rate swap
+      period: FY2023
+      amount_sar_m: 4.185
+      line: Fair value of derivative (in fees and other income)
+      source: 1183_SHL/2024_Annual_filed2025-03-17.pdf p.9, p.42
+      tax_nci: >-
+        The filing gives no zakat or tax effect and there are no minority shareholders: not determinable, profit
+        kept as reported
+    - item: Final fair-value loss on the interest rate swap, cancelled in January 2024
+      period: FY2024
+      amount_sar_m: 0.947
+      line: Fair value of derivative (in fees and other income)
+      source: 1183_SHL/2025_Annual_filed2026-03-11.pdf p.10; 1183_SHL/2024_Annual_filed2025-03-17.pdf p.42
+      tax_nci: >-
+        The filing gives no zakat or tax effect and there are no minority shareholders: not determinable, profit
+        kept as reported
+developments:
+  - date: "2022-04-20"
+    category: event
+    text: Listed on the Saudi Exchange. Existing holders floated 30% of the shares; the company received no money.
+    source: 1183_SHL/2022_Annual_filed2023-03-15.pdf p.12, p.47
+  - date: "2022"
+    category: regulation
+    text: New central bank rules on provisions and write-offs raised the allowance and lowered profit by SAR 5m.
+    source: 1183_SHL/2022_Annual_filed2023-03-15.pdf p.14
+  - date: "2022-12-31"
+    category: financing
+    text: >-
+      The company was not in compliance with certain loan covenants at end-2022. At 30 June 2023 it still did not
+      meet those on dividends and the current ratio. The filings print no waiver, and those from the 2023 third-quarter
+      interim on do not mention covenants.
+    source: 1183_SHL/2022_Annual_filed2023-03-15.pdf p.43; 1183_SHL/2023_Q2_filed2023-08-08.pdf p.20
+  - date: "2023-02-14"
+    category: strategy
+    text: Shareholders renamed the company SHL Finance. It obtained licences to finance small businesses and consumers.
+    source: 1183_SHL/2023_Annual_filed2024-03-13.pdf p.12
+  - date: "2024-01-03"
+    category: financing
+    text: >-
+      Cancelled the interest rate swap and received SAR 26m in cash. The filings since then show no hedge of the
+      floating-rate borrowings.
+    source: 1183_SHL/2024_Annual_filed2025-03-17.pdf p.42
+  - date: 2022 to 2026
+    category: mix
+    text: >-
+      Murabaha grew from 7.5% of net receivables at end-2022 to 39.3% at 30 September 2026. Small-business and personal
+      loans reached SAR 617m before allowance, from SAR 46.7m at end-2023.
+    source: >-
+      1183_SHL/2022_Annual_filed2023-03-15.pdf p.34, p.37; 1183_SHL/2024_Annual_filed2025-03-17.pdf p.40; 1183_SHL/2026_Q3_filed2026-11-04.pdf
+      p.12, p.14
+  - date: "2025"
+    category: event
+    text: >-
+      Sold SAR 61.6m of finance leases to the Saudi Real Estate Refinance Company for SAR 62.6m and keeps collecting
+      them.
+    source: 1183_SHL/2025_Annual_filed2026-03-11.pdf p.42
+  - date: "2025"
+    category: financing
+    text: Lent SAR 50.0m to Quara Finance, an affiliate; SAR 40.1m was left at 30 September 2026.
+    source: 1183_SHL/2025_Annual_filed2026-03-11.pdf p.35; 1183_SHL/2026_Q3_filed2026-11-04.pdf p.11
+  - date: "2026"
+    category: financing
+    text: >-
+      Arab National Bank, the largest shareholder with 29.4%, had lent SAR 1,762m at 30 September 2026, 54.8% of
+      borrowings (61.9% at end-2025).
+    source: 1183_SHL/2026_Q3_filed2026-11-04.pdf p.11, p.17
+  - date: "2026-07-02"
+    category: event
+    text: Paid SAR 50.0m of dividends, the first since July 2023 (SAR 50.0m). In June 2022 it had paid SAR 77.4m.
+    source: >-
+      1183_SHL/2026_Q3_filed2026-11-04.pdf p.17; 1183_SHL/2023_Annual_filed2024-03-13.pdf p.47; 1183_SHL/2022_Annual_filed2023-03-15.pdf
+      p.47
+what_it_means:
+  improved: >-
+    The net financing margin has nearly doubled from its low: 2.7% in FY2023, 4.3% in FY2025 and 5.2% in 9M 2026.
+    Income now covers costs again: cost-to-income fell from 100.7% in FY2023 to 62.8% in FY2025 and 62.5% in 9M
+    2026. ROE rose from 0.1% to 3.0%, then 3.6%. The company has written off almost nothing since 2022, so its Stage
+    3 figures are not flattered by write-offs.
+  weakened: >-
+    Murabaha is showing more arrears: in nine months of 2026 its Stage 2 receivables rose from SAR 62.6m to SAR
+    204m and Stage 3 from SAR 20.2m to SAR 53.8m. The Stage 3 share of the whole book rose to 3.9% from 3.1% at
+    end-2025. Operating expenses grew almost as fast as income in 9M 2026. ROE is still below the 5.6% of FY2022,
+    a year lifted by the swap gain, provision releases and a tax refund.
+  why: >-
+    All borrowings are at floating rates and few customer contracts are. At end-2025 the company put the effect
+    of 0.10 percentage points more at SAR 2.0m on borrowings and SAR 0.1m on leases. So the rise in rates cut the
+    margin in FY2023, and lower rates and new murabaha at higher rates restored it.
+  uncertain: >-
+    Whether the covenants not met in 2022 and 2023 are met today, what the higher costs called others are, and how
+    the split of borrowings by bank has moved since mid-2023: the filings do not say.
+confidence_overall: Medium-High
+data_notes:
+  - >-
+    How the income statement was regrouped: financing income is the printed finance income from leases and murabaha.
+    Fees and other income is service fees, application and evaluation fees, asset sale income, the swap result and
+    other income, less origination expenses. Operating expenses are direct cost (mostly insurance of the financed
+    homes), general and administrative, and selling and marketing. The company deducts direct cost before its own
+    net operating income.
+  - >-
+    Fees and other income by part, FY2022 to FY2025, 9M 2025 and 9M 2026: service fees SAR 5.6m, 4.4m, 3.5m, 3.4m,
+    2.6m and 2.2m; application fees SAR 1.7m, 0.5m, 2.4m, 4.7m, 3.2m and 5.4m; origination expenses SAR 3.8m, 2.3m,
+    2.2m, 1.8m, 1.4m and 1.2m; other income SAR 2.3m, 6.9m, 4.1m, 5.8m, 3.9m and 2.6m. The swap (SAR 31.1m, -4.2m
+    and -0.9m) and asset sale income of SAR 0.3m in FY2022 complete the line.
+  - >-
+    The swap also brought net income of SAR 0.3m in FY2022 and SAR 6.5m in FY2023. The filings do not say in which
+    line. It is not removed as a one-off, so profit before zakat without one-offs still includes it.
+  - >-
+    Credit losses by part, FY2022 to FY2025, 9M 2025 and 9M 2026: leases SAR -27.9m, -6.6m, -10.1m, 3.6m, 10.0m
+    and 2.1m; murabaha SAR 0.9m, 2.1m, 3.6m, 8.3m, 1.3m and 12.9m; insurance claims, repossessed homes and disputed
+    receivables together SAR 5.5m, 0.8m, 1.1m, 3.1m, 1.7m and -1.4m. Minus means a release.
+  - >-
+    Tax for earlier years sits below profit before zakat and tax, so it is not among the one-offs: refunds of SAR
+    10.9m in FY2022 (11.3% of profit) and SAR 2.3m in FY2023, a charge of SAR 0.4m in FY2024, a credit of SAR 1.6m
+    in FY2025 (all of it in the first nine months) and a charge of SAR 0.2m in 9M 2026. Final assessments are in
+    for all years to 2024. The last SAR 4.1m of the zakat settlement for 2014 to 2017 was due in 2023.
+  - >-
+    Operating cash flow includes the growth of the financing book but not the finance charges paid, which the company
+    shows in financing cash flow; Amlak deducts them in operating cash flow. After finance charges paid, we calculate
+    SAR 44.0m, -17.8m, -100m and -141m for FY2022 to FY2025, SAR -171m for 9M 2025 and SAR -204m for 9M 2026, against
+    SAR 148m, 165m, 112m, 59.6m, -26.3m and -65.6m as printed. FY2023 includes SAR 42.2m of restricted deposits
+    released by the banks and FY2024 the SAR 26.0m received for the swap.
+  - >-
+    Restatement: the 2022 annual corrected cash at end-2021 from SAR 214m to SAR 184m, because SAR 42.2m of restricted
+    deposits had been counted as cash and SAR 11.7m of certified cheques had not. It treats this as the correction
+    of an error. It also regrouped some 2021 income lines. No profit figure in the tables changed.
+  - >-
+    Funding: all borrowings are at a margin over a floating market rate, secured by promissory notes and SAR 3.0bn
+    of customer contracts. At end-2025 SAR 1,319m, including future charges, was due within 12 months; management
+    expects to roll it over and does not see a liquidity shortfall. The last split by lender is of 30 June 2023:
+    Arab National Bank SAR 1,535m, Gulf International Bank SAR 336m, Saudi National Bank SAR 271m, the Saudi Real
+    Estate Refinance Company SAR 253m, Bank AlJazira SAR 86.1m and the International Finance Corporation SAR 62.7m.
+  - >-
+    Financing to capital, which the central bank limits to five times, was 2.63 times at end-2025 (2.57 times at
+    end-2024), as printed by the company.
+  - >-
+    Write-offs were SAR 5.1m in 2022, SAR 0.4m in 2023 and none since. Bad receivables stay in Stage 3 until collected
+    or repossessed, unlike at Amlak, so the two Stage 3 shares and coverage ratios are not directly comparable.
+    Repossessed homes held for sale were SAR 52.5m at end-2025.
+  - >-
+    Left in profit, not one-offs: gains on finance leases sold, SAR 0.3m in FY2022 (2022 annual, p.9; the note on
+    p.39 says SAR 0.2m) and SAR 1.0m in FY2025 (2025 annual, p.42; income line not stated). Also left in are the
+    write-downs of repossessed homes, which come back every year, and the gains on their sale, which the company
+    includes in other income without an amount.
+  - >-
+    Audit: Deloitte gave unmodified opinions for FY2022 to FY2025, without emphasis of matter; credit losses on
+    receivables are the key audit matter each year. The 2026 third-quarter interim is reviewed, without qualification.
+    The interim notes name the regional events since 28 February 2026 as an uncertainty for credit losses and give
+    no amount.
+  - >-
+    The 2022 and 2023 annuals and the main statements in most other filings are scanned images: figures were read
+    by character recognition and checked against the printed totals and the notes. The shares have been listed since
+    20 April 2022, and the 2021 annual is not among the filings used. The company has no subsidiaries. It holds
+    2.38% of the finance-lease registry company (SAR 0.9m), as Amlak does.

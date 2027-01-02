@@ -1,0 +1,126 @@
+{
+ "Transportation": {
+  "name": "Transportation",
+  "slug": "transportation",
+  "template": "corporate",
+  "archive": "Transportation",
+  "top_line": "REV",
+  "top_line_name": "Revenue",
+  "profit": "NI_ATTR",
+  "constituents": {
+   "2190": {
+    "name": "Sustained Infrastructure Holding (SISCO)",
+    "sub_industry": "Ports, logistics and water infrastructure (holding)",
+    "short": "SISCO"
+   },
+   "4031": {
+    "name": "Saudi Ground Services",
+    "sub_industry": "Airport ground handling",
+    "short": "SGS"
+   },
+   "4040": {
+    "name": "Saudi Public Transport Co. (SAPTCO)",
+    "sub_industry": "Bus transport",
+    "short": "SAPTCO",
+    "growth_notes": {
+     "NI_ATTR|9M2026": {
+      "tag": "low base",
+      "text": "Growth from a low base: attributable profit rose from SAR 13.1m in 9M 2025 to SAR 81.5m in 9M 2026 (+SAR 68.3m), as gross profit doubled on the Riyadh bus contract (KAPPT) and fines fell to SAR 0.9m (SAR 37.5m). Read the change in SAR rather than the percentage."
+     }
+    }
+   },
+   "4260": {
+    "name": "United International Transportation (Budget Saudi)",
+    "sub_industry": "Car rental and leasing",
+    "short": "Budget Saudi"
+   },
+   "4261": {
+    "name": "Theeb Rent a Car",
+    "sub_industry": "Car rental and leasing",
+    "short": "Theeb"
+   },
+   "4262": {
+    "name": "Lumi Rental",
+    "sub_industry": "Car rental and leasing",
+    "short": "Lumi"
+   },
+   "4263": {
+    "name": "SAL Saudi Logistics Services",
+    "sub_industry": "Air cargo logistics",
+    "short": "SAL"
+   },
+   "4264": {
+    "name": "flynas",
+    "sub_industry": "Airline",
+    "short": "flynas"
+   },
+   "4265": {
+    "name": "Cherry Trading",
+    "sub_industry": "Car sales, rental and passenger transport",
+    "short": "Cherry"
+   }
+  },
+  "table_metrics": [
+   "REV",
+   "GP",
+   "OPINC",
+   "EBITDA_C",
+   "EBITDA_U",
+   "NI_ATTR",
+   "CFO",
+   "CAPEX",
+   "FCF",
+   "DEBT",
+   "LEASE_LIAB",
+   "CASH",
+   "NET_DEBT",
+   "TA",
+   "EQ_ATTR"
+  ],
+  "ratios": {
+   "GP_M": [
+    "GP",
+    "REV_M",
+    "Gross margin"
+   ],
+   "EBITDA_M": [
+    "EBITDA_C",
+    "REV_M",
+    "EBITDA margin (calculated)"
+   ],
+   "EBITDA_M_U": [
+    "EBITDA_U",
+    "REV_M",
+    "EBITDA margin excl. identified one-offs"
+   ],
+   "OP_M": [
+    "OPINC",
+    "REV_M",
+    "Operating margin"
+   ],
+   "NET_M": [
+    "NI_ATTR",
+    "REV_M",
+    "Net margin (attributable)"
+   ],
+   "ROE": [
+    "NI_ATTR",
+    "avg:EQ_ATTR",
+    "Return on equity (attributable; YTD annualised)"
+   ],
+   "CAPEX_INT": [
+    "CAPEX",
+    "REV_M",
+    "Capex / revenue"
+   ],
+   "ND_EBITDA": [
+    "NET_DEBT",
+    "ann:EBITDA_C",
+    "Net debt / EBITDA (x; 9M EBITDA annualised)"
+   ]
+  },
+  "classification_note": "Constituents = the nine companies the Saudi Exchange classifies in Transportation at the analysis date, which matches the archive's folder and coverage index. Bahri (4030) is classified in Energy and is in the Energy workbook.",
+  "code": "TRN",
+  "fy2021_balance_only": true
+ }
+}

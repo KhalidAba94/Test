@@ -1,0 +1,330 @@
+# Evidence from SASCO filings. Facts only; page = physical PDF page; amounts in SAR m (the filings print SR) unless a unit says otherwise.
+# Face statements of the FY2022, FY2023 and FY2025 annuals were read from OCR text and checked against cash-flow and note totals.
+ticker: '4050'
+company: Saudi Automotive Services Company (SASCO)
+perimeter_changes:
+- event: Naft Services Company Limited (fuel stations, Jeddah), 80% bought
+  type: acquisition
+  date: '2022-04-07'
+  consideration: 1100.0
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2022
+  unit: SAR m
+  source: 4050_SASCO/2022_Annual_filed2023-03-15.pdf
+  page: 19
+  quote: "On 7 April 2022, the Company acquired 80% of the voting shares in Naft Services Company Limited"
+  note: Goodwill 491.0, non-controlling interest 152.2, net cash outflow 854.7 (p19). Financed by long-term loans and the sale and leaseback
+    of nine stations. The note gives no revenue since acquisition and no pro forma revenue, so Naft's January to early-April 2022 revenue
+    (the FY2023/FY2022 perimeter step) is not determinable.
+- event: A business within Naft sold
+  type: disposal
+  date: '2022'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: 5.187
+  pro_forma_revenue: null
+  period: FY2022
+  unit: SAR m
+  source: 4050_SASCO/2022_Annual_filed2023-03-15.pdf
+  page: 51
+  quote: "*The Group realized gains at an amount of SR 5,1 million from the disposal a business within Naft."
+  note: Gain 5,186,578 in other income (one-off O-4050-03). The business, its revenue and the proceeds are not named.
+- event: Inaya Automatic Company (car washing and lubrication), an existing branch turned into a 100% subsidiary
+  type: new_subsidiary
+  date: '2023'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2023
+  unit: SAR m
+  source: 4050_SASCO/2023_Annual_filed2024-03-28.pdf
+  page: 16
+  quote: "the Company transformed one of its branches into a limited liability company called Inaya Automatic company for car services."
+  note: Internal reorganisation; the group perimeter does not change.
+- event: SASCO Petroleum Stations Services Company, an existing branch turned into a subsidiary
+  type: new_subsidiary
+  date: '2024'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2024
+  unit: SAR m
+  source: 4050_SASCO/2024_Annual_filed2025-03-27.pdf
+  page: 19
+  quote: "the Group transformed one of its branches into a limited liability company called SASCO Petroleum Stations Services Company."
+  note: Internal reorganisation; the group perimeter does not change.
+- event: Tadbeer Recruitment Company (recruitment of foreign workers), 70% bought
+  type: acquisition
+  date: '2025-10-09'
+  consideration: 85.0
+  revenue_contribution: 9.748
+  profit_contribution: -0.018
+  pro_forma_revenue: 31.5
+  period: FY2025
+  unit: SAR m
+  source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf
+  page: 63
+  quote: "the Group obtained control of the investee in accordance with IFRS 10 Consolidated Financial Statements and started to consolidate the entity from that date"
+  note: Purchase agreement 14 January 2025; SR 5m for the shares (25 March 2025) and SR 80m as a capital contribution (11 June 2025), conditional
+    on a category A recruitment licence, obtained on 9 October 2025. Licence intangible 15.9, goodwill 3.5. Revenue since acquisition 9,747,694
+    and loss before zakat 18,223; pro forma 2025 revenue 31.5 and profit before zakat 0.5 (p64). Nash Company keeps 30%. 9M2026 Tadbeer segment
+    revenue 31.6 (2026 Q3 p25).
+- event: Three station sites under expropriation (one with a hotel under construction) and one station committed to a sale plan, classified as held for sale
+  type: disposal
+  date: 9M2026
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: 9M2026
+  unit: SAR m
+  source: 4050_SASCO/2026_Q3_filed2026-11-12.pdf
+  page: 16
+  quote: "the Group received expropriation notices from the relevant governmental authorities in respect of land and buildings comprising three service station sites"
+  note: Property and equipment 63.2 and projects in progress 64.2 moved to assets held for sale (127.4 at 30 September 2026, p4). Fair value
+    less costs to sell exceeded the carrying amount, so no impairment. Assets, not a discontinued business; their revenue is not disclosed.
+segments:
+- {period: FY2022, segment: Retail and operations (including SASCO Palm), basis: operating, revenue: 7833.607, profit: null, unit: SAR m, source: 4050_SASCO/2023_Annual_filed2024-03-28.pdf, page: 50, note: "External revenue. The segment gross profits in this table (258.1, 3.6, 10.5) add to 272.2, the pre-restatement total; the restated income statement gives 258.7."}
+- {period: FY2022, segment: Saudi Club, basis: operating, revenue: 11.097, profit: null, unit: SAR m, source: 4050_SASCO/2023_Annual_filed2024-03-28.pdf, page: 50}
+- {period: FY2022, segment: Transportation Fleet, basis: operating, revenue: 7.507, profit: null, unit: SAR m, source: 4050_SASCO/2023_Annual_filed2024-03-28.pdf, page: 50}
+- {period: FY2023, segment: Retail and operations, basis: operating, revenue: 8836.030, profit: 269.276, unit: SAR m, source: 4050_SASCO/2024_Annual_filed2025-03-27.pdf, page: 56, note: "External revenue; profit = segment gross profit, restated (note 42). SASCO Palm shown separately from the FY2024 annual."}
+- {period: FY2023, segment: SASCO Palm, basis: operating, revenue: 246.491, profit: 12.169, unit: SAR m, source: 4050_SASCO/2024_Annual_filed2025-03-27.pdf, page: 56}
+- {period: FY2023, segment: Saudi Club, basis: operating, revenue: 21.598, profit: 10.207, unit: SAR m, source: 4050_SASCO/2024_Annual_filed2025-03-27.pdf, page: 56}
+- {period: FY2023, segment: Transportation Fleet, basis: operating, revenue: 8.808, profit: 9.113, unit: SAR m, source: 4050_SASCO/2024_Annual_filed2025-03-27.pdf, page: 56, note: "Inter-segment revenue 42.6 on top of external revenue."}
+- {period: FY2024, segment: Retail and operations, basis: operating, revenue: 9779.084, profit: 243.473, unit: SAR m, source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf, page: 55}
+- {period: FY2024, segment: SASCO Palm, basis: operating, revenue: 359.184, profit: 14.766, unit: SAR m, source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf, page: 55}
+- {period: FY2024, segment: Saudi Club, basis: operating, revenue: 34.933, profit: 19.228, unit: SAR m, source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf, page: 55}
+- {period: FY2024, segment: Transportation Fleet, basis: operating, revenue: 13.370, profit: 12.271, unit: SAR m, source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf, page: 55, note: "Inter-segment revenue 57.0."}
+- {period: FY2025, segment: Retail and operations, basis: operating, revenue: 11184.530, profit: 222.735, unit: SAR m, source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf, page: 55, note: "Includes Tadbeer from 9 October 2025 (no separate segment in FY2025)."}
+- {period: FY2025, segment: SASCO Palm, basis: operating, revenue: 550.313, profit: 12.896, unit: SAR m, source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf, page: 55}
+- {period: FY2025, segment: Saudi Club, basis: operating, revenue: 41.185, profit: 27.147, unit: SAR m, source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf, page: 55}
+- {period: FY2025, segment: Transportation Fleet, basis: operating, revenue: 28.000, profit: 17.641, unit: SAR m, source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf, page: 55, note: "Inter-segment revenue 85.7."}
+- {period: 9M2025, segment: Retail and operations, basis: operating, revenue: 8250.740, profit: 177.001, unit: SAR m, source: 4050_SASCO/2026_Q3_filed2026-11-12.pdf, page: 25}
+- {period: 9M2025, segment: SASCO Palm, basis: operating, revenue: 397.190, profit: 9.443, unit: SAR m, source: 4050_SASCO/2026_Q3_filed2026-11-12.pdf, page: 25}
+- {period: 9M2025, segment: Saudi Club, basis: operating, revenue: 31.792, profit: 19.806, unit: SAR m, source: 4050_SASCO/2026_Q3_filed2026-11-12.pdf, page: 25}
+- {period: 9M2025, segment: Transportation Fleet, basis: operating, revenue: 20.505, profit: 14.230, unit: SAR m, source: 4050_SASCO/2026_Q3_filed2026-11-12.pdf, page: 25}
+- {period: 9M2026, segment: Retail and operations, basis: operating, revenue: 9049.751, profit: 123.277, unit: SAR m, source: 4050_SASCO/2026_Q3_filed2026-11-12.pdf, page: 25}
+- {period: 9M2026, segment: SASCO Palm, basis: operating, revenue: 487.015, profit: -13.369, unit: SAR m, source: 4050_SASCO/2026_Q3_filed2026-11-12.pdf, page: 25}
+- {period: 9M2026, segment: Saudi Club, basis: operating, revenue: 39.508, profit: 22.293, unit: SAR m, source: 4050_SASCO/2026_Q3_filed2026-11-12.pdf, page: 25}
+- {period: 9M2026, segment: Transportation Fleet, basis: operating, revenue: 23.437, profit: 17.430, unit: SAR m, source: 4050_SASCO/2026_Q3_filed2026-11-12.pdf, page: 25}
+- {period: 9M2026, segment: Tadbeer Recruitment, basis: operating, revenue: 31.615, profit: -0.841, unit: SAR m, source: 4050_SASCO/2026_Q3_filed2026-11-12.pdf, page: 25}
+revenue_drivers:
+- period: FY2022
+  driver: Revenue by type (fuel 7,271.2; leasing 235.1; catering 227.9; others 118.0)
+  value: 7271.225
+  unit: SAR m
+  source: 4050_SASCO/2023_Annual_filed2024-03-28.pdf
+  page: 47
+  quote: "Fuel revenue 8,496,674,023 7,271,225,498"
+- period: FY2023
+  driver: Revenue by type (fuel 8,496.7; leasing 285.6; catering 246.2; others 84.5)
+  value: 8496.674
+  unit: SAR m
+  source: 4050_SASCO/2024_Annual_filed2025-03-27.pdf
+  page: 52
+  quote: "Fuel revenue 9,413,232,044 8,496,674,023"
+- period: FY2024
+  driver: Revenue by type (fuel 9,413.2; catering 356.3; others 112.2; rental 304.9)
+  value: 9413.232
+  unit: SAR m
+  source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf
+  page: 51
+  quote: "Catering revenue 544,069,149 356,320,065"
+- period: FY2025
+  driver: Revenue by type (fuel 10,814.1; catering 544.1; others 123.4; rental 322.4); all revenue in Saudi Arabia
+  value: 10814.137
+  unit: SAR m
+  source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf
+  page: 51
+  quote: "The Group operates within a single geographical region, with all revenue generated within the Kingdom of Saudi Arabia."
+- period: 9M2026
+  driver: Revenue by type, 9M2026 against 9M2025 (fuel 8,789.6 against 7,977.1; catering 485.7 against 392.0; others 100.0 against 89.0; leasing 256.1 against 242.2)
+  value: 8789.580
+  unit: SAR m
+  source: 4050_SASCO/2026_Q3_filed2026-11-12.pdf
+  page: 22
+  quote: "Fuel revenue 3,096,983,715 2,809,042,951 8,789,580,473 7,977,077,423"
+- period: 9M2026
+  driver: Diesel price change cut diesel volumes, revenue and gross profit (not quantified)
+  value: null
+  unit: SAR m
+  source: 4050_SASCO/2026_Q3_filed2026-11-12.pdf
+  page: 13
+  quote: "The change in diesel prices affected customer consumption patterns and diesel sales volumes across the Group's service station network"
+- period: 9M2026
+  driver: Cost of revenue lines, 9M2026 against 9M2025 (direct materials 8,657.3 against 7,801.4; employees 260.7 against 200.9; station and office rent 69.1 against 44.5)
+  value: 260.669
+  unit: SAR m
+  source: 4050_SASCO/2026_Q3_filed2026-11-12.pdf
+  page: 22
+  quote: "Employees' costs 87,948,570 69,342,748 260,668,757 200,937,973"
+- period: FY2025
+  driver: Rent on station leases outside IFRS 16, in cost of revenue (FY2025 66.9; FY2024 50.6; FY2023 53.9 restated; FY2022 34.0)
+  value: 66.894
+  unit: SAR m
+  source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf
+  page: 51
+  quote: "Rent expense on leases of stations 66,894,174 50,636,291"
+one_offs:
+- {period: FY2022, item: Gain on sale and leaseback of nine fuel stations, amount: 95.058, unit: SAR m, pnl_line: "Other income, net", recurring: false, source: 4050_SASCO/2022_Annual_filed2023-03-15.pdf, page: 54, quote: "During the year ended 31 December 2022, the Company sold and leased back 9 fuel stations for the purpose of financing the acquisition", note: "Proceeds 381.7, book value 174.7 (p54). FY2022 comparative in the FY2023 annual note 33 (p48)."}
+- {period: FY2022, item: "Gain on sale of property, plant and equipment", amount: 6.643, unit: SAR m, pnl_line: "Other income, net", recurring: false, source: 4050_SASCO/2023_Annual_filed2024-03-28.pdf, page: 48, quote: "Gains from sale of property, plant and equipment 217,983 6,643,413"}
+- {period: FY2022, item: Gain on sale of a business within Naft, amount: 5.187, unit: SAR m, pnl_line: "Other income, net", recurring: false, source: 4050_SASCO/2023_Annual_filed2024-03-28.pdf, page: 48, quote: "Gains from sale of activity* - 5,186,578"}
+- {period: FY2022, item: Gains from disposal of leases, amount: 4.841, unit: SAR m, pnl_line: not named (cash-flow add-back), recurring: false, source: 4050_SASCO/2023_Annual_filed2024-03-28.pdf, page: 12, quote: "Gains from disposal of leases (5,549,834) (4,841,119)"}
+- {period: FY2022, item: Net profit from investments at FVTPL, amount: 1.972, unit: SAR m, pnl_line: Separate line in the income statement, recurring: false, source: 4050_SASCO/2023_Annual_filed2024-03-28.pdf, page: 10, quote: "Net profit from investments at fair value through profit or loss (FVTPL) - 1,971,887"}
+- {period: FY2022, item: Commissions and real-estate consultation fees for the Naft acquisition, amount: -55.0, unit: SAR m, pnl_line: General and administrative expenses, recurring: false, source: 4050_SASCO/2023_Annual_filed2024-03-28.pdf, page: 48, quote: "Commissions, real estate consultation fees relating to the acquisition of \"NAFT\" - 55,000,000"}
+- {period: FY2022, item: Key management benefits and remuneration relating to the Naft acquisition, amount: -24.5, unit: SAR m, pnl_line: General and administrative expenses, recurring: false, source: 4050_SASCO/2023_Annual_filed2024-03-28.pdf, page: 47, quote: "Benefits and Remuneration of the Group's key management personnel relating to the acquisition of \"Naft\" - 24,500,000"}
+- {period: FY2023, item: Gains from disposal of leases, amount: 5.550, unit: SAR m, pnl_line: "Other gains / (losses) - net (restated)", recurring: false, source: 4050_SASCO/2024_Annual_filed2025-03-27.pdf, page: 53, quote: "Gains from disposal of leases 3,182,274 5,549,834"}
+- {period: FY2023, item: Gains from lease modifications, amount: 1.804, unit: SAR m, pnl_line: not named (cash-flow add-back added by note 42), recurring: false, source: 4050_SASCO/2024_Annual_filed2025-03-27.pdf, page: 66, quote: "Adding gains from lease modification as part of cash flow adjustments within operating activities (1,804,233)", note: "The FY2024 cash flow (p15) prints 4,804,233 in the OCR text; note 42 adjustment 14 gives 1,804,233."}
+- {period: FY2023, item: "Profit from financial derivatives (interest rate swap, no hedge accounting)", amount: 2.488, unit: SAR m, pnl_line: "Other gains / (losses) - net", recurring: false, source: 4050_SASCO/2024_Annual_filed2025-03-27.pdf, page: 53, quote: "(Loss) / profit from financial derivatives 16 (1,756,993) 2,488,468"}
+- {period: FY2023, item: Gain on sale of property and equipment, amount: 0.218, unit: SAR m, pnl_line: "Other gains / (losses) - net", recurring: false, source: 4050_SASCO/2024_Annual_filed2025-03-27.pdf, page: 53, quote: "Gains from sale of property and equipment 4,234,703 217,983"}
+- {period: FY2024, item: Compensation against encroachment (Ministry of Transport, lost sales at a station), amount: 8.295, unit: SAR m, pnl_line: Other income, recurring: false, source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf, page: 52, quote: "This relates to compensation to be received from Ministry of Transport with respect to loss of sales caused to the gas station"}
+- {period: FY2024, item: Write-off of other receivable after a court ruling, amount: -8.216, unit: SAR m, pnl_line: "Other gains / (losses) - net", recurring: false, source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf, page: 52, quote: "The current court order overturns the previous judgement; therefore, the Group has written-off the receivable."}
+- {period: FY2024, item: Gains from disposal of leases, amount: 3.182, unit: SAR m, pnl_line: "Other gains / (losses) - net", recurring: false, source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf, page: 52, quote: "Gains from disposal of leases 5,092,189 3,182,274"}
+- {period: FY2024, item: Gain on sale of property and equipment, amount: 4.235, unit: SAR m, pnl_line: "Other gains / (losses) - net", recurring: false, source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf, page: 52, quote: "Gains from sale of property and equipment 1,276,953 4,234,703"}
+- {period: FY2024, item: Loss on financial derivatives (interest rate swap), amount: -1.757, unit: SAR m, pnl_line: "Other gains / (losses) - net", recurring: false, source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf, page: 52, quote: "(Loss) / profit from financial derivatives 16 (685,058) (1,756,993)"}
+- {period: FY2024, item: Change in fair value of financial assets held at FVTPL, amount: 19.756, unit: SAR m, pnl_line: Separate line in the income statement, recurring: false, source: 4050_SASCO/2024_Annual_filed2025-03-27.pdf, page: 13, quote: "Change in fair value of financial assets held at FVTPL 11.2 & 11.3 19,755,658 -"}
+- {period: FY2025, item: Gains from disposal of leases, amount: 5.092, unit: SAR m, pnl_line: "Other gains / (losses) - net", recurring: false, source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf, page: 52, quote: "Gains from disposal of leases 5,092,189 3,182,274"}
+- {period: FY2025, item: Gain on sale of property and equipment, amount: 1.277, unit: SAR m, pnl_line: "Other gains / (losses) - net", recurring: false, source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf, page: 52, quote: "Gains from sale of property and equipment 1,276,953 4,234,703"}
+- {period: FY2025, item: Loss on financial derivatives (interest rate swap), amount: -0.685, unit: SAR m, pnl_line: "Other gains / (losses) - net", recurring: false, source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf, page: 52, quote: "(Loss) / profit from financial derivatives 16 (685,058) (1,756,993)"}
+- {period: FY2025, item: Change in fair value of financial assets held at FVTPL, amount: 54.084, unit: SAR m, pnl_line: Separate line in the income statement, recurring: false, source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf, page: 11, quote: "Change in fair value of financial assets held at FVTPL 11.2 & 11.3 54,084,463", note: "Partnership investing in X.AI Corp +60.4; listed shares -6.3 (note 11, p42)."}
+- {period: 9M2025, item: Change in fair value of financial assets held at FVTPL, amount: 23.045, unit: SAR m, pnl_line: Separate line in the income statement, recurring: false, source: 4050_SASCO/2026_Q3_filed2026-11-12.pdf, page: 5, quote: "Change in fair value of financial assets held at FVTPL (335,546) 352,069 62,429,042 23,045,468"}
+- {period: 9M2025, item: Gain on termination of lease contracts, amount: 3.470, unit: SAR m, pnl_line: "Other gains / (losses) - net", recurring: false, source: 4050_SASCO/2026_Q3_filed2026-11-12.pdf, page: 22, quote: "Gain on termination of lease contracts 3,133,457 2,240,843 4,118,007 3,470,274"}
+- {period: 9M2025, item: Loss on sale of property and equipment, amount: -0.181, unit: SAR m, pnl_line: "Other gains / (losses) - net", recurring: false, source: 4050_SASCO/2026_Q3_filed2026-11-12.pdf, page: 22, quote: "property and equipment 680,157 45,271 (2,994,745) (180,954)"}
+- {period: 9M2025, item: Loss from financial derivatives, amount: -0.576, unit: SAR m, pnl_line: "Other gains / (losses) - net", recurring: false, source: 4050_SASCO/2026_Q3_filed2026-11-12.pdf, page: 22, quote: "Loss from financial derivatives"}
+- {period: 9M2026, item: Change in fair value of financial assets held at FVTPL, amount: 62.429, unit: SAR m, pnl_line: Separate line in the income statement, recurring: false, source: 4050_SASCO/2026_Q3_filed2026-11-12.pdf, page: 5, quote: "Change in fair value of financial assets held at FVTPL (335,546) 352,069 62,429,042 23,045,468", note: "All on the non-current partnership investment, which rose from 108.2 to 170.6 (note 9.3)."}
+- {period: 9M2026, item: Gain on sale of investments carried at FVTPL, amount: 4.959, unit: SAR m, pnl_line: Separate line in the income statement, recurring: false, source: 4050_SASCO/2026_Q3_filed2026-11-12.pdf, page: 7, quote: "Gain from sale of investment carried at FVTPL (4,959,390)", note: "Listed shares (35.7 at end-2025) sold for 40.7."}
+- {period: 9M2026, item: Gain on termination of lease contracts, amount: 4.118, unit: SAR m, pnl_line: "Other gains / (losses) - net", recurring: false, source: 4050_SASCO/2026_Q3_filed2026-11-12.pdf, page: 22, quote: "Gain on termination of lease contracts 3,133,457 2,240,843 4,118,007 3,470,274"}
+- {period: 9M2026, item: Loss on sale of property and equipment, amount: -2.995, unit: SAR m, pnl_line: "Other gains / (losses) - net", recurring: false, source: 4050_SASCO/2026_Q3_filed2026-11-12.pdf, page: 22, quote: "property and equipment 680,157 45,271 (2,994,745) (180,954)"}
+- {period: 9M2026, item: Loss from financial derivatives, amount: -0.046, unit: SAR m, pnl_line: "Other gains / (losses) - net", recurring: false, source: 4050_SASCO/2026_Q3_filed2026-11-12.pdf, page: 22, quote: "Loss from financial derivatives"}
+restatements:
+- period_restated: FY2021
+  item: Lease liabilities (overdue lease payments moved to accrued lease payments)
+  from: 1301.928
+  to: 1278.084
+  unit: SAR m
+  reason: Re-presentation of the 2021 comparative in the FY2022 annual (note 19; note 41 prior-year figures reclassified)
+  source: 4050_SASCO/2022_Annual_filed2023-03-15.pdf
+  page: 44
+  quote: "Transferred to accrued lease payments (18,438,700) (23,844,008)"
+- period_restated: FY2022
+  item: Cost of revenue (land right-of-use depreciation no longer capitalised)
+  from: 7580.028
+  to: 7593.464
+  unit: SAR m
+  reason: SOCPA clarification of November 2023, applied retrospectively under IAS 8 (FY2023 annual note 39); gross profit, profit before zakat and net profit fell 13.4; EPS 1.50 to 1.25
+  source: 4050_SASCO/2023_Annual_filed2024-03-28.pdf
+  page: 52
+  quote: "Cost of revenue 7,580,027,564 13,436,036 7,593,463,600"
+- period_restated: FY2022
+  item: Profit attributable to non-controlling interests
+  from: 8.075
+  to: 9.168
+  unit: SAR m
+  reason: Not explained by note 39; attributable profit fell 14.5 against a 13.4 restatement
+  source: 4050_SASCO/2023_Annual_filed2024-03-28.pdf
+  page: 10
+  quote: null
+- period_restated: FY2023
+  item: Profit before zakat (14 adjustments in note 42 of the FY2024 annual; adjustments 9 and 10 change profit)
+  from: 136.408
+  to: 146.736
+  unit: SAR m
+  reason: Adjustment 9 (station leases ended by landlords not derecognised, +2.4) and adjustment 10 (impairment of persistently loss-making stations, +7.9)
+  source: 4050_SASCO/2024_Annual_filed2025-03-27.pdf
+  page: 68
+  quote: "Income before zakat 136,408,398 - - - 2,435,926 7,891,526 146,735,850"
+- period_restated: FY2023
+  item: Net cash from operating activities
+  from: 617.787
+  to: 502.988
+  unit: SAR m
+  reason: Adjustments 1 (finance income received to investing, -30.8), 5 (payments into restricted dividend accounts to financing, -27.6), 9 and 10 (+2.2 and -2.2), 12 (land auction payment reclassified, -25.8) and 14 (computational errors, -30.6)
+  source: 4050_SASCO/2024_Annual_filed2025-03-27.pdf
+  page: 69
+  quote: "Net cash generated from operating activities 617,787,288"
+- period_restated: FY2023
+  item: Current portion of long-term loans (accrued interest added)
+  from: 59.866
+  to: 84.784
+  unit: SAR m
+  reason: Adjustment 7, accrued interest of 24.9 moved from accrued expenses to the loans; total loans 1,390.1 to 1,415.0
+  source: 4050_SASCO/2024_Annual_filed2025-03-27.pdf
+  page: 67
+  quote: "long term loans 59,865,545 - - - 24,918,165 - - - - - 84,783,710"
+- period_restated: FY2023
+  item: Total equity
+  from: 1001.427
+  to: 965.651
+  unit: SAR m
+  reason: Adjustments 9 and 10 (lease derecognition and station impairment); equity attributable 875.0 to 841.1
+  source: 4050_SASCO/2024_Annual_filed2025-03-27.pdf
+  page: 71
+  quote: null
+- period_restated: FY2023
+  item: Total assets
+  from: 5964.210
+  to: 5868.550
+  unit: SAR m
+  reason: "Adjustments 9 (right-of-use -50.8), 10 (property and equipment -36.1, right-of-use -7.7), 13 (vendor discounts offset, -5.6) and 11 (+4.5)"
+  source: 4050_SASCO/2024_Annual_filed2025-03-27.pdf
+  page: 65
+  quote: "The impact on the right-of-use assets, lease liabilities and accrued expenses and other current liabilities was SR 50,776,520, SR 61,346,934"
+- period_restated: FY2023
+  item: Segment information (SASCO Palm split out of Retail and operations)
+  from: null
+  to: null
+  unit: SAR m
+  reason: Re-presentation of segments only; group totals unchanged
+  source: 4050_SASCO/2024_Annual_filed2025-03-27.pdf
+  page: 55
+  quote: "the Group separated the segment of “SASCO Palm” in the Chief Operating Decision Maker (‘CODM’) report"
+- period_restated: FY2023
+  item: Opening balance sheets kept as reported (third balance sheets)
+  from: null
+  to: null
+  unit: SAR m
+  reason: The FY2023 annual restated 1 January 2022 (retained earnings -5.4, statutory reserve -0.6) and the FY2024 annual restated 1 January 2023; the dataset keeps FY2021 and FY2022 as reported in the next annual
+  source: 4050_SASCO/2023_Annual_filed2024-03-28.pdf
+  page: 52
+  quote: "Retained earnings 17,522,636 (5,368,007) 12,154,629"
+significant_events:
+- {date: '2022-04-07', event: Bought 80% of Naft Services Company (fuel stations) for SR 1,100m, financial_effect: Goodwill 491.0; financed by loans and a sale and leaseback, source: 4050_SASCO/2022_Annual_filed2023-03-15.pdf, page: 19, quote: "The amount of the consideration paid related to the acquisition was SR 1,100,000,000"}
+- {date: '2022', event: Sold and leased back nine fuel stations, financial_effect: Proceeds 381.7; gain 95.1; lease liabilities +206.4, source: 4050_SASCO/2022_Annual_filed2023-03-15.pdf, page: 54, quote: "Cash proceeds from the sale and leaseback of property, plant and equipment 381,702,607"}
+- {date: '2023-11', event: SOCPA clarification on capitalising right-of-use depreciation on leased land; FY2022 restated, financial_effect: FY2022 cost of revenue +13.4, source: 4050_SASCO/2023_Annual_filed2024-03-28.pdf, page: 52, quote: "In November 2023, SOCPA published a clarification related to the capitalisation of depreciation of right of use assets"}
+- {date: '2024', event: Bonus issue of SR 100m from the statutory reserve and retained earnings, financial_effect: Share capital 600 to 700; no effect on equity, source: 4050_SASCO/2024_Annual_filed2025-03-27.pdf, page: 18, quote: "the Group has increased its share capital by issuing bonus shares amounting to SR 100 million (equivalent to SR 10 per share)"}
+- {date: '2024', event: Invested SR 30m (USD 8m) in a Delaware partnership formed to invest in X.AI Corp, financial_effect: "Fair value 108.2 at end-2025 and 170.6 at 30 September 2026; gains in FVTPL one-offs", source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf, page: 42, quote: "the Group invested SR 30.0 million (equivalent to USD 8.0 million) in a limited life partnership based in Delaware"}
+- {date: '2025-02-13', event: Court ruling overturned a 2019 judgement on a land claim against the Ministry of Housing, financial_effect: Receivable of 8.2 written off in FY2024, source: 4050_SASCO/2024_Annual_filed2025-03-27.pdf, page: 71, quote: "This court order overturned the previous judgement issued in 2019 (Note 15)."}
+- {date: '2025-10-09', event: Took control of Tadbeer Recruitment Company (70%), financial_effect: Consideration 85.0; revenue 9.7 in FY2025, source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf, page: 63, quote: "On 9 October 2025, the contingency attached to the Group’s contractual arrangement to acquire a majority equity interest in Tadbeer was resolved."}
+- {date: '2025-12-31', event: Breach of loan covenants (tangible net worth and leverage) waived by the banks before the year end, financial_effect: Loans kept at their contractual maturities, source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf, page: 46, quote: "During the year ended 31 December 2025, the Group did not comply with the tangible net worth ratio and leverage ratio covenants."}
+- {date: '2025-12-31', event: Going-concern assessment with net current liabilities of SR 1,147m, financial_effect: Undrawn Murabaha facility SR 1.5bn (2024 SR 2.4bn); no material uncertainty reported, source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf, page: 19, quote: "the Group had a net current liabilities position of SR 1,147 million (31 December 2024: SR 1,064 million)"}
+- {date: '2026-09-30', event: Going-concern assessment with net current liabilities of SR 1,140m, financial_effect: Undrawn Murabaha facility SR 1.23bn, source: 4050_SASCO/2026_Q3_filed2026-11-12.pdf, page: 13, quote: "As at 30 September 2026, the Group was in a net current liability position of SR 1,140 million"}
+- {date: 9M2026, event: Diesel price change cut diesel volumes, financial_effect: Not quantified; gross profit fell 32.5%, source: 4050_SASCO/2026_Q3_filed2026-11-12.pdf, page: 13, quote: "the Group's operating performance was impacted by changes in diesel prices announced by the relevant authorities"}
+- {date: 9M2026, event: Expropriation notices for three station sites and one station to be sold, financial_effect: Assets held for sale 127.4; no impairment, source: 4050_SASCO/2026_Q3_filed2026-11-12.pdf, page: 16, quote: "including hotel property that was in the final stages of construction and classified as work in progress"}
+audit_opinion:
+- {period: FY2022, opinion: unmodified (EY), emphasis_of_matter: "None; Other Matter: FY2021 statements audited by another auditor", source: 4050_SASCO/2022_Annual_filed2023-03-15.pdf, page: 3}
+- {period: FY2023, opinion: unmodified (EY), emphasis_of_matter: none, source: 4050_SASCO/2023_Annual_filed2024-03-28.pdf, page: 3}
+- {period: FY2024, opinion: unmodified (PwC), emphasis_of_matter: none, source: 4050_SASCO/2024_Annual_filed2025-03-27.pdf, page: 3}
+- {period: FY2025, opinion: unmodified (PwC), emphasis_of_matter: none, source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf, page: 3}
+- {period: 9M2026, opinion: unmodified review conclusion (PwC), emphasis_of_matter: none, source: 4050_SASCO/2026_Q3_filed2026-11-12.pdf, page: 3}
+kpis_in_filings:
+- {period: FY2022-9M2026, kpi: Number of fuel stations, value: null, unit: count, source: all annuals and the 2026 Q3 interim, page: null, status: not found}
+- {period: FY2022-9M2026, kpi: Fuel volumes sold (litres), value: null, unit: count, source: all annuals and the 2026 Q3 interim, page: null, status: not found}
+- {period: FY2022-9M2026, kpi: Number of SASCO Palm stores, value: null, unit: count, source: all annuals and the 2026 Q3 interim, page: null, status: not found}
+- {period: FY2025, kpi: Rent on station leases outside IFRS 16, value: 66.894, unit: SAR m, source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf, page: 51}
+- {period: 9M2026, kpi: Rentals of stations and offices, value: 69.083, unit: SAR m, source: 4050_SASCO/2026_Q3_filed2026-11-12.pdf, page: 22}
+- {period: FY2025, kpi: Discounts on lease payments agreed with lessors (gain on extinguishment of lease liabilities), value: 15.086, unit: SAR m, source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf, page: 52}
+special_extractions:
+- item: OCR corrections checked against totals
+  detail: "FY2025 annual: G&A 105,252,169 (OCR 405,252,169); FVTOCI realised loss 125,000 (OCR 425,000); FY2024 FVTPL gain 19,755,658 (A25 OCR 19,755,058; A24 cash flow OCR 29,755,658). FY2024 annual: FY2023 lease-modification gain 1,804,233 (OCR 4,804,233). 2026 Q3: finance costs 164,546,446 (OCR 464,546,446). Each checked by re-adding the income statement or the note-42 table."
+  source: 4050_SASCO/2025_Annual_filed2026-03-31.pdf
+  page: 11
+open_questions:
+- Naft's revenue for 1 January to 6 April 2022 is not disclosed, so the FY2023/FY2022 perimeter effect is not determinable.
+- The FY2023 annual moves 1.1m of FY2022 profit from the parent to non-controlling interests without explanation (note 39 covers only cost of revenue).
+- "The FY2025 income statement shows a 0.125m realised loss on FVTOCI investments above profit before zakat (A25 p11). Under decision g3 it is treated as OCI and not registered as a one-off."
+- "The FY2023 1.8m 'gains from lease modifications' is registered as a one-off; the similar FY2024 item (9.8m) was later labelled a discount on lease payments (normal operations), so the FY2023 item may also be a rent discount."
+- Station counts, fuel volumes and pump prices are not in the filings, so price and volume cannot be separated.

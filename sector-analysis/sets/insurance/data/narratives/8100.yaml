@@ -1,0 +1,204 @@
+ticker: '8100'
+headline: 'SAICO (Saudi Arabian Cooperative Insurance Company) insures motor vehicles, property and casualty risks and health; motor made up 62.6% of insurance revenue in 9M 2026 after 41.6% a year earlier. Insurance revenue rose from SAR 912m in FY2022 to SAR 1,157m in FY2025 (8.3% a year) and by 39.0% to SAR 1,179m in 9M 2026. A net loss of SAR 61.6m in FY2022 became a profit of SAR 71.1m in FY2023, which then shrank to SAR 22.2m in FY2025 and, in 9M 2026, by 30.6% to SAR 24.5m. Two things decide the result: motor, which more than doubled its premiums in 9M 2026 and made a loss, and releases of claims reserved in earlier years, without which profit before zakat in FY2025 would have been SAR 0.4m (we calculate). Until March 2023 the company did not meet the required solvency margin; every report since states compliance without printing a ratio, and accumulated losses have turned into retained earnings of SAR 44.5m.'
+lfl_basis:
+  definition_used: Standard bridge on insurance revenue as reported. All periods are on the new insurance standard (IFRS 17). The company bought or sold no business. In FY2025 it took a share in a pool of insurers that covers unpaid wages of private-sector employees (Employer Delinquency). This is new business written through a pool, not an acquisition, so it stays in existing business and is named in the text.
+  perimeter_changes: []
+  capacity_changes: []
+  fx_exposure: None of note. The Saudi riyal is the functional currency and is pegged to the US dollar.
+  price_volume_support: Partly. Premiums and revenue are printed by line and by size of customer. The number of vehicles or insured people and the change in tariffs are not printed.
+  confidence: High for the amounts by line; not determinable for volume against price.
+  uncertain: How much of the growth in motor comes from more vehicles and how much from higher prices.
+price_volume:
+- period: FY2023 vs FY2022
+  text: Insurance revenue rose 14.6% to SAR 1,045m, but the premiums sold in the year rose only 2.2% to SAR 1,062m. Motor revenue rose 22.5% to SAR 395m while motor premiums fell to SAR 358m (SAR 429m). Property and casualty rose 19.2% to SAR 313m and medical 2.2% to SAR 328m. The filings give no reason.
+  basis: disclosed (premiums and revenue by line); growth rates calculated
+  confidence: High for the amounts; no price or volume split
+  source: 8100_SAICO/2023_Annual_filed2024-03-28.pdf p.57-60
+  refs:
+  - 8100-FY2023-REV
+  - 8100-FY2022-REV
+  - 8100-FY2023-GWP
+  - 8100-FY2022-GWP
+  - 8100-FY2023-REV_MOT
+  - 8100-FY2022-REV_MOT
+  - 8100-FY2023-REV_PC
+  - 8100-FY2022-REV_PC
+  - 8100-FY2023-REV_MED
+  - 8100-FY2022-REV_MED
+- period: FY2024 vs FY2023
+  text: 'Insurance revenue rose 3.5% to SAR 1,081m and gross premiums 6.0% to SAR 1,125m. The company names growth in property and casualty and in motor: property and casualty rose 37.2% to SAR 429m and motor 3.2% to SAR 408m. Medical fell 29.6% to SAR 231m, with premiums cut to SAR 183m (SAR 327m). Motor moved from fleets to individuals: retail motor premiums were SAR 328m (SAR 19.3m) and corporate motor premiums SAR 49.9m (SAR 269m).'
+  basis: disclosed (premiums and revenue by line and customer size); growth rates calculated
+  confidence: High for the amounts; no price or volume split
+  source: 8100_SAICO/2024_Annual_filed2025-03-19.pdf p.52-55; FY2024 results announcement (Saudi Exchange, 12 March 2025, as republished by Argaam)
+  refs:
+  - 8100-FY2024-REV
+  - 8100-FY2023-REV
+  - 8100-FY2024-GWP
+  - 8100-FY2023-GWP
+  - 8100-FY2024-REV_MOT
+  - 8100-FY2023-REV_MOT
+  - 8100-FY2024-REV_PC
+  - 8100-FY2023-REV_PC
+  - 8100-FY2024-REV_MED
+  - 8100-FY2023-REV_MED
+- period: FY2025 vs FY2024
+  text: 'Insurance revenue rose 7.1% to SAR 1,157m and gross premiums 11.4% to SAR 1,253m. The company names motor, property, accident and protection: motor rose 23.5% to SAR 504m and property and casualty 13.0% to SAR 485m. Protection was SAR 50.7m (SAR 13.3m), of which SAR 38.1m came from the new wage pool; without the pool, total revenue would have risen 3.5% (we calculate). Medical halved to SAR 118m.'
+  basis: disclosed (premiums and revenue by line); growth without the pool calculated
+  confidence: High for the amounts; no price or volume split
+  source: 8100_SAICO/2025_Annual_filed2026-03-17.pdf p.42, p.62-65; FY2025 results announcement (Saudi Exchange, 10 March 2026, as republished by Argaam)
+  refs:
+  - 8100-FY2025-REV
+  - 8100-FY2024-REV
+  - 8100-FY2025-GWP
+  - 8100-FY2024-GWP
+  - 8100-FY2025-REV_MOT
+  - 8100-FY2024-REV_MOT
+  - 8100-FY2025-REV_PC
+  - 8100-FY2024-REV_PC
+  - 8100-FY2025-REV_PS
+  - 8100-FY2024-REV_PS
+  - 8100-FY2025-REV_MED
+  - 8100-FY2024-REV_MED
+- period: 9M2026 vs 9M2025
+  text: 'Insurance revenue rose 39.0% to SAR 1,179m and gross premiums 52.5% to SAR 1,512m. The company names growth in motor: motor revenue rose 109.2% to SAR 738m and motor premiums 104.7% to SAR 981m. Retail motor premiums were SAR 553m (SAR 351m), medium-sized companies SAR 229m (SAR 42.8m) and corporate customers SAR 166m (SAR 50.9m). Property and casualty revenue fell 6.1% to SAR 346m. The wage pool brought SAR 0.6m (SAR 28.4m).'
+  basis: disclosed (premiums and revenue by line and customer size); growth rates calculated
+  confidence: High for the amounts; no price or volume split
+  source: 8100_SAICO/2026_Q3_filed2026-11-10.pdf p.32, p.47-52; 8100_SAICO/2025_Q3_filed2025-11-10.pdf p.28; 9M 2026 results announcement (Saudi Exchange, 4 November 2026, as republished by Argaam)
+  refs:
+  - 8100-9M2026-REV
+  - 8100-9M2025-REV
+  - 8100-9M2026-GWP
+  - 8100-9M2025-GWP
+  - 8100-9M2026-REV_MOT
+  - 8100-9M2025-REV_MOT
+  - 8100-9M2026-REV_PC
+  - 8100-9M2025-REV_PC
+  - 8100-9M2026-REV_PS
+  - 8100-9M2025-REV_PS
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: 'Profit before zakat was SAR 78.3m after a loss of SAR 54.4m. Motor gave SAR 94.3m of the turnaround (from a loss of SAR 74.4m to a profit of SAR 19.9m) and medical SAR 28.8m. Losses on onerous contracts were reversed: an income of SAR 41.6m after a cost of SAR 7.5m. Insurance pools brought SAR 20.6m, 26.3% of the profit. Claims of the period doubled to SAR 1,261m, but reinsurers bore SAR 634m of them, mostly in property and casualty; the filings name no event. Reserves for earlier years were cut by SAR 65.9m, all of it for the reinsurers'' account. The combined ratio fell to 96.6% from 109.4%. The filings give no reason for the change.'
+    source: 8100_SAICO/2023_Annual_filed2024-03-28.pdf p.36-37, p.57, p.59; 8100_SAICO/2024_Annual_filed2025-03-19.pdf p.24, p.26, p.67
+    refs:
+    - 8100-FY2023-PBT
+    - 8100-FY2022-PBT
+    - 8100-FY2023-ISR_MOT
+    - 8100-FY2022-ISR_MOT
+    - 8100-FY2023-ISR_MED
+    - 8100-FY2022-ISR_MED
+    - 8100-FY2023-ONER
+    - 8100-FY2022-ONER
+    - 8100-FY2023-CLAIMS
+    - 8100-FY2022-CLAIMS
+    - 8100-FY2023-PRIOR
+    - 8100-FY2022-PRIOR
+    - 8100-FY2023-POOLS
+  - period: FY2024
+    driver: 'Profit before zakat fell 31.1% to SAR 54.0m. The company puts the lower service result (SAR 45.7m after SAR 72.4m) down to less medical business: medical turned from a profit of SAR 24.8m to a loss of SAR 4.6m. The tables show a second reason, pool income of SAR 1.5m after SAR 20.6m. Motor doubled to SAR 39.9m. Reserves for claims of earlier years were cut by SAR 463m; SAR 344m of this belonged to reinsurers, and the other SAR 120m is more than twice the profit. Without it we calculate a loss before zakat of SAR 65.6m. Investment income rose 45.0% to SAR 30.5m. The combined ratio was 97.6%.'
+    source: 8100_SAICO/2025_Annual_filed2026-03-17.pdf p.25, p.27, p.64; 8100_SAICO/2024_Annual_filed2025-03-19.pdf p.67; FY2024 results announcement (Saudi Exchange, 12 March 2025, as republished by Argaam)
+    refs:
+    - 8100-FY2024-PBT
+    - 8100-FY2023-PBT
+    - 8100-FY2024-ISR
+    - 8100-FY2023-ISR
+    - 8100-FY2024-ISR_MED
+    - 8100-FY2023-ISR_MED
+    - 8100-FY2024-ISR_MOT
+    - 8100-FY2023-ISR_MOT
+    - 8100-FY2024-POOLS
+    - 8100-FY2023-POOLS
+    - 8100-FY2024-PRIOR
+    - 8100-FY2023-PRIOR
+    - 8100-FY2024-INV_INC
+    - 8100-FY2023-INV_INC
+  - period: FY2025
+    driver: 'Profit before zakat fell 47.3% to SAR 28.4m; the fourth quarter alone was a loss of SAR 11.5m. The company names the lower service result (SAR 17.0m, down 62.7%) but no cause. Motor fell to SAR 14.3m (SAR 39.9m): less was released for earlier years (SAR 13.4m after SAR 54.9m) and onerous contracts cost SAR 5.6m (SAR 0.9m). Property and casualty turned to a loss of SAR 5.8m. The wage pool added SAR 5.2m after reinsurance. Investment income fell 18.3% to SAR 24.9m, with a fair-value loss of SAR 4.5m. Other operating expenses halved to SAR 8.9m. Releases for all earlier years were worth SAR 28.0m after the reinsurers'' share; without them profit before zakat would have been SAR 0.4m (we calculate).'
+    source: 8100_SAICO/2025_Annual_filed2026-03-17.pdf p.24-28, p.42-44, p.62, p.64; FY2025 results announcement (Saudi Exchange, 10 March 2026, as republished by Argaam)
+    refs:
+    - 8100-FY2025-PBT
+    - 8100-FY2024-PBT
+    - 8100-FY2025-ISR
+    - 8100-FY2024-ISR
+    - 8100-FY2025-ISR_MOT
+    - 8100-FY2024-ISR_MOT
+    - 8100-FY2025-ISR_PC
+    - 8100-FY2024-ISR_PC
+    - 8100-FY2025-ISR_PS
+    - 8100-FY2024-ISR_PS
+    - 8100-FY2025-PRIOR
+    - 8100-FY2024-PRIOR
+    - 8100-FY2025-INV_INC
+    - 8100-FY2024-INV_INC
+    - 8100-FY2025-OPEX_OTH
+    - 8100-FY2024-OPEX_OTH
+  - period: 9M2026
+    driver: Profit before zakat fell 29.0% to SAR 28.4m although revenue rose 39.0%. The company puts this down to the lower service result, SAR 12.3m after SAR 29.6m. Motor turned from a profit of SAR 11.7m to a loss of SAR 3.5m; it lost SAR 22.8m in the third quarter alone. Motor claims of earlier years cost SAR 18.8m more than reserved, after a release of SAR 9.1m; SAR 7.3m of onerous contract losses was reversed. Property and casualty released SAR 207m, of which SAR 199m belonged to reinsurers. For all lines, changes for earlier years cost SAR 12.9m after the reinsurers' share, after a gain of SAR 18.0m. Without them profit before zakat would have been SAR 41.2m after SAR 21.9m (we calculate).
+    source: 8100_SAICO/2026_Q3_filed2026-11-10.pdf p.6, p.16, p.18, p.20, p.24-25, p.47, p.49; 8100_SAICO/2025_Q3_filed2025-11-10.pdf p.14, p.16, p.18; 9M 2026 results announcement (Saudi Exchange, 4 November 2026, as republished by Argaam)
+    refs:
+    - 8100-9M2026-PBT
+    - 8100-9M2025-PBT
+    - 8100-9M2026-REV
+    - 8100-9M2025-REV
+    - 8100-9M2026-ISR
+    - 8100-9M2025-ISR
+    - 8100-9M2026-ISR_MOT
+    - 8100-9M2025-ISR_MOT
+    - 8100-9M2026-ISR_PC
+    - 8100-9M2025-ISR_PC
+    - 8100-9M2026-PRIOR
+    - 8100-9M2025-PRIOR
+    - 8100-9M2026-ONER
+    - 8100-9M2025-ONER
+  one_offs: []
+developments:
+- date: 2022-09
+  category: regulation
+  text: The reports for 30 September 2022, 31 December 2022 and 31 March 2023 state that the company did not meet the solvency margin required by the Saudi Central Bank. The auditors repeated this for 2022 outside their opinion. The report for 30 June 2023 and all later ones state full compliance; no new shares were issued in between.
+  source: 8100_SAICO/2022_Q3_filed2022-11-13.pdf p.25; 8100_SAICO/2022_Annual_filed2023-03-30.pdf p.7, p.58; 8100_SAICO/2023_Q1_filed2023-07-03.pdf p.54; 8100_SAICO/2023_Q2_filed2023-08-15.pdf p.48
+- date: '2022-12-07'
+  category: regulation
+  text: The regulator raised the statutory deposit from 10% to 15% of capital. In 2025 it was back at 10% (SAR 30.0m) and SAR 15.0m was returned; this sum is inside operating cash flow of FY2025.
+  source: 8100_SAICO/2023_Annual_filed2024-03-28.pdf p.47; 8100_SAICO/2025_Annual_filed2026-03-17.pdf p.13, p.50
+- date: '2024-12-30'
+  category: financing
+  text: An extraordinary general meeting used SAR 39.1m of the statutory reserve to offset accumulated losses. Equity did not change.
+  source: 8100_SAICO/2024_Annual_filed2025-03-19.pdf p.44
+- date: '2025'
+  category: operations
+  text: Joined the pool for unpaid wages (Employer Delinquency) with 9.98% before and 5.98% after reinsurance. Its result after reinsurance was SAR 5.2m in FY2025 and SAR 5.7m in 9M 2026, when SAR 13.9m of its claims provisions was released.
+  source: 8100_SAICO/2026_Q3_filed2026-11-10.pdf p.32-33
+- date: '2026'
+  category: operations
+  text: Claims paid doubled to SAR 908m in 9M 2026 (SAR 443m); the filing gives no reason. Net reinsurance contract assets fell to SAR 883m from SAR 1,117m at end-2025. Operating cash flow was SAR 157m after an outflow of SAR 65.3m.
+  source: 8100_SAICO/2026_Q3_filed2026-11-10.pdf p.5, p.10, p.16; 8100_SAICO/2025_Q3_filed2025-11-10.pdf p.14
+- date: '2026'
+  category: event
+  text: 'The company added a related party to its note: since 2020 it shares the cost of a commercial building with a party in which the chairman has an indirect interest. The land share of SAR 13.2m is still registered in that party''s name, which the auditors point out in an emphasis of matter.'
+  source: 8100_SAICO/2026_Q3_filed2026-11-10.pdf p.3, p.39, p.43-44
+- date: '2026'
+  category: event
+  text: A related broker, ACE Gallagher Arabia, brought premiums of SAR 386m in 9M 2026 (SAR 288m), 25.5% of all premiums (we calculate).
+  source: 8100_SAICO/2026_Q3_filed2026-11-10.pdf p.43
+- date: '2026'
+  category: event
+  text: The third-quarter report is signed by a new chief executive. The filings do not comment on the change.
+  source: 8100_SAICO/2025_Annual_filed2026-03-17.pdf p.13; 8100_SAICO/2026_Q3_filed2026-11-10.pdf p.6
+what_it_means:
+  improved: Revenue rose in every comparison and the service result has been positive since FY2023. Equity rose from SAR 235m at end-2022 to SAR 440m without new shares. Accumulated losses of SAR 133m became retained earnings of SAR 44.5m; SAR 39.1m of this came from the statutory reserve.
+  weakened: The service margin fell from 6.9% in FY2023 to 1.0% in 9M 2026 and the combined ratio rose from 96.6% to 99.5%. Motor, now the largest line, makes a loss. The profits of FY2024 and FY2025 rested on releases of claims reserved in earlier years.
+  why: The company names less medical business for FY2024 and only the lower service result for FY2025 and 9M 2026. The tables show smaller releases for motor in FY2025 and higher costs for earlier motor claims in 9M 2026, while motor premiums doubled.
+  uncertain: 'Why motor claims of earlier years needed more money, and whether the motor policies sold in 2026 cover their claims: the filings do not say. How far the solvency margin is above the minimum: no figure is printed. Zakat for 2023 to 2025 has not been assessed.'
+confidence_overall: High for the figures; Medium for the causes, because the financial statements explain no result and the announcements only name lines.
+data_notes:
+- Regrouping. Net investment income is the net gain or loss on investments at fair value through profit or loss plus other investment income. Other operating expenses and other income are as printed. Expected credit losses on premiums due (SAR 11.3m in FY2024, SAR 5.8m in FY2025) are already deducted in insurance revenue.
+- Insurance pools have their own line inside the service result. In FY2023 the 2024 report moved SAR 20.6m from other income (SAR 24.5m, now SAR 3.8m) to that line, so the service result rose from SAR 51.8m to SAR 72.4m; profit did not change. For FY2022 the pool income is still inside other income of SAR 9.4m and is not printed apart.
+- FY2022 is shown on the new insurance standard. Loss before zakat is SAR 54.4m (first reported SAR 30.0m), net loss SAR 61.6m (SAR 37.2m) and equity SAR 235m (SAR 258m). Cash at end-2022 is SAR 43.1m (SAR 36.7m) and operating cash flow SAR 18.1m (SAR 10.9m).
+- The investment book at end-2023 is SAR 389m (first reported SAR 386m), because accrued interest on deposits moved there from prepayments. The filings give no reason.
+- Gross written premiums of FY2025 are SAR 1,253.4m in the segment note and SAR 1,292.0m in another note of the same report (p.54, p.63). The gap is close to the revenue of the wage pool. The segment note is used because it covers all periods.
+- 'Changes for earlier years are shown before reinsurance in the table. The text also gives them after the reinsurers'' share: SAR -66.6m in FY2023, SAR -344m in FY2024, SAR -73.5m in FY2025, SAR -37.2m in 9M 2025 and SAR -201m in 9M 2026. They include the yearly release of the risk margin.'
+- 'The combined ratio is our own calculation: claims, changes for earlier years, onerous contracts, acquisition costs, reinsurance and other operating expenses, divided by insurance revenue, without pools. The company prints none.'
+- Operating cash flow follows premiums received, claims paid and recoveries from reinsurers; it is not free cash. Purchases of investments and deposits are in investing cash flow.
+- For 9M 2025 the parts of service expenses add up to SAR 0.2m less than the printed total, because the report does not print the part of the building-defects pool.
+- The audit opinions for FY2022 to FY2025 are unqualified. The review of 9M 2026 is unqualified with an emphasis of matter on the land of a building project shared with a related party. Some pages were read from scanned images (2025 annual report p.8-9, 2025 third-quarter report p.5, 2026 third-quarter report p.47, 2023 annual report p.37).
+- No one-off item above 5% of profit before zakat was found. A gain of SAR 7.9m from a change in the end-of-service plan in FY2025 is part of staff cost; the report gives no reason for it.

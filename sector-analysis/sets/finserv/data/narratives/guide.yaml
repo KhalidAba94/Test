@@ -1,0 +1,206 @@
+as_of: 23 December 2026 (filings to 30 September 2026)
+workbook_title: 'Financial Services: financial analysis 2022–2026 (10 Saudi listed companies)'
+intro: 'Financial analysis of the ten Saudi-listed companies filed under Financial Services in the archive, for FY2022–FY2025 and the first nine months of 2026: Saudi Tadawul Group and Derayah Financial
+  (capital markets); Amlak International, SHL Finance, Nayifat Finance, MRNA (Morabaha Marina) and Tas''heel (United International Holding) (finance companies); Saudi Advanced Industries (SAIC), Saudi Darb
+  Investment and Kingdom Holding (investment holdings). Built from the ''Tadawul Financials'' archive of Saudi Exchange filings (audited annual and reviewed interim statements, and the exchange''s XBRL
+  data files), plus Derayah''s audited FY2022 and FY2023 statements from its own website, with the method used for the earlier sector workbooks: every figure traced to its file and PDF page, like-for-like
+  bridges, and one-offs with their zakat status.'
+coverage_note: 'File-level checks (company name, period, units, assurance) were done inside every file - see Sources. Every core figure was compared with the PDF statements by an analyst, and every disclosed
+  figure was then searched for on its PDF page (Data sheet: PDF match status and manual check).'
+group_word: group
+overview_note: One line per company. The three groups use different top lines, so growth and margins compare within a group only. Net profit and return on equity mean the same thing everywhere, except that
+  Kingdom Holding books most changes in the value of its shares in equity, outside profit.
+one_offs_title: 'One-offs register: items removed in the ''excluding one-off items'' lines'
+one_offs_note: 'Material items the filing calls non-recurring, or clearly outside normal operations. Capital markets: items inside our operating income (in_metric OPINC), removed in EBITDA excluding one-offs.
+  Finance companies and investment holdings: items inside profit before zakat (in_metric PBT), removed in profit before zakat excluding one-off items. Net profit is never adjusted; each company page states
+  that status. direction: gain | loss.'
+sections:
+- heading: 'Start here: the five rules behind every number'
+  lines:
+  - Full years (FY2022–FY2025) and the 2026 year-to-date (9M 2026 = 1 January to 30 September) are always shown apart. 9M 2026 is compared only with 9M 2025, never with a full year.
+  - 'Each year uses the latest restated figure: the comparative in the most recent filing that shows that year. The Data sheet shows beside it the figure first reported, read from the filing in which that
+    period was current, and names that filing. A change of more than 0.5% is marked R (restated) and explained in the Restatements sheet. The 0.5% threshold separates restatements from rounding and small
+    re-presentations: a smaller change is kept as disclosed (D) but still listed in the Restatements sheet, and flagged there when it moves a headline growth rate by 0.2 points or more. Using a later XBRL
+    file, or the PDF statement instead of an XBRL file, for the same figure is not a restatement.'
+  - 'The ten companies are split into three groups, because their top lines measure different things: capital markets (fees and commissions), finance companies (financing income after funding cost) and
+    investment holdings (dividends, associates and revaluations). Each group has its own sheet, totals and ratios. Revenue and operating profit are never added across groups.'
+  - 'The FinServ_Sector sheet adds only lines that mean the same for all ten: profit attributable to shareholders, equity, total assets and borrowings, and the return on equity built from them. Totals are
+    sums of the companies'' reported figures, not consolidated figures. Kingdom Holding is so much larger than the others that every total is also shown without it.'
+  - 'Growth of a group uses a matched sample: only companies with figures in both periods. Each totals block shows how many companies it covers; a comment names any left out. Like-for-like growth separates
+    the existing business from acquisitions, disposals, currency and new capacity; where the filings do not allow this, it says ''not determinable'' instead of guessing.'
+- heading: 'How the figures are linked: published, derived and analytical'
+  lines:
+  - 'Data: published figures only, one row per figure, with the source file and page. A figure printed on one line is typed in (blue). A figure that adds up several printed lines is a formula over Data_Parts,
+    where each printed amount has its own row, unit, file and page.'
+  - 'Derived: figures we calculate from published ones (e.g. net financing income, total operating income, EBITDA, free cash flow, investment result, net debt). Each is a live formula over the Data sheet,
+    with its inputs listed.'
+  - 'Analytical: figures that depart from the published basis by a judgement of ours, kept apart so they are not mistaken for reported numbers: EBITDA excluding identified one-offs (capital markets) and
+    profit before zakat excluding identified one-off items (finance companies and investment holdings). Both take their items from the One_offs sheet.'
+  - The company pages, the sector page, the Overview and the charts read from these sheets, so changing a published figure updates everything that depends on it. The commentary is text and does not change
+    by itself.
+  - An input with no published amount is left out of the formula and named beside it ('inputs without a figure'); it is not taken as zero. Where a missing input would make the result misleading, the result
+    is left blank.
+  - 'Restatements: one row for each figure that changed after it was first reported: the first-reported and the revised figure, the file and page of each, the basis used, the change, and the effect on the
+    group total. The entries are counted by company and kind at the top. ''Logged'' entries are changes to figures that the main tables do not use.'
+- heading: Periods
+  lines:
+  - Compound annual growth (CAGR) 2022–25 = (FY2025 ÷ FY2022)^(1/3) − 1, i.e. three years of compounding. A group's CAGR uses the companies with figures in every year 2022–2025; a company whose span includes
+    a short year shows its CAGR as 'n.m.'. A 2022–26 CAGR needs full-year 2026 results (expected Feb–Apr 2027) and is not shown.
+  - Growth and CAGR are 'n.m.' (not meaningful) when the starting value is zero, negative or below SAR 10m, or when a profit turns into a loss. Return on equity is 'n.m.' when average equity is zero or
+    negative. Net debt / EBITDA is 'n.m.' when (annualised) EBITDA is negative, below SAR 10m or below 1% of revenue.
+  - 'Nine-month ratios that set an income or cost line against a balance-sheet average (return on equity and assets, financing yield, funding cost, net financing margin, cost of risk) are annualised (×
+    12/9). Averages use the opening and closing balance: December and September for nine months. Income figures in the tables are never annualised.'
+  - 'All ten companies report to 31 December. Listings: Saudi Tadawul Group (December 2021), Nayifat (November 2021), SHL (April 2022), Tas''heel (December 2024) and Derayah (March 2025) are recent. Tas''heel''s
+    FY2022 and FY2023 statements were filed with its listing. Derayah''s earliest statements in the archive are for FY2024, with FY2023 beside them. Two more audited reports come from its investor-relations
+    website (ir.derayah.com): the FY2022 statements (file Derayah-FS-FY2022-English.pdf), which give its FY2022 figures, and the FY2023 statements (file Derayah-FS-FY2023-English.pdf), which give the first-reported
+    figures of FY2023 and print the same FY2022 amounts as comparatives. FY2022 is therefore shown as first presented and not marked as restated. Every group covers every company in every full year.'
+  - The Data sheet shows for each nine-month balance the 30 September figure of the reviewed interim statement; growth of balances in 9M 2026 is measured from 31 December 2025 on the sector sheet, and from
+    30 September 2025 on the group and company sheets, as the column headings say.
+- heading: Numbers and labels
+  lines:
+  - 'Units: SAR million unless stated. Filings in SAR or SAR ''000 were converted using the rounding level declared in each filing, then checked against the next year''s comparatives to catch unit errors:
+    the exchange''s data file for Nayifat''s first quarter of 2026 states the December 2025 balances 1,000 times too small, so they were read from the audited annual report. The data files do not cover
+    every filing (Tas''heel and Kingdom Holding start in 2024, Derayah in 2025), and they rarely hold what a lender''s analysis needs: receivables by stage, loss allowances, write-offs and the split of
+    fees from financing income. Those lines were read from the PDF statements and their notes for every company and period.'
+  - Hover over a figure with a red corner (a cell comment) to see why it is restated, how it was calculated, or which companies a total leaves out. The Data sheet lists every published figure with its source
+    file, XBRL row or PDF page, provenance and the checks made against the PDF.
+  - Group totals and ratios carry a comment naming the companies left out; the 'companies in the total' row and the 'Companies (FY2025)' column give the counts.
+  - 'Provenance (Data sheet and comments): D = disclosed as printed; R = restated comparative from a later filing (the original value is shown); C = calculated by us (the formula is live in the cell). Figures
+    taken from a PDF where the XBRL file was missing, unreadable or mis-tagged carry the PDF page.'
+  - A blank cell means the figure is not available; missing figures are never filled with zeros or estimates. A true zero (e.g. no borrowings) shows as 0.0. 'n.m.' = not meaningful (see Periods); 'n.a.'
+    = a group figure (total, growth, ratio, share or concentration) is not shown because the companies that report it make up less than 75% of the group's FY2025 top line; 'not determinable' = the filings
+    do not allow a like-for-like step to be measured; 'not assessed' = no bridge entry was made for that step.
+  - Amounts are shown with one decimal (SAR m); the commentary rounds amounts above SAR 100m to whole numbers.
+  - Yellow cells are partial-year (9M) figures.
+- heading: Reading the sector and group sheets
+  lines:
+  - 'FinServ_Sector: main points, then four tables for all ten companies (profit, equity, total assets, borrowings) with group totals, the total without Kingdom Holding and each company''s share, then return
+    on equity.'
+  - 'Group sheets, block 1. Totals: summed company figures for the group, with growth on a matched sample and the 2022–25 CAGR; the ratios below are ratios of the totals.'
+  - 'Group sheets, block 2. Excluding the largest company: the same block without the group''s largest company (named in the block''s title), so a reader can see whether one company drives the group.'
+  - 'Group sheets, block 3. Contribution: each company''s share of the group total, and its contribution to group growth in percentage points (its change ÷ the group''s prior-period total); contributions
+    add up to group growth.'
+  - Shares and contributions are calculated on the group's own top line and are not comparable from one group to another.
+  - 'YTD change: 9M 2026 against 9M 2025 for the same companies.'
+- heading: Reported vs like-for-like growth
+  lines:
+  - Reported growth − perimeter (acquisitions/disposals) − FX translation − hyperinflation − accounting/presentation changes = organic growth.
+  - Organic growth − revenue from new capacity added in the period = like-for-like growth of the existing business.
+  - 'The bridge is applied to the top line of each group: revenue (capital markets), total operating income after funding cost (finance companies) and operating revenue (investment holdings). Changes in
+    trading volumes, commission rates, profit rates, funding cost and credit quality are part of like-for-like growth.'
+  - Growth excluding an acquisition or a new site is called organic or like-for-like only when every step of the bridge above is measured; otherwise it is labelled by what it excludes (e.g. 'excluding only
+    the acquired hospital').
+  - 'The Saudi riyal is pegged to the US dollar, and the lenders and capital-market companies earn their income in Saudi Arabia in riyals, so the FX and hyperinflation steps are ''none identified'' for
+    them. Kingdom Holding owns hotels and shareholdings abroad: exchange differences on them are booked directly in equity, and its page says what the filings print. No company applies hyperinflation accounting.'
+  - Each adjustment shows its basis (disclosed, calculated, estimated, none identified, not determinable), its source page and a confidence level. 'None identified' means the filings show there was nothing
+    (e.g. a single Saudi entity has no FX step); it is never assumed.
+  - 'Perimeter: three purchases and one new source of rent are measured. DirectFN at Saudi Tadawul Group added SAR 34.0m of revenue in FY2023 and SAR 25.7m in FY2024 (the first four months, calculated);
+    the first rent from villas at Derayah added SAR 6.0m in FY2025; Al Hilal Club Company at Kingdom Holding added SAR 173m in 9M 2026. One small sale of leases at SHL (SAR 61.6m in 2025) is estimated at
+    SAR -1.1m for 9M 2026, with low confidence; the size of Amlak''s 2026 portfolio sale is not disclosed, so that step stays open. The other perimeter steps are ''none identified'', or ''not determinable''
+    where a filing names a change without its revenue. MRNA bought a small finance business in 2022; its effect on income is described on its page. No sum of these steps is shown for the sector.'
+- heading: 'Measures: capital markets'
+  lines:
+  - IFRS revenue; operating income on one definition (profit before zakat and tax + finance costs − finance income − share of results of associates); EBITDA (operating income + depreciation and amortisation,
+    including right-of-use assets, + impairments and write-offs of non-financial assets); net profit attributable; operating cash flow; capex; free cash flow = operating cash flow − capex; net debt = borrowings
+    + lease liabilities − cash − short-term bank deposits.
+  - The top line of the two companies differs. Saudi Tadawul Group's revenue is fees for trading, clearing, depository, listing and market data, plus the income on clearing participants' collateral. Derayah's
+    revenue is brokerage and asset-management fees, income from margin lending, securities lending and clients' cash, and the result on its own investments, after the return due to outside investors of
+    the fund it consolidates. Finance income on a company's own deposits is outside revenue and operating income.
+  - Free cash flow is before lease payments. The next line deducts the principal of lease payments, and lease interest only where the company does not already pay it inside operating cash flow, so it is
+    never deducted twice.
+  - Money that belongs to clients is never counted as the company's own cash. Clearing participants' deposits at Saudi Tadawul Group are equal assets and liabilities; they are left out of cash and net debt,
+    but they are inside total assets, which lowers return on assets. Brokerage clients' money at Derayah is off the balance sheet. The units that outside investors hold in Derayah's consolidated fund are
+    a liability, shown apart from borrowings; Derayah's page gives net debt with and without them.
+- heading: 'Measures: finance companies'
+  lines:
+  - 'The companies present their income statements differently. All are put on one layout: income from financing − funding cost = net financing income; + fees and other operating income, net = total operating
+    income; − operating expenses = operating profit before credit losses; − expected credit losses = profit before zakat and tax. The printed profit before zakat is never changed: the layout only regroups
+    printed lines, and the check that it adds up is made for every company and period.'
+  - Income from financing covers Murabaha, Tawarruq, Ijara and credit-card income. Funding cost is what the company pays on borrowings and lease liabilities. Total operating income is after funding cost,
+    so it is the lender's equivalent of revenue less the cost of money. Income from bank deposits is in 'other operating income'.
+  - Net financing margin = net financing income ÷ average net financing receivables. Financing yield and funding cost use the same averages (receivables and borrowings). Two-point averages (opening and
+    closing balance) can differ from the companies' own ratios.
+  - Cost of risk = expected credit losses charged to profit, after recoveries and releases, ÷ average net receivables. A minus sign means a net release. Write-offs reduce receivables and the allowance;
+    they do not pass through this line in the period unless the loss was not yet provided for.
+  - Under IFRS 9, receivables are in three stages. The third stage is credit-impaired, generally 90 days or more overdue. 'Stage 3 share' is stage 3 receivables ÷ receivables before the loss allowance;
+    'coverage' is the total loss allowance ÷ stage 3 receivables. Coverage differs between secured lenders (Amlak, SHL) and unsecured ones, because collateral lowers the allowance needed.
+  - 'Write-off rules differ, so Stage 3 shares and coverage ratios do not rank the lenders by quality on their own: SHL writes off almost nothing and keeps impaired home finance on the books, Amlak writes
+    off quickly, and Nayifat moved its write-off point for personal finance from 1,080 to 450 days overdue in 2025. The company pages give write-offs next to the Stage 3 share. Collateral differs too: SHL
+    and most of Amlak''s older book are secured by property, while consumer finance is largely unsecured.'
+  - 'Operating cash flow of a lender includes the growth of its financing: a lender that grows shows an outflow, and one that shrinks an inflow. It is shown as reported, and no free cash flow is calculated
+    for finance companies.'
+  - '''New capacity'' does not apply to lenders: growth of the financing book is their existing business.'
+- heading: 'Measures: investment holdings'
+  lines:
+  - The result of these companies comes mostly from investments, not sales. 'Operating revenue' holds only hotels, rents and similar operations; Saudi Advanced Industries has none. 'Investment result' is
+    our sum of dividends, share of results of associates, fair-value and realised results through profit or loss, gains on sale, and net impairment of associates and property.
+  - 'Part of the return never reaches profit: under IFRS 9 a company can book the fair-value change of chosen shareholdings directly in equity, and it stays there even after a sale. ''Total comprehensive
+    income'' and ''total return on equity'' include it. For Kingdom Holding these changes are far larger than net profit.'
+  - Result before finance costs = profit before zakat and tax + finance costs − finance income, with investment results kept in. EBITDA is not shown for this group, because it would mostly measure revaluations.
+    Interest cover is this result ÷ finance costs.
+  - Net debt / total assets is used instead of net debt / EBITDA. Equity per share is attributable equity ÷ shares outstanding; it is a book figure, not the companies' own 'net asset value', which uses
+    other values and is quoted only with its source.
+  - Fair-value and realised results on investments are a normal part of this group's result and stay in every line. Only gains on selling associates, subsidiaries and property, impairments of associates
+    and property and their reversals, and similar items the filings show apart are listed as one-offs, whatever their size.
+- heading: One-off items
+  lines:
+  - 'The test differs by group, because normal business differs. Capital markets: legal settlements, disposals and impairments outside trading, and a fee earned once for setting up a business, together
+    with the costs that came with it. Finance companies: fair-value results on derivatives that are not hedges, gains on buying a business, and step changes from a new estimation method outside the credit-loss
+    line. Investment holdings: gains on selling associates, subsidiaries and property, and impairments of them and their reversals. Other items count only when the filing calls them non-recurring, or they
+    are clearly outside normal operations, and they exceed 5% of profit before zakat. Items below these tests are described on the company pages with their amounts.'
+  - Net profit attributable is always shown as reported. It is not adjusted, because the filings do not give both the zakat effect and the minority share of the items; each company page says so.
+  - Expected credit losses are not one-offs, even when they are unusually large, because they are a lender's normal cost. A change of method or a management add-on is described on the company page with
+    its amount.
+- heading: How the figures were checked
+  lines:
+  - 'Stage 1, by analysts: every core figure of every company and period was compared with the audited or reviewed PDF statements, page by page (2,431 checks, about 240 per company). Scanned pages were
+    read by OCR and checked against printed subtotals or by eye. 1,258 matched as they were, 48 were corrected and 809 added where the exchange''s XBRL file was wrong or missing, and 316 were ''not applicable''
+    or ''not printed'' for that company (e.g. no gross profit line). Each correction cites its file and page (Data sheet).'
+  - 'Stage 2, automatic: every disclosed figure (1,487) was searched for on its PDF page, including the OCR text of scanned pages, and the line it was found on was compared with the figure''s label. Of
+    the 366 calculated figures, 358 were recomputed from their inputs and all reproduce; the other 8 are sums of printed lines checked against the PDF page.'
+  - 'Stage 3, manual: the 647 figures the search could not place, or found on a line with a different label, were matched to the stage 1 page checks: 647 confirmed.'
+  - 'Accepted limitations: Derayah''s total assets at 30 September 2025 are blank, because no filing prints them on the basis used from the FY2025 annual report onwards (with the fund it now consolidates);
+    the printed amount without the fund is in its data notes. Derayah''s FY2022 is without the fund and on the cash flow presentation used up to its FY2023 statements; no filing gives it with the fund or
+    on the later presentation. So FY2022 growth bases in total assets, operating cash flow and free cash flow are not like for like; its page gives the size of each change. Operating cash flow is not on
+    one basis across the companies, because some pay finance costs inside it and others in financing; each page says which. Several of the older statements are scanned images: they were read by text recognition,
+    cross-added, and checked by eye where a digit was unclear. Every figure shown is printed in, or calculated from, a PDF statement listed in Sources. No net asset value is calculated for the investment
+    holdings: equity per share is a book figure.'
+  - Calculated figures are recomputed from their inputs; group totals and ratios are live Excel formulas over the company figures and were checked against an independent calculation.
+- heading: Confidence
+  lines:
+  - 'High: company-disclosed amount or simple arithmetic on audited/reviewed figures.'
+  - 'Medium: disclosed inputs combined with one stated assumption.'
+  - 'Low: proxies or management commentary without amounts.'
+  - 'Not determinable: disclosure is insufficient, so no number is shown.'
+- heading: Codes used in the Data, Derived, Analytical, Sources and Coverage sheets
+  lines:
+  - 'Provenance: D = disclosed as printed in the filing used; R = restated comparative from a later filing; C = a sum of printed lines, or a figure calculated by us (formula shown in the Data, Derived or
+    Analytical sheet).'
+  - 'PDF match status / how traced: text_statement or text_other = the value was found on a text page of the PDF (statement page or a note); ocr_statement or ocr_other = found on an image page by OCR; pdf_override_confirmed
+    = the value was taken from the PDF page and found there again; pdf_override_page = taken from the PDF page, not re-found by search (e.g. a sum of printed lines); components_found = a sum whose parts
+    were all found; later_filing = printed as a comparative in a later filing; calculated_ok = a calculated figure recomputed from its inputs; too_small or not_found = not placed by the search (then confirmed
+    by hand, see the next column).'
+  - 'Manual check: confirmed (p. X of file) = the value was compared with that page by an analyst; confirmed_components = the parts were compared; confirmed_nil = the page shows no such item; accepted_limitation
+    = no PDF in the archive presents the figure (XBRL only).'
+  - 'Sources status: used = the file was read and used; used-with-flag = used, with a note (e.g. scanned pages or a name not found in the text layer); flagged = the exchange''s label or symbol differs from
+    the file''s own content, explained in read_note.'
+extra_sheets:
+- file: registers/market_context.csv
+  name: Market_context
+  heading: 'The market around the ten companies: finance company credit, interest rates and share trading'
+  sub: Published by the Saudi Central Bank and Saudi Tadawul Group; not calculated by us. Blank = not published for that date. The industry figures cover every licensed finance company, not only the five
+    in this workbook.
+  widths:
+  - 18
+  - 46
+  - 10
+  - 11
+  - 11
+  - 11
+  - 11
+  - 11
+  - 11
+  - 11
+  - 46
+  - 8
+  - 44

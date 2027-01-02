@@ -1,0 +1,252 @@
+ticker: '8150'
+company: Allied Cooperative Insurance Group
+perimeter_changes:
+- event: Merger talks with Amana Cooperative Insurance Company (no transaction)
+  type: acquisition
+  date: '2022-09-03'
+  consideration: Not agreed
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2022 and FY2023
+  unit: SAR
+  source: 8150_ACIG/2023_Annual_filed2024-03-28.pdf
+  page: 14
+  quote: based on the desire of both parties after conducting the necessary studies
+segments:
+- period: FY2025
+  segment: Medical
+  basis: operating
+  revenue: 166037
+  profit: 30365
+  unit: SAR thousand
+  source: 8150_ACIG/2025_Annual_filed2026-03-29.pdf
+  page: 47
+- period: FY2025
+  segment: Motor
+  basis: operating
+  revenue: 628527
+  profit: -54539
+  unit: SAR thousand
+  source: 8150_ACIG/2025_Annual_filed2026-03-29.pdf
+  page: 47
+- period: FY2025
+  segment: General accident
+  basis: operating
+  revenue: 164813
+  profit: -21521
+  unit: SAR thousand
+  source: 8150_ACIG/2025_Annual_filed2026-03-29.pdf
+  page: 47
+- period: FY2025
+  segment: Others
+  basis: operating
+  revenue: 33859
+  profit: 10946
+  unit: SAR thousand
+  source: 8150_ACIG/2025_Annual_filed2026-03-29.pdf
+  page: 47
+- period: 9M2026
+  segment: Medical
+  basis: operating
+  revenue: 199298
+  profit: -7899
+  unit: SAR thousand
+  source: 8150_ACIG/2026_Q3_filed2026-11-10.pdf
+  page: 32
+- period: 9M2026
+  segment: Motor
+  basis: operating
+  revenue: 650766
+  profit: -37901
+  unit: SAR thousand
+  source: 8150_ACIG/2026_Q3_filed2026-11-10.pdf
+  page: 32
+- period: 9M2026
+  segment: General accident
+  basis: operating
+  revenue: 80475
+  profit: 40956
+  unit: SAR thousand
+  source: 8150_ACIG/2026_Q3_filed2026-11-10.pdf
+  page: 32
+revenue_drivers:
+- period: FY2025
+  driver: 'Gross written premiums: medical, motor, property and accident, total'
+  value:
+  - 236847
+  - 846941
+  - 136074
+  - 1219862
+  unit: SAR thousand
+  source: 8150_ACIG/2025_Annual_filed2026-03-29.pdf
+  page: 39
+  quote: TOTAL GROSS PREMIUMS WRITTEN 236,847 846,941 136,074 1,219,862
+- period: FY2024
+  driver: 'Gross written premiums: medical, motor, property and accident, total'
+  value:
+  - 156102
+  - 476139
+  - 212466
+  - 844707
+  unit: SAR thousand
+  source: 8150_ACIG/2025_Annual_filed2026-03-29.pdf
+  page: 39
+  quote: TOTAL GROSS PREMIUMS WRITTEN 156,102 476,139 212,466 844,707
+- period: 9M2026
+  driver: 'Gross written premiums: medical, motor, general accident and others, total (then 9M 2025)'
+  value:
+  - 153428
+  - 497295
+  - 57977
+  - 708700
+  - 168812
+  - 666650
+  - 109441
+  - 944903
+  unit: SAR thousand
+  source: 8150_ACIG/2026_Q3_filed2026-11-10.pdf
+  page: 27
+  quote: 153,428 497,295 57,977 708,700 168,812 666,650 109,441 944,903
+- period: Q3 2026
+  driver: 'Premiums passed to local reinsurers: medical, motor, general accident and others, total (then Q3 2025)'
+  value:
+  - 721
+  - 262402
+  - 1858
+  - 264981
+  - 3471
+  - 395
+  - 1805
+  - 5671
+  unit: SAR thousand
+  source: 8150_ACIG/2026_Q3_filed2026-11-10.pdf
+  page: 27
+  quote: Local 721 262,402 1,858 264,981 3,471 395 1,805 5,671
+- period: FY2023
+  driver: Company's reason for the profit of the year
+  value: null
+  unit: SAR
+  source: 8150_ACIG/2023_Annual_filed2024-03-28.pdf
+  page: 14
+  quote: The major reason for reporting profit during the year is due to increase of motor business
+- period: 9M2026
+  driver: 'Provisions for onerous contracts taken back: medical, motor, general accident, total'
+  value:
+  - 6278
+  - 21241
+  - 5681
+  - 33200
+  unit: SAR thousand
+  source: 8150_ACIG/2026_Q3_filed2026-11-10.pdf
+  page: 38
+  quote: (6,278) (21,241) (5,681) - (33,200)
+- period: 9M2026
+  driver: 'Claims of the period: medical, motor, general accident, others, total'
+  value:
+  - 188645
+  - 619345
+  - 48362
+  - 11787
+  - 868139
+  unit: SAR thousand
+  source: 8150_ACIG/2026_Q3_filed2026-11-10.pdf
+  page: 38
+  quote: 188,645 619,345 48,362 11,787 868,139
+one_offs:
+- period: FY2025
+  item: Adjustment of property and equipment (FY2024 1,170)
+  amount: 3275
+  unit: SAR thousand
+  pnl_line: Depreciation
+  recurring: false
+  source: 8150_ACIG/2025_Annual_filed2026-03-29.pdf
+  page: 43
+  quote: Adjustment - - - (3,275) (3,275) (1,170)
+restatements:
+- period_restated: FY2023 and FY2022
+  item: 'Insurance contract liabilities and receivables: motor recoveries (FY2022 shown)'
+  from: 546825
+  to: 514991
+  unit: SAR thousand
+  reason: Error corrected
+  source: 8150_ACIG/2024_Annual_filed2025-03-26.pdf
+  page: 29
+  quote: the company incorrectly classified third party motor recoveries into other receivables
+- period_restated: 9M2025
+  item: Operating cash flow (the first-printed figure is used)
+  from: 142861
+  to: -36737
+  unit: SAR thousand
+  reason: Not explained; the later column repeats lines of the first half of 2025
+  source: 8150_ACIG/2026_Q3_filed2026-11-10.pdf
+  page: 9
+  quote: (261,768) (36,737)
+significant_events:
+- date: '2025-12-31'
+  event: Solvency margin below the minimum
+  financial_effect: 65%
+  source: 8150_ACIG/2025_Annual_filed2026-03-29.pdf
+  page: 52
+  quote: The Company is not in compliance with externally imposed capital requirements having solvency margin of 65 %
+- date: '2025'
+  event: Rights issue of SAR 209m rejected
+  financial_effect: SAR 209m not raised
+  source: 8150_ACIG/2025_Annual_filed2026-03-29.pdf
+  page: 45
+  quote: The shareholders previously rejected the proposed capital increase of SAR 209 million
+- date: '2026-09-22'
+  event: Capital Market Authority approves 900,000 new shares
+  financial_effect: SAR 9m, not yet completed
+  source: 8150_ACIG/2026_Q3_filed2026-11-10.pdf
+  page: 30
+  quote: This approval is conditional upon the issuer obtaining the approval of the extraordinary general assembly within six months
+- date: '2026-09-24'
+  event: Order of the Insurance Authority
+  financial_effect: Not printed
+  source: 8150_ACIG/2026_Q3_filed2026-11-10.pdf
+  page: 10
+  quote: directing the immediate suspension of the sale of motor comprehensive insurance policies due to non-compliance with certain supervisory and regulatory requirements
+audit_opinion:
+- period: FY2022
+  opinion: unqualified
+  emphasis_of_matter: none; the solvency margin of 87% is named under other legal requirements (p.7)
+  source: 8150_ACIG/2022_Annual_filed2023-03-28.pdf
+  page: 3
+- period: FY2023
+  opinion: unqualified
+  emphasis_of_matter: none
+  source: 8150_ACIG/2023_Annual_filed2024-03-28.pdf
+  page: 3
+- period: FY2024
+  opinion: unqualified
+  emphasis_of_matter: material uncertainty related to going concern
+  source: 8150_ACIG/2024_Annual_filed2025-03-26.pdf
+  page: 3
+- period: FY2025
+  opinion: unqualified
+  emphasis_of_matter: material uncertainty related to going concern; solvency margin and minimum capital not met (p.7)
+  source: 8150_ACIG/2025_Annual_filed2026-03-29.pdf
+  page: 3
+  quote: indicate that a material uncertainty exists that may cast significant doubt on the Company's ability to continue as a going concern
+- period: 9M2026
+  opinion: unqualified review conclusion
+  emphasis_of_matter: material uncertainty related to going concern
+  source: 8150_ACIG/2026_Q3_filed2026-11-10.pdf
+  page: 4
+kpis_in_filings:
+- kpi: Solvency margin
+  value:
+    31 Dec 2022: 87%
+    31 Dec 2023: 112%
+    31 Dec 2025: 65%
+  source: 8150_ACIG/2025_Annual_filed2026-03-29.pdf
+  page: 52
+  note: '87% and 112%: FY2023 annual report p.14'
+special_extractions: []
+open_questions:
+- Details of the losses of the fourth quarter of 2024 and the third quarter of 2025.
+- Terms and reason of the motor reinsurance of the third quarter of 2026.
+- Solvency margin at 30 September 2026.
+- Requirements behind the order of 24 September 2026.
+- What other income of SAR 16.8m in FY2023 was.

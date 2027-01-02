@@ -1,0 +1,442 @@
+# Evidence from Saudi Fisheries Company (SFICO) filings. Facts only; page = physical PDF page; amounts in SAR m unless a unit says otherwise.
+# The FY2023 annual and the 2026 Q3 review report are scanned (OCR). FY2022 is taken as restated in the FY2023 annual (note 36); 9M2025 as re-presented in the 2026 Q3 interim (note 20).
+ticker: '6050'
+company: 'Saudi Fisheries Company'
+perimeter_changes:
+- event: 'Exit from fish and shrimp farming (harvesting ceased June 2024) and from wholesale during 2024; not presented as discontinued operations'
+  type: 'discontinued'
+  date: '2024-06-30'
+  consideration: null
+  revenue_contribution: 13.241
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: 'FY2024'
+  unit: 'SAR m'
+  source: '6050_SFICO/2025_Annual_filed2026-03-02.pdf'
+  page: 46
+  quote: 'During the year ended 31 December 2024 revenue related to farming operations and whole sale was'
+  note: 'Revenue contribution is FY2024 farm 4.561 plus wholesale 8.681 (FY2025 annual p.49); FY2023 farm 9.772 and wholesale 30.312 (FY2024 annual p.52). Harvesting ceased in June 2024 (FY2025 annual p.47 note 26.2). Comparatives were not re-presented.'
+- event: 'Retail (restaurant and online sales), the last revenue-earning activity, stopped by the end of 2025'
+  type: 'discontinued'
+  date: '2025-12-31'
+  consideration: null
+  revenue_contribution: 4.078
+  profit_contribution: 0.43
+  pro_forma_revenue: null
+  period: 'FY2025'
+  unit: 'SAR m'
+  source: '6050_SFICO/2025_Annual_filed2026-03-02.pdf'
+  page: 46
+  quote: 'discontinued. By the end of the year ended 31 December 2025 revenue related to retail segment was also discontinued'
+  note: 'Retail segment net profit 0.43 in FY2025 (p.49). 9M2025 retail revenue 3.215 (2026 Q3 p.21); no revenue in 9M2026.'
+- event: 'National Dates Company and National Al-Hraidah Aquaculture Company formed (100%); neither had started business by 30 September 2026'
+  type: 'new_subsidiary'
+  date: '2025'
+  consideration: 0.1
+  revenue_contribution: 0.0
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: 'FY2025'
+  unit: 'SAR m'
+  source: '6050_SFICO/2026_Q3_filed2026-11-19.pdf'
+  page: 9
+  quote: 'During the year 2025, the Group incorporated two subsidiaries: National Dates Company and National Al-Hraidah'
+  note: 'Issued capital (unpaid) SAR 100,000 for both.'
+- event: 'Board resolved to sell 51% of National Al-Hraidah Aquaculture (the Al-Hraidah farm project) to National Sara Trading for SAR 33.15m; held for sale and discontinued'
+  type: 'discontinued'
+  date: '2025-11-30'
+  consideration: 33.15
+  revenue_contribution: 0.0
+  profit_contribution: -6.663
+  pro_forma_revenue: null
+  period: '9M2025'
+  unit: 'SAR m'
+  source: '6050_SFICO/2026_Q3_filed2026-11-19.pdf'
+  page: 15
+  quote: 'completion conditions, 5,100 shares representing 51% of the capital of National Al-Hraidah Aquaculture Company.'
+  note: 'Assets held for sale 61.35; discontinued loss (G&A only) 0.460 in 9M2026 and 6.663 in 9M2025 (p.15). Advance received 8.29; remaining 24.86 rescheduled into four instalments from 1 November 2027 to 1 May 2029 by addendum of 22 October 2026 (p.12). Sale not completed at 30 September 2026.'
+segments:
+- period: 'FY2022'
+  segment: 'Farm'
+  basis: 'operating'
+  revenue: 21.695
+  profit: null
+  unit: 'SAR m'
+  source: '6050_SFICO/2023_Annual_filed2024-05-14.pdf'
+  page: 51
+  note: 'Restated FY2022. Retail 23.293, wholesale 3.827; total 48.816 (OCR).'
+- period: 'FY2023'
+  segment: 'Farm'
+  basis: 'operating'
+  revenue: 9.772
+  profit: -62.7
+  unit: 'SAR m'
+  source: '6050_SFICO/2024_Annual_filed2025-04-10.pdf'
+  page: 52
+  note: 'Retail 12.123, wholesale 30.312 (FY2024 annual prints 30,312,144); total 52.208. Profit is operating loss as first reported in the FY2023 annual (p.50).'
+- period: 'FY2024'
+  segment: 'Farm'
+  basis: 'operating'
+  revenue: 4.561
+  profit: -5.38
+  unit: 'SAR m'
+  source: '6050_SFICO/2025_Annual_filed2026-03-02.pdf'
+  page: 49
+  note: 'Retail 5.801 (operating loss 10.27), wholesale 8.681 (operating loss 18.90); total 19.043.'
+- period: 'FY2025'
+  segment: 'Retail'
+  basis: 'operating'
+  revenue: 4.078
+  profit: 1.95
+  unit: 'SAR m'
+  source: '6050_SFICO/2025_Annual_filed2026-03-02.pdf'
+  page: 49
+  note: 'Operating profit 1.95; farm nil revenue (operating loss 0.82); unallocated operating loss 24.96.'
+- period: '9M2025'
+  segment: 'Retail'
+  basis: 'operating'
+  revenue: 3.215
+  profit: null
+  unit: 'SAR m'
+  source: '6050_SFICO/2026_Q3_filed2026-11-19.pdf'
+  page: 21
+  note: 'Farm results re-presented as discontinued (no revenue).'
+revenue_drivers:
+- period: 'FY2024'
+  driver: 'Harvesting ceased in June 2024; idle-farm overheads and depreciation moved to G&A'
+  value: 5.557
+  unit: 'SAR m'
+  source: '6050_SFICO/2025_Annual_filed2026-03-02.pdf'
+  page: 47
+  quote: '26.2. Commencing June 2024, harvesting activities were ceased due to the absence of farming operations.'
+  note: 'FY2025 G&A includes idle-farm depreciation 5.557, idle-farm right-of-use depreciation 0.405 and overheads 1.62 (3.23 in FY2024).'
+- period: 'FY2023'
+  driver: 'Fair-value loss on biological assets (fish and shrimp) in gross profit'
+  value: 33.775
+  unit: 'SAR m'
+  source: '6050_SFICO/2023_Annual_filed2024-05-14.pdf'
+  page: 50
+  quote: null
+  note: 'FY2022 3.59 (FY2023 annual segment note p.51 and cash flow, OCR; the OCR of the income statement reads 3.39, but gross profit of -21.26 implies 3.59), FY2024 0.83 (FY2025 annual p.49). Government grants from the Ministry of Environment, Water and Agriculture on fish and shrimp farming and sales 2.25 (FY2022), 1.77 (FY2023), 0.95 (FY2024), 0.12 (FY2025) in other income (FY2023 annual p.49; FY2025 annual p.47).'
+one_offs:
+- period: 'FY2022'
+  item: 'Loss on disposal of property, plant and equipment [O-6050-01]'
+  amount: 0.691317
+  unit: 'SAR m'
+  pnl_line: 'Other income'
+  recurring: false
+  source: '6050_SFICO/2023_Annual_filed2024-05-14.pdf'
+  page: 12
+  quote: null
+  note: 'Cash-flow adjustment 691,317 (OCR); other income note p.49.'
+- period: 'FY2022'
+  item: 'Gain on derecognition of lease liability [O-6050-02]'
+  amount: 0.01098
+  unit: 'SAR m'
+  pnl_line: 'Not named (cash-flow adjustment)'
+  recurring: false
+  source: '6050_SFICO/2023_Annual_filed2024-05-14.pdf'
+  page: 12
+  quote: null
+- period: 'FY2023'
+  item: 'Reimbursement of Jeddah building (compensation for the expropriated building) [O-6050-03]'
+  amount: 8.971782
+  unit: 'SAR m'
+  pnl_line: 'Other income'
+  recurring: false
+  source: '6050_SFICO/2024_Annual_filed2025-04-10.pdf'
+  page: 50
+  quote: 'Reimbursement of Jeddah Building 13 - 8,971,782'
+- period: 'FY2023'
+  item: 'Loss on disposal of investment property (Riyadh land sold for SAR 3.30m) [O-6050-04]'
+  amount: 2.646235
+  unit: 'SAR m'
+  pnl_line: 'Realized loss from disposal of investment properties'
+  recurring: false
+  source: '6050_SFICO/2023_Annual_filed2024-05-14.pdf'
+  page: 10
+  quote: 'Realized loss from disposal Investment Properties 8 (2,646,235) -'
+- period: 'FY2023'
+  item: 'Loss on disposal of property, plant and equipment [O-6050-05]'
+  amount: 0.751321
+  unit: 'SAR m'
+  pnl_line: 'Other income'
+  recurring: false
+  source: '6050_SFICO/2024_Annual_filed2025-04-10.pdf'
+  page: 11
+  quote: ')gain( / loss on disposal of property plant and equipment 6 (4,295,061) 751,321'
+- period: 'FY2023'
+  item: 'Loss on derecognition of lease liability [O-6050-06]'
+  amount: 0.002709
+  unit: 'SAR m'
+  pnl_line: 'Not named (cash-flow adjustment)'
+  recurring: false
+  source: '6050_SFICO/2024_Annual_filed2025-04-10.pdf'
+  page: 11
+  quote: null
+- period: 'FY2024'
+  item: 'Gain on disposal of property, plant and equipment [O-6050-07]'
+  amount: 4.295061
+  unit: 'SAR m'
+  pnl_line: 'Other income'
+  recurring: false
+  source: '6050_SFICO/2025_Annual_filed2026-03-02.pdf'
+  page: 47
+  quote: 'Gain on disposal of property, plant and equipment 6 3,506,504 4,295,061'
+- period: 'FY2024'
+  item: 'Loss on derecognition of lease liability [O-6050-08]'
+  amount: 0.038676
+  unit: 'SAR m'
+  pnl_line: 'Not named (cash-flow adjustment)'
+  recurring: false
+  source: '6050_SFICO/2024_Annual_filed2025-04-10.pdf'
+  page: 11
+  quote: null
+- period: 'FY2025'
+  item: 'Gain on disposal of property, plant and equipment [O-6050-09]'
+  amount: 3.506504
+  unit: 'SAR m'
+  pnl_line: 'Other income'
+  recurring: false
+  source: '6050_SFICO/2025_Annual_filed2026-03-02.pdf'
+  page: 47
+  quote: 'Gain on disposal of property, plant and equipment 6 3,506,504 4,295,061'
+- period: 'FY2025'
+  item: 'Gain on reassessment of lease [O-6050-10]'
+  amount: 1.001494
+  unit: 'SAR m'
+  pnl_line: 'Other income'
+  recurring: false
+  source: '6050_SFICO/2025_Annual_filed2026-03-02.pdf'
+  page: 47
+  quote: 'Gain on reassessment of lease 1,001,494 -'
+- period: 'FY2025'
+  item: 'Gain on investments at FVTPL (unsubscribed SIDC rights shares bought and sold) [O-6050-11]'
+  amount: 0.49346
+  unit: 'SAR m'
+  pnl_line: 'Other income'
+  recurring: false
+  source: '6050_SFICO/2025_Annual_filed2026-03-02.pdf'
+  page: 47
+  quote: 'These shares were later sold and as a result the Group'
+- period: 'FY2025'
+  item: 'Gain on derecognition of lease liability [O-6050-12]'
+  amount: 0.03373
+  unit: 'SAR m'
+  pnl_line: 'Not named (cash-flow adjustment)'
+  recurring: false
+  source: '6050_SFICO/2025_Annual_filed2026-03-02.pdf'
+  page: 11
+  quote: null
+- period: '9M2025'
+  item: 'Gain on disposal of property and equipment [O-6050-13]'
+  amount: 3.501176
+  unit: 'SAR m'
+  pnl_line: 'Other income (expenses)'
+  recurring: false
+  source: '6050_SFICO/2026_Q3_filed2026-11-19.pdf'
+  page: 19
+  quote: '(Loss)/gain on disposal of property and equipment (1,776,772) 3,501,176'
+- period: '9M2025'
+  item: 'Gain on revaluation of financial assets at FVTPL [O-6050-14]'
+  amount: 0.024412
+  unit: 'SAR m'
+  pnl_line: 'Gain/(loss) on revaluation of financial assets at FVTPL'
+  recurring: false
+  source: '6050_SFICO/2026_Q3_filed2026-11-19.pdf'
+  page: 6
+  quote: null
+- period: '9M2026'
+  item: 'Refund of finance charges withheld by Riyad Bank, received after a final ruling of the Committee for Banking Disputes [O-6050-15]'
+  amount: 1.425
+  unit: 'SAR m'
+  pnl_line: 'Other income (expenses)'
+  recurring: false
+  source: '6050_SFICO/2026_Q3_filed2026-11-19.pdf'
+  page: 19
+  quote: 'The Group received SR 1,425,000 on 2 July 2026 and recognized it in other income'
+- period: '9M2026'
+  item: 'Loss on disposal of property and equipment [O-6050-16]'
+  amount: 1.776772
+  unit: 'SAR m'
+  pnl_line: 'Other income (expenses)'
+  recurring: false
+  source: '6050_SFICO/2026_Q3_filed2026-11-19.pdf'
+  page: 19
+  quote: '(Loss)/gain on disposal of property and equipment (1,776,772) 3,501,176'
+- period: '9M2026'
+  item: 'Loss on revaluation of financial assets at FVTPL [O-6050-17]'
+  amount: 0.039059
+  unit: 'SAR m'
+  pnl_line: 'Gain/(loss) on revaluation of financial assets at FVTPL'
+  recurring: false
+  source: '6050_SFICO/2026_Q3_filed2026-11-19.pdf'
+  page: 6
+  quote: null
+restatements:
+- period_restated: 'FY2021'
+  item: 'Total equity at 1 January 2022 (investment property to fair value; lease and right-of-use corrections; note 36)'
+  from: 271.27
+  to: 298.70
+  unit: 'SAR m'
+  reason: 'FY2023 annual note 36; total assets 341.30 to 376.27; term deposits moved to non-current (current 11.1 restricted, pledged against the bank loan); first reported short-term deposits 95.1 (FY2021) and 44.4 (FY2022)'
+  source: '6050_SFICO/2023_Annual_filed2024-05-14.pdf'
+  page: 11
+  quote: 'Restated Balance as at 1 January 2022 400,000,000 (101,195,514) (103,627) 298,700,859'
+- period_restated: 'FY2022'
+  item: 'Net loss for the year'
+  from: -68.79
+  to: -63.39
+  unit: 'SAR m'
+  reason: 'FY2023 annual note 36; total assets 311.07 to 344.26, CFO -47.80 to -47.69, CWIP impairment 1.19 kept, fish impairment 1.97 of the original annual dropped'
+  source: '6050_SFICO/2023_Annual_filed2024-05-14.pdf'
+  page: 56
+  quote: null
+- period_restated: 'FY2023'
+  item: 'Impairment of PP&E, CWIP and right-of-use assets at 31 December 2023 (note 37)'
+  from: 112.45
+  to: 90.64
+  unit: 'SAR m'
+  reason: 'FY2024 annual note 37.1; an impairment assessment in 2024 restated the 31 December 2023 balances (PP&E -21.82, CWIP -4.64, ROU -2.07); FY2023 net loss 91.44 to 119.96'
+  source: '6050_SFICO/2024_Annual_filed2025-04-10.pdf'
+  page: 58
+  quote: 'Property, plant, and equipment 112,454,522 (21,819,000) - 90,635,522'
+- period_restated: '9M2025'
+  item: 'Loss before zakat re-presented for the discontinued Al-Hraidah farm'
+  from: -17.442
+  to: -10.780
+  unit: 'SAR m'
+  reason: '2026 Q3 note 20-3; 6,662,560 of G&A moved to the discontinued line; net loss unchanged at -18.484'
+  source: '6050_SFICO/2026_Q3_filed2026-11-19.pdf'
+  page: 23
+  quote: 'Loss before zakat (17,442,323) 6,662,560 (10,779,763)'
+- period_restated: 'FY2025'
+  item: 'Proposed capital increase (Riyadh land 17.58 and Jeddah land compensation 27.36) added to equity at 1 January 2025 and 31 December 2025'
+  from: 0.0
+  to: 44.941
+  unit: 'SAR m'
+  reason: '2026 Q3 note 20 (A) and note 10; equity at 1 January 2025 restated to 120.50 and at 1 January 2026 to 95.23; 30 September 2025 equity 102.01 restated'
+  source: '6050_SFICO/2026_Q3_filed2026-11-19.pdf'
+  page: 7
+  quote: 'As at January 1, 2026 (Audited) - Restated 20 66,986,040 44,940,973 (16,698,767) - 95,228,246'
+significant_events:
+- date: '2023'
+  event: 'Riyadh investment-property land sold for SAR 3.30m at a loss of SAR 2.65m'
+  financial_effect: -2.646
+  source: '6050_SFICO/2023_Annual_filed2024-05-14.pdf'
+  page: 38
+  quote: 'SR 3.30 million resulting in a loss on disposal of SR 2.65 million which has been recorded in the statement of profit'
+- date: '2025-01-26'
+  event: 'Extraordinary General Assembly approved the capital reduction from SAR 400m to SAR 66.986m to absorb accumulated losses of SAR 333.014m'
+  financial_effect: -333.014
+  source: '6050_SFICO/2025_Annual_filed2026-03-02.pdf'
+  page: 40
+  quote: '26 January 2025, during the period, the Company undertook a capital reduction from SAR 400 million to SAR'
+  note: 'CMA approval 18 December 2024. Accumulated losses were 325.54 = 81.38% of capital at end-2024 (FY2024 annual p.3), 284.54 = 71.14% at end-2023 restated, 164.59 = 41% at end-2022 restated (first reported 197.4 = 49.4%).'
+- date: '2025'
+  event: 'Received SAR 36.33m from the State Real Estate Authority as compensation for the Jeddah land and building; 27.36 attributed to land (to go to capital in favour of the state), 8.97 to the building'
+  financial_effect: 36.33
+  source: '6050_SFICO/2025_Annual_filed2026-03-02.pdf'
+  page: 40
+  quote: '14.2. During the year, the Group received SAR 36.33 million from the State Real Estate Authority as compensation'
+  note: 'The 8.97 building receivable was booked as other income in FY2023. The 27.36 sat in other payables at end-2025 (p.43) and was moved to the proposed capital increase in the 2026 Q3 restatement (note 10, p.16).'
+- date: '2025'
+  event: 'SALIC, as guarantor, repaid the SAR 19m Riyad Bank loan; SFICO to repay SALIC in instalments within one year, secured on the Riyadh head office'
+  financial_effect: 19.0
+  source: '6050_SFICO/2025_Annual_filed2026-03-02.pdf'
+  page: 40
+  quote: '(SALIC), acting as the guarantor under the agreement, repaid the entire loan. An agreement was subsequently signed'
+- date: '2026-09-27'
+  event: 'Extraordinary General Assembly did not approve the SAR 334.93m rights issue (72.36% in favour, short of the required majority); the costs of 3.21 were expensed in G&A'
+  financial_effect: -3.212
+  source: '6050_SFICO/2026_Q3_filed2026-11-19.pdf'
+  page: 9
+  quote: 'The shareholders did not approve the proposed capital increase. 72.36% of the votes'
+  note: 'The proceeds were meant mainly for a dates and logistics strategy (SAR 250m) and to settle debts. Costs recognised in G&A after the rejection (note 7, p.15); the cash flow shows "Write off against prepaid capital increase 1,883,750" (p.8).'
+- date: '2026-10-04'
+  event: 'Board resolved to sell the Riyadh head office land and building (valued at SAR 17.6m), a key part of management''s plan to meet obligations'
+  financial_effect: 17.6
+  source: '6050_SFICO/2026_Q3_filed2026-11-19.pdf'
+  page: 13
+  quote: 'The Riyadh land was valued at SR 17.6 million.'
+audit_opinion:
+- period: 'FY2022'
+  opinion: 'Qualified (Al-Bassam & Co., PKF): fish biological assets of SAR 12.9m not counted'
+  emphasis_of_matter: 'Material uncertainty on going concern (loss 68.8; accumulated losses 49.4% of capital)'
+  source: '6050_SFICO/2022_Annual_filed2023-04-05.pdf'
+  page: 3
+- period: 'FY2023'
+  opinion: 'Qualified (Crowe): impairment assumptions for PP&E 112.45, CWIP 26.56 and ROU 12.51 not supported; fish at 31 December 2022 carried at cost of 12.9m'
+  emphasis_of_matter: 'Material uncertainty on going concern (net loss 91.4, accumulated losses 256 = 64%, working-capital deficit 44)'
+  source: '6050_SFICO/2023_Annual_filed2024-05-14.pdf'
+  page: 3
+- period: 'FY2024'
+  opinion: 'Unmodified (PKF Al-Bassam)'
+  emphasis_of_matter: 'Material uncertainty on going concern (accumulated losses 81.38% of capital; working-capital deficit 60.43)'
+  source: '6050_SFICO/2024_Annual_filed2025-04-10.pdf'
+  page: 3
+- period: 'FY2025'
+  opinion: 'Unmodified (PKF Al-Bassam)'
+  emphasis_of_matter: 'Material uncertainty on going concern (current liabilities exceed current assets by 13.527)'
+  source: '6050_SFICO/2025_Annual_filed2026-03-02.pdf'
+  page: 3
+- period: '9M2026'
+  opinion: 'Unmodified review conclusion (Baker Tilly)'
+  emphasis_of_matter: 'Material uncertainty on going concern (no revenue in 9M2026; losses 8.1 and 18.5; current liabilities exceed current assets excluding held for sale by 46.8)'
+  source: '6050_SFICO/2026_Q3_filed2026-11-19.pdf'
+  page: 3
+kpis_in_filings:
+- period: 'FY2025'
+  kpi: 'Volumes, farm output and outlet numbers'
+  value: null
+  unit: 'count'
+  source: '6050_SFICO/2025_Annual_filed2026-03-02.pdf'
+  page: 49
+  status: 'not found'
+  note: 'No volumes, tonnage, outlets or capacity are printed in the statements FY2022-9M2026; only segment revenue.'
+special_extractions:
+- item: 'Lease payments (principal and interest, financing cash flow)'
+  period: 'FY2022-9M2026'
+  amount: null
+  unit: 'SAR m'
+  source: '6050_SFICO/2025_Annual_filed2026-03-02.pdf'
+  page: 11
+  quote: 'Lease liability paid 9 (5,016,843) (1,187,749)'
+  note: '1.30 FY2022, 1.34 FY2023, 1.19 FY2024, 5.02 FY2025, 0.57 9M2025, nil 9M2026 (FY2023 annual p.12; FY2024 annual p.11; 2026 Q3 p.8). FY2025 lease reassessment reduced the liability by 10.40 (FY2025 annual p.36).'
+- item: 'Capital-increase costs expensed in G&A after the rights issue was rejected'
+  period: '9M2026'
+  amount: 3.211997
+  unit: 'SAR m'
+  source: '6050_SFICO/2026_Q3_filed2026-11-19.pdf'
+  page: 15
+  quote: 'the Group recognized the accumulated capital increase costs amounting to SR 3,211,997 under'
+  note: 'Not described as non-recurring, so not registered as a one-off (g7 decision); 1.88 was prepaid at end-2025 and 1.33 incurred in 2026.'
+- item: 'Original FY2022 fish impairment (dropped in the restatement)'
+  period: 'FY2022'
+  amount: 1.97
+  unit: 'SAR m'
+  source: '6050_SFICO/2022_Annual_filed2023-04-05.pdf'
+  page: 3
+  quote: null
+  note: 'FY2022 IMPAIR_CF is the restated 1.19 (work in progress, FY2023 annual p.10); the fish write-down is a biological-asset loss.'
+- item: 'Fair-value gains on investment property (fair-value model since the FY2023 annual), excluded from calculated EBITDA as FV_IP'
+  period: 'FY2022-9M2026'
+  amount: null
+  unit: 'SAR m'
+  source: '6050_SFICO/2025_Annual_filed2026-03-02.pdf'
+  page: 9
+  quote: 'Net fair value gain on investment properties 8 446,348 1,386,438'
+  note: 'Unrealised gains, reversed in the cash flow: FY2022 6.009 (restated, FY2023 annual p.10, 12), FY2023 5.810 (FY2024 annual p.9), FY2024 1.386, FY2025 0.446, 9M2025 nil, 9M2026 0.293 (2026 Q3 p.6, 8). Entered as FV_IP overrides and taken out of calculated EBITDA (EBITDA_C = OPINC + DA_CF + IMPAIR_CF - FV_IP): FY2022 -53.44, FY2023 -68.69, FY2024 -33.86, FY2025 -10.41, 9M2025 -1.84, 9M2026 -6.69; excluding one-offs -52.76, -74.26, -38.12, -15.45, -5.37, -6.30. The FY2023 loss on disposing of Riyadh investment-property land (2.65) stays a one-off (O-6050-04).'
+open_questions:
+- question: 'The FY2022 finance-cost add-back in the restated cash flow (1,850,705) differs from the finance cost in the income statement (1,956,637) by the 105,932 employee-benefit interest.'
+  source: '6050_SFICO/2023_Annual_filed2024-05-14.pdf'
+  page: 12
+- question: 'Lease-derecognition gains and losses appear only as cash-flow adjustments; the income-statement line holding them is not named.'
+  source: '6050_SFICO/2024_Annual_filed2025-04-10.pdf'
+  page: 11
+- question: 'FY2024 sales note 23 splits revenue as wholesale 15.0 and retail 6.4 (21.4), which does not match total revenue of 19.04 or the segment note.'
+  source: '6050_SFICO/2025_Annual_filed2026-03-02.pdf'
+  page: 46
+- question: 'The allocation of the 36.33 Jeddah compensation between land and building was still under discussion with the Authority at end-2025; the 2026 Q3 interim uses 27.36 for land.'
+  source: '6050_SFICO/2026_Q3_filed2026-11-19.pdf'
+  page: 16

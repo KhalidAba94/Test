@@ -1,0 +1,535 @@
+ticker: '4321'
+headline: 'Cenomi Centers owns, leases and runs shopping malls in Saudi Arabia. Revenue has moved little: SAR 2,254m in FY2023, SAR 2,288m in FY2025, and
+  SAR 1,758m in 9M 2026 (+1.9%), of which development services, new in the third quarter, brought SAR 35.6m; without them revenue slipped 0.1%. Gross margin
+  fell to 80.9% in 9M 2026 from 84.3%. Attributable profit fell 16.6% to SAR 993m: the year-earlier period held a SAR 250m insurance claim, and finance
+  costs rose. Spending on malls under construction nearly doubled to SAR 2,043m, so free cash flow was SAR -1,072m. Net debt reached SAR 17,229m, or 11.7x
+  annualised EBITDA (calculated). FY2022 covers only nine months, so growth in FY2023 is not shown.'
+lfl_basis:
+  definition_used: 'Standard bridge on revenue as reported under IFRS. FY2023 cannot be compared with FY2022, which covers 1 April to 31 December 2022.
+    For FY2024 (+4.0%), FY2025 (-2.4%) and 9M 2026 (+1.9%) no currency or accounting step was found, but the perimeter step is not determinable: the filings
+    do not print the revenue of the four companies received in 2024, of Mall of Dhahran (handed back in phases from February 2025) or of the mall sold in
+    2025. These growth rates are therefore not like-for-like. Known parts of the 9M 2026 growth: SAR 35.6m of development services and SAR 20.4m of revenue
+    in the fund that owns the Jeddah mall project, both new in the third quarter. Revenue excluding development services fell 0.1%, and excluding both items
+    1.3% (we calculate). The company reports 5.5% growth in 9M 2025 excluding Mall of Dhahran, and like-for-like growth of 2.7% in H1 2026; it does not
+    define the second figure, and its 9M 2026 announcement gives none.'
+  perimeter_changes:
+  - event: Two subsidiaries without operations sold to the main shareholder for SAR 0.75m
+    date: '2022-08-14'
+    effect: 'None: no revenue'
+    source: 4321_CENOMI_CENTERS/2023_Annual_filed2024-04-03.pdf p.58
+  - event: Four subsidiaries received from the common shareholders for no payment
+    date: '2024'
+    effect: 'Not determinable: their revenue is not printed'
+    source: 4321_CENOMI_CENTERS/2025_Annual_filed2026-04-05.pdf p.17
+  - event: Mall of Dhahran handed back to the landlord in phases after a court ended the lease
+    date: 2025-02
+    effect: 'Not determinable: the revenue is not printed. The company names it as the reason for the fall in FY2025 revenue'
+    source: 4321_CENOMI_CENTERS/2025_Annual_filed2026-04-05.pdf p.63; 9M 2025 results announcement (Saudi Exchange, 3 November 2025, as republished by Argaam),
+      https://www.argaam.com/en/financial-reports/company-report/4638/2025/72; FY2025 results announcement (Saudi Exchange, 29 March 2026, as republished
+      by Argaam), https://www.argaam.com/en/financial-reports/company-report/4638/2025/1
+  - event: Sahara Plaza mall sold for SAR 200m
+    date: '2025'
+    effect: 'Not determinable: its revenue is not printed'
+    source: 4321_CENOMI_CENTERS/2025_Annual_filed2026-04-05.pdf p.34; FY2025 results announcement (Saudi Exchange, 29 March 2026, as republished by Argaam),
+      https://www.argaam.com/en/financial-reports/company-report/4638/2025/1
+  capacity_changes:
+  - event: Grand opening of U Walk Jeddah
+    date: 2024 (first quarter)
+    effect: 'Not determinable: revenue is not given; first full year is 2025'
+    source: 9M 2024 results announcement (Saudi Exchange, 10 November 2024, as republished by Argaam), https://www.argaam.com/en/financial-reports/company-report/4638/2024/72;
+      FY2024 results announcement (Saudi Exchange, 11 March 2025, as republished by Argaam), https://www.argaam.com/en/financial-reports/company-report/4638/2024/1
+  - event: First revenue in the fund that owns the Jeddah mall project (Westfield Jeddah)
+    date: 2026 (third quarter)
+    effect: SAR 20.4m in 9M 2026, nil in 9M 2025 (disclosed)
+    source: 4321_CENOMI_CENTERS/2026_Q3_filed2026-11-16.pdf p.38; 4321_CENOMI_CENTERS/2026_Q2_filed2026-08-13.pdf p.34
+  - event: Development services for Saudi Downtown Company
+    date: 2026 (third quarter)
+    effect: SAR 35.6m of revenue; a new service line, not a property, so not in the new-capacity step
+    source: 4321_CENOMI_CENTERS/2026_Q3_filed2026-11-16.pdf p.11, p.29
+  fx_exposure: 'None on revenue. All malls are in Saudi Arabia and rents are in riyals. Part of the borrowings is in US dollars, to which the riyal is pegged.
+    The franchise payable, SAR 224m at 30 September 2026, is in euro: a 10% move would change it by SAR 22.4m. No filing applies hyperinflation accounting.'
+  price_volume_support: 'Weak. The filings split revenue into rent, turnover rent, service charges and utilities, but do not print leasable area, occupancy
+    achieved, visitors or revenue by mall. Announcements and interviews give some of these at single dates: like-for-like occupancy of 94.4% for FY2024
+    and occupancy of 91.2% in August 2026. They do not allow a split of price and volume.'
+  confidence: High for the amounts; like-for-like growth is not determinable for any comparison
+  uncertain: The revenue of Mall of Dhahran and Sahara Plaza, and how the company defines like-for-like growth.
+price_volume:
+- period: FY2023 vs FY2022
+  text: 'Not comparable: twelve months against nine. The 2023 annual prints a column headed "Pro forma" for the twelve months of 2022, with revenue of SAR
+    2,207m; FY2023 revenue of SAR 2,254m is 2.1% above it (we calculate). Against the same column rental income rose 3.0% to SAR 2,089m and turnover rent
+    28.1% to SAR 64.2m, while service charges fell 22.9% to SAR 95.7m.'
+  basis: disclosed (pro forma column); price/volume split not determinable
+  confidence: 'Medium: the pro forma column is context, not a reported comparative'
+  source: 4321_CENOMI_CENTERS/2023_Annual_filed2024-04-03.pdf p.10, p.48
+  refs:
+  - 4321-FY2023-REV
+  - 4321-FY2022-REV
+- period: FY2024 vs FY2023
+  text: Revenue rose 4.0% to SAR 2,344m. Service and management charges added SAR 49.6m (+51.8% to SAR 145m) and rental income SAR 42.9m (+2.1% to SAR 2,132m);
+    turnover rent fell 4.4% to SAR 61.4m. The company names higher like-for-like occupancy (94.4%), more visitors and the opening of U Walk Jeddah. Rent
+    relief granted during the pandemic, which is spread over the leases and reduces rent, fell to SAR 9.9m from SAR 35.4m. That accounts for SAR 25.5m of
+    the increase (we calculate).
+  basis: disclosed (revenue by type); price/volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 4321_CENOMI_CENTERS/2024_Annual_filed2025-03-19.pdf p.47-48; 4321_CENOMI_CENTERS/2025_Annual_filed2026-04-05.pdf p.55; FY2024 results announcement
+    (Saudi Exchange, 11 March 2025, as republished by Argaam), https://www.argaam.com/en/financial-reports/company-report/4638/2024/1
+  refs:
+  - 4321-FY2024-REV
+  - 4321-FY2023-REV
+- period: FY2025 vs FY2024
+  text: Revenue fell 2.4% to SAR 2,288m. Rental income fell 3.9% to SAR 2,049m; turnover rent rose 30.6% to SAR 80.2m and service charges 5.9% to SAR 154m.
+    The company says the comparable period held Mall of Dhahran, whose first phase was handed back in early February 2025. It reports growth of 5.5% excluding
+    this mall for the first nine months of 2025, and names strong leasing and more visitors. That rate implies the mall earned at least SAR 125m in the
+    first nine months of 2024 (we calculate). The FY2025 announcement gives no such rate for the year.
+  basis: disclosed (revenue by type, company statement on Mall of Dhahran); price/volume split not determinable
+  confidence: High for the amounts; growth without the two malls that left is not determinable
+  source: 4321_CENOMI_CENTERS/2025_Annual_filed2026-04-05.pdf p.55, p.63; 4321_CENOMI_CENTERS/2025_Q3_filed2025-11-09.pdf p.6; 9M 2025 results announcement
+    (Saudi Exchange, 3 November 2025, as republished by Argaam), https://www.argaam.com/en/financial-reports/company-report/4638/2025/72; FY2025 results
+    announcement (Saudi Exchange, 29 March 2026, as republished by Argaam), https://www.argaam.com/en/financial-reports/company-report/4638/2025/1
+  refs:
+  - 4321-FY2025-REV
+  - 4321-FY2024-REV
+- period: 9M2026 vs 9M2025
+  text: Revenue rose 1.9% to SAR 1,758m. Development services brought SAR 35.6m in the third quarter; revenue excluding development services fell 0.1% to
+    SAR 1,722m. Rental income fell 0.5% to SAR 1,542m although the fund that owns the Jeddah project earned its first SAR 20.4m; turnover rent rose 2.1%
+    to SAR 65.2m and service charges 2.1% to SAR 110m. The first half fell 1.8%; the company reports like-for-like growth of 2.7% and 6.8% more visitors
+    for it. In the third quarter revenue rose 10.0% to SAR 606m, or 3.5% excluding development services (we calculate). Rent already contracted for future
+    years rose to SAR 4,839m from SAR 3,417m a year earlier.
+  basis: disclosed (revenue by type, revenue of the Jeddah project fund); price/volume split not determinable
+  confidence: High for the amounts; growth without the two malls that left is not determinable
+  source: 4321_CENOMI_CENTERS/2026_Q3_filed2026-11-16.pdf p.6, p.29, p.38; H1 2026 results announcement (Saudi Exchange, 6 August 2026, as republished by
+    Argaam), https://www.argaam.com/en/financial-reports/company-report/4638/2026/71
+  refs:
+  - 4321-9M2026-REV
+  - 4321-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: FY2022 covers nine months, so changes are not shown. Gross margin was 83.0% (83.1%). Operating income of SAR 1,908m includes SAR 370m of valuation
+      gains on investment property, after a SAR 143m loss on a project that was ended, and a SAR 239m gain on selling part of the Jawharat Riyadh land.
+      Calculated EBITDA, which leaves out valuation gains, was SAR 1,555m (EBITDA margin 69.0%), or SAR 1,304m excluding identified one-offs. Expected credit
+      losses cost SAR 190m and finance costs SAR 364m. Attributable profit was SAR 1,515m, or SAR 1,145m without valuation gains (we calculate, before zakat
+      and minority effects). The company's "Pro forma" twelve months of 2022 show a profit of SAR 1,009m against SAR 1,501m in FY2023. Operating cash flow
+      was SAR 1,390m and spending on investment property SAR 1,003m, which left free cash flow of SAR 377m. At end-2023 current liabilities exceeded current
+      assets by about SAR 2.5bn; the company refinanced its bank loans in February 2024 "to address the liquidity crunch". The results announcement for
+      FY2023 is not available, so this rests on the filings.
+    source: 4321_CENOMI_CENTERS/2023_Annual_filed2024-04-03.pdf p.10, p.13, p.15, p.30, p.49-50; 4321_CENOMI_CENTERS/2024_Annual_filed2025-03-19.pdf p.10,
+      p.13
+    refs:
+    - 4321-FY2023-GP
+    - 4321-FY2023-OPINC
+    - 4321-FY2023-EBITDA_C
+    - 4321-FY2023-FV_IP
+    - 4321-FY2023-FIN_COST
+    - 4321-FY2023-NI
+    - 4321-FY2023-NI_ATTR
+    - 4321-FY2023-CFO
+    - 4321-FY2023-IP_CAPEX
+    - 4321-FY2023-FCF
+    - 4321-FY2022-GP
+  - period: FY2024
+    driver: 'Gross profit rose 6.2% to SAR 1,986m and gross margin to 84.7% (83.0%): cost of revenue fell 6.5%, with utilities at SAR 85.3m (SAR 108m) and
+      security at SAR 55.9m (SAR 63.7m). General expenses fell 26.5% to SAR 256m and advertising to SAR 22.9m (SAR 65.5m). Calculated EBITDA still fell
+      9.1% to SAR 1,414m (EBITDA margin 60.3%), because 2023 held SAR 251m of net one-off gains, mostly on land; excluding identified one-offs it rose 8.0%.
+      Expected credit losses rose to SAR 322m (SAR 190m), which the company links to a more cautious estimate. Finance costs rose 94.1% to SAR 707m: the
+      company names the one-time write-off of unamortised financing cost, SAR 53.6m on rescheduled receivables, and more and dearer debt. Attributable profit
+      fell 19.7% to SAR 1,217m, and 43.1% without valuation gains (SAR 565m against SAR 370m; we calculate, before zakat and minority effects). Operating
+      cash flow fell 27.6% to SAR 1,006m as payables fell and related parties owed more. Property spending rose 67.5% to SAR 1,681m and free cash flow was
+      SAR -683m.'
+    source: 4321_CENOMI_CENTERS/2024_Annual_filed2025-03-19.pdf p.10, p.13, p.48-49; 4321_CENOMI_CENTERS/2025_Annual_filed2026-04-05.pdf p.11, p.14, p.56-57;
+      9M 2024 results announcement (Saudi Exchange, 10 November 2024, as republished by Argaam), https://www.argaam.com/en/financial-reports/company-report/4638/2024/72;
+      FY2024 results announcement (Saudi Exchange, 11 March 2025, as republished by Argaam), https://www.argaam.com/en/financial-reports/company-report/4638/2024/1
+    refs:
+    - 4321-FY2024-GP
+    - 4321-FY2024-COGS
+    - 4321-FY2024-EBITDA_C
+    - 4321-FY2024-FIN_COST
+    - 4321-FY2024-FV_IP
+    - 4321-FY2024-NI_ATTR
+    - 4321-FY2024-CFO
+    - 4321-FY2024-IP_CAPEX
+    - 4321-FY2024-FCF
+    - 4321-FY2023-GP
+    - 4321-FY2023-EBITDA_C
+    - 4321-FY2023-NI_ATTR
+    - 4321-FY2023-CFO
+  - period: FY2025
+    driver: 'Gross profit fell 2.6% to SAR 1,935m; gross margin was 84.5% (84.7%). Calculated EBITDA rose 9.2% to SAR 1,543m (EBITDA margin 67.4%), but
+      it holds SAR 267m of net one-off gains, above all the SAR 250m insurance claim for the 2022 fire at Mall of Dhahran. Excluding identified one-offs it
+      fell 9.4% to SAR 1,277m. General expenses rose 36.3% to SAR 349m, with professional fees of SAR 81.5m (SAR 34.3m) and fund management fees of SAR
+      38.3m (SAR 25.0m); advertising rose to SAR 41.3m (SAR 22.9m), which the company sets against low spending in 2024. Expected credit losses were SAR
+      316m (SAR 322m), of which SAR 134m was accrued rent released when leases ended. Finance costs rose 4.3% to SAR 738m. Attributable profit rose 4.1%
+      to SAR 1,267m, or 17.5% without valuation gains (SAR 501m against SAR 565m; we calculate, before zakat and minority effects). Operating cash flow
+      rose 77.2% to SAR 1,784m: related-party balances brought in SAR 328m after absorbing SAR 207m in 2024. Property spending was SAR 1,547m and free cash
+      flow SAR 216m.'
+    source: 4321_CENOMI_CENTERS/2025_Annual_filed2026-04-05.pdf p.11, p.14, p.34, p.41, p.56; FY2025 results announcement (Saudi Exchange, 29 March 2026,
+      as republished by Argaam), https://www.argaam.com/en/financial-reports/company-report/4638/2025/1
+    refs:
+    - 4321-FY2025-GP
+    - 4321-FY2025-EBITDA_C
+    - 4321-FY2025-FIN_COST
+    - 4321-FY2025-FV_IP
+    - 4321-FY2025-NI_ATTR
+    - 4321-FY2025-CFO
+    - 4321-FY2025-IP_CAPEX
+    - 4321-FY2025-FCF
+    - 4321-FY2024-GP
+    - 4321-FY2024-EBITDA_C
+    - 4321-FY2024-NI_ATTR
+    - 4321-FY2024-CFO
+  - period: 9M2026
+    driver: 'Gross profit fell 2.1% to SAR 1,423m and gross margin to 80.9% (84.3%). Cost of revenue rose 23.4% to SAR 335m; the company names SAR 32.7m
+      for development services and higher operating expenses at Westfield Jeddah as it started operating. Amortisation of the franchise right took SAR 21.0m
+      (SAR 7.0m). Calculated EBITDA fell 10.3% to SAR 1,109m (EBITDA margin 63.1%), as 9M 2025 held SAR 263m of net one-off gains. Excluding identified one-offs
+      it rose 12.9% to SAR 1,100m, but only because expected credit losses fell to SAR 59.3m (SAR 235m); before both it fell 4.1% (we calculate). General
+      expenses rose 11.4% to SAR 274m, partly for Westfield Jeddah. Finance costs rose 10.6% to SAR 585m, net of a SAR 93.0m gain on profit-rate swaps;
+      without the gain they were SAR 678m. Attributable profit fell 16.6% to SAR 993m, and 33.6% without valuation gains (SAR 538m against SAR 505m; we
+      calculate, before zakat and minority effects). Operating cash flow fell 37.0% to SAR 996m: related-party balances absorbed SAR 294m after bringing
+      in SAR 338m. Property spending rose 90.8% to SAR 2,043m and free cash flow was SAR -1,072m.'
+    source: 4321_CENOMI_CENTERS/2026_Q3_filed2026-11-16.pdf p.6, p.9, p.20, p.26, p.29; 9M 2026 results announcement (Saudi Exchange, 9 November 2026, as
+      republished by Argaam), https://www.argaam.com/en/financial-reports/company-report/4638/2026/72
+    refs:
+    - 4321-9M2026-GP
+    - 4321-9M2026-COGS
+    - 4321-9M2026-EBITDA_C
+    - 4321-9M2026-FIN_COST
+    - 4321-9M2026-FV_IP
+    - 4321-9M2026-NI_ATTR
+    - 4321-9M2026-CFO
+    - 4321-9M2026-IP_CAPEX
+    - 4321-9M2026-FCF
+    - 4321-9M2025-GP
+    - 4321-9M2025-COGS
+    - 4321-9M2025-EBITDA_C
+    - 4321-9M2025-NI_ATTR
+    - 4321-9M2025-CFO
+    - 4321-9M2025-IP_CAPEX
+  one_offs:
+  - item: Loss on sale of the Olaya land
+    period: FY2022
+    amount_sar_m: 23.28365
+    line: Other operating expenses (loss)
+    source: 4321_CENOMI_CENTERS/2023_Annual_filed2024-04-03.pdf p.50
+    tax_nci: Not determinable, profit kept as reported
+  - item: Gain on sale of fund units
+    period: FY2022
+    amount_sar_m: 0.18
+    line: Other operating income (gain)
+    source: 4321_CENOMI_CENTERS/2023_Annual_filed2024-04-03.pdf p.49
+    tax_nci: Not determinable, profit kept as reported
+  - item: Fair-value gain on fund units
+    period: FY2022
+    amount_sar_m: 0.381442
+    line: Other operating income (gain)
+    source: 4321_CENOMI_CENTERS/2023_Annual_filed2024-04-03.pdf p.49
+    tax_nci: Not determinable, profit kept as reported
+  - item: Gain on sale of two subsidiaries to the main shareholder
+    period: FY2022
+    amount_sar_m: 0.0101
+    line: Other operating income (gain)
+    source: 4321_CENOMI_CENTERS/2023_Annual_filed2024-04-03.pdf p.58
+    tax_nci: Not determinable, profit kept as reported
+  - item: Rent compensation received from a landlord
+    period: FY2022
+    amount_sar_m: 2.8125
+    line: Other operating income (gain)
+    source: 4321_CENOMI_CENTERS/2023_Annual_filed2024-04-03.pdf p.49
+    tax_nci: Not determinable, profit kept as reported
+  - item: Gain on sale of part of the Jawharat Riyadh land
+    period: FY2023
+    amount_sar_m: 238.668127
+    line: Other operating income (gain)
+    source: 4321_CENOMI_CENTERS/2023_Annual_filed2024-04-03.pdf p.49
+    tax_nci: Not determinable, profit kept as reported
+  - item: Gain on termination of a mall lease
+    period: FY2023
+    amount_sar_m: 16.286468
+    line: Other operating income (gain)
+    source: 4321_CENOMI_CENTERS/2023_Annual_filed2024-04-03.pdf p.49
+    tax_nci: Not determinable, profit kept as reported
+  - item: Gain on fund units
+    period: FY2023
+    amount_sar_m: 7.351929
+    line: Other operating income (gain)
+    source: 4321_CENOMI_CENTERS/2023_Annual_filed2024-04-03.pdf p.49
+    tax_nci: Not determinable, profit kept as reported
+  - item: Rent compensation received from a landlord
+    period: FY2023
+    amount_sar_m: 3.75
+    line: Other operating income (gain)
+    source: 4321_CENOMI_CENTERS/2023_Annual_filed2024-04-03.pdf p.49
+    tax_nci: Not determinable, profit kept as reported
+  - item: Foreign currency gain
+    period: FY2023
+    amount_sar_m: 1.358397
+    line: Other operating income (gain)
+    source: 4321_CENOMI_CENTERS/2023_Annual_filed2024-04-03.pdf p.49
+    tax_nci: Not determinable, profit kept as reported
+  - item: Brokerage fees on a real estate fund
+    period: FY2023
+    amount_sar_m: 16.113705
+    line: Other operating expenses (loss)
+    source: 4321_CENOMI_CENTERS/2023_Annual_filed2024-04-03.pdf p.50
+    tax_nci: Not determinable, profit kept as reported
+  - item: Gain on fund units
+    period: FY2024
+    amount_sar_m: 2.923166
+    line: Other operating income (gain)
+    source: 4321_CENOMI_CENTERS/2025_Annual_filed2026-04-05.pdf p.56
+    tax_nci: Not determinable, profit kept as reported
+  - item: Rent compensation received from a landlord
+    period: FY2024
+    amount_sar_m: 1.875
+    line: Other operating income (gain)
+    source: 4321_CENOMI_CENTERS/2025_Annual_filed2026-04-05.pdf p.56
+    tax_nci: Not determinable, profit kept as reported
+  - item: Foreign currency gain
+    period: FY2024
+    amount_sar_m: 0.309517
+    line: Other operating income (gain)
+    source: 4321_CENOMI_CENTERS/2025_Annual_filed2026-04-05.pdf p.56
+    tax_nci: Not determinable, profit kept as reported
+  - item: Insurance claim for the May 2022 fire at Mall of Dhahran
+    period: FY2025
+    amount_sar_m: 250.0
+    line: Other operating income (gain)
+    source: 4321_CENOMI_CENTERS/2025_Annual_filed2026-04-05.pdf p.34, 56
+    tax_nci: Not determinable, profit kept as reported
+  - item: Gain on sale of a mall and land parcels
+    period: FY2025
+    amount_sar_m: 28.663125
+    line: Other operating income (gain)
+    source: 4321_CENOMI_CENTERS/2025_Annual_filed2026-04-05.pdf p.34, 56
+    tax_nci: Not determinable, profit kept as reported
+  - item: Gain on termination of the Jawharat Al Khobar land lease
+    period: FY2025
+    amount_sar_m: 11.249984
+    line: Other operating income (gain)
+    source: 4321_CENOMI_CENTERS/2025_Annual_filed2026-04-05.pdf p.56
+    tax_nci: Not determinable, profit kept as reported
+  - item: Gain on sale of fund units
+    period: FY2025
+    amount_sar_m: 4.221092
+    line: Other operating income (gain)
+    source: 4321_CENOMI_CENTERS/2025_Annual_filed2026-04-05.pdf p.56
+    tax_nci: Not determinable, profit kept as reported
+  - item: Cost of early evacuation of the mall sold
+    period: FY2025
+    amount_sar_m: 22.0
+    line: Other operating expenses (loss)
+    source: 4321_CENOMI_CENTERS/2025_Annual_filed2026-04-05.pdf p.34, 56
+    tax_nci: Not determinable, profit kept as reported
+  - item: Foreign currency loss, mainly on the franchise payable in euro
+    period: FY2025
+    amount_sar_m: 4.508169
+    line: Other operating expenses (loss)
+    source: 4321_CENOMI_CENTERS/2025_Annual_filed2026-04-05.pdf p.56
+    tax_nci: Not determinable, profit kept as reported
+  - item: Loss on a derivative
+    period: FY2025
+    amount_sar_m: 1.029065
+    line: Other operating expenses (loss)
+    source: 4321_CENOMI_CENTERS/2025_Annual_filed2026-04-05.pdf p.14, 56
+    tax_nci: Not determinable, profit kept as reported
+  - item: Insurance claim for the May 2022 fire at Mall of Dhahran
+    period: 9M2025
+    amount_sar_m: 250.0
+    line: Other operating income (gain)
+    source: 4321_CENOMI_CENTERS/2026_Q3_filed2026-11-16.pdf p.29
+    tax_nci: Not determinable, profit kept as reported
+  - item: Gain on sale of a mall and land parcels
+    period: 9M2025
+    amount_sar_m: 31.441391
+    line: Other operating income (gain)
+    source: 4321_CENOMI_CENTERS/2026_Q3_filed2026-11-16.pdf p.29
+    tax_nci: Not determinable, profit kept as reported
+  - item: Cost of early evacuation of the mall sold
+    period: 9M2025
+    amount_sar_m: 22.0
+    line: Other operating expenses (loss)
+    source: 4321_CENOMI_CENTERS/2026_Q3_filed2026-11-16.pdf p.6, 9
+    tax_nci: Not determinable, profit kept as reported
+  - item: Fair-value gain on fund units
+    period: 9M2025
+    amount_sar_m: 2.121671
+    line: Other operating income (gain)
+    source: 4321_CENOMI_CENTERS/2026_Q3_filed2026-11-16.pdf p.9
+    tax_nci: Not determinable, profit kept as reported
+  - item: Foreign currency gain
+    period: 9M2025
+    amount_sar_m: 0.057645
+    line: Other operating income (gain)
+    source: 4321_CENOMI_CENTERS/2026_Q3_filed2026-11-16.pdf p.29
+    tax_nci: Not determinable, profit kept as reported
+  - item: Rent concession from a landlord
+    period: 9M2025
+    amount_sar_m: 0.937536
+    line: Other operating income (gain)
+    source: 4321_CENOMI_CENTERS/2026_Q3_filed2026-11-16.pdf p.9
+    tax_nci: Not determinable, profit kept as reported
+  - item: Foreign currency gain, mainly on the franchise payable in euro
+    period: 9M2026
+    amount_sar_m: 8.587929
+    line: Other operating income (gain)
+    source: 4321_CENOMI_CENTERS/2026_Q3_filed2026-11-16.pdf p.29
+    tax_nci: Not determinable, profit kept as reported
+  - item: Loss on disposal of property and equipment
+    period: 9M2026
+    amount_sar_m: 0.022405
+    line: Other operating expenses (loss)
+    source: 4321_CENOMI_CENTERS/2026_Q3_filed2026-11-16.pdf p.9
+    tax_nci: Not determinable, profit kept as reported
+developments:
+- date: '2022-12-29'
+  category: event
+  text: Shareholders moved the year-end from 31 March to 31 December, so FY2022 has nine months. Six months earlier the board had moved investment property
+    from cost to fair value, which raised equity at 31 March 2022 from SAR 5,781m to SAR 13,585m.
+  source: 4321_CENOMI_CENTERS/2023_Annual_filed2024-04-03.pdf p.15; 4321_CENOMI_CENTERS/2022_Annual_filed2023-04-09.pdf p.65
+- date: '2024-02-13'
+  category: financing
+  text: New long-term bank facilities of SAR 5.25bn replaced the earlier loans. In November 2023 the banks had waived a principal payment of SAR 85m. In
+    2024 a USD 710m sukuk (9.5%, due 2029) refinanced the 2019 sukuk.
+  source: 4321_CENOMI_CENTERS/2023_Annual_filed2024-04-03.pdf p.15, p.43, p.60; 4321_CENOMI_CENTERS/2026_Q3_filed2026-11-16.pdf p.26
+- date: 2025-02
+  category: operations
+  text: Mall of Dhahran began to be handed back to its landlord after a court ended the lease with effect from May 2023. The landlord later claimed SAR
+    788m. The company booked no provision, and the auditor draws attention to the claims.
+  source: 4321_CENOMI_CENTERS/2025_Annual_filed2026-04-05.pdf p.4, p.63; 9M 2025 results announcement (Saudi Exchange, 3 November 2025, as republished by
+    Argaam), https://www.argaam.com/en/financial-reports/company-report/4638/2025/72
+- date: '2025'
+  category: M&A
+  text: A mall was sold for SAR 200m (gain SAR 22m, matched by a SAR 22m early-evacuation cost) and land parcels for SAR 100m (gain SAR 6.7m). The company
+    names Sahara Plaza and land in Al Kharj.
+  source: 4321_CENOMI_CENTERS/2025_Annual_filed2026-04-05.pdf p.34; FY2025 results announcement (Saudi Exchange, 29 March 2026, as republished by Argaam),
+    https://www.argaam.com/en/financial-reports/company-report/4638/2025/1
+- date: '2025'
+  category: financing
+  text: 'Two sukuk were issued: USD 500m (8.875%, due 2030) and SAR 2,050m (8.5%, due 2031). Cash rose to SAR 4,294m at end-2025.'
+  source: 4321_CENOMI_CENTERS/2026_Q3_filed2026-11-16.pdf p.26; 4321_CENOMI_CENTERS/2025_Annual_filed2026-04-05.pdf p.15
+- date: '2025'
+  category: event
+  text: Cenomi Retail, the largest related tenant, stopped being a related party when the main shareholder sold its shares. Income from it was SAR 185m
+    in 9M 2025.
+  source: 4321_CENOMI_CENTERS/2025_Annual_filed2026-04-05.pdf p.44; 4321_CENOMI_CENTERS/2026_Q3_filed2026-11-16.pdf p.23
+- date: '2026-01-08'
+  category: strategy
+  text: 'The land lease for the planned Jawharat Al Khobar mall was ended by mutual agreement; the company described it as a shift in strategy for the site.
+    It was booked in FY2025: SAR 582m of property and SAR 593m of lease liability were removed, for a gain of SAR 11.2m.'
+  source: the company's announcement of the lease termination, as republished by Argaam (8 January 2026), https://www.argaam.com/en/article/articledetail/id/1871400;
+    4321_CENOMI_CENTERS/2025_Annual_filed2026-04-05.pdf p.34, p.56
+- date: '2026'
+  category: financing
+  text: The USD 875m sukuk due in October 2026 was redeemed early (SAR 3,281m). In the same nine months the company drew SAR 750m of bank loans and SAR
+    1,043m in the project funds, and added USD 150m to its 2030 sukuk.
+  source: 4321_CENOMI_CENTERS/2026_Q3_filed2026-11-16.pdf p.25-27
+- date: '2026'
+  category: mix
+  text: 'Two agreements with Saudi Downtown Company, owned by the Public Investment Fund: development services for the retail part of Al Madinah Downtown,
+    and a promise to lease and run malls in Al Khobar and Madinah for 25 years after handover.'
+  source: 4321_CENOMI_CENTERS/2026_Q3_filed2026-11-16.pdf p.11
+- date: '2026'
+  category: operations
+  text: The company decided to end the lease of one operating mall on 31 July 2027. Lease liability and property each fell by SAR 108m. The mall is not
+    named.
+  source: 4321_CENOMI_CENTERS/2026_Q3_filed2026-11-16.pdf p.17, p.28
+- date: '2026-08-09'
+  category: capacity
+  text: Westfield Jeddah had started operating after its occupancy certificate, with about 96% pre-leased and tenants fitting out their shops. Occupancy
+    of the malls was 91.2%, and 1,308 leases were signed in the first half.
+  source: the chief executive, in an interview republished by Argaam (9 August 2026), https://www.argaam.com/en/article/articledetail/id/1927402
+- date: '2026-09-27'
+  category: financing
+  text: Shareholders approved a capital increase to SAR 5,177m by bonus shares and shares set aside for staff. SAR 427m moved from retained earnings and
+    no cash came in.
+  source: 4321_CENOMI_CENTERS/2026_Q3_filed2026-11-16.pdf p.24
+- date: '2026-10-21'
+  category: regulation
+  text: A court dismissed SAR 523m of the claims on Mall of Dhahran, for past shop revenue. The landlord can appeal within 30 days of receiving the judgment.
+  source: 4321_CENOMI_CENTERS/2026_Q3_filed2026-11-16.pdf p.36; the company's announcement of the ruling, as republished by Argaam (22 October 2026), https://www.argaam.com/en/article/articledetail/id/1946144
+- date: '2026-11-08'
+  category: operations
+  text: 'Events after the period: a facilities contract for Westfield Jeddah with a related company (SAR 104m over three years), and a design-and-build
+    contract with Lynx Contracting, controlled by the same shareholders, for Al Madinah Downtown (SAR 825m over 30 months).'
+  source: 4321_CENOMI_CENTERS/2026_Q3_filed2026-11-16.pdf p.38
+- date: '2026-12-17'
+  category: capacity
+  text: Westfield Riyadh received its occupancy and civil defence certificates. The company gives more than 220,000 square metres of leasable area, with
+    95% of the main mall pre-leased.
+  source: the company's announcement on Westfield Riyadh, as republished by Argaam (17 December 2026), https://www.argaam.com/en/article/articledetail/id/1961747
+what_it_means:
+  improved: 'Expected credit losses fell to SAR 59.3m in 9M 2026 from SAR 235m. Rent contracted for future years rose 41.6% in twelve months to SAR 4,839m
+    (we calculate). The Jeddah project earned its first revenue, and the sukuk due in October 2026 has been repaid: only SAR 151m of borrowings falls due
+    within a year.'
+  weakened: Gross margin fell to 80.9% in 9M 2026 from 84.3%. EBITDA before credit losses and one-offs fell 4.1% (we calculate). Net debt grew from SAR
+    10,366m at end-2022 to SAR 17,229m, and interest paid on borrowings (SAR 940m in 9M 2026) took almost all of the operating cash flow (SAR 996m). No
+    dividend was paid to shareholders in the period.
+  why: 'The company is building large malls with debt while its mall income is flat: one mall was handed back, one was sold, and the new ones are only starting.
+    Reported profit moves mostly with land sales, the insurance claim, valuation gains and credit losses, not with rents.'
+  uncertain: What the new malls will earn is not shown by the filings yet. The outcome of the remaining Mall of Dhahran claims is open. The revenue of the
+    malls that left is not disclosed, so growth of the remaining malls cannot be checked.
+confidence_overall: High for the figures; like-for-like growth is not determinable
+data_notes:
+- 'Reporting period. FY2022 covers nine months, 1 April to 31 December 2022, and the opening balance sheet is 31 March 2022. Growth from FY2022 to FY2023
+  is not meaningful and is not shown. The column for the twelve months of 2022 in the 2023 annual (p.10) is headed "Pro forma" by the company: revenue SAR
+  2,207m, gross profit SAR 1,846m, profit SAR 1,009m.'
+- 'Fair value. Investment property is carried at fair value (level 3, the lower of two outside valuations): SAR 29,397m at end-2025 and SAR 32,127m at 30
+  September 2026, of which projects under construction SAR 8,937m and SAR 11,786m. Valuation gains were SAR 60.8m, SAR 370m, SAR 565m and SAR 501m in FY2022
+  to FY2025, SAR 505m in 9M 2025 and SAR 538m in 9M 2026. They are inside operating income and net profit and outside calculated EBITDA. Attributable profit
+  without them (we calculate, before zakat and minority effects): SAR 771m, SAR 1,145m, SAR 652m, SAR 766m, SAR 686m and SAR 455m.'
+- 'One-offs. Net one-offs were SAR -19.9m, SAR 251m, SAR 5.1m and SAR 267m in FY2022 to FY2025, SAR 263m in 9M 2025 and SAR 8.6m in 9M 2026. Calculated
+  EBITDA excluding them (we calculate): SAR 1,109m, SAR 1,304m, SAR 1,409m, SAR 1,277m, SAR 974m and SAR 1,100m. The filings print neither the zakat effect
+  nor the minority share of these items, so net profit is kept as reported.'
+- 'Expected credit losses are treated as normal operations and stay in calculated EBITDA: SAR 83.3m, SAR 190m, SAR 322m and SAR 316m in FY2022 to FY2025,
+  SAR 235m in 9M 2025 and SAR 59.3m in 9M 2026. Calculated EBITDA before them and excluding identified one-offs (we calculate): SAR 1,192m, SAR 1,493m, SAR
+  1,731m, SAR 1,592m, SAR 1,209m and SAR 1,160m. Receivables more than 360 days overdue were SAR 804m at 30 September 2026, against an allowance of SAR
+  632m on all receivables. SAR 189m at end-2025 is due from the landlord of Jeddah Park.'
+- 'Free cash flow is operating cash flow less capital expenditure and spending on investment property, before deducting lease cash flows classified in financing.
+  Interest is also paid in financing: SAR 403m, SAR 564m, SAR 638m and SAR 925m in FY2022 to FY2025, SAR 722m in 9M 2025 and SAR 940m in 9M 2026. Free cash
+  flow after interest and after lease cash flows classified in financing was SAR -349m, SAR -413m, SAR -1,627m, SAR -1,039m, SAR -431m and SAR -2,287m (we
+  calculate).'
+- 'Lease cash flows classified in financing were SAR 252m, SAR 226m, SAR 306m and SAR 330m in FY2022 to FY2025, SAR 209m in 9M 2025 and SAR 275m in 9M 2026.
+  Free cash flow after deducting them: SAR 53.9m, SAR 151m, SAR -989m, SAR -114m, SAR 291m and SAR -1,347m. They include instalments on the franchise right:
+  SAR 33.8m in FY2025 and SAR 42.7m in 9M 2026; the 9M 2025 part is not disclosed.'
+- 'VAT on capital spending is a separate line in investing cash flow and is outside free cash flow: SAR -284m in FY2024, SAR +88.7m in FY2025, SAR +135m
+  in 9M 2025 and SAR +115m in 9M 2026.'
+- Property sales. Proceeds were SAR 231m in FY2022, SAR 645m in FY2023, SAR 300m in FY2025 and SAR 271m in 9M 2025, all in investing cash flow and outside
+  free cash flow. The third-quarter 2026 interim labels the SAR 271m as a disposal of fund units; the 2025 interim shows it as property sales, and the fund
+  units were still held at that date.
+- 'Finance costs charged were SAR 249m, SAR 364m, SAR 707m and SAR 738m in FY2022 to FY2025, SAR 529m in 9M 2025 and SAR 585m in 9M 2026. A further SAR
+  224m, SAR 384.5m, SAR 373m, SAR 449m, SAR 326m and SAR 373m was capitalised into projects. The 2024 annual printed SAR 470.5m for that year; the 2025
+  annual shows SAR 373m. Losses on rescheduled related-party receivables are inside finance costs: SAR 53.6m in FY2024 and SAR 13.7m in FY2025 and 9M 2025.'
+- Profit-rate swaps. The funds that finance the new malls hold swaps on SAR 2.7bn and SAR 187m of loans, not treated as hedges. Their fair-value gain of
+  SAR 93.0m in 9M 2026 is netted inside finance costs, so it is not in calculated EBITDA. Without it finance costs were SAR 678m against SAR 529m.
+- Net debt / EBITDA needs care. Calculated EBITDA is after expected credit losses and includes the SAR 250m insurance claim in FY2025; on calculated EBITDA
+  excluding identified one-offs the FY2025 ratio would be 11.9x instead of 9.9x (we calculate). Nine-month ratios are annualised. Part of the debt finances
+  malls that do not yet earn a full rent.
+- Franchise payable. The company bought a ten-year franchise right in 2025 against instalments in euro. The payable (SAR 268m at 30 September 2025, SAR
+  261m at end-2025, SAR 224m at 30 September 2026) is in neither borrowings nor lease liabilities here. Net debt including it would be SAR 15,447m, SAR
+  15,487m and SAR 17,453m, or 11.8x annualised EBITDA at the last date (we calculate).
+- 'The company''s own net debt is total liabilities less cash: SAR 19,006m at 30 September 2026, 1.15 times equity. The net debt used here is borrowings
+  and lease liabilities less cash.'
+- Cash was SAR 4,294m at end-2025 and SAR 1,141m at 30 September 2026, after the early redemption of the USD 875m sukuk. No document consulted says why
+  the cash was held at year-end. No escrow accounts are mentioned; SAR 1.4m held with the market maker and SAR 53.5m of guarantee margins at end-2025 are
+  outside cash.
+- 'Operating cash flow of FY2022 is SAR 819m here and was SAR 872m in the first filing: SAR 52.8m spent on development properties was moved from investing
+  to operating in the 2023 annual, whose notes do not mention it. From FY2023 this spending is in investing cash flow (SAR 7.8m in FY2023, SAR 0.2m in FY2024)
+  and is counted in property spending. The Buraydah plot held for resale is carried at a cost of SAR 354m.'
+- Other re-presentations. SAR 9.8m of FY2022 general expenses moved to cost of revenue. Operating cash flow of FY2023 was first SAR 1,384m (+0.5%). In FY2024
+  SAR 2.4m of deposit income moved from other operating income to finance income. Earnings per share of 9M 2025 changed from SAR 2.51 to SAR 2.31 for the
+  bonus shares.
+- Covenants. The 2025 annual reports no non-compliance with any covenant. At 30 September 2026 the covenants of the main bank facility were met, and those
+  of the project fund loans (SAR 3,114m, without recourse to the Group) did not apply yet. At end-2023 the filings described a liquidity crunch and a waived
+  instalment; the loans were refinanced in February 2024.
+- 'Related parties. Income from related parties was SAR 399m, SAR 523m, SAR 416m and SAR 295m in FY2022 to FY2025 and fell to SAR 86.7m in 9M 2026 from
+  SAR 269m, partly because Cenomi Retail is no longer a related party. Lynx Contracting, controlled by the same shareholders, builds all projects: SAR 1,625m
+  of work in 2025 and SAR 1,503m in 9M 2026.'
+- Mall of Dhahran. The filings date the court order that ended the lease differently. The landlord claims SAR 103m of rent, SAR 523m of shop revenue and
+  SAR 162m for excess area. No provision is booked. The 2025 audit report and the third-quarter 2026 review report draw attention to the claims.
+- Audit. KPMG signed until FY2024 and EY from FY2025, all unmodified. KPMG drew attention in FY2022 to the change to fair value and to the change of reporting
+  period.
+- Zakat of 9M 2026 (SAR 27.9m) is after a SAR 9.1m release for prior periods. It is below operating income and is not a one-off in EBITDA.
+- Projects. Commitments for malls under construction were SAR 4,377m at end-2024, SAR 4,252m at end-2025 and SAR 2,475m at 30 September 2026. The interim
+  says major works on one project are complete and tenants are fitting out; it does not name the project.
+- Sources. The company has been listed since 22 May 2019. Nearly all statement pages are scanned images; they were read by text recognition, cross-added
+  and checked by eye where a digit was unclear. Results announcements before November 2024 were not available. White land fees and the Riyadh rent freeze
+  are not mentioned in any filing.

@@ -1,0 +1,405 @@
+# Evidence from Al-Jouf Agricultural Development Company filings. Facts only; page = physical PDF page; amounts in SAR m (the filings print SAR) unless a unit says otherwise.
+# No usable XBRL (only a mislabelled 2023 Q3 rendering), so every figure is read from the PDFs; the FY2025 cash-flow statement and the 2025 Q3 interim are scanned and were read by OCR.
+ticker: '6070'
+company: 'Al-Jouf Agricultural Development Company'
+perimeter_changes:
+- event: 'Harvest Seeds Company formed as a 100% subsidiary (capital SAR 200,000); not yet operating'
+  type: 'new_subsidiary'
+  date: '2025-07-17'
+  consideration: 0.2
+  revenue_contribution: 0.0
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: 'FY2025'
+  unit: 'SAR m'
+  source: '6070_ALJOUF/2025_Annual_filed2026-03-08.pdf'
+  page: 11
+  quote: 'on 17 July 2025 with a share capital of SAR 200,000 and wholly owned by the Company. The subsidiary has not'
+  note: 'FY2025 is the first year of consolidated statements; the subsidiary adds no revenue. No acquisitions, disposals or discontinued operations in FY2022-9M2026.'
+- event: '8.6% stake in Rakhaa Agricultural Investment and Development (Egypt) recognised at fair value through profit or loss'
+  type: 'acquisition'
+  date: '2023'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: 9.019
+  pro_forma_revenue: null
+  period: 'FY2023'
+  unit: 'SAR m'
+  source: '6070_ALJOUF/2023_Annual_filed2024-04-01.pdf'
+  page: 10
+  quote: 'Gains on investments at fair value through profit or loss      9            9,019,000'
+  note: 'An investment at FVTPL, not consolidated (no perimeter step). Fair value 11.126 at end-2025 (gain 2.107 in FY2025, FY2025 annual p.26). TADCO (6040, same sector) holds 21.61% of Rakhaa as an associate.'
+segments:
+- period: 'FY2022'
+  segment: 'Agricultural activity - plants'
+  basis: 'operating'
+  revenue: 156.7
+  profit: 2.04
+  unit: 'SAR m'
+  source: '6070_ALJOUF/2023_Annual_filed2024-04-01.pdf'
+  page: 43
+  note: 'Profit is segment net profit. Manufacturing 185.29 revenue, 49.02 net profit.'
+- period: 'FY2023'
+  segment: 'Agricultural activity - plants'
+  basis: 'operating'
+  revenue: 191.28
+  profit: 10.63
+  unit: 'SAR m'
+  source: '6070_ALJOUF/2023_Annual_filed2024-04-01.pdf'
+  page: 42
+  note: 'Manufacturing 235.15 revenue, 42.32 net profit; "Others" 9.019 (Rakhaa fair-value gain).'
+- period: 'FY2024'
+  segment: 'Agricultural activity - plants'
+  basis: 'operating'
+  revenue: 83.19
+  profit: -27.4
+  unit: 'SAR m'
+  source: '6070_ALJOUF/2025_Annual_filed2026-03-08.pdf'
+  page: 38
+  note: 'Manufacturing 499.60 revenue, 102.71 net profit.'
+- period: 'FY2025'
+  segment: 'Agricultural activity - plants'
+  basis: 'operating'
+  revenue: 134.83
+  profit: -25.29
+  unit: 'SAR m'
+  source: '6070_ALJOUF/2025_Annual_filed2026-03-08.pdf'
+  page: 38
+  note: 'Manufacturing 577.40 revenue, 106.55 net profit. Cost of sales by activity (note 21, p.31) agricultural 125.7 (95.0), industrial 380.8 (311.1).'
+- period: '9M2025'
+  segment: 'Agricultural activity - plants'
+  basis: 'operating'
+  revenue: 72.87
+  profit: -18.35
+  unit: 'SAR m'
+  source: '6070_ALJOUF/2026_Q3_filed2026-11-15.pdf'
+  page: 16
+  note: 'Manufacturing 430.68 revenue, 91.35 net profit.'
+- period: '9M2026'
+  segment: 'Agricultural activity - plants'
+  basis: 'operating'
+  revenue: 75.87
+  profit: -19.27
+  unit: 'SAR m'
+  source: '6070_ALJOUF/2026_Q3_filed2026-11-15.pdf'
+  page: 16
+  note: 'Manufacturing 446.13 revenue, 40.24 net profit. All revenue is earned in Saudi Arabia.'
+- period: '9M2026'
+  segment: 'Revenue by region (Central, Eastern, Northern, Southern, Western)'
+  basis: 'geographic'
+  revenue: 521.99
+  profit: null
+  unit: 'SAR m'
+  source: '6070_ALJOUF/2026_Q3_filed2026-11-15.pdf'
+  page: 14
+  note: 'Central 140.2 (161.6), Eastern 67.7 (56.2), Northern 118.9 (117.0), Southern 60.0 (60.1), Western 135.1 (108.8); 9M2025 in brackets.'
+revenue_drivers:
+- period: 'FY2023'
+  driver: 'Olive harvest split between two periods'
+  value: 33.6
+  unit: 'thousand tonnes'
+  source: '6070_ALJOUF/2023_Annual_filed2024-04-01.pdf'
+  page: 28
+  quote: 'the olive harvest took place during this year in two periods, the first period during the year 2023 with a production of 33.6 thousand tons'
+  note: 'Second period on 31 January 2024 with 11.4 thousand tonnes; the 2022 harvest fell wholly in 2022. The only volume the filings give.'
+- period: 'FY2024'
+  driver: 'French-fries (frozen potato) factory started production; SAR 170m transferred to property, plant and equipment'
+  value: 170.06
+  unit: 'SAR m'
+  source: '6070_ALJOUF/2024_Q3_filed2024-11-18.pdf'
+  page: 9
+  quote: 'period, the French fries factory has commenced operations, and SAR 170 million has been'
+  note: 'The 2024 Q2 interim (p.9) first reported the start, with SAR 165.4m transferred. Funded by a SAR 186m Agricultural Development Fund loan (7 February 2022; FY2025 annual p.29). Capacity and output are not disclosed.'
+- period: 'FY2024'
+  driver: 'Inventory written down to net realisable value (wheat and raw materials) because selling prices fell'
+  value: 20.756
+  unit: 'SAR m'
+  source: '6070_ALJOUF/2024_Annual_filed2025-03-09.pdf'
+  page: 9
+  quote: 'Impairment of inventory due to the value decreased                           20,756,457'
+  note: 'In cost of sales; FY2025 2.4 "due to a decline in selling prices (2024: SAR 20.8 million)" (FY2025 annual p.31). Not a one-off (inventory write-down).'
+- period: 'FY2025'
+  driver: 'Revenue by activity (agricultural and industrial sales)'
+  value: 712.23
+  unit: 'SAR m'
+  source: '6070_ALJOUF/2025_Annual_filed2026-03-08.pdf'
+  page: 31
+  quote: null
+  note: 'Agricultural 134.83 (83.19), industrial 577.40 (499.60). Related-party sales to Abdullah Al-Othaim Markets 27.5 in FY2023 (24.5 FY2022, FY2023 annual p.42) and 12.37 in 9M2026 (2026 Q3 p.15).'
+- period: '9M2026'
+  driver: 'Expansion of the French-fries plant completed; trial operations started on 30 September 2026'
+  value: 101.1
+  unit: 'SAR m'
+  source: '6070_ALJOUF/2026_Q3_filed2026-11-15.pdf'
+  page: 11
+  quote: 'The projects were completed, and trial operations started on 30 September 2026.'
+  note: 'Projects under construction 101.1 for the expansion (63.38 at end-2025, 11.6 at end-2024); internal projects 33.4 expected in Q4 2026; liquid-fuel displacement 5.1 expected in Q4 2027. ADF supplementary loan 81.9 (8 October 2025) for the expansion.'
+- period: '9M2026'
+  driver: 'Seasonality of planting and harvest (potatoes, sweet potatoes, dates, olives); biological assets 53.2 to 126.1'
+  value: 126.12
+  unit: 'SAR m'
+  source: '6070_ALJOUF/2026_Q3_filed2026-11-15.pdf'
+  page: 9
+  quote: 'Cost of sales and gross margin in any interim period may therefore not be representative of the results expected for the full financial year'
+  note: 'Olive 86.46, potato 26.68, wheat 1.82, other 11.16 at 30 September 2026 (p.13). The interim gives no other reason for the lower gross margin.'
+one_offs:
+- period: 'FY2022'
+  item: 'Gain on disposal of property, plant and equipment [O-6070-01]'
+  amount: 0.570272
+  unit: 'SAR m'
+  pnl_line: 'Other revenue, net'
+  recurring: false
+  source: '6070_ALJOUF/2022_Annual_filed2023-03-12.pdf'
+  page: 37
+  quote: 'Gain on disposal of property, plant, and equipment                            570,272'
+- period: 'FY2023'
+  item: 'Gain on investments at FVTPL (first recognition of Rakhaa) [O-6070-02]'
+  amount: 9.019
+  unit: 'SAR m'
+  pnl_line: 'Gains on investments at fair value through profit or loss'
+  recurring: false
+  source: '6070_ALJOUF/2023_Annual_filed2024-04-01.pdf'
+  page: 10
+  quote: 'Gains on investments at fair value through profit or loss      9            9,019,000'
+- period: 'FY2023'
+  item: 'Gain on disposal of property, plant and equipment [O-6070-03]'
+  amount: 0.049971
+  unit: 'SAR m'
+  pnl_line: 'Other revenue, net (cash-flow adjustment)'
+  recurring: false
+  source: '6070_ALJOUF/2023_Annual_filed2024-04-01.pdf'
+  page: 13
+  quote: 'Gain on disposal of property, plant and equipment                                (49,971)       (570,272)'
+- period: 'FY2024'
+  item: 'Reversal of credit balances no longer required [O-6070-04]'
+  amount: 2.119561
+  unit: 'SAR m'
+  pnl_line: 'Other revenue, net'
+  recurring: false
+  source: '6070_ALJOUF/2024_Annual_filed2025-03-09.pdf'
+  page: 32
+  quote: 'Reverse of credit balances no longer required                                 2,119,561'
+- period: 'FY2024'
+  item: 'Investment in Al-Jouf Agricultural Cooperative (JOOD) expensed through the FVTPL line [O-6070-05]'
+  amount: 0.2
+  unit: 'SAR m'
+  pnl_line: '(Loss) / gains on investments at FVTPL'
+  recurring: false
+  source: '6070_ALJOUF/2024_Annual_filed2025-03-09.pdf'
+  page: 7
+  quote: '(Loss) / Gains on investments at fair value through profit or loss     8        )200,000('
+  note: 'FY2025 annual p.26 says the company does not expect to recover the amount.'
+- period: 'FY2024'
+  item: 'Gain on disposal of property, plant and equipment [O-6070-06]'
+  amount: 0.001306
+  unit: 'SAR m'
+  pnl_line: 'Other revenue, net (cash-flow adjustment)'
+  recurring: false
+  source: '6070_ALJOUF/2025_Annual_filed2026-03-08.pdf'
+  page: 9
+  quote: 'Gain on disposal of property, plant and equipment (672,055) (1,306)'
+- period: 'FY2025'
+  item: 'Net loss on investments at FVTPL (E Green Global -2.72, Rakhaa +2.11) [O-6070-07]'
+  amount: 0.615215
+  unit: 'SAR m'
+  pnl_line: '(Loss) on investments at FVTPL'
+  recurring: false
+  source: '6070_ALJOUF/2025_Annual_filed2026-03-08.pdf'
+  page: 7
+  quote: '(loss) on investments at fair value through profit or loss                                 (615,215)'
+- period: 'FY2025'
+  item: 'Gain on disposal of property, plant and equipment [O-6070-08]'
+  amount: 0.672055
+  unit: 'SAR m'
+  pnl_line: 'Other revenue, net (cash-flow adjustment)'
+  recurring: false
+  source: '6070_ALJOUF/2025_Annual_filed2026-03-08.pdf'
+  page: 9
+  quote: 'Gain on disposal of property, plant and equipment (672,055) (1,306)'
+- period: '9M2025'
+  item: 'Loss on change in fair value of investments at FVTPL [O-6070-09]'
+  amount: 2.913106
+  unit: 'SAR m'
+  pnl_line: 'Changes in fair value for investments'
+  recurring: false
+  source: '6070_ALJOUF/2026_Q3_filed2026-11-15.pdf'
+  page: 7
+  quote: 'Changes in fair value for investments                                     (731,758)          2,913,106'
+- period: '9M2025'
+  item: 'Gain on disposal of property, plant and equipment [O-6070-10]'
+  amount: 0.664861
+  unit: 'SAR m'
+  pnl_line: 'Other income (cash-flow adjustment)'
+  recurring: false
+  source: '6070_ALJOUF/2026_Q3_filed2026-11-15.pdf'
+  page: 7
+  quote: 'Loss /(gain) on disposal of property plant and equipment                      (528)           (664,861)'
+- period: '9M2026'
+  item: 'Gain on change in fair value of investments at FVTPL [O-6070-11]'
+  amount: 0.731758
+  unit: 'SAR m'
+  pnl_line: 'Changes in fair value for investments'
+  recurring: false
+  source: '6070_ALJOUF/2026_Q3_filed2026-11-15.pdf'
+  page: 5
+  quote: 'Changes in fair value for investments                                                    986,158            133,356            731,758'
+- period: '9M2026'
+  item: 'Gain on termination of lease contracts [O-6070-12]'
+  amount: 0.017639
+  unit: 'SAR m'
+  pnl_line: 'Not named (cash-flow adjustment)'
+  recurring: false
+  source: '6070_ALJOUF/2026_Q3_filed2026-11-15.pdf'
+  page: 7
+  quote: 'Gain on termination of lease contracts                                     (17,639)'
+- period: '9M2026'
+  item: 'Gain on disposal of property, plant and equipment [O-6070-13]'
+  amount: 0.000528
+  unit: 'SAR m'
+  pnl_line: 'Other income (cash-flow adjustment)'
+  recurring: false
+  source: '6070_ALJOUF/2026_Q3_filed2026-11-15.pdf'
+  page: 7
+  quote: 'Loss /(gain) on disposal of property plant and equipment                      (528)           (664,861)'
+restatements:
+- period_restated: 'FY2022'
+  item: 'Capital spending (CAPEX): capitalised finance charges taken out of investing cash flow'
+  from: 151.775
+  to: 149.66
+  unit: 'SAR m'
+  reason: 'The FY2023 annual comparative shows additions to projects under construction net of 2.11 of capitalised finance charges, which it treats as non-cash (FY2022 annual: 151.775)'
+  source: '6070_ALJOUF/2023_Annual_filed2024-04-01.pdf'
+  page: 13
+  quote: null
+- period_restated: 'FY2024'
+  item: 'Net cash from operating activities re-presented (finance charges paid moved to financing)'
+  from: 121.337652
+  to: 125.498486
+  unit: 'SAR m'
+  reason: 'The FY2024 annual deducted 4.16 of finance charges paid inside operating cash flow; the FY2025 annual comparative shows them outside it. FY2022 and FY2023 CFO stay after finance charges paid (0.487 and 0.505).'
+  source: '6070_ALJOUF/2025_Annual_filed2026-03-08.pdf'
+  page: 9
+  quote: 'Net cash generated from operating activities 75,924,479 125,498,486'
+  note: 'First reported in the FY2024 annual p.9 (Finance charges paid (4,160,834); net cash from operating activities 121,337,652). Revenue and profit unchanged.'
+- period_restated: 'FY2022'
+  item: 'Other revenue relabelled; tree-impairment reversal shown separately'
+  from: null
+  to: 3.232523
+  unit: 'SAR m'
+  reason: 'The FY2023 annual comparative shows a 3,232,523 reversal of tree impairment inside FY2022 other revenue (the FY2022 annual showed "miscellaneous revenue and compensation" 3,040,852); total other revenue unchanged at 1,154,907'
+  source: '6070_ALJOUF/2023_Annual_filed2024-04-01.pdf'
+  page: 37
+  quote: 'Reverse to impairment in value of fruitful and non-fruitful trees'
+  note: 'Stage B moved it into IMPAIR_CF for FY2022 (override, -0.239474), consistent with FY2023.'
+significant_events:
+- date: '2022-02-07'
+  event: 'Agricultural Development Fund loan of SAR 186m for the French-fries plant, repayable 2025-2034; supplementary loans of 17.4 (7 November 2024) and 81.9 (8 October 2025)'
+  financial_effect: 186.0
+  source: '6070_ALJOUF/2025_Annual_filed2026-03-08.pdf'
+  page: 29
+  quote: null
+  note: 'SIDF loan 50 (1 August 2023) repaid in 2025; new SIDF loan 80 (31 October 2025); BSF facility 160 (2 January 2025) for letters of credit and the frozen-potato expansion. Long-term loans 350.0 at 30 September 2026 (2026 Q3 p.13).'
+- date: '2025-03-10'
+  event: 'Subscription to convertible bonds of E Green Global (South Korea), SAR 15m in three tranches; 11.2 subscribed by 30 September 2026, fair value 8.48'
+  financial_effect: 11.2
+  source: '6070_ALJOUF/2026_Q3_filed2026-11-15.pdf'
+  page: 11
+  quote: 'On 10 March 2025, Al Jouf Agricultural Development Company entered into a subscription agreement'
+- date: '2026'
+  event: 'Binding agreement for Almunajem Foods to subscribe for 4.5 million new shares at SAR 52.5 (SAR 236.25m); pending approvals'
+  financial_effect: 236.25
+  source: '6070_ALJOUF/2026_Q3_filed2026-11-15.pdf'
+  page: 13
+  quote: 'entered into a binding subscription agreement with Almunajem Foods Company to subscribe for 4.5 million new ordinary shares'
+  note: 'Value is 4.5m x 52.5 (we calculate). Almunajem is in the Staples sector, not this one. Capital SAR 300m (30m shares) at 30 September 2026.'
+- date: '2026-02-25'
+  event: 'Interim dividends of SAR 10.5m (25 February 2026), SAR 21m (14 August 2025) and SAR 15m (25 February 2025)'
+  financial_effect: 10.5
+  source: '6070_ALJOUF/2026_Q3_filed2026-11-15.pdf'
+  page: 13
+  quote: 'approved interim dividends of SR 10.5 million which were substantially paid on 9 April 2026.'
+  note: 'Dividends paid 35.08 (FY2025) and 36.39 (FY2024) (FY2025 annual p.9).'
+audit_opinion:
+- period: 'FY2022'
+  opinion: 'Unmodified (Al-Bassam & Co., PKF)'
+  emphasis_of_matter: 'None; key audit matters only'
+  source: '6070_ALJOUF/2022_Annual_filed2023-03-12.pdf'
+  page: 3
+- period: 'FY2023'
+  opinion: 'Unmodified (Ibrahim Ahmed Al-Bassam & Co., PKF)'
+  emphasis_of_matter: 'None; key audit matters only'
+  source: '6070_ALJOUF/2023_Annual_filed2024-04-01.pdf'
+  page: 3
+- period: 'FY2024'
+  opinion: 'Unmodified (Dr. Mohamed Al-Amri & Co., BDO)'
+  emphasis_of_matter: 'None; key audit matters include inventory'
+  source: '6070_ALJOUF/2024_Annual_filed2025-03-09.pdf'
+  page: 3
+- period: 'FY2025'
+  opinion: 'Unmodified (Dr. Mohammed Al-Amri & Co., BDO)'
+  emphasis_of_matter: 'None; key audit matters include inventory'
+  source: '6070_ALJOUF/2025_Annual_filed2026-03-08.pdf'
+  page: 3
+- period: '9M2026'
+  opinion: 'Unmodified review conclusion'
+  emphasis_of_matter: 'None'
+  source: '6070_ALJOUF/2026_Q3_filed2026-11-15.pdf'
+  page: 3
+kpis_in_filings:
+- period: 'FY2023'
+  kpi: 'Olive production (two harvest periods)'
+  value: 45.0
+  unit: 'thousand tonnes'
+  source: '6070_ALJOUF/2023_Annual_filed2024-04-01.pdf'
+  page: 28
+  note: '33.6 in 2023 plus 11.4 on 31 January 2024 (we add). No other volumes, capacity or utilisation figures are printed in FY2022-9M2026.'
+- period: 'FY2025'
+  kpi: 'Depreciation allocated to biological assets (capitalised into crops)'
+  value: 4.413
+  unit: 'SAR m'
+  source: '6070_ALJOUF/2025_Annual_filed2026-03-08.pdf'
+  page: 24
+  note: '9.209 in FY2024; 8.44 in FY2023 and 1.99 in FY2022 (FY2023 annual p.28).'
+special_extractions:
+- item: 'Finance charges paid in operating cash flow (basis break)'
+  period: 'FY2022-FY2023'
+  amount: null
+  unit: 'SAR m'
+  source: '6070_ALJOUF/2023_Annual_filed2024-04-01.pdf'
+  page: 13
+  quote: null
+  note: 'CFO is after finance charges paid of 0.487 (FY2022) and 0.505 (FY2023); from FY2024 they are in financing (4.16 in FY2024, which the FY2024 annual still deducted in CFO and the FY2025 annual re-presented; 10.81 9M2025 and 10.86 9M2026, 2026 Q3 p.7).'
+- item: 'Lease payments'
+  period: 'FY2022-9M2026'
+  amount: null
+  unit: 'SAR m'
+  source: '6070_ALJOUF/2025_Annual_filed2026-03-08.pdf'
+  page: 9
+  quote: null
+  note: '0.67 (FY2022), 2.17 (FY2023), 3.25 (FY2024), 3.28 (FY2025), 2.70 (9M2025), 2.94 (9M2026); below 5% of CFO in every full year (FY2023 annual p.13; FY2025 annual p.9; 2026 Q3 p.7).'
+- item: 'Selling expenses by nature (FY2025)'
+  period: 'FY2025'
+  amount: 69.0
+  unit: 'SAR m'
+  source: '6070_ALJOUF/2025_Annual_filed2026-03-08.pdf'
+  page: 32
+  quote: null
+  note: 'Shipping 20.96 (13.96), rentals and storage 10.55 (1.58), advertising 7.06 (6.38), expected credit losses 1.62 (1.75). G&A salaries 21.70 (19.03) (p.32). Finance cost 11.40 = loan interest 9.46, lease interest 0.39, guarantees and actuarial 1.55, after capitalising 3.25 (p.32).'
+- item: '9M2025 combined provision reversal for inventory and biological assets'
+  period: '9M2025'
+  amount: 4.486
+  unit: 'SAR m'
+  source: '6070_ALJOUF/2025_Q3_filed2025-11-11.pdf'
+  page: 7
+  quote: null
+  note: 'One combined line in the scanned 2025 Q3 cash flow (OCR); cannot be split, so it is left out of IMPAIR_CF (g7 decision).'
+open_questions:
+- question: 'The FY2022 reversal of tree impairment (3.23) appears only in the FY2023 annual comparative and the PP&E note; the FY2022 annual labelled the credit "miscellaneous revenue and compensation". Stage B moved it into IMPAIR_CF (override) for consistency with FY2023; the lead may prefer the stage A treatment.'
+  source: '6070_ALJOUF/2023_Annual_filed2024-04-01.pdf'
+  page: 37
+- question: 'The filings give no revenue, volume or capacity for the French-fries factory, so its contribution in FY2024 and FY2025 cannot be separated from the rest of the manufacturing segment.'
+  source: '6070_ALJOUF/2025_Annual_filed2026-03-08.pdf'
+  page: 38
+- question: 'The 2026 Q3 interim gives no reason for the fall in gross margin and manufacturing profit in 9M2026 beyond the general seasonality note.'
+  source: '6070_ALJOUF/2026_Q3_filed2026-11-15.pdf'
+  page: 9

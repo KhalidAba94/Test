@@ -1,0 +1,142 @@
+{
+ "_comment": "Lenders and investment holdings: metric -> XBRL sections and candidate labels in priority order.",
+ "PBT": {
+  "sections": [
+   "300400",
+   "300300",
+   "300200"
+  ],
+  "labels": [
+   "Profit (loss) before zakat and income tax from continuing operations",
+   "Profit (loss) before zakat and income tax"
+  ]
+ },
+ "ZAKAT_TAX": {
+  "sections": [
+   "300400",
+   "300300",
+   "300200"
+  ],
+  "labels": [
+   "Income taxes and zakat",
+   "Zakat expenses on continuing operations for period",
+   "Income tax on continuing operations for period"
+  ],
+  "sum": true
+ },
+ "NI": {
+  "sections": [
+   "300400",
+   "300300",
+   "300200"
+  ],
+  "labels": [
+   "Profit (loss) for period",
+   "Profit (loss) for the period"
+  ]
+ },
+ "NI_ATTR": {
+  "sections": [
+   "300400",
+   "300300",
+   "300200"
+  ],
+  "labels": [
+   "Profit (loss), attributable to equity holders of parent company"
+  ]
+ },
+ "NI_NCI": {
+  "sections": [
+   "300400",
+   "300300",
+   "300200"
+  ],
+  "labels": [
+   "Profit (loss), attributable to non-controlling interests"
+  ]
+ },
+ "CFO": {
+  "sections": [
+   "300700",
+   "300400"
+  ],
+  "labels": [
+   "Net cash flows from (used in) operating activities"
+  ]
+ },
+ "TE": {
+  "sections": [
+   "300100"
+  ],
+  "labels": [
+   "Total equity"
+  ]
+ },
+ "EQ_ATTR": {
+  "sections": [
+   "300100"
+  ],
+  "labels": [
+   "Equity attributable to owners of parent"
+  ]
+ },
+ "TA": {
+  "sections": [
+   "300100"
+  ],
+  "labels": [
+   "Total assets"
+  ]
+ },
+ "CASH": {
+  "sections": [
+   "300100"
+  ],
+  "labels": [
+   "Cash and cash equivalents",
+   "Bank balances and cash"
+  ]
+ },
+ "_balance_sections": [
+  "300100"
+ ],
+ "SCI_GROSS": {
+  "sections": [
+   "300400",
+   "300300",
+   "300200"
+  ],
+  "labels": [
+   "Special commission income/ gross financing and investment income",
+   "Finance income",
+   "Income from Islamic Financing Contracts"
+  ]
+ },
+ "SCE": {
+  "sections": [
+   "300400",
+   "300300",
+   "300200"
+  ],
+  "labels": [
+   "Special commission expenses",
+   "Finance costs"
+  ]
+ },
+ "DEBT": {
+  "sections": [
+   "300100"
+  ],
+  "labels": [
+   "Debt securities, term loans, borrowings and sukuks in issue"
+  ]
+ },
+ "LOANS": {
+  "sections": [
+   "300100"
+  ],
+  "labels": [
+   "Loans,financing and advances net"
+  ]
+ }
+}

@@ -1,0 +1,235 @@
+ticker: '3003'
+headline: 'Revenue swung from SAR 431m (FY2022) to SAR 356m (FY2023), SAR 521m (FY2024) and SAR 520m (FY2025), then fell 19.5% to SAR 306m in 9M 2026; the
+  gross margin dropped to 25.9% and attributable profit fell 35.7% to SAR 62.2m. City has no borrowings: the balance sheet holds net cash of SAR 65.0m at
+  30 September 2026 plus SAR 345m of fund units, whose fair-value gains (SAR 16.5m in 9M 2026) are one-offs in our figures.'
+lfl_basis:
+  definition_used: 'Standard bridge on IFRS revenue (cement sales in Saudi Arabia). Perimeter, FX, hyperinflation and accounting steps are none identified:
+    the subsidiaries (Green Solutions, Naizak for Mining) add no external cement revenue, TerraFuel (29.4%) and Next Generation SCM (50%) are equity-accounted,
+    and the share-exchange offer for Umm Al-Qura Cement lapsed. The 9M comparison uses the re-presented 9M 2025 (promotions netted from sales), so both
+    9M periods are on the same basis; FY2025 and FY2024 both keep promotions in selling expenses. Organic growth therefore equals reported growth (-17.4%,
+    +46.1%, -0.2%, -19.5%); new capacity is not determinable.'
+  perimeter_changes:
+  - event: TerraFuel (29.4%, alternative fuels from waste)
+    date: '2023'
+    effect: equity-accounted; no revenue
+    source: 3003_CITY_CEMENT/2026_Q3_filed2026-11-10.pdf p.9
+  - event: Naizak for Mining (100%) and the Next Generation SCM joint venture (50%)
+    date: 2024-10
+    effect: no external revenue; joint venture equity-accounted
+    source: 3003_CITY_CEMENT/2025_Annual_filed2026-03-24.pdf p.12
+  - event: Share-exchange offer for all Umm Al-Qura Cement shares
+    date: 2024-10-24 to 2025-10-24
+    effect: lapsed without completion; no change
+    source: 3003_CITY_CEMENT/2025_Q3_filed2025-10-30.pdf p.18
+  capacity_changes:
+  - event: Tower for low-emission cementitious materials under construction (SAR 119.0m contracted, SAR 52.7m to spend at 30 September 2026)
+    date: FY2025-9M2026
+    effect: not yet in operation; no revenue (not determinable)
+    source: 3003_CITY_CEMENT/2026_Q3_filed2026-11-10.pdf p.17
+  fx_exposure: 'None: all sales are in Saudi Arabia in riyals, through distributors and individuals (FY2025 annual note 21).'
+  price_volume_support: Not determinable. The filings give no tonnes sold, capacity, utilisation or average prices; revenue is a single cement segment.
+  confidence: High for the perimeter, FX, hyperinflation and accounting steps; the price/volume split and new capacity are not determinable.
+  uncertain: 'Why revenue fell in FY2023 and 9M 2026 and rose in FY2024: the filings do not say whether volume or price moved.'
+price_volume:
+- period: 9M2026 vs 9M2025
+  text: Revenue fell SAR 74.0m (-19.5%) to SAR 306m on the net-of-promotions basis. No tonnes or prices are given, so the split between volume and price
+    is not determinable.
+  basis: disclosed amounts; split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 3003_CITY_CEMENT/2026_Q3_filed2026-11-10.pdf p.5, p.17
+  refs:
+  - 3003-9M2026-REV
+  - 3003-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: Revenue fell 17.4% to SAR 356m and gross profit to SAR 110m; gross margin 31.0% (33.7%). Our operating income fell to SAR 84.6m, operating margin
+      23.7%, and EBITDA to SAR 167m, EBITDA margin 46.9%. Bank-deposit income, which we keep in finance income, rose to SAR 11.0m (SAR 3.7m); fair-value
+      gains on fund units were SAR 6.3m (one-off). Attributable profit fell 28.7% to SAR 82.0m, net margin 23.0%, ROE 4.6%. Operating cash flow was SAR
+      105m and capex SAR 13.2m. The filings give no reason for the lower sales.
+    source: 3003_CITY_CEMENT/2023_Annual_filed2024-02-20.pdf p.8 (P&L), p.10 (cash flow), p.28 (FVTPL), p.33 (other income)
+    refs:
+    - 3003-FY2023-REV
+    - 3003-FY2023-GP
+    - 3003-FY2023-OPINC
+    - 3003-FY2023-EBITDA_C
+    - 3003-FY2023-FIN_INC
+    - 3003-FY2022-FIN_INC
+    - 3003-FY2023-NI_ATTR
+    - 3003-FY2023-CFO
+    - 3003-FY2023-CAPEX
+  - period: FY2024
+    driver: Revenue rose 46.1% to SAR 521m and gross profit 70.7% to SAR 189m; gross margin 36.2%. Our operating income was SAR 147m, operating margin 28.2%;
+      EBITDA SAR 238m, EBITDA margin 45.6%. Fund gains were SAR 8.7m (one-off) and deposit income SAR 12.2m. Attributable profit rose 75.8% to SAR 144m,
+      net margin 27.7%, ROE 8.1%. Operating cash flow rose to SAR 262m and capex to SAR 39.5m.
+    source: 3003_CITY_CEMENT/2024_Annual_filed2025-03-10.pdf p.9 (P&L), p.11 (cash flow), p.28, p.33; 3003_CITY_CEMENT/2025_Annual_filed2026-03-24.pdf p.8
+    refs:
+    - 3003-FY2024-REV
+    - 3003-FY2024-GP
+    - 3003-FY2024-OPINC
+    - 3003-FY2024-EBITDA_C
+    - 3003-FY2024-FIN_INC
+    - 3003-FY2024-NI_ATTR
+    - 3003-FY2024-CFO
+    - 3003-FY2024-CAPEX
+  - period: FY2025
+    driver: Revenue was flat at SAR 520m (-0.2%), but gross profit fell 13.1% to SAR 164m; gross margin 31.5%. Promotions and discount loyalty in selling
+      expenses rose to SAR 9.4m (SAR 6.8m). Our operating income was SAR 131m, operating margin 25.3%; EBITDA SAR 224m, EBITDA margin 43.1%. Depreciation
+      was SAR 92.6m; the longer useful lives applied from November 2025 cut it by SAR 5.9m. Fund gains rose to SAR 13.2m and a SAR 0.4m loss on PP&E sales
+      (both one-offs); deposit income was SAR 15.8m. Attributable profit fell 10.5% to SAR 129m, net margin 24.8%, ROE 7.1%. Operating cash flow was SAR
+      245m; capex rose to SAR 84.3m, partly for the low-emission cementitious materials tower.
+    source: 3003_CITY_CEMENT/2025_Annual_filed2026-03-24.pdf p.8 (P&L), p.10 (cash flow), p.19 (useful lives), p.30, p.34 (selling), p.35 (other income),
+      p.36 (commitments)
+    refs:
+    - 3003-FY2025-REV
+    - 3003-FY2025-GP
+    - 3003-FY2025-OPINC
+    - 3003-FY2025-EBITDA_C
+    - 3003-FY2025-DA_CF
+    - 3003-FY2025-FIN_INC
+    - 3003-FY2025-NI_ATTR
+    - 3003-FY2025-CFO
+    - 3003-FY2025-CAPEX
+  - period: 9M2026
+    driver: Revenue fell 19.5% to SAR 306m and gross profit 33.0% to SAR 79.2m; gross margin 25.9% (31.1%). Cost of sales includes a SAR 9.7m reduction
+      for Industrial Sector Competitiveness Program support on grid-connection projects, confirmed on 4 November 2026 and booked as an adjusting event (recurring
+      support in nature, not a one-off). Depreciation fell to SAR 55.6m (SAR 72.0m) after the useful-life change. Our operating income was SAR 72.0m, operating
+      margin 23.5%; EBITDA SAR 128m, EBITDA margin 41.7% (47.7%). Fund gains were SAR 16.5m (SAR 9.1m) and other income, net fell to SAR 5.3m (SAR 16.8m);
+      FX differences are not split and stay in operating income. Attributable profit fell 35.7% to SAR 62.2m, net margin 20.3%. Operating cash flow fell
+      to SAR 16.8m (SAR 142m) as inventories rose SAR 29.8m and receivables SAR 19.5m; capex was SAR 51.4m, so free cash flow was negative (n.m. growth).
+    source: 3003_CITY_CEMENT/2026_Q3_filed2026-11-10.pdf p.5 (P&L), p.7 (cash flow), p.17 (note 16), p.20 (government support)
+    refs:
+    - 3003-9M2026-REV
+    - 3003-9M2026-GP
+    - 3003-9M2025-GP
+    - 3003-9M2026-DA_CF
+    - 3003-9M2025-DA_CF
+    - 3003-9M2026-OPINC
+    - 3003-9M2026-EBITDA_C
+    - 3003-9M2026-NI_ATTR
+    - 3003-9M2026-CFO
+    - 3003-9M2026-CAPEX
+    - 3003-9M2026-FCF
+  one_offs:
+  - item: Gains on changes in fair value of investments at FVTPL (units in open local investment funds)
+    period: FY2022
+    amount_sar_m: 4.843
+    line: Separate line in the income statement (note 12)
+    source: 3003_CITY_CEMENT/2022_Annual_filed2023-03-20.pdf p.8, p.26
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Gain on sale of property, plant and equipment
+    period: FY2022
+    amount_sar_m: 0.463
+    line: Inside other income (cash-flow adjustment)
+    source: 3003_CITY_CEMENT/2022_Annual_filed2023-03-20.pdf p.10
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Gains on changes in fair value of investments at FVTPL (units in open local investment funds)
+    period: FY2023
+    amount_sar_m: 6.255
+    line: Separate line in the income statement (note 13)
+    source: 3003_CITY_CEMENT/2023_Annual_filed2024-02-20.pdf p.8, p.28
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Gains on changes in fair value of investments at FVTPL (units in open local investment funds)
+    period: FY2024
+    amount_sar_m: 8.735
+    line: Separate line in the income statement (note 13)
+    source: 3003_CITY_CEMENT/2024_Annual_filed2025-03-10.pdf p.9, p.28
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Gains on changes in fair value of investments at FVTPL (units in open local investment funds)
+    period: FY2025
+    amount_sar_m: 13.232
+    line: Separate line in the income statement (note 13)
+    source: 3003_CITY_CEMENT/2025_Annual_filed2026-03-24.pdf p.8, p.30
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Loss from sale of property, plant and equipment (loss)
+    period: FY2025
+    amount_sar_m: 0.374
+    line: Separate line in the income statement (note 6)
+    source: 3003_CITY_CEMENT/2025_Annual_filed2026-03-24.pdf p.8, p.10
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Gains on changes in fair value of investments at FVTPL (units in open local investment funds)
+    period: 9M2025
+    amount_sar_m: 9.071
+    line: Separate line in the income statement
+    source: 3003_CITY_CEMENT/2026_Q3_filed2026-11-10.pdf p.5
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Loss on disposal of property, plant and equipment (loss)
+    period: 9M2025
+    amount_sar_m: 0.374
+    line: Inside the income statement (cash-flow adjustment)
+    source: 3003_CITY_CEMENT/2026_Q3_filed2026-11-10.pdf p.7
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Gains on changes in fair value of investments at FVTPL (units in open local investment funds)
+    period: 9M2026
+    amount_sar_m: 16.492
+    line: Separate line in the income statement (note 9)
+    source: 3003_CITY_CEMENT/2026_Q3_filed2026-11-10.pdf p.5, p.16
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Gain on disposal of property, plant and equipment
+    period: 9M2026
+    amount_sar_m: 0.775
+    line: Inside other income, net (cash-flow adjustment)
+    source: 3003_CITY_CEMENT/2026_Q3_filed2026-11-10.pdf p.7
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+developments:
+- date: '2023'
+  category: strategy
+  text: Green Solutions (100%) took 29.4% of TerraFuel, a new company with Tadweer (51%) and Lichtenberg Middle East (19.6%, related party) to make alternative
+    fuel from waste; equity-accounted.
+  source: 3003_CITY_CEMENT/2026_Q3_filed2026-11-10.pdf p.9; 3003_CITY_CEMENT/2025_Annual_filed2026-03-24.pdf p.29
+- date: '2024-10-08'
+  category: strategy
+  text: Naizak for Mining (100%, set up 6 October 2024) signed a partnership with Next Generation SCM for a 50% joint venture to process natural raw materials;
+    City had lent it SAR 7.65m by 30 September 2026.
+  source: 3003_CITY_CEMENT/2025_Annual_filed2026-03-24.pdf p.12; 3003_CITY_CEMENT/2026_Q3_filed2026-11-10.pdf p.18
+- date: '2024-10-24'
+  category: M&A
+  text: City agreed to offer new City shares for all Umm Al-Qura Cement shares (announced 27 October 2024). The conditions, including CMA approval of the
+    offer document within one year, were not met and the agreement lapsed on 24 October 2025.
+  source: 3003_CITY_CEMENT/2025_Q3_filed2025-10-30.pdf p.18
+- date: 2025-11
+  category: operations
+  text: 'Useful lives of machinery and buildings lengthened to 40 years: depreciation SAR 5.9m lower in FY2025 and about SAR 35.2m a year lower in 2026-2028.'
+  source: 3003_CITY_CEMENT/2025_Annual_filed2026-03-24.pdf p.19
+- date: 2025-2026
+  category: capacity
+  text: 'Tower for low-emission cementitious materials under construction: SAR 119.0m contracted, SAR 52.7m still to spend at 30 September 2026.'
+  source: 3003_CITY_CEMENT/2026_Q3_filed2026-11-10.pdf p.17
+- date: '2026-11-04'
+  category: regulation
+  text: Ministry confirmed retrospective Industrial Sector Competitiveness Program support for April-September 2026 for grid-connection projects (SAR 9.7m,
+    in cost of sales).
+  source: 3003_CITY_CEMENT/2026_Q3_filed2026-11-10.pdf p.20
+what_it_means:
+  improved: City stays debt-free with net cash of SAR 65.0m at 30 September 2026 and SAR 345m of fund units outside cash, and FY2024-FY2025 revenue was
+    well above FY2022-FY2023.
+  weakened: 9M 2026 revenue fell 19.5% and the gross margin to 25.9%; attributable profit fell 35.7% and operating cash flow collapsed to SAR 16.8m as working
+    capital rose.
+  why: The filings do not split volume and price. Lower depreciation (useful-life change) and SAR 9.7m of grid-connection support cushioned 9M 2026, and
+    fund gains of SAR 16.5m (one-offs) are a growing part of profit.
+  uncertain: Whether the 9M 2026 fall is volume or price, whether the competitiveness-program support continues after September 2026, and what the low-emission
+    materials tower will add.
+confidence_overall: Medium
+data_notes:
+- Revenue (REV) held gross profit in the XBRL for every period; we corrected it to sales from the PDFs.
+- '9M 2025 revenue and gross profit are as re-presented in the 2026 Q3 interim (note 16): promotions and discounts moved from selling expenses to a deduction
+  from sales (revenue SAR 385.2m to SAR 379.9m; gross profit SAR 124.3m to SAR 118.3m; operating profit unchanged).'
+- 'Basis break: FY2025 (and earlier years) keep promotions and discount loyalty in selling expenses (SAR 9.4m in FY2025, SAR 6.8m in FY2024), while the
+  9M figures are net. No adjustment is made; FY2025 revenue on the 9M basis would be about SAR 9.4m lower (we calculate).'
+- FY2025 cash is the balance-sheet cash of SAR 13.8m; the SAR 146.0m short-term deposit is ST_DEP. Note 15 and the FY2025 cash flow count SAR 100.0m of
+  the deposit as a cash equivalent (cash and equivalents SAR 113.8m), the 2026 Q3 interim does not. Net debt (net cash SAR 158.6m) is the same either way.
+- FVTPL fund units (SAR 394.6m at end-2025, SAR 345.1m at 30 September 2026) are not in cash or ST_DEP, so our net cash understates liquidity. Their fair-value
+  gains are one-offs inside our operating income, not finance income (sector rule); EBITDA excluding one-offs we calculate as SAR 198m (FY2022), SAR 161m
+  (FY2023), SAR 229m (FY2024), SAR 211m (FY2025), SAR 173m (9M 2025) and SAR 110m (9M 2026), i.e. 40.6% of revenue in FY2025 and 36.1% in 9M 2026.
+- 'Finance income (FIN_INC) is bank-deposit income from the other-income note (SAR 3.7m, 11.0m, 12.2m, 15.8m for FY2022-FY2025). The 9M interims show only
+  other income, net, without a breakdown, so 9M FIN_INC is blank and 9M deposit income stays inside our operating income: a basis break between the FY and
+  9M operating margins.'
+- Finance cost is lease interest only (SAR 0.3m in 9M 2026); City has no borrowings (bank facilities of SAR 90.6m used only for SAR 40.6m of letters of
+  guarantee).
+- Operating cash flow is after zakat and end-of-service payments; there is no interest paid of note.
+- 'Depreciation basis break: the useful-life change from November 2025 lowers 9M 2026 depreciation by roughly SAR 26m against the old basis (we estimate
+  three quarters of the SAR 35.2m a year the company reports; reported depreciation fell SAR 16.4m); EBITDA is unaffected but gross profit, operating income
+  and net profit are higher than on the old basis.'
+- Expected credit loss charges are small (SAR 0.24m a year; SAR 0.18m in 9M 2026) and stay in operating income.
+- Primary statements of the FY2022 annual and of the 2026 Q3 interim are scanned images; figures were read by OCR and checked against totals.
+- No going-concern language; audit opinions unmodified (BDO) for FY2022-FY2025.

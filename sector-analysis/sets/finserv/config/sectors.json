@@ -1,0 +1,1429 @@
+{
+ "CapitalMarkets": {
+  "template": "corporate",
+  "top_line": "REV",
+  "top_line_name": "Revenue",
+  "profit": "NI_ATTR",
+  "table_metrics": [
+   "REV",
+   "OPINC",
+   "EBITDA_C",
+   "EBITDA_U",
+   "NI_ATTR",
+   "CFO",
+   "CAPEX",
+   "FCF",
+   "LEASE_PAY",
+   "FCF_AL",
+   "DEBT",
+   "LEASE_LIAB",
+   "CASH",
+   "NET_DEBT",
+   "TA",
+   "EQ_ATTR"
+  ],
+  "ratios": {
+   "EBITDA_M": [
+    "EBITDA_C",
+    "REV_M",
+    "EBITDA margin (calculated)"
+   ],
+   "EBITDA_M_U": [
+    "EBITDA_U",
+    "REV_M",
+    "EBITDA margin excl. identified one-offs"
+   ],
+   "OP_M": [
+    "OPINC",
+    "REV_M",
+    "Operating margin"
+   ],
+   "NET_M": [
+    "NI_ATTR",
+    "REV_M",
+    "Net margin (attributable)"
+   ],
+   "ROE": [
+    "NI_ATTR",
+    "avg:EQ_ATTR",
+    "Return on equity (attributable; YTD annualised)"
+   ],
+   "CAPEX_INT": [
+    "CAPEX",
+    "REV_M",
+    "Capex / revenue"
+   ],
+   "ND_EBITDA": [
+    "NET_DEBT",
+    "ann:EBITDA_C",
+    "Net debt / EBITDA (x; 9M EBITDA annualised)"
+   ]
+  },
+  "fy2021_balance_only": true,
+  "name": "Capital markets",
+  "slug": "capitalmarkets",
+  "archive": "FinServ_CAP",
+  "code": "CM",
+  "split_data": true,
+  "cite_audited": true,
+  "label_width": 70,
+  "classification_note": "Constituents = the two companies of the archive's Financial Services folder that run or serve the capital market. Saudi Tadawul Group owns the exchange, the clearing house and the depository. Derayah is a broker and asset manager listed in March 2025. Brokers owned by banks are inside the banks' accounts (Banks workbook). Derayah has a margin deposit with Saudi Tadawul Group's clearing house; no adjustment is made for it.",
+  "overview": [
+   [
+    "Revenue FY2025 (SAR m)",
+    "v",
+    "REV",
+    "F",
+    13,
+    "num"
+   ],
+   [
+    "Revenue growth FY2025",
+    "g",
+    "REV",
+    "F",
+    12,
+    "pct"
+   ],
+   [
+    "Revenue CAGR 2022–25",
+    "v",
+    "REV",
+    "G",
+    12,
+    "pct"
+   ],
+   [
+    "EBITDA margin FY2025",
+    "x",
+    "EBITDA_M",
+    "F",
+    12,
+    "pct"
+   ],
+   [
+    "Net profit FY2025 (SAR m)",
+    "v",
+    "NI_ATTR",
+    "F",
+    13,
+    "num"
+   ],
+   [
+    "Net profit growth FY2025",
+    "g",
+    "NI_ATTR",
+    "F",
+    12,
+    "pct"
+   ],
+   [
+    "ROE FY2025",
+    "x",
+    "ROE",
+    "F",
+    12,
+    "pct"
+   ],
+   [
+    "Free cash flow FY2025 (SAR m)",
+    "v",
+    "FCF",
+    "F",
+    13,
+    "num"
+   ],
+   [
+    "Net debt FY2025 (SAR m; minus = net cash)",
+    "v",
+    "NET_DEBT",
+    "F",
+    13,
+    "num"
+   ],
+   [
+    "Revenue growth 9M 2026",
+    "v",
+    "REV",
+    "K",
+    12,
+    "pct"
+   ],
+   [
+    "Net profit 9M 2026 (SAR m)",
+    "v",
+    "NI_ATTR",
+    "J",
+    13,
+    "num"
+   ],
+   [
+    "Net profit growth 9M 2026",
+    "v",
+    "NI_ATTR",
+    "K",
+    12,
+    "pct"
+   ]
+  ],
+  "constituents": {
+   "1111": {
+    "name": "Saudi Tadawul Group",
+    "sub_industry": "Exchange, clearing, depository and market data",
+    "short": "Tadawul Group",
+    "legal_name": "Saudi Tadawul Group Holding Company"
+   },
+   "4084": {
+    "name": "Derayah Financial",
+    "sub_industry": "Brokerage and asset management",
+    "short": "Derayah",
+    "legal_name": "Derayah Financial Company",
+    "no_figure_for": {
+     "9M2025": [
+      "TA"
+     ]
+    },
+    "growth_notes": {
+     "CFO|CAGR": {
+      "tag": "basis change",
+      "text": "Not like for like: in FY2022 purchases and sales of investments through profit or loss are in investing cash flow. In the FY2023 to FY2025 figures used here they are in operating cash flow, as the FY2024 report shows them. From FY2024 the lending fund is included."
+     },
+     "FCF|CAGR": {
+      "tag": "basis change",
+      "text": "Not like for like: operating cash flow changed presentation after FY2022, and the lending fund is included from FY2024 (see the data notes)."
+     },
+     "TA|CAGR": {
+      "tag": "basis change",
+      "text": "Not like for like: FY2022 is without the lending fund, FY2025 includes it (see the data notes)."
+     }
+    },
+    "coverage_note": "FY2022 and FY2023: audited statements from the company's investor-relations website (ir.derayah.com), not in the Drive archive. FY2022 is as first presented and confirmed by the comparatives in the FY2023 statements, so it is not marked as restated; it is before the lending fund was consolidated and on the earlier cash flow presentation. For FY2023 the tables use the later comparatives, and the FY2023 statements give the first-reported figures"
+   }
+  }
+ },
+ "FinanceCompanies": {
+  "template": "custom",
+  "top_line": "TOI",
+  "top_line_name": "Total operating income",
+  "profit": "NI_ATTR",
+  "rows": [
+   [
+    "SCI_GROSS",
+    "Income from financing (before funding cost)",
+    "val"
+   ],
+   [
+    "SCI_GROSS",
+    "  growth YoY",
+    "growth"
+   ],
+   [
+    "SCE",
+    "Funding cost",
+    "val"
+   ],
+   [
+    "NSCI",
+    "Net financing income (C)",
+    "val"
+   ],
+   [
+    "OTHER_OI",
+    "Fees and other operating income, net",
+    "val"
+   ],
+   [
+    "TOI",
+    "Total operating income, after funding cost (C)",
+    "val"
+   ],
+   [
+    "TOI",
+    "  growth YoY",
+    "growth"
+   ],
+   [
+    "OPEX_PRE",
+    "Operating expenses before credit losses",
+    "val"
+   ],
+   [
+    "PPOP",
+    "Operating profit before credit losses (C)",
+    "val"
+   ],
+   [
+    "IMPAIR_TOTAL",
+    "Expected credit losses charged (minus = release)",
+    "val"
+   ],
+   [
+    "PBT",
+    "Profit before zakat and tax",
+    "val"
+   ],
+   [
+    "PBT_U",
+    "Profit before zakat excluding identified one-off items (C)",
+    "val"
+   ],
+   [
+    "NI_ATTR",
+    "Net profit attributable to shareholders",
+    "val"
+   ],
+   [
+    "NI_ATTR",
+    "  growth YoY",
+    "growth"
+   ],
+   [
+    "CFO",
+    "Operating cash flow (as reported; includes the growth in financing)",
+    "val"
+   ],
+   [
+    "TA",
+    "Total assets (period-end)",
+    "val"
+   ],
+   [
+    "LOANS_GROSS",
+    "Financing receivables before loss allowance (period-end)",
+    "val"
+   ],
+   [
+    "ALLOW",
+    "  less: loss allowance (period-end)",
+    "val"
+   ],
+   [
+    "LOANS",
+    "Net financing receivables (period-end)",
+    "val"
+   ],
+   [
+    "S3",
+    "  of which credit-impaired, Stage 3 (before allowance)",
+    "val"
+   ],
+   [
+    "WRITEOFF",
+    "Receivables written off in the period",
+    "val"
+   ],
+   [
+    "DEBT",
+    "Borrowings (period-end)",
+    "val"
+   ],
+   [
+    "LEASE_LIAB",
+    "Lease liabilities (period-end)",
+    "val"
+   ],
+   [
+    "CASH",
+    "Cash and cash equivalents (period-end)",
+    "val"
+   ],
+   [
+    "ST_DEP",
+    "Short-term bank deposits (period-end; blank = none held)",
+    "val"
+   ],
+   [
+    "NET_DEBT",
+    "Net debt (C; negative = net cash)",
+    "val"
+   ],
+   [
+    "EQ_ATTR",
+    "Equity attributable (period-end)",
+    "val"
+   ]
+  ],
+  "totals": [
+   [
+    "TOI",
+    "Total operating income"
+   ],
+   [
+    "SCI_GROSS",
+    "Income from financing (before funding cost)"
+   ],
+   [
+    "SCE",
+    "Funding cost"
+   ],
+   [
+    "NSCI",
+    "Net financing income"
+   ],
+   [
+    "OPEX_PRE",
+    "Operating expenses before credit losses"
+   ],
+   [
+    "PPOP",
+    "Operating profit before credit losses"
+   ],
+   [
+    "IMPAIR_TOTAL",
+    "Expected credit losses charged"
+   ],
+   [
+    "PBT",
+    "Profit before zakat and tax"
+   ],
+   [
+    "PBT_U",
+    "Profit before zakat excluding identified one-off items"
+   ],
+   [
+    "NI_ATTR",
+    "Net profit attributable to shareholders"
+   ],
+   [
+    "LOANS",
+    "Net financing receivables (period-end)"
+   ],
+   [
+    "LOANS_GROSS",
+    "Financing receivables before loss allowance (period-end)"
+   ],
+   [
+    "ALLOW",
+    "Loss allowance (period-end)"
+   ],
+   [
+    "S3",
+    "Credit-impaired receivables, Stage 3 (period-end)"
+   ],
+   [
+    "WRITEOFF",
+    "Receivables written off in the period"
+   ],
+   [
+    "TA",
+    "Total assets (period-end)"
+   ],
+   [
+    "DEBT",
+    "Borrowings (period-end)"
+   ],
+   [
+    "EQ_ATTR",
+    "Equity attributable (period-end)"
+   ]
+  ],
+  "table_metrics": [
+   "TOI",
+   "SCI_GROSS",
+   "SCE",
+   "NSCI",
+   "OTHER_OI",
+   "OPEX_PRE",
+   "PPOP",
+   "IMPAIR_TOTAL",
+   "PBT",
+   "PBT_U",
+   "NI_ATTR",
+   "CFO",
+   "TA",
+   "LOANS",
+   "LOANS_GROSS",
+   "ALLOW",
+   "S3",
+   "WRITEOFF",
+   "DEBT",
+   "LEASE_LIAB",
+   "CASH",
+   "ST_DEP",
+   "NET_DEBT",
+   "EQ_ATTR"
+  ],
+  "core": [
+   "TOI",
+   "SCI_GROSS",
+   "SCE",
+   "NSCI",
+   "OPEX_PRE",
+   "IMPAIR_TOTAL",
+   "PBT",
+   "NI",
+   "NI_ATTR",
+   "TA",
+   "LOANS",
+   "LOANS_GROSS",
+   "ALLOW",
+   "S3",
+   "DEBT",
+   "CASH",
+   "TE",
+   "EQ_ATTR",
+   "CFO"
+  ],
+  "stock": [
+   "LOANS_GROSS",
+   "ALLOW",
+   "S3"
+  ],
+  "derive": [
+   {
+    "code": "NSCI",
+    "terms": [
+     [
+      "SCI_GROSS",
+      1
+     ],
+     [
+      "SCE",
+      -1
+     ]
+    ],
+    "formula": "Income from financing - funding cost"
+   },
+   {
+    "code": "TOI",
+    "terms": [
+     [
+      "NSCI",
+      1
+     ],
+     [
+      "OTHER_OI",
+      1,
+      "opt"
+     ]
+    ],
+    "formula": "Net financing income + fees and other operating income"
+   },
+   {
+    "code": "PPOP",
+    "terms": [
+     [
+      "TOI",
+      1
+     ],
+     [
+      "OPEX_PRE",
+      -1
+     ]
+    ],
+    "formula": "Total operating income - operating expenses before credit losses"
+   },
+   {
+    "code": "PBT_U",
+    "terms": [
+     [
+      "PBT",
+      1
+     ]
+    ],
+    "formula": "Profit before zakat and tax less identified one-off gains, plus one-off losses",
+    "layer": "analytical",
+    "oneoff": "PBT",
+    "ytd": true
+   },
+   {
+    "code": "LOANS_GROSS",
+    "terms": [
+     [
+      "LOANS",
+      1
+     ],
+     [
+      "ALLOW",
+      1
+     ]
+    ],
+    "formula": "Net financing receivables + loss allowance",
+    "unless_printed": true
+   },
+   {
+    "code": "NET_DEBT",
+    "terms": [
+     [
+      "DEBT",
+      1
+     ],
+     [
+      "LEASE_LIAB",
+      1,
+      "opt"
+     ],
+     [
+      "CASH",
+      -1
+     ],
+     [
+      "ST_DEP",
+      -1,
+      "opt"
+     ]
+    ],
+    "formula": "Borrowings + lease liabilities - cash - short-term deposits"
+   }
+  ],
+  "ratios": {
+   "YIELD": [
+    "SCI_GROSS",
+    "avg:LOANS",
+    "Financing yield (income from financing / average net receivables; YTD annualised)"
+   ],
+   "COF": [
+    "SCE",
+    "avg:DEBT",
+    "Funding cost / average borrowings (YTD annualised)"
+   ],
+   "NIM": [
+    "NSCI",
+    "avg:LOANS",
+    "Net financing margin (net financing income / average net receivables; YTD annualised)"
+   ],
+   "CI": [
+    "OPEX_PRE",
+    "TOI",
+    "Cost-to-income (before credit losses)"
+   ],
+   "CRISK": [
+    "IMPAIR_TOTAL",
+    "avg:LOANS",
+    "Cost of risk (credit losses charged / average net receivables; YTD annualised)"
+   ],
+   "S3R": [
+    "S3",
+    "LOANS_GROSS",
+    "Stage 3 share of receivables before allowance"
+   ],
+   "ALLR": [
+    "ALLOW",
+    "LOANS_GROSS",
+    "Loss allowance / receivables before allowance"
+   ],
+   "COV": [
+    "ALLOW",
+    "S3",
+    "Loss allowance / Stage 3 receivables"
+   ],
+   "ROA": [
+    "NI_ATTR",
+    "avg:TA",
+    "Return on average assets (YTD annualised)"
+   ],
+   "ROE": [
+    "NI_ATTR",
+    "avg:EQ_ATTR",
+    "Return on equity (attributable; YTD annualised)"
+   ],
+   "DE": [
+    "DEBT",
+    "EQ_ATTR",
+    "Borrowings / equity (x)"
+   ]
+  },
+  "ratio_fmt": {
+   "YIELD": "pct",
+   "COF": "pct2",
+   "NIM": "pct",
+   "CRISK": "pct2",
+   "S3R": "pct",
+   "ALLR": "pct",
+   "COV": "pct",
+   "ROA": "pct2",
+   "ROE": "pct",
+   "DE": "x2"
+  },
+  "step_labels": {
+   "new_capacity": "New capacity (not applicable to lenders)"
+  },
+  "floor_bases": [
+   "TOI"
+  ],
+  "fy2021_balance_only": true,
+  "opening_extra": [
+   "LOANS_GROSS",
+   "ALLOW",
+   "S3"
+  ],
+  "name": "Finance companies",
+  "slug": "financecompanies",
+  "archive": "FinServ_FIN",
+  "code": "FC",
+  "split_data": true,
+  "cite_audited": true,
+  "label_width": 70,
+  "classification_note": "Constituents = the five finance companies of the archive's Financial Services folder, licensed by the Saudi Central Bank. Tas'heel (United International Holding) is 68.75% owned by eXtra, which consolidates it in full and is in the Consumer Discretionary Distribution & Retail workbook: do not add the two together. Saudi Investment Bank is a shareholder and lender of Amlak, and Arab National Bank of SHL; both banks are in the Banks workbook.",
+  "overview": [
+   [
+    "Total operating income FY2025 (SAR m)",
+    "v",
+    "TOI",
+    "F",
+    13,
+    "num"
+   ],
+   [
+    "Growth FY2025",
+    "g",
+    "TOI",
+    "F",
+    12,
+    "pct"
+   ],
+   [
+    "CAGR 2022–25",
+    "v",
+    "TOI",
+    "G",
+    12,
+    "pct"
+   ],
+   [
+    "Net financing margin FY2025",
+    "x",
+    "NIM",
+    "F",
+    12,
+    "pct"
+   ],
+   [
+    "Cost-to-income FY2025",
+    "x",
+    "CI",
+    "F",
+    12,
+    "pct"
+   ],
+   [
+    "Cost of risk FY2025",
+    "x",
+    "CRISK",
+    "F",
+    12,
+    "pct2"
+   ],
+   [
+    "Stage 3 share, end-2025",
+    "x",
+    "S3R",
+    "F",
+    12,
+    "pct"
+   ],
+   [
+    "Net receivables, end-2025 (SAR m)",
+    "v",
+    "LOANS",
+    "F",
+    13,
+    "num"
+   ],
+   [
+    "Net profit FY2025 (SAR m)",
+    "v",
+    "NI_ATTR",
+    "F",
+    13,
+    "num"
+   ],
+   [
+    "Net profit growth FY2025",
+    "g",
+    "NI_ATTR",
+    "F",
+    12,
+    "pct"
+   ],
+   [
+    "ROE FY2025",
+    "x",
+    "ROE",
+    "F",
+    12,
+    "pct"
+   ],
+   [
+    "Operating income growth 9M 2026",
+    "v",
+    "TOI",
+    "K",
+    12,
+    "pct"
+   ],
+   [
+    "Net profit 9M 2026 (SAR m)",
+    "v",
+    "NI_ATTR",
+    "J",
+    13,
+    "num"
+   ],
+   [
+    "Net profit growth 9M 2026",
+    "v",
+    "NI_ATTR",
+    "K",
+    12,
+    "pct"
+   ]
+  ],
+  "constituents": {
+   "1182": {
+    "name": "Amlak International",
+    "sub_industry": "Real estate and corporate finance",
+    "short": "Amlak",
+    "legal_name": "Amlak International Finance Company"
+   },
+   "1183": {
+    "name": "SHL Finance",
+    "sub_industry": "Home finance",
+    "short": "SHL",
+    "legal_name": "SHL Finance Company (formerly Saudi Home Loans Company)"
+   },
+   "4081": {
+    "name": "Nayifat Finance",
+    "sub_industry": "Consumer finance",
+    "short": "Nayifat",
+    "legal_name": "Nayifat Finance Company"
+   },
+   "4082": {
+    "name": "MRNA (Morabaha Marina)",
+    "sub_industry": "Small-business and consumer finance",
+    "short": "MRNA",
+    "legal_name": "Morabaha Marina Financing Company"
+   },
+   "4083": {
+    "name": "Tas'heel (United International Holding)",
+    "sub_industry": "Instalment consumer finance",
+    "short": "Tas'heel",
+    "legal_name": "United International Holding Company"
+   }
+  }
+ },
+ "InvestmentHoldings": {
+  "template": "custom",
+  "top_line": "REV",
+  "top_line_name": "Operating revenue",
+  "profit": "NI_ATTR",
+  "rows": [
+   [
+    "REV",
+    "Operating revenue (hotels, rents and other operations)",
+    "val"
+   ],
+   [
+    "REV",
+    "  growth YoY",
+    "growth"
+   ],
+   [
+    "DIVS",
+    "Dividend income",
+    "val"
+   ],
+   [
+    "SHARE_JV",
+    "Share of results of associates and joint ventures",
+    "val"
+   ],
+   [
+    "FV_PL",
+    "Fair-value and realised result on investments through profit or loss",
+    "val"
+   ],
+   [
+    "GAIN_DISP",
+    "Gains on sale of associates, subsidiaries and property",
+    "val"
+   ],
+   [
+    "IMPAIR_NET",
+    "Impairment of associates and property, net (minus = charge)",
+    "val"
+   ],
+   [
+    "INV_RES",
+    "Investment result (C; sum of the five lines above)",
+    "val"
+   ],
+   [
+    "OPINC",
+    "Result before finance costs and zakat (C)",
+    "val"
+   ],
+   [
+    "FIN_COST",
+    "Finance costs",
+    "val"
+   ],
+   [
+    "PBT",
+    "Profit before zakat and tax",
+    "val"
+   ],
+   [
+    "PBT_U",
+    "Profit before zakat excluding identified one-off items (C)",
+    "val"
+   ],
+   [
+    "NI_ATTR",
+    "Net profit attributable to shareholders",
+    "val"
+   ],
+   [
+    "NI_ATTR",
+    "  growth YoY",
+    "growth"
+   ],
+   [
+    "OCI_FV",
+    "Fair-value change in investments booked directly in equity",
+    "val"
+   ],
+   [
+    "TCI_ATTR",
+    "Total comprehensive income attributable to shareholders",
+    "val"
+   ],
+   [
+    "CFO",
+    "Operating cash flow",
+    "val"
+   ],
+   [
+    "DIV_PAID",
+    "Dividends paid to shareholders",
+    "val"
+   ],
+   [
+    "TA",
+    "Total assets (period-end)",
+    "val"
+   ],
+   [
+    "INV_ASSOC",
+    "  Associates and joint ventures (period-end)",
+    "val"
+   ],
+   [
+    "INV_FVOCI",
+    "  Investments at fair value through equity (FVOCI, period-end)",
+    "val"
+   ],
+   [
+    "INV_FVPL",
+    "  Investments at fair value through profit or loss (period-end)",
+    "val"
+   ],
+   [
+    "INV_AC",
+    "  Debt investments at amortised cost (period-end)",
+    "val"
+   ],
+   [
+    "IP",
+    "  Investment property (period-end)",
+    "val"
+   ],
+   [
+    "INV_TOT",
+    "Investments and investment property (C, period-end)",
+    "val"
+   ],
+   [
+    "DEBT",
+    "Borrowings (period-end)",
+    "val"
+   ],
+   [
+    "LEASE_LIAB",
+    "Lease liabilities (period-end)",
+    "val"
+   ],
+   [
+    "CASH",
+    "Cash and cash equivalents (period-end)",
+    "val"
+   ],
+   [
+    "ST_DEP",
+    "Short-term bank deposits (period-end; blank = none held)",
+    "val"
+   ],
+   [
+    "NET_DEBT",
+    "Net debt (C; negative = net cash)",
+    "val"
+   ],
+   [
+    "EQ_ATTR",
+    "Equity attributable (period-end)",
+    "val"
+   ],
+   [
+    "SHARES",
+    "Shares outstanding as printed (million, period-end)",
+    "val"
+   ],
+   [
+    "SH_ADJ",
+    "  later bonus issues, splits and cancellations without payment (million)",
+    "val"
+   ],
+   [
+    "SH_NOW",
+    "Shares outstanding on the 30 September 2026 basis (C; million)",
+    "val"
+   ]
+  ],
+  "totals": [
+   [
+    "REV",
+    "Operating revenue"
+   ],
+   [
+    "INV_RES",
+    "Investment result"
+   ],
+   [
+    "OPINC",
+    "Result before finance costs and zakat"
+   ],
+   [
+    "FIN_COST",
+    "Finance costs"
+   ],
+   [
+    "PBT",
+    "Profit before zakat and tax"
+   ],
+   [
+    "PBT_U",
+    "Profit before zakat excluding identified one-off items"
+   ],
+   [
+    "NI_ATTR",
+    "Net profit attributable to shareholders"
+   ],
+   [
+    "OCI_FV",
+    "Fair-value change in investments booked directly in equity"
+   ],
+   [
+    "TCI_ATTR",
+    "Total comprehensive income attributable to shareholders"
+   ],
+   [
+    "CFO",
+    "Operating cash flow"
+   ],
+   [
+    "TA",
+    "Total assets (period-end)"
+   ],
+   [
+    "INV_TOT",
+    "Investments and investment property (period-end)"
+   ],
+   [
+    "DEBT",
+    "Borrowings (period-end)"
+   ],
+   [
+    "NET_DEBT",
+    "Net debt (period-end; negative = net cash)"
+   ],
+   [
+    "EQ_ATTR",
+    "Equity attributable (period-end)"
+   ]
+  ],
+  "table_metrics": [
+   "REV",
+   "DIVS",
+   "SHARE_JV",
+   "FV_PL",
+   "GAIN_DISP",
+   "IMPAIR_NET",
+   "INV_RES",
+   "OPINC",
+   "FIN_COST",
+   "PBT",
+   "PBT_U",
+   "NI_ATTR",
+   "OCI_FV",
+   "TCI_ATTR",
+   "CFO",
+   "DIV_PAID",
+   "TA",
+   "INV_ASSOC",
+   "INV_FVOCI",
+   "INV_FVPL",
+   "INV_AC",
+   "IP",
+   "INV_TOT",
+   "DEBT",
+   "LEASE_LIAB",
+   "CASH",
+   "ST_DEP",
+   "NET_DEBT",
+   "EQ_ATTR",
+   "SHARES",
+   "SH_ADJ",
+   "SH_NOW"
+  ],
+  "core": [
+   "NI_ATTR",
+   "PBT",
+   "NI",
+   "FIN_COST",
+   "TA",
+   "TE",
+   "EQ_ATTR",
+   "DEBT",
+   "CASH",
+   "CFO",
+   "TCI_ATTR",
+   "SHARES"
+  ],
+  "stock": [
+   "INV_ASSOC",
+   "INV_FVOCI",
+   "INV_FVPL",
+   "INV_AC",
+   "IP",
+   "INV_TOT",
+   "SHARES",
+   "SH_ADJ",
+   "SH_NOW"
+  ],
+  "derive": [
+   {
+    "code": "INV_RES",
+    "terms": [
+     [
+      "DIVS",
+      1,
+      "opt"
+     ],
+     [
+      "SHARE_JV",
+      1,
+      "opt"
+     ],
+     [
+      "FV_PL",
+      1,
+      "opt"
+     ],
+     [
+      "GAIN_DISP",
+      1,
+      "opt"
+     ],
+     [
+      "IMPAIR_NET",
+      1,
+      "opt"
+     ]
+    ],
+    "formula": "Dividends + share of results of associates + fair-value result + gains on sale + net impairment of associates and property"
+   },
+   {
+    "code": "OPINC",
+    "terms": [
+     [
+      "PBT",
+      1
+     ],
+     [
+      "FIN_COST",
+      1,
+      "opt"
+     ],
+     [
+      "FIN_INC",
+      -1,
+      "opt"
+     ]
+    ],
+    "formula": "Profit before zakat and tax + finance costs - finance income (investment results kept in)"
+   },
+   {
+    "code": "PBT_U",
+    "terms": [
+     [
+      "PBT",
+      1
+     ]
+    ],
+    "formula": "Profit before zakat and tax less identified one-off gains, plus one-off losses",
+    "layer": "analytical",
+    "oneoff": "PBT",
+    "ytd": true
+   },
+   {
+    "code": "INV_TOT",
+    "terms": [
+     [
+      "INV_ASSOC",
+      1,
+      "opt"
+     ],
+     [
+      "INV_FVOCI",
+      1,
+      "opt"
+     ],
+     [
+      "INV_FVPL",
+      1,
+      "opt"
+     ],
+     [
+      "INV_AC",
+      1,
+      "opt"
+     ],
+     [
+      "IP",
+      1,
+      "opt"
+     ]
+    ],
+    "formula": "Associates + investments through equity + investments through profit or loss + debt investments + investment property"
+   },
+   {
+    "code": "SH_NOW",
+    "terms": [
+     [
+      "SHARES",
+      1
+     ],
+     [
+      "SH_ADJ",
+      1,
+      "opt"
+     ]
+    ],
+    "formula": "Shares outstanding as printed + later bonus issues, splits, consolidations and cancellations without payment",
+    "layer": "analytical"
+   },
+   {
+    "code": "NET_DEBT",
+    "terms": [
+     [
+      "DEBT",
+      1
+     ],
+     [
+      "LEASE_LIAB",
+      1,
+      "opt"
+     ],
+     [
+      "CASH",
+      -1
+     ],
+     [
+      "ST_DEP",
+      -1,
+      "opt"
+     ]
+    ],
+    "formula": "Borrowings + lease liabilities - cash - short-term deposits"
+   }
+  ],
+  "ratios": {
+   "ROE": [
+    "NI_ATTR",
+    "avg:EQ_ATTR",
+    "Return on equity (attributable; YTD annualised)"
+   ],
+   "TROE": [
+    "TCI_ATTR",
+    "avg:EQ_ATTR",
+    "Total return on equity, with changes booked directly in equity (YTD annualised)"
+   ],
+   "LTV": [
+    "NET_DEBT",
+    "TA",
+    "Net debt / total assets"
+   ],
+   "ICOV": [
+    "OPINC",
+    "FIN_COST",
+    "Result before finance costs / finance costs (x)"
+   ],
+   "INV_SH": [
+    "INV_TOT",
+    "TA",
+    "Investments and investment property / total assets"
+   ],
+   "BVPS": [
+    "EQ_ATTR",
+    "SH_NOW",
+    "Equity per share (SAR; shares on the 30 September 2026 basis)"
+   ]
+  },
+  "ratio_fmt": {
+   "ROE": "pct",
+   "TROE": "pct",
+   "LTV": "pct",
+   "ICOV": "x",
+   "INV_SH": "pct",
+   "BVPS": "sar"
+  },
+  "ratios_company_only": [
+   "BVPS"
+  ],
+  "step_labels": {
+   "new_capacity": "New capacity (new hotels or let property)"
+  },
+  "min_base": 10,
+  "fy2021_balance_only": true,
+  "opening_extra": [
+   "INV_ASSOC",
+   "INV_FVOCI",
+   "INV_FVPL",
+   "INV_AC",
+   "IP",
+   "SHARES",
+   "SH_ADJ",
+   "SH_NOW"
+  ],
+  "name": "Investment holdings",
+  "slug": "investmentholdings",
+  "archive": "FinServ_INV",
+  "code": "IH",
+  "split_data": true,
+  "cite_audited": true,
+  "label_width": 70,
+  "classification_note": "Constituents = the three investment companies of the archive's Financial Services folder. Kingdom Holding counts its share of the profit of Banque Saudi Fransi (Banks workbook) and Flynas (Transportation workbook), so the workbooks must not be added together. It is 98% of the group's equity: read the company pages, not the totals. Saudi Darb Investment earns rent only and is kept here because the archive files it under Financial Services.",
+  "overview": [
+   [
+    "Operating revenue FY2025 (SAR m)",
+    "v",
+    "REV",
+    "F",
+    13,
+    "num"
+   ],
+   [
+    "Investment result FY2025 (SAR m)",
+    "v",
+    "INV_RES",
+    "F",
+    13,
+    "num"
+   ],
+   [
+    "Net profit FY2025 (SAR m)",
+    "v",
+    "NI_ATTR",
+    "F",
+    13,
+    "num"
+   ],
+   [
+    "Net profit FY2024 (SAR m)",
+    "v",
+    "NI_ATTR",
+    "E",
+    13,
+    "num"
+   ],
+   [
+    "ROE FY2025",
+    "x",
+    "ROE",
+    "F",
+    12,
+    "pct"
+   ],
+   [
+    "Total return on equity FY2025",
+    "x",
+    "TROE",
+    "F",
+    12,
+    "pct"
+   ],
+   [
+    "Total assets, end-2025 (SAR m)",
+    "v",
+    "TA",
+    "F",
+    13,
+    "num"
+   ],
+   [
+    "Net debt / total assets, end-2025",
+    "x",
+    "LTV",
+    "F",
+    12,
+    "pct"
+   ],
+   [
+    "Equity per share, end-2025 (SAR)",
+    "x",
+    "BVPS",
+    "F",
+    13,
+    "sar"
+   ],
+   [
+    "Investment result 9M 2026 (SAR m)",
+    "v",
+    "INV_RES",
+    "J",
+    13,
+    "num"
+   ],
+   [
+    "Net profit 9M 2026 (SAR m)",
+    "v",
+    "NI_ATTR",
+    "J",
+    13,
+    "num"
+   ],
+   [
+    "Net profit 9M 2025 (SAR m)",
+    "v",
+    "NI_ATTR",
+    "I",
+    13,
+    "num"
+   ]
+  ],
+  "constituents": {
+   "2120": {
+    "name": "Saudi Advanced Industries (SAIC)",
+    "sub_industry": "Industrial and private equity investments",
+    "short": "SAIC",
+    "legal_name": "Saudi Advanced Industries Company",
+    "holding": true,
+    "no_top_line": true
+   },
+   "4130": {
+    "name": "Saudi Darb Investment",
+    "sub_industry": "Let property and investments",
+    "short": "Saudi Darb",
+    "legal_name": "Saudi Darb Investment Company (formerly Al-Baha Investment and Development Company)",
+    "holding": true
+   },
+   "4280": {
+    "name": "Kingdom Holding",
+    "sub_industry": "Global investments and hotels",
+    "short": "Kingdom Holding",
+    "legal_name": "Kingdom Holding Company",
+    "holding": true
+   }
+  }
+ }
+}

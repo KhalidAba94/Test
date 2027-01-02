@@ -1,0 +1,266 @@
+ticker: '2001'
+headline: Chemanol has lost money every year since FY2023 (attributable losses of SAR 178m, SAR 279m and SAR 480m, and SAR 123m in 9M 2026). It wrote off
+  about SAR 464m on the ACC and GCI businesses bought in 2024 while revenue fell from SAR 1,077m in FY2022 to SAR 622m in FY2025. The auditors report a
+  material uncertainty on going concern; capital was cut from SAR 674.5m to SAR 150m in 2026 ahead of a SAR 350m rights issue.
+lfl_basis:
+  definition_used: Standard bridge on IFRS revenue. Chemanol was a single company until 2024, when it bought 84% of Addar Chemicals (ACC, from 25 February
+    2024) and 80% of Global Company of Chemical Industries (GCI, from 29 May 2024). Their FY2024 external revenue (SAR 44.2m, segment note) is the perimeter
+    step for FY2024; we calculate organic growth of -9.1%. For FY2025 the revenue they earned in the months of 2024 before control is not disclosed on a
+    comparable basis (not determinable). FX is none identified (riyal and US dollar), and FY2024 and 9M 2025 revenue are used as restated.
+  perimeter_changes:
+  - event: Acquisition of 84% of Addar Chemicals Company (ACC)
+    date: '2024-02-25'
+    effect: +9.2 for FY2024/FY2023 (disclosed); pre-acquisition months not determinable for FY2025/FY2024
+    source: 2001_CHEMANOL/2025_Annual_filed2026-06-30.pdf p.48-49, p.66
+  - event: Acquisition of 80% of Global Company of Chemical Industries (GCI)
+    date: '2024-05-29'
+    effect: +34.9 for FY2024/FY2023 (disclosed); pre-acquisition months not determinable for FY2025/FY2024
+    source: 2001_CHEMANOL/2025_Annual_filed2026-06-30.pdf p.50-51, p.66
+  capacity_changes:
+  - event: No new plants; unplanned downtime and reduced utilisation at certain plants cited in the 2026 impairment note
+    date: 2025-2026
+    effect: not quantified
+    source: 2001_CHEMANOL/2026_Q3_filed2026-10-28.pdf p.19
+  fx_exposure: 'None identified: the company reports that its transactions are primarily in Saudi riyals and US dollars (pegged).'
+  price_volume_support: Not determinable. No tonnes, prices or utilisation are published; only local and export revenue by country.
+  confidence: High for perimeter (FY2024), FX and accounting; Not determinable for the FY2025 perimeter step, capacity and price/volume.
+  uncertain: How much of the revenue decline is price rather than volume, and how much ACC and GCI earned before control in 2024.
+price_volume:
+- period: FY2023 vs FY2022
+  text: Export sales fell from SAR 899m to SAR 588m and local sales from SAR 178m to SAR 140m. No volumes or prices are given, so the split is not determinable.
+  basis: not determinable
+  confidence: Not determinable
+  source: 2001_CHEMANOL/2023_Annual_filed2024-03-24.pdf p.31
+  refs:
+  - 2001-FY2023-REV
+  - 2001-FY2022-REV
+- period: 9M2026 vs 9M2025
+  text: Local sales fell to SAR 137m (SAR 197m) and export sales rose to SAR 295m (SAR 274m). Management attributes the revenue decline mainly to the effects
+    of the Middle East conflict; no volumes or prices are given.
+  basis: not determinable
+  confidence: Not determinable
+  source: 2001_CHEMANOL/2026_Q3_filed2026-10-28.pdf p.19, p.25
+  refs:
+  - 2001-9M2026-REV
+  - 2001-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: 'Revenue fell 32.4% to SAR 728m: export sales fell from SAR 899m to SAR 588m and local sales from SAR 178m to SAR 140m. Printed gross profit
+      fell to SAR 9.4m (gross margin 1.3%, against 38.3%) after a SAR 72.0m impairment of plant shown above gross profit; before it we calculate SAR 81.4m.
+      EBITDA fell 90.0% to SAR 35.5m; EBITDA margin 4.9% (33.0%). Finance cost was SAR 27.9m. Losses on disposing of plant and construction in progress
+      (SAR 1.9m) are one-offs. The loss was SAR 178m; net margin -24.4%, ROE -15.7%. Operating cash flow fell to SAR 152m (SAR 316m); capex was SAR 59.7m;
+      net debt fell to SAR 130m, net debt / EBITDA 3.7x.'
+    source: 2001_CHEMANOL/2023_Annual_filed2024-03-24.pdf p.10 (P&L), p.13 (cash flow), p.31 (revenue)
+    refs:
+    - 2001-FY2023-REV
+    - 2001-FY2023-COGS
+    - 2001-FY2023-GP
+    - 2001-FY2023-IMPAIR_CF
+    - 2001-FY2023-EBITDA_C
+    - 2001-FY2023-FIN_COST
+    - 2001-FY2023-NI_ATTR
+    - 2001-FY2023-CFO
+    - 2001-FY2023-CAPEX
+    - 2001-FY2023-NET_DEBT
+    - 2001-FY2022-REV
+    - 2001-FY2022-GP
+    - 2001-FY2022-EBITDA_C
+    - 2001-FY2022-CFO
+  - period: FY2024
+    driver: Revenue fell 3.1% to SAR 706m (restated). ACC and GCI added SAR 44.2m, so we calculate organic growth of -9.1%. Gross profit rose to SAR 93.3m;
+      gross margin 13.2%. EBITDA fell 90.2% to SAR 3.5m; EBITDA margin 0.5%. Selling and distribution costs were SAR 95.2m and G&A SAR 105m, including SAR
+      20.6m of professional and legal fees. Goodwill on ACC and GCI (SAR 127m) was written off, with SAR 2.0m on plant and SAR 7.6m on construction in progress
+      (IMPAIR_CF SAR 137m), so the operating loss was SAR 247m. Finance cost rose to SAR 51.9m, including the unwinding of the discount on the deferred
+      purchase price. Debt rose from SAR 352m to SAR 634m and net debt to SAR 556m. Of the SAR 293m net loss, minorities took SAR 13.9m; the attributable
+      loss was SAR 279m; net margin -39.5%, ROE -30.9%. Zakat of SAR 4.5m is after a SAR 7.6m prior-year credit. Operating cash flow was -SAR 37.2m.
+    source: 2001_CHEMANOL/2025_Annual_filed2026-06-30.pdf p.13 (P&L), p.17 (cash flow), p.40 (expenses), p.66 (segments), p.75 (restatement); 2001_CHEMANOL/2024_Annual_filed2025-03-30.pdf
+      p.13
+    refs:
+    - 2001-FY2024-REV
+    - 2001-FY2024-GP
+    - 2001-FY2024-EBITDA_C
+    - 2001-FY2024-IMPAIR_CF
+    - 2001-FY2024-OPINC
+    - 2001-FY2024-FIN_COST
+    - 2001-FY2024-DEBT
+    - 2001-FY2024-NET_DEBT
+    - 2001-FY2024-NI
+    - 2001-FY2024-NI_NCI
+    - 2001-FY2024-NI_ATTR
+    - 2001-FY2024-ZAKAT_TAX
+    - 2001-FY2024-CFO
+    - 2001-FY2023-REV
+    - 2001-FY2023-EBITDA_C
+    - 2001-FY2023-DEBT
+  - period: FY2025
+    driver: Revenue fell 11.9% to SAR 622m. Chemanol's own external revenue fell from SAR 661m to SAR 551m (sales to India SAR 71.3m against SAR 131m),
+      while ACC (SAR 13.9m) and GCI (SAR 56.7m) were in for a full year; the company reports demand and price declines for its products. Gross profit fell
+      to SAR 8.1m; gross margin 1.3%. EBITDA was -SAR 61.0m; EBITDA margin -9.8%. ACC and GCI were fully impaired (SAR 336m on plant, intangibles and right-of-use
+      assets), so the operating loss was SAR 501m. Zakat was a SAR 4.4m credit (prior-year reversal). Of the SAR 542m net loss, minorities took SAR 62.5m;
+      the attributable loss was SAR 480m; net margin -77.1%, ROE -91.6%. Operating cash flow was SAR 41.1m and capex SAR 33.9m. Reported debt fell to SAR
+      370m because SAR 234m of subsidiary loans paid by ACC and GCI shareholders moved to other liabilities; including them we calculate net debt of SAR
+      575m (SAR 341m reported).
+    source: 2001_CHEMANOL/2025_Annual_filed2026-06-30.pdf p.13 (P&L), p.17-18 (cash flow), p.20 (going concern), p.39 (revenue), p.65 (segments)
+    refs:
+    - 2001-FY2025-REV
+    - 2001-FY2025-GP
+    - 2001-FY2025-EBITDA_C
+    - 2001-FY2025-IMPAIR_CF
+    - 2001-FY2025-OPINC
+    - 2001-FY2025-ZAKAT_TAX
+    - 2001-FY2025-NI
+    - 2001-FY2025-NI_NCI
+    - 2001-FY2025-NI_ATTR
+    - 2001-FY2025-CFO
+    - 2001-FY2025-CAPEX
+    - 2001-FY2025-DEBT
+    - 2001-FY2025-NET_DEBT
+  - period: 9M2026
+    driver: Revenue fell 8.1% to SAR 432m; management attributes the decline mainly to the economic effects of the Middle East conflict, which disrupted
+      shipping routes. GCI revenue fell from SAR 46.8m to SAR 16.5m. Gross profit rose to SAR 40.6m (SAR 13.6m); gross margin 9.4% (2.9%). EBITDA was -SAR
+      30.7m (-SAR 33.8m); EBITDA margin -7.1%. With no impairment this year (SAR 336m in 9M 2025), the operating loss narrowed to SAR 101m (SAR 449m). Finance
+      cost was SAR 31.8m (SAR 36.1m). Zakat was a SAR 3.7m credit (refund for 2024). The attributable loss was SAR 123m (SAR 429m); net margin -28.4%, ROE
+      -73.3% (annualised, on equity of SAR 162m after the losses). Operating cash flow was SAR 15.6m and capex SAR 16.7m; net debt was SAR 305m.
+    source: 2001_CHEMANOL/2026_Q3_filed2026-10-28.pdf p.6 (P&L), p.8 (cash flow), p.19 (revenue), p.23-24 (segments), p.25 (geopolitical)
+    refs:
+    - 2001-9M2026-REV
+    - 2001-9M2026-GP
+    - 2001-9M2026-EBITDA_C
+    - 2001-9M2026-IMPAIR_CF
+    - 2001-9M2026-OPINC
+    - 2001-9M2026-FIN_COST
+    - 2001-9M2026-ZAKAT_TAX
+    - 2001-9M2026-NI_ATTR
+    - 2001-9M2026-EQ_ATTR
+    - 2001-9M2026-CFO
+    - 2001-9M2026-CAPEX
+    - 2001-9M2026-NET_DEBT
+    - 2001-9M2025-REV
+    - 2001-9M2025-GP
+    - 2001-9M2025-EBITDA_C
+    - 2001-9M2025-IMPAIR_CF
+    - 2001-9M2025-OPINC
+    - 2001-9M2025-FIN_COST
+    - 2001-9M2025-NI_ATTR
+  one_offs:
+  - item: Loss on disposal of property, plant and equipment (loss)
+    period: FY2022
+    amount_sar_m: 0.136
+    line: Other expenses (cash-flow adjustment; scanned statements)
+    source: 2001_CHEMANOL/2022_Annual_filed2023-03-04.pdf p.11
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Loss on disposal of property, plant and equipment (loss)
+    period: FY2023
+    amount_sar_m: 1.118
+    line: Other expenses (cash-flow adjustment)
+    source: 2001_CHEMANOL/2023_Annual_filed2024-03-24.pdf p.13, p.33
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Loss on disposal of construction work in progress (loss)
+    period: FY2023
+    amount_sar_m: 0.761
+    line: Other expenses (cash-flow adjustment)
+    source: 2001_CHEMANOL/2023_Annual_filed2024-03-24.pdf p.13, p.33
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Loss on disposal of property, plant and equipment (loss)
+    period: FY2024
+    amount_sar_m: 0.329
+    line: Other operating expenses, net (note 14)
+    source: 2001_CHEMANOL/2025_Annual_filed2026-06-30.pdf p.17, p.40
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Loss on disposal of property, plant and equipment (loss)
+    period: FY2025
+    amount_sar_m: 0.844
+    line: Other operating expenses, net (note 14)
+    source: 2001_CHEMANOL/2025_Annual_filed2026-06-30.pdf p.17, p.40
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Loss on scrap sales of property, plant and equipment (loss)
+    period: 9M2025
+    amount_sar_m: 0.84
+    line: Other operating expenses (cash-flow adjustment)
+    source: 2001_CHEMANOL/2026_Q3_filed2026-10-28.pdf p.8
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+developments:
+- date: 2022-07
+  category: financing
+  text: New SAR 455m Murabaha facility used to repay older loans.
+  source: 2001_CHEMANOL/2022_Annual_filed2023-03-04.pdf p.11; 2001_CHEMANOL/2026_Q3_filed2026-10-28.pdf p.16
+- date: '2024-02-25'
+  category: M&A
+  text: Took control of Addar Chemicals (84%, agreement of 2 November 2023); GCI (80%) followed on 29 May 2024 and Mdarat Al-Dhara (60%) was set up in March
+    2024. The 2026 interim now treats the purchases as related-party transactions because of a common board member.
+  source: 2001_CHEMANOL/2025_Annual_filed2026-06-30.pdf p.19, p.48-51; 2001_CHEMANOL/2026_Q3_filed2026-10-28.pdf p.28
+- date: '2024-05-15'
+  category: financing
+  text: Proposed rights issue cut from SAR 674.5m (proposed 13 February 2024) to SAR 350m.
+  source: 2001_CHEMANOL/2026_Q3_filed2026-10-28.pdf p.14
+- date: '2024-12-31'
+  category: event
+  text: Goodwill on ACC and GCI (SAR 127m) fully impaired; in FY2025 both businesses were fully impaired (SAR 336m).
+  source: 2001_CHEMANOL/2025_Annual_filed2026-06-30.pdf p.13, p.43
+- date: '2025-09-29'
+  category: financing
+  text: SAR 240m expansion tranche of the Murabaha facility cancelled; a DSCR covenant waiver was obtained for FY2025.
+  source: 2001_CHEMANOL/2026_Q3_filed2026-10-28.pdf p.16
+- date: '2025-12-31'
+  category: event
+  text: 'Auditors report a material uncertainty on going concern (also in FY2024): current liabilities above current assets, accumulated losses above half
+    of capital, claims of SAR 341m from former ACC and GCI shareholders and others, and SAR 234m of subsidiary loans settled directly by those shareholders.'
+  source: 2001_CHEMANOL/2025_Annual_filed2026-06-30.pdf p.3, p.18, p.20, p.72-73
+- date: '2026-07-14'
+  category: financing
+  text: Capital reduced from SAR 674.5m to SAR 150m to remove accumulated losses (CMA approval 7 May 2026, extraordinary general assembly 14 July 2026).
+  source: 2001_CHEMANOL/2026_Q3_filed2026-10-28.pdf p.12, p.14
+- date: '2026'
+  category: financing
+  text: Lenders agreed to defer 2026 principal instalments, a vendor agreed to defer payments on a major capital project, and a cost programme (WIN) was
+    started.
+  source: 2001_CHEMANOL/2026_Q3_filed2026-10-28.pdf p.13, p.16
+- date: '2026-09-30'
+  category: financing
+  text: SAR 350m rights issue file submitted to the Capital Market Authority; the company expects completion in Q4 2026.
+  source: 2001_CHEMANOL/2026_Q3_filed2026-10-28.pdf p.13, p.15
+- date: '2026'
+  category: event
+  text: Middle East conflict disrupted key shipping routes; the company used alternative export routes.
+  source: 2001_CHEMANOL/2026_Q3_filed2026-10-28.pdf p.25
+what_it_means:
+  improved: Gross margin recovered to 9.4% in 9M 2026 (2.9% in 9M 2025) and the operating loss narrowed to SAR 101m with no new impairments. The capital
+    reduction removed the accumulated losses.
+  weakened: Revenue has fallen every year, from SAR 1,077m in FY2022 to SAR 622m in FY2025 and SAR 432m in 9M 2026, and EBITDA has been negative since FY2025.
+    The 2024 acquisitions were written off within two years and brought claims of SAR 341m; equity attributable fell to SAR 162m.
+  why: Methanol and formaldehyde demand and prices weakened, overheads and finance costs stayed high, and the ACC and GCI plants ran with unplanned downtime
+    and low utilisation.
+  uncertain: Whether the SAR 350m rights issue completes, how the legal claims end, and whether lenders keep deferring instalments; the going-concern uncertainty
+    depends on all three.
+confidence_overall: Medium
+data_notes:
+- CASH excludes debt-service reserve and debt-service account balances inside "bank balances and cash" (FY2024 SAR 34.2m, 9M 2025 SAR 10.3m, FY2025 SAR
+  49.5m, 9M 2026 SAR 0.2m), as the company's own restated cash and cash equivalents do. A 9M 2026 deposit of SAR 15.8m restricted to debt service is not
+  in ST_DEP.
+- 'FY2023: the SAR 72.0m impairment is printed above gross profit. COGS is the cost-of-sales line and GP is as printed (SAR 9.4m), so REV - COGS does not
+  equal GP that year; we calculate gross profit before the impairment of SAR 81.4m. The FY2024 annual also printed a SAR 2.0m impairment above gross profit;
+  the FY2025 annual moved it below (FY2024 GP SAR 93.3m).'
+- 'Restatements: FY2024 restated in the FY2025 annual (note 38: provisional European prices -SAR 5.0m revenue, discounting of the ACC/GCI deferred consideration
+  +SAR 3.8m finance cost, intra-group provision removed +SAR 2.5m, restricted cash excluded); 1 January 2024 unaffected. 9M 2025 restated in the 2026 Q3
+  interim (note 20: revenue -SAR 7.4m, finance cost +SAR 5.7m, intra-group provisions of SAR 94.5m reversed, ECL reclassified); net loss SAR 570m to SAR
+  489m. The interim prints no 30 September 2025 balance sheet, so 9M 2025 TA and equity are rebuilt from the note 20 adjustments.'
+- 9M 2025 is restated while FY2025 is not, so a Q4 2025 implied by FY2025 less 9M 2025 mixes bases (the SAR 94.5m intra-group provision reversed in 9M 2025
+  is still inside the FY2025 annual figures as published).
+- 'Debt-like items outside DEBT: subsidiary SIDF and bank loans settled directly by former and current ACC/GCI shareholders and reclassified to other current
+  liabilities (SAR 234.3m at FY2025, SAR 10.0m at 9M 2026). Including them we calculate net debt of SAR 575m at FY2025 and SAR 315m at 9M 2026. Deferred
+  purchase consideration for ACC and GCI, under litigation, is also outside DEBT.'
+- 'Going concern: material uncertainty paragraphs in the FY2024 and FY2025 audit reports (Ernst & Young) and the 9M 2026 review report (PKF Al-Bassam).
+  The 2026 Q3 interim lists defaults on subsidiary loans, claims of SAR 341.2m and the mitigations (rights issue, capital reduction, lender deferrals, vendor
+  deferral, WIN programme).'
+- IMPAIR_CF FY2024 includes a SAR 7.6m write-down of construction in progress ("provision for other assets", notes 14 and 16) besides goodwill SAR 127.0m
+  and plant SAR 2.0m. FY2025 and 9M 2025 hold the SAR 336.5m impairment of ACC and GCI.
+- EBITDA excluding one-offs we calculate as SAR 355m (FY2022), SAR 37.4m (FY2023), SAR 3.8m (FY2024), -SAR 60.1m (FY2025), -SAR 32.9m (9M 2025) and -SAR
+  30.7m (9M 2026).
+- 'Kept in operating income: expected credit losses (SAR 2.2m FY2024, SAR 4.5m FY2025, SAR 0.8m 9M 2025, SAR 3.4m 9M 2026), inventory provisions (SAR 2.3m
+  9M 2025, SAR 3.0m 9M 2026) and a FY2025 loss on scrap sales of SAR 2.0m that the note does not describe as a disposal of PP&E. Bank charges (SAR 3.0m
+  FY2024, SAR 2.4m FY2025) are in other operating expenses, not finance cost.'
+- 'Zakat items stay in the zakat line: a SAR 7.6m prior-year credit inside the FY2024 charge, a SAR 4.4m reversal in FY2025 and a SAR 3.7m refund in 9M
+  2026.'
+- The FY2022 annual (statements), the FY2023 statements, the FY2024 audit report and the 2026 Q3 statements are scanned and were read by OCR; one OCR error
+  (9M 2025 depreciation) was corrected from the page image. Accumulated losses of SAR 531.5m were absorbed against share capital in 2021.

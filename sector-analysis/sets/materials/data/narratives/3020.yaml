@@ -1,0 +1,246 @@
+ticker: '3020'
+headline: Revenue grew from SAR 1,008m (FY2022) to SAR 1,423m (FY2025) and 3.7% to SAR 1,061m in 9M 2026 as the new Al-Kharj plant came on stream (lines
+  1-2 from November 2022, third line from July 2026). Capex of about SAR 2.0bn since FY2022 lifted debt to SAR 1,915m, and reported profit leans on gains
+  from selling the old plant (SAR 164m in FY2025, SAR 34.9m in 9M 2026), all one-offs in our figures.
+lfl_basis:
+  definition_used: Standard bridge on IFRS revenue (cement and clinker sold in Saudi Arabia). Yamama is a single Saudi company; its associates are equity-accounted,
+    so perimeter, FX and hyperinflation are none identified. FY2022 revenue is as re-presented in the FY2023 annual (selling expenses netted), so the accounting
+    step is none identified too. Organic growth equals reported growth (-7.2%, +25.4%, +21.3%, +3.7%). The move to the new plant (November 2022) and the
+    third line (July 2026) are shown as new capacity, not determinable because neither volumes nor the lines' revenue are disclosed.
+  perimeter_changes:
+  - event: No business acquired or sold; associates Saudi Yemeni Cement (20%, fully impaired) and Cement Product Industry (33.33%)
+    date: FY2022-9M2026
+    effect: equity-accounted; no revenue
+    source: 3020_YC/2026_Q3_filed2026-10-27.pdf p.14
+  capacity_changes:
+  - event: 'New plant at northern Al-Halal, Al-Kharj: lines 1 and 2 at full capacity, replacing the old plant'
+    date: '2022-11-01'
+    effect: revenue of the new lines not disclosed (not determinable)
+    source: 3020_YC/2022_Annual_filed2023-02-16.pdf p.21
+  - event: Third production line (SAR 1,250m)
+    date: 2026-07
+    effect: revenue not disclosed (not determinable)
+    source: 3020_YC/2026_Q3_filed2026-10-27.pdf p.11
+  fx_exposure: 'None: all sales are to domestic customers in riyals.'
+  price_volume_support: Not determinable. No tonnes, capacity or prices are printed; the company reports one segment.
+  confidence: High for the perimeter, FX, hyperinflation and accounting steps; new capacity and the price/volume split are not determinable.
+  uncertain: How much of the FY2024-FY2025 growth came from volume on the new plant rather than price, and what the third line adds.
+price_volume:
+- period: FY2025 vs FY2024
+  text: Revenue rose SAR 250m (+21.3%) to SAR 1,423m while cost of revenue rose 39.3% to SAR 890m. No volumes or prices are given, so the price/volume split
+    is not determinable.
+  basis: disclosed amounts; split not determinable
+  confidence: High for the amounts
+  source: 3020_YC/2025_Annual_filed2026-02-25.pdf p.8
+  refs:
+  - 3020-FY2025-REV
+  - 3020-FY2024-REV
+  - 3020-FY2025-COGS
+  - 3020-FY2024-COGS
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: 'Revenue fell 7.2% to SAR 935m and gross profit 17.9% to SAR 335m; gross margin 35.9% (40.5%), as depreciation of the new plant ran for a full
+      year: D&A rose to SAR 179m (SAR 35.6m in FY2022, which also carried a SAR 72.0m provision on old-plant spare parts in IMPAIR_CF). Finance cost rose
+      to SAR 42.6m (SAR 6.8m). One-offs added SAR 69.1m: a SAR 32.7m gain on selling old-plant equipment, a SAR 19.0m reversal of prior-year zakat provisions
+      and SAR 15.0m of delay fines received from contractors (both in other income), and a SAR 2.4m gain on the Murabaha fund. Attributable profit fell
+      14.5% to SAR 304m; net margin 32.5%, ROE 6.5%. Operating cash flow fell to SAR 86.7m (SAR 518m) as trade payables fell SAR 161m and prepayments rose
+      SAR 135m; capex of SAR 281m left free cash flow at SAR -194m. Our operating income and EBITDA move with the FIN_INC correction (see data notes).'
+    source: 3020_YC/2023_Annual_filed2024-02-19.pdf p.8 (P&L), p.10 (cash flow), p.29 (zakat), p.30-31 (investment and other income)
+    refs:
+    - 3020-FY2023-REV
+    - 3020-FY2023-GP
+    - 3020-FY2023-DA_CF
+    - 3020-FY2022-DA_CF
+    - 3020-FY2022-IMPAIR_CF
+    - 3020-FY2023-FIN_COST
+    - 3020-FY2022-FIN_COST
+    - 3020-FY2023-NI_ATTR
+    - 3020-FY2023-CFO
+    - 3020-FY2023-CAPEX
+    - 3020-FY2023-FCF
+  - period: FY2024
+    driver: 'Revenue rose 25.4% to SAR 1,173m and gross profit 59.3% to SAR 534m; gross margin 45.5% (re-presented: SAR 5.2m of employee-benefit interest
+      moved from cost of revenue to finance cost). Our operating income was SAR 488m, operating margin 41.6%; EBITDA SAR 673m, EBITDA margin 57.4%. The
+      only one-off was a SAR 20.0m gain on selling old-plant equipment. Finance cost rose to SAR 59.2m. Attributable profit rose 38.3% to SAR 421m; net
+      margin 35.9%, ROE 8.8%. Operating cash flow rose to SAR 584m, but capex of SAR 985m for the third line left free cash flow at SAR -401m and net debt
+      rose to SAR 1,732m; net debt / EBITDA 2.6x. Aramco notified new fuel prices from 1 January 2024; the company does not quantify the effect.'
+    source: 3020_YC/2025_Annual_filed2026-02-25.pdf p.8, p.10, p.33 (re-presented comparatives); 3020_YC/2024_Annual_filed2025-03-04.pdf p.8; 3020_YC/2023_Annual_filed2024-02-19.pdf
+      p.33 (fuel prices)
+    refs:
+    - 3020-FY2024-REV
+    - 3020-FY2024-GP
+    - 3020-FY2024-OPINC
+    - 3020-FY2024-EBITDA_C
+    - 3020-FY2024-FIN_COST
+    - 3020-FY2024-NI_ATTR
+    - 3020-FY2024-CFO
+    - 3020-FY2024-CAPEX
+    - 3020-FY2024-FCF
+    - 3020-FY2024-NET_DEBT
+  - period: FY2025
+    driver: Revenue rose 21.3% to SAR 1,423m, but cost of revenue rose 39.3% to SAR 890m, so gross profit was flat at SAR 534m; gross margin 37.5% (45.5%).
+      Aramco changed fuel prices again from 1 January 2025 (effect not quantified by the company). The year also carried a SAR 31.8m impairment of spare
+      parts (IMPAIR_CF, outside EBITDA) and a SAR 20.2m expected credit loss (inside EBITDA, not a one-off). A SAR 164m gain on selling accessories of the
+      old production lines and old gas turbines (one-off) lifted EBITDA 16.7% to SAR 786m, EBITDA margin 55.2%; without it we calculate EBITDA of SAR 622m.
+      Finance cost rose to SAR 67.6m. Attributable profit rose 14.8% to SAR 483m; net margin 33.9%, ROE 9.8%. Operating cash flow was SAR 599m and capex
+      SAR 416m (free cash flow SAR 183m); net debt fell to SAR 1,558m, net debt / EBITDA 2.0x.
+    source: 3020_YC/2025_Annual_filed2026-02-25.pdf p.8 (P&L), p.10 (cash flow), p.25 (impairment), p.29 (ECL), p.33 (notes 25-27); 3020_YC/2024_Annual_filed2025-03-04.pdf
+      p.37 (fuel prices)
+    refs:
+    - 3020-FY2025-REV
+    - 3020-FY2025-COGS
+    - 3020-FY2024-COGS
+    - 3020-FY2025-GP
+    - 3020-FY2025-IMPAIR_CF
+    - 3020-FY2025-EBITDA_C
+    - 3020-FY2025-FIN_COST
+    - 3020-FY2025-NI_ATTR
+    - 3020-FY2025-CFO
+    - 3020-FY2025-CAPEX
+    - 3020-FY2025-FCF
+    - 3020-FY2025-NET_DEBT
+  - period: 9M2026
+    driver: Revenue rose 3.7% to SAR 1,061m (Q3 alone SAR 366m against SAR 312m, after the third line started in July 2026) and gross profit 11.0% to SAR
+      426m; gross margin 40.2% (37.5%). Gains on selling old-line accessories and part of the old gas turbines were SAR 34.9m (SAR 26.5m; one-offs), and
+      other income rose to SAR 14.5m (SAR 6.1m), mainly revenue from diverse products (SAR 9.6m). EBITDA rose 13.1% to SAR 560m, EBITDA margin 52.8% (48.4%).
+      Finance cost rose to SAR 61.1m (SAR 44.4m), including SAR 5.8m of employee-benefit interest that 9M 2025 does not include. Attributable profit rose
+      13.8% to SAR 340m; net margin 32.1%. Operating cash flow fell to SAR 168m (SAR 506m) as receivables (SAR 96.4m), inventories (SAR 91.3m) and prepayments
+      (SAR 56.7m) rose and payables fell SAR 53.7m; capex fell to SAR 93.1m. Net debt was SAR 1,683m; net debt / EBITDA 2.3x (annualised).
+    source: 3020_YC/2026_Q3_filed2026-10-27.pdf p.5 (P&L), p.7 (cash flow), p.11 (third line), p.18 (notes 17-19)
+    refs:
+    - 3020-9M2026-REV
+    - 3020-9M2026-GP
+    - 3020-9M2026-EBITDA_C
+    - 3020-9M2025-EBITDA_C
+    - 3020-9M2026-FIN_COST
+    - 3020-9M2025-FIN_COST
+    - 3020-9M2026-NI_ATTR
+    - 3020-9M2026-CFO
+    - 3020-9M2025-CFO
+    - 3020-9M2026-CAPEX
+    - 3020-9M2026-NET_DEBT
+  one_offs:
+  - item: Gain on sale of old-plant equipment (property, plant and equipment)
+    period: FY2022
+    amount_sar_m: 34.477
+    line: Separate line in the income statement (note 5-1)
+    source: 3020_YC/2022_Annual_filed2023-02-16.pdf p.8, p.21
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Realised gain on registered Murabaha funds at FVTPL
+    period: FY2022
+    amount_sar_m: 2.837
+    line: Investment income (note 25)
+    source: 3020_YC/2022_Annual_filed2023-02-16.pdf p.30, p.26
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Gain on sale of old-plant equipment (property, plant and equipment)
+    period: FY2023
+    amount_sar_m: 32.678
+    line: Separate line in the income statement
+    source: 3020_YC/2023_Annual_filed2024-02-19.pdf p.8, p.10
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Realised and unrealised gain on the registered Murabaha fund at FVTPL (settled in 2023)
+    period: FY2023
+    amount_sar_m: 2.425
+    line: Investment income (note 25)
+    source: 3020_YC/2023_Annual_filed2024-02-19.pdf p.30, p.27
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Reversal of zakat provisions for prior years (2013-2020) inside other income
+    period: FY2023
+    amount_sar_m: 19.0
+    line: Other income (note 26)
+    source: 3020_YC/2023_Annual_filed2024-02-19.pdf p.31, p.29
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Delay fines received from contractors (compensation) inside other income
+    period: FY2023
+    amount_sar_m: 14.989
+    line: Other income (note 26)
+    source: 3020_YC/2023_Annual_filed2024-02-19.pdf p.31
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Gain on sale of old-plant equipment (property, plant and equipment)
+    period: FY2024
+    amount_sar_m: 20.029
+    line: Separate line in the income statement
+    source: 3020_YC/2024_Annual_filed2025-03-04.pdf p.8, p.10
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Gain on sale of accessories of old production lines and old gas turbines (fully depreciated)
+    period: FY2025
+    amount_sar_m: 163.563
+    line: Separate line in the income statement (note 27)
+    source: 3020_YC/2025_Annual_filed2026-02-25.pdf p.8, p.33
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Gain on sale of accessories of old production lines and old gas turbines
+    period: 9M2025
+    amount_sar_m: 26.501
+    line: Separate line in the income statement (note 17)
+    source: 3020_YC/2026_Q3_filed2026-10-27.pdf p.5, p.7
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Gain on sale of accessories of old production lines and part of the old gas turbines (fully depreciated)
+    period: 9M2026
+    amount_sar_m: 34.862
+    line: Separate line in the income statement (note 17)
+    source: 3020_YC/2026_Q3_filed2026-10-27.pdf p.5, p.18
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+developments:
+- date: '2022-11-01'
+  category: capacity
+  text: Lines 1 and 2 of the new plant at northern Al-Halal, Al-Kharj, at full capacity (SAR 4.66bn moved from CWIP); the old plant's equipment and gas
+    turbines have been sold off in parts since 2022.
+  source: 3020_YC/2022_Annual_filed2023-02-16.pdf p.21; 3020_YC/2025_Annual_filed2026-02-25.pdf p.33
+- date: '2024-01-01'
+  category: regulation
+  text: Aramco changed the prices of fuel products used in cement production from 1 January 2024 and again from 1 January 2025; the company does not quantify
+    the effect.
+  source: 3020_YC/2023_Annual_filed2024-02-19.pdf p.33; 3020_YC/2024_Annual_filed2025-03-04.pdf p.37
+- date: 2026-Q1
+  category: financing
+  text: The last instalment of the SAR 900m SIDF loan for the new plant was paid (SAR 105m outstanding at end-2025); all debt is now local bank Murabaha
+    loans (SAR 1,915m at 30 September 2026).
+  source: 3020_YC/2026_Q3_filed2026-10-27.pdf p.16
+- date: 2026-07
+  category: capacity
+  text: The third production line (SAR 1,250m) began commercial operation. Capital-work commitments were SAR 332m at 30 September 2026 (SAR 207m at end-2025).
+  source: 3020_YC/2026_Q3_filed2026-10-27.pdf p.11, p.22
+- date: FY2022-9M2026
+  category: strategy
+  text: 'Holdings: Saudi Yemeni Cement (20%, carried at nil after a SAR 75.06m impairment) and Cement Product Industry (33.33%, SAR 56.0m; bag supplier,
+    purchases SAR 15.2m in 9M 2026); 3.92% of Industrialization & Energy Services at FVOCI.'
+  source: 3020_YC/2026_Q3_filed2026-10-27.pdf p.14, p.17
+what_it_means:
+  improved: Revenue grew 41% from FY2022 to FY2025 (we calculate) and 9M 2026 gross margin recovered to 40.2% with EBITDA up 13.1%; the SIDF loan is repaid
+    and capex fell to SAR 93.1m in 9M 2026 once the third line was finished.
+  weakened: Debt rose from SAR 1,103m (FY2022) to SAR 1,915m, FY2025 gross margin fell to 37.5% as costs rose faster than sales, and 9M 2026 operating cash
+    flow fell to SAR 168m on working capital.
+  why: The new plant and third line drove both the growth and the debt; fuel price changes from 2024 and 2025 and the new plant's depreciation raised costs.
+    Gains on selling the old plant (SAR 286m from FY2022 to 9M 2026, we calculate) have flattered reported profit.
+  uncertain: How much volume the third line adds, how long old-plant asset sales continue, and whether more receivables are impaired after the SAR 20.2m
+    credit-loss charge in FY2025.
+confidence_overall: Medium
+data_notes:
+- 'FIN_INC corrected (sector rule): the FY2022 and FY2023 values (SAR 2.8m and SAR 2.4m) were returns on registered Murabaha funds, which are
+  investments, so FIN_INC is now 0 and the returns are one-offs inside operating income. After the dataset is rebuilt we calculate operating income of SAR
+  375m (FY2022) and SAR 357m (FY2023) and EBITDA of SAR 483m (47.9% of revenue) and SAR 536m (57.3%); FY2024 onwards is unchanged. From FY2025 FIN_INC is
+  income on Islamic Murabaha deposits with local banks (SAR 1.3m in FY2025, SAR 4.9m in 9M 2026).'
+- ST_DEP holds the short-term Islamic Murabaha deposits with local banks carried at FVTPL (SAR 227.0m at end-2025, SAR 5.0m at 30 September 2025, SAR 46.0m
+  at 30 September 2026). The SAR 225m of registered Murabaha funds at end-2022 were fund investments and are not in ST_DEP or cash.
+- CAPEX includes cash additions to capital work in progress (the new plant and the third line; corrected). The interims show capitalised finance
+  costs paid as a separate investing line (SAR 26.4m in 9M 2025, SAR 26.1m in 9M 2026), which we leave out of CAPEX; the FY CWIP additions (SAR 394m in
+  FY2025) may include them, so FY and 9M capex are not on exactly the same basis.
+- 'Finance cost basis: FY2024 was re-presented in the FY2025 annual to include SAR 5.2m of interest on employee benefit obligations (moved out of cost of
+  revenue). 9M 2026 includes SAR 5.8m of such interest but 9M 2025 was not re-presented, so 9M finance cost and gross profit are on different bases.'
+- 'Operating cash flow basis: the annual cash flows start from profit before zakat without adding back finance cost (after interest), while the 2026 Q3
+  interim adds finance cost back and shows interest paid in financing (SAR 29.6m) and capitalised interest in investing; 9M 2025 was re-presented the same
+  way (SAR 490m to SAR 506m). FY and 9M operating cash flows are therefore on different bases.'
+- 'Restatements: FY2022 revenue and gross profit are as re-presented in the FY2023 annual (selling expenses of SAR 14.6m netted). FY2023 D&A includes the
+  SAR 4.1m spare-parts obsolescence charge (FY2024 annual). FY2024 cost of revenue, gross profit, finance cost, D&A and operating cash flow are as re-presented
+  in the FY2025 annual. 9M 2025 D&A, operating cash flow and capex are as re-presented in the 2026 Q3 interim.'
+- 'IMPAIR_CF: FY2022 SAR 72.0m obsolescence provision on old-plant main spare parts held in PP&E (alternative view: depreciation; EBITDA is the same either
+  way); FY2025 SAR 31.8m impairment of spare parts. The FY2024 annual later reclassified the obsolescence provision to accumulated depreciation.'
+- 'Expected credit losses: a SAR 20.2m charge in FY2025 (the allowance is unchanged at 30 September 2026). EBITDA without it would be SAR 806m in FY2025
+  (we calculate).'
+- EBITDA excluding one-offs we calculate as SAR 446m (FY2022), SAR 467m (FY2023), SAR 653m (FY2024), SAR 622m (FY2025, 43.7% of revenue), SAR 469m (9M 2025)
+  and SAR 525m (9M 2026), using the corrected FIN_INC for FY2022-FY2023.
+- Investment income on the face of the P&L mixes Murabaha income, FVOCI and real-estate-fund dividends and the share of associates; only the deposit part
+  is FIN_INC and the share of associates is SHARE_JV.
+- The FY2022-FY2024 annual statements and the 2025 Q3 and 2026 Q3 interim statements are scanned images; figures were read by OCR and checked against totals.
+- No going-concern language; audit opinions unmodified for FY2022-FY2025.

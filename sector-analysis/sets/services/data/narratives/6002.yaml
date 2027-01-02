@@ -1,0 +1,459 @@
+ticker: '6002'
+headline: >-
+  Herfy's revenue fell every year, from SAR 1,244m in FY2022 to SAR 1,083m in FY2025 (4.5% a year) and by 4.1% to SAR 784m in 9M 2026,
+  as the restaurant network shrank from 393 at end-2023 to 370 and sales per restaurant fell; with no acquisitions or foreign operations,
+  reported and like-for-like growth are the same. EBITDA halved to SAR 109m in FY2024, when costs rose against falling sales and credit
+  losses jumped, then recovered to SAR 162m in FY2025 and SAR 146m in 9M 2026 (+15.5%) as staff, material and maintenance costs fell.
+  Impairments (SAR 35.0m in FY2025, mainly the idle Sudair factory) and lease interest kept the company loss-making in FY2024 and FY2025
+  (SAR 116.5m and SAR 77.5m); 9M 2026 brought a small profit of SAR 2.1m. Bank debt was repaid in 2024, so net debt of SAR 379m at 30
+  September 2026 is lease liabilities less cash.
+lfl_basis:
+  definition_used: >-
+    Standard bridge on reported revenue (sales net of discounts, rebates and returns, plus rental income from investment property),
+    each period from the latest filing that presents it. Herfy is a single Saudi company with no subsidiaries, acquisitions, disposals
+    or foreign operations, and prior-period revenue is unchanged in later filings, so there is no perimeter, FX, hyperinflation or accounting
+    step: reported growth (-5.6% in FY2023, -4.2% in FY2024, -3.8% in FY2025, -4.1% in 9M 2026) is like-for-like growth, including the
+    effect of restaurant openings and closures, which the filings do not quantify.
+  perimeter_changes:
+  - event: >-
+      No acquisition, disposal, discontinued operation or subsidiary; stand-alone statements of the head office, restaurants, bakeries,
+      shops and factories
+    date: FY2022-9M2026
+    effect: none identified
+    source: 6002_HERFY_FOODS/2025_Annual_filed2026-03-11.pdf p.13
+  - event: Savola Group remains the ultimate parent with 49%; no change of control
+    date: FY2024-FY2025
+    effect: none
+    source: 6002_HERFY_FOODS/2025_Annual_filed2026-03-11.pdf p.13
+  capacity_changes:
+  - event: Restaurants (owned + leased) 386 at end-2021 and 391 at end-2022
+    date: '2022'
+    effect: not determinable (openings, closures and their revenue not printed)
+    source: 6002_HERFY_FOODS/2022_Annual_filed2023-03-29.pdf p.11
+  - event: Restaurants 393 at end-2023
+    date: '2023'
+    effect: not determinable
+    source: 6002_HERFY_FOODS/2023_Annual_filed2024-03-13.pdf p.11
+  - event: Restaurants 382 at end-2024 (381 at 30 September 2024)
+    date: '2024'
+    effect: not determinable
+    source: >-
+      6002_HERFY_FOODS/2024_Annual_filed2025-03-11.pdf p.12; 6002_HERFY_FOODS/2024_Q3_filed2024-11-03.pdf p.8
+  - event: Restaurants 372 at end-2025 and at 30 September 2025 (41 owned, 331 leased)
+    date: '2025'
+    effect: not determinable
+    source: >-
+      6002_HERFY_FOODS/2025_Annual_filed2026-03-11.pdf p.13; 6002_HERFY_FOODS/2025_Q3_filed2025-11-09.pdf p.8
+  - event: Restaurants 370 at 30 September 2026 (368 at 31 March and 30 June 2026)
+    date: '2026'
+    effect: not determinable
+    source: 6002_HERFY_FOODS/2026_Q3_filed2026-11-05.pdf p.8; 6002_HERFY_FOODS/2026_Q1_filed2026-05-10.pdf p.8
+  - event: Bakeries and Doka bakery shops are operated, but no count is printed
+    date: FY2022-9M2026
+    effect: not determinable
+    source: 6002_HERFY_FOODS/2025_Annual_filed2026-03-11.pdf p.13
+  fx_exposure: >-
+    None. All restaurants are in Saudi Arabia, the company reports that its transactions are principally in Saudi riyals and US dollars
+    and that it has no significant currency exposure (the riyal is pegged to the dollar). Export sales were SAR 5.7m in FY2025 (SAR
+    4.4m in FY2024); franchise fees from Kuwait, Nigeria and Bangladesh (SAR 0.7m in FY2025) are in other income.
+  price_volume_support: >-
+    Partial. The filings give restaurant numbers at each period end, revenue and gross profit by segment (restaurants and catering,
+    meat factory, bakeries and other), revenue by region, and gross sales before discounts, rebates and returns. Transactions, average
+    ticket and menu prices are not printed, so a price/volume split is not determinable; we calculate restaurants-and-catering revenue
+    per average restaurant as a proxy.
+  confidence: High for the bridge (no perimeter, FX or accounting step); Low for the price/volume split
+  uncertain: Revenue from new and closed restaurants, menu price changes and transaction counts.
+price_volume:
+- period: FY2023 vs FY2022
+  text: >-
+    Revenue fell 5.6% to SAR 1,174m. Restaurants and catering fell 8.7% to SAR 898m, while the meat factory's external sales rose 14.6%
+    to SAR 89.2m and bakeries 2.4% to SAR 186m. Restaurants rose from 391 to 393, so we calculate restaurants revenue per average restaurant
+    fell 9.5% to SAR 2.29m. Gross sales fell 5.9% to SAR 1,271m; discounts were 5.5% of gross sales (5.7%). Rental income rose 19.0%
+    to SAR 26.0m.
+  basis: >-
+    disclosed (segments, restaurant counts, gross sales); calculated revenue per restaurant; price/volume not determinable
+  confidence: Medium
+  source: >-
+    6002_HERFY_FOODS/2023_Annual_filed2024-03-13.pdf p.11, p.47, p.50; 6002_HERFY_FOODS/2022_Annual_filed2023-03-29.pdf p.11
+  refs:
+  - 6002-FY2023-REV
+  - 6002-FY2022-REV
+- period: FY2024 vs FY2023
+  text: >-
+    Revenue fell 4.2% to SAR 1,125m. Restaurants and catering fell 3.1% to SAR 870m and bakeries 12.0% to SAR 164m; the meat factory
+    rose 1.5% to SAR 90.6m. Restaurants fell from 393 to 382: we calculate the average count fell 1.1% and revenue per average restaurant
+    2.0% to SAR 2.25m. Gross sales fell 4.0% to SAR 1,219m and discounts rose to 6.1% of gross sales.
+  basis: >-
+    disclosed (segments, restaurant counts, gross sales); calculated revenue per restaurant; price/volume not determinable
+  confidence: Medium
+  source: >-
+    6002_HERFY_FOODS/2024_Annual_filed2025-03-11.pdf p.12; 6002_HERFY_FOODS/2025_Annual_filed2026-03-11.pdf p.44, p.47
+  refs:
+  - 6002-FY2024-REV
+  - 6002-FY2023-REV
+- period: FY2025 vs FY2024
+  text: >-
+    Revenue fell 3.8% to SAR 1,083m. Restaurants and catering fell 2.4% to SAR 849m and bakeries 14.3% to SAR 141m; the meat factory
+    rose 2.7% to SAR 93.0m. Restaurants fell from 382 to 372, while we calculate revenue per average restaurant rose 0.3% to SAR 2.25m,
+    so the restaurants decline came from fewer outlets. Gross sales fell 5.3% to SAR 1,155m; returns fell to SAR 13.7m from SAR 32.1m.
+    By region, Central fell 10.6% to SAR 574m and Northern 19.2%, while Eastern rose 16.9% and Western 18.3%.
+  basis: >-
+    disclosed (segments, regions, restaurant counts, gross sales); calculated revenue per restaurant; price/volume not determinable
+  confidence: Medium
+  source: 6002_HERFY_FOODS/2025_Annual_filed2026-03-11.pdf p.13, p.44-45, p.47
+  refs:
+  - 6002-FY2025-REV
+  - 6002-FY2024-REV
+- period: 9M2026 vs 9M2025
+  text: >-
+    Revenue fell 4.1% to SAR 784m. Restaurants and catering fell 8.8% to SAR 591m, while bakeries rose 15.4% to SAR 117m and the meat
+    factory 11.4% to SAR 76.2m. Restaurants were 370 at 30 September 2026 against 372 a year earlier; we calculate restaurants revenue
+    per average restaurant fell 7.4%. Gross sales fell 5.3% to SAR 826m, but discounts fell to SAR 41.0m (5.0% of gross sales) from
+    SAR 52.9m (6.1%).
+  basis: >-
+    disclosed (segments, restaurant counts, gross sales); calculated revenue per restaurant; price/volume not determinable
+  confidence: Medium
+  source: >-
+    6002_HERFY_FOODS/2026_Q3_filed2026-11-05.pdf p.8, p.18, p.20; 6002_HERFY_FOODS/2025_Q3_filed2025-11-09.pdf p.8
+  refs:
+  - 6002-9M2026-REV
+  - 6002-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: >-
+      Gross profit fell 7.4% to SAR 284m; gross margin 24.2% (24.7%). Material costs fell 11.8% to SAR 333m, but repairs rose to SAR
+      30.2m (SAR 19.9m) and sales commissions to SAR 60.1m (SAR 53.1m). General and administrative expenses fell to SAR 67.7m (SAR 73.4m)
+      and credit losses reversed by SAR 1.6m (a SAR 4.5m charge in FY2022). We calculate EBITDA fell 4.3% to SAR 217m, EBITDA margin
+      18.5% (18.3%), including one-off gains of SAR 1.7m (PP&E sales, a lease termination and a fund). With no impairment (SAR 17.5m
+      in FY2022), operating margin was 3.6% (3.3%). Finance costs, mainly lease interest, fell to SAR 31.8m and net profit rose to SAR
+      8.4m (SAR 3.5m); net margin 0.7%; ROE 0.8%. Operating cash flow fell 24.1% to SAR 190m and capex to SAR 67.8m; net debt / EBITDA
+      2.6x.
+    source: >-
+      6002_HERFY_FOODS/2023_Annual_filed2024-03-13.pdf p.8 (income statement), p.10 (cash flow), p.47-48 (notes 23-25)
+    refs:
+    - 6002-FY2023-REV
+    - 6002-FY2023-GP
+    - 6002-FY2023-EBITDA_C
+    - 6002-FY2023-OPINC
+    - 6002-FY2023-IMPAIR_CF
+    - 6002-FY2023-FIN_COST
+    - 6002-FY2023-NI_ATTR
+    - 6002-FY2023-CFO
+    - 6002-FY2023-CAPEX
+    - 6002-FY2023-NET_DEBT
+    - 6002-FY2022-GP
+    - 6002-FY2022-EBITDA_C
+    - 6002-FY2022-IMPAIR_CF
+  - period: FY2024
+    driver: >-
+      Gross profit fell 23.6% to SAR 217m; gross margin 19.3% (24.2%), as revenue fell SAR 48.9m while cost of revenues rose 2.1%: rent
+      rose to SAR 21.4m from SAR 7.3m (short-term leases outside IFRS 16 rose to SAR 22.7m), utilities to SAR 64.0m (SAR 57.0m), and
+      material costs fell only 2.6%. Selling and distribution expenses rose 10.7% to SAR 208m, with aggregator commissions of SAR 64.8m
+      (SAR 53.4m) and marketing of SAR 85.8m (SAR 80.4m); general and administrative expenses rose to SAR 74.3m. Credit losses were
+      a charge of SAR 12.5m. We calculate EBITDA fell 49.8% to SAR 109m; EBITDA margin 9.7%; operating margin -5.9%. After finance costs
+      of SAR 35.1m and zakat of SAR 14.9m, which includes SAR 7.8m for 2014-2022 settled with ZATCA on appeal (below PBT), the net loss
+      was SAR 116.5m; net margin -10.4%; ROE -11.9%. Operating cash flow fell 28.9% to SAR 135m, capex to SAR 19.1m, and bank debt was
+      repaid; net debt / EBITDA 4.7x.
+    source: >-
+      6002_HERFY_FOODS/2024_Annual_filed2025-03-11.pdf p.9 (income statement), p.11 (cash flow), p.32, p.42-43 (notes 19, 22-24); 6002_HERFY_FOODS/2025_Annual_filed2026-03-11.pdf
+      p.45
+    refs:
+    - 6002-FY2024-REV
+    - 6002-FY2024-GP
+    - 6002-FY2024-COGS
+    - 6002-FY2024-EBITDA_C
+    - 6002-FY2024-OPINC
+    - 6002-FY2024-FIN_COST
+    - 6002-FY2024-ZAKAT_TAX
+    - 6002-FY2024-NI_ATTR
+    - 6002-FY2024-CFO
+    - 6002-FY2024-CAPEX
+    - 6002-FY2024-DEBT
+    - 6002-FY2024-NET_DEBT
+    - 6002-FY2023-GP
+    - 6002-FY2023-EBITDA_C
+  - period: FY2025
+    driver: >-
+      Gross profit rose 19.0% to SAR 259m; gross margin 23.9% (19.3%), although revenue fell 3.8%: employee costs in cost of revenues
+      fell 18.6% to SAR 203m (4,355 employees against 5,178), material costs 5.3% to SAR 308m and repairs to SAR 20.6m (SAR 27.4m).
+      Selling and distribution expenses fell to SAR 204m (aggregator commissions SAR 58.6m, marketing SAR 93.2m), general and administrative
+      expenses to SAR 67.4m, and credit losses to SAR 1.9m. Other income fell to SAR 6.6m (SAR 10.8m), after a SAR 2.8m loss on PP&E
+      disposals. We calculate EBITDA rose 48.4% to SAR 162m, EBITDA margin 15.0% (9.7%). Impairments of SAR 35.0m, mainly the full write-down
+      of the idle Sudair factory and its land-lease right of use (SAR 35.7m), left an operating margin of -3.9%. Finance costs were
+      SAR 32.5m and the net loss SAR 77.5m; net margin -7.2%; ROE -8.7%. Operating cash flow rose 6.1% to SAR 144m and capex was SAR
+      14.1m; net debt / EBITDA 2.7x.
+    source: >-
+      6002_HERFY_FOODS/2025_Annual_filed2026-03-11.pdf p.10 (income statement), p.12 (cash flow), p.33 (impairment), p.41, p.45 (notes
+      20-22)
+    refs:
+    - 6002-FY2025-REV
+    - 6002-FY2025-GP
+    - 6002-FY2025-COGS
+    - 6002-FY2025-EBITDA_C
+    - 6002-FY2025-OPINC
+    - 6002-FY2025-IMPAIR_CF
+    - 6002-FY2025-FIN_COST
+    - 6002-FY2025-NI_ATTR
+    - 6002-FY2025-CFO
+    - 6002-FY2025-CAPEX
+    - 6002-FY2025-NET_DEBT
+    - 6002-FY2024-GP
+    - 6002-FY2024-EBITDA_C
+  - period: 9M2026
+    driver: >-
+      Gross profit rose 10.7% to SAR 221m; gross margin 28.2% (24.5%), as cost of revenues fell 8.9% to SAR 563m and discounts fell;
+      bakeries' gross profit rose to SAR 38.9m from SAR 24.4m and restaurants' to SAR 132m from SAR 121m. Selling and distribution expenses
+      fell to SAR 147m (SAR 155m), general and administrative expenses were SAR 53.6m (SAR 52.2m) and other income fell to SAR 4.2m
+      (SAR 7.5m). We calculate EBITDA rose 15.5% to SAR 146m, EBITDA margin 18.7% (15.5%). An impairment reversal of SAR 2.2m on idle
+      assets redeployed to restaurants replaced the SAR 38.3m charge of 9M 2025, so operating margin was 3.3% (-4.9%). Finance costs
+      were SAR 22.5m and net profit SAR 2.1m (a loss of SAR 65.8m); net margin 0.3%; annualised ROE 0.3% (-9.8%). Operating cash flow
+      rose 26.0% to SAR 133m; net debt / EBITDA 1.9x.
+    source: >-
+      6002_HERFY_FOODS/2026_Q3_filed2026-11-05.pdf p.5 (income statement), p.7 (cash flow), p.14, p.20 (segments)
+    refs:
+    - 6002-9M2026-REV
+    - 6002-9M2026-GP
+    - 6002-9M2026-COGS
+    - 6002-9M2026-EBITDA_C
+    - 6002-9M2026-OPINC
+    - 6002-9M2026-IMPAIR_CF
+    - 6002-9M2026-FIN_COST
+    - 6002-9M2026-NI_ATTR
+    - 6002-9M2026-CFO
+    - 6002-9M2026-NET_DEBT
+    - 6002-9M2025-GP
+    - 6002-9M2025-EBITDA_C
+    - 6002-9M2025-IMPAIR_CF
+    - 6002-9M2025-NI_ATTR
+  one_offs:
+  - item: Gain on sale of property, plant and equipment
+    period: FY2022
+    amount_sar_m: 0.733
+    line: Other income, net
+    source: 6002_HERFY_FOODS/2023_Annual_filed2024-03-13.pdf p.47
+    tax_nci: >-
+      No minorities (stand-alone company, all profit attributable to shareholders); zakat effect not disclosed: not determinable, profit
+      kept as reported
+  - item: Gain on financial assets held at fair value through profit or loss (fund)
+    period: FY2022
+    amount_sar_m: 0.537
+    line: Gains on financial assets held at FVTPL (own line inside operating profit)
+    source: 6002_HERFY_FOODS/2023_Annual_filed2024-03-13.pdf p.8
+    tax_nci: >-
+      No minorities (stand-alone company, all profit attributable to shareholders); zakat effect not disclosed: not determinable, profit
+      kept as reported
+  - item: Gain on sale of property, plant and equipment
+    period: FY2023
+    amount_sar_m: 0.708
+    line: Other income, net
+    source: 6002_HERFY_FOODS/2023_Annual_filed2024-03-13.pdf p.47
+    tax_nci: >-
+      No minorities (stand-alone company, all profit attributable to shareholders); zakat effect not disclosed: not determinable, profit
+      kept as reported
+  - item: Gain from termination of lease agreement
+    period: FY2023
+    amount_sar_m: 0.327
+    line: Not named in the income statement (cash-flow adjustment; inside operating profit)
+    source: 6002_HERFY_FOODS/2023_Annual_filed2024-03-13.pdf p.10
+    tax_nci: >-
+      No minorities (stand-alone company, all profit attributable to shareholders); zakat effect not disclosed: not determinable, profit
+      kept as reported
+  - item: Gain on financial assets held at fair value through profit or loss (fund)
+    period: FY2023
+    amount_sar_m: 0.665
+    line: Gains on financial assets held at FVTPL (own line inside operating profit)
+    source: 6002_HERFY_FOODS/2023_Annual_filed2024-03-13.pdf p.8
+    tax_nci: >-
+      No minorities (stand-alone company, all profit attributable to shareholders); zakat effect not disclosed: not determinable, profit
+      kept as reported
+  - item: Loss on sale of property, plant and equipment
+    period: FY2024
+    amount_sar_m: 0.073
+    line: Other income, net
+    source: 6002_HERFY_FOODS/2025_Annual_filed2026-03-11.pdf p.45
+    tax_nci: >-
+      No minorities (stand-alone company, all profit attributable to shareholders); zakat effect not disclosed: not determinable, profit
+      kept as reported
+  - item: Gain from disposal of lease agreement
+    period: FY2024
+    amount_sar_m: 1.076
+    line: Not named in the income statement (cash-flow adjustment; inside operating profit)
+    source: 6002_HERFY_FOODS/2024_Annual_filed2025-03-11.pdf p.11
+    tax_nci: >-
+      No minorities (stand-alone company, all profit attributable to shareholders); zakat effect not disclosed: not determinable, profit
+      kept as reported
+  - item: Loss on sale of property, plant and equipment
+    period: FY2025
+    amount_sar_m: 2.761
+    line: Other income, net
+    source: 6002_HERFY_FOODS/2025_Annual_filed2026-03-11.pdf p.45
+    tax_nci: >-
+      No minorities (stand-alone company, all profit attributable to shareholders); zakat effect not disclosed: not determinable, profit
+      kept as reported
+  - item: Gain from disposal of lease agreement
+    period: FY2025
+    amount_sar_m: 1.181
+    line: Not named in the income statement (cash-flow adjustment; inside operating profit)
+    source: 6002_HERFY_FOODS/2025_Annual_filed2026-03-11.pdf p.12
+    tax_nci: >-
+      No minorities (stand-alone company, all profit attributable to shareholders); zakat effect not disclosed: not determinable, profit
+      kept as reported
+  - item: Loss on disposal of property, plant and equipment
+    period: 9M2025
+    amount_sar_m: 0.936
+    line: Other income, net
+    source: 6002_HERFY_FOODS/2026_Q3_filed2026-11-05.pdf p.7
+    tax_nci: >-
+      No minorities (stand-alone company, all profit attributable to shareholders); zakat effect not disclosed: not determinable, profit
+      kept as reported
+  - item: Gain from termination of lease agreement
+    period: 9M2025
+    amount_sar_m: 0.989
+    line: Not named in the income statement (cash-flow adjustment; inside operating profit)
+    source: 6002_HERFY_FOODS/2026_Q3_filed2026-11-05.pdf p.7
+    tax_nci: >-
+      No minorities (stand-alone company, all profit attributable to shareholders); zakat effect not disclosed: not determinable, profit
+      kept as reported
+  - item: Gain on disposal of property, plant and equipment
+    period: 9M2026
+    amount_sar_m: 1.154
+    line: Other income, net
+    source: 6002_HERFY_FOODS/2026_Q3_filed2026-11-05.pdf p.7
+    tax_nci: >-
+      No minorities (stand-alone company, all profit attributable to shareholders); zakat effect not disclosed: not determinable, profit
+      kept as reported
+  - item: Gain from termination of lease agreement
+    period: 9M2026
+    amount_sar_m: 0.038
+    line: Not named in the income statement (cash-flow adjustment; inside operating profit)
+    source: 6002_HERFY_FOODS/2026_Q3_filed2026-11-05.pdf p.7
+    tax_nci: >-
+      No minorities (stand-alone company, all profit attributable to shareholders); zakat effect not disclosed: not determinable, profit
+      kept as reported
+developments:
+- date: '2022'
+  category: operations
+  text: >-
+    Herfy Tower (SAR 113.8m) was moved from property, plant and equipment to investment property and let to tenants; rental income is
+    part of revenue (SAR 26.8m in FY2025).
+  source: >-
+    6002_HERFY_FOODS/2023_Annual_filed2024-03-13.pdf p.38; 6002_HERFY_FOODS/2025_Annual_filed2026-03-11.pdf p.44
+- date: '2023-12-18'
+  category: regulation
+  text: >-
+    The General Assembly removed the statutory reserve from the articles under the new Companies Law and moved the reserve to retained
+    earnings; equity was unchanged.
+  source: 6002_HERFY_FOODS/2023_Annual_filed2024-03-13.pdf p.42
+- date: '2023'
+  category: financing
+  text: A dividend of SAR 32.34m was paid in 2023; none has been paid since.
+  source: >-
+    6002_HERFY_FOODS/2023_Annual_filed2024-03-13.pdf p.10; 6002_HERFY_FOODS/2024_Annual_filed2025-03-11.pdf p.11
+- date: '2024'
+  category: financing
+  text: >-
+    Bank borrowings were repaid (SAR 33.1m repaid against SAR 17.5m drawn), leaving no bank debt from end-2024. In 9M 2026 a SAR 10m
+    short-term loan was drawn and repaid.
+  source: >-
+    6002_HERFY_FOODS/2024_Annual_filed2025-03-11.pdf p.11; 6002_HERFY_FOODS/2026_Q3_filed2026-11-05.pdf p.7
+- date: '2024'
+  category: regulation
+  text: >-
+    ZATCA cut its 2014-2022 zakat claim from SAR 21.5m to SAR 7.8m on appeal; the company provided the SAR 7.8m in the 2024 zakat charge.
+    Assessments to 2023 are settled.
+  source: >-
+    6002_HERFY_FOODS/2024_Annual_filed2025-03-11.pdf p.42; 6002_HERFY_FOODS/2025_Annual_filed2026-03-11.pdf p.44
+- date: '2025-10-06'
+  category: event
+  text: >-
+    Modon rejected the company's plan to bring the unused Sudair factory into service; the leasehold improvements and right-of-use asset
+    were fully impaired (SAR 35.7m) at end-2025, while the lease liability stays on the balance sheet until the lease is cancelled.
+  source: 6002_HERFY_FOODS/2025_Annual_filed2026-03-11.pdf p.33
+- date: '2025'
+  category: operations
+  text: >-
+    The network fell to 372 restaurants at end-2025 from 382, and employees to 4,355 from 5,178; the company also reversed SAR 4.5m
+    of restaurant impairments and impaired SAR 3.3m in bakeries.
+  source: 6002_HERFY_FOODS/2025_Annual_filed2026-03-11.pdf p.13, p.33, p.41
+- date: '2026-09-30'
+  category: operations
+  text: >-
+    Restaurants were 370 at 30 September 2026. A SAR 2.25m impairment reversal followed the redeployment of idle assets to profitable
+    restaurants.
+  source: 6002_HERFY_FOODS/2026_Q3_filed2026-11-05.pdf p.8, p.14
+what_it_means:
+  improved: >-
+    Lower staff, material and maintenance costs restored margins: we calculate EBITDA rose from SAR 109m in FY2024 to SAR 162m in FY2025,
+    and to SAR 146m in 9M 2026 with an EBITDA margin of 18.7% and a gross margin of 28.2%, the highest in the period. Bank debt was
+    repaid in 2024, and net debt fell to SAR 379m, all lease liabilities less cash.
+  weakened: >-
+    Revenue fell every year (4.5% a year from FY2022 to FY2025 and 4.1% in 9M 2026), and restaurants fell from 393 at end-2023 to 370.
+    The losses of FY2024 and FY2025 (SAR 194m together) cut equity from SAR 1,033m at end-2023 to SAR 849m at end-2025.
+  why: >-
+    With no acquisitions or foreign operations, the revenue decline is like-for-like: fewer restaurants and lower sales per restaurant
+    in restaurants and catering, the largest segment. EBITDA fell in FY2024 because costs rose while revenue fell and credit losses
+    jumped, and recovered when staff and material costs were cut. Impairments (SAR 35.0m in FY2025) and lease interest kept the company
+    loss-making until 9M 2026.
+  uncertain: >-
+    Whether revenue stabilises with a smaller network, the outcome of the Sudair lease (liability still recorded), and how much revenue
+    new and closed restaurants added or removed, which the filings do not give.
+confidence_overall: Medium
+data_notes:
+- >-
+  Herfy is a single Saudi joint stock company with no subsidiaries; its statements are stand-alone and there are no minorities. Savola
+  Group is the ultimate parent and controlling party with 49% (2025 annual p.13). Auditor: PricewaterhouseCoopers, unmodified opinions
+  on FY2022-FY2025 (FY2025 key audit matter on impairment of non-financial assets) and unmodified review conclusions on the interims.
+- >-
+  FY2021 restatement (FY2022 annual note 34, p.57-60): to correct errors, IFRS 16 lease terms, incremental borrowing rates and leasehold
+  useful lives were revisited and supplier advances of SAR 55.7m were grossed up; rebates, rental income and other items were re-presented.
+  At 31 December 2021 total assets went from SAR 1,845.4m to SAR 2,000.2m, lease liabilities from SAR 516.6m to SAR 618.8m and equity
+  from SAR 1,048.2m to SAR 1,043.6m (-4.6m). FY2021 revenue was restated to SAR 1,319.1m. The workbook keeps the restated 31 December
+  2021 balance sheet, which is the comparative year-end in the FY2022 annual (the 2022 Q1 interim showed the figures first reported).
+- >-
+  The '2023 Q4' filing is a PwC-reviewed IAS 34 interim for the quarter to 31 December 2023; its full-year figures equal the audited
+  FY2023, and its XBRL holds October-December 2023 only.
+- >-
+  DA_CF was corrected because the impairment had been netted into depreciation. IMPAIR_CF: SAR 17.55m (FY2022, stores), nil (FY2023),
+  -0.32m (FY2024 reversal), SAR 35.03m (FY2025: Sudair factory SAR 35.7m, a SAR 4.5m reversal in restaurants, SAR 3.3m in bakeries and
+  SAR 0.5m on right-of-use assets), SAR 38.33m (9M2025, of which SAR 36.2m in Q3) and -2.25m (9M2026). The Sudair assets are described
+  as impaired, not derecognised or disposed of, so they are not a one-off.
+- >-
+  EBITDA excluding one-offs (we calculate): SAR 226.1m (FY2022), SAR 215.8m (FY2023), SAR 108.1m (FY2024), SAR 163.5m (FY2025), SAR
+  126.6m (9M2025) and SAR 145.2m (9M2026); margins 18.2%, 18.4%, 9.6%, 15.1%, 15.5% and 18.5%; growth -4.6% (FY2023), -49.9% (FY2024),
+  +51.2% (FY2025) and +14.6% (9M2026). One-offs are PP&E disposal results, lease termination gains and fund fair-value gains. Two stage
+  A one-off amounts were OCR misreads and are corrected here: the FY2025 lease gain is SAR 1.181m, not 4.181m (2025 annual p.12), and
+  the 9M2026 PP&E gain is SAR 1.154m, not 4.154m (2026 Q3 p.7); both reconcile to the printed totals. The FY2025 PP&E loss is SAR 2.761m
+  in the other-income note (p.45) and SAR 2.751m in the cash flow; we use the note.
+- >-
+  Rent for short-term leases is outside IFRS 16 and inside EBITDA: SAR 13.8m (FY2022, 6.1% of EBITDA), SAR 7.3m (FY2023, 3.4%), SAR
+  22.7m (FY2024, 20.8%) and SAR 20.7m (FY2025, 12.8%). Herfy's EBITDA is after this rent, so it is not fully like-for-like with peers
+  whose leases are all on the balance sheet.
+- >-
+  FIN_INC is interest income on finance-lease receivables (subleases), printed inside other income: SAR 0.31m, 0.26m, 0.22m, 0.19m,
+  0.14m (9M2025) and 0.08m (9M2026). The company's operating profit includes it; our operating profit excludes it (FY2023: SAR 42.8m
+  against the reported SAR 43.1m). Finance cost is lease interest plus Murabaha interest, with no bank charges (FY2024: SAR 34.7m and
+  SAR 0.4m; FY2025: lease interest only, SAR 32.5m).
+- >-
+  Operating cash flow is after zakat paid and before lease payments: lease interest and principal are in financing in every year. CAPEX_TOT
+  adds investment-property spending (SAR 3.05m in FY2023; nil in other years, kept as zero). Transfers from PP&E to investment property
+  (SAR 11.4m in 9M2025, SAR 15.9m in 9M2026) are non-cash.
+- >-
+  Expected credit losses stay in EBITDA: a charge of SAR 4.5m (FY2022), a reversal of SAR 1.6m (FY2023), charges of SAR 12.5m (FY2024;
+  allowance SAR 17.3m to SAR 29.8m), SAR 1.9m (FY2025), SAR 1.9m (9M2025) and SAR 0.6m (9M2026). FY2024 EBITDA excluding credit losses
+  was SAR 121.6m against SAR 215.9m in FY2023 (-43.7%, we calculate). Slow-moving inventory provisions: +3.5m (FY2022), -2.0m (FY2023),
+  -0.4m (FY2024).
+- >-
+  Items kept as drivers: rent concessions in other income of SAR 0.53m (FY2022; SAR 3.73m in FY2021), and the SAR 7.84m prior-year zakat
+  for 2014-2022 booked in the FY2024 zakat line (below PBT).
+- >-
+  The FY2023-FY2025 annual primary statements and the 2026 Q3 interim statements are scanned and were read from the OCR cache, checked
+  against printed totals. Known misreads corrected: FY2024 credit losses SAR 12,457,437, PBT SAR -101,578,445, zakat SAR 14,945,616
+  and net loss SAR -116,524,061; FY2025 credit losses SAR 1,906,753; PP&E purchases SAR 14,002,223 (FY2025) and SAR 11,802,956 (9M2026).
+- >-
+  No accumulated losses: retained earnings were SAR 202.4m at end-2025 and SAR 204.5m at 30 September 2026 on share capital of SAR 646.8m,
+  so the Companies Law loss thresholds do not apply. The statutory reserve (SAR 101.8m) was moved to retained earnings in December 2023.
+- >-
+  Revenue per restaurant (we calculate) uses restaurants-and-catering segment revenue, which also holds catering and rental income from
+  investment property, divided by the average of opening and closing restaurant counts: SAR 2.53m (FY2022), 2.29m (FY2023), 2.25m (FY2024)
+  and 2.25m (FY2025); 9M: SAR 1.72m (9M2025) and SAR 1.59m (9M2026).

@@ -1,0 +1,273 @@
+as_of: 23 December 2026 (filings to 30 September 2026)
+workbook_title: 'Insurance: financial analysis 2022–2026 (26 Saudi listed companies)'
+intro: 'Financial analysis of the 26 Saudi-listed companies filed under Insurance in the archive, for FY2022–FY2025 and the first nine months of 2026: 25
+  licensed insurers, among them the reinsurer Saudi Re, and Rasan, which sells insurance policies on a digital platform. Built from the ''Tadawul Financials''
+  archive of Saudi Exchange filings (audited annual and reviewed interim statements), with the method used for the earlier sector workbooks: every figure
+  traced to its archive file and PDF page, like-for-like bridges, and one-offs with their zakat status.'
+coverage_note: 'File-level checks (company name, period, units, assurance) were done inside every file - see Sources. Every core figure was compared with
+  the PDF statements by an analyst, and every disclosed figure was then searched for on its PDF page (Data sheet: PDF match status and manual check).'
+group_word: group
+overview_note: One line per company. Insurers and Rasan use different top lines, so growth and margins compare within the insurers only. Net profit and
+  return on equity mean the same thing everywhere.
+one_offs_title: 'One-offs register: items removed in the ''excluding one-off items'' lines'
+one_offs_note: 'Items outside normal insurance business, by the list in the How_to_read sheet. Insurers: items inside profit before zakat (in_metric PBT),
+  removed in profit before zakat excluding one-off items. Rasan: items inside operating income (in_metric OPINC), removed in EBITDA excluding one-offs.
+  Net profit is never adjusted; each company page states that status. direction: gain | loss.'
+sections:
+- heading: 'Start here: the five rules behind every number'
+  lines:
+  - Full years (FY2022–FY2025) and the 2026 year-to-date (9M 2026 = 1 January to 30 September) are always shown apart. 9M 2026 is compared only with 9M
+    2025, never with a full year.
+  - 'Each year uses the latest restated figure: the comparative in the most recent filing that shows that year. The Data sheet shows beside it the figure
+    first reported, read from the filing in which that period was current, and names that filing. A change of more than 0.5% is marked R (restated) and
+    explained in the Restatements sheet. The 0.5% threshold separates restatements from rounding and small re-presentations: a smaller change is kept as
+    disclosed (D) but still listed in the Restatements sheet, and flagged there when it moves a headline growth rate by 0.2 points or more. Using a later
+    XBRL file, or the PDF statement instead of an XBRL file, for the same figure is not a restatement.'
+  - The workbook covers 25 licensed insurers and one insurance platform. The insurers share one accounting standard (IFRS 17) and one layout, so they form
+    one group with totals and ratios. Rasan sells other companies' policies and carries no insurance risk; its revenue is commission, so it has its own
+    group and is never added to the insurers.
+  - Insurance revenue is not the same as gross written premiums. Premiums are what a company sold in the period. Revenue is the part of the cover it provided
+    in the period, so it follows premiums with a delay, and it leaves out money that savers will get back. Revenue is the main measure here; premiums are
+    shown beside it as each company prints them.
+  - 'Growth of the group uses a matched sample: only companies with figures in both periods. The totals block shows how many companies it covers; a comment
+    names any left out. Like-for-like growth separates the existing business from mergers and other changes; where the filings do not allow this, it says
+    ''not determinable'' instead of guessing.'
+- heading: 'How the figures are linked: published, derived and analytical'
+  lines:
+  - 'Data: published figures only, one row per figure, with the source file and page. A figure printed on one line is typed in (blue). A figure that adds
+    up several printed lines is a formula over Data_Parts, where each printed amount has its own row, unit, file and page.'
+  - 'Derived: figures we calculate from published ones (e.g. insurance service result, combined ratio parts, cash and investments; for Rasan also EBITDA,
+    free cash flow and net debt). Each is a live formula over the Data sheet, with its inputs listed.'
+  - 'Analytical: figures that depart from the published basis by a judgement of ours, kept apart so they are not mistaken for reported numbers: profit before
+    zakat excluding identified one-off items (insurers) and EBITDA excluding identified one-offs (Rasan). Both take their items from the One_offs sheet.'
+  - The company pages, the sector page, the Overview and the charts read from these sheets, so changing a published figure updates everything that depends
+    on it. The commentary is text and does not change by itself.
+  - An input with no published amount is left out of the formula and named beside it ('inputs without a figure'); it is not taken as zero. Where a missing
+    input would make the result misleading, the result is left blank.
+  - 'Restatements: one row for each figure that changed after it was first reported: the first-reported and the revised figure, the file and page of each,
+    the basis used, the change, and the effect on the group total. The entries are counted by company and kind at the top. ''Logged'' entries are changes
+    to figures that the main tables do not use.'
+- heading: Periods
+  lines:
+  - Compound annual growth (CAGR) 2022–25 = (FY2025 ÷ FY2022)^(1/3) − 1, i.e. three years of compounding. A group's CAGR uses the companies with figures
+    in every year 2022–2025; a company whose span includes a short year shows its CAGR as 'n.m.'. A 2022–26 CAGR needs full-year 2026 results (expected
+    Feb–Apr 2027) and is not shown.
+  - Growth and CAGR are 'n.m.' (not meaningful) when the starting value is zero, negative or below SAR 10m, or when a profit turns into a loss. Return on
+    equity is 'n.m.' when average equity is zero or negative.
+  - 'Nine-month ratios that set an income line against a balance-sheet average (return on equity, investment yield) are annualised (× 12/9). Averages use
+    the opening and closing balance: December and September for nine months. Income figures in the tables are never annualised, and the combined ratio needs
+    no annualising.'
+  - All companies report to 31 December. Insurers moved to IFRS 17 and IFRS 9 on 1 January 2023. The FY2022 column therefore comes from the comparative
+    figures of the FY2023 reports, not from the FY2022 reports, which use the former standard and a different income statement. Only gross written premiums,
+    which do not depend on the standard, are taken from the FY2022 reports where the later ones do not print them. The two standards are not comparable.
+    For the lines that both statements print (profit, equity, retained earnings, total assets, cash and operating cash flow) the Restatements sheet shows
+    the first-reported and the new figure under a kind of their own, 'Standard', apart from corrections and re-presentations.
+  - 'United Cooperative Assurance (UCA) has not published results for 9M 2026, so its column is blank (the Coverage sheet gives the reasons). In the group
+    tables both nine-month columns, 2025 and 2026, use the same insurers: 24, or fewer where a company does not print a figure at both dates. A memo under
+    the first table gives the 9M 2025 totals of all 25.'
+- heading: Numbers and labels
+  lines:
+  - 'Units: SAR million unless stated. The exchange''s data files for insurers do not follow IFRS 17, so no figure of an insurer comes from them: every
+    line was read from the audited or reviewed PDF statements and their notes. Rasan''s figures were read from its PDF statements too, except total assets
+    at 30 September 2025, which only the exchange''s data file gives on the corrected basis.'
+  - Hover over a figure with a red corner (a cell comment) to see why it is restated, how it was calculated, or which companies a total leaves out. The
+    Data sheet lists every published figure with its source file, XBRL row or PDF page, provenance and the checks made against the PDF.
+  - Group totals and ratios carry a comment naming the companies left out; the 'companies in the total' row and the 'Companies (FY2025)' column give the
+    counts.
+  - 'Provenance (Data sheet and comments): D = disclosed as printed; R = restated comparative from a later filing (the original value is shown); C = calculated
+    by us (the formula is live in the cell). Figures taken from a PDF where the XBRL file was missing, unreadable or mis-tagged carry the PDF page.'
+  - A blank cell means the figure is not available; missing figures are never filled with zeros or estimates. A true zero (e.g. no borrowings) shows as
+    0.0. 'n.m.' = not meaningful (see Periods); 'n.a.' = a group figure (total, growth, ratio, share or concentration) is not shown because the companies
+    that report it make up less than 75% of the group's FY2025 top line; 'not determinable' = the filings do not allow a like-for-like step to be measured;
+    'not assessed' = no bridge entry was made for that step.
+  - Amounts are shown with one decimal (SAR m); the commentary rounds amounts above SAR 100m to whole numbers.
+  - Yellow cells are partial-year (9M) figures.
+- heading: Reading the group sheets
+  lines:
+  - 'Insurers_Group, block 1. Totals: summed company figures, with growth on a matched sample and the 2022–25 CAGR; the ratios below are ratios of the totals.
+    Totals are sums of the companies'' reported figures, not consolidated figures.'
+  - 'Insurers_Group, block 2. Excluding the largest company: the same block without the company named in the block''s title.'
+  - 'Group sheets, block 3. Contribution: each company''s share of the group total, and its contribution to group growth in percentage points (its change
+    ÷ the group''s prior-period total); contributions add up to group growth.'
+  - Saudi Re reinsures other insurers. Part of its revenue is the reinsurance cost of companies on the same list, so the totals count that part twice; the
+    filings do not print how much.
+  - 'YTD change: 9M 2026 against 9M 2025 for the same companies.'
+- heading: Reported vs like-for-like growth
+  lines:
+  - Reported growth − perimeter (acquisitions/disposals) − FX translation − hyperinflation − accounting/presentation changes = organic growth.
+  - Organic growth − revenue from new capacity added in the period = like-for-like growth of the existing business.
+  - The bridge is applied to insurance revenue (insurers) and revenue (Rasan). Changes in the number of policies, prices and business mix are part of like-for-like
+    growth.
+  - Growth excluding an acquisition or a new site is called organic or like-for-like only when every step of the bridge above is measured; otherwise it
+    is labelled by what it excludes (e.g. 'excluding only the acquired hospital').
+  - The Saudi riyal is pegged to the US dollar and the insurers sell their policies in Saudi Arabia, so the FX and hyperinflation steps are 'none identified'
+    for almost all of them. Saudi Re accepts business abroad in several currencies; its page says what the filings print.
+  - Each adjustment shows its basis (disclosed, calculated, estimated, none identified, not determinable), its source page and a confidence level. 'None
+    identified' means the filings show there was nothing (e.g. a single Saudi entity has no FX step); it is never assumed.
+  - 'Mergers among the insurers: Walaa took over SABB Takaful (October 2022), Arabian Shield took over Alahli Takaful (January 2022) and Alinma Tokio Marine
+    (November 2023), and Medgulf took over Buruj (October 2025). None of the filings prints what the acquired business added to revenue or a pro-forma figure,
+    so its effect is shown as ''not determinable'' and growth in those years is not called organic or like-for-like.'
+- heading: 'Measures: insurers'
+  lines:
+  - 'One layout for all: insurance revenue − insurance service expenses + net result of reinsurance held + share of insurance pools = insurance service
+    result; + net investment income + net insurance finance result − other operating expenses + other income and costs = profit before zakat and tax. The
+    printed profit is never changed: the layout only regroups printed lines, and the check that it adds up was made for every company and period.'
+  - 'Insurance service expenses have four parts, read from the notes: claims and directly attributable expenses of the period; changes in estimates for
+    earlier years'' claims; losses on contracts expected to lose money (''onerous''), booked at once; and the cost of selling policies, spread over their
+    term.'
+  - 'Change in estimates for earlier years'' claims: a minus means the company needed less than it had set aside and released the rest into profit; a plus
+    means it had set aside too little. A release is a normal part of the business, but profit that rests on it says little about this year''s pricing. These
+    lines are before reinsurance: part of a release goes back to the reinsurers through the reinsurance line.'
+  - 'Net result of reinsurance held: what reinsurers pay back less the premiums passed to them. A large recovery on one claim makes both the claims line
+    and this line jump in the same period, with little effect on profit, so read the two together.'
+  - Combined ratio = (insurance service expenses − net result of reinsurance + other operating expenses) ÷ insurance revenue. Above 100% the insurance business
+    loses money before investment income. Pools and insurance finance costs are left out. The parts shown below it add up to it. Companies publish this
+    ratio on their own definitions; the company pages quote those only as information. The Insurance Authority uses the same definition as ours for the
+    market figures on the Market_context sheet.
+  - 'The Market_context sheet sets these figures beside the Insurance Authority''s figures for the whole market: premiums, combined ratios by line, prices,
+    insured people and vehicles, reinsurance and solvency. The Authority covers every licensed insurer, listed or not, and leaves out reinsurance accepted
+    by Saudi Re, so its amounts are close to the totals here but not equal to them: premiums of SAR 84.3bn in 2025, against SAR 80.9bn here without Saudi
+    Re.'
+  - Net investment income includes commission, dividends, fair-value results that go through profit, the share of associates' results and credit losses
+    on investments. Under IFRS 9 a company can choose to book the value changes of some shares directly in equity; those never reach profit, so yields are
+    not fully comparable. Investment yield = net investment income ÷ average cash, deposits and investments.
+  - 'Savings policies linked to funds: Al Rajhi Takaful, Arabian Shield, Walaa and others hold funds for savers, who carry the investment risk. The result
+    of these funds is passed on to them through the insurance finance line and leaves profit unchanged. Where a company prints it apart, it has its own
+    line and is left out of the yield. Payments into these policies count as gross written premiums but not as revenue, so a jump in premiums can mean savings
+    deposits, not more insurance.'
+  - 'Lines of business: each company''s own segments are put into four groups (medical; motor; property, casualty and other general; protection and savings).
+    ''Service result after reinsurance'' is the line''s revenue less its expenses and its net reinsurance cost, before pools and before other operating
+    expenses. Aljazira Takaful prints its non-life lines as one amount except for revenue in 2024 and 2025, and Saudi Re prints two groups only from 2024,
+    so they are left out of the line totals for those periods.'
+  - Pools are schemes that insurers run together, e.g. for Umrah and Hajj visitors, travel and hidden building defects. The share of their surplus is shown
+    where a company prints it; blank means that no amount is printed, not that it is zero.
+  - Operating cash flow of an insurer depends on when premiums are collected and claims are paid, and on whether deposits are placed in operating or in
+    investing cash flow. It is shown as reported and not used as a measure of performance. No free cash flow is calculated for insurers.
+- heading: 'Measures: solvency and accumulated losses'
+  lines:
+  - 'The Solvency sheet lists the solvency ratio each filing prints: the capital that counts for solvency divided by the capital the rules require. The
+    legal minimum is 100%. It is copied, not calculated by us. Where a filing gives only a sentence, the sheet says so (''no ratio printed'').'
+  - Accumulated losses ÷ share capital uses the retained earnings of the balance sheet. The Capital Market Authority's rules for companies with accumulated
+    losses start at 20% of share capital and become stricter at 35% and 50%.
+  - The Capital_events sheet lists share issues, capital reductions and planned rights issues, with their status on the date of the latest filing. A planned
+    issue is never included in the figures.
+  - From 1 January 2027 the Insurance Authority plans a new capital regime that measures the risk of each business (risk-based capital). The solvency ratios
+    here follow the present rules and may change under the new ones.
+- heading: 'Measures: Rasan'
+  lines:
+  - Revenue is commission and fees from policies and other products sold through the platform. EBITDA = operating income + depreciation and amortisation,
+    including right-of-use assets, + impairments and write-offs of non-financial assets, on one definition; it is calculated by us and can differ from the
+    company's own figure. Net debt = borrowings + lease liabilities − cash − short-term bank deposits. Free cash flow = operating cash flow − capex, before
+    lease payments; the line below deducts them.
+- heading: One-off items
+  lines:
+  - 'One list of kinds applies to every insurer: gains and losses on selling associates, property and land; gains on buying a business; merger and share-issue
+    costs charged to profit; impairments of goodwill, software and property and their reversals; revaluation of land and investment property; zakat, income
+    tax or value added tax of earlier years booked above the zakat line; old liabilities written back to profit; settlements and penalties; and anything
+    the filing itself calls non-recurring. An item is listed when it exceeds 5% of the period''s profit or loss before zakat; once a kind of item passes
+    that test in one period, it is listed in every period in which the company has it.'
+  - 'Never listed as one-offs: claims, however large; changes in estimates for earlier claims; onerous contracts; credit losses; results of shares and funds;
+    staff costs; and pool shares. They are part of the insurance business, and the company pages give their amounts where they explain a change.'
+  - Net profit attributable is always shown as reported. It is not adjusted, because the filings do not give both the zakat effect and the minority share
+    of the items; each company page says so.
+- heading: How the figures were checked
+  lines:
+  - 'Stage 1, by analysts: every figure was read from the audited or reviewed PDF statements and their notes, because the exchange''s data files of insurers
+    do not follow IFRS 17. Each income statement, balance sheet and split by line of business was tested to add up. Every amount was then looked up a second
+    time on its cited page (5,781 figures): 4,290 were found as printed, 951 are sums whose parts are all on the page, 509 are nil in the statement, and
+    31 on scanned pages were confirmed by eye. One figure comes from an exchange data file (Rasan, total assets at 30 September 2025). A further 833 entries
+    are ''not applicable'' or ''not printed'' for that company; they stay blank.'
+  - 'Stage 2, automatic: every disclosed figure (5,782) was searched for on its PDF page, including the OCR text of scanned pages, and the line it was found
+    on was compared with the figure''s label. All 813 calculated figures were recomputed from their inputs and reproduce.'
+  - 'Stage 3, manual: the 1,714 figures the search could not place, or found on a line with a different label, were matched to the stage 1 page checks:
+    1,714 confirmed.'
+  - 'External check: the group totals were compared with the Insurance Authority''s market reports. Net income was SAR 1,853m in 2025 and SAR 3,611m in
+    2024 for the market, against SAR 1,917m and SAR 3,656m here; the net combined ratio was 99.9% and 97.7%, against 100.1% and 98.0% here. The small differences
+    fit the different set of companies (Saudi Re is not in the market figures).'
+  - 'Accepted limitations. UCA has not published results for 9M 2026: its cells are blank, and the group''s nine-month columns leave it out in both years.
+    What is said about UCA after 13 August 2026 (suspension of all policies, liquidation order, appeal, trading) comes from its announcements on the Saudi
+    Exchange up to no. 99780 of 16 December 2026, as supplied during the review; they are not among the archive filings. Some amounts are blank because
+    no filing prints them: Malath''s claims of the period in FY2022 (two tables of the FY2023 report disagree by SAR 17m and it gives no reconciliation);
+    Saudi Re''s gross written premiums of FY2023; and Mutakamela''s changes for earlier years in all periods (they are printed inside the claims line and
+    shown there). Rasan''s total assets at 30 September 2025 come from the exchange''s data file, the only filing that gives them on the corrected basis.
+    Aljazira Takaful prints one result for all its non-life lines and Saudi Re has printed only two groups of lines since FY2024 (property and casualty
+    with motor; life and health), so neither is in the tables by line of business. Most insurers state that they meet the solvency margin without printing
+    a ratio; for the end of 2025 only Medgulf, Salama, Walaa, ACIG, Gulf General and Amana print one. The Solvency sheet repeats what each filing says and
+    leaves out what it does not say. Many of the statements are scanned images: they were read by text recognition, cross-added, and checked by eye where
+    a digit was unclear.'
+  - Calculated figures are recomputed from their inputs; group totals and ratios are live Excel formulas over the company figures and were checked against
+    an independent calculation.
+- heading: Confidence
+  lines:
+  - 'High: company-disclosed amount or simple arithmetic on audited/reviewed figures.'
+  - 'Medium: disclosed inputs combined with one stated assumption.'
+  - 'Low: proxies or management commentary without amounts.'
+  - 'Not determinable: disclosure is insufficient, so no number is shown.'
+- heading: Codes used in the Data, Derived, Analytical, Sources and Coverage sheets
+  lines:
+  - 'Provenance: D = disclosed as printed in the filing used; R = restated comparative from a later filing; C = a sum of printed lines, or a figure calculated
+    by us (formula shown in the Data, Derived or Analytical sheet).'
+  - 'PDF match status / how traced: text_statement or text_other = the value was found on a text page of the PDF (statement page or a note); ocr_statement
+    or ocr_other = found on an image page by OCR; pdf_override_confirmed = the value was taken from the PDF page and found there again; pdf_override_page
+    = taken from the PDF page, not re-found by search (e.g. a sum of printed lines); components_found = a sum whose parts were all found; later_filing =
+    printed as a comparative in a later filing; calculated_ok = a calculated figure recomputed from its inputs; too_small or not_found = not placed by the
+    search (then confirmed by hand, see the next column).'
+  - 'Manual check: confirmed (p. X of file) = the value was compared with that page by an analyst; confirmed_components = the parts were compared; confirmed_nil
+    = the page shows no such item; accepted_limitation = no PDF in the archive presents the figure (XBRL only).'
+  - 'Sources status: used = the file was read and used; used-with-flag = used, with a note (e.g. scanned pages or a name not found in the text layer); flagged
+    = the exchange''s label or symbol differs from the file''s own content, explained in read_note.'
+extra_sheets:
+- file: registers/solvency.csv
+  name: Solvency
+  heading: Solvency ratios as printed in the filings
+  sub: Copied from the filings, not calculated by us. The legal minimum is 100%. 'No ratio printed' = the filing gives only a sentence; 'not stated' = it
+    has neither. The column 'what the filings say' repeats the wording.
+  widths:
+  - 9
+  - 20
+  - 13
+  - 13
+  - 13
+  - 13
+  - 13
+  - 13
+  - 24
+  - 80
+  - 56
+- file: registers/capital_events.csv
+  name: Capital_events
+  heading: Share issues, capital reductions, rights issues, mergers and liquidation
+  sub: From the filings to 30 September 2026 and the companies' announcements where named. Amounts in SAR m. Planned steps are marked as planned and are
+    not in any figure of this workbook.
+  widths:
+  - 9
+  - 20
+  - 13
+  - 22
+  - 13
+  - 15
+  - 70
+  - 14
+  - 48
+  - 8
+- file: registers/market_context.csv
+  name: Market_context
+  heading: 'The Saudi insurance market: premiums, underwriting, profit, investments and capital'
+  sub: Published by the Insurance Authority and the Saudi Central Bank; not calculated by us unless the note says so. Blank = not published for that period.
+    The market figures cover all licensed insurers, listed or not, and leave out Saudi Re's reinsurance business.
+  widths:
+  - 15
+  - 46
+  - 10
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 52
+  - 9
+  - 60

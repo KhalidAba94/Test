@@ -1,0 +1,277 @@
+ticker: '2360'
+headline: SVCP has lost money every year since FY2022, and its auditors report a material uncertainty about going concern (FY2025 audit, 2025 Q3 and 2026
+  Q3 reviews). Revenue fell from SAR 76.4m (FY2022) to SAR 58.5m (FY2024), rose to SAR 68.3m in FY2025 with the acquired cement-pipe business, and was SAR
+  43.2m in 9M 2026 (-3.1%). The 9M 2026 attributable loss was SAR 38.4m and equity attributable to shareholders fell to SAR 31.7m. Shareholders rejected
+  an SAR 80m rights issue in July 2026; a 69.7% capital reduction was approved on 22 October 2026 and an SAR 90m rights issue is planned.
+lfl_basis:
+  definition_used: 'Standard bridge on IFRS revenue (clay and cement pipes, sold in Saudi Arabia and some exports). Perimeter: Saudi Land Factory for Cement
+    Products, bought on 20 March 2024, added SAR 8.3m (disclosed) to FY2024 and an estimated SAR 6.7m to FY2025 (the January to mid-March months not owned
+    in 2024). FX, hyperinflation and accounting steps are none identified. Organic growth was -0.9% (FY2023), -33.7% (FY2024), about +5.2% (FY2025) and
+    -3.1% (9M 2026), we calculate. New capacity: the Laffan plastic-pipe plant had no revenue in 9M 2026 (disclosed).'
+  perimeter_changes:
+  - event: Saudi Land Factory for Cement Products (100%, SAR 25.0m)
+    date: '2024-03-20'
+    effect: FY2024 +SAR 8.3m disclosed; FY2025 +SAR 6.7m estimated
+    source: 2360_SVCP/2025_Annual_filed2026-04-08.pdf p.13; 2360_SVCP/2024_Annual_filed2025-04-10.pdf p.40; 2360_SVCP/2025_Q1_filed2025-05-21.pdf p.16
+  - event: Factory 2 assets sold with the land lease (SAR 45.0m)
+    date: 2025-Q3
+    effect: asset sale, not a business; no step
+    source: 2360_SVCP/2025_Annual_filed2026-04-08.pdf p.34
+  - event: Laffan Pipes, 55% after Laffan Qatar contributed machinery
+    date: '2026-09-16'
+    effect: no revenue in 9M 2026
+    source: 2360_SVCP/2026_Q3_filed2026-11-19.pdf p.8, p.21
+  capacity_changes:
+  - event: Laffan HDPE pipe plant completed
+    date: 2026-Q3
+    effect: plastic-pipe revenue nil in 9M 2026 (disclosed)
+    source: 2360_SVCP/2026_Q3_filed2026-11-19.pdf p.9, p.21
+  fx_exposure: 'None identified: Saudi companies trading in riyals, US dollars and euros (FY2025 annual note 26.3); exports were SAR 7.2m in FY2023 and
+    SAR 4.7m in FY2025.'
+  price_volume_support: Not determinable. The filings give revenue by product (clay, cement, plastic pipes) but no volumes, prices or capacity.
+  confidence: High for FY2024 (disclosed) and the FX and accounting steps; Medium for the FY2025 perimeter estimate.
+  uncertain: The FY2025 perimeter step rests on an assumption about late-March revenue; why clay-pipe revenue fell 33.7% in FY2024 is not explained beyond
+    weak project demand.
+price_volume:
+- period: FY2025 vs FY2024
+  text: Clay-pipe revenue fell to SAR 36.5m (SAR 50.2m) while cement pipes rose to SAR 31.8m (SAR 8.3m, which covered only part of 2024). No tonnes or prices
+    are given.
+  basis: disclosed amounts; split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 2360_SVCP/2025_Annual_filed2026-04-08.pdf p.43
+  refs:
+  - 2360-FY2025-REV
+  - 2360-FY2024-REV
+- period: 9M2026 vs 9M2025
+  text: Clay pipes fell to SAR 19.5m (SAR 23.3m), cement pipes rose to SAR 23.7m (SAR 21.3m) and plastic pipes had no sales yet.
+  basis: disclosed amounts; split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 2360_SVCP/2026_Q3_filed2026-11-19.pdf p.21
+  refs:
+  - 2360-9M2026-REV
+  - 2360-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: Revenue was nearly flat at SAR 75.7m (-0.9%), all clay pipes; exports rose to SAR 7.2m (SAR 3.4m). Gross profit was SAR 7.3m, gross margin 9.6%
+      (5.8%), on the lease-restated basis. Other income of SAR 5.4m included SAR 3.42m of compensation for terminated supply contracts (one-off) and SAR
+      0.85m of deposit interest (finance income), and an ECL reversal of SAR 1.44m helped. A PP&E impairment of SAR 46.4m (outside EBITDA) drove our operating
+      loss of SAR 55.3m, operating margin -73.0%; EBITDA was SAR 6.1m, EBITDA margin 8.0%. The attributable loss was SAR 59.1m, net margin -78.2%, ROE -24.7%.
+      Operating cash flow was SAR 8.3m and capex SAR 2.5m.
+    source: 2360_SVCP/2023_Annual_filed2024-05-06.pdf p.34-35 (notes 20-25); 2360_SVCP/2024_Annual_filed2025-04-10.pdf p.28, p.42 (impairment, restated
+      comparatives)
+    refs:
+    - 2360-FY2023-REV
+    - 2360-FY2023-GP
+    - 2360-FY2022-GP
+    - 2360-FY2023-FIN_INC
+    - 2360-FY2023-IMPAIR_CF
+    - 2360-FY2023-OPINC
+    - 2360-FY2023-EBITDA_C
+    - 2360-FY2023-NI_ATTR
+    - 2360-FY2023-CFO
+    - 2360-FY2023-CAPEX
+  - period: FY2024
+    driver: 'Revenue fell 22.7% to SAR 58.5m: clay pipes fell to SAR 50.2m (SAR 75.7m) and the newly bought Saudi Land added SAR 8.3m of cement pipes. Gross
+      profit turned to a loss of SAR 4.2m, gross margin -7.2%; an ECL reversal of SAR 2.64m helped. A further PP&E impairment of SAR 80.2m (value in use
+      at an 11.5% discount rate) took our operating loss to SAR 105m, operating margin -180.0%; EBITDA was -SAR 12.9m, EBITDA margin -22.0%. The attributable
+      loss was SAR 108m, net margin -185.4%, ROE -69.5%. Operating cash flow was -SAR 11.9m; besides capex of SAR 4.1m, SVCP paid SAR 25.0m for Saudi Land,
+      and debt rose from nil to SAR 17.1m.'
+    source: 2360_SVCP/2024_Annual_filed2025-04-10.pdf p.9 (P&L), p.11 (cash flow), p.28 (impairment), p.40 (segments); 2360_SVCP/2025_Annual_filed2026-04-08.pdf
+      p.13
+    refs:
+    - 2360-FY2024-REV
+    - 2360-FY2024-GP
+    - 2360-FY2024-IMPAIR_CF
+    - 2360-FY2024-OPINC
+    - 2360-FY2024-EBITDA_C
+    - 2360-FY2024-NI_ATTR
+    - 2360-FY2024-CFO
+    - 2360-FY2024-CAPEX
+    - 2360-FY2024-DEBT
+  - period: FY2025
+    driver: 'Revenue rose 16.7% to SAR 68.3m: cement pipes SAR 31.8m (SAR 8.3m), clay pipes SAR 36.5m (SAR 50.2m). Raw materials used rose to SAR 40.4m
+      (SAR 17.7m) and cost of revenue carried SAR 7.3m of inventory charges (slow-moving provision SAR 1.96m, NRV write-down SAR 3.03m, spare-parts disposal
+      losses SAR 2.34m), so the gross loss widened to SAR 15.5m, gross margin -22.8%. Other income of SAR 22.0m was almost all the gain on selling Factory
+      2 (SAR 21.8m) plus a SAR 0.15m lease derecognition gain (one-offs). Impairments were SAR 5.3m (PP&E SAR 3.0m, goodwill SAR 2.3m) and the ECL charge
+      SAR 1.6m. Our operating loss was SAR 29.1m, operating margin -42.7%; EBITDA -SAR 17.9m, EBITDA margin -26.2%. The attributable loss was SAR 32.5m,
+      net margin -47.6%, ROE -38.0%. Operating cash flow was -SAR 22.4m and capex SAR 33.9m (Laffan plant, Saudi Land foundations), funded by the SAR 45.3m
+      Factory 2 proceeds and debt of SAR 41.0m.'
+    source: 2360_SVCP/2025_Annual_filed2026-04-08.pdf p.8 (P&L), p.10 (cash flow), p.34-35 (PP&E, goodwill), p.38 (inventory), p.43-44 (revenue, costs,
+      other income)
+    refs:
+    - 2360-FY2025-REV
+    - 2360-FY2025-GP
+    - 2360-FY2025-IMPAIR_CF
+    - 2360-FY2025-OPINC
+    - 2360-FY2025-EBITDA_C
+    - 2360-FY2025-NI_ATTR
+    - 2360-FY2025-CFO
+    - 2360-FY2025-CAPEX
+    - 2360-FY2025-DEBT
+  - period: 9M2026
+    driver: 'Revenue fell 3.1% to SAR 43.2m: clay pipes SAR 19.5m (SAR 23.3m), cement pipes SAR 23.7m (SAR 21.3m), and the new Laffan plastic-pipe plant
+      had no sales. The gross loss narrowed to SAR 4.7m, gross margin -10.8% (-19.4%), even though the inventory provision rose to SAR 6.3m (SAR 0.3m).
+      Selling and G&A rose to SAR 24.4m (SAR 20.4m), the ECL charge to SAR 3.0m (SAR 0.1m), and other income fell to SAR 0.4m after the SAR 21.8m Factory
+      2 gain in 9M 2025. The SAR 8.05m loss on valuing Laffan Qatar''s machinery is a one-off. Our operating loss was SAR 39.7m, operating margin -91.9%;
+      EBITDA -SAR 36.3m, EBITDA margin -84.0%. The net loss was SAR 42.3m, of which SAR 38.4m attributable (net margin -89.0%, ROE -101.7% annualised).
+      Operating cash flow was -SAR 6.3m and capex fell 40.8% to SAR 9.3m; cash was SAR 2.1m and net debt SAR 51.8m.'
+    source: 2360_SVCP/2026_Q3_filed2026-11-19.pdf p.5 (P&L), p.7 (cash flow), p.14 (inventory), p.21-22 (segments, Laffan)
+    refs:
+    - 2360-9M2026-REV
+    - 2360-9M2026-GP
+    - 2360-9M2025-GP
+    - 2360-9M2026-OPINC
+    - 2360-9M2026-EBITDA_C
+    - 2360-9M2026-NI
+    - 2360-9M2026-NI_ATTR
+    - 2360-9M2026-NI_NCI
+    - 2360-9M2026-CFO
+    - 2360-9M2026-CAPEX
+    - 2360-9M2026-CASH
+    - 2360-9M2026-NET_DEBT
+  one_offs:
+  - item: Insurance compensation (final settlement for the 2021 fire at the first factory)
+    period: FY2022
+    amount_sar_m: 13.074745
+    line: Other income (note 25-C)
+    source: 2360_SVCP/2023_Annual_filed2024-05-06.pdf p.35
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Gain on sale of property, machinery and equipment
+    period: FY2022
+    amount_sar_m: 0.008996
+    line: Other income (note 25)
+    source: 2360_SVCP/2023_Annual_filed2024-05-06.pdf p.35
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Gain on amendments to right-of-use assets and lease liabilities
+    period: FY2022
+    amount_sar_m: 0.248081
+    line: Other income (note 25)
+    source: 2360_SVCP/2023_Annual_filed2024-05-06.pdf p.35
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Compensation for terminating supply contracts with a customer
+    period: FY2023
+    amount_sar_m: 3.416808
+    line: Other income (note 25-B)
+    source: 2360_SVCP/2023_Annual_filed2024-05-06.pdf p.35
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Gain on sale of property, machinery and equipment
+    period: FY2023
+    amount_sar_m: 0.18082
+    line: Other income (note 25)
+    source: 2360_SVCP/2023_Annual_filed2024-05-06.pdf p.35
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Gain on disposal of property, plant and equipment
+    period: FY2024
+    amount_sar_m: 0.060397
+    line: Other income (note 23)
+    source: 2360_SVCP/2025_Annual_filed2026-04-08.pdf p.44, 10
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Gain on disposal of property, plant and equipment (including SAR 21.78m on the sale of Factory 2)
+    period: FY2025
+    amount_sar_m: 21.985694
+    line: Other income (note 23)
+    source: 2360_SVCP/2025_Annual_filed2026-04-08.pdf p.44, 34, 10
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Gain on derecognition of lease contracts
+    period: FY2025
+    amount_sar_m: 0.15088
+    line: Other income (note 23)
+    source: 2360_SVCP/2025_Annual_filed2026-04-08.pdf p.44, 10
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Gain on disposal of property, plant and equipment (mainly Factory 2)
+    period: 9M2025
+    amount_sar_m: 21.761783
+    line: Other income (cash-flow adjustment)
+    source: 2360_SVCP/2026_Q3_filed2026-11-19.pdf p.7
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Gain on disposal of lease liabilities
+    period: 9M2025
+    amount_sar_m: 0.150879
+    line: Other income (cash-flow adjustment)
+    source: 2360_SVCP/2025_Q3_filed2025-11-18.pdf p.7
+    tax_nci: 'Zakat effect not disclosed and there is no minority interest: not determinable, profit kept as reported'
+  - item: Gain on sale of property, plant and equipment
+    period: 9M2026
+    amount_sar_m: 0.182993
+    line: Other income (cash-flow adjustment)
+    source: 2360_SVCP/2026_Q3_filed2026-11-19.pdf p.7
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported'
+  - item: Loss on valuation of machinery contributed by Laffan Qatar (agreed value SAR 30.0m against fair value SAR 21.95m)
+    period: 9M2026
+    amount_sar_m: 8.049985
+    line: Separate line in the income statement (note 22)
+    source: 2360_SVCP/2026_Q3_filed2026-11-19.pdf p.22, 5
+    tax_nci: 'Minority share disclosed (SAR 3.62m of the loss to non-controlling interests, SAR 4.43m to shareholders of the parent) but zakat effect not
+      disclosed: not determinable, profit kept as reported'
+developments:
+- date: '2022'
+  category: operations
+  text: The insurer paid a final SAR 13.1m settlement for the 2021 fire at the first factory; replacement machines arrived in 2023.
+  source: 2360_SVCP/2023_Annual_filed2024-05-06.pdf p.29, p.35
+- date: '2024-03-20'
+  category: M&A
+  text: SVCP bought Saudi Land Factory for Cement Products (100%) for SAR 25.0m, adding cement pipes; goodwill of SAR 7.4m was cut by SAR 2.3m in 2025.
+    Doha Concrete Moulds is to take 45% (not completed; SAR 7.5m owed for its shares sits in 'due to related parties').
+  source: 2360_SVCP/2025_Annual_filed2026-04-08.pdf p.13, p.35; 2360_SVCP/2026_Q3_filed2026-11-19.pdf p.20, p.22
+- date: '2024-11-05'
+  category: capital
+  text: The EGM used the SAR 75m statutory reserve to offset accumulated losses.
+  source: 2360_SVCP/2025_Annual_filed2026-04-08.pdf p.12
+- date: 2025-Q3
+  category: M&A
+  text: Factory 2 in Riyadh's Second Industrial City was sold with its land lease for SAR 45.0m, a gain of SAR 21.8m.
+  source: 2360_SVCP/2025_Annual_filed2026-04-08.pdf p.34
+- date: '2026-07-12'
+  category: capital
+  text: The EGM rejected the SAR 80m rights issue that the board had proposed in August 2024 and the CMA approved on 2 April 2026.
+  source: 2360_SVCP/2026_Q3_filed2026-11-19.pdf p.8
+- date: '2026-09-16'
+  category: M&A
+  text: Laffan Pipes Company (HDPE pipes, Al-Kharj) issued 45% to Laffan Pipes Factory (Qatar) for machinery; SVCP keeps 55% and control. Non-controlling
+    interests were SAR 17.6m at 30 September 2026; the plant was completed at the end of Q3 2026.
+  source: 2360_SVCP/2026_Q3_filed2026-11-19.pdf p.4, p.8-9, p.22
+- date: '2026-10-22'
+  category: capital
+  text: After the period, the EGM cut share capital from SAR 150m to SAR 45.4m (-69.7%) to absorb SAR 105m of losses; an SAR 90m rights issue still needs
+    CMA and EGM approval.
+  source: 2360_SVCP/2026_Q3_filed2026-11-19.pdf p.9, p.24
+- date: 2025-2026
+  category: going concern
+  text: Material-uncertainty paragraphs in the FY2025 audit and the 2025 Q3 and 2026 Q3 reviews. Accumulated losses exceed 50% of capital; loans of SAR
+    28.9m are current after covenant breaches, and current liabilities exceed current assets by SAR 38.9m.
+  source: 2360_SVCP/2025_Annual_filed2026-04-08.pdf p.3, p.14; 2360_SVCP/2025_Q3_filed2025-11-18.pdf p.3; 2360_SVCP/2026_Q3_filed2026-11-19.pdf p.3, p.9
+what_it_means:
+  improved: The cement-pipe acquisition has grown to more than half of revenue (SAR 23.7m in 9M 2026), the gross loss narrowed in 9M 2026 (gross margin
+    -10.8% against -19.4%), and the Laffan plastic-pipe plant is complete.
+  weakened: Clay-pipe sales keep falling (SAR 75.7m in FY2023, SAR 36.5m in FY2025, SAR 19.5m in 9M 2026), losses continue (EBITDA margin -84.0% in 9M 2026),
+    and equity attributable fell to SAR 31.7m while net debt rose to SAR 51.8m with only SAR 2.1m of cash.
+  why: Weak demand for clay pipes and higher costs; impairments of SAR 46.4m (FY2023) and SAR 80.2m (FY2024) wrote down the clay-pipe plant. FY2022, FY2023
+    and FY2025 results were flattered by one-off income (insurance SAR 13.1m, contract compensation SAR 3.4m, Factory 2 gain SAR 21.8m).
+  uncertain: Going concern depends on the SAR 90m rights issue after the shareholders rejected the SAR 80m one, on restructuring loans that are current
+    after covenant breaches, and on the Laffan plant starting to sell.
+confidence_overall: Medium
+data_notes:
+- 'Going concern: the FY2025 audit report (opinion unmodified) and the 2025 Q3 and 2026 Q3 review reports carry material-uncertainty paragraphs. At 30 September
+  2026 accumulated losses exceeded 50% of capital, loans of SAR 28.93m were current after covenant breaches (SAR 12.38m at end-2025), and current liabilities
+  exceeded current assets by SAR 38.92m. The SAR 80m rights issue was rejected on 12 July 2026; the 69.7% capital reduction was approved on 22 October 2026
+  (after the period) and an SAR 90m rights issue is pending.'
+- 'Few XBRL files exist: most figures come from the PDFs. The FY2022 annual and the FY2023 annual statements (p9-12) are scanned and were read by OCR and
+  tied to subtotals.'
+- FY2023 figures are the lease-restated comparatives from the FY2024 annual note 28 (gross profit SAR 7.34m to SAR 7.28m, finance cost SAR 1.13m to SAR
+  1.22m, total assets SAR 238m to SAR 240m). The FY2022 balance sheet is kept as reported (decision 1), although note 28 restated 1 January 2023 (total
+  assets SAR 302m).
+- '9M 2025 operating cash flow and capex are as re-presented in the 2026 Q3 interim (interest paid and SAR 0.81m of capitalised interest reallocated): CFO
+  -SAR 16.4m against -SAR 15.7m in the 2025 Q3 interim.'
+- FIN_COST includes interest on end-of-service benefits (SAR 0.39m FY2022 as re-presented, SAR 0.94m FY2023, SAR 0.68m FY2025) as well as lease and loan
+  interest. FIN_INC is printed only for FY2023 (deposit interest SAR 0.85m); other years have none shown.
+- 'Outside DEBT: SAR 7.5m owed for shares to be issued to Doha Concrete Moulds in Saudi Land, and SAR 0.83m due to Laffan Qatar (due to related parties,
+  SAR 8.33m).'
+- 'ECL and inventory charges are drivers, not one-offs: ECL reversal SAR 1.44m (FY2023) and SAR 2.64m (FY2024), charges SAR 1.62m (FY2025) and SAR 3.02m
+  (9M 2026); inventory provisions SAR 2.80m (FY2024), SAR 1.96m plus SAR 3.03m NRV and SAR 2.34m spare-parts disposal losses (FY2025), SAR 6.29m (9M 2026).
+  In FY2025 SAR 5.44m of spare parts written off in 2020 were reinstated with an equal provision (no profit effect).'
+- Impairments (SAR 46.4m FY2023, SAR 80.2m FY2024, SAR 5.3m FY2025) are in IMPAIR_CF, outside EBITDA, and are not one-offs.
+- EBITDA excluding one-offs we calculate as -SAR 4.9m (FY2022), SAR 2.5m (FY2023), -SAR 12.9m (FY2024), -SAR 40.0m (FY2025), -SAR 24.4m (9M 2025) and -SAR
+  28.4m (9M 2026).
+- Net debt / EBITDA is n.m. in every period because EBITDA is negative or net debt is negative (net cash until FY2023).
+- HRDF support (SAR 0.31m FY2022, SAR 0.47m FY2023) and the 9M 2026 government grant (SAR 0.06m) are recurring support inside other income.

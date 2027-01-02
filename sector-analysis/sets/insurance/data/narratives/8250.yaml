@@ -1,0 +1,225 @@
+ticker: '8250'
+headline: 'GIG Saudi insures motor, health, property and casualty, and protection risks; motor is the main line with SAR 659m of SAR 1,504m of insurance revenue in FY2025. Insurance revenue barely grew from FY2022 (SAR 1,481m) to FY2025, 0.5% a year, and then rose 32.4% to SAR 1,468m in 9M 2026. Net profit rose from SAR 15.9m in FY2022 to SAR 126m in FY2025 and by 6.3% to SAR 102m in 9M 2026. Motor decides the result: it lost SAR 155m in FY2022 and has earned a service profit since, and premiums from private motor customers rose to SAR 1,098m in 9M 2026 from SAR 219m. The company has no loans and no accumulated losses, pays dividends and states that it meets the minimum solvency margin; no ratio is printed.'
+lfl_basis:
+  definition_used: Standard bridge on reported insurance revenue. The company has no subsidiaries, bought or sold no business in the period, works in riyals and US dollars and changed no accounting policy that touches this line within a comparison. No step therefore has an amount, and the reported change is the change of the existing business.
+  perimeter_changes: []
+  capacity_changes: []
+  fx_exposure: None of note. The company works mainly in Saudi riyals and US dollars, to which the riyal is pegged.
+  price_volume_support: Partly. Insurance revenue is printed for four lines, and gross written premiums for four lines and five customer groups. The number of insured vehicles or people, prices and renewal rates are not printed.
+  confidence: High for the amounts; not determinable for volume against price.
+  uncertain: How much of the jump in private motor premiums comes from more vehicles and how much from prices.
+price_volume:
+- period: FY2023 vs FY2022
+  text: 'Insurance revenue rose 5.7% to SAR 1,565m, although gross written premiums fell 1.6% to SAR 1,542m. Property and casualty revenue rose 23.8% to SAR 358m and health 4.5% to SAR 423m; motor was flat at SAR 714m. Motor premiums fell to SAR 651m (SAR 799m): companies bought much less, private customers more (SAR 363m after SAR 187m). The annual report gives no reason.'
+  basis: disclosed (insurance revenue and premiums by line and customer group); growth rates calculated
+  confidence: High for the amounts; no price or volume split
+  source: 8250_GIG/2023_Annual_filed2024-02-26.pdf p.10, p.81; 8250_GIG/2024_Annual_filed2025-03-06.pdf p.63, p.98
+  refs:
+  - 8250-FY2023-REV
+  - 8250-FY2022-REV
+  - 8250-FY2023-GWP
+  - 8250-FY2022-GWP
+  - 8250-FY2023-REV_MOT
+  - 8250-FY2022-REV_MOT
+  - 8250-FY2023-REV_PC
+  - 8250-FY2022-REV_PC
+  - 8250-FY2023-REV_MED
+  - 8250-FY2022-REV_MED
+- period: FY2024 vs FY2023
+  text: Insurance revenue fell 6.5% to SAR 1,464m and gross written premiums 5.1% to SAR 1,464m. Motor fell 12.6% to SAR 624m, after the lower premiums of FY2023 and SAR 605m of premiums in FY2024. Property and casualty fell 6.6% to SAR 334m; health rose 1.2% to SAR 428m and protection 10.8% to SAR 77.2m. The announcement states the fall in revenue without a cause.
+  basis: disclosed (insurance revenue and premiums by line); growth rates calculated
+  confidence: High for the amounts; no price or volume split
+  source: 8250_GIG/2024_Annual_filed2025-03-06.pdf p.9, p.63, p.98; FY2024 results announcement (Saudi Exchange, 27 February 2025, as republished by Argaam)
+  refs:
+  - 8250-FY2024-REV
+  - 8250-FY2023-REV
+  - 8250-FY2024-GWP
+  - 8250-FY2023-GWP
+  - 8250-FY2024-REV_MOT
+  - 8250-FY2023-REV_MOT
+  - 8250-FY2024-REV_PC
+  - 8250-FY2023-REV_PC
+  - 8250-FY2024-REV_MED
+  - 8250-FY2023-REV_MED
+  - 8250-FY2024-REV_PS
+  - 8250-FY2023-REV_PS
+- period: FY2025 vs FY2024
+  text: Insurance revenue rose 2.7% to SAR 1,504m and gross written premiums 8.6% to SAR 1,590m. Property and casualty revenue rose 26.5% to SAR 423m, motor 5.7% to SAR 659m and protection 17.6% to SAR 90.8m, while health fell 22.7% to SAR 331m. Private motor premiums rose to SAR 560m (SAR 320m); health premiums fell to SAR 243m (SAR 400m), almost all with large companies. The announcement names growth in motor, property and accident insurance.
+  basis: disclosed (insurance revenue and premiums by line and customer group, reason); growth rates calculated
+  confidence: High for the amounts; no price or volume split
+  source: 8250_GIG/2025_Annual_filed2026-03-05.pdf p.63, p.97; FY2025 results announcement (Saudi Exchange, 26 February 2026, as republished by Argaam)
+  refs:
+  - 8250-FY2025-REV
+  - 8250-FY2024-REV
+  - 8250-FY2025-GWP
+  - 8250-FY2024-GWP
+  - 8250-FY2025-REV_MOT
+  - 8250-FY2024-REV_MOT
+  - 8250-FY2025-REV_PC
+  - 8250-FY2024-REV_PC
+  - 8250-FY2025-REV_MED
+  - 8250-FY2024-REV_MED
+  - 8250-FY2025-REV_PS
+  - 8250-FY2024-REV_PS
+- period: 9M2026 vs 9M2025
+  text: 'Gross written premiums rose 65.8% to SAR 2,047m. Private motor customers brought SAR 1,098m (SAR 219m); all other premiums together fell from SAR 1,016m to SAR 949m (we calculate). Insurance revenue rose 32.4% to SAR 1,468m, because premiums are earned over the life of a policy: the liability for cover still to be given rose to SAR 813m from SAR 350m at the end of 2025. Motor revenue rose 84.2% to SAR 868m and property and casualty 26.0% to SAR 383m; health fell 31.0% to SAR 182m and protection 49.3% to SAR 35.7m. The announcement names growth in motor and in property and casualty.'
+  basis: disclosed (insurance revenue and premiums by line and customer group, reason); growth rates calculated
+  confidence: High for the amounts; no price or volume split
+  source: 8250_GIG/2026_Q3_filed2026-11-08.pdf p.20, p.30, p.37; 9M 2026 results announcement (Saudi Exchange, 2 November 2026, as republished by Argaam)
+  refs:
+  - 8250-9M2026-REV
+  - 8250-9M2025-REV
+  - 8250-9M2026-GWP
+  - 8250-9M2025-GWP
+  - 8250-9M2026-REV_MOT
+  - 8250-9M2025-REV_MOT
+  - 8250-9M2026-REV_PC
+  - 8250-9M2025-REV_PC
+  - 8250-9M2026-REV_MED
+  - 8250-9M2025-REV_MED
+  - 8250-9M2026-REV_PS
+  - 8250-9M2025-REV_PS
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: 'Motor turned: a service profit of SAR 90.5m after a loss of SAR 155m, as its claims of the period fell to SAR 629m (SAR 875m) on flat revenue. Property and casualty lost SAR 23.1m (profit SAR 143m). The combined ratio improved to 95.2% (102.6%). Releases for earlier years added SAR 235m after the reinsurers'' share (SAR 260m). Investment income rose 50.8% to SAR 95.6m, on interest and a fair-value gain, while insurance finance cost SAR 39.3m (income SAR 2.4m) and other operating expenses rose 65.3% to SAR 35.6m. Profit before zakat was SAR 155m (SAR 33.4m); without the net releases it would have been a loss of SAR 79.3m (loss SAR 226m, we calculate). Net profit was SAR 129m (ROE 12.8%). The annual report gives no reasons.'
+    source: 8250_GIG/2024_Annual_filed2025-03-06.pdf p.9, p.63; 8250_GIG/2023_Annual_filed2024-02-26.pdf p.10, p.58, p.84-85
+    refs:
+    - 8250-FY2023-ISR_MOT
+    - 8250-FY2022-ISR_MOT
+    - 8250-FY2023-ISR_PC
+    - 8250-FY2022-ISR_PC
+    - 8250-FY2023-PRIOR
+    - 8250-FY2022-PRIOR
+    - 8250-FY2023-RI_NET
+    - 8250-FY2022-RI_NET
+    - 8250-FY2023-ISR
+    - 8250-FY2022-ISR
+    - 8250-FY2023-INV_INC
+    - 8250-FY2022-INV_INC
+    - 8250-FY2023-IFE
+    - 8250-FY2022-IFE
+    - 8250-FY2023-OPEX_OTH
+    - 8250-FY2022-OPEX_OTH
+    - 8250-FY2023-PBT
+    - 8250-FY2022-PBT
+    - 8250-FY2023-NI_ATTR
+    - 8250-FY2022-NI_ATTR
+  - period: FY2024
+    driver: The service result fell 17.6% to SAR 111m on 6.5% less insurance revenue. Health lost SAR 34.5m (profit SAR 38.8m), with no release for earlier years after SAR 72.2m. The pool share fell to SAR 5.3m (SAR 24.0m), because the Hajj and Umrah cover was not renewed. Property and casualty earned SAR 55.6m (loss SAR 23.1m). The combined ratio was 96.1% (95.2%). Other operating expenses rose 35.9% to SAR 48.4m and investment income fell 3.4% to SAR 92.4m; insurance finance cost SAR 30.6m (SAR 39.3m). Profit before zakat fell 19.3% to SAR 125m; without net releases of SAR 177m it would have been a loss of SAR 52.0m (we calculate). Net profit fell 23.6% to SAR 98.2m (ROE 9.1%). The company names lower revenue, the pools and other operating expenses.
+    source: 8250_GIG/2024_Annual_filed2025-03-06.pdf p.9, p.49, p.61, p.63; 8250_GIG/2025_Annual_filed2026-03-05.pdf p.67; FY2024 results announcement (Saudi Exchange, 27 February 2025, as republished by Argaam)
+    refs:
+    - 8250-FY2024-REV
+    - 8250-FY2023-REV
+    - 8250-FY2024-ISR_MED
+    - 8250-FY2023-ISR_MED
+    - 8250-FY2024-ISR_PC
+    - 8250-FY2023-ISR_PC
+    - 8250-FY2024-POOLS
+    - 8250-FY2023-POOLS
+    - 8250-FY2024-PRIOR
+    - 8250-FY2023-PRIOR
+    - 8250-FY2024-RI_NET
+    - 8250-FY2023-RI_NET
+    - 8250-FY2024-ISR
+    - 8250-FY2023-ISR
+    - 8250-FY2024-OPEX_OTH
+    - 8250-FY2023-OPEX_OTH
+    - 8250-FY2024-INV_INC
+    - 8250-FY2023-INV_INC
+    - 8250-FY2024-IFE
+    - 8250-FY2023-IFE
+    - 8250-FY2024-PBT
+    - 8250-FY2023-PBT
+    - 8250-FY2024-NI_ATTR
+    - 8250-FY2023-NI_ATTR
+  - period: FY2025
+    driver: The service result rose 12.8% to SAR 125m and the combined ratio improved to 95.2% (96.1%). The health loss narrowed to SAR 14.6m (SAR 34.5m) on 22.7% less revenue. In property and casualty, claims of the period were SAR 391m (SAR 277m); reinsurers bore SAR 235m (SAR 108m) and SAR 156m (SAR 170m) stayed with the company. The filing names no event. Motor fell 21.2% to SAR 69.7m on smaller releases. Investment income rose 4.3% to SAR 96.3m and insurance finance cost fell to SAR 19.9m (SAR 30.6m). Profit before zakat rose 23.9% to SAR 155m; without net releases of SAR 135m it would have been SAR 21.0m (we calculate). Net profit rose 28.5% to SAR 126m (ROE 11.0%). The company names growth, better health results, pools and unrealised gains.
+    source: 8250_GIG/2025_Annual_filed2026-03-05.pdf p.9, p.47-48, p.53, p.61, p.63; FY2025 results announcement (Saudi Exchange, 26 February 2026, as republished by Argaam)
+    refs:
+    - 8250-FY2025-ISR_MED
+    - 8250-FY2024-ISR_MED
+    - 8250-FY2025-ISR_PC
+    - 8250-FY2024-ISR_PC
+    - 8250-FY2025-ISR_MOT
+    - 8250-FY2024-ISR_MOT
+    - 8250-FY2025-PRIOR
+    - 8250-FY2024-PRIOR
+    - 8250-FY2025-RI_NET
+    - 8250-FY2024-RI_NET
+    - 8250-FY2025-ISR
+    - 8250-FY2024-ISR
+    - 8250-FY2025-INV_INC
+    - 8250-FY2024-INV_INC
+    - 8250-FY2025-IFE
+    - 8250-FY2024-IFE
+    - 8250-FY2025-PBT
+    - 8250-FY2024-PBT
+    - 8250-FY2025-NI_ATTR
+    - 8250-FY2024-NI_ATTR
+  - period: 9M2026
+    driver: 'The service result rose 20.0% to SAR 119m and the combined ratio stayed at 94.7%. Motor earned SAR 51.0m (SAR 26.5m), property and casualty SAR 58.8m (SAR 67.9m); health lost SAR 9.0m (SAR 9.2m). Investment income fell 32.3% to SAR 50.9m: interest rose to SAR 76.7m (SAR 71.6m), but securities lost SAR 30.1m of fair value (gain SAR 4.4m) and a sukuk in default cost a further SAR 3.0m. Insurance finance cost fell to SAR 9.6m (SAR 25.9m). Profit before zakat rose 8.5% to SAR 129m; without net releases of SAR 90.5m it would have been SAR 38.5m (loss SAR 6.3m, we calculate). Net profit rose 6.3% to SAR 102m (ROE 11.3%). The company names growth, the discounting effect and unrealised investment losses.'
+    source: 8250_GIG/2026_Q3_filed2026-11-08.pdf p.6, p.19-21, p.30, p.33; 8250_GIG/2025_Q3_filed2025-11-10.pdf p.15-16; 9M 2026 results announcement (Saudi Exchange, 2 November 2026, as republished by Argaam)
+    refs:
+    - 8250-9M2026-ISR
+    - 8250-9M2025-ISR
+    - 8250-9M2026-ISR_MOT
+    - 8250-9M2025-ISR_MOT
+    - 8250-9M2026-ISR_PC
+    - 8250-9M2025-ISR_PC
+    - 8250-9M2026-ISR_MED
+    - 8250-9M2025-ISR_MED
+    - 8250-9M2026-INV_INC
+    - 8250-9M2025-INV_INC
+    - 8250-9M2026-IFE
+    - 8250-9M2025-IFE
+    - 8250-9M2026-PRIOR
+    - 8250-9M2025-PRIOR
+    - 8250-9M2026-RI_NET
+    - 8250-9M2025-RI_NET
+    - 8250-9M2026-PBT
+    - 8250-9M2025-PBT
+    - 8250-9M2026-NI_ATTR
+    - 8250-9M2025-NI_ATTR
+  one_offs: []
+developments:
+- date: 2023-12
+  category: M&A
+  text: Fairfax bought 46.32% of the Kuwaiti group that stands above the company and then held 90.01% of it. The direct shareholder, Gulf Insurance Group (Gulf) of Bahrain, still holds 50%.
+  source: 8250_GIG/2023_Annual_filed2024-02-26.pdf p.16; 8250_GIG/2026_Q3_filed2026-11-08.pdf p.22
+- date: '2023'
+  category: financing
+  text: Bonus shares, 1 for every 20 held, raised share capital from SAR 500m to SAR 525m out of retained earnings.
+  source: 8250_GIG/2023_Annual_filed2024-02-26.pdf p.86, p.109
+- date: 2024-01
+  category: event
+  text: The agreement of 28 insurers for the compulsory Umrah cover ended after four years and was not renewed. The pool for the rights of non-Saudi employees began in November 2024; Tawuniya took over as lead insurer in June 2026.
+  source: 8250_GIG/2025_Annual_filed2026-03-05.pdf p.67; 8250_GIG/2026_Q3_filed2026-11-08.pdf p.25
+- date: 2025-06
+  category: event
+  text: The pool for hidden building defects got a new operator, Tawuniya. It has 17 members instead of 13, and the company's share rose from 8.54% to 12.22%.
+  source: 8250_GIG/2025_Annual_filed2026-03-05.pdf p.68; 8250_GIG/2026_Q3_filed2026-11-08.pdf p.25
+- date: 2026-05
+  category: financing
+  text: Shareholders approved a dividend of SAR 63.0m (SAR 1.20 a share) on 14 May 2026, the same as in 2025.
+  source: 8250_GIG/2026_Q3_filed2026-11-08.pdf p.36; 8250_GIG/2025_Annual_filed2026-03-05.pdf p.96
+- date: '2026'
+  category: event
+  text: On the regional events of 2026 the company says it insures no war risk, has no related claims and had no difficulty with reinsurers. Lower market values of debt securities took SAR 35.0m from equity.
+  source: 8250_GIG/2026_Q3_filed2026-11-08.pdf p.11, p.19
+what_it_means:
+  improved: The combined ratio has stayed below 97% since FY2023, after 102.6% in FY2022. Operating cash flow was SAR 596m in 9M 2026 (outflow of SAR 16.1m), because premiums are paid before claims fall due. Equity rose from SAR 939m to SAR 1,206m after dividends of SAR 230m since the end of 2022.
+  weakened: Health has made a service loss in FY2024, FY2025 and 9M 2026. Investment income fell by a third in 9M 2026. Equity fell to 34.8% of total assets (41.9%), because the insurance liabilities grew faster. Net profit of the third quarter alone was SAR 19.2m (SAR 34.4m).
+  why: Premiums from private motor customers were 54% of all premiums in 9M 2026, after 18% a year earlier. Every year since FY2022 releases for earlier years made up most of profit before zakat or more. The filings give no reasons for either.
+  uncertain: What the motor policies sold in 2026 will cost, since most of that cover is still to be given; whether prices or numbers drove the growth; the solvency ratio.
+confidence_overall: High for the figures; Medium for the reasons, because the filings hold no management discussion and the announcements name lines of the income statement.
+data_notes:
+- Income statement as regrouped for this workbook. Net investment income is the printed total of interest, fair-value results and credit losses on investments. The net insurance finance result adds the finance lines of insurance and reinsurance contracts. The share of insurance pools is a line of its own inside the service result, as printed.
+- 'Service result by line is insurance revenue less service expenses, plus or minus reinsurance, without pools. The segment results printed by the company also contain finance costs (health FY2025: loss of SAR 20.3m).'
+- 'FY2022 is on the new insurance standard, as shown again in the FY2023 annual report: profit before zakat SAR 33.4m (first reported SAR 93.3m), net profit SAR 15.9m (SAR 75.8m) and equity SAR 939m (SAR 931m).'
+- The pool share of FY2023, SAR 24.0m, was first reported inside other income of SAR 24.3m; the FY2024 annual report moved it, without effect on profit. For FY2022 it is not printed and stays inside other income of SAR 6.4m, so the FY2022 service result leaves it out.
+- 'Two later changes without effect on profit: total assets at end-2025 rose from SAR 3,035m to SAR 3,036m, and operating cash flow of 9M 2025 moved from an outflow of SAR 9.3m to one of SAR 16.1m. The filing gives no reason for the cash flow.'
+- Operating cash flow does not contain purchases of investments, which are in investing activities (SAR 296m in 9M 2026).
+- The combined ratio is our calculation from the printed lines, after reinsurance and other operating expenses and without the pools. It can differ from ratios the company publishes. No solvency ratio is printed.
+- Zakat and tax assessments are final up to 2020; those for 2021 to 2025 are under review by the authority.
+- Audit opinions for FY2022 to FY2025 and the review conclusion for 9M 2026 are unqualified, without emphasis of matter. The 2026 review notes that another joint auditor audited FY2025. The main statements of the 2025 and 2026 interim reports were read from page images and checked by adding up.

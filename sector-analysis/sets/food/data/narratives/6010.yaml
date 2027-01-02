@@ -1,0 +1,360 @@
+ticker: '6010'
+headline: NADEC's revenue rose from SAR 2,694m in FY2022 to SAR 3,527m in FY2025, mostly in FY2023 (+18.7%) and FY2025 (+9.5%), while a new protein (meat)
+  business grew to SAR 300m. FY2024 profit is dominated by a one-off gain of SAR 356.5m when Arabian Mills listed and NADEC's remaining stake became an
+  investment; we calculate EBITDA excluding one-offs of SAR 570m (FY2023), SAR 638m (FY2024) and SAR 662m (FY2025). In 9M 2026 revenue rose 0.7% but gross
+  profit fell 16.8%, profit fell 42.7% and operating cash flow fell to SAR 76m; a SAR 71.0m reversal of receivable impairments, which the interim does not
+  explain, supported the result. NADEC has held net cash since the 2023 rights issue.
+lfl_basis:
+  definition_used: 'Standard bridge on revenue, each year from the latest filing that presents it. NADEC bought or sold no revenue-earning business until
+    it took control of AlRaie on 31 May 2026 (9M2026 revenue contribution 9.6, disclosed). Arabian Mills was equity-accounted, so its listing in 2024 does
+    not affect revenue. The protein business is treated as new capacity: its FY2023 revenue of 14.4 is a disclosed step; its later growth cannot be split
+    from animal sales moved into it, so we show revenue excluding protein as a sensitivity. No IAS 29 operations; FX steps are not determinable.'
+  perimeter_changes:
+  - event: Additional 4.87% of Arabian Mills bought (joint venture, equity-accounted)
+    date: '2023'
+    effect: No revenue effect; share of results 21.7 (FY2023)
+    source: 6010_NADEC/2023_Annual_filed2024-02-21.pdf p.31
+  - event: 'Arabian Mills IPO: 30% of NADEC''s shares sold, joint control lost, 10.41% kept at FVOCI'
+    date: '2024-10-08'
+    effect: No revenue effect; one-off gain 356.5 (FY2024)
+    source: 6010_NADEC/2024_Annual_filed2025-03-02.pdf p.31, p.43
+  - event: AlRaie National Livestock Company set up as a 51% joint venture
+    date: '2024'
+    effect: Equity-accounted until 31 May 2026; no revenue effect before then
+    source: 6010_NADEC/2024_Annual_filed2025-03-02.pdf p.31
+  - event: NADEC Hilton Company set up as a 51% joint venture
+    date: '2025'
+    effect: Equity-accounted; no revenue effect
+    source: 6010_NADEC/2025_Annual_filed2026-02-04.pdf p.31
+  - event: Closure of foreign operations (not named); currency translation reserve of 3.6 recycled
+    date: '2025'
+    effect: 'not determinable: revenue of the closed operations is not printed; foreign revenue rose from 304.4 to 468.6'
+    source: 6010_NADEC/2025_Annual_filed2026-02-04.pdf p.11-12
+  - event: Control of AlRaie obtained (stake 51% to 100%, SAR 23.7m)
+    date: '2026-05-31'
+    effect: Revenue contribution 9.6 in 9M2026 (disclosed); excluding it revenue rose 0.3% (we calculate); pro forma 9M2026 revenue 2,712m
+    source: 6010_NADEC/2026_Q3_filed2026-10-21.pdf p.19
+  capacity_changes:
+  - event: Protein (meat) operation started late in Q4 2023
+    date: 2023-Q4
+    effect: FY2023 revenue 14.4 (disclosed new-capacity step); revenue excluding protein +18.1% against +18.7% reported (we calculate)
+    source: 6010_NADEC/2024_Annual_filed2025-03-02.pdf p.24-25
+  - event: Protein first full year
+    date: FY2024
+    effect: 'not determinable: protein 14.4 to 180.3 while heifer and bull sales fell 70.5 to 1.6 as bulls moved into protein; sensitivity: revenue excluding
+      protein -4.5%, excluding protein and heifer/bull sales -2.4% (we calculate)'
+    source: 6010_NADEC/2024_Annual_filed2025-03-02.pdf p.25, p.32
+  - event: Protein growth
+    date: FY2025
+    effect: 'not determinable: protein 180.3 to 300.2; sensitivity: revenue excluding protein +6.1% against +9.5% reported (we calculate)'
+    source: 6010_NADEC/2025_Annual_filed2026-02-04.pdf p.24-25
+  - event: Protein growth
+    date: 9M2026
+    effect: 'not determinable: protein 217.4 to 367.6 (including AlRaie 9.6); sensitivity: revenue excluding protein -5.3% (we calculate)'
+    source: 6010_NADEC/2026_Q3_filed2026-10-21.pdf p.14, p.19
+  fx_exposure: NADEC says it trades mainly in Saudi riyals and US dollars (pegged). Revenue outside Saudi Arabia is given only as a total by region (294.6
+    in FY2022, 367.6 in FY2023, 304.4 in FY2024, 468.6 in FY2025), with no currency split, so FX steps are not determinable; translation differences in
+    OCI are small.
+  price_volume_support: Not determinable. The statements give revenue by segment and by type but no volumes, prices or herd output.
+  confidence: Medium for FY2023/FY2022 (protein step disclosed); Low for FY2024/FY2023 and FY2025/FY2024 (protein growth not separable); Medium for 9M2026/9M2025
+    (AlRaie disclosed, protein not separable)
+  uncertain: How much of protein growth is new capacity rather than animal sales moved from other lines; what the 189.5 of FY2025 revenue from government
+    entities was; which foreign operations closed in 2025.
+price_volume:
+- period: 9M 2026 vs 9M 2025
+  text: Revenue rose SAR 18m (0.7%). Protein rose 69.1% to SAR 368m (including SAR 9.6m from AlRaie after 31 May 2026), while dairy and beverages fell 1.7%
+    to SAR 2,243m and agriculture fell 49.8% to SAR 93m. Excluding protein, we calculate revenue fell 5.3%. No volumes or prices are disclosed.
+  basis: disclosed (segment revenue and AlRaie contribution); price and volume not determinable
+  confidence: High for the amounts; split not determinable
+  source: 6010_NADEC/2026_Q3_filed2026-10-21.pdf p.14, p.19
+  refs:
+  - 6010-9M2026-REV
+  - 6010-9M2025-REV
+- period: FY2025 vs FY2024
+  text: Revenue rose SAR 307m (9.5%). Protein rose 66.5% to SAR 300m and agriculture to SAR 247m (SAR 69m), while dairy and beverages were flat at SAR 2,980m
+    (+0.3%). The company reports revenue from government entities of SAR 189.5m (nil in FY2024) but does not say what was sold. Revenue outside Saudi Arabia
+    rose to SAR 469m (SAR 304m). No volumes or prices are disclosed.
+  basis: disclosed (segment revenue); price and volume not determinable
+  confidence: High for the amounts; split not determinable
+  source: 6010_NADEC/2025_Annual_filed2026-02-04.pdf p.24-25, p.44
+  refs:
+  - 6010-FY2025-REV
+  - 6010-FY2024-REV
+- period: FY2024 vs FY2023
+  text: Revenue rose SAR 23m (0.7%). By type, dairy and beverages fell 0.9% to SAR 2,970m, protein rose to SAR 180m (SAR 14m) and agricultural products
+    fell to SAR 69m (SAR 117m), while sales of heifers and bulls fell to SAR 1.6m (SAR 70.5m); the company says bulls are now used in the protein business
+    and sold as fresh meat. No volumes or prices are disclosed.
+  basis: disclosed (revenue by type); price and volume not determinable
+  confidence: High for the amounts; split not determinable
+  source: 6010_NADEC/2024_Annual_filed2025-03-02.pdf p.24-25, p.32
+  refs:
+  - 6010-FY2024-REV
+  - 6010-FY2023-REV
+- period: FY2023 vs FY2022
+  text: Revenue rose SAR 503m (18.7%). Dairy and beverages, which then included the new protein business (SAR 14.4m), rose 19.2% to SAR 3,080m and agriculture
+    rose 6.0% to SAR 117m. Excluding protein, we calculate revenue rose 18.1%. The statements give no reasons, volumes or prices.
+  basis: disclosed (segment revenue); price and volume not determinable
+  confidence: High for the amounts; split not determinable
+  source: 6010_NADEC/2023_Annual_filed2024-02-21.pdf p.25; 6010_NADEC/2024_Annual_filed2025-03-02.pdf p.25
+  refs:
+  - 6010-FY2023-REV
+  - 6010-FY2022-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: 'Revenue rose 18.7% to SAR 3,197m and gross profit 46.4% to SAR 1,184m; gross margin rose to 37.0% (30.0%). The statements give no reason; feed
+      subsidies credited in cost of sales fell to SAR 18.9m (SAR 34.3m). Selling and marketing costs rose to SAR 560m (SAR 488m) and general and administrative
+      costs to SAR 213m (SAR 139m); impairment of receivables was SAR 48.9m (SAR 11.6m). Operating income included two one-offs: a SAR 19.5m GFSA grant
+      for feed consumed in earlier years (other income) and SAR 10.0m of compensation from Arabian Mills for cancelling NADEC''s distribution contracts
+      (line not named). Calculated EBITDA rose 51.5% to SAR 599m, EBITDA margin 18.7% (FY2022 14.7%); excluding one-offs we calculate it rose 41.5% to SAR
+      570m, EBITDA margin 17.8%. After a SAR 2bn rights issue, borrowings fell from SAR 1,526m to SAR 376m, but finance cost for the year rose to SAR 76.0m
+      (SAR 48.8m). A zakat reversal of SAR 26.0m for earlier years added to profit, which rose 216.3% to SAR 302m; net margin 9.4%; ROE 12.4%. Operating
+      cash flow rose 44.9% to SAR 655m and free cash flow was SAR 361m.'
+    source: 6010_NADEC/2023_Annual_filed2024-02-21.pdf p.10 (P&L), p.12, p.26-27, p.42; 6010_NADEC/2024_Annual_filed2025-03-02.pdf p.25
+    refs:
+    - 6010-FY2023-REV
+    - 6010-FY2023-GP
+    - 6010-FY2023-OPINC
+    - 6010-FY2023-EBITDA_C
+    - 6010-FY2023-EBITDA_U
+    - 6010-FY2022-EBITDA_C
+    - 6010-FY2023-DEBT
+    - 6010-FY2023-FIN_COST
+    - 6010-FY2023-NI_ATTR
+    - 6010-FY2023-CFO
+    - 6010-FY2023-FCF
+  - period: FY2024
+    driver: FY2024 profit is dominated by the one-off gain of SAR 356.5m on the Arabian Mills listing on 8 October 2024 (SAR 103.2m on the shares sold and
+      SAR 253.3m on remeasuring the 10.41% kept). Revenue rose 0.7% and gross profit 0.7% to SAR 1,192m; gross margin 37.0% (37.0%). Selling and marketing
+      costs fell to SAR 532m (SAR 560m), general and administrative costs rose to SAR 235m (SAR 213m), receivable impairments were a SAR 2.9m reversal (SAR
+      48.9m charge) and other expenses, net were SAR 32.0m (income of SAR 2.4m). Calculated EBITDA was SAR 1,000m, EBITDA margin 31.0%; excluding one-offs
+      we calculate SAR 638m, up 12.0%, EBITDA margin 19.8% (FY2023 17.8%). Treasury income on term deposits rose to SAR 91.4m (SAR 3.9m) and finance cost
+      fell to SAR 34.2m (SAR 76.0m). Profit was SAR 775m; net margin 24.1% and ROE 19.6% include the gain. Operating cash flow rose 16.6% to SAR 763m (as
+      restated in the FY2025 annual); CAPEX of SAR 387m includes SAR 184.9m of herd additions, and free cash flow was SAR 376m (SAR 561m without herd additions).
+    source: 6010_NADEC/2024_Annual_filed2025-03-02.pdf p.9 (P&L), p.31, p.43; 6010_NADEC/2025_Annual_filed2026-02-04.pdf p.9, p.12, p.27
+    refs:
+    - 6010-FY2024-REV
+    - 6010-FY2024-GP
+    - 6010-FY2024-OPINC
+    - 6010-FY2024-EBITDA_C
+    - 6010-FY2024-EBITDA_U
+    - 6010-FY2023-EBITDA_U
+    - 6010-FY2024-FIN_INC
+    - 6010-FY2024-FIN_COST
+    - 6010-FY2024-NI_ATTR
+    - 6010-FY2024-CFO
+    - 6010-FY2024-CAPEX
+    - 6010-FY2024-FCF
+  - period: FY2025
+    driver: Revenue rose 9.5% to SAR 3,527m, but gross profit fell 0.9% to SAR 1,181m and gross margin fell to 33.5% (37.0%); the statements give no reason.
+      Selling and marketing costs rose to SAR 576m (SAR 532m) and receivable impairments were a SAR 8.5m charge (SAR 2.9m reversal); other gains and losses
+      improved to a SAR 23.5m net loss (SAR 64.8m), with culling losses of SAR 42.5m (SAR 53.0m) and a SAR 14.6m gain on selling property. Depreciation
+      and amortisation rose to SAR 305m (SAR 247m). Calculated EBITDA fell 31.8% to SAR 682m because FY2024 held the Arabian Mills gain, EBITDA margin 19.3%;
+      excluding one-offs we calculate it rose 3.8% to SAR 662m, EBITDA margin 18.8% (FY2024 19.8%). Financing income was SAR 101m (SAR 91.4m) and finance
+      cost SAR 36.1m, including lease interest of SAR 14.5m (SAR 1.8m). Share of joint ventures turned to a SAR 4.8m loss (mainly AlRaie, SAR 4.7m). Profit
+      fell 49.2% to SAR 393m; net margin 11.2%; ROE 8.8%. Operating cash flow was SAR 756m (-1.0%), but CAPEX rose 70.6% to SAR 660m, including herd additions
+      of SAR 184.1m and capex advances of SAR 90.9m, so free cash flow fell to SAR 95m (SAR 279m without herd additions; SAR 38.5m after lease payments
+      of SAR 56.5m).
+    source: 6010_NADEC/2025_Annual_filed2026-02-04.pdf p.9 (P&L), p.12 (cash flow), p.24 (segments), p.27
+    refs:
+    - 6010-FY2025-REV
+    - 6010-FY2025-GP
+    - 6010-FY2025-OPINC
+    - 6010-FY2025-DA_CF
+    - 6010-FY2025-EBITDA_C
+    - 6010-FY2025-EBITDA_U
+    - 6010-FY2024-EBITDA_U
+    - 6010-FY2025-FIN_INC
+    - 6010-FY2025-FIN_COST
+    - 6010-FY2025-SHARE_JV
+    - 6010-FY2025-NI_ATTR
+    - 6010-FY2025-CFO
+    - 6010-FY2025-CAPEX
+    - 6010-FY2025-FCF
+  - period: 9M2026
+    driver: 'Revenue rose 0.7% to SAR 2,704m, but gross profit fell 16.8% to SAR 775m; gross margin 28.6% (34.7%). Cost of revenue rose 9.9%: materials
+      consumed SAR 1,525m (SAR 1,370m) and subcontract charges SAR 26.8m (SAR 13.7m); the interim gives no reason. In the third quarter alone gross profit
+      was SAR 243m (SAR 292m). Selling and marketing costs rose to SAR 460m (SAR 431m). Receivable impairments were a SAR 71.0m reversal (SAR 7.1m charge)
+      as the allowance fell from SAR 129.4m to SAR 58.4m; the interim gives no reason, and the reversal is not a one-off under our definition. Our operating
+      income fell 36.4% to SAR 200m, operating margin 7.4%. Calculated EBITDA fell 16.2% to SAR 451m, EBITDA margin 16.7% (20.0%); without the receivables
+      reversal it would be SAR 380m, 14.0% of revenue (we calculate). Excluding one-offs it fell 15.5%. Financing income fell to SAR 52.5m (SAR 76.6m) and
+      share of joint ventures was a SAR 15.0m loss (AlRaie, until 31 May). Profit fell 42.7% to SAR 189m; net margin 7.0%; ROE 5.4% (annualised). Operating
+      cash flow fell 83.4% to SAR 76m as trade and other receivables rose by SAR 136m and trade payables, accrued expenses and other payables fell by SAR
+      156m; the interim gives no reason. Free cash flow was -SAR 305m (CAPEX SAR 381m).'
+    source: 6010_NADEC/2026_Q3_filed2026-10-21.pdf p.6 (P&L), p.9 (cash flow), p.14-15, p.21
+    refs:
+    - 6010-9M2026-REV
+    - 6010-9M2026-GP
+    - 6010-9M2026-OPINC
+    - 6010-9M2026-EBITDA_C
+    - 6010-9M2026-EBITDA_U
+    - 6010-9M2025-EBITDA_C
+    - 6010-9M2026-FIN_INC
+    - 6010-9M2026-SHARE_JV
+    - 6010-9M2026-NI_ATTR
+    - 6010-9M2026-CFO
+    - 6010-9M2026-CAPEX
+    - 6010-9M2026-FCF
+  one_offs:
+  - item: Provision for other receivables and prepayments, shown under 'Non-recurring items'
+    period: FY2022
+    amount_sar_m: 7.1
+    direction: loss
+    line: '''Non-recurring items'' (face of profit or loss)'
+    source: 6010_NADEC/2022_Annual_filed2023-02-21.pdf p.10
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: GFSA grant for animal feed (soya and corn) consumed in previous years
+    period: FY2023
+    amount_sar_m: 19.459
+    direction: gain
+    line: Other income (note 10)
+    source: 6010_NADEC/2023_Annual_filed2024-02-21.pdf p.27
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: Gain from the reclassification of the Arabian Mills joint venture to an investment at FVOCI (sale of 30% of the holding in the IPO and remeasurement
+      of the rest)
+    period: FY2024
+    amount_sar_m: 356.513
+    direction: gain
+    line: Own face line 'Gain from the reclassification of a joint venture to an investment at FVOCI', above profit before zakat
+    source: 6010_NADEC/2025_Annual_filed2026-02-04.pdf p.9
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: Insurance claims income
+    period: FY2024
+    amount_sar_m: 4.413
+    direction: gain
+    line: Other income (note 11, FY2024 as re-presented)
+    source: 6010_NADEC/2025_Annual_filed2026-02-04.pdf p.27
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: Gain on sale of property, plant and equipment (calculated)
+    period: FY2024
+    amount_sar_m: 0.653
+    direction: gain
+    line: Other gains / (losses), net (calculated from the cash-flow adjustment and note 43)
+    source: 6010_NADEC/2025_Annual_filed2026-02-04.pdf p.27,45
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: Gain on sale of property, plant and equipment
+    period: FY2025
+    amount_sar_m: 14.564
+    direction: gain
+    line: Other gains / (losses), net (note 12)
+    source: 6010_NADEC/2025_Annual_filed2026-02-04.pdf p.27
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: Foreign currency translation reserve recycled to profit on closure of foreign operations
+    period: FY2025
+    amount_sar_m: 3.57
+    direction: gain
+    line: Not named in profit or loss (statement of changes in equity and cash-flow adjustment)
+    source: 6010_NADEC/2025_Annual_filed2026-02-04.pdf p.11,12
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: Insurance claims income
+    period: FY2025
+    amount_sar_m: 1.095
+    direction: gain
+    line: Other income (note 11)
+    source: 6010_NADEC/2025_Annual_filed2026-02-04.pdf p.27
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: Gain on sale of property, plant and equipment
+    period: 9M2025
+    amount_sar_m: 4.754
+    direction: gain
+    line: Not split in the interim profit or loss (cash-flow adjustment)
+    source: 6010_NADEC/2026_Q3_filed2026-10-21.pdf p.9
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+  - item: Compensation from Arabian Mills (then a joint venture) for cancelling NADEC's distribution and marketing contracts
+    period: FY2023
+    amount_sar_m: 10.0
+    direction: gain
+    line: Not named in profit or loss (related-party note); inside operating income
+    source: 6010_NADEC/2023_Annual_filed2024-02-21.pdf p.42
+    tax_nci: 'Zakat effect not disclosed; no minority interests: not determinable, profit kept as reported'
+developments:
+- date: '2023'
+  category: financing
+  text: SAR 2bn rights issue (share capital SAR 1,016m to SAR 3,016m; net proceeds SAR 1,986m); borrowings fell from SAR 1,526m to SAR 376m.
+  source: 6010_NADEC/2023_Annual_filed2024-02-21.pdf p.12
+- date: '2023'
+  category: ownership
+  text: Bought a further 4.87% of Arabian Mills (stake 10% to 14.87%) for SAR 40.3m; Arabian Mills paid NADEC SAR 10.0m for cancelling its distribution
+    and marketing contracts.
+  source: 6010_NADEC/2023_Annual_filed2024-02-21.pdf p.31, p.42
+- date: '2024-10-08'
+  category: ownership
+  text: Arabian Mills (2285, in this sector) listed; NADEC sold 30% of its holding for SAR 145.3m, lost joint control and keeps 10.41% at fair value through
+    OCI (SAR 262.0m at FY2024, SAR 201.4m at 30 September 2026). Gain SAR 356.5m (one-off).
+  source: 6010_NADEC/2024_Annual_filed2025-03-02.pdf p.31, p.43; 6010_NADEC/2026_Q3_filed2026-10-21.pdf p.18
+- date: '2024'
+  category: M&A
+  text: Set up AlRaie National Livestock Company (sheep and goats) as a 51% joint venture with United Feed Company, and NADEC Management Company (100%).
+  source: 6010_NADEC/2024_Annual_filed2025-03-02.pdf p.13, p.31
+- date: '2025'
+  category: M&A
+  text: Set up NADEC Hilton Company, a 51% joint venture with Hilton Food Group for red-meat processing.
+  source: 6010_NADEC/2025_Annual_filed2026-02-04.pdf p.31
+- date: '2025'
+  category: restructuring
+  text: Closed foreign operations (not named) and recycled SAR 3.6m of currency translation reserve to profit; in 2024 it had written off SAR 7.2m of plant
+    mainly at its Sudan and Qatar branches.
+  source: 6010_NADEC/2025_Annual_filed2026-02-04.pdf p.11-12; 6010_NADEC/2024_Annual_filed2025-03-02.pdf p.28
+- date: '2025'
+  category: financing
+  text: Gave a guarantee to the Agricultural Development Fund for AlRaie's loan, up to NADEC's 51% share; guarantee liability SAR 82.1m at FY2025, outside
+    borrowings.
+  source: 6010_NADEC/2026_Q3_filed2026-10-21.pdf p.18
+- date: '2025'
+  category: audit
+  text: KPMG replaced Ernst & Young as auditor from FY2025; all opinions and review conclusions FY2022-9M2026 are unmodified.
+  source: 6010_NADEC/2025_Annual_filed2026-02-04.pdf p.3-5
+- date: '2025'
+  category: capital
+  text: Bought treasury shares for SAR 21.4m for the employee incentive plan; on 17 April 2025 moved the SAR 193.8m statutory reserve to retained earnings.
+  source: 6010_NADEC/2025_Q3_filed2025-10-28.pdf p.18
+- date: '2026-05-31'
+  category: M&A
+  text: Took control of AlRaie (51% to 100%) for SAR 23.7m; goodwill SAR 6.1m (provisional); revenue contribution SAR 9.6m and loss SAR 4.1m to 30 September
+    2026.
+  source: 6010_NADEC/2026_Q3_filed2026-10-21.pdf p.19
+what_it_means:
+  improved: Revenue rose 30.9% from FY2022 to FY2025 and the protein business grew to SAR 300m. NADEC has held net cash since the 2023 rights issue (SAR
+    1,159m at FY2025), and calculated EBITDA excluding one-offs rose every year to SAR 662m in FY2025.
+  weakened: Gross margin fell from 37.0% in FY2024 to 33.5% in FY2025 and 28.6% in 9M 2026, and 9M 2026 profit fell 42.7% even with a SAR 71.0m receivables
+    reversal. Heavier investment (CAPEX SAR 660m in FY2025) and weaker operating cash flow turned free cash flow negative in 9M 2026 (-SAR 305m).
+  why: The filings give few reasons. In 9M 2026 materials consumed rose 11.3% and subcontract charges nearly doubled while revenue rose 0.7%; dairy and
+    beverages revenue has stayed at about SAR 3.0bn a year since FY2023. Profit in FY2023 and FY2024 also included a SAR 26.0m zakat reversal (FY2023),
+    treasury income on term deposits (SAR 91.4m in FY2024 against SAR 3.9m in FY2023) and the Arabian Mills gain.
+  uncertain: Why gross margin fell; why the receivables allowance was reversed; how much protein growth is new capacity; what the FY2025 sales to government
+    entities were.
+confidence_overall: Medium
+data_notes:
+- NI = NI_ATTR (no minority interests).
+- 'Calculated EBITDA with and without one-offs (we calculate): FY2022 395 and 402; FY2023 599 and 570; FY2024 1,000 and 638 (Arabian Mills gain 356.5);
+  FY2025 682 and 662; 9M2025 538 and 533; 9M2026 451 and 451. EBITDA margin excluding one-offs: 14.9%, 17.8%, 19.8%, 18.8%, 19.9% and 16.7%.'
+- 9M2026 receivables impairment reversal 71.0 (allowance 129.4 to 58.4; 2026 Q3 p.9, p.16) stays in calculated EBITDA under our definition (credit losses
+  are operating). Without it, 9M2026 calculated EBITDA would be 379.9 and EBITDA margin 14.0% (we calculate), against 538.1 and 20.0% in 9M2025 (which had
+  a 7.1 charge).
+- 'CAPEX includes additions to biological assets (herd) and, from FY2024, capex advances (long-term prepayments, net of refunds): herd additions 184.9 (FY2024),
+  184.1 (FY2025), 117.2 (9M2025), 79.2 (9M2026); capex advances 11.2, 90.9, nil and -0.4. FY2022 and FY2023 give PP&E and biological assets as one line.
+  FCF without herd additions (we calculate): 561.0 (FY2024), 279.2 (FY2025), 172.1 (9M2025), -225.9 (9M2026). Herd depreciation is inside DA_CF; losses
+  on culled cows stay in EBITDA (53.0 FY2024, 42.5 FY2025, 34.2 9M2025, 32.0 9M2026).'
+- 'Leases: CFO is before lease interest (paid in financing). Lease payments principal plus interest: 19.7 (FY2022, one line), 20.8 (FY2023, one line), 15.8
+  + 1.8 (FY2024), 42.0 + 14.5 (FY2025, 7.5% of CFO), 38.8 + 11.5 (9M2025, 11.0% of CFO), 56.0 + 13.1 (9M2026, 91.2% of CFO). Lease additions were 292.8
+  in FY2025 (vehicles and trucks 207.7). FCF after leases (we calculate): 358.5 (FY2024), 38.5 (FY2025), 4.6 (9M2025), -374.2 (9M2026).'
+- 'FIN_INC is treasury income on term deposits as printed; FY2025 financing income 101.1 includes 2.9 of financial-guarantee amortisation (AlRaie), not
+  interest (FY2025 annual p.27). FY2022 has no separate finance income line (FIN_INC blank). Deposits over three months are in ST_DEP: 500 (FY2023), 300
+  (FY2024), 650 (FY2025), 250 (9M2025), 50 (9M2026).'
+- DEBT is Murabaha loans (current plus non-current). The financial guarantee for AlRaie's Agricultural Development Fund loan (liability 82.1 at FY2025)
+  is outside DEBT; after control of AlRaie on 31 May 2026 it was derecognised with a net loss of 4.6 in financing cost (2026 Q3 p.20).
+- 'Restatements: FY2023 total assets 5,109.8 to 5,052.5 (receivables and payables netted; management calls it ''a more accurate presentation'', FY2024 annual
+  note 39 p.44). FY2024 CFO 670.0 to 763.2 in the FY2025 annual (note 43 p.45): herd additions and capex advances moved to investing, but the note gives
+  no line-by-line reason; FY2024 lease liabilities 39.4 to 39.0. See the reasons file.'
+- FY2022 and FY2023 losses on PP&E disposals are not separable from culling losses (one line, 33.4 and 48.5), so PP&E disposal one-offs for those years
+  are not identified. PP&E write-offs (10.0, 24.0, 7.2) are in IMPAIR_CF, outside calculated EBITDA.
+- 'Cross-holdings: NADEC held 14.87% of Arabian Mills (2285, also in this sector) as a joint venture until 8 October 2024 and 10.41% at FVOCI after. Its
+  share of Arabian Mills'' results (3.3, 21.7, 24.0 to 8 October) is in SHARE_JV and is also inside Arabian Mills'' own profit, so sector totals count it
+  twice; the FY2024 gain of 356.5 is only in NADEC''s. The FY2023 compensation of 10.0 is income for NADEC and a cost for Arabian Mills, so it nets to nil
+  in sector totals. Dividends from FVOCI investments (4.3 in FY2025, 5.5 in 9M2026) are not split by investee.'
+- 'Zakat reversals below PBT (not one-offs in EBITDA): 26.0 (FY2023), 3.7 (FY2025 and 9M2025), 9.2 (9M2026).'
+- 'Recurring government support kept in EBITDA: feed subsidies in cost of sales 34.3 (FY2022), 18.9 (FY2023), 17.3 (FY2024), 18.3 (FY2025), 15.9 (9M2025),
+  34.1 (9M2026); export grant 6.0 and HRDF support 2.7 in FY2025.'
+- 'Segments (segment profit before zakat): dairy and beverages 157.9 (FY2022), 255.9 (FY2023, including protein), 501.1 (FY2024), 532.3 (FY2025), 401.5
+  (9M2025), 253.4 (9M2026); agriculture -56.4, 34.3, 353.0 (including the Arabian Mills gain), -99.2, -44.9, -54.6; protein -26.9 (FY2024), 4.0 (FY2025),
+  4.7 (9M2025), 9.9 (9M2026).'

@@ -1,0 +1,349 @@
+ticker: '3091'
+headline: >-
+  Al Jouf Cement has gone from profit to heavy losses: revenue fell from SAR 269m in FY2023 to SAR 244m in FY2025 and by 34.9% in 9M 2026 to SAR
+  125m, a SAR 97.8m work-in-progress inventory loss produced a FY2025 net loss of SAR 207m, and the auditor qualified both the FY2025 opinion and
+  the 2026 Q3 review, which also reports a material uncertainty about going concern (working-capital deficit SAR 687m).
+lfl_basis:
+  definition_used: >-
+    Standard bridge on IFRS revenue. Al Jouf is one cement plant at Turaif; its subsidiaries had not traded by end-2025, so perimeter, FX (exports
+    are in riyals or US dollars) and hyperinflation are none identified in every comparison. The accounting step matters once: the FY2024 annual
+    restated FY2023 revenue for customer discounts that had not been booked (SAR 32.2m) but corrected the 2022 errors (discounts SAR 8.5m,
+    incentives SAR 2.7m) only through retained earnings, so FY2022 is kept as reported and still holds SAR 11.2m of revenue that the corrected
+    basis would exclude. We calculate the FY2023/FY2022 accounting step at -SAR 11.2m: reported growth +6.9%, growth on the corrected basis +11.9%.
+    New capacity is not determinable for FY2023 (capital spending of SAR 40.7m with no project named) and for 9M 2026 (the wholesale and transport
+    subsidiary Jahez Al-Jouf began operating; its revenue is not disclosed), and none identified for FY2024 and FY2025. Reported growth is +6.9%,
+    -4.7%, -4.8% and -34.9%.
+  perimeter_changes:
+  - event: Jahez Al-Jouf Company (100%, wholesale of cement and land transport) started operating; set up earlier with no operations
+    date: '2026'
+    effect: not an acquisition; revenue not disclosed (new capacity step not determinable)
+    source: 3091_JOUF_CEMENT/2026_Q3_filed2026-11-19.pdf p.9
+  capacity_changes:
+  - event: No new kiln, line or plant in FY2022-9M2026; the grid connection, a 22 MW solar plant (operating contract) and a gas connection are cost
+      projects
+    date: FY2024-2029
+    effect: none identified for FY2024 and FY2025
+    source: 3091_JOUF_CEMENT/2025_Annual_filed2026-05-06.pdf p.13; 3091_JOUF_CEMENT/2026_Q3_filed2026-11-19.pdf p.10
+  fx_exposure: >-
+    None identified. Sales are in Saudi Arabia and to export customers (SAR 51m in FY2022, SAR 59m in FY2023, SAR 29m in FY2024, SAR 30m in FY2025,
+    SAR 32m in 9M 2026); the risk note says currency exposure is primarily limited to US dollar transactions.
+  price_volume_support: >-
+    Not determinable. No tonnes, prices, capacity or utilisation are printed. The filings give revenue by product (cement, clinker), by destination,
+    the discounts deducted, transport revenue and customer concentration.
+  confidence: >-
+    High for perimeter, FX and hyperinflation; Medium for the FY2023/FY2022 accounting step (it assumes the 2022 corrections are all FY2022
+    revenue, as note 32.1 says); Low for new capacity in FY2023 and 9M 2026.
+  uncertain: >-
+    Whether the inventory investigation leads to further restatements of earlier years, and the revenue of Jahez Al-Jouf.
+price_volume:
+- period: FY2023 vs FY2022
+  text: >-
+    Revenue rose SAR 17.4m (+6.9%) to SAR 269m as restated (first reported SAR 301m). Cement sales were SAR 211m (SAR 185m) and clinker SAR 58.7m
+    (SAR 67.3m); exports were SAR 59.0m (SAR 51.0m). FY2022 is as reported and includes SAR 11.2m of discounts and incentives later corrected
+    through retained earnings; on the corrected basis we calculate growth of 11.9%.
+  basis: disclosed (products and destinations); price and volume split not determinable
+  confidence: Medium (FY2023 restated, FY2022 not)
+  source: 3091_JOUF_CEMENT/2024_Annual_filed2025-04-28.pdf p.44, p.52; 3091_JOUF_CEMENT/2023_Annual_filed2024-03-31.pdf p.46
+  refs:
+  - 3091-FY2023-REV
+  - 3091-FY2022-REV
+- period: FY2024 vs FY2023
+  text: >-
+    Revenue fell SAR 12.8m (-4.7%) to SAR 257m. Gross sales rose to SAR 303m (SAR 282m), but discounts rose to SAR 74.3m (SAR 51.5m), of which SAR
+    55.2m was agreed with customers for 2024, and transport revenue fell to SAR 27.4m (SAR 38.9m). Exports halved to SAR 29.2m (SAR 59.0m) and
+    clinker sales to SAR 28.8m (SAR 58.7m), while Saudi sales rose to SAR 227m (SAR 210m).
+  basis: disclosed (gross sales, discounts, products and destinations); price and volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 3091_JOUF_CEMENT/2024_Annual_filed2025-04-28.pdf p.44
+  refs:
+  - 3091-FY2024-REV
+  - 3091-FY2023-REV
+- period: FY2025 vs FY2024
+  text: >-
+    Revenue fell SAR 12.2m (-4.8%) to SAR 244m: Saudi sales SAR 214m (SAR 227m), exports SAR 30.2m (SAR 29.2m); cement SAR 222m (SAR 228m), clinker
+    SAR 22.3m (SAR 28.8m). Two customers took 53% of revenue (54%).
+  basis: disclosed (products and destinations); price and volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 3091_JOUF_CEMENT/2025_Annual_filed2026-05-06.pdf p.44
+  refs:
+  - 3091-FY2025-REV
+  - 3091-FY2024-REV
+- period: 9M2026 vs 9M2025
+  text: >-
+    Revenue fell SAR 67.0m (-34.9%) to SAR 125m. Saudi sales fell to SAR 93.4m (SAR 171m) while exports rose to SAR 31.8m (SAR 20.8m); cement sales
+    were SAR 110m (SAR 173m) and clinker SAR 15.5m (SAR 19.3m). The two largest customers took 36% of sales (58%). Q3 2026 revenue was SAR 41.1m
+    (SAR 54.5m).
+  basis: disclosed (products and destinations); price and volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 3091_JOUF_CEMENT/2026_Q3_filed2026-11-19.pdf p.6, p.23
+  refs:
+  - 3091-9M2026-REV
+  - 3091-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: >-
+      Revenue as restated rose 6.9% to SAR 269m, but cost of sales rose to SAR 199m (SAR 178m), including SAR 14.8m of clinker export transport
+      booked only in the restatement, so gross profit fell 4.9% to SAR 69.8m and the gross margin to 25.9% (29.2%). Other income of SAR 12.9m
+      includes a SAR 16.7m reversal of impairment allowances (SAR 12.1m on slow-moving inventory), kept in operating income, less a SAR 4.6m loss
+      on disposing of equipment (a one-off). The interest-free rescheduling of quarry fees owed to the Ministry produced a SAR 9.8m gain (a
+      one-off). Our operating income rose 6.3% to SAR 71.4m (operating margin 26.5%) and EBITDA 13.0% to SAR 113m (EBITDA margin 41.9%);
+      excluding one-offs we calculate EBITDA rose 7.5% to SAR 108m. Finance cost rose to SAR 43.9m (SAR 30.9m). A SAR 13.0m zakat release
+      lifted profit to SAR 37.7m (+22.0%; first reported SAR 84.7m); net margin 14.0%; ROE 3.3%; net debt / EBITDA 5.3x.
+    source: >-
+      3091_JOUF_CEMENT/2024_Annual_filed2025-04-28.pdf p.10 (P&L), p.35 (inventory), p.41 (quarry fee), p.45 (other income, finance cost), p.54
+      and p.57 (restatement); 3091_JOUF_CEMENT/2023_Annual_filed2024-03-31.pdf p.45
+    refs:
+    - 3091-FY2023-REV
+    - 3091-FY2023-COGS
+    - 3091-FY2023-GP
+    - 3091-FY2023-OPINC
+    - 3091-FY2023-EBITDA_C
+    - 3091-FY2023-FIN_COST
+    - 3091-FY2023-ZAKAT_TAX
+    - 3091-FY2023-NI_ATTR
+    - 3091-FY2023-NET_DEBT
+  - period: FY2024
+    driver: >-
+      Revenue fell 4.7% to SAR 257m as discounts rose to SAR 74.3m and exports halved. Cost of sales (as re-presented in the FY2025 annual) rose
+      11.1% to SAR 222m, so gross profit fell 50.1% to SAR 34.8m and the gross margin to 13.6%. Two credits held up our operating income: the
+      reversal of a SAR 35.7m provision for the guarantee of Eastern Industrial Company's SIDF loan (now a contingent liability; not called
+      non-recurring, so kept) and a SAR 14.2m gain on rescheduling bank facilities (a one-off). Our operating income fell 52.2% to SAR 34.1m
+      (operating margin 13.3%) and EBITDA 28.7% to SAR 80.5m (EBITDA margin 31.4%); excluding one-offs we calculate EBITDA fell 38.7% to SAR
+      66.2m. Finance cost rose to SAR 56.5m, giving a net loss of SAR 27.7m (net margin -10.8%; ROE -2.5%). Operating cash flow was -SAR 73.8m as
+      inventory, receivables and payables absorbed SAR 98.8m; debt rose to SAR 729m and net debt / EBITDA to 8.9x.
+    source: >-
+      3091_JOUF_CEMENT/2025_Annual_filed2026-05-06.pdf p.9 (P&L), p.11 (cash flow), p.34 (guarantee), p.40 (rescheduling), p.45 (other income);
+      3091_JOUF_CEMENT/2024_Annual_filed2025-04-28.pdf p.44 (revenue)
+    refs:
+    - 3091-FY2024-REV
+    - 3091-FY2024-COGS
+    - 3091-FY2024-GP
+    - 3091-FY2024-OPINC
+    - 3091-FY2024-EBITDA_C
+    - 3091-FY2024-FIN_COST
+    - 3091-FY2024-NI_ATTR
+    - 3091-FY2024-CFO
+    - 3091-FY2024-DEBT
+  - period: FY2025
+    driver: >-
+      Revenue fell 4.8% to SAR 244m while cost of revenue rose 8.7% to SAR 241m, leaving gross profit of SAR 3.4m before an inventory loss of SAR
+      97.8m. The company says management "identified significant differences in work-in-progress inventory balances during the year-end physical
+      inventory count" and could not tell which periods they belong to; it does not call the loss non-recurring and it is not a fire or disaster
+      loss, so it stays in gross profit and EBITDA. The printed gross loss was SAR 94.4m (gross margin -38.6%). G&A includes a SAR 5.6m provision
+      for legal claims, and other income fell to SAR 2.3m (SAR 37.2m with the guarantee reversal). Our operating loss was SAR 141m (operating margin
+      -57.9%) and EBITDA -SAR 113m (EBITDA margin -46.4%); without the inventory loss we calculate EBITDA of -SAR 15.6m. With finance cost of SAR
+      58.8m the net loss was SAR 207m (net margin -84.5%; ROE -20.4%). Net debt / EBITDA is n.m. because EBITDA is negative; net debt was SAR
+      700m. Operating cash flow was SAR 74.9m.
+    source: >-
+      3091_JOUF_CEMENT/2025_Annual_filed2026-05-06.pdf p.3 (audit opinion), p.9 (P&L), p.11 (cash flow), p.44 (note 23.2), p.45 (G&A, other
+      income, finance cost)
+    refs:
+    - 3091-FY2025-REV
+    - 3091-FY2025-COGS
+    - 3091-FY2025-GP
+    - 3091-FY2025-OPINC
+    - 3091-FY2025-EBITDA_C
+    - 3091-FY2025-FIN_COST
+    - 3091-FY2025-NI_ATTR
+    - 3091-FY2025-NET_DEBT
+    - 3091-FY2025-CFO
+  - period: 9M2026
+    driver: >-
+      Revenue fell 34.9% to SAR 125m, mostly in Saudi Arabia (SAR 93.4m against SAR 171m), while exports rose to SAR 31.8m. Cost of sales fell less
+      (SAR 129m against SAR 181m), so the gross result was a loss of SAR 3.8m (gross margin -3.0%, from 6.0%). Our operating loss was SAR 29.9m
+      (operating margin -23.9%) and EBITDA -SAR 7.5m (EBITDA margin -6.0%, from 1.6%). There are no one-offs. Finance cost was SAR 41.8m (SAR 42.8m)
+      and the net loss SAR 73.7m (SAR 63.7m); net margin -58.9%; ROE -11.3%; net debt / EBITDA n.m. Operating cash flow fell to SAR 10.2m (SAR
+      60.5m), capital spending was almost nil and net debt rose to SAR 731m. The reviewer qualified its conclusion because property, plant and
+      equipment of SAR 1,648m had not been tested for impairment, and reported a material uncertainty about going concern.
+    source: >-
+      3091_JOUF_CEMENT/2026_Q3_filed2026-11-19.pdf p.3-4 (review report), p.6 (P&L), p.23 (revenue)
+    refs:
+    - 3091-9M2026-REV
+    - 3091-9M2025-REV
+    - 3091-9M2026-COGS
+    - 3091-9M2026-GP
+    - 3091-9M2026-OPINC
+    - 3091-9M2026-EBITDA_C
+    - 3091-9M2026-FIN_COST
+    - 3091-9M2026-NI_ATTR
+    - 3091-9M2026-CFO
+    - 3091-9M2026-NET_DEBT
+  one_offs:
+  - item: Loss from change in fair value of investment in equity instruments (Kasb City Real Estate Fund, FVTPL)
+    period: FY2022
+    amount_sar_m: 0.666
+    line: Separate face line
+    source: 3091_JOUF_CEMENT/2023_Annual_filed2024-03-31.pdf p.9
+    tax_nci: 'Zakat effect not disclosed (no minority interests): not determinable, profit kept as reported'
+  - item: Loss on disposal of property, plant and equipment
+    period: FY2022
+    amount_sar_m: 0.078
+    line: Other income, net
+    source: 3091_JOUF_CEMENT/2023_Annual_filed2024-03-31.pdf p.45
+    tax_nci: 'Zakat effect not disclosed (no minority interests): not determinable, profit kept as reported'
+  - item: Gain on disposal of right-of-use assets
+    period: FY2022
+    amount_sar_m: 0.029
+    line: Other income, net
+    source: 3091_JOUF_CEMENT/2023_Annual_filed2024-03-31.pdf p.45
+    tax_nci: 'Zakat effect not disclosed (no minority interests): not determinable, profit kept as reported'
+  - item: Cash flow modification gain on the interest-free rescheduling of quarry exploitation fees owed to the Ministry of Industry and Mineral Resources
+    period: FY2023
+    amount_sar_m: 9.835
+    line: Separate face line
+    source: 3091_JOUF_CEMENT/2024_Annual_filed2025-04-28.pdf p.10, p.41
+    tax_nci: 'Zakat effect not disclosed (no minority interests): not determinable, profit kept as reported'
+  - item: Realised loss on liquidation of the Kasb City Real Estate Fund (FVTPL)
+    period: FY2023
+    amount_sar_m: 0.55
+    line: Separate face line
+    source: 3091_JOUF_CEMENT/2024_Annual_filed2025-04-28.pdf p.10, p.35
+    tax_nci: 'Zakat effect not disclosed (no minority interests): not determinable, profit kept as reported'
+  - item: Loss on disposal of property, plant and equipment
+    period: FY2023
+    amount_sar_m: 4.6
+    line: Other income, net
+    source: 3091_JOUF_CEMENT/2023_Annual_filed2024-03-31.pdf p.45
+    tax_nci: 'Zakat effect not disclosed (no minority interests): not determinable, profit kept as reported'
+  - item: Extinguishment modification gain on rescheduled bank facilities (SAB, Alinma, SIDF)
+    period: FY2024
+    amount_sar_m: 14.235
+    line: Separate face line (debt extinguishment)
+    source: 3091_JOUF_CEMENT/2025_Annual_filed2026-05-06.pdf p.9, p.40
+    tax_nci: 'Zakat effect not disclosed (no minority interests): not determinable, profit kept as reported'
+  - item: Loss on disposal of property, plant and equipment
+    period: FY2024
+    amount_sar_m: 0.003
+    line: Other income, net
+    source: 3091_JOUF_CEMENT/2025_Annual_filed2026-05-06.pdf p.45
+    tax_nci: 'Zakat effect not disclosed (no minority interests): not determinable, profit kept as reported'
+  - item: Loss on disposal of property, plant and equipment
+    period: FY2025
+    amount_sar_m: 0.344
+    line: Other income, net
+    source: 3091_JOUF_CEMENT/2025_Annual_filed2026-05-06.pdf p.45
+    tax_nci: 'Zakat effect not disclosed (no minority interests): not determinable, profit kept as reported'
+developments:
+- date: '2022-08-29'
+  category: financing
+  text: >-
+    Shareholders approved cutting share capital from SAR 1,430m to SAR 1,087m to absorb accumulated losses of SAR 343m.
+  source: 3091_JOUF_CEMENT/2022_Annual_filed2023-04-09.pdf p.19
+- date: '2023-09-26'
+  category: financing
+  text: >-
+    Quarry exploitation fees of SAR 48.9m owed to the Ministry of Industry and Mineral Resources rescheduled interest-free to March 2028 (gain SAR
+    9.8m).
+  source: 3091_JOUF_CEMENT/2024_Annual_filed2025-04-28.pdf p.41
+- date: '2024'
+  category: financing
+  text: >-
+    Bank facilities with SAB, Alinma and SIDF rescheduled (gain SAR 14.2m); a SAR 100m Al Rajhi long-term facility repaid part of the Alinma loan.
+    The SAR 35.7m SIDF guarantee liability for Eastern Industrial Company was reversed and is now a contingent liability.
+  source: 3091_JOUF_CEMENT/2025_Annual_filed2026-05-06.pdf p.34, p.40; 3091_JOUF_CEMENT/2026_Q3_filed2026-11-19.pdf p.19
+- date: '2025-03-31'
+  category: governance
+  text: >-
+    The FY2024 annual restated FY2023 (and opening 2023 retained earnings) for customer discounts not booked, a VAT error and unrecorded clinker
+    export transport; an outside review blamed ERP invoicing weaknesses and staffing.
+  source: 3091_JOUF_CEMENT/2024_Annual_filed2025-04-28.pdf p.52-54
+- date: '2025-08-26'
+  category: strategy
+  text: >-
+    Board approved a seven-year business plan (price revisions, regional exports, switch from heavy fuel oil to natural gas); it is being
+    reassessed in Q4 2026.
+  source: 3091_JOUF_CEMENT/2025_Annual_filed2026-05-06.pdf p.13; 3091_JOUF_CEMENT/2026_Q3_filed2026-11-19.pdf p.10
+- date: '2025-12-31'
+  category: governance
+  text: >-
+    SAR 97.8m work-in-progress inventory loss found at the year-end count; an external consultant is investigating, and the FY2025 opinion is
+    qualified. Covenant breaches with Al Rajhi and Alinma moved SAR 100m and SAR 250m into current liabilities.
+  source: 3091_JOUF_CEMENT/2025_Annual_filed2026-05-06.pdf p.3, p.40, p.44
+- date: '2026-02-16'
+  category: financing
+  text: >-
+    Financing facilities reprofiled: total approved facilities SAR 393m, of which SAR 130m short-term.
+  source: 3091_JOUF_CEMENT/2026_Q3_filed2026-11-19.pdf p.19
+- date: '2026-05-21'
+  category: operations
+  text: >-
+    Contract with Altec to connect the plant to the Saudi Electricity Company grid within about six months; the grid supply is now expected by
+    Q2 2027 and the gas connection by 2029 (earlier: Q3 2026 and 2027). A 22 MW solar plant is due to start in Q4 2026.
+  source: 3091_JOUF_CEMENT/2026_Q3_filed2026-11-19.pdf p.10; 3091_JOUF_CEMENT/2025_Annual_filed2026-05-06.pdf p.13
+- date: '2026-11-19'
+  category: governance
+  text: >-
+    2026 Q3 review conclusion qualified (PP&E of SAR 1,648m not tested for impairment; the inventory loss) with a material uncertainty about going
+    concern: nine-month loss SAR 73.7m, accumulated losses SAR 205m, working-capital deficit SAR 687m.
+  source: 3091_JOUF_CEMENT/2026_Q3_filed2026-11-19.pdf p.3-4
+what_it_means:
+  improved: >-
+    Little. Exports rose to SAR 31.8m in 9M 2026 (SAR 20.8m), the debts to the Ministry and the banks were rescheduled in 2023, 2024 and 2026, and
+    projects to replace heavy fuel oil with grid power, solar and gas are under way.
+  weakened: >-
+    Almost everything else. Revenue fell 34.9% in 9M 2026, EBITDA turned negative (FY2025 -SAR 113m, 9M 2026 -SAR 7.5m) and the company lost SAR
+    207m in FY2025 and SAR 73.7m in 9M 2026, against profit of SAR 37.7m in FY2023. Net debt stayed around SAR 700m to SAR 731m while equity fell
+    from SAR 1,144m to SAR 836m.
+  why: >-
+    Higher discounts, lower Saudi sales and fewer clinker exports cut revenue while costs did not fall; the FY2025 inventory loss of SAR 97.8m and
+    finance cost of about SAR 57m a year turned weak operating results into large losses. FY2024 operating income was held up by SAR 49.9m of
+    credits (guarantee reversal and rescheduling gain).
+  uncertain: >-
+    The auditor could not say whether the inventory loss belongs to 2025 or earlier years, property, plant and equipment of SAR 1,648m had not been
+    tested for impairment at 30 September 2026, the SAR 35.7m SIDF claim may still be payable, and the going-concern assessment depends on lenders
+    and the business plan being reassessed.
+confidence_overall: Medium
+data_notes:
+- >-
+  Several statement pages are scanned and read by OCR (FY2022 annual, FY2023 annual P&L and cash flow, FY2024 annual P&L, FY2025 annual P&L,
+  2026 Q3 P&L); figures were checked against totals and the XBRL where available.
+- >-
+  Restatements: FY2021 (FY2022 annual note 33, p.40): an updated impairment study cut the 2021 PP&E impairment from SAR 63.2m to SAR 4.4m and the
+  2021 loss from SAR 151.0m to SAR 92.6m; FY2021 balance-sheet figures (total assets SAR 1,938.5m, equity SAR 1,102.3m) are restated. FY2023
+  (FY2024 annual note 32, IAS 8 errors): revenue SAR 301.5m to SAR 269.3m (customer discounts not booked, SAR 32.2m), cost of sales +SAR 14.8m
+  (clinker export transport), profit SAR 84.7m to SAR 37.7m. The same note corrected 2022 items (discounts SAR 8.5m, incentives SAR 2.7m,
+  transport SAR 11.0m) and 2020-2021 VAT errors (SAR 6.1m) only through retained earnings at 1 January 2023; FY2022 is kept as reported (Utilities
+  decision 1). On the corrected basis we calculate FY2022 revenue of SAR 240.6m and profit of about SAR 8.7m (30.9 - 8.5 - 2.7 - 11.0) instead of
+  SAR 30.9m.
+- >-
+  Re-presentations: FY2022 cost of sales SAR 170.5m to SAR 178.4m (gross profit SAR 81.4m to SAR 73.4m) and operating cash flow SAR 40.3m to SAR
+  65.3m (SAR 25.0m, including finance costs paid of SAR 20.4m, moved to financing), FY2023 annual note 32/2; FY2022 debt SAR 596.8m to SAR 607.0m
+  (note 32/2); FY2024 cost of sales SAR 240.7m to SAR 221.7m (salaries moved to G&A and selling) in the FY2025 annual; 9M 2025 cost of sales SAR
+  190.3m to SAR 180.7m in the 2026 Q3 interim (note 20). FY2025 needed no re-presentation (it is already on the new basis), so FY2024, FY2025, 9M
+  2025 and 9M 2026 gross profit are comparable but FY2023 and earlier have salaries in cost of sales.
+- >-
+  Gross-profit basis FY2025: the dataset gross profit is the printed gross loss (-SAR 94.4m) after the SAR 97.8m inventory loss, while COGS is the
+  cost-of-revenue line (SAR 240.9m), so revenue less COGS does not equal gross profit that year. Before the loss we calculate gross profit of SAR
+  3.4m (gross margin 1.4%) and EBITDA of -SAR 15.6m (EBITDA margin -6.4%); excluding one-offs as well, EBITDA of -SAR 15.2m.
+- >-
+  EBITDA excluding one-offs (all inside our operating income): we calculate SAR 100.6m (FY2022), SAR 108.1m (FY2023), SAR 66.2m (FY2024), -SAR
+  113.0m (FY2025), SAR 3.0m (9M 2025) and -SAR 7.5m (9M 2026); EBITDA margin excluding one-offs 39.9%, 40.1%, 25.8% and -46.2% for FY2022-FY2025.
+  FY2024 also excluding the SAR 35.7m guarantee reversal: SAR 30.6m. Profit is kept as reported (zakat effect not disclosed).
+- >-
+  Kept in operating income, not one-offs: the SAR 35.7m reversal of the SIDF guarantee provision (FY2024; not called non-recurring, not a
+  settlement), the SAR 16.7m reversal of impairment allowances in FY2023 (SAR 12.1m on slow-moving inventory), the SAR 5.6m legal-claims provision
+  (FY2025) and the FY2025 inventory loss. The FY2023 reversal of PP&E impairment (SAR 4.4m) is in IMPAIR_CF and outside EBITDA.
+- >-
+  Expected credit losses: a SAR 3.4m reversal in FY2022, charges of SAR 1.3m (FY2023), SAR 2.1m (FY2024) and SAR 2.2m (FY2025), reversals of SAR
+  2.0m (9M 2025) and SAR 0.3m (9M 2026); FY2023 wrote off receivables of SAR 46.4m and advances of SAR 42.7m against existing allowances.
+- >-
+  Finance income is not printed. The FY2024 debt extinguishment gain (SAR 14.2m), tagged as finance income in the XBRL, is excluded from FIN_INC
+  and is a one-off inside our operating income. Finance cost includes interest on the quarry exploitation fee (SAR 1.1m FY2023, SAR 3.2m
+  FY2024, SAR 2.7m FY2025), employee benefits and leases.
+- >-
+  Quarry exploitation fees owed to the Ministry are outside DEBT: SAR 45.0m (FY2022), SAR 39.6m (FY2023), SAR 36.8m (FY2024) and SAR 34.7m (FY2025,
+  we calculate). Including them, net debt would be about SAR 734m at end-2025.
+- >-
+  Zakat: FY2023 includes a SAR 13.0m release (zakat adjustments), below profit before zakat.
+- >-
+  Going concern: material uncertainty in FY2022 (deficit SAR 84.9m); going-concern note without auditor emphasis in FY2025 (deficit SAR 608.7m;
+  accumulated losses SAR 130.8m) with a qualified opinion on the inventory loss and PP&E impairment (SAR 1,669m) as a key audit matter; qualified review conclusion and material uncertainty at 30
+  September 2026 (deficit SAR 687.2m, accumulated losses SAR 204.6m). Covenant breaches with Al Rajhi and Alinma (SAR 100m and SAR 250m current).
+- >-
+  The 10% stake in Eastern Industrial Company (in liquidation) is carried at nil; the company reports approval of a proportional payment of SAR
+  50.7m from the liquidation surplus to cover its guarantee payments to date (FY2025 annual note 11.5).
+- >-
+  9M 2025 and 9M 2026 ROE and net debt / EBITDA in the dataset are annualised; net debt / EBITDA is n.m. for FY2025, 9M 2025 and 9M 2026
+  (EBITDA negative or near zero).
+- No volumes, prices, capacity or utilisation are printed in any filing.

@@ -1,0 +1,303 @@
+# Evidence from Advanced Petrochemical filings. Facts only; page = physical PDF page; amounts in SAR m (the filings print SAR '000).
+ticker: '2330'
+company: Advanced Petrochemical Company
+perimeter_changes:
+- event: Purchase of SK Gas's 15% minority in APOC (APOC 100% owned by AGIC at 30 September 2026)
+  type: acquisition
+  date: '2026-03-31'
+  consideration: 605.0
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: 9M2026
+  unit: SAR m
+  source: 2330_ADVANCED/2026_Q3_filed2026-11-10.pdf
+  page: 11
+  quote: >-
+    the Group, through its subsidiary “AGIC”, acquired an additional 15% equity interest in APOC from SK Gas Petrochemical Pte. Ltd.
+  note: >-
+    Consideration 605 = net cash 485 plus the 30% SK Advanced stake at 120 (note 9, p.16); NCI carrying amount 375, difference to retained earnings.
+    APOC was already a subsidiary: a transaction with minorities, no revenue effect.
+- event: >-
+    Disposal of the 30% stake in SK Advanced Co. Ltd (Korean associate) to SK Gas as part of the APOC consideration
+  type: disposal
+  date: '2026-03-31'
+  consideration: 120.0
+  revenue_contribution: null
+  profit_contribution: 20.346
+  pro_forma_revenue: null
+  period: 9M2026
+  unit: SAR m
+  source: 2330_ADVANCED/2026_Q3_filed2026-11-10.pdf
+  page: 16
+  quote: disposed of at a non-cash consideration of 4¢ 120 million.
+  note: >-
+    Gain 120.359 less FX reserve recycled 100.013 (note 18, p.22); both are one-offs. Equity-accounted, carried at nil after the FY2024 impairment,
+    so no revenue left the group.
+- event: Advanced Global Marketing Company B.V. (Netherlands) registered and consolidated
+  type: new_subsidiary
+  date: '2025-07-07'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 2330_ADVANCED/2026_Q3_filed2026-11-10.pdf
+  page: 11
+  quote: >-
+    registered in Amsterdam, Netherlands, under commercial registration No. 868214279 dated 12 Muharram 1447AH (corresponding to July 7, 2025)
+  note: 100% owned by AGMC; a new marketing company, not an acquisition.
+segments:
+- period: FY2025
+  segment: Domestic (KSA) sales share
+  basis: geographic
+  revenue: null
+  profit: null
+  value: 10.0
+  unit: '%'
+  source: 2330_ADVANCED/2025_Annual_filed2026-02-23.pdf
+  page: 53
+  note: 'Overseas 90% (2024: domestic 15%, overseas 85%). Single operating segment.'
+- period: 9M2026
+  segment: Domestic (KSA) sales share
+  basis: geographic
+  revenue: null
+  profit: null
+  value: 11.0
+  unit: '%'
+  source: 2330_ADVANCED/2026_Q3_filed2026-11-10.pdf
+  page: 19
+  note: 'Overseas 89% (9M2025: domestic 13%, overseas 87%).'
+revenue_drivers:
+- period: FY2025
+  driver: APOC (PDH and two PP plants) sales revenue, first year of operation
+  value: 1209.039
+  unit: SAR m
+  source: 2330_ADVANCED/2025_Annual_filed2026-02-23.pdf
+  page: 63
+  quote: Sales Revenue 1,209,039 -
+  note: 'Before inter-company eliminations; 2024 nil. APOC profit before zakat 37.9 (2024: loss 38.6).'
+- period: FY2025
+  driver: Completion of the PDH/PP complex; capitalisation of costs stopped
+  value: 181.6
+  unit: SAR m
+  source: 2330_ADVANCED/2025_Annual_filed2026-02-23.pdf
+  page: 38
+  quote: >-
+    Accordingly, capitalization of costs associated with these plants ceased at this date and depreciation commenced.
+  note: >-
+    Finance charges capitalised: 63.3 (FY2022), 283.3 (FY2023), 406.1 (FY2024), 181.6 (FY2025). Depreciation of PP&E 341.9 (FY2025) against 181.1
+    (FY2024).
+- period: 9M2026
+  driver: Quarterly sales (Q3 2026 against Q3 2025)
+  value: 973.809
+  unit: SAR m
+  source: 2330_ADVANCED/2026_Q3_filed2026-11-10.pdf
+  page: 4
+  quote: Sales 973,809 1,017,746 2,880,209 2,330,283
+  note: 'Q3 2025: 1,017.7.'
+- period: 9M2026
+  driver: Geopolitical risks (Strait of Hormuz, propane supply)
+  value: null
+  unit: SAR m
+  source: 2330_ADVANCED/2026_Q3_filed2026-11-10.pdf
+  page: 11
+  quote: with the prospect of a continuous closure of the Strait of Hormuz and unstable Propane supply.
+- period: 9M2026
+  driver: Commitments for the new IPA plant
+  value: 226.0
+  unit: SAR m
+  source: 2330_ADVANCED/2026_Q3_filed2026-11-10.pdf
+  page: 19
+  quote: Capital commitments contracted but not yet incurred amounted to 4£ 226 million
+  note: 475 at end-2025; for the new IPA plant.
+one_offs:
+- period: FY2022
+  item: Gain on disposal of property, plant and equipment
+  amount: 0.823
+  unit: SAR m
+  pnl_line: Other income, net (cash-flow adjustment)
+  recurring: false
+  direction: gain
+  source: 2330_ADVANCED/2022_Annual_filed2023-03-01.pdf
+  page: 14
+  quote: Gain on disposal of property, plant and equipment (823) -
+  note: Cash-flow adjustment (823).
+- period: 9M2026
+  item: >-
+    Gain on disposal of the 30% stake in SK Advanced (associate), transferred to SK Gas at 120 as part of the APOC minority buy-out
+  amount: 120.359
+  unit: SAR m
+  pnl_line: Other income, net (note 18)
+  recurring: false
+  direction: gain
+  source: 2330_ADVANCED/2026_Q3_filed2026-11-10.pdf
+  page: 8
+  quote: Gain on disposal of investment in an associate {120,359}
+  note: >-
+    Note 18: gain on disposal of associate 120,359. Non-cash; the stake was part of the 605 consideration for SK Gas's 15% of APOC.
+- period: 9M2026
+  item: Foreign-currency translation loss recycled from equity on disposal of SK Advanced
+  amount: 100.013
+  unit: SAR m
+  pnl_line: Other income, net (note 18)
+  recurring: false
+  direction: loss
+  source: 2330_ADVANCED/2026_Q3_filed2026-11-10.pdf
+  page: 8
+  quote: Foreign exchange loss reclassified to interim condensed consolidated
+  note: >-
+    Note 18: foreign exchange loss reclassified (100,013), previously in the foreign currency translation reserve.
+restatements:
+- period_restated: FY2023
+  item: Cost of sales (gross profit 446.962 to 451.458)
+  from: 1926.552
+  to: 1922.056
+  unit: SAR m
+  reason: 'FY2024 annual note 33: interest cost on employee benefits moved to finance cost'
+  source: 2330_ADVANCED/2024_Annual_filed2025-03-05.pdf
+  page: 60
+  quote: >-
+    Certain of the prior period items have been reclassified to conform with the classification and presentation in the current
+- period_restated: FY2024
+  item: Total assets
+  from: 12650.148
+  to: 12559.447
+  unit: SAR m
+  reason: >-
+    FY2025 annual note 33: unamortised loan transaction costs of 90.7 moved from PP&E to net against Islamic loan facilities
+  source: 2330_ADVANCED/2025_Annual_filed2026-02-23.pdf
+  page: 64
+  quote: 'Less: unamortised transaction costs (note 33) (77,504 ) (90,701 )'
+  note: Quote from note 20.2 (p.47) which refers to note 33.
+- period_restated: 9M2025
+  item: Operating cash flow
+  from: 625.887
+  to: 615.386
+  unit: SAR m
+  reason: '2026 Q3 interim: movement in retentions payable (10.5) moved from operating to investing activities'
+  source: 2330_ADVANCED/2026_Q3_filed2026-11-10.pdf
+  page: 8
+  quote: Movement in retentions payable 15,123 10,501
+significant_events:
+- date: '2024'
+  event: SK Advanced (30% associate, Korea) fully impaired
+  financial_effect: Impairment 212.1 on a separate face line (in IMPAIR_CF)
+  source: 2330_ADVANCED/2024_Annual_filed2025-03-05.pdf
+  page: 41
+  quote: >-
+    the entire amount of the carrying amount of the investment of SR 212 million was recognized as impairment loss on investment in the income
+    statement.
+- date: 2025-07
+  event: PDH/PP complex of APOC completed and in operation
+  financial_effect: Depreciation started; borrowing costs no longer capitalised
+  source: 2330_ADVANCED/2025_Annual_filed2026-02-23.pdf
+  page: 38
+  quote: >-
+    Accordingly, capitalization of costs associated with these plants ceased at this date and depreciation commenced.
+- date: '2025-12-31'
+  event: >-
+    Covenant breach on the 1.6bn SNB facility (event of default); whole balance classified current; waiver received after year end
+  financial_effect: Current liabilities include 1.6bn
+  source: 2330_ADVANCED/2025_Annual_filed2026-02-23.pdf
+  page: 48
+  quote: >-
+    the Group is not in compliance with a covenant related to the facility which is an event of default as per the borrowing agreements.
+- date: '2025-12-31'
+  event: SIDF covenant breach waived before year end
+  financial_effect: None
+  source: 2330_ADVANCED/2025_Annual_filed2026-02-23.pdf
+  page: 47
+  quote: >-
+    the Group was non-compliant with a covenant and obtained waiver letter from the bank before the reporting date.
+- date: '2026-03-31'
+  event: APOC minority bought out; SK Advanced stake disposed
+  financial_effect: Gain 120.4 and FX loss recycled 100.0 in other income; 230 to retained earnings
+  source: 2330_ADVANCED/2026_Q3_filed2026-11-10.pdf
+  page: 16
+  quote: >-
+    million, which comprised of a net cash consideration of 4 485 million and disposal of 30% shareholding in SK
+- date: '2026'
+  event: SIDF deferred two 2026 instalments
+  financial_effect: Loan now payable in 14 semi-annual instalments
+  source: 2330_ADVANCED/2026_Q3_filed2026-11-10.pdf
+  page: 17
+  quote: During the period, SIDF approved the deferral of two instalments originally due in 2026.
+- date: '2026-09-30'
+  event: Net working capital deficit
+  financial_effect: 1.7bn (1.9bn at end-2025)
+  source: 2330_ADVANCED/2026_Q3_filed2026-11-10.pdf
+  page: 21
+  quote: >-
+    As of 30 September 2026, the Group's net working capital was in deficit by 4£ 1.7 billion (31 December 2025: 4£ 1.9 billion)
+audit_opinion:
+- period: FY2022
+  opinion: Unmodified (Ernst & Young)
+  emphasis_of_matter: null
+  source: 2330_ADVANCED/2022_Annual_filed2023-03-01.pdf
+  page: 3
+- period: FY2023
+  opinion: Unmodified (Ernst & Young)
+  emphasis_of_matter: null
+  source: 2330_ADVANCED/2023_Annual_filed2024-02-25.pdf
+  page: 3
+- period: FY2024
+  opinion: >-
+    Unmodified (Ernst & Young); key audit matter includes the impairment of the investment in the associate
+  emphasis_of_matter: null
+  source: 2330_ADVANCED/2024_Annual_filed2025-03-05.pdf
+  page: 3
+- period: FY2025
+  opinion: >-
+    Unmodified (Deloitte and Touche & Co.); key audit matter: measurement of the PDH and PP plants (SAR 10.4bn)
+  emphasis_of_matter: null
+  source: 2330_ADVANCED/2025_Annual_filed2026-02-23.pdf
+  page: 3
+- period: 9M2026
+  opinion: Unmodified review conclusion (Deloitte and Touche & Co.)
+  emphasis_of_matter: null
+  source: 2330_ADVANCED/2026_Q3_filed2026-11-10.pdf
+  page: 3
+kpis_in_filings:
+- period: 9M2025
+  kpi: SK Advanced PDH capacity (associate)
+  value: 600000
+  unit: count
+  source: 2330_ADVANCED/2025_Q3_filed2025-10-27.pdf
+  page: 13
+  note: Tonnes per year; associate, not consolidated.
+- period: FY2022-9M2026
+  kpi: Production and sales volumes, utilisation and prices of Advanced's own plants
+  value: null
+  unit: count
+  source: 2330_ADVANCED/2025_Annual_filed2026-02-23.pdf
+  page: null
+  status: not found
+  note: Only the domestic/overseas split of sales and APOC's summarised figures are given.
+special_extractions:
+- item: Finance income and cost basis
+  source: >-
+    2330_ADVANCED/2024_Annual_filed2025-03-05.pdf cash note; 2330_ADVANCED/2025_Annual_filed2026-02-23.pdf p.7, p.57
+  note: >-
+    FY2022-FY2024: finance income from the cash note in rounded millions (1.4, 17.4, 3.06) and FIN_COST calculated as net finance cost plus that
+    income (2.793, 28.097, 17.132). From FY2025 only net finance cost is printed (252.771; 9M2026 354.704), so FIN_COST is net and FIN_INC blank.
+- item: TASNEE stake at FVOCI (cross-holding)
+  source: 2330_ADVANCED/2025_Annual_filed2026-02-23.pdf p.43; 2330_ADVANCED/2026_Q3_filed2026-11-10.pdf p.15
+  note: >-
+    Carrying (fair) value 788.5 (FY2021), 460.1 (FY2022), 460.9 (FY2023), 378.2 (FY2024), 343.2 (FY2025), 417.3 (9M2025), 290.4 (9M2026); cost
+    431.9. Changes go to OCI; no dividend income reported.
+- item: 9M2025 DEBT basis
+  source: 2330_ADVANCED/2025_Q3_filed2025-10-27.pdf p.6; 2330_ADVANCED/2025_Annual_filed2026-02-23.pdf p.64
+  note: >-
+    9M2025 DEBT 9,178.0 is as printed in the 2025 Q3 interim, before the netting of unamortised transaction costs (90.7 at end-2024) applied from
+    the FY2025 annual.
+open_questions:
+- >-
+  APOC's 2025 sales (1,209.0) are before inter-company eliminations; the external part is not disclosed, so the new_capacity step may be overstated
+  if APOC sold to other group companies.
+- APOC's 9M2025 and 9M2026 sales are not disclosed, so the 9M new-capacity step is not determinable.
+- >-
+  Other income (FY2023 2.6, FY2024 2.6, FY2025 14.0, 9M2025 8.7) is not broken down beyond the 9M2026 disposal items; it may hold small disposal
+  or FX results.
+- The number of TASNEE shares held is not disclosed.

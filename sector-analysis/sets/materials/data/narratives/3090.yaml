@@ -1,0 +1,270 @@
+ticker: '3090'
+headline: >-
+  Tabuk Cement's results depend heavily on one plant line and on a land-access fee from NEOM: FY2024 profit peaked at SAR 79.6m, but revenue fell
+  16.4% in FY2025 and 27.2% in 9M 2026 (SAR 153m), leaving a small 9M loss. The FY2025 opinion was qualified because impairment was understated by
+  at least SAR 38m; the 2026 interims booked SAR 45.8m against the restated end-2025 balance sheet. Debt was fully repaid in March 2026.
+lfl_basis:
+  definition_used: >-
+    Standard bridge on IFRS revenue. Tabuk Cement is a single Saudi company with one plant (Line 2 running; Line 1 not fully operational for about
+    seven years because of heavy fuel oil allocation), no subsidiaries and no acquisitions, and it sells in riyals and US dollars. Perimeter, FX,
+    hyperinflation, accounting and new capacity are therefore none identified in all four comparisons, and reported growth is like-for-like
+    growth: -10.9% (FY2023), +29.5% (FY2024), -16.4% (FY2025) and -27.2% (9M 2026). The restatements (FY2022 swap, FY2023 zakat, 31 December 2025
+    impairment) did not change revenue. Price and volume are not split in the filings.
+  perimeter_changes: []
+  capacity_changes:
+  - event: No new line or plant; Line 1 has not been fully operational for about seven years (fuel allocation), and parts of it support Line 2
+    date: FY2018-FY2025
+    effect: none identified
+    source: 3090_TCC/2025_Annual_filed2026-04-08.pdf p.31
+  fx_exposure: >-
+    None identified. Core transactions are in Saudi riyals and US dollars; exports were SAR 24.8m in FY2022, SAR 9.4m in FY2023 and nil from FY2024.
+  price_volume_support: >-
+    Not determinable. No tonnes, prices, capacity or utilisation are printed; revenue is split only by destination and product type (cement,
+    clinker in FY2022, dust).
+  confidence: High (single plant, single country, no perimeter or accounting changes to revenue)
+  uncertain: >-
+    How much of each year's change is price and how much volume.
+price_volume:
+- period: FY2023 vs FY2022
+  text: >-
+    Revenue fell SAR 32.5m (-10.9%) to SAR 265m: local sales SAR 256m (SAR 273m), exports SAR 9.4m (SAR 24.8m) and no clinker sales (SAR 10.7m).
+  basis: disclosed (destinations and products); price and volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 3090_TCC/2023_Annual_filed2024-04-02.pdf p.36
+  refs:
+  - 3090-FY2023-REV
+  - 3090-FY2022-REV
+- period: FY2024 vs FY2023
+  text: >-
+    Revenue rose SAR 78.3m (+29.5%) to SAR 343m, all in Saudi Arabia (SAR 256m in FY2023); exports stopped (SAR 9.4m in FY2023).
+  basis: disclosed (destinations); price and volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 3090_TCC/2024_Annual_filed2025-04-09.pdf p.41
+  refs:
+  - 3090-FY2024-REV
+  - 3090-FY2023-REV
+- period: FY2025 vs FY2024
+  text: >-
+    Revenue fell SAR 56.3m (-16.4%) to SAR 287m, all in Saudi Arabia: cement products SAR 287m (SAR 343m) across three types (OPC, SRC and PPC).
+  basis: disclosed (destinations and products); price and volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 3090_TCC/2025_Annual_filed2026-04-08.pdf p.46
+  refs:
+  - 3090-FY2025-REV
+  - 3090-FY2024-REV
+- period: 9M2026 vs 9M2025
+  text: >-
+    Revenue fell SAR 57.1m (-27.2%) to SAR 153m; Q3 2026 revenue was SAR 39.7m against SAR 72.9m. The interim gives no split.
+  basis: disclosed (totals only); price and volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 3090_TCC/2026_Q3_filed2026-11-12.pdf p.5
+  refs:
+  - 3090-9M2026-REV
+  - 3090-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: >-
+      Revenue fell 10.9% to SAR 265m as exports and clinker sales fell away. Cost of revenues fell less, to SAR 212m (SAR 234m), so gross profit fell
+      16.2% to SAR 53.2m and the gross margin to 20.1% (21.3%). Other income of SAR 12.0m (nil in FY2022) came from the NEOM land-access fee (SAR
+      6.9m, from October 2023) and a SAR 5.1m dividend from TAQA, both kept in operating income. Our operating income fell 6.6% to SAR 33.8m
+      (operating margin 12.7%) and EBITDA 2.8% to SAR 94.3m (EBITDA margin 35.6%); there are no one-offs. Finance cost fell to SAR 8.9m as the loan
+      was repaid. Zakat rose to SAR 10.8m, including SAR 4.7m of 2019-2022 assessment differences (restated into FY2023, FY2024 annual note 34),
+      so profit fell 28.4% to SAR 15.0m; net margin 5.7%; ROE 1.2%; net debt / EBITDA 1.3x.
+    source: >-
+      3090_TCC/2024_Annual_filed2025-04-09.pdf p.7 (P&L), p.43 (other income), p.54 (note 34); 3090_TCC/2023_Annual_filed2024-04-02.pdf p.36
+      (revenue), p.37 (other income)
+    refs:
+    - 3090-FY2023-REV
+    - 3090-FY2023-COGS
+    - 3090-FY2023-GP
+    - 3090-FY2023-OPINC
+    - 3090-FY2023-EBITDA_C
+    - 3090-FY2023-FIN_COST
+    - 3090-FY2023-ZAKAT_TAX
+    - 3090-FY2023-NI_ATTR
+    - 3090-FY2023-NET_DEBT
+  - period: FY2024
+    driver: >-
+      Revenue rose 29.5% to SAR 343m on Saudi sales. Cost of revenues rose 16.5% to SAR 247m, including SAR 31.7m from drawing down inventory, after
+      Aramco changed fuel prices from 1 January 2024; gross profit rose 81.6% to SAR 96.6m (gross margin 28.1%). Other income rose to SAR 30.5m: the
+      NEOM fee of SAR 25.4m (above the contract rate of about SAR 16.5m a year, unexplained) and the TAQA dividend of SAR 5.1m. Our operating income
+      rose 169.3% to SAR 91.0m (operating margin 26.5%) and EBITDA 48.7% to SAR 140m (EBITDA margin 40.8%); without the NEOM fee we calculate
+      EBITDA of SAR 115m. The only one-off is a SAR 0.005m disposal loss. Profit rose to SAR 79.6m (+430.0%); net margin 23.2%; ROE 6.4%.
+      Operating cash flow of SAR 169m cut debt to SAR 94.0m and net debt / EBITDA to 0.1x.
+    source: >-
+      3090_TCC/2024_Annual_filed2025-04-09.pdf p.7 (P&L), p.9 (cash flow), p.41 (revenue), p.43 (other income); 3090_TCC/2025_Annual_filed2026-04-08.pdf
+      p.47 (cost of revenues); 3090_TCC/2023_Annual_filed2024-04-02.pdf p.48 (fuel prices)
+    refs:
+    - 3090-FY2024-REV
+    - 3090-FY2024-COGS
+    - 3090-FY2024-GP
+    - 3090-FY2024-OPINC
+    - 3090-FY2024-EBITDA_C
+    - 3090-FY2024-NI_ATTR
+    - 3090-FY2024-CFO
+    - 3090-FY2024-DEBT
+  - period: FY2025
+    driver: >-
+      Revenue fell 16.4% to SAR 287m. Cost of revenues fell 9.5% to SAR 223m (raw materials SAR 92.7m against SAR 81.8m), so gross profit fell 33.9%
+      to SAR 63.8m and the gross margin to 22.2%. Other income was the NEOM fee alone (SAR 16.1m; TAQA paid no dividend), which we calculate is
+      36.6% of our operating income. Our operating income fell 51.5% to SAR 44.1m (operating margin 15.4%) and EBITDA 34.7% to SAR 91.5m (EBITDA
+      margin 31.9%). Profit fell 53.1% to SAR 37.3m; net margin 13.0%; ROE 3.1%. The auditor (KPMG) qualified its opinion: impairment of the plant
+      (carrying amount SAR 790m) was understated by at least SAR 38m. The 2026 interims restated the 31 December 2025 balance sheet for a SAR 45.8m
+      impairment; had it been booked in FY2025 we calculate a loss of about SAR 8.5m. Debt fell to SAR 31.7m (covenants breached) and net debt /
+      EBITDA was 0.0x.
+    source: >-
+      3090_TCC/2025_Annual_filed2026-04-08.pdf p.3 (audit opinion), p.8 (P&L), p.35 (TAQA), p.39 (loan), p.47 (cost of revenues, other income);
+      3090_TCC/2026_Q3_filed2026-11-12.pdf p.20 (note 21)
+    refs:
+    - 3090-FY2025-REV
+    - 3090-FY2025-COGS
+    - 3090-FY2025-GP
+    - 3090-FY2025-OPINC
+    - 3090-FY2025-EBITDA_C
+    - 3090-FY2025-NI_ATTR
+    - 3090-FY2025-DEBT
+    - 3090-FY2025-NET_DEBT
+  - period: 9M2026
+    driver: >-
+      Revenue fell 27.2% to SAR 153m (Q3 SAR 39.7m against SAR 72.9m). Cost of revenues fell only 11.8% to SAR 136m, so gross profit fell 69.5% to
+      SAR 17.0m and the gross margin to 11.1% (26.6%). The NEOM fee of SAR 12.4m (SAR 12.0m) kept our operating income positive at SAR 3.0m
+      (operating margin 2.0%); without it we calculate an operating loss of SAR 9.4m. EBITDA fell 48.8% to SAR 38.9m (EBITDA margin 25.5%). After
+      zakat of SAR 3.5m the company made a loss of SAR 0.8m (profit SAR 35.4m); net margin -0.5%; ROE -0.1%. The loan matured on 12 March 2026 and
+      was repaid in full, the swap closed and the TAQA pledge was released; net cash of SAR 6.8m gives net debt / EBITDA of -0.1x. Operating cash flow
+      fell to SAR 16.9m (SAR 45.3m).
+    source: >-
+      3090_TCC/2026_Q3_filed2026-11-12.pdf p.5 (P&L), p.7 (cash flow), p.12 (swap, TAQA), p.13 (loan), p.15 (other income)
+    refs:
+    - 3090-9M2026-REV
+    - 3090-9M2025-REV
+    - 3090-9M2026-COGS
+    - 3090-9M2026-GP
+    - 3090-9M2026-OPINC
+    - 3090-9M2026-EBITDA_C
+    - 3090-9M2026-ZAKAT_TAX
+    - 3090-9M2026-NI_ATTR
+    - 3090-9M2026-NET_DEBT
+    - 3090-9M2026-CFO
+  one_offs:
+  - item: Loss on disposal of property and equipment
+    period: FY2022
+    amount_sar_m: 0.185
+    line: Inside operating profit (cash flow adjustment)
+    source: 3090_TCC/2022_Annual_filed2023-03-28.pdf p.10
+    tax_nci: 'Zakat effect not disclosed (no minority interests): not determinable, profit kept as reported'
+  - item: Loss on disposal of property, plant and equipment
+    period: FY2024
+    amount_sar_m: 0.005
+    line: Inside operating profit (cash flow adjustment)
+    source: 3090_TCC/2024_Annual_filed2025-04-09.pdf p.9
+    tax_nci: 'Zakat effect not disclosed (no minority interests): not determinable, profit kept as reported'
+  - item: Loss on disposal of property, plant and equipment
+    period: FY2025
+    amount_sar_m: 0.116
+    line: Inside operating profit (cash flow adjustment)
+    source: 3090_TCC/2025_Annual_filed2026-04-08.pdf p.10
+    tax_nci: 'Zakat effect not disclosed (no minority interests): not determinable, profit kept as reported'
+  - item: Disposal losses on property, plant and equipment
+    period: 9M2025
+    amount_sar_m: 0.003
+    line: Inside operating income (cash flow adjustment)
+    source: 3090_TCC/2026_Q3_filed2026-11-12.pdf p.7
+    tax_nci: 'Zakat effect not disclosed (no minority interests): not determinable, profit kept as reported'
+  - item: Disposal losses on property, plant and equipment
+    period: 9M2026
+    amount_sar_m: 0.018
+    line: Inside operating income (cash flow adjustment)
+    source: 3090_TCC/2026_Q3_filed2026-11-12.pdf p.7
+    tax_nci: 'Zakat effect not disclosed (no minority interests): not determinable, profit kept as reported'
+developments:
+- date: '2023-10-01'
+  category: operations
+  text: >-
+    NEOM granted a right of access to 2.06 million m2 of the company's land for 39 months, ending 31 December 2026, at SAR 8 per m2 a year (about
+    SAR 16.5m a year).
+  source: 3090_TCC/2025_Annual_filed2026-04-08.pdf p.43; 3090_TCC/2026_Q3_filed2026-11-12.pdf p.15
+- date: '2024-01-01'
+  category: operations
+  text: >-
+    Aramco changed the prices of the fuel products the company uses; management expected higher production costs.
+  source: 3090_TCC/2023_Annual_filed2024-04-02.pdf p.48
+- date: '2024'
+  category: operations
+  text: >-
+    Exports stopped (SAR 24.8m in FY2022, SAR 9.4m in FY2023, nil in FY2024 and FY2025).
+  source: 3090_TCC/2024_Annual_filed2025-04-09.pdf p.41
+- date: '2025-12-31'
+  category: governance
+  text: >-
+    FY2025 opinion qualified (KPMG): impairment of the plant understated by at least SAR 38m. The company breached certain loan covenants. The
+    2026 Q2 and Q3 interims (new auditor BDO) restated the 31 December 2025 balance sheet for a SAR 45.8m PP&E impairment (equity SAR 1,124.6m).
+  source: 3090_TCC/2025_Annual_filed2026-04-08.pdf p.3, p.39; 3090_TCC/2026_Q3_filed2026-11-12.pdf p.3, p.20
+- date: '2026-03-12'
+  category: financing
+  text: >-
+    The long-term loan (SAR 31.7m at end-2025) matured and was repaid in full; the interest rate swap closed and the pledge over the TAQA shares
+    was released.
+  source: 3090_TCC/2026_Q3_filed2026-11-12.pdf p.12, p.13
+- date: '2028-09'
+  category: operations
+  text: >-
+    The land concession expires in September 2028 and the mining licence on 6 September 2028; management expects renewal, which is a Royal
+    prerogative.
+  source: 3090_TCC/2025_Annual_filed2026-04-08.pdf p.14
+- date: '2025-12-31'
+  category: investments
+  text: >-
+    The 2.36% stake in TAQA is held at fair value (SAR 149m at end-2025 after losses of SAR 117m in FY2024 and SAR 21.2m in FY2025 through other
+    comprehensive income); the company received TAQA dividends of SAR 5.1m in FY2023 and in FY2024 and none since.
+  source: 3090_TCC/2025_Annual_filed2026-04-08.pdf p.8, p.35
+what_it_means:
+  improved: >-
+    The balance sheet: debt fell from SAR 215m at end-2022 to nil after the March 2026 repayment, leaving net cash of SAR 6.8m, and FY2024 showed
+    what the plant can earn when Saudi demand is strong (EBITDA SAR 140m).
+  weakened: >-
+    Revenue fell 16.4% in FY2025 and 27.2% in 9M 2026, the gross margin fell to 11.1% in 9M 2026, and the company made a small loss in 9M 2026. The
+    NEOM fee, which ends on 31 December 2026, was 36.6% of FY2025 operating income (we calculate) and without it 9M 2026 operating income would be
+    a loss of SAR 9.4m. Equity fell from SAR 1,291m at end-2023 to SAR 1,123m, mainly through the TAQA fair-value loss, dividends and the SAR 45.8m
+    impairment.
+  why: >-
+    The company runs on one line because Line 1 lacks fuel allocation, exports stopped after 2023, and costs did not fall with sales; the filings
+    give no volumes or prices.
+  uncertain: >-
+    What replaces the NEOM fee after 2026, whether the SAR 45.8m impairment fully answers the FY2025 qualification, renewal of the land concession
+    and mining licence in 2028, and whether Line 1 returns to service.
+confidence_overall: Medium
+data_notes:
+- >-
+  FY2025 is kept as in the FY2025 annual (decision 6). The 2026 Q2 and Q3 interims restate the 31 December 2025 balance sheet for a SAR 45.8m PP&E
+  impairment (note 21): PP&E SAR 846.9m to SAR 801.1m, total assets SAR 1,417.8m to SAR 1,372.0m, equity SAR 1,170.4m to SAR 1,124.6m. The
+  interim says 9M 2025 is not affected. Had the impairment been booked in FY2025 we calculate profit of about -SAR 8.5m instead of SAR 37.3m. The
+  FY2025 auditor (KPMG) said impairment was understated by at least SAR 38m.
+- >-
+  Restatements: FY2022 total assets and equity restated in the FY2023 annual (note 35) for an unrecognised interest rate swap (SAR 11.1m, through
+  other comprehensive income; equity SAR 1,277.5m to SAR 1,288.6m, total assets SAR 1,666.9m to SAR 1,676.7m), with spare parts of SAR 8.2m moved
+  to inventory (note 36). FY2023 zakat restated in the FY2024 annual (note 34): SAR 4.7m of 2019-2022 assessment differences charged to FY2023
+  instead of opening retained earnings; profit SAR 19.7m to SAR 15.0m. FY2023 operating cash flow re-presented in the FY2024 annual: TAQA dividends
+  (SAR 5.1m) moved to investing, SAR 76.8m to SAR 71.7m.
+- >-
+  Finance cost basis: FIN_COST includes the "effect of financial liability cash flows adjustment" (accretion on the loan modified in 2020) in every
+  period (SAR 4.7m FY2022, SAR 3.6m FY2023, SAR 2.4m FY2024, SAR 1.1m FY2025). FIN_INC is Murabaha income only. The FY2022 annual printed finance
+  charges net of Murabaha income (SAR 0.2m).
+- >-
+  Kept in our operating income, not one-offs: the NEOM land-access fee (SAR 6.9m FY2023, SAR 25.4m FY2024, SAR 16.1m FY2025, SAR 12.0m 9M 2025,
+  SAR 12.4m 9M 2026; recurring under a contract ending 31 December 2026, not called non-recurring) and TAQA dividends (SAR 5.1m in FY2023 and
+  FY2024). Without the NEOM fee we calculate EBITDA of SAR 87.4m (FY2023), SAR 114.8m (FY2024), SAR 75.3m (FY2025), SAR 64.1m (9M 2025) and SAR
+  26.6m (9M 2026), and operating income of SAR 65.6m (FY2024) and -SAR 9.4m (9M 2026).
+- >-
+  EBITDA excluding one-offs (PP&E disposal losses only) we calculate at SAR 97.2m (FY2022), SAR 94.3m (FY2023), SAR 140.1m (FY2024), SAR 91.6m
+  (FY2025), SAR 76.1m (9M 2025) and SAR 38.9m (9M 2026). Profit is kept as reported (zakat effect not disclosed).
+- >-
+  Expected credit losses are small: SAR 0.2m (FY2022), nil (FY2023), SAR 0.9m (FY2024), a SAR 0.2m reversal (FY2025), SAR 1.2m (9M 2026).
+- >-
+  Going concern: no material uncertainty; the FY2025 going-concern assessment rests on renewal of the land concession (expires September 2028).
+- >-
+  Several statement pages are scanned and read by OCR (FY2022 annual, FY2023 annual notes 34-37, FY2025 annual P&L, 2026 Q3 P&L); totals were
+  checked. The FY2022 TA reconciliation was rebuilt through subtotals because the OCR misread some digits.
+- >-
+  9M 2025 and 9M 2026 ROE and net debt / EBITDA in the dataset are annualised.
+- No volumes, prices, capacity or utilisation are printed in any filing.

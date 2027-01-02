@@ -1,0 +1,179 @@
+# Evidence from Aldrees filings. Facts only; page = physical PDF page; amounts in SAR m (the filings print SR) unless a unit says otherwise.
+# All Aldrees PDFs are scanned; text was read from the OCR cache and checked against statement totals.
+ticker: '4200'
+company: Aldrees Petroleum and Transport Services Company
+perimeter_changes:
+- event: No acquisition, disposal, subsidiary or discontinued operation in FY2022-9M2026; the only investee is a 50% joint venture, equity-accounted
+  type: null
+  date: null
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2022-9M2026
+  unit: SAR m
+  source: 4200_ALDREES/2025_Annual_filed2026-01-29.pdf
+  page: 30
+  quote: "The Company has a 50% interest in the joint venture, Aldrees Bertschi Logistic Services Company."
+  status: not found
+  note: Joint venture with Bertschi AG (Switzerland) since 2013; share of results 1.5 (FY2022), 1.0, 2.4, 1.8, and 1.1 in 9M2026; dividend received 2.5 in FY2025.
+segments:
+- {period: FY2022, segment: Petroleum services, basis: operating, revenue: 12080.186, profit: 477.904, unit: SAR m, source: 4200_ALDREES/2023_Annual_filed2024-02-04.pdf, page: 46, note: "Revenue before inter-segment eliminations (32.5); profit = segment gross profit (4.0% of segment revenue, we calculate)."}
+- {period: FY2022, segment: Transport services, basis: operating, revenue: 416.907, profit: 116.658, unit: SAR m, source: 4200_ALDREES/2023_Annual_filed2024-02-04.pdf, page: 46, note: "Inter-segment revenue 108.6 (fuel transport for the petroleum segment); gross profit 28.0% of segment revenue."}
+- {period: FY2023, segment: Petroleum services, basis: operating, revenue: 14480.059, profit: 545.853, unit: SAR m, source: 4200_ALDREES/2023_Annual_filed2024-02-04.pdf, page: 46, note: "3.8% of segment revenue."}
+- {period: FY2023, segment: Transport services, basis: operating, revenue: 538.217, profit: 135.000, unit: SAR m, source: 4200_ALDREES/2023_Annual_filed2024-02-04.pdf, page: 46, note: "Inter-segment revenue 143.1; 25.1% of segment revenue."}
+- {period: FY2024, segment: Petroleum services, basis: operating, revenue: 18945.405, profit: 637.031, unit: SAR m, source: 4200_ALDREES/2025_Annual_filed2026-01-29.pdf, page: 46, note: "Restated (note 37); 3.4% of segment revenue."}
+- {period: FY2024, segment: Transport services, basis: operating, revenue: 597.072, profit: 180.792, unit: SAR m, source: 4200_ALDREES/2025_Annual_filed2026-01-29.pdf, page: 46, note: "Inter-segment revenue 188.0; 30.3% of segment revenue."}
+- {period: FY2025, segment: Petroleum services, basis: operating, revenue: 25336.774, profit: 696.892, unit: SAR m, source: 4200_ALDREES/2025_Annual_filed2026-01-29.pdf, page: 46, note: "2.8% of segment revenue."}
+- {period: FY2025, segment: Transport services, basis: operating, revenue: 813.930, profit: 238.026, unit: SAR m, source: 4200_ALDREES/2025_Annual_filed2026-01-29.pdf, page: 46, note: "Inter-segment revenue 249.7; 29.2% of segment revenue."}
+- {period: 9M2025, segment: Petroleum services, basis: operating, revenue: 18573.522, profit: 505.110, unit: SAR m, source: 4200_ALDREES/2026_Q3_filed2026-10-28.pdf, page: 24, note: "Restated (note 25); 2.7% of segment revenue."}
+- {period: 9M2025, segment: Transport services, basis: operating, revenue: 599.700, profit: 183.182, unit: SAR m, source: 4200_ALDREES/2026_Q3_filed2026-10-28.pdf, page: 24, note: "30.5% of segment revenue."}
+- {period: 9M2026, segment: Petroleum services, basis: operating, revenue: 21718.082, profit: 556.397, unit: SAR m, source: 4200_ALDREES/2026_Q3_filed2026-10-28.pdf, page: 24, note: "2.6% of segment revenue."}
+- {period: 9M2026, segment: Transport services, basis: operating, revenue: 771.075, profit: 242.104, unit: SAR m, source: 4200_ALDREES/2026_Q3_filed2026-10-28.pdf, page: 24, note: "Eliminations 354.4 for both segments; 31.4% of segment revenue."}
+revenue_drivers:
+- period: FY2023
+  driver: Revenue by source, FY2023 against FY2022 (petrol 14,020.6 against 11,722.9; transport 395.1 against 308.4; lease 294.5 against 250.6; car services and oils 123.8 against 74.2)
+  value: 14020.640
+  unit: SAR m
+  source: 4200_ALDREES/2023_Annual_filed2024-02-04.pdf
+  page: 40
+  quote: "Transport revenue 395,073,040 308,350,589"
+- period: FY2025
+  driver: Revenue by source, FY2025 against FY2024 (petrol 24,661.7 against 18,404.1; transport 564.2 against 409.1; lease 392.4 against 339.4; car services 142.6 against 136.0); all in Saudi Arabia
+  value: 24661.676
+  unit: SAR m
+  source: 4200_ALDREES/2025_Annual_filed2026-01-29.pdf
+  page: 40
+  quote: "Lease revenue (Note 19) 392,394,914 339,394,251"
+- period: 9M2026
+  driver: Revenue by source, 9M2026 against 9M2025 (petrol 21,121.2 against 18,030.4; transport 555.3 against 417.4; lease 309.2 against 291.5; car services and oils 149.1 against 150.5)
+  value: 21121.189
+  unit: SAR m
+  source: 4200_ALDREES/2026_Q3_filed2026-10-28.pdf
+  page: 22
+  quote: "Lease revenue 102,621,760 100.982,115 309,165,955 291,511,708"
+- period: FY2025
+  driver: Operating expenses in cost of revenue (FY2025 1,635.8 against 1,310.1), of which employees 568.4 (469.1), station and office rent 181.4 (98.0), vehicle fuel 140.7 (84.3)
+  value: 1635.798
+  unit: SAR m
+  source: 4200_ALDREES/2025_Annual_filed2026-01-29.pdf
+  page: 41
+  quote: "Rent of stations and offices 181,357,543 98,024,734"
+- period: FY2023
+  driver: Rent of stations and offices outside IFRS 16 (FY2023 64.2; FY2022 45.7)
+  value: 64.188
+  unit: SAR m
+  source: 4200_ALDREES/2023_Annual_filed2024-02-04.pdf
+  page: 41
+  quote: "Rent of stations and offices 64,187,788 45,664.411"
+- period: 9M2026
+  driver: Cost of revenue lines, 9M2026 against 9M2025 (station and office rent 171.4 against 128.6; sub-contractors 150.8 against 90.4; employees 437.4 against 410.6)
+  value: 171.368
+  unit: SAR m
+  source: 4200_ALDREES/2026_Q3_filed2026-10-28.pdf
+  page: 23
+  quote: "Rent of stations and offices 65,850,634 50,191,713 171,368,268 128,647,295"
+one_offs:
+- {period: FY2022, item: Lease claims received, amount: 4.714, unit: SAR m, pnl_line: "Other income, net", recurring: false, source: 4200_ALDREES/2022_Annual_filed2023-02-01.pdf, page: 42, quote: "Lease claims 4,714,000"}
+- {period: FY2022, item: Realised gain on selling investments at FVTPL, amount: 0.353, unit: SAR m, pnl_line: "Other income, net", recurring: false, source: 4200_ALDREES/2022_Annual_filed2023-02-01.pdf, page: 42, quote: "Realized gain from selling investment at fair value through profit or loss 353,233 401,994"}
+- {period: FY2022, item: Loss on disposal of property and equipment, amount: -0.252, unit: SAR m, pnl_line: "Other income, net", recurring: false, source: 4200_ALDREES/2022_Annual_filed2023-02-01.pdf, page: 42, quote: "Losses from disposal of property and equipment (251,759) (826,010)"}
+- {period: FY2023, item: Gains on modification of lease contracts, amount: 34.197, unit: SAR m, pnl_line: not named (cash-flow add-back; FY2023 comparative in the FY2024 annual), recurring: false, source: 4200_ALDREES/2024_Annual_filed2025-01-28.pdf, page: 11, quote: "Gains on modification of contracts lease (45,177,495) (34,196,705)"}
+- {period: FY2023, item: Gain on disposal of property and equipment, amount: 5.172, unit: SAR m, pnl_line: "Other income, net", recurring: false, source: 4200_ALDREES/2023_Annual_filed2024-02-04.pdf, page: 42, quote: "Gains (losses) on disposal of property and equipment 5,172,337 (251,759)", note: "The FY2023 cash flow (p11) prints 8,172,337; the note and the FY2024 annual (p11, p42) give 5,172,337."}
+- {period: FY2024, item: Gains on modification of lease contracts, amount: 45.177, unit: SAR m, pnl_line: not named (cash-flow add-back), recurring: false, source: 4200_ALDREES/2024_Annual_filed2025-01-28.pdf, page: 11, quote: "Gains on modification of contracts lease (45,177,495) (34,196,705)", note: "The FY2025 annual's restated FY2024 cash flow no longer shows this line."}
+- {period: FY2024, item: Loss on disposal of property and equipment, amount: -0.749, unit: SAR m, pnl_line: "Other income, net", recurring: false, source: 4200_ALDREES/2025_Annual_filed2026-01-29.pdf, page: 42, quote: "Gains / (losses) on disposal of property and equipment 4,246,788 (748,583)"}
+- {period: FY2025, item: Gain on disposal of property and equipment, amount: 4.247, unit: SAR m, pnl_line: "Other income, net", recurring: false, source: 4200_ALDREES/2025_Annual_filed2026-01-29.pdf, page: 42, quote: "Gains / (losses) on disposal of property and equipment 4,246,788 (748,583)"}
+- {period: 9M2025, item: Gains on modification of lease contracts, amount: 46.195, unit: SAR m, pnl_line: not named (cash-flow add-back), recurring: false, source: 4200_ALDREES/2026_Q3_filed2026-10-28.pdf, page: 7, quote: "Gains on modification of lease contracts (34,902,686) (46,194,921)"}
+- {period: 9M2025, item: Gain on disposal of property and equipment, amount: 2.929, unit: SAR m, pnl_line: "Other income / (expenses), net", recurring: false, source: 4200_ALDREES/2026_Q3_filed2026-10-28.pdf, page: 7, quote: "Gain on disposal of property and equipment 6 & 20 (1,341,550) (2,929,248)"}
+- {period: 9M2026, item: Gains on modification of lease contracts, amount: 34.903, unit: SAR m, pnl_line: not named (cash-flow add-back), recurring: false, source: 4200_ALDREES/2026_Q3_filed2026-10-28.pdf, page: 7, quote: "Gains on modification of lease contracts (34,902,686) (46,194,921)"}
+- {period: 9M2026, item: Gain on disposal of property and equipment, amount: 1.342, unit: SAR m, pnl_line: "Other income / (expenses), net", recurring: false, source: 4200_ALDREES/2026_Q3_filed2026-10-28.pdf, page: 7, quote: "Gain on disposal of property and equipment 6 & 20 (1,341,550) (2,929,248)"}
+- {period: 9M2026, item: Loss on disposal of intangible assets, amount: -0.007, unit: SAR m, pnl_line: not named (cash-flow add-back), recurring: false, source: 4200_ALDREES/2026_Q3_filed2026-10-28.pdf, page: 7, quote: "Loss on disposal of intangible assets 6,831"}
+restatements:
+- period_restated: FY2022
+  item: Net cash from operating activities (re-presented)
+  from: 716.542
+  to: 772.759
+  unit: SAR m
+  reason: FY2023 annual moved bank charges (16.8) and part of the lease payments (40.3) to financing and key money (0.9) into operating; note 38 reports no material reclassification
+  source: 4200_ALDREES/2023_Annual_filed2024-02-04.pdf
+  page: 48
+  quote: "However, there is no material reclassification to report."
+- period_restated: FY2022
+  item: Total assets (re-presented)
+  from: 6315.582
+  to: 6358.694
+  unit: SAR m
+  reason: Receivables and accrued liabilities grossed up by 43.1 in the FY2023 annual; equity unchanged
+  source: 4200_ALDREES/2023_Annual_filed2024-02-04.pdf
+  page: 8
+  quote: null
+- period_restated: FY2024
+  item: Cost of revenue (permit fees no longer recoverable)
+  from: 18477.334
+  to: 18470.730
+  unit: SAR m
+  reason: IAS 8 correction after a government clarification (FY2025 annual note 37); profit +6.6, 1 January 2024 retained earnings -69.3, 31 December 2024 prepayments -62.7
+  source: 4200_ALDREES/2025_Annual_filed2026-01-29.pdf
+  page: 49
+  quote: "Cost of revenue (18,477,334,023) 6,603,945 (18.470,730,078)"
+- period_restated: FY2024
+  item: Opening balance sheet at 1 January 2024 (third balance sheet, kept as reported in the dataset)
+  from: 1235.920
+  to: 1166.626
+  unit: SAR m
+  reason: Retained earnings -69.3 (prepayments -69.3); restated total assets 7,436.8 and equity 1,166.6
+  source: 4200_ALDREES/2025_Annual_filed2026-01-29.pdf
+  page: 48
+  quote: "Retained earnings 338,305,451 (69,294,050) 269,011,401"
+- period_restated: FY2024
+  item: Net cash from operating activities (re-presented)
+  from: 1397.899
+  to: 1379.151
+  unit: SAR m
+  reason: Finance income received (18.7) moved to investing activities (note 39, comparatives reclassified)
+  source: 4200_ALDREES/2025_Annual_filed2026-01-29.pdf
+  page: 49
+  quote: "Certain comparative figures for the previous year have been reclassified and restated"
+- period_restated: 9M2025
+  item: Cost of revenue (permit fees)
+  from: 18198.154
+  to: 18201.480
+  unit: SAR m
+  reason: Same correction in the 2026 Q3 interim (note 25); profit before zakat 321.1 to 317.8; equity at 30 September 2025 -66.0. FY2025 was not restated.
+  source: 4200_ALDREES/2026_Q3_filed2026-10-28.pdf
+  page: 26
+  quote: "Income before zakat 321,108,592 (3.325,048) 317,783,544"
+significant_events:
+- {date: '2023-12-31', event: Not in compliance with a leverage covenant on term loans, financial_effect: Not quantified; borrowings 470.3 at the year end, source: 4200_ALDREES/2023_Annual_filed2024-02-04.pdf, page: 40, quote: "financial covenants regarding leverage ratio for which the Company was not in compliance with for term loans as at 31 December 2023"}
+- {date: '2024-05-05', event: "Bonus issue: one share for every three, share capital SR 750m to SR 1,000m from retained earnings", financial_effect: No effect on equity; 100 million shares, source: 4200_ALDREES/2024_Annual_filed2025-01-28.pdf, page: 35, quote: "granting each shareholder 1 share for each 3 shares owned at the eligibility date"}
+- {date: '2025-09-14', event: Reclassified by the Saudi Exchange from Energy to Consumer Discretionary Distribution & Retail, financial_effect: None (classification), source: METHODOLOGY.md section 5 and the archive manifest (sector field), page: null, quote: null}
+- {date: '2025', event: Government clarification that permit fees are not recoverable; IAS 8 restatement, financial_effect: 1 January 2024 equity -69.3; FY2024 profit +6.6; 9M2025 profit -3.3, source: 4200_ALDREES/2025_Annual_filed2026-01-29.pdf, page: 48, quote: "the relevant govermment authority issued a clarification that these fees are not recoverable"}
+- {date: '2025-12-31', event: All bank borrowings repaid, financial_effect: Borrowings nil (175.0 a year earlier), source: 4200_ALDREES/2025_Annual_filed2026-01-29.pdf, page: 40, quote: "Paid during the year (75,000,000) (35,285,714)"}
+- {date: 9M2026, event: Drew short-term working-capital facilities while buying sukuk and paying dividends, financial_effect: "Facilities 180.0 at 30 September 2026; sukuk at amortised cost 950.1 (520.1 at end-2025); dividends paid 200.0", source: 4200_ALDREES/2026_Q3_filed2026-10-28.pdf, page: 21, quote: "These represent working capital facilities obtained during the period from local banks."}
+- {date: 9M2026, event: Zakat assessments finalised for all years to 2024, financial_effect: None in the period, source: 4200_ALDREES/2026_Q3_filed2026-10-28.pdf, page: 22, quote: "has issued the Company's final Zakat assessments for all years up to and including 2024"}
+audit_opinion:
+- {period: FY2022, opinion: unmodified (Crowe), emphasis_of_matter: none, source: 4200_ALDREES/2022_Annual_filed2023-02-01.pdf, page: 3}
+- {period: FY2023, opinion: unmodified (EY), emphasis_of_matter: "None; Other Matter: FY2022 audited by another auditor", source: 4200_ALDREES/2023_Annual_filed2024-02-04.pdf, page: 3}
+- {period: FY2024, opinion: unmodified (EY), emphasis_of_matter: none, source: 4200_ALDREES/2024_Annual_filed2025-01-28.pdf, page: 3}
+- {period: FY2025, opinion: unmodified (EY), emphasis_of_matter: none, source: 4200_ALDREES/2025_Annual_filed2026-01-29.pdf, page: 3}
+- {period: 9M2026, opinion: unmodified review conclusion (EY), emphasis_of_matter: none, source: 4200_ALDREES/2026_Q3_filed2026-10-28.pdf, page: 3, note: "Page 3 is an image with no OCR text; read from the rendered page."}
+kpis_in_filings:
+- {period: FY2022-9M2026, kpi: Number of fuel stations, value: null, unit: count, source: all annuals and the 2026 Q3 interim, page: null, status: not found}
+- {period: FY2022-9M2026, kpi: Fuel volumes sold (litres), value: null, unit: count, source: all annuals and the 2026 Q3 interim, page: null, status: not found}
+- {period: FY2022-9M2026, kpi: Number of transport trucks, value: null, unit: count, source: all annuals and the 2026 Q3 interim, page: null, status: not found}
+- {period: FY2025, kpi: Rent of stations and offices (outside IFRS 16), value: 181.358, unit: SAR m, source: 4200_ALDREES/2025_Annual_filed2026-01-29.pdf, page: 41}
+- {period: 9M2026, kpi: Unused bank facilities, value: 3729.0, unit: SAR m, source: 4200_ALDREES/2026_Q3_filed2026-10-28.pdf, page: 21}
+- {period: 9M2026, kpi: Capital commitments, value: 79.1, unit: SAR m, source: 4200_ALDREES/2026_Q3_filed2026-10-28.pdf, page: 27}
+special_extractions:
+- item: FY2025 lease modifications without a disclosed gain
+  detail: "The FY2025 annual shows lease modifications in the notes (right-of-use cost -331.7 and accumulated depreciation -386.4, note 8 p29; lease liabilities -33.9, note 19 p30) but no gain line in the cash flow or other income. The restated FY2024 cash flow (p11) also dropped the 45.2 gain line shown in the FY2024 annual. No FY2025 gain is registered."
+  source: 4200_ALDREES/2025_Annual_filed2026-01-29.pdf
+  page: 29
+- item: Disposal of scrap items (recurring other income, not registered as a one-off)
+  detail: "FY2023 1.6 (shown as 'others' in the FY2023 annual), FY2024 1.3, FY2025 1.5, 9M2025 0.9, 9M2026 1.2. Sales of scrap every year, not disposals in the property and equipment note."
+  source: 4200_ALDREES/2025_Annual_filed2026-01-29.pdf
+  page: 42
+open_questions:
+- No lease-modification gain is disclosed for FY2025, although 9M2025 had 46.2 and 9M2026 has 34.9; FY2025 EBITDA excluding one-offs may be overstated against other years.
+- The restated FY2024 cash flow in the FY2025 annual no longer shows the 45.2 lease-modification gain; the amount registered comes from the FY2024 annual.
+- Station counts, fuel volumes and pump prices are not in the filings, so price and volume cannot be separated.
+- The 9M2026 working-capital facilities (180.0) were drawn while the company bought 430.2 of sukuk and paid 200.0 of dividends; the filing does not link them.

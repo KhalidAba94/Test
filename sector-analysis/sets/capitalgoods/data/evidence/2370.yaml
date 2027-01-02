@@ -1,0 +1,271 @@
+# Evidence from Middle East Specialized Cables Company (MESC) filings. Facts only; page = physical PDF page; amounts in SAR m (the filings print SAR).
+# MESC files PDF statements only (no XBRL); every figure was read from the PDFs.
+ticker: '2370'
+company: Middle East Specialized Cables Company (MESC)
+perimeter_changes:
+- event: MESC for Medium and High Voltage Cables (Jordan, 57.5%) shares transferred to the Jordanian bank syndicate
+  type: disposal
+  date: '2023-04-12'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2023
+  unit: SAR m
+  source: 2370_MESC/2023_Annual_filed2024-03-14.pdf
+  page: 12
+  quote: On April 12, 2023, the company share in MESC for Medium and High Voltage Cables Company was transferred to syndication banks in Jordan
+  note: Not consolidated since 11 October 2017 (liquidation, loss of control), so no revenue left the group in FY2022-FY2026.
+- event: MESC Jordan (19.9% investment) written off under the settlement with the Jordanian bank syndicate; clearance letter received
+  type: disposal
+  date: '2024-12-16'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2024
+  unit: SAR m
+  source: 2370_MESC/2025_Annual_filed2026-04-20.pdf
+  page: 12
+  quote: the company has waived its ownership rights in these shares and is awaiting the formal transfer of ownership to the banking consortium
+  note: An investment carried at zero fair value, not a subsidiary; the filing states there is no financial impact. The only consolidated subsidiary
+    is MESC Ras Al-Khaimah (UAE, 100%), held throughout.
+segments:
+- {period: FY2022, segment: Saudi Arabia, basis: geographic, revenue: 557.4, profit: 21.8, unit: SAR m, source: 2370_MESC/2023_Annual_filed2024-03-14.pdf, page: 38, note: profit = profit before zakat and income tax}
+- {period: FY2022, segment: United Arab Emirates, basis: geographic, revenue: 312.6, profit: -2.2, unit: SAR m, source: 2370_MESC/2023_Annual_filed2024-03-14.pdf, page: 38}
+- {period: FY2022, segment: Intersegment elimination, basis: geographic, revenue: -55.6, profit: -0.5, unit: SAR m, source: 2370_MESC/2023_Annual_filed2024-03-14.pdf, page: 38}
+- {period: FY2023, segment: Saudi Arabia, basis: geographic, revenue: 617.5, profit: 58.3, unit: SAR m, source: 2370_MESC/2024_Annual_filed2025-05-19.pdf, page: 40}
+- {period: FY2023, segment: United Arab Emirates, basis: geographic, revenue: 376.9, profit: 7.7, unit: SAR m, source: 2370_MESC/2024_Annual_filed2025-05-19.pdf, page: 40}
+- {period: FY2023, segment: Intersegment elimination, basis: geographic, revenue: -67.5, profit: -0.5, unit: SAR m, source: 2370_MESC/2024_Annual_filed2025-05-19.pdf, page: 40}
+- {period: FY2024, segment: Saudi Arabia, basis: geographic, revenue: 770.3, profit: 93.0, unit: SAR m, source: 2370_MESC/2025_Annual_filed2026-04-20.pdf, page: 42}
+- {period: FY2024, segment: United Arab Emirates, basis: geographic, revenue: 439.6, profit: 11.4, unit: SAR m, source: 2370_MESC/2025_Annual_filed2026-04-20.pdf, page: 42}
+- {period: FY2024, segment: Intersegment elimination, basis: geographic, revenue: -66.0, profit: 0.4, unit: SAR m, source: 2370_MESC/2025_Annual_filed2026-04-20.pdf, page: 42}
+- {period: FY2025, segment: Saudi Arabia, basis: geographic, revenue: 913.3, profit: 113.7, unit: SAR m, source: 2370_MESC/2025_Annual_filed2026-04-20.pdf, page: 42}
+- {period: FY2025, segment: United Arab Emirates, basis: geographic, revenue: 699.0, profit: 19.4, unit: SAR m, source: 2370_MESC/2025_Annual_filed2026-04-20.pdf, page: 42}
+- {period: FY2025, segment: Intersegment elimination, basis: geographic, revenue: -130.3, profit: -17.9, unit: SAR m, source: 2370_MESC/2025_Annual_filed2026-04-20.pdf, page: 42}
+- {period: 9M2025, segment: Saudi Arabia, basis: geographic, revenue: 671.3, profit: 78.3, unit: SAR m, source: 2370_MESC/2026_Q3_filed2026-11-19.pdf, page: 14}
+- {period: 9M2025, segment: United Arab Emirates, basis: geographic, revenue: 522.6, profit: 11.2, unit: SAR m, source: 2370_MESC/2026_Q3_filed2026-11-19.pdf, page: 14}
+- {period: 9M2025, segment: Intersegment elimination, basis: geographic, revenue: -93.4, profit: -11.0, unit: SAR m, source: 2370_MESC/2026_Q3_filed2026-11-19.pdf, page: 14}
+- {period: 9M2026, segment: Saudi Arabia, basis: geographic, revenue: 876.6, profit: 92.0, unit: SAR m, source: 2370_MESC/2026_Q3_filed2026-11-19.pdf, page: 14}
+- {period: 9M2026, segment: United Arab Emirates, basis: geographic, revenue: 857.1, profit: 31.1, unit: SAR m, source: 2370_MESC/2026_Q3_filed2026-11-19.pdf, page: 14}
+- {period: 9M2026, segment: Intersegment elimination, basis: geographic, revenue: -173.5, profit: -28.0, unit: SAR m, source: 2370_MESC/2026_Q3_filed2026-11-19.pdf, page: 14}
+revenue_drivers:
+- period: FY2025
+  driver: Products (activity per commercial registration)
+  value: null
+  unit: null
+  source: 2370_MESC/2025_Annual_filed2026-04-20.pdf
+  page: 12
+  quote: the group is engaged in the manufacture of fiber optic cables, steel insulated wires and cables, copper insulated wires and cables, and
+    aluminum insulated wires and cables
+- period: FY2025
+  driver: Copper hedges (commodity forwards, cash flow hedges) outstanding at 31 Dec 2025
+  value: 1625
+  unit: tonnes
+  source: 2370_MESC/2025_Annual_filed2026-04-20.pdf
+  page: 36
+  quote: The Group uses commodity forwards to hedge against certain inventory raw material prices risk on copper, aluminum and lead
+  note: Notional SAR 65.8m at average hedged rates of SAR 40,385-40,579 per tonne; at 31 Dec 2024, 2,000 tonnes (SAR 69.2m) at SAR 34,601 per
+    tonne. Hedges relate to extra-high-voltage and overhead conductor cables. Hedge result in OCI +11.9 (FY2025), -1.8 (FY2024); no ineffectiveness
+    (p.37). The filings give no sales volumes or average selling prices.
+- period: FY2025
+  driver: Customer concentration
+  value: null
+  unit: null
+  source: 2370_MESC/2025_Annual_filed2026-04-20.pdf
+  page: 43
+  quote: There is no customer who contributed more than 10% of the Group's total revenue.
+  note: One customer is about 10% of trade receivables (p.33-34).
+- period: 9M2026
+  driver: Letters of credit and guarantees outstanding
+  value: 396
+  unit: SAR m
+  source: 2370_MESC/2026_Q3_filed2026-11-19.pdf
+  page: 14
+  quote: null
+  note: SAR 279m at 31 Dec 2025, SAR 151m at 31 Dec 2024, SAR 63m at 31 Dec 2023, SAR 89m at 31 Dec 2022 (FY2025 annual p.42; FY2024 annual
+    p.40; FY2023 annual p.38). No order backlog is disclosed.
+- period: 9M2026
+  driver: Working-capital build (cash flow statement)
+  value: -321.7
+  unit: SAR m
+  source: 2370_MESC/2026_Q3_filed2026-11-19.pdf
+  page: 7
+  quote: null
+  note: 'Increase in trade receivables 321.7, inventories 116.1; trade payables +103.2. Operating cash flow -189.9 (9M 2025: -6.1). Short-term
+    loan drawdowns 864.0 and repayments 620.2.'
+one_offs:
+- period: FY2022
+  item: Capital gain on sale of property, plant and equipment
+  amount: 0.050
+  unit: SAR m
+  pnl_line: Other income (cash-flow adjustment)
+  recurring: false
+  source: 2370_MESC/2023_Annual_filed2024-03-14.pdf
+  page: 11
+  quote: Capital gain on sale of property, plant, and equipment 6 (24,759) (49,751)
+- period: FY2023
+  item: Capital gain on sale of property, plant and equipment
+  amount: 0.025
+  unit: SAR m
+  pnl_line: Other income (cash-flow adjustment)
+  recurring: false
+  source: 2370_MESC/2023_Annual_filed2024-03-14.pdf
+  page: 11
+  quote: Capital gain on sale of property, plant, and equipment 6 (24,759) (49,751)
+- period: FY2024
+  item: Capital gain on sale of property, plant and equipment
+  amount: 1.262
+  unit: SAR m
+  pnl_line: Other income (cash-flow adjustment)
+  recurring: false
+  source: 2370_MESC/2025_Annual_filed2026-04-20.pdf
+  page: 10
+  quote: Capital gain on sale of property, plant, and equipment 6 (55,107) (1,261,899)
+- period: FY2025
+  item: Capital gain on sale of property, plant and equipment
+  amount: 0.055
+  unit: SAR m
+  pnl_line: Other income (cash-flow adjustment)
+  recurring: false
+  source: 2370_MESC/2025_Annual_filed2026-04-20.pdf
+  page: 10
+  quote: Capital gain on sale of property, plant, and equipment 6 (55,107) (1,261,899)
+- period: 9M2026
+  item: Gain on sale of property, plant and equipment
+  amount: 0.102
+  unit: SAR m
+  pnl_line: Other income (cash-flow adjustment)
+  recurring: false
+  source: 2370_MESC/2026_Q3_filed2026-11-19.pdf
+  page: 7
+  quote: (Gain) on sale of property, plant, and equipment (101,995) -
+  note: Nil in 9M 2025.
+- period: FY2022
+  item: Additional zakat provision for previous years (inside the zakat charge, below profit before zakat; not a one-off under the rule)
+  amount: -21.0
+  unit: SAR m
+  pnl_line: Zakat (below PBT)
+  recurring: false
+  source: 2370_MESC/2023_Annual_filed2024-03-14.pdf
+  page: 35
+  quote: Additional provision for previous years 6,445,702 21,041,576
+  note: FY2023 6.4 for previous years. The 2015-2018 assessment (SAR 38.5m) is paid in instalments to August 2026 (FY2025 annual p.40). Drivers
+    only.
+restatements:
+- period_restated: FY2024
+  item: Cost of sales / gross profit (finance charges on material purchases moved to finance cost; late-delivery provision moved into cost of sales;
+    salaries moved to G&A)
+  from: 195.2
+  to: 200.8
+  unit: SAR m
+  reason: Comparative reclassification, FY2025 annual note 28. We calculate cost of sales fell by 5.56 = 5.73 finance charges out, 1.70 late-delivery
+    provision in, 1.53 salaries out to G&A. No profit effect.
+  source: 2370_MESC/2025_Annual_filed2026-04-20.pdf
+  page: 46
+  quote: Certain figures have been reclassified in comparative 2024 consolidated financial statements to confirm with the presentation in the current
+    year.
+- period_restated: FY2024
+  item: Finance cost
+  from: 8.9
+  to: 14.7
+  unit: SAR m
+  reason: 5.73 of material-purchase finance charges moved from cost of sales; note 22 now shows total material-purchase finance charges of 10.29
+    (FY2024 annual 4.56).
+  source: 2370_MESC/2025_Annual_filed2026-04-20.pdf
+  page: 41
+  quote: Finance Charges - Material Purchase 9,505,593 10,293,796
+- period_restated: FY2024
+  item: Operating cash flow (finance cost paid moved to financing activities)
+  from: -52.2
+  to: -45.5
+  unit: SAR m
+  reason: The FY2025 annual shows finance cost paid (6.77 for FY2024) in financing; the FY2024 annual showed 1.04 inside operating activities.
+  source: 2370_MESC/2025_Annual_filed2026-04-20.pdf
+  page: 10
+  quote: Finance cost paid (9,423,036) (6,770,113)
+- period_restated: 9M2025
+  item: Cost of sales (provision for delayed delivery moved into cost of sales) and operating cash flow
+  from: 170.7
+  to: 166.4
+  unit: SAR m
+  reason: 2026 Q3 note 13 moved the 4.28 delayed-delivery provision into cost of sales (929.7 to 934.0); operating cash flow changed from -9.1 to
+    -6.1 as 3.04 of finance cost paid moved to financing (we calculate from the two cash flow statements).
+  source: 2370_MESC/2026_Q3_filed2026-11-19.pdf
+  page: 15
+  quote: Provision for delayed delivery to customers (4,275,000) 4,275,000 -
+significant_events:
+- date: '2024-12-12'
+  event: Statutory reserve of SAR 29.0m transferred to retained earnings
+  financial_effect: Equity reclassification only
+  source: 2370_MESC/2025_Annual_filed2026-04-20.pdf
+  page: 9
+  quote: null
+- date: '2025'
+  event: First dividends in the period reviewed (SAR 40m paid in 2025; SAR 24m for H1 2026 paid 9 July 2026; SAR 24m for H2 2026 declared 3 November
+    2026)
+  financial_effect: Cash outflow 40.0 (FY2025), 24.0 (9M 2026)
+  source: 2370_MESC/2026_Q3_filed2026-11-19.pdf
+  page: 16
+  quote: to distribute cash dividends to the Company's shareholders for the second half of the financial year 2026, amounting to SAR 24 million
+- date: '2025'
+  event: UAE subsidiary long-term loan of SAR 51.5m (EIBOR plus, 20 quarterly instalments) to refinance the parent's loan to the subsidiary
+  financial_effect: DEBT +51.5 (45.1 at 30 Sep 2026)
+  source: 2370_MESC/2025_Annual_filed2026-04-20.pdf
+  page: 37
+  quote: This loan was obtained to settle the loan previously provided to the group's Subsidiary by Parent Company.
+- date: '2026-09-30'
+  event: Short-term loans and bank facilities rose to SAR 368.2m (bank facilities 285.5, bank borrowing 82.8) from SAR 124.5m at end-2025
+  financial_effect: Total borrowings SAR 413.4m (45.1 long-term + 368.2 short-term)
+  source: 2370_MESC/2026_Q3_filed2026-11-19.pdf
+  page: 12
+  quote: Proceeds during the period / year 863,972,638 678,483,214
+- date: '2026-10-26'
+  event: Electricity and water tariffs raised from 1 January 2027 (subsequent event)
+  financial_effect: Not quantified
+  source: 2370_MESC/2026_Q3_filed2026-11-19.pdf
+  page: 16
+  quote: Production costs may be impacted by these increases in energy and water prices
+- date: '2026'
+  event: Heightened geopolitical tensions in the Gulf after 31 December 2025 (non-adjusting subsequent event in the FY2025 annual)
+  financial_effect: Not quantified; no significant disruption reported
+  source: 2370_MESC/2025_Annual_filed2026-04-20.pdf
+  page: 46
+  quote: the region has experienced heightened geopolitical tensions and military escalations affecting parts of the Gulf region
+audit_opinion:
+- {period: FY2022, opinion: Unmodified (Al-Kharashi & Co., Mazars), emphasis_of_matter: null, source: 2370_MESC/2022_Annual_filed2023-04-05.pdf, page: 4, note: scanned PDF}
+- {period: FY2023, opinion: Unmodified (Al-Kharashi & Co., Mazars), emphasis_of_matter: null, source: 2370_MESC/2023_Annual_filed2024-03-14.pdf, page: 3}
+- {period: FY2024, opinion: Unmodified (Al-Kharashi & Co., Mazars), emphasis_of_matter: null, source: 2370_MESC/2024_Annual_filed2025-05-19.pdf, page: 3}
+- {period: FY2025, opinion: 'Unmodified (Professional Consultants Company, 6 Apr 2026); key audit matters on revenue, trade receivables and inventory', emphasis_of_matter: null, source: 2370_MESC/2025_Annual_filed2026-04-20.pdf, page: 3}
+- {period: 9M2026, opinion: Unmodified review conclusion (17 Nov 2026), emphasis_of_matter: null, source: 2370_MESC/2026_Q3_filed2026-11-19.pdf, page: 3}
+kpis_in_filings:
+- period: FY2022-9M2026
+  kpi: Sales volumes (tonnes or km), capacity, utilisation, order backlog, average copper or aluminium prices
+  value: null
+  unit: null
+  source: 2370_MESC/2025_Annual_filed2026-04-20.pdf
+  page: null
+  status: not found
+  note: The statements give revenue and profit before zakat by country (Saudi Arabia, UAE) and the hedge book (tonnes and hedged rates) only.
+special_extractions:
+- item: Credit-loss and provision charges inside operating income (not one-offs)
+  source: 2370_MESC/2023_Annual_filed2024-03-14.pdf p.11; 2370_MESC/2025_Annual_filed2026-04-20.pdf p.10, p.34; 2370_MESC/2026_Q3_filed2026-11-19.pdf
+    p.7
+  note: 'Trade receivables: FY2022 reversal 6.45; FY2023 2.40; FY2024 2.95; FY2025 3.19; 9M 2025 2.39; 9M 2026 2.38. Retention receivables: FY2022
+    3.05. Provision for late (delayed) delivery to clients: FY2022 1.20; FY2023 1.20; FY2024 1.70; FY2025 12.88; 9M 2025 4.28; 9M 2026 6.25 (in
+    cost of sales from FY2024; the FY2025 cash flow labels the 12.88 "impairment loss on retention receivables 10-3", but note 10-3 shows it is the
+    late-delivery provision, balance 21.80). Inventory impairment: FY2022 1.60; FY2023 2.90; FY2024 7.61; FY2025 11.87; 9M 2025 3.20; 9M 2026 4.37.'
+- item: Finance cost composition and bank charges
+  source: 2370_MESC/2025_Annual_filed2026-04-20.pdf p.41
+  note: 'FY2025 / FY2024: material-purchase finance charges 9.51 / 10.29; loans and facilities 9.42 / 3.03; employee benefits 1.09 / 0.88; leases
+    0.48 / 0.47. Bank charges are in G&A (10.65 / 9.59), outside FIN_COST.'
+- item: Finance cost paid (CFO basis)
+  source: 2370_MESC/2023_Annual_filed2024-03-14.pdf p.11; 2370_MESC/2025_Annual_filed2026-04-20.pdf p.10; 2370_MESC/2026_Q3_filed2026-11-19.pdf
+    p.7
+  note: 'Inside operating cash flow: FY2022 2.92; FY2023 3.46. In financing: FY2024 6.77 (restated); FY2025 9.42; 9M 2025 3.04; 9M 2026 6.12.'
+open_questions:
+- The FY2025 cash flow labels the 12.88 charge "impairment loss on retention receivables" while note 10-3 calls it the provision for late delivery
+  to clients; we follow note 10-3 (a customer penalty provision in cost of sales).
+- FY2023 and earlier cost of sales may still contain part of the material-purchase finance charges that were moved to finance cost for FY2024 (5.73);
+  the FY2025 annual does not restate FY2023, so the FY2023-FY2024 gross margin comparison is on slightly different bases.
+- No volumes, selling prices or backlog are disclosed, so price and volume effects (including copper prices) cannot be separated.

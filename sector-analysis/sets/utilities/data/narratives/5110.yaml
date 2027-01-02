@@ -1,0 +1,410 @@
+ticker: '5110'
+headline: >-
+  Revenue rose every year, from SAR 72.1bn (FY2022) to SAR 102.2bn (FY2025), 12.3% a year, and 11.5% to SAR 87.2bn in 9M 2026, but
+  most of the extra revenue since FY2023 is the government-funded gap between the regulator's required revenue and tariff revenue
+  (SAR 1.2bn in FY2023, SAR 18.1bn in FY2025, SAR 18.3bn in 9M 2026). EBITDA fell in FY2023 (-9.7%) and FY2024 (-1.6%), when a SAR
+  5,687m fuel settlement and a SAR 1,470m true-up of 2022 revenue were charged, then rose 27.6% to SAR 41.6bn in FY2025 and 6.2% in 9M
+  2026. Capex almost tripled to SAR 88.4bn in FY2025, free cash flow has been negative since FY2024, and net debt rose from SAR 96.8bn
+  (FY2022) to SAR 250.8bn at 30 Sep 2026, on top of the SAR 173.6bn government Mudaraba that is held in equity.
+lfl_basis:
+  definition_used: >-
+    Standard bridge on IFRS revenue. Perimeter: FY2023 not determinable (the four IPP joint operations moved to equity accounting on 1
+    July 2022 and their January-June 2022 revenue is not disclosed; the sale of SPPC removed only intra-group revenue); FY2024 none
+    identified; FY2025 none identified (Global Data Hub, bought on 31 Oct 2025, added SAR 5.4m, below the SAR 443m threshold); 9M 2026
+    none identified. FX and hyperinflation: none identified in every period (Saudi operations only, revenue in riyals). Accounting and
+    other: FY2023 +SAR 2,009.5m calculated (construction revenue first booked in FY2023, SAR 2,219.5m against nil, less SAR 210m of 2021
+    required-revenue amendments inside FY2022 revenue); FY2024 -SAR 1,297.6m disclosed (ex-post true-ups of 2022, -1,470.3, and 2023,
+    +172.7); FY2025 +SAR 1,203.6m calculated (FY2025 true-up of -94.0 against FY2024's -1,297.6); 9M 2026 -SAR 429.2m disclosed (true-up
+    of 2024). New capacity is not determinable in every period. Organic growth, excluding these steps, was 19.4% in FY2024, 13.9% in FY2025
+    and 12.0% in 9M 2026 (we calculate); FY2023 organic growth is not determinable (about 1.7% before the perimeter step). Like-for-like
+    growth is not determinable because revenue from new assets is not separated; under the required-revenue model new assets raise revenue
+    by design, through the regulated asset base.
+  perimeter_changes:
+  - event: Saudi Power Procurement Company (principal buyer) sold to the government at net book value (SR 43m)
+    date: '2022-06-29'
+    effect: no external revenue removed (its revenue was intra-group); from July 2022 generation output supplied to SPPC is netted against
+      purchased power under the Energy Conversion Agreement
+    source: 5110_SAUDI_ENERGY/2023_Annual_filed2024-03-13.pdf p.103-104
+  - event: IPP joint operations (Hajr, Rabigh, Dhuruma, Al Mourjan) moved from proportionate consolidation to equity accounting
+    date: '2022-07-01'
+    effect: January-June 2022 revenue inside FY2022 not disclosed (FY2023 step not determinable)
+    source: 5110_SAUDI_ENERGY/2022_Annual_filed2023-03-21.pdf p.22
+  - event: Remaining 50% of Global Data Hub (data centres) bought for SR 110m; step acquisition from a joint venture
+    date: '2025-10-31'
+    effect: 'not adjusted: immaterial (revenue SAR 5.4m in FY2025; pro forma SAR 34.7m a year)'
+    source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf p.108
+  - event: New wholly owned power-generation and real-estate companies (Sahl, Ghazal, Ettijahat Real Estate, Masarat) and new joint ventures
+      and associates
+    date: 2025-2026
+    effect: 'not adjusted: start-ups or equity accounted'
+    source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf p.19-22; 5110_SAUDI_ENERGY/2026_Q3_filed2026-11-10.pdf p.12-13
+  capacity_changes:
+  - event: Assets moved from construction work in progress into service
+    date: FY2023-9M2026
+    effect: SAR 32.9bn (FY2023), SAR 53.1bn (FY2024), SAR 55.1bn (FY2025, of which transmission SAR 31.3bn and distribution SAR 18.7bn),
+      about SAR 48bn (9M 2026); revenue from them not disclosed (not determinable)
+    source: 5110_SAUDI_ENERGY/2024_Annual_filed2025-03-12.pdf p.62; 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf p.61; 5110_SAUDI_ENERGY/2026_Q3_filed2026-11-10.pdf
+      p.25
+  - event: Energy Conversion Agreement with SPPC for the Rabigh 1 expansion (1,179 MW, 25 years, SR 5.33bn)
+    date: '2026-01-21'
+    effect: not yet operating; no revenue in the periods covered
+    source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf p.111
+  fx_exposure: >-
+    None on revenue: the group operates in Saudi Arabia and bills in riyals. From 2026 it carries US dollar sukuk and facilities; the
+    SAR 157.0m FX loss on them in 9M 2026 sits in operating profit and is registered as a one-off, not a bridge step.
+  price_volume_support: >-
+    Not determinable. The financial statements give no electricity volumes (GWh), customer numbers or average tariffs. They give revenue
+    by line (sales of electricity, connection fees, meter reading, transmission system revenue, other operational revenue including the
+    balancing difference, construction revenue), by segment, and the required revenue against regulated revenue in the auditor's report.
+  confidence: >-
+    Medium for FY2024, FY2025 and 9M 2026 (accounting steps disclosed or calculated from disclosed true-ups; perimeter none identified);
+    Low for FY2023 (perimeter not determinable, and the construction-revenue step is our judgment of a change of basis).
+  uncertain: >-
+    The IPPs' January-June 2022 revenue; whether all FY2023 construction revenue reflects a change of basis rather than new work; the 2024
+    ex-post computation is still being discussed with the regulator, so further true-ups of 2024 and 2025 revenue are possible.
+price_volume:
+- period: FY2024 vs FY2023
+  text: >-
+    Revenue rose SAR 13,336m (+17.7%). The balancing difference (required revenue less actual regulated revenue, net of true-ups) rose
+    SAR 9,597m to SAR 10,837m after the WACC reset to 6.65% for 2024-2026 and despite a SAR 1,470m downward true-up of 2022. Sales of
+    electricity rose 2.8% (SAR 64,877m to SAR 66,673m), construction revenue to SAR 4,225m (SAR 2,219m), and transmission system revenue
+    fell to SAR 1,441m (SAR 1,746m). Excluding the balancing difference, revenue rose 5.0% (we calculate). The auditor's report gives
+    required revenue of SAR 82bn against SAR 70bn of regulated revenue.
+  basis: disclosed (revenue lines and balancing difference); price and volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 5110_SAUDI_ENERGY/2024_Annual_filed2025-03-12.pdf p.5, p.93
+  refs:
+  - 5110-FY2024-REV
+  - 5110-FY2023-REV
+- period: FY2025 vs FY2024
+  text: >-
+    Revenue rose SAR 13,552m (+15.3%). More than half came from the balancing difference, up SAR 7,220m to SAR 18,057m. Sales of electricity
+    rose 9.3% (SAR 66,673m to SAR 72,878m); from 28 May 2025 non-eligible industrial, commercial and agricultural customers pay an extra
+    2 halalas per kWh, but its revenue effect and volumes are not disclosed. Transmission system revenue rose to SAR 1,673m (SAR 1,441m);
+    construction revenue fell to SAR 3,456m (SAR 4,225m). Excluding the balancing difference, revenue rose 8.1% (we calculate). The company
+    reports required revenue of SAR 95.1bn against SAR 77bn of revenue from regulated activities.
+  basis: disclosed (revenue lines, balancing difference, required revenue); split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf p.5, p.17, p.91-92
+  refs:
+  - 5110-FY2025-REV
+  - 5110-FY2024-REV
+- period: 9M 2026 vs 9M 2025
+  text: >-
+    Revenue rose SAR 8,974m (+11.5%). The balancing difference rose SAR 5,821m to SAR 18,292m, after a SAR 429m downward true-up of 2024;
+    it was 21.0% of revenue (15.9%). Sales of electricity rose 3.8% (SAR 57,418m to SAR 59,594m), transmission system revenue 26.6% (SAR
+    1,193m to SAR 1,510m) and construction revenue to SAR 2,888m (SAR 2,639m). Excluding the balancing difference, revenue rose 4.8% (we
+    calculate).
+  basis: disclosed (revenue lines and balancing difference); split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 5110_SAUDI_ENERGY/2026_Q3_filed2026-11-10.pdf p.31
+  refs:
+  - 5110-9M2026-REV
+  - 5110-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: >-
+      Revenue +4.5% to SAR 75,330m. Sales of electricity rose 4.1% and construction revenue of SAR 2,219m appeared for the first time, but
+      the balancing difference fell to SAR 1,239m (about SAR 3.1bn plus a SAR 210m amendment of 2021 in FY2022). Gross profit fell 21.4%
+      to SAR 15,521m and the gross margin to 20.6% (27.4%). After SPPC was sold in mid-2022, generation output supplied to SPPC is netted
+      against purchased power: net purchased power rose to SAR 21,630m (SAR 15,577m) while fuel fell to SAR 122m (SAR 3,736m), and operation
+      and maintenance costs rose to SAR 16,934m (SAR 14,114m). Other income fell to SAR 46m (SAR 1,214m): FY2023 carries a SAR 844m charge
+      for employee allowances changed retroactively by the Board (a one-off), and FY2022 a SAR 616m impairment reversal (outside EBITDA).
+      Impairment of receivables swung from a SAR 1,378m charge to a SAR 150m reversal. Our operating income fell 21.2% to SAR 14,166m and
+      EBITDA 9.7% to SAR 33,137m; EBITDA margin 44.0% (50.9%). Finance costs rose to SAR 3,961m (SAR 2,742m). Attributable profit fell
+      32.3% to SAR 10,249m; net margin 13.6%; ROE 4.0%. After the SAR 7,661m Mudaraba return, profit to ordinary shareholders was SAR
+      2,588m (SAR 7,474m) (we calculate).
+    source: 5110_SAUDI_ENERGY/2023_Annual_filed2024-03-13.pdf p.11 (P&L), p.90 (revenue, cost of revenue, other income), p.103-104 (SPPC);
+      5110_SAUDI_ENERGY/2024_Annual_filed2025-03-12.pdf p.11, p.93-94
+    refs:
+    - 5110-FY2023-REV
+    - 5110-FY2022-REV
+    - 5110-FY2023-GP
+    - 5110-FY2023-COGS
+    - 5110-FY2023-OPINC
+    - 5110-FY2023-EBITDA_C
+    - 5110-FY2023-FIN_COST
+    - 5110-FY2023-NI_ATTR
+  - period: FY2024
+    driver: >-
+      Revenue +17.7% to SAR 88,666m, driven by the balancing difference (SAR 10,837m against SAR 1,239m) after the WACC reset to 6.65%,
+      net of a SAR 1,470m true-up of 2022 (a one-off) and a SAR 173m true-up of 2023. Gross profit rose 12.7% to SAR 17,486m; gross margin
+      19.7%, as net purchased power rose to SAR 30,105m (SAR 21,630m). A SAR 5,687m fuel-settlement expense was charged for disputed fuel
+      and power costs owed to the government (converted into Mudaraba equity in February 2025, so no cash left the company). Other income
+      of SAR 1,330m includes SAR 473m settled with a supplier. Together these three items and the 2022 true-up cut EBITDA by SAR 6,685m
+      (we calculate). Our operating income fell 16.9% to SAR 11,770m and EBITDA 1.6% to SAR 32,610m; EBITDA margin 36.8%. Finance costs
+      rose to SAR 5,043m after SAR 3,469m of interest was capitalised. Attributable profit fell 33.0% to SAR 6,867m; net margin 7.7%;
+      ROE 2.7%. The Mudaraba return rose to SAR 8,792m (5.15% from 2024), so ordinary shareholders had a loss of SAR 1,925m (we calculate;
+      the company reports earnings per share after the Mudaraba of minus SAR 0.46).
+    source: 5110_SAUDI_ENERGY/2024_Annual_filed2025-03-12.pdf p.11 (P&L), p.93-94 (revenue, other income, fuel settlement); 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf
+      p.73 (Mudaraba return), p.92-93
+    refs:
+    - 5110-FY2024-REV
+    - 5110-FY2024-GP
+    - 5110-FY2024-COGS
+    - 5110-FY2024-OPINC
+    - 5110-FY2024-EBITDA_C
+    - 5110-FY2024-FIN_COST
+    - 5110-FY2024-NI_ATTR
+  - period: FY2025
+    driver: >-
+      Revenue +15.3% to SAR 102,218m: the balancing difference rose to SAR 18,057m and sales of electricity 9.3% to SAR 72,878m. Gross
+      profit rose 18.9% to SAR 20,786m; gross margin 20.3%, with net purchased power up 23.3% to SAR 37,115m and depreciation in cost of
+      revenue at SAR 21,829m (SAR 20,244m). Impairment of financial assets was a SAR 747m charge (FY2024: a SAR 235m reversal); the HR
+      productivity provision gave a SAR 160m credit (FY2024: a SAR 158m charge); other income fell to SAR 794m (SAR 1,330m, which held the
+      supplier settlement). Operating profit also includes a SAR 105m gain on remeasuring the 50% of Global Data Hub held before control
+      (a one-off; the note does not name the line). Our operating income rose 62.1% to SAR 19,081m, mainly because FY2024 carried the fuel
+      settlement and the 2022 true-up; EBITDA rose 27.6% to SAR 41,609m; EBITDA margin 40.7% (36.8%). Excluding one-offs in both years,
+      EBITDA rose 5.6% to SAR 41,504m (we calculate).
+      Finance costs rose to SAR 5,951m although SAR 4,579m was capitalised (gross SAR 10,080m on loans and sukuk). Attributable profit rose
+      88.9% to SAR 12,975m; net margin 12.7%; ROE 5.1%. After the SAR 8,958m Mudaraba return, profit to ordinary shareholders was SAR
+      4,017m (we calculate; earnings per share after the Mudaraba SAR 0.96, the company reports).
+    source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf p.11 (P&L), p.79 (HR programme), p.91-93 (revenue, cost of revenue, other
+      income, finance costs), p.73 (Mudaraba return), p.108 (GDH)
+    refs:
+    - 5110-FY2025-REV
+    - 5110-FY2025-GP
+    - 5110-FY2025-COGS
+    - 5110-FY2025-OPINC
+    - 5110-FY2025-EBITDA_C
+    - 5110-FY2025-FIN_COST
+    - 5110-FY2025-NI_ATTR
+  - period: 9M2026
+    driver: >-
+      Revenue +11.5% to SAR 87,244m, of which SAR 5,821m from the higher balancing difference (SAR 18,292m) and SAR 2,176m from sales of
+      electricity (+3.8%). Gross profit rose 6.8% to SAR 18,886m but the gross margin fell to 21.6% (22.6%): net purchased power rose 17.5%
+      to SAR 33,532m and operation and maintenance 12.3% to SAR 14,789m. General and administrative costs rose to SAR 1,403m (SAR 1,118m),
+      and other income fell to SAR 137m (SAR 390m) after a SAR 157m FX loss on foreign-currency borrowings (a one-off). The company reports
+      operating profit up 4.7% to SAR 16,882m, the same as our operating income. EBITDA rose 6.2% to SAR 34,702m; EBITDA margin 39.8%
+      (41.7%). Finance costs were SAR 4,656m (SAR 4,378m) after capitalising SAR 4,917m (SAR 3,238m). Attributable profit rose 4.3% to SAR
+      12,077m; net margin 13.8% (14.8%); ROE 6.2% annualised (6.0%). After the SAR 6,780m Mudaraba return, profit to ordinary shareholders
+      was SAR 5,297m (SAR 4,911m) (we calculate).
+    source: 5110_SAUDI_ENERGY/2026_Q3_filed2026-11-10.pdf p.6 (P&L), p.8 (Mudaraba), p.9 (cash flow, FX), p.31-32 (revenue, cost of revenue,
+      finance costs)
+    refs:
+    - 5110-9M2026-REV
+    - 5110-9M2026-GP
+    - 5110-9M2026-COGS
+    - 5110-9M2026-OPINC
+    - 5110-9M2026-EBITDA_C
+    - 5110-9M2026-FIN_COST
+    - 5110-9M2026-NI_ATTR
+    - 5110-9M2025-NI_ATTR
+  - period: FY2022-9M2026
+    driver: >-
+      Investment outran cash generation. Operating cash flow was SAR 42,272m in FY2022, SAR 32,619m in FY2023, SAR 38,154m in FY2024 and
+      SAR 49,635m in FY2025, while capex rose from SAR 29,815m to SAR 88,373m (86.5% of revenue). Free cash flow fell from SAR 12,457m
+      to SAR 183m in FY2023 and was negative at SAR 16,816m in FY2024 and SAR 38,738m in FY2025. In 9M 2026 operating cash flow rose 18.5%
+      to SAR 26,526m and capex 4.3% to SAR 65,538m, so free cash flow was again negative at SAR 39,012m. Operating cash flow is before interest:
+      finance costs paid (SAR 4,536m in FY2025, SAR 4,860m in 9M 2026), Mudaraba payments (SAR 8,924m in FY2025) and dividends are financing
+      cash flows. Additions to construction work in progress were SAR 100.9bn in FY2025, SAR 62.7bn of them in transmission; projects under
+      construction reached SAR 148.8bn and capital commitments SAR 195bn at 30 Sep 2026. Borrowings rose from SAR 99,854m (FY2022) to SAR
+      199,377m (FY2025) and SAR 251,016m at 30 Sep 2026, after USD 2.9bn of sukuk in 2026; net debt from SAR 96,771m to SAR 250,761m. Net
+      debt / EBITDA rose from 2.6x (FY2022) to 4.8x (FY2025) and 5.4x annualised at 30 Sep 2026. The company reports current liabilities
+      SAR 70.3bn above current assets at 30 Sep 2026, which it attributes to the capex programme.
+    source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf p.14-15 (cash flow), p.61 (construction work in progress), p.73 (Mudaraba
+      paid); 5110_SAUDI_ENERGY/2026_Q3_filed2026-11-10.pdf p.4-5 (balance sheet), p.9-10 (cash flow), p.21 (working capital), p.25, p.27
+      (borrowings), p.30 (commitments)
+    refs:
+    - 5110-FY2022-CFO
+    - 5110-FY2025-CFO
+    - 5110-FY2022-CAPEX
+    - 5110-FY2025-CAPEX
+    - 5110-FY2025-FCF
+    - 5110-9M2026-CFO
+    - 5110-9M2026-CAPEX
+    - 5110-9M2026-FCF
+    - 5110-FY2022-DEBT
+    - 5110-FY2025-DEBT
+    - 5110-9M2026-DEBT
+    - 5110-FY2022-NET_DEBT
+    - 5110-FY2025-NET_DEBT
+    - 5110-9M2026-NET_DEBT
+  one_offs:
+  - item: Additional employee benefits from a Board decision to change the basis of certain payroll elements retroactively
+    period: FY2023
+    amount_sar_m: -844.3
+    line: Other income, net (employees related costs)
+    source: 5110_SAUDI_ENERGY/2023_Annual_filed2024-03-13.pdf p.90
+    tax_nci: 'Zakat effect not disclosed (no minority interests): not determinable, profit kept as reported'
+  - item: Ex-post adjustment of 2022 required revenue approved by the regulator
+    period: FY2024
+    amount_sar_m: -1470.3
+    line: Operating revenue (other operational revenue)
+    source: 5110_SAUDI_ENERGY/2024_Annual_filed2025-03-12.pdf p.93
+    tax_nci: 'Zakat effect not disclosed (no minority interests): not determinable, profit kept as reported'
+  - item: Fuel settlement expense (disputed fuel and power costs owed to the government; converted into the second additional Mudaraba)
+    period: FY2024
+    amount_sar_m: -5687.3
+    line: Fuel settlement expense (within operating profit)
+    source: 5110_SAUDI_ENERGY/2024_Annual_filed2025-03-12.pdf p.11, p.94
+    tax_nci: 'Zakat effect not disclosed (no minority interests): not determinable, profit kept as reported'
+  - item: Amount settled with a supplier
+    period: FY2024
+    amount_sar_m: 473.0
+    line: Other income, net (others)
+    source: 5110_SAUDI_ENERGY/2024_Annual_filed2025-03-12.pdf p.93-94
+    tax_nci: 'Zakat effect not disclosed (no minority interests): not determinable, profit kept as reported'
+  - item: Gain on remeasuring the previously held 50% of Global Data Hub at the step acquisition
+    period: FY2025
+    amount_sar_m: 105.2
+    line: Other income (line not named in the note); inside operating profit
+    source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf p.108 (note 48), p.14 (cash-flow add-back)
+    tax_nci: 'Zakat effect not disclosed (no minority interests): not determinable, profit kept as reported. Registered whatever its
+      size (remeasurement gain on an acquisition)'
+  - item: Foreign exchange loss on foreign-currency borrowings
+    period: 9M2026
+    amount_sar_m: -157.0
+    line: Inside operating profit (not in finance costs)
+    source: 5110_SAUDI_ENERGY/2026_Q3_filed2026-11-10.pdf p.9, p.27, p.32
+    tax_nci: 'Zakat effect not disclosed (no minority interests): not determinable, profit kept as reported. Registered whatever its
+      size (FX difference on financing balances)'
+developments:
+- date: '2022-06-29'
+  category: regulatory
+  text: Sold the Saudi Power Procurement Company (principal buyer) and the fuel inventory to the government at book value; from July
+    2022 the group supplies generation output to SPPC under an Energy Conversion Agreement.
+  source: 5110_SAUDI_ENERGY/2023_Annual_filed2024-03-13.pdf p.103-104
+- date: '2022-07-01'
+  category: M&A
+  text: Power purchase agreements of the IPPs (Hajr, Rabigh, Dhuruma, Al Mourjan) novated to SPPC; the IPPs moved from proportionate
+    consolidation to equity accounting.
+  source: 5110_SAUDI_ENERGY/2022_Annual_filed2023-03-21.pdf p.22
+- date: '2023-01-01'
+  category: regulatory
+  text: Heavy-consumption electricity tariff applied to eligible industrial, commercial and agricultural customers; tariffs raised for
+    those not eligible.
+  source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf p.17
+- date: '2024-04-29'
+  category: regulatory
+  text: Regulatory WACC reset to 6.65% for 2024-2026, raising required revenue; the Mudaraba profit rate became 5.15% from 1 January 2024
+    (4.5% before).
+  source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf p.17, p.72
+- date: '2025-02-28'
+  category: financing
+  text: The SAR 5,687m fuel settlement owed to the government (expensed in FY2024) was converted into a second additional Mudaraba;
+    approved by the general assembly on 13 May 2025. The Mudaraba instrument in equity rose to SAR 173,608m.
+  source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf p.72
+- date: '2025-05-28'
+  category: regulatory
+  text: An extra 2 halalas per kWh charged to industrial, commercial and agricultural customers not eligible for the intensive-consumption
+    tariff.
+  source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf p.17
+- date: '2025-10-31'
+  category: M&A
+  text: Bought the remaining 50% of Global Data Hub (data centres) for SR 110m; goodwill SAR 164m and a SAR 105m remeasurement gain.
+  source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf p.105-108
+- date: '2025'
+  category: capacity
+  text: Additions to construction work in progress of SAR 100.9bn (transmission SAR 62.7bn, distribution SAR 23.9bn, generation SAR 11.0bn);
+    SAR 55.1bn moved into service; capital commitments SAR 133bn at year end.
+  source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf p.61, p.88
+- date: '2026-01-21'
+  category: capacity
+  text: Signed a 25-year Energy Conversion Agreement with SPPC for the 1,179 MW Rabigh 1 expansion combined-cycle plant (SR 5.33bn).
+  source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf p.111
+- date: '2026-02-15'
+  category: financing
+  text: Issued USD 2.4bn of sukuk in three tranches and signed a SAR 16bn Murabaha refinancing; sukuk issued in 2026 total USD 2.9bn
+    (SAR 10.9bn) by 30 September.
+  source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf p.110-111; 5110_SAUDI_ENERGY/2026_Q3_filed2026-11-10.pdf p.27
+- date: '2026-02-25'
+  category: strategy
+  text: Shareholders approved the change of name from Saudi Electricity Company to Saudi Energy Company.
+  source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf p.17
+- date: '2026-05-05'
+  category: financing
+  text: Dividend for FY2025 of SAR 0.70 per share (SAR 2.9bn) approved.
+  source: 5110_SAUDI_ENERGY/2026_Q3_filed2026-11-10.pdf p.34
+- date: '2026-10-25'
+  category: regulatory
+  text: Electricity tariff adjustment announced for 1 January 2027; the company says that under the required-revenue framework it expects
+    no material effect on its results.
+  source: 5110_SAUDI_ENERGY/2026_Q3_filed2026-11-10.pdf p.34
+what_it_means:
+  improved: >-
+    Profitability recovered after FY2024: EBITDA margin rose from 36.8% (FY2024) to 40.7% (FY2025), attributable profit rose 88.9% in
+    FY2025 and 4.3% in 9M 2026, and profit to ordinary shareholders after the Mudaraba return went from a SAR 1,925m loss to SAR 4,017m
+    (we calculate). Revenue grew in every period, 12.3% a year from FY2022 to FY2025, as the WACC reset and a growing asset base raised
+    required revenue. The government settled the regulatory gap in cash (SAR 12.9bn received in 2025 and SAR 4.7bn in January 2026) and
+    turned the SAR 5,687m fuel settlement into Mudaraba equity instead of a cash payment.
+  weakened: >-
+    Cash flow and the balance sheet. Capex almost tripled from SAR 29.8bn (FY2022) to SAR 88.4bn (FY2025), so free cash flow went from
+    SAR 12,457m to minus SAR 38,738m and stayed negative in 9M 2026 (minus SAR 39,012m). Borrowings rose from SAR 99.9bn to SAR 251.0bn
+    at 30 Sep 2026 and net debt / EBITDA from 2.6x (FY2022) to 4.8x (FY2025) and 5.4x annualised; finance costs more than doubled from
+    SAR 2,742m (FY2022) to SAR 5,951m (FY2025) even after capitalisation. EBITDA margin is still below FY2022 (50.9%) and slipped to
+    39.8% in 9M 2026 (41.7%) as purchased power and maintenance costs grew faster than revenue.
+  why: >-
+    SEC's revenue is set by the regulator's required revenue (a return on the regulated asset base at the regulatory WACC plus allowed
+    costs). Tariffs collect only part of it; the Ministry of Finance funds the rest through the balancing account, which grew from SAR
+    1.2bn (FY2023) to SAR 18.1bn (FY2025) as the asset base and the WACC rose while tariffs changed little. Revenue therefore follows
+    investment more than electricity demand, and profit swings mostly with purchased power, one-off settlements and true-ups, and finance
+    costs. The capex programme, mainly transmission and distribution, is financed with borrowings because operating cash flow covers
+    only about half of it.
+  uncertain: >-
+    The filings give no GWh, customer numbers or capacity, so price and volume cannot be split; the 2024 ex-post computation is still
+    under discussion with the regulator; the revenue that new assets add is not disclosed; the Mudaraba (SAR 173.6bn) is equity under
+    IFRS but carries a 5.15% annual return, so leverage looks much higher if it is counted as debt (see data notes); the P&L lines holding
+    the GDH gain and the 9M 2026 FX loss are not named.
+confidence_overall: Medium
+data_notes:
+- 'Mudaraba instrument (government, in equity): SAR 167,920.6m at the end of FY2021-FY2024 (nominal SAR 159,169.0m plus fair-value adjustment
+  SAR 8,751.6m) and SAR 173,607.9m at 31 Dec 2025 and 30 Sep 2026 (adds the second additional Mudaraba of SAR 5,687.3m: nominal SAR 4,467.0m
+  plus SAR 1,220.3m), FY2025 annual p.72. EQ_ATTR includes it: equity attributable excluding the Mudaraba was SAR 89,130m (FY2022), SAR
+  88,397m (FY2023), SAR 83,451m (FY2024), SAR 84,076m (FY2025) and SAR 90,107m (30 Sep 2026) (we calculate). Profit is 4.5% a year to 2023
+  and 5.15% for 2024-2026, transferred from retained earnings to a contractual reserve: SAR 7,661.4m (FY2022), 7,661.4m (FY2023), 8,792.0m
+  (FY2024), 8,957.6m (FY2025), 6,672.7m (9M 2025), 6,780.1m (9M 2026) (FY2023 annual p.70; FY2025 annual p.73; 2026 Q3 p.8). NI_ATTR is
+  before this return. Profit to ordinary shareholders (NI_ATTR less the Mudaraba return, we calculate): SAR 7,473.8m, 2,587.9m, -1,925.1m,
+  4,017.2m, 4,911.4m and 5,297.4m; the company''s earnings per share after the Mudaraba (FY2024 -0.46, FY2025 0.96, 9M 2026 1.27) are on
+  this basis. Mudaraba payments are financing cash flows: SAR 7,661.4m (FY2023), 8,667.7m (FY2024), 8,924.2m (FY2025), 4,354.5m (9M 2025),
+  4,495.2m (9M 2026).'
+- 'Alternative view, net debt including the Mudaraba (we calculate): SAR 270,628m (FY2021), 264,692m (FY2022), 277,617m (FY2023), 311,099m
+  (FY2024), 372,217m (FY2025), 368,451m (30 Sep 2025) and 424,369m (30 Sep 2026); on that basis net debt / EBITDA would be 8.9x at FY2025
+  and 9.2x annualised at 30 Sep 2026 (we calculate). The company''s own adjusted net debt to equity ratio, which keeps the Mudaraba in equity,
+  was 43% at end-2025 (36%) (FY2025 annual p.93).'
+- 'Government balances kept outside DEBT, as printed: FY2021 due to the Ministry of Finance SAR 4,570.5m (fuel cost) and accrued government
+  fees SAR 4,727.4m; FY2022 due from the Ministry of Finance SAR 1,753.0m and accrued government fees SAR 6,273.7m (FY2022 annual p.62);
+  FY2023 payable to the Ministry of Finance SAR 1,702.1m (balancing account under settlement) and accrued government fees SAR 830.4m (FY2024
+  annual p.81, p.92); FY2024 Ministry of Finance payable SAR 6,102.6m = fuel settlement SAR 5,687.3m (moved to equity in February 2025)
+  + balancing account payable SAR 415.3m (FY2025 annual p.80, p.91); FY2025 governmental receivables SAR 11,661.3m, including a SAR 4.7bn
+  balancing-account receivable received on 8 Jan 2026 (FY2025 annual p.70); 30 Sep 2026 balancing account payable SAR 1,000.5m and governmental
+  receivables SAR 6,793.5m (2026 Q3 p.25, p.29).'
+- 'Required revenue and the balancing account (other operational revenue): about SAR 3.1bn in FY2022 plus SAR 210m of 2021 amendments; SAR
+  1,239.4m (FY2023); SAR 10,836.8m (FY2024 = 12,134.5 for the year - 1,470.3 ex-post 2022 + 172.7 ex-post 2023); SAR 18,056.6m (FY2025 = 18,150.6
+  - 94.0 ex-post 2024); SAR 12,471.8m (9M 2025); SAR 18,292.4m (9M 2026 = 18,721.6 - 429.2 ex-post 2024). It was 12.2% of revenue in FY2024,
+  17.7% in FY2025 and 21.0% in 9M 2026 (we calculate). The auditor gives required revenue of SAR 82bn and SAR 95.1bn against regulated revenue
+  of SAR 70bn and SAR 77bn for FY2024 and FY2025 (key audit matter). Cash received from the Ministry of Finance under the balancing account:
+  SAR 2.6bn (2023), 9.5bn (2024), 12.9bn (2025) plus 4.7bn on 8 Jan 2026. We treat the balancing difference as recurring revenue (drivers);
+  only the FY2024 true-up of 2022 is a one-off.'
+- 'CFO basis: after zakat and employee benefits paid, before interest: finance costs paid are financing cash flows (SAR 2,792.4m net in
+  FY2023, 4,260.6m in FY2024, 4,536.3m in FY2025, 3,982.7m in 9M 2025, 4,859.7m in 9M 2026), as are Mudaraba payments and dividends. FY2024
+  CFO and capex are the comparatives reclassified in the FY2025 annual (note 49: SAR 163.0m moved from contract liabilities in CFO to purchase
+  of PP&E; CFO SAR 38,316.7m to 38,153.7m, p.110). Capex = purchase of PP&E plus intangibles; it excludes SAR 18.1bn of non-cash PP&E additions
+  in FY2025 (accrued capital projects rose to SAR 39,957m from SAR 20,080m).'
+- 'Gross-profit basis: cost of revenue includes depreciation of operating assets (SAR 21,829m in FY2025) and purchased power net of the
+  generation output supplied to SPPC under the Energy Conversion Agreement (FY2025: SAR 55,759m less SAR 18,644m). The generation segment''s
+  external revenue (SAR 18,663m in FY2025) is that output and is eliminated on consolidation. FY2022 cost of revenue still includes fuel of
+  SAR 3,736m bought before SPPC was sold.'
+- 'Construction revenue (substations and transmission lines built for customers, recognised over time at cost plus margin) starts in FY2023;
+  it is not an IFRIC 12 concession. Construction cost is in cost of revenue (SAR 3,276m in FY2025).'
+- 'Finance costs are after capitalising interest on construction work in progress: SAR 3,248.7m (FY2023), 3,469.2m (FY2024), 4,579.2m (FY2025),
+  4,917.2m (9M 2026); gross bank, facility and sukuk cost SAR 6,934.1m, 8,143.4m, 10,080.2m and 9,212.8m. Borrowings are corporate (sukuk,
+  Murabaha, syndicated and export-credit facilities) plus SAR 296.2m assumed with Global Data Hub; the IPPs are equity accounted, so their
+  project debt is outside DEBT. 9M 2026 includes a SAR 157.0m FX loss on US dollar debt inside operating profit.'
+- 'One-offs register (inside our operating income): FY2023 -SAR 844.3m; FY2024 -SAR 6,684.7m net (-1,470.3, -5,687.3, +473.0); FY2025
+  +SAR 105.2m (GDH remeasurement gain, in other income, line not named in note 48, p.108); 9M 2026 -SAR 157.0m (FX on borrowings). Disposal
+  results, remeasurement gains on acquisitions, fair-value results on investments, FX on financing balances, insurance or compensation receipts
+  and settlements are registered whatever their size; other items only when the filing presents them as non-recurring and they exceed 5% of
+  attributable profit. EBITDA excluding one-offs (we calculate): SAR 36,709m (FY2022, none), SAR 33,981m (FY2023, 45.1% of revenue), SAR 39,295m
+  (FY2024, 44.3%), SAR 41,504m (FY2025, 40.6%), SAR 32,664m (9M 2025, none) and SAR 34,859m (9M 2026, 40.0%); on that basis EBITDA fell 7.4%
+  in FY2023 and rose 15.6% in FY2024, 5.6% in FY2025 and 6.7% in 9M 2026. Not registered: smaller ex-post true-ups (handled in the like-for-like
+  bridge), routine results on disposals of property, plant and equipment in other income (SAR -46.6m FY2022, +103.5m FY2023, +9.5m FY2024,
+  -27.2m FY2025), provision reversals of SAR 287.5m (FY2023) and SAR 377.1m (FY2024) that the filings do not call non-recurring and whose
+  P&L line is not disclosed, and the SAR 337.1m FY2023 hedge-reserve reclassification.'
+- 'Recurring items kept in the drivers: HR productivity improvement programme SAR 756.6m (FY2022), 830.2m (FY2023), 157.6m (FY2024), -159.5m
+  (FY2025, reversal); impairment of receivables (inside EBITDA): SAR 1,378.5m charge (FY2022), 149.9m reversal (FY2023), 235.1m reversal (FY2024),
+  746.7m charge (FY2025), 784.7m (9M 2025), 688.1m (9M 2026). The FY2022 PP&E impairment reversal of SAR 615.7m is outside EBITDA (IMPAIR_CF).'
+- 'FY2022 attributable profit includes a SAR 61.2m loss from discontinued operations (SPPC, January-June 2022); FY2022 PBT is from continuing
+  operations. The primary statements are scanned images: figures were read by OCR and checked against printed subtotals. 9M ratios that
+  use the balance sheet (ROE, net debt / EBITDA) are annualised (x 12/9).'

@@ -1,0 +1,474 @@
+# Evidence from Saudi Electricity Company (Saudi Energy Company from 25 Feb 2026) filings. Facts only; page = physical PDF page;
+# amounts in SAR m unless stated (the statements are printed in SAR '000). The primary statements are scanned images: figures were
+# read from the OCR text and checked against printed subtotals; quotes are from the text layer or OCR.
+ticker: '5110'
+company: Saudi Electricity Co. (Saudi Energy Company from 25 Feb 2026)
+perimeter_changes:
+- event: Saudi Power Procurement Company (SPPC, the principal buyer) sold to the government (Ministry of Finance and Ministry of Energy)
+    at net book value; fuel inventory sold to the buyer on the same basis
+  type: disposal
+  date: '2022-06-29'
+  consideration: 43.0
+  revenue_contribution: null
+  profit_contribution: -61.2
+  pro_forma_revenue: null
+  period: FY2022
+  unit: SAR m
+  source: 5110_SAUDI_ENERGY/2023_Annual_filed2024-03-13.pdf
+  page: 103
+  quote: entered into a sale and purchase agreement to sell its share in the Saudi Power Procurement Company ("SPPC") to the government
+  note: Net assets disposed SAR 43.0m, settled through the Ministry of Finance settlement. SPPC's January-June 2022 result is a
+    discontinued-operations loss of SAR 61.2m (FY2023 annual p.11). SPPC's revenue was inside the group, so its sale removed no external
+    revenue; from July 2022 the generation output supplied to SPPC under the Energy Conversion Agreement is netted against purchased
+    power (cost of revenue), and fuel is no longer bought by the group (fuel cost SAR 3,736m in FY2022, SAR 122m in FY2023, p.90).
+- event: Independent power producers (Hajr, Rabigh, Dhuruma, Al Mourjan) moved from proportionate consolidation (joint operations) to
+    equity accounting after their power purchase agreements were novated to SPPC
+  type: deconsolidation
+  date: '2022-07-01'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2022
+  unit: SAR m
+  source: 5110_SAUDI_ENERGY/2022_Annual_filed2023-03-21.pdf
+  page: 22
+  quote: This has resulted in the Group discontinuing the application of the proportionate consolidation of the assets and liabilities
+    of those said companies
+  note: The revenue these joint operations contributed in January-June 2022 is not disclosed, so the FY2023/FY2022 perimeter step is
+    not determinable.
+- event: Five wholly owned power-generation project companies (Sahl First, Second and Third; Ghazal First and Second) and Ettijahat
+    Real Estate Company incorporated
+  type: new_subsidiary
+  date: 2025-02
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf
+  page: 19
+  quote: Sahl First Energy Company ('SFEC') is a single shareholder Limited Liability Company incorporated in Riyadh, Kingdom of Saudi
+    Arabia
+  note: Start-ups with SAR 10,000 share capital each (p.19-20); no acquired revenue.
+- event: Remaining 50% of Global Data Hub Company (GDH, data centres) bought by Dawiyat for SR 110m; GDH became a 100% subsidiary
+    (step acquisition from a 50% joint venture)
+  type: acquisition
+  date: '2025-10-31'
+  consideration: 110.0
+  revenue_contribution: 5.4
+  profit_contribution: -4.6
+  pro_forma_revenue: 34.7
+  period: FY2025
+  unit: SAR m
+  source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf
+  page: 108
+  quote: From the date of acquisition, GDH contributed 5.4 million in revenue and 4.6 million to loss before zakat.
+  note: 'Below the 0.5% materiality threshold (SAR 443m of FY2024 revenue). Goodwill SAR 163.7m, borrowings assumed SAR 296.2m (p.106);
+    remeasurement gain on the previously held 50% SAR 105.2m (p.108; cash-flow add-back p.14). Profit contribution is loss before zakat.'
+- event: Joint ventures Ashraf Wahj Samidah (holding company of power producers) and Isnad Wahj Samidah (generation) set up with EDF
+    Power Solutions International, 50% each
+  type: new_subsidiary
+  date: '2025'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf
+  page: 22
+  quote: The Group in cooperation with EDF Power Solutions International, established Ashraf Wahj Samida Company (Limited Liability
+    Company)
+  note: Joint ventures (equity accounted), not consolidated.
+- event: Masarat Alistithmar AlMustadam (100%, new), Smart Utility Technologies (51%, new) and a 30% stake in National Innovation Industrial
+    Company
+  type: new_subsidiary
+  date: '2026'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: 9M2026
+  unit: SAR m
+  source: 5110_SAUDI_ENERGY/2026_Q3_filed2026-11-10.pdf
+  page: 13
+  quote: 30% stake in National Innovation Industrial Company from Saudi Arabian Industrial Investments Company and 3D Systems Inc.
+  note: New companies and an associate; no acquired revenue disclosed. GDH (above) adds January-September 2026 revenue against nil
+    in 9M 2025 (full-year pro forma SAR 34.7m, below the 0.5% threshold of SAR 511m).
+segments:
+- {period: FY2025, segment: Generation (external, mainly output supplied to SPPC under the Energy Conversion Agreement), basis: operating,
+  revenue: 18663, profit: 4426, unit: SAR m, source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf, page: 56}
+- {period: FY2025, segment: Distribution and subscriber services (external), basis: operating, revenue: 94986, profit: 6189, unit: SAR m,
+  source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf, page: 56}
+- {period: FY2025, segment: Transmission (external), basis: operating, revenue: 6462, profit: 8908, unit: SAR m, source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf,
+  page: 56}
+- {period: FY2025, segment: Others (telecom, project management), basis: operating, revenue: 750, profit: 1682, unit: SAR m, source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf,
+  page: 56}
+- {period: FY2025, segment: Eliminations (generation output netted against purchased power), basis: operating, revenue: -18643, profit: -1119,
+  unit: SAR m, source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf, page: 56}
+- {period: FY2024, segment: Generation (external), basis: operating, revenue: 16570, profit: 3240, unit: SAR m, source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf,
+  page: 57}
+- {period: FY2024, segment: Distribution and subscriber services (external), basis: operating, revenue: 81254, profit: 4412, unit: SAR m,
+  source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf, page: 57}
+- {period: FY2024, segment: Transmission (external), basis: operating, revenue: 6906, profit: 9178, unit: SAR m, source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf,
+  page: 57}
+- {period: FY2024, segment: Others, basis: operating, revenue: 495, profit: 1195, unit: SAR m, source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf,
+  page: 57}
+- {period: 9M2026, segment: Generation (external), basis: operating, revenue: 14890, profit: 4528, unit: SAR m, source: 5110_SAUDI_ENERGY/2026_Q3_filed2026-11-10.pdf,
+  page: 23}
+- {period: 9M2026, segment: Distribution and subscriber services (external), basis: operating, revenue: 81132, profit: 5156, unit: SAR m,
+  source: 5110_SAUDI_ENERGY/2026_Q3_filed2026-11-10.pdf, page: 23}
+- {period: 9M2026, segment: Transmission (external), basis: operating, revenue: 5440, profit: 8783, unit: SAR m, source: 5110_SAUDI_ENERGY/2026_Q3_filed2026-11-10.pdf,
+  page: 23}
+- {period: 9M2026, segment: Others, basis: operating, revenue: 655, profit: 1552, unit: SAR m, source: 5110_SAUDI_ENERGY/2026_Q3_filed2026-11-10.pdf,
+  page: 23}
+- {period: 9M2025, segment: Generation (external), basis: operating, revenue: 14911, profit: 4818, unit: SAR m, source: 5110_SAUDI_ENERGY/2026_Q3_filed2026-11-10.pdf,
+  page: 24}
+- {period: 9M2025, segment: Distribution and subscriber services (external), basis: operating, revenue: 72925, profit: 4715, unit: SAR m,
+  source: 5110_SAUDI_ENERGY/2026_Q3_filed2026-11-10.pdf, page: 24}
+- {period: 9M2025, segment: Transmission (external), basis: operating, revenue: 4791, profit: 7403, unit: SAR m, source: 5110_SAUDI_ENERGY/2026_Q3_filed2026-11-10.pdf,
+  page: 24}
+- {period: 9M2025, segment: Others, basis: operating, revenue: 540, profit: 875, unit: SAR m, source: 5110_SAUDI_ENERGY/2026_Q3_filed2026-11-10.pdf,
+  page: 24}
+revenue_drivers:
+- period: FY2025
+  driver: Required revenue (regulatory asset-base model) against revenue from regulated activities; the gap is booked in other operational
+    revenue
+  value: 95100
+  unit: SAR m
+  source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf
+  page: 5
+  quote: The Group has determined a required revenue of 95.1 billion and has recognized revenue from regulatory activities of 77 billion
+    during the year.
+  note: Auditor's key audit matter. FY2024 annual p.5 gives SAR 82bn required and SAR 70bn regulated revenue.
+- period: FY2025
+  driver: Difference between required and actual regulated revenue (balancing account), net of ex-post true-ups, inside other operational
+    revenue
+  value: 18056.6
+  unit: SAR m
+  source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf
+  page: 92
+  quote: Estimated difference of required and actual revenue for the year 18,150,606 12,134,466
+  note: 'FY2025: 18,150.6 less ex-post adjustment for 2024 (94.0) = 18,056.6. FY2024: 12,134.5 less ex-post 2022 (1,470.3) plus ex-post
+    2023 (+172.7) = 10,836.8.'
+- period: FY2023
+  driver: Difference between required and actual revenue (balancing account)
+  value: 1239.4
+  unit: SAR m
+  source: 5110_SAUDI_ENERGY/2024_Annual_filed2025-03-12.pdf
+  page: 93
+  quote: Estimated difference of required and actual revenue for the year 12,134,466 1,239,358
+- period: FY2022
+  driver: Difference between required and actual revenue (about SAR 3.1bn), plus SAR 210m of 2021 required-revenue amendments
+  value: 3100
+  unit: SAR m
+  source: 5110_SAUDI_ENERGY/2022_Annual_filed2023-03-21.pdf
+  page: 71
+  quote: This item also includes a an amount of SAR 210 million being the required revenue amendments for the year 2021 as approved
+    by the regulator
+- period: 9M2026
+  driver: Difference between required and actual revenue for the period, less ex-post adjustment for 2024 (429.2)
+  value: 18292.4
+  unit: SAR m
+  source: 5110_SAUDI_ENERGY/2026_Q3_filed2026-11-10.pdf
+  page: 31
+  quote: This item includes an amount of 18.3 billion, which represents the difference between required revenue and actual regulated
+    revenue
+  note: 9M 2025 SAR 12,471.8m with no ex-post adjustment.
+- period: FY2025
+  driver: Sales of electricity
+  value: 72877.9
+  unit: SAR m
+  source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf
+  page: 91
+  quote: Sales of electricity 72,877,855 66,673,361
+  note: FY2023 64,876.9 and FY2022 62,334.0 (FY2023 annual p.90); 9M2026 59,594.2 and 9M2025 57,418.3 (2026 Q3 p.31). No volumes
+    (GWh) or customer numbers are given in the financial statements.
+- period: FY2025
+  driver: Construction revenue (substations and transmission lines built for customers, recognised over time)
+  value: 3455.6
+  unit: SAR m
+  source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf
+  page: 91
+  quote: Construction revenue * 3,455,606 4,225,347
+  note: FY2023 2,219.5, FY2022 nil (FY2023 annual p.90); 9M2026 2,888.4, 9M2025 2,638.5 (2026 Q3 p.31).
+- period: FY2025
+  driver: Purchased power, net of power supplied to SPPC under the Energy Conversion Agreement
+  value: 37115.4
+  unit: SAR m
+  source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf
+  page: 92
+  quote: 'Less: Power supplied to SPPC under Energy Conversion Agreement (18,643,829 ) (16,558,744 )'
+  note: Gross purchased power 55,759.2 (46,663.9). FY2023 net 21,630.4, FY2022 15,576.6 (FY2023 annual p.90); 9M2026 33,532.3, 9M2025
+    28,540.7 (2026 Q3 p.31).
+- period: FY2025
+  driver: Additional 2 halalas per kWh for industrial, commercial and agricultural customers not eligible for the intensive-consumption
+    tariff, from 28 May 2025
+  value: 2
+  unit: halalas per kWh
+  source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf
+  page: 17
+  quote: an additional charge of 2 halalas per kilowatt-hour (kWh) will be added to the electricity tariff for non-eligible customers
+  note: Revenue effect not disclosed. The heavy-consumption tariff itself applies from 1 January 2023 (same page).
+- period: FY2025
+  driver: Regulatory WACC for required revenue, 2024-2026
+  value: 6.65
+  unit: '%'
+  source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf
+  page: 17
+  quote: relating to revision of WACC to 6.65% for the years 2024-2026.
+- period: FY2025
+  driver: Required revenue received from the Ministry of Finance during the year (balancing account settlement)
+  value: 12900
+  unit: SAR m
+  source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf
+  page: 70
+  quote: 'During the year the company received 12.9 billion (2024: 9.5 billion) in the form of required revenue from the Ministry of
+    Finance.'
+  note: A further SAR 4.7bn for 2025 was received on 8 January 2026 (same page).
+one_offs:
+- period: FY2023
+  item: Additional employee benefits from a retroactive change in the basis of certain payroll elements (Board decision)
+  amount: -844.3
+  unit: SAR m
+  pnl_line: Other income, net (employees related costs)
+  recurring: false
+  source: 5110_SAUDI_ENERGY/2023_Annual_filed2024-03-13.pdf
+  page: 90
+  quote: the Group has incurred an amount of SR 844 million as additional employee benefits/allowances as a result of Board of Director's
+    decision
+- period: FY2024
+  item: Ex-post adjustment of 2022 required revenue as approved by the regulator
+  amount: -1470.3
+  unit: SAR m
+  pnl_line: Operating revenue (other operational revenue)
+  recurring: false
+  source: 5110_SAUDI_ENERGY/2024_Annual_filed2025-03-12.pdf
+  page: 93
+  quote: Adjustment ex-post computation for the year 2022 as approved by the Regulator (1,470,346 )
+- period: FY2024
+  item: Fuel settlement expense (final settlement of disputed fuel and power costs with Saudi Aramco, owed to the government; converted
+    into the second additional Mudaraba in 2025)
+  amount: -5687.3
+  unit: SAR m
+  pnl_line: Fuel settlement expense (separate line within operating profit)
+  recurring: false
+  source: 5110_SAUDI_ENERGY/2024_Annual_filed2025-03-12.pdf
+  page: 94
+  quote: regarding the approval of a final settlement for disputed amounts related to fuel and electric power costs, totalling SAR 5.687
+    billion.
+- period: FY2024
+  item: Amount settled with a supplier, inside other income (others, net)
+  amount: 473.0
+  unit: SAR m
+  pnl_line: Other income, net
+  recurring: false
+  source: 5110_SAUDI_ENERGY/2024_Annual_filed2025-03-12.pdf
+  page: 94
+  quote: Others include an amount of SR 473 million that has been settled with a supplier.
+- period: FY2025
+  item: Gain on remeasuring the previously held 50% of GDH at the step acquisition
+  amount: 105.2
+  unit: SAR m
+  pnl_line: Other income (line not named in the note); inside operating profit, separate from share of equity-accounted investees and finance income (cash-flow add-back p.14)
+  recurring: false
+  source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf
+  page: 108
+  quote: The Group has recognised a gain of 105 million from the remeasurement of its previously held investment in GDH
+  note: 0.8% of attributable profit. Registered (category rule, remeasurement gains on acquisitions are one-offs whatever their size).
+- period: 9M2026
+  item: Foreign exchange difference on foreign-currency borrowings (USD sukuk and facilities); add-back in the cash-flow statement, not
+    in finance costs
+  amount: -157.0
+  unit: SAR m
+  pnl_line: Inside operating profit (finance costs note 19 shows no FX line)
+  recurring: false
+  source: 5110_SAUDI_ENERGY/2026_Q3_filed2026-11-10.pdf
+  page: 9
+  quote: Foreign exchange difference 156,957 -
+  note: The borrowings movement shows the same 156,957 (p.27); finance costs of 4,655,512 have no FX component (p.32).
+restatements:
+- period_restated: FY2024
+  item: Operating cash flow and purchase of PP&E (163.0 reclassified from contract liabilities in CFO to capex)
+  from: 38316.7
+  to: 38153.7
+  unit: SAR m
+  reason: Reclassification of comparatives (FY2025 annual note 49); capex 55,132.8 to 54,969.8; no effect on profit
+  source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf
+  page: 110
+  quote: Net cash generated from operating activities 38,316,683 (163,000) 38,153,683
+- period_restated: FY2024
+  item: 'Balance-sheet reclassifications: capital spare parts (about SAR 2.8bn), SAR 1.3bn deferred revenue to advances from subscribers,
+    SAR 916m of PP&E against contract liabilities and advances, SAR 8,631m of borrowings from current to non-current'
+  from: null
+  to: null
+  unit: SAR m
+  reason: FY2025 annual note 49 comparative figures; no material effect on profit
+  source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf
+  page: 108
+  quote: reclassified certain advances from Deferred Revenue to Advances from Subscribers
+- period_restated: FY2022
+  item: Advances (SAR 19.3bn) reclassified in the balance sheet
+  from: null
+  to: null
+  unit: SAR m
+  reason: FY2023 annual note 49; no profit or loss effect
+  source: 5110_SAUDI_ENERGY/2023_Annual_filed2024-03-13.pdf
+  page: 105
+  quote: the Group has reclassified certain advances from current liabilities to noncurrent liabilities
+  note: 'Advances from subscribers (current) 19,331.0 moved: 15,610.9 to non-current advances from subscribers, the rest to contract
+    liabilities.'
+significant_events:
+- date: '2020-11-15'
+  event: 'Mudaraba instrument: net government liabilities to end-2019 of SAR 167.9bn converted into an equity instrument, unsecured,
+    no fixed term; profit 4.5% a year to 2023, 5.15% for 2024-2026 (after the WACC reset); paid through a contractual reserve from retained
+    earnings'
+  financial_effect: Mudaraba 167,920.6 (with fair-value adjustment) in equity to FY2024; 173,607.9 from FY2025
+  source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf
+  page: 72
+  quote: into a financial instrument within equity, which is unsecured, with an unspecified, recoverable term, and an annual profit
+    margin of 4.5%
+- date: '2025-02-28'
+  event: Fuel settlement liability of SAR 5,687m converted into a second additional Mudaraba (general assembly approval 13 May 2025);
+    fair value at transfer SAR 4,467m, carried at 5,687.3 in equity
+  financial_effect: Mudaraba instrument 173,607.9 at 31 Dec 2025 (nominal 163,636.0 + fair-value adjustment 9,971.9)
+  source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf
+  page: 72
+  quote: a settlement agreement along with the amendments to the original Mudaraba agreement between Ministry of finance and SEC was
+    signed
+- date: '2025'
+  event: Mudaraba profit transferred to the contractual reserve and paid
+  financial_effect: Transferred 8,957.6 (FY2024 8,792.0); paid 8,924.2 (8,667.7)
+  source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf
+  page: 73
+  quote: Transferred from retained earnings during year 8,957,588 8,792,041
+  note: 'FY2022 and FY2023: 7,661.4 each (FY2023 annual p.70); 9M2026 6,780.1, 9M2025 6,672.7 transferred; paid 4,495.2 and 4,354.5
+    (2026 Q3 p.8).'
+- date: '2024-04-29'
+  event: Regulatory WACC reset to 6.65% for 2024-2026; Mudaraba profit rate to 5.15%
+  financial_effect: Raises required revenue and the Mudaraba return from 2024
+  source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf
+  page: 17
+  quote: the Company has received the letter no. 450201/3979 from the Minister of Energy, Chairman of the Ministerial Committee relating
+    to revision of WACC to 6.65%
+- date: '2025-12-31'
+  event: Capex programme; construction work in progress additions SAR 100.9bn in 2025 (transmission 62.7bn), SAR 55.1bn moved into service
+  financial_effect: CWIP 124,492.2 (75,400.2); borrowing costs capitalised 4,579.2 (3,469.2) at 5.7% (6.1%)
+  source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf
+  page: 61
+  quote: 'Additions to projects under construction include capitalized interest of 4.6 billion during December 31, 2025 (December 31,
+    2024: 3.5 billion).'
+- date: '2025-12-31'
+  event: Capital commitments for power stations, battery storage and networks
+  financial_effect: SAR 133bn (FY2024 SAR 121bn); SAR 195bn at 30 Sep 2026 (2026 Q3 p.30)
+  source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf
+  page: 88
+  quote: transmission and distribution network and other assets, which amounted to 133 billion as of December 31, 2025
+- date: '2025-12-31'
+  event: Working capital deficit from the capex programme
+  financial_effect: Current liabilities exceed current assets by SAR 58.1bn (SAR 21.2bn); SAR 70.3bn at 30 Sep 2026 (2026 Q3 p.21)
+  source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf
+  page: 101
+  quote: As at December 31, 2025, the Group's current liabilities exceed its current assets by 58.1 billion
+- date: '2026-01-21'
+  event: Energy Conversion Agreement signed with SPPC for the Rabigh 1 expansion combined-cycle plant (1,179 MW, 25 years)
+  financial_effect: Contract value SAR 5.33bn
+  source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf
+  page: 111
+  quote: with a production capacity of 1,179 MW with contract value amounting 5.33 billion.
+- date: '2026-02-15'
+  event: International sukuk of USD 2.4bn in three tranches (3, 6 and 10 years); SAR 16bn Murabaha refinancing; bridge facilities of
+    USD 850m and USD 550m; name changed to Saudi Energy Company on 25 Feb 2026
+  financial_effect: Borrowings 251,016.4 at 30 Sep 2026 after USD 2.9bn (SAR 10.9bn) of sukuk in 2026 (2026 Q3 p.27)
+  source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf
+  page: 111
+  quote: the Group has issued a Sukuk triple-tranche matured 3, 6 and 10 years in total amount of USD 2.4 billion.
+- date: '2026-10-25'
+  event: Electricity consumption and services tariff adjustment announced, effective 1 January 2027
+  financial_effect: Company expects no material effect because revenue follows the required-revenue framework
+  source: 5110_SAUDI_ENERGY/2026_Q3_filed2026-11-10.pdf
+  page: 34
+  quote: the Group does not expect the tariff adjustment to have a material financial impact on its financial results.
+- date: '2026-05-05'
+  event: Dividend for FY2025 of SAR 0.70 per share (SAR 2.9bn)
+  financial_effect: SAR 2.9bn
+  source: 5110_SAUDI_ENERGY/2026_Q3_filed2026-11-10.pdf
+  page: 34
+  quote: 2.9 billion, equivalent to 0.70 per share (representing 7% of the par value of the share).
+audit_opinion:
+- {period: FY2022, opinion: unmodified (KPMG), emphasis_of_matter: none, source: 5110_SAUDI_ENERGY/2022_Annual_filed2023-03-21.pdf, page: 3}
+- {period: FY2023, opinion: unmodified (Deloitte), emphasis_of_matter: none, source: 5110_SAUDI_ENERGY/2023_Annual_filed2024-03-13.pdf,
+  page: 3}
+- {period: FY2024, opinion: 'unmodified (Deloitte); key audit matters include required revenue', emphasis_of_matter: none, source: 5110_SAUDI_ENERGY/2024_Annual_filed2025-03-12.pdf,
+  page: 3}
+- {period: FY2025, opinion: 'unmodified (Deloitte); key audit matters: expected credit losses and required revenue', emphasis_of_matter: none,
+  source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf, page: 3}
+- {period: 9M2026, opinion: review conclusion unmodified (Deloitte), emphasis_of_matter: none, source: 5110_SAUDI_ENERGY/2026_Q3_filed2026-11-10.pdf,
+  page: 3}
+kpis_in_filings:
+- {period: FY2025, kpi: Transfers from construction work in progress into service (generation 2,544.6; transmission 31,317.6; distribution
+    18,710.9; general 2,545.2), value: 55118.3, unit: SAR m, source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf, page: 61}
+- {period: FY2024, kpi: Transfers from construction work in progress into service (generation 18,576.8; transmission 15,077.1; distribution
+    17,365.8; general 2,114.8), value: 53134.4, unit: SAR m, source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf, page: 61}
+- {period: FY2023, kpi: Transfers from construction work in progress into service, value: 32912.1, unit: SAR m, source: 5110_SAUDI_ENERGY/2024_Annual_filed2025-03-12.pdf,
+  page: 62}
+- {period: 9M2026, kpi: Transfers from projects under construction into service (about), value: 48000, unit: SAR m, source: 5110_SAUDI_ENERGY/2026_Q3_filed2026-11-10.pdf,
+  page: 25}
+- {period: 9M2026, kpi: Projects under construction at 30 Sep 2026 (124.5bn at 31 Dec 2025), value: 148800, unit: SAR m, source: 5110_SAUDI_ENERGY/2026_Q3_filed2026-11-10.pdf,
+  page: 25}
+- {period: FY2025, kpi: 'Company adjusted net debt to equity (company definition, net debt 198,118.9)', value: 43, unit: '%', source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf,
+  page: 93}
+special_extractions:
+- item: Government balances outside borrowings, as printed
+  values:
+  - {period: FY2021, line: Due to the Ministry of Finance (fuel cost), amount: 4570.5, source: 5110_SAUDI_ENERGY/2022_Annual_filed2023-03-21.pdf,
+    page: 62}
+  - {period: FY2022, line: Due from the Ministry of Finance (receivable), amount: -1753.0, source: 5110_SAUDI_ENERGY/2022_Annual_filed2023-03-21.pdf,
+    page: 62}
+  - {period: FY2022, line: Accrued government fees (accruals; FY2021 4,727.4), amount: 6273.7, source: 5110_SAUDI_ENERGY/2022_Annual_filed2023-03-21.pdf,
+    page: 62}
+  - {period: FY2023, line: Ministry of Finance payable (other credit balances under settlement; also accrued government fees 830.4), amount: 1702.1, source: 5110_SAUDI_ENERGY/2024_Annual_filed2025-03-12.pdf,
+    page: 81}
+  - {period: FY2024, line: 'Ministry of Finance payable (fuel settlement 5,687.3 + balancing account payable 415.3)', amount: 6102.6, source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf,
+    page: 91}
+  - {period: FY2025, line: Balancing account receivable inside governmental receivables of 11,661.3 (received 8 Jan 2026), amount: -4700,
+    source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf, page: 70}
+  - {period: 9M2026, line: Other credit balances under settlement (balancing account payable), amount: 1000.5, source: 5110_SAUDI_ENERGY/2026_Q3_filed2026-11-10.pdf,
+    page: 29}
+  note: Positive = owed to the government, negative = owed by the government. Kept outside DEBT, as the stage A decision requires.
+- item: Finance costs paid (in financing cash flows, so outside CFO)
+  values:
+  - {period: FY2025, amount: 4536.3, source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf, page: 15}
+  - {period: FY2024, amount: 4260.6, source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf, page: 15}
+  - {period: FY2023, amount: 2792.4, source: 5110_SAUDI_ENERGY/2024_Annual_filed2025-03-12.pdf, page: 15, note: net finance costs paid}
+  - {period: 9M2026, amount: 4859.7, source: 5110_SAUDI_ENERGY/2026_Q3_filed2026-11-10.pdf, page: 10}
+  - {period: 9M2025, amount: 3982.7, source: 5110_SAUDI_ENERGY/2026_Q3_filed2026-11-10.pdf, page: 10}
+- item: Finance costs before capitalisation (bank loans, facilities and sukuk) and interest capitalised
+  values:
+  - {period: FY2025, gross: 10080.2, capitalised: 4579.2, source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf, page: 93}
+  - {period: FY2024, gross: 8143.4, capitalised: 3469.2, source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf, page: 93}
+  - {period: FY2023, gross: 6934.1, capitalised: 3248.7, source: 5110_SAUDI_ENERGY/2024_Annual_filed2025-03-12.pdf, page: 94}
+  - {period: 9M2026, gross: 9212.8, capitalised: 4917.2, source: 5110_SAUDI_ENERGY/2026_Q3_filed2026-11-10.pdf, page: 32}
+  - {period: 9M2025, gross: 7278.5, capitalised: 3237.6, source: 5110_SAUDI_ENERGY/2026_Q3_filed2026-11-10.pdf, page: 32}
+- item: Human resources productivity improvement programme (charged most years; FY2025 a reversal)
+  values:
+  - {period: FY2022, amount: 756.6, source: 5110_SAUDI_ENERGY/2023_Annual_filed2024-03-13.pdf, page: 75}
+  - {period: FY2023, amount: 830.2, source: 5110_SAUDI_ENERGY/2024_Annual_filed2025-03-12.pdf, page: 78}
+  - {period: FY2024, amount: 157.6, source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf, page: 79}
+  - {period: FY2025, amount: -159.5, source: 5110_SAUDI_ENERGY/2025_Annual_filed2026-03-11.pdf, page: 79}
+  note: Treated as a recurring employee cost (drivers), not a one-off.
+open_questions:
+- The P&L line holding the FY2025 GDH remeasurement gain (105.2) and the 9M2026 FX loss (157.0) is not named; both are inside profit
+  before zakat and outside finance costs and share of joint ventures, so they are inside our operating income.
+- 'Provision reversals of SAR 287.5m (FY2023) and SAR 377.1m (FY2024), mainly lawsuits (FY2024 annual p.81; FY2025 annual p.80): the
+  P&L line is not disclosed; they recur, so they are not registered as one-offs.'
+- 'FY2023 derivative hedge reserve reclassified to profit or loss (SAR 337.1m, FY2024 annual cash-flow statement p.14): line and nature
+  not explained; not registered.'
+- 'Revenue lost from the IPP joint operations moved to equity accounting on 1 July 2022 is not disclosed: FY2023/FY2022 perimeter step
+  not determinable.'
+- The financial statements give no electricity volumes (GWh), customer numbers or installed capacity, so price and volume cannot be
+  separated; the revenue effect of the 28 May 2025 tariff charge for non-eligible customers is not quantified.
+- The ex-post computation for 2024 is still being discussed with the regulator (FY2025 annual p.92; 2026 Q3 p.31); further adjustments
+  to 2024 and 2025 revenue are possible.

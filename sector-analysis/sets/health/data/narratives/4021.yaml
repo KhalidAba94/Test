@@ -1,0 +1,305 @@
+ticker: '4021'
+headline: 'Canadian General Medical Center Complex (CMCER), based in Dammam, earns 98% of its revenue from medical clinic contracts with corporate customers (we calculate). Revenue grew from SAR 81.2m in
+  FY2022 to SAR 148m in FY2025 (22.2% a year) and by 8.7% to SAR 113m in 9M 2026, but costs grew faster: calculated EBITDA fell from SAR 20.9m in FY2022 to SAR 15.8m in FY2024 and was SAR 19.9m in FY2025,
+  and net profit fell from SAR 15.7m in FY2023 to SAR 10.5m in FY2025. FY2025 includes a SAR 4.9m loss on its investment portfolio and about SAR 4.1m of costs to move from Nomu to the Main Market (October
+  2025); excluding these one-offs we calculate EBITDA rose 83.5% to SAR 29.0m. In 9M 2026 net profit fell 27.3% and Q3 revenue fell 12.7%.'
+lfl_basis:
+  definition_used: Standard bridge on reported IFRS revenue. CMCER is one Saudi company with branches in Dammam, Jubail, Abqaiq, Khobar and Riyadh, and no subsidiaries or associates; no revenue figure was
+    restated or re-presented. Contract prices, staffing levels and the customer mix are part of like-for-like growth. Perimeter, FX, hyperinflation and accounting steps are none identified in all four comparisons;
+    new capacity is not determinable because the revenue of new contracts and of the Riyadh branch (registered May 2024) is not given.
+  perimeter_changes:
+  - event: No acquisition, disposal, subsidiary or associate in FY2022-9M2026
+    date: FY2022-9M2026
+    effect: none
+    source: 4021_CMCER/2025_Annual_filed2026-03-05.pdf p.11; 4021_CMCER/2026_Q3_filed2026-11-15.pdf p.8
+  capacity_changes:
+  - event: Riyadh branch registered (commercial registration 26 May 2024)
+    date: '2024-05-26'
+    effect: revenue not disclosed (not determinable)
+    source: 4021_CMCER/2025_Annual_filed2026-03-05.pdf p.11
+  fx_exposure: None. All revenue is earned in Saudi Arabia (FY2025 annual p.30) and the company has one segment in one country (p.34).
+  price_volume_support: Not determinable. Revenue is split only by customer type (corporate clinic contracts, individual patients) and by timing (over time, at a point in time); no number of contracts,
+    clinics, staff or patients is given. Ambulance sales are named in the revenue policy but not shown separately. The largest customer's share of revenue fell from 59% (FY2022) to 39% (FY2025) and 36%
+    (9M 2026).
+  confidence: 'Medium: no bridge step is needed, but growth cannot be split between new and existing contracts, or between price and volume.'
+  uncertain: How much growth came from new contracts or the Riyadh branch; what lies behind the Q3 2026 fall in contract revenue.
+price_volume:
+- period: FY2023 vs FY2022
+  text: 'Revenue rose SAR 19.1m (+23.5%) to SAR 100m: corporate customers +23.0% to SAR 97.1m and individual customers +40.7% to SAR 3.2m. The largest customer''s share fell to 51% (59%).'
+  basis: disclosed (revenue note); price/volume split not determinable
+  confidence: High for the amounts (scanned pages, OCR checked)
+  source: 4021_CMCER/2023_Annual_filed2024-04-01.pdf p.27, p.31; 4021_CMCER/2022_Annual_filed2023-03-23.pdf p.29
+  refs:
+  - 4021-FY2023-REV
+  - 4021-FY2022-REV
+- period: FY2024 vs FY2023
+  text: 'Revenue rose SAR 10.5m (+10.4%) to SAR 111m: corporate clinic contracts +9.7% to SAR 107m and individual customers +32.6% to SAR 4.3m. Revenue recognised over time rose 17.0% to SAR 94.6m, while
+    revenue at a point in time fell 16.9% to SAR 16.2m. The largest customer''s share fell to 47% (51%).'
+  basis: disclosed (revenue note); price/volume split not determinable
+  confidence: High for the amounts
+  source: 4021_CMCER/2024_Annual_filed2025-03-24.pdf p.29, p.33
+  refs:
+  - 4021-FY2024-REV
+  - 4021-FY2023-REV
+- period: FY2025 vs FY2024
+  text: 'Revenue rose SAR 37.4m (+33.8%) to SAR 148m: corporate clinic contracts +36.7% to SAR 146m, while individual customers fell 38.5% to SAR 2.6m. Revenue over time rose 34.5% to SAR 127m and at a
+    point in time 29.6% to SAR 21.0m. The largest customer''s share fell to 39% (47%).'
+  basis: disclosed (revenue note); price/volume split not determinable
+  confidence: High for the amounts
+  source: 4021_CMCER/2025_Annual_filed2026-03-05.pdf p.30, p.34
+  refs:
+  - 4021-FY2025-REV
+  - 4021-FY2024-REV
+- period: 9M2026 vs 9M2025
+  text: 'Revenue rose SAR 9.1m (+8.7%) to SAR 113m: corporate clinic contracts +9.0% to SAR 111m and individual customers -7.2% to SAR 1.7m. Revenue over time rose 12.1% to SAR 103m and at a point in time
+    fell 17.4% to SAR 9.8m. In Q3 2026 revenue fell 12.7% to SAR 36.4m (SAR 41.7m), with corporate contracts at SAR 35.8m (SAR 41.0m); the interim gives no reason. The largest customer''s share fell to
+    36% (42%).'
+  basis: disclosed (revenue note); price/volume split not determinable
+  confidence: High for the amounts
+  source: 4021_CMCER/2026_Q3_filed2026-11-15.pdf p.5, p.14-15
+  refs:
+  - 4021-9M2026-REV
+  - 4021-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: Revenue rose 23.5% (corporate customers +23.0% to SAR 97.1m, individual customers +40.7% to SAR 3.2m) and gross profit 26.3% to SAR 31.5m; gross margin 31.4% (30.7%). Staff costs in cost of
+      revenue rose 16.6% to SAR 51.0m and medical supplies to SAR 10.7m (SAR 7.1m). The expected credit loss charge rose to SAR 6.5m (SAR 0.6m) and SAR 1.2m of receivables was written off; the notes give
+      no reason for the higher charge. G&A was SAR 7.3m (SAR 7.1m). We calculate operating income fell 9.1% to SAR 16.1m, operating margin 16.1%, and calculated EBITDA fell 14.5% to SAR 17.9m, EBITDA margin
+      17.8%; excluding one-offs (FY2022's SAR 0.23m fund disposal gain and small disposal losses) it fell 13.3%, and excluding the credit loss charges it rose 13.3% (we calculate). Profit on Murabaha deposits
+      rose to SAR 2.4m (SAR 1.0m). Net profit rose 0.4% to SAR 15.7m; net margin 15.7%; ROE 17.6%. Operating cash flow fell 22.8% to SAR 12.8m as trade receivables absorbed SAR 9.2m; capital spending SAR
+      3.4m; SAR 45.9m of deposits matured into cash.
+    source: 4021_CMCER/2024_Annual_filed2025-03-24.pdf p.8 (income statement), p.10 (cash flow), p.25, p.30-31; 4021_CMCER/2023_Annual_filed2024-04-01.pdf p.8, p.10, p.23, p.27-28 (scanned statements, OCR)
+    refs:
+    - 4021-FY2023-REV
+    - 4021-FY2023-GP
+    - 4021-FY2022-GP
+    - 4021-FY2023-COGS
+    - 4021-FY2023-OPINC
+    - 4021-FY2023-EBITDA_C
+    - 4021-FY2023-EBITDA_U
+    - 4021-FY2023-FIN_INC
+    - 4021-FY2023-NI_ATTR
+    - 4021-FY2023-CFO
+    - 4021-FY2023-CAPEX
+    - 4021-FY2022-ST_DEP
+  - period: FY2024
+    driver: 'Revenue rose 10.4% (corporate clinic contracts +9.7% to SAR 107m, individual customers +32.6% to SAR 4.3m) but gross profit fell 9.8% to SAR 28.4m; gross margin 25.7% (31.4%). Cost of revenue
+      rose 19.7%: staff costs rose 25.1% to SAR 63.7m and depreciation in cost of revenue to SAR 2.6m (SAR 1.2m); the filings give no reason for the faster cost growth. G&A rose to SAR 12.6m (SAR 7.3m):
+      staff SAR 6.9m (SAR 4.7m), professional fees SAR 1.5m (SAR 0.5m) and a SAR 0.55m impairment of advances to suppliers; selling and marketing rose to SAR 3.8m (SAR 1.8m). The credit loss charge fell
+      to SAR 0.4m (SAR 6.5m). We calculate operating income fell 26.7% to SAR 11.8m, operating margin 10.7%, and calculated EBITDA fell 11.3% to SAR 15.8m, EBITDA margin 14.3%; excluding one-offs (a SAR
+      0.07m fund gain and a small disposal loss) it fell 11.8%. Deposit income fell to SAR 1.8m (SAR 2.4m) after SAR 35.0m moved into a discretionary portfolio held at FVTPL. Zakat included a SAR 0.47m
+      under-provision for earlier years. Net profit fell 34.6% to SAR 10.3m; net margin 9.3%; ROE 11.1%. Operating cash flow fell 67.6% to SAR 4.1m as receivables (SAR 7.2m) and advances and other receivables
+      (SAR 6.4m) absorbed cash; capital spending SAR 8.0m; free cash flow -SAR 3.9m.'
+    source: 4021_CMCER/2025_Annual_filed2026-03-05.pdf p.8 (income statement), p.10 (cash flow), p.26, p.29-31; 4021_CMCER/2024_Annual_filed2025-03-24.pdf p.8, p.25, p.29-31
+    refs:
+    - 4021-FY2024-REV
+    - 4021-FY2024-GP
+    - 4021-FY2024-COGS
+    - 4021-FY2024-OPINC
+    - 4021-FY2024-EBITDA_C
+    - 4021-FY2024-EBITDA_U
+    - 4021-FY2024-FIN_INC
+    - 4021-FY2024-ZAKAT_TAX
+    - 4021-FY2024-NI_ATTR
+    - 4021-FY2024-CFO
+    - 4021-FY2024-CAPEX
+    - 4021-FY2024-FCF
+  - period: FY2025
+    driver: 'Revenue rose 33.8% (corporate clinic contracts +36.7% to SAR 146m, individual customers -38.5% to SAR 2.6m) and gross profit 52.9% to SAR 43.5m; gross margin 29.3% (25.7%). Cost of revenue
+      rose 27.2%: staff costs rose 25.9% to SAR 80.2m, a new SAR 2.9m line for medical examination and events appeared, and medical supplies were SAR 8.9m (SAR 7.9m). Recruitment services bought from the
+      related party Mehan rose to SAR 7.4m (SAR 3.2m). G&A rose to SAR 20.9m (SAR 12.6m): professional fees SAR 5.3m (SAR 1.5m), of which about SAR 4.1m for the transfer to the Main Market (note 22.1, a
+      one-off); board remuneration SAR 1.7m (SAR 0.3m); staff SAR 9.2m (SAR 6.9m). Selling and marketing fell to SAR 2.6m (SAR 3.8m). The credit loss charge rose to SAR 1.9m (SAR 0.4m). The FVTPL portfolio
+      lost SAR 4.9m (gain SAR 0.07m), a one-off; it paid SAR 0.15m of dividends, and there was no deposit income. We calculate operating income rose 13.4% to SAR 13.4m, operating margin 9.0%, and calculated
+      EBITDA rose 25.7% to SAR 19.9m, EBITDA margin 13.4%; excluding one-offs (the FVTPL loss and the transfer costs) we calculate EBITDA rose 83.5% to SAR 29.0m. Net profit rose 2.2% to SAR 10.5m; net
+      margin 7.1%; ROE 11.1%. Operating cash flow rose to SAR 19.9m (SAR 4.1m) as payables rose SAR 10.8m while receivables absorbed SAR 19.4m; capital spending SAR 9.4m; free cash flow SAR 10.5m; dividends
+      SAR 7.7m.'
+    source: 4021_CMCER/2025_Annual_filed2026-03-05.pdf p.8 (income statement), p.10 (cash flow), p.25-26, p.29-31 (notes 18-25)
+    refs:
+    - 4021-FY2025-REV
+    - 4021-FY2025-GP
+    - 4021-FY2025-COGS
+    - 4021-FY2025-OPINC
+    - 4021-FY2025-EBITDA_C
+    - 4021-FY2025-EBITDA_U
+    - 4021-FY2025-PBT
+    - 4021-FY2025-NI_ATTR
+    - 4021-FY2025-CFO
+    - 4021-FY2025-CAPEX
+    - 4021-FY2025-FCF
+  - period: 9M2026
+    driver: 'Revenue rose 8.7% (corporate clinic contracts +9.0% to SAR 111m, individual customers -7.2% to SAR 1.7m; Q3 2026 revenue -12.7%) but gross profit fell 4.4% to SAR 28.5m; gross margin 25.2%
+      (28.6%), as cost of revenue rose 14.0% to SAR 84.6m; the interim gives no cost breakdown or reason. Recruitment services bought from Mehan rose to SAR 8.7m (SAR 4.9m). G&A was SAR 12.8m (SAR 11.9m)
+      and selling and marketing SAR 2.2m (SAR 1.9m). The net credit loss charge rose to SAR 1.7m (SAR 0.8m): SAR 2.1m charged less SAR 0.4m reversed. The FVTPL portfolio lost SAR 0.8m (SAR 1.4m), a one-off.
+      We calculate operating income fell 20.3% to SAR 11.1m, operating margin 9.8%, and calculated EBITDA fell 9.1% to SAR 17.0m, EBITDA margin 15.0%; excluding one-offs we calculate EBITDA fell 11.3% to
+      SAR 17.8m. Finance costs rose to SAR 1.0m (SAR 0.6m) with a new Tawarruq loan. Net profit fell 27.3% to SAR 8.6m; net margin 7.6%; ROE 11.9% annualised. Operating cash flow fell to SAR 0.5m (SAR 9.4m)
+      as trade receivables absorbed SAR 10.3m and payables fell SAR 4.8m; capital spending SAR 3.4m. The company drew a net SAR 9.0m on the short-term facility, paid SAR 6.2m of dividends and bought SAR
+      0.7m of its own shares.'
+    source: 4021_CMCER/2026_Q3_filed2026-11-15.pdf p.5 (income statement), p.7 (cash flow), p.13-15
+    refs:
+    - 4021-9M2026-REV
+    - 4021-9M2026-GP
+    - 4021-9M2026-COGS
+    - 4021-9M2026-OPINC
+    - 4021-9M2026-EBITDA_C
+    - 4021-9M2026-EBITDA_U
+    - 4021-9M2026-FIN_COST
+    - 4021-9M2026-NI_ATTR
+    - 4021-9M2026-CFO
+    - 4021-9M2026-CAPEX
+    - 4021-9M2026-DEBT
+  one_offs:
+  - item: Gain on disposal of investments at FVTPL (mutual fund)
+    period: FY2022
+    amount_sar_m: 0.227
+    line: Fair value changes / gain on investments at FVTPL (own line below operating profit)
+    source: 4021_CMCER/2023_Annual_filed2024-04-01.pdf p.8, p.10
+    tax_nci: 'No minorities; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Loss on disposal of property and equipment
+    period: FY2022
+    amount_sar_m: 0.001
+    line: Other income, net
+    source: 4021_CMCER/2023_Annual_filed2024-04-01.pdf p.28
+    tax_nci: 'No minorities; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Loss on disposal of property and equipment
+    period: FY2023
+    amount_sar_m: 0.044
+    line: Other income, net
+    source: 4021_CMCER/2024_Annual_filed2025-03-24.pdf p.31
+    tax_nci: 'No minorities; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Fair value gain on investments at FVTPL (discretionary portfolio)
+    period: FY2024
+    amount_sar_m: 0.074
+    line: Fair value changes / gain on investments at FVTPL (own line below operating profit)
+    source: 4021_CMCER/2025_Annual_filed2026-03-05.pdf p.8
+    tax_nci: 'No minorities; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Loss on disposal of property and equipment
+    period: FY2024
+    amount_sar_m: 0.008
+    line: Other income, net
+    source: 4021_CMCER/2025_Annual_filed2026-03-05.pdf p.31
+    tax_nci: 'No minorities; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Fair value loss on investments at FVTPL (discretionary portfolio)
+    period: FY2025
+    amount_sar_m: 4.946
+    line: Fair value changes / gain on investments at FVTPL (own line below operating profit)
+    source: 4021_CMCER/2025_Annual_filed2026-03-05.pdf p.8, p.26
+    tax_nci: 'No minorities; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Costs of the transfer from Nomu to the Main Market, inside professional fees
+    period: FY2025
+    amount_sar_m: 4.1
+    line: General and administrative expenses (professional fees, note 22.1)
+    source: 4021_CMCER/2025_Annual_filed2026-03-05.pdf p.30
+    tax_nci: 'No minorities; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Loss on disposal of property and equipment
+    period: FY2025
+    amount_sar_m: 0.002
+    line: Other income, net
+    source: 4021_CMCER/2025_Annual_filed2026-03-05.pdf p.31
+    tax_nci: 'No minorities; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Fair value loss on investments at FVTPL (discretionary portfolio)
+    period: 9M2025
+    amount_sar_m: 1.355
+    line: Fair value changes / gain on investments at FVTPL (own line below operating profit)
+    source: 4021_CMCER/2026_Q3_filed2026-11-15.pdf p.5, p.7
+    tax_nci: 'No minorities; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Loss on disposal of property and equipment
+    period: 9M2025
+    amount_sar_m: 0.002
+    line: Other income, net
+    source: 4021_CMCER/2026_Q3_filed2026-11-15.pdf p.7
+    tax_nci: 'No minorities; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Fair value loss on investments at FVTPL (discretionary portfolio)
+    period: 9M2026
+    amount_sar_m: 0.805
+    line: Fair value changes / gain on investments at FVTPL (own line below operating profit)
+    source: 4021_CMCER/2026_Q3_filed2026-11-15.pdf p.5, p.13
+    tax_nci: 'No minorities; zakat effect not disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of property and equipment
+    period: 9M2026
+    amount_sar_m: 0.014
+    line: Other income, net
+    source: 4021_CMCER/2026_Q3_filed2026-11-15.pdf p.7
+    tax_nci: 'No minorities; zakat effect not disclosed: not determinable, profit kept as reported'
+developments:
+- date: '2021-06-28'
+  category: event
+  text: The Capital Market Authority approved the direct listing of the shares on the Parallel Market (Nomu).
+  source: 4021_CMCER/2025_Annual_filed2026-03-05.pdf p.11
+- date: '2023-07-06'
+  category: strategy
+  text: The board approved moving the listing from Nomu to the Main Market, subject to regulatory approval.
+  source: 4021_CMCER/2025_Annual_filed2026-03-05.pdf p.11
+- date: '2024-05-26'
+  category: capacity
+  text: Riyadh branch registered, adding to the Dammam, Jubail, Abqaiq and Khobar branches.
+  source: 4021_CMCER/2025_Annual_filed2026-03-05.pdf p.11
+- date: '2024-06-24'
+  category: financing
+  text: The statutory reserve of SAR 6.8m was transferred to retained earnings.
+  source: 4021_CMCER/2025_Annual_filed2026-03-05.pdf p.26
+- date: '2024'
+  category: financing
+  text: SAR 35.0m of cash placed in a discretionary portfolio managed by an investment manager and held at FVTPL; SAR 30.1m at end-2025 (including SAR 10.5m of cash) and SAR 24.3m at 30 September 2026 after
+    a SAR 5.0m redemption.
+  source: 4021_CMCER/2025_Annual_filed2026-03-05.pdf p.26; 4021_CMCER/2026_Q3_filed2026-11-15.pdf p.13
+- date: '2025-10-01'
+  category: event
+  text: The Saudi Exchange approved the transfer from Nomu to the Main Market (application filed 27 July 2025); the transition costs were about SAR 4.1m, in FY2025 professional fees.
+  source: 4021_CMCER/2025_Annual_filed2026-03-05.pdf p.11, p.30
+- date: '2025-06-15'
+  category: financing
+  text: The extraordinary general assembly approved buying up to 500,000 own shares for an employee share scheme; 124,977 shares were bought for SAR 0.7m in 9M 2026 and held as treasury shares. No share-based
+    payment plan exists yet.
+  source: 4021_CMCER/2026_Q3_filed2026-11-15.pdf p.15
+- date: '2026'
+  category: financing
+  text: 'Tawarruq working-capital facility with a Saudi bank: SAR 15.6m drawn and SAR 6.6m repaid in 9M 2026 (SAR 9.0m outstanding), at SIBOR plus 4.5%, secured by a promissory note.'
+  source: 4021_CMCER/2026_Q3_filed2026-11-15.pdf p.13
+- date: '2026-03-01'
+  category: financing
+  text: Dividend of SAR 6.2m for the second half of 2025, paid 19 May 2026; FY2025 dividends paid were SAR 7.7m.
+  source: 4021_CMCER/2025_Annual_filed2026-03-05.pdf p.35; 4021_CMCER/2026_Q3_filed2026-11-15.pdf p.15
+- date: '2026-08-06'
+  category: financing
+  text: The board recommended a 1-for-4 bonus issue (capitalising SAR 19.25m of retained earnings), then withdrew the recommendation on 24 September 2026; it will be reconsidered with the FY2026 accounts.
+  source: 4021_CMCER/2026_Q3_filed2026-11-15.pdf p.8
+what_it_means:
+  improved: Revenue grew 22.2% a year from FY2022 to FY2025 and 8.7% in 9M 2026, almost all from corporate clinic contracts, and the largest customer's share fell from 59% to 39% of revenue. In FY2025 the
+    gross margin recovered to 29.3% and operating cash flow to SAR 19.9m.
+  weakened: 'Costs grew faster than revenue: the EBITDA margin fell from 25.7% in FY2022 to 13.4% in FY2025, and net profit from SAR 15.7m in FY2023 to SAR 10.5m. In 9M 2026 the gross margin fell to 25.2%
+    (28.6%), Q3 revenue fell 12.7% and operating cash flow was SAR 0.5m, and the company took on SAR 9.0m of bank debt.'
+  why: CMCER is a single-segment Saudi company whose revenue comes mainly from medical clinic contracts with corporate customers, so staff costs (77% of FY2025 cost of revenue, we calculate) drive its margins;
+    the filings give no reasons for the margin changes. Profit also moves with its investment portfolio (a SAR 4.9m loss in FY2025), the SAR 6.5m credit loss charge in FY2023 and the Main Market transfer
+    costs in FY2025.
+  uncertain: What lies behind the Q3 2026 revenue fall; whether the main contracts are renewed; the value of the FVTPL portfolio (SAR 24.3m at 30 September 2026); and the bonus issue, withdrawn in September
+    2026 to be reconsidered with the FY2026 accounts.
+confidence_overall: Medium
+data_notes:
+- 'Listing history: direct listing on the Parallel Market (Nomu) approved 28 June 2021; moved to the Main Market (TASI) on 1 October 2025. The XBRL files carry the former Nomu symbol 9518. Before 2025 the
+  company filed half-year interims only, so the 2025 Q3 interim is the first with nine-month comparatives (9M2024: revenue SAR 80.4m, profit before zakat SAR 7.85m, net profit SAR 5.80m); 9M2025 revenue
+  rose 29.3% on 9M2024 (we calculate). Sources: FY2025 annual p.11; 2025 Q3 interim p.5.'
+- 'No restatements: every comparative matches the year as first reported. The FY2023 annual shows the FY2022 credit loss (SAR 0.6m) on its own line. The FY2022 and FY2023 statement pages of the FY2023 annual
+  (p.7-10) and the audit reports are scanned images, read by OCR and checked against printed totals. All audit opinions (BDO Dr. Mohamed Al-Amri & Co.) and review conclusions are unmodified, with revenue
+  recognition as the key audit matter; the FY2022 report notes that FY2021 was audited by another auditor.'
+- FIN_INC (FY2022 SAR 0.97m, FY2023 SAR 2.40m, FY2024 SAR 1.83m; profit on Murabaha deposits in other income, net) and ST_DEP FY2022 (SAR 45.9m of deposits over three months) were added from the PDFs. There
+  is no deposit income in FY2025 or the 9M periods. DEBT is 0 from FY2022 to FY2025 (a SAR 2.8m Murabaha loan was repaid in FY2022) and SAR 9.0m at 30 September 2026 (Tawarruq facility).
+- 'Alternative view of net debt: our net debt (debt plus lease liabilities less cash) excludes the FVTPL discretionary portfolio of SAR 35.1m (end-2024), SAR 30.1m (end-2025, including SAR 10.5m of cash
+  held by the manager) and SAR 24.3m (30 September 2026). Including it, CMCER had net cash of about SAR 32.4m (end-2024), SAR 28.3m (end-2025) and SAR 16.2m (30 September 2026) (we calculate).'
+- 'Expected credit losses on trade receivables (own line in the income statement, inside EBITDA): SAR 0.6m (FY2022), SAR 6.5m (FY2023), SAR 0.4m (FY2024), SAR 1.9m (FY2025), SAR 0.8m (9M2025) and SAR 1.7m
+  net (9M2026: SAR 2.1m charged, SAR 0.4m reversed). The FY2023 charge distorts the year: calculated EBITDA without it is SAR 24.3m (24.2% of revenue), up 16.5% on FY2022 calculated EBITDA of SAR 20.9m,
+  against the reported fall of 14.5% (we calculate). Calculated EBITDA without credit losses in every year: SAR 21.5m (FY2022), SAR 24.3m, SAR 16.2m, SAR 21.8m (FY2025), SAR 19.4m (9M2025), SAR 18.7m (9M2026).
+  The allowance was SAR 8.5m on gross receivables of SAR 67.8m at end-2025 (SAR 9.8m over 365 days) and SAR 10.2m on SAR 78.1m at 30 September 2026. A SAR 0.08m recovery of receivables written off (FY2025)
+  stays in other income. The SAR 0.55m impairment of advances to suppliers (FY2024, G&A) is an operating cost, not IMPAIR_CF.'
+- 'Calculated EBITDA excluding one-offs and its margin (we calculate): FY2022 SAR 20.6m (25.4%), FY2023 SAR 17.9m (17.8%), FY2024 SAR 15.8m (14.2%), FY2025 SAR 29.0m (19.5%), 9M2025 SAR 20.0m (19.2%), 9M2026
+  SAR 17.8m (15.7%). The FY2025 transfer cost is given only as SAR 4.1 million (rounded).'
+- 'Leases: lease payments (principal and interest, financing cash flow) exceed 5% of operating cash flow in every period: SAR 1.09m (FY2022, 6.6% of CFO), SAR 1.14m (FY2023, 8.9%), SAR 2.98m (FY2024, 72%),
+  SAR 3.34m (FY2025, 16.8%), SAR 2.50m (9M2025, 27%) and SAR 2.70m (9M2026, more than CFO of SAR 0.47m). Free cash flow after lease payments (we calculate): SAR 15.3m, SAR 8.3m, -SAR 6.9m, SAR 7.2m, -SAR
+  0.1m and -SAR 5.6m. Lease interest was SAR 0.51m (FY2024), SAR 0.55m (FY2025) and SAR 0.39m (9M2026); the main related-party lease is with Khayrat Amariya Real Estate (SAR 1.18m in FY2025).'
+- 'CFO basis break (kept as filed): CFO is after finance cost paid in FY2022 (SAR 0.05m Murabaha loan commission) and 9M2026 (SAR 0.13m); FY2023-FY2025 and 9M2025 show no finance cost paid line. The amounts
+  are small.'
+- 'Recurring cost items kept in the drivers: board and committee remuneration SAR 0.39m (FY2023), SAR 0.29m (FY2024), SAR 1.67m (FY2025); medical examination and events SAR 2.92m (new in FY2025); recruitment
+  services from the related party Mehan for Human Resources SAR 3.2m (FY2024), SAR 7.4m (FY2025), SAR 4.9m (9M2025), SAR 8.7m (9M2026). Dividends from the FVTPL portfolio (SAR 0.15m in FY2025) are in other
+  income. No government support is shown.'
+- 'Zakat items below PBT (drivers only): FY2022 prior-year assessment SAR 0.02m; FY2024 under-provision SAR 0.47m.'
+- 'Ratios: 9M ROE and net debt / EBITDA are annualised. Net debt / EBITDA is negative in FY2022 and FY2023 (net cash). NI equals NI_ATTR (no minorities).'

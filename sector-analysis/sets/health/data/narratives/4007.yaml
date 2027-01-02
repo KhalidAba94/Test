@@ -1,0 +1,316 @@
+ticker: '4007'
+headline: Al Hammadi's revenue grew slowly, from SAR 1,122m in FY2022 to SAR 1,235m in FY2025 (3.2% a year) and by 6.0% in 9M 2026, but its gross
+  margin fell from 37.4% to 29.4% and 27.4% as cost of revenue rose faster than revenue. Calculated EBITDA peaked at SAR 463m in FY2024, helped
+  by a SAR 55.3m land-sale gain, then fell 24.9% to SAR 348m in FY2025 and 12.8% in 9M 2026. Profit held up better in 9M 2026 (-7.7%), helped
+  by the share of profit from associates (Sudair Pharmaceutical and the newly bought Wareed), which doubled to SAR 39.7m.
+lfl_basis:
+  definition_used: Standard bridge on reported IFRS revenue, each year taken from the latest filing that presents it. No bridge step changes revenue.
+    The Olaya hospital stopped admitting patients in September 2021 and was presented as a discontinued operation from FY2021, so continuing revenue
+    in FY2022-9M2026 excludes it. The 40% stake in Wareed (January 2026) and the 35% stake in Sudair Pharmaceutical are equity-accounted associates
+    and add no revenue. All revenue is earned in Saudi Arabia (two Riyadh hospitals and pharmaceutical services), so there is no FX or hyperinflation
+    step. The FY2022 reclassification moved SAR 3.7m from cost of revenue to selling expenses, not revenue. The filings report no new hospital
+    opening in the period; the planned hospitals at Olaya, Al Narjis and Al Munsiyah are not open. Reported growth is therefore like-for-like
+    growth of the existing business.
+  perimeter_changes:
+  - event: Al Hammadi Olaya hospital stopped admitting patients (end of September 2021); discontinued operation, FY2021 re-presented
+    date: '2021-09-30'
+    effect: none in FY2022-9M2026 (revenue nil in all periods compared)
+    source: 4007_ALHAMMADI/2022_Annual_filed2023-03-12.pdf p.37
+  - event: 40% of Wareed Health Company bought for SR 114m (SR 20m paid, SR 93.8m contingent over five years); equity-accounted associate
+    date: '2026-01-22'
+    effect: none on revenue; share of profit SAR 8.5m in 9M2026
+    source: 4007_ALHAMMADI/2026_Q3_filed2026-11-17.pdf p.16-17, p.21
+  capacity_changes:
+  - event: No new hospital opened; the two operating hospitals are Al-Suwaidi (August 2015) and Al-Nuzha (February 2018) in Riyadh
+    date: FY2022-9M2026
+    effect: none identified
+    source: 4007_ALHAMMADI/2025_Annual_filed2026-03-27.pdf p.15, p.45
+  - event: Replacement hospital for Olaya (300 beds, 120 clinics, about SR 450m); trial operation was expected in Q1 2026
+    date: '2021-09-16'
+    effect: no revenue; later filings give no update
+    source: 4007_ALHAMMADI/2022_Annual_filed2023-03-12.pdf p.37
+  - event: 'Land bought for hospitals: Al Narjis (SR 115.6m, 2022-2023) and Al Munsiyah (SR 171.4m, November 2024; part expropriated in 2026)'
+    date: 2022-2024
+    effect: no revenue; construction work in progress SAR 90.0m at end-2025
+    source: 4007_ALHAMMADI/2022_Annual_filed2023-03-12.pdf p.40; 4007_ALHAMMADI/2025_Annual_filed2026-03-27.pdf p.35-36; 4007_ALHAMMADI/2026_Q3_filed2026-11-17.pdf
+      p.15
+  fx_exposure: None. All revenue is earned in Saudi Arabia. The currency-risk note says transactions are mainly in riyals and US dollars (the
+    riyal is pegged to the dollar), with some euro transactions that were not significant, so there is no significant currency exposure.
+  price_volume_support: Revenue is split into medical services and pharmaceutical products, and into services transferred over time and at a point
+    in time. No beds, visits, admissions, occupancy or prices are printed, so a price/volume split is not determinable.
+  confidence: High for the absence of perimeter, FX and accounting steps; the split of growth into price, volume and mix is not determinable.
+  uncertain: How much of the pharmaceutical revenue growth in FY2025 and 9M2026 is price, volume or new contracts; the filings give no explanation.
+price_volume:
+- period: FY2023 vs FY2022
+  text: Revenue rose SAR 54.4m (+4.8%) to SAR 1,177m. Medical services rose 9.2% to SAR 951m; pharmaceutical products fell 10.2% to SAR 226m.
+    No volumes or prices are given.
+  basis: disclosed (segment revenue)
+  confidence: High for the amounts
+  source: 4007_ALHAMMADI/2024_Annual_filed2025-03-10.pdf p.33; 4007_ALHAMMADI/2023_Annual_filed2024-03-26.pdf p.35
+  refs:
+  - 4007-FY2023-REV
+  - 4007-FY2022-REV
+- period: FY2024 vs FY2023
+  text: Revenue fell SAR 22.9m (-1.9%) to SAR 1,154m. Medical services were flat at SAR 951m (+0.0%); pharmaceutical products fell 10.2% to SAR
+    203m. Services transferred over time fell to SAR 554m (SAR 580m). No volumes or prices are given.
+  basis: disclosed (segment revenue)
+  confidence: High for the amounts
+  source: 4007_ALHAMMADI/2025_Annual_filed2026-03-27.pdf p.32; 4007_ALHAMMADI/2024_Annual_filed2025-03-10.pdf p.33
+  refs:
+  - 4007-FY2024-REV
+  - 4007-FY2023-REV
+- period: FY2025 vs FY2024
+  text: Revenue rose SAR 80.7m (+7.0%) to SAR 1,235m. Pharmaceutical products rose 31.4% to SAR 266m and medical services 1.8% to SAR 968m. Services
+    transferred at a point in time rose to SAR 692m (SAR 600m) and those over time fell to SAR 542m (SAR 554m). No volumes or prices are given.
+  basis: disclosed (segment revenue)
+  confidence: High for the amounts
+  source: 4007_ALHAMMADI/2025_Annual_filed2026-03-27.pdf p.32
+  refs:
+  - 4007-FY2025-REV
+  - 4007-FY2024-REV
+- period: 9M2026 vs 9M2025
+  text: Revenue rose SAR 53.5m (+6.0%) to SAR 949m. Pharmaceutical products rose 18.1% to SAR 213m and medical services 2.9% to SAR 735m. No volumes
+    or prices are given.
+  basis: disclosed (segment revenue)
+  confidence: High for the amounts
+  source: 4007_ALHAMMADI/2026_Q3_filed2026-11-17.pdf p.14
+  refs:
+  - 4007-9M2026-REV
+  - 4007-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: 'Revenue rose 4.8% and gross profit 3.2% to SAR 433m; gross margin 36.8% (37.4%). The medical services segment''s gross profit was
+      39.6% of its revenue (40.0%) and pharmaceuticals 25.1% (28.4%), we calculate. The expected credit loss charge fell to SAR 19.0m (SAR 54.3m);
+      SAR 108m of trade receivables were written off (SAR 129m), and 98% of trade receivables were due from government and insurance entities.
+      Other operating income included SAR 9.1m of government grants released (SAR 17.4m), SAR 7.3m of Human Resources Development Fund support
+      (SAR 5.1m) and SAR 6.5m of retention from others against written-off debts. A SAR 3.1m impairment of knowledge rights is excluded from EBITDA.
+      We calculate operating income rose 17.4% to SAR 343m, operating margin 29.1%, and calculated EBITDA rose 13.7% to SAR 446m, EBITDA margin
+      37.9%; without the credit-loss charges we calculate EBITDA rose 4.1% to SAR 465m. One-offs were small: a SAR 1.5m loss on disposal of equipment
+      and a SAR 0.5m gain on ending leases. Finance costs rose to SAR 25.8m (SAR 21.7m). Profit rose 17.9% to SAR 303m; net margin 25.8%; ROE
+      17.1%. Operating cash flow rose 38.5% to SAR 351m; trade receivables absorbed SAR 107m (SAR 162m). Capital spending fell 51.4% to SAR 54.8m
+      (FY2022 included a SAR 95.8m advance for the Al Narjis land), so free cash flow rose 110.5% to SAR 296m.'
+    source: 4007_ALHAMMADI/2024_Annual_filed2025-03-10.pdf p.9 (income statement), p.33 (segments); 4007_ALHAMMADI/2023_Annual_filed2024-03-26.pdf
+      p.9, p.13 (cash flow), p.37 (other income), p.45 (receivables); 4007_ALHAMMADI/2022_Annual_filed2023-03-12.pdf p.40
+    refs:
+    - 4007-FY2023-REV
+    - 4007-FY2023-GP
+    - 4007-FY2022-GP
+    - 4007-FY2023-OPINC
+    - 4007-FY2023-IMPAIR_CF
+    - 4007-FY2023-EBITDA_C
+    - 4007-FY2023-EBITDA_U
+    - 4007-FY2023-FIN_COST
+    - 4007-FY2023-NI_ATTR
+    - 4007-FY2023-CFO
+    - 4007-FY2023-CAPEX
+    - 4007-FY2022-CAPEX
+    - 4007-FY2023-FCF
+  - period: FY2024
+    driver: Revenue fell 1.9%, cost of revenue rose 3.7% and gross profit fell 11.7% to SAR 382m; gross margin 33.1% (36.8%). The company reports
+      employee costs in cost of revenue of SAR 337m (SAR 287m, +17.6%), while medical and pharma consumables fell to SAR 272m (SAR 295m). The
+      medical services segment's gross profit was 35.0% of its revenue (39.6%) and pharmaceuticals 24.3% (25.1%). The filings give no reason for
+      the higher staff costs. The credit-loss charge fell to SAR 9.1m (SAR 19.0m). Operating income includes a SAR 55.3m gain on disposal of property
+      and equipment, almost all of it from selling the Al Rayyan land for SAR 124.6m (one-off; 16.3% of profit). We calculate operating income
+      rose 6.7% to SAR 366m, operating margin 31.7%, and calculated EBITDA rose 3.8% to SAR 463m, EBITDA margin 40.1%; excluding one-offs we calculate
+      EBITDA fell 8.8% to SAR 407m. Finance income was SAR 6.1m (nil). Profit rose 11.7% to SAR 339m; net margin 29.4%; ROE 17.8%. Operating cash
+      flow rose 32.2% to SAR 464m as trade receivables fell by SAR 118m. Capital spending was SAR 214m, of which SAR 171m for the Al Munsiyah
+      land for a planned hospital; the SAR 124.6m land-sale proceeds are in investing cash flow, outside free cash flow, which fell 15.5% to SAR
+      250m. Net debt fell to SAR 58.8m.
+    source: 4007_ALHAMMADI/2025_Annual_filed2026-03-27.pdf p.9 (income statement), p.13 (cash flow), p.32 (segments), p.36; 4007_ALHAMMADI/2024_Annual_filed2025-03-10.pdf
+      p.9, p.13, p.35 (cost of revenue), p.38 (land sale)
+    refs:
+    - 4007-FY2024-REV
+    - 4007-FY2024-COGS
+    - 4007-FY2024-GP
+    - 4007-FY2024-OPINC
+    - 4007-FY2024-EBITDA_C
+    - 4007-FY2024-EBITDA_U
+    - 4007-FY2024-FIN_INC
+    - 4007-FY2024-NI_ATTR
+    - 4007-FY2024-CFO
+    - 4007-FY2024-CAPEX
+    - 4007-FY2024-FCF
+    - 4007-FY2024-NET_DEBT
+  - period: FY2025
+    driver: 'Revenue rose 7.0% but cost of revenue rose 13.0%, so gross profit fell 5.1% to SAR 363m; gross margin 29.4% (33.1%). The company
+      reports employee costs in cost of revenue of SAR 393m (SAR 337m, +16.6%) and medical and pharma consumables of SAR 326m (SAR 272m); depreciation
+      in cost of revenue fell to SAR 77.7m (SAR 85.1m). The medical services segment''s gross profit was 31.1% of its revenue (35.0%) and pharmaceuticals
+      23.2% (24.3%). General and administrative expenses rose to SAR 101m (SAR 88.8m), selling and marketing expenses to SAR 11.7m (SAR 4.2m)
+      and the credit-loss charge to SAR 21.1m (SAR 9.1m), of which SAR 15.7m on trade receivables and SAR 4.2m on advances to suppliers. The filings
+      give no reason for these changes. Taken one by one: the credit-loss charge rose by SAR 12.0m, while 99% of trade receivables were due from
+      government and insurance entities (no Ministry of Health balance is named); employee costs in cost of revenue rose by SAR 55.9m; the filings
+      report no new hospital or capacity in FY2025; and FY2024 included the SAR 55.3m land-sale gain. A SAR 4.3m goodwill impairment is excluded
+      from EBITDA. We calculate operating income fell 30.5% to SAR 254m, operating margin 20.6%, and calculated EBITDA fell 24.9% to SAR 348m,
+      EBITDA margin 28.2%; against FY2024 without its land-sale gain we calculate EBITDA fell 14.7%. Share of profit from the Sudair associate
+      rose to SAR 24.5m (SAR 6.7m). Profit fell 28.6% to SAR 242m; net margin 19.6%; ROE 12.2%. Operating cash flow fell 53.9% to SAR 214m: trade
+      receivables absorbed SAR 121m (a SAR 118m inflow in FY2024) and prepayments SAR 44.3m, as advances to suppliers rose to SAR 50.0m (SAR 5.9m).
+      Capital spending was SAR 98.0m and free cash flow fell 53.7% to SAR 116m (SAR 99.6m after SAR 16.3m of lease payments). Net debt rose to
+      SAR 158m, 0.5x EBITDA, after SAR 200m of dividends.'
+    source: 4007_ALHAMMADI/2025_Annual_filed2026-03-27.pdf p.9 (income statement), p.13 (cash flow), p.32-34, p.37 (goodwill), p.38 (associate),
+      p.40-41, p.51 (credit losses)
+    refs:
+    - 4007-FY2025-REV
+    - 4007-FY2025-COGS
+    - 4007-FY2025-GP
+    - 4007-FY2025-OPINC
+    - 4007-FY2025-IMPAIR_CF
+    - 4007-FY2025-EBITDA_C
+    - 4007-FY2025-EBITDA_U
+    - 4007-FY2024-EBITDA_U
+    - 4007-FY2025-SHARE_JV
+    - 4007-FY2025-NI_ATTR
+    - 4007-FY2025-CFO
+    - 4007-FY2025-CAPEX
+    - 4007-FY2025-FCF
+    - 4007-FY2025-NET_DEBT
+  - period: 9M2026
+    driver: 'Revenue rose 6.0% but cost of revenue rose 10.7%, so gross profit fell 4.7% to SAR 260m; gross margin 27.4% (30.4%). The medical
+      services segment''s gross profit was 31.0% of its revenue (33.4%) and pharmaceuticals 14.8% (18.9%). Selling and marketing expenses rose
+      to SAR 18.3m (SAR 7.3m) and general and administrative expenses to SAR 81.4m (SAR 70.0m), and other income fell to SAR 13.5m (SAR 18.8m);
+      the credit-loss charge fell to SAR 12.4m (SAR 19.1m), of which SAR 6.3m on trade receivables. The filing gives no reasons and does not split
+      cost of revenue, so staff costs are not given; the filing reports no new hospital or capacity in the period. Operating income includes a
+      SAR 7.0m gain on the expropriation of part of the Al Munsiyah land, which the company calls non-recurring. We calculate operating income
+      fell 13.8% to SAR 168m, operating margin 17.7%, and calculated EBITDA fell 12.8% to SAR 230m, EBITDA margin 24.3%; excluding the gain we
+      calculate EBITDA fell 15.5% to SAR 223m. Share of profit from associates rose to SAR 39.7m (SAR 19.2m): Sudair SAR 31.2m and Wareed, bought
+      in January 2026, SAR 8.5m. There was no finance income (SAR 3.8m) and finance cost rose to SAR 22.5m (SAR 18.2m). Profit fell 7.7% to SAR
+      173m; net margin 18.3%. Operating cash flow rose 12.4% to SAR 155m as trade receivables absorbed SAR 39.5m (SAR 104m). Capital spending
+      rose 60.3% to SAR 104m, so free cash flow fell 30.6% to SAR 50.4m. SAR 20.2m was paid for Wareed and SAR 107m in dividends; cash fell to
+      SAR 24.5m and net debt rose to SAR 248m, 0.8x annualised EBITDA.'
+    source: 4007_ALHAMMADI/2026_Q3_filed2026-11-17.pdf p.4 (income statement), p.8-9 (cash flow), p.14 (segments), p.15-18, p.21
+    refs:
+    - 4007-9M2026-REV
+    - 4007-9M2026-COGS
+    - 4007-9M2026-GP
+    - 4007-9M2025-GP
+    - 4007-9M2026-OPINC
+    - 4007-9M2026-EBITDA_C
+    - 4007-9M2026-EBITDA_U
+    - 4007-9M2026-SHARE_JV
+    - 4007-9M2025-SHARE_JV
+    - 4007-9M2026-FIN_COST
+    - 4007-9M2026-NI_ATTR
+    - 4007-9M2026-CFO
+    - 4007-9M2026-CAPEX
+    - 4007-9M2026-FCF
+    - 4007-9M2026-CASH
+    - 4007-9M2026-NET_DEBT
+  one_offs:
+  - item: Loss on disposal of property and equipment
+    period: FY2023
+    amount_sar_m: -1.482
+    line: Loss from disposal of property and equipment (inside other operating income in the FY2023 annual)
+    source: 4007_ALHAMMADI/2024_Annual_filed2025-03-10.pdf p.9, p.13
+    tax_nci: 'No minorities (all subsidiaries 100% owned); zakat effect not disclosed: not determinable, profit kept as reported.'
+  - item: Gain on disposals of right-of-use assets (lease termination)
+    period: FY2023
+    amount_sar_m: 0.489
+    line: Other operating income
+    source: 4007_ALHAMMADI/2023_Annual_filed2024-03-26.pdf p.13
+    tax_nci: 'No minorities (all subsidiaries 100% owned); zakat effect not disclosed: not determinable, profit kept as reported.'
+  - item: 'Gain on disposal of property and equipment: Al Rayyan land (55.269) and other assets (0.037)'
+    period: FY2024
+    amount_sar_m: 55.306
+    line: Gain from disposal of property and equipment
+    source: 4007_ALHAMMADI/2024_Annual_filed2025-03-10.pdf p.9, p.38
+    tax_nci: 'No minorities (all subsidiaries 100% owned); zakat effect not disclosed: not determinable, profit kept as reported.'
+  - item: Gain on expropriation of part of the Al Munsiyah land ("non-recurring")
+    period: 9M2026
+    amount_sar_m: 6.995
+    line: Gain from disposal of property and equipment
+    source: 4007_ALHAMMADI/2026_Q3_filed2026-11-17.pdf p.4, p.15
+    tax_nci: 'No minorities (all subsidiaries 100% owned); zakat effect not disclosed: not determinable, profit kept as reported.'
+developments:
+- date: 2021-09
+  category: capacity
+  text: The Olaya hospital stopped admitting patients at the end of September 2021. The board approved a replacement hospital of 300 beds and
+    120 clinics, at about SR 450m, with trial operation expected in Q1 2026; the later filings give no update.
+  source: 4007_ALHAMMADI/2022_Annual_filed2023-03-12.pdf p.37
+- date: '2022-03-28'
+  category: capacity
+  text: The company agreed to buy 19,203 sqm of land in Al Narjis, Riyadh, for a hospital for SR 115.6m; SR 95.8m was paid in 2022 and title passed
+    in February 2023.
+  source: 4007_ALHAMMADI/2022_Annual_filed2023-03-12.pdf p.40; 4007_ALHAMMADI/2024_Annual_filed2025-03-10.pdf p.38
+- date: '2022-06-20'
+  category: financing
+  text: A one-for-three bonus issue raised capital from SR 1,200m to SR 1,600m (160 million shares).
+  source: 4007_ALHAMMADI/2022_Annual_filed2023-03-12.pdf p.46
+- date: '2024'
+  category: operations
+  text: The company sold 35,600 sqm of land in Al Rayyan, Riyadh, for SR 124.6m, a gain of SR 55.3m.
+  source: 4007_ALHAMMADI/2024_Annual_filed2025-03-10.pdf p.38
+- date: '2024-11-05'
+  category: capacity
+  text: The company bought 24,482 sqm of land in Al Munsiyah, Riyadh, for SR 171.4m to build a hospital. In 2026 part of it was expropriated for
+    the Riyadh ring roads for SR 79.8m of compensation; the company is assessing the effect on the project.
+  source: 4007_ALHAMMADI/2025_Annual_filed2026-03-27.pdf p.36; 4007_ALHAMMADI/2026_Q3_filed2026-11-17.pdf p.15
+- date: '2025-12-07'
+  category: M&A
+  text: Sudair Pharmaceutical, a 35% associate making oncology drugs, applied to list on the Main Market.
+  source: 4007_ALHAMMADI/2025_Annual_filed2026-03-27.pdf p.54
+- date: '2026-01-22'
+  category: M&A
+  text: 'The company took 40% of Wareed Health Company (laboratories and home care, 61 branches) for SR 114m: SR 20m paid and SR 93.8m due over
+    five years on performance milestones.'
+  source: 4007_ALHAMMADI/2026_Q3_filed2026-11-17.pdf p.16, p.21
+- date: '2026-01-29'
+  category: strategy
+  text: The company signed an eight-year agreement, to June 2033, with AC Milan to set up MilanLab sports-medicine and rehabilitation centres
+    in its Riyadh hospitals; the contract value is SR 54.5m, paid in instalments. The company expects a positive effect on profit from 2026.
+  source: 4007_ALHAMMADI/2025_Annual_filed2026-03-27.pdf p.55
+- date: '2026'
+  category: financing
+  text: The quarterly dividend fell from SR 0.35 per share (Q1 and Q2 2025) to SR 0.20 (Q3 2025 to Q1 2026), then SR 0.27 for Q2 2026 and SR 0.20
+    for Q3 2026 (declared after the period). Dividends paid were SAR 200m in FY2025 and SAR 107m in 9M 2026 (SAR 168m).
+  source: 4007_ALHAMMADI/2026_Q3_filed2026-11-17.pdf p.9, p.18-19, p.25; 4007_ALHAMMADI/2025_Annual_filed2026-03-27.pdf p.13, p.42
+what_it_means:
+  improved: 'Revenue grew in FY2025 (+7.0%) and 9M 2026 (+6.0%), led by pharmaceutical products (+31.4% and +18.1%). Associates added more profit:
+    SAR 39.7m in 9M 2026 against SAR 19.2m. Credit-loss charges were lower than the SAR 54.3m of FY2022 in every later year.'
+  weakened: The gross margin fell from 37.4% in FY2022 to 29.4% in FY2025 and 27.4% in 9M 2026, and the EBITDA margin from 40.1% in FY2024 (with
+    the land gain) to 24.3% in 9M 2026. Calculated EBITDA excluding one-offs fell in FY2024 (-8.8%), FY2025 (-14.7%) and 9M 2026 (-15.5%). Net
+    debt rose to SAR 248m after the Wareed purchase and dividends.
+  why: The filings, which are financial statements only, give no reasons. They show cost of revenue growing faster than revenue, with employee
+    costs in cost of revenue up 17.6% in FY2024 and 16.6% in FY2025, while medical services revenue grew 0.0% and 1.8%; the filings report no
+    new hospital opening.
+  uncertain: When the planned hospitals (Olaya replacement, Al Narjis, Al Munsiyah) will open and at what cost; the contribution of Wareed; and
+    why staff and other costs rose faster than revenue.
+confidence_overall: Medium
+data_notes:
+- 'FY2022 cost of revenue and gross profit are taken as reclassified in the FY2023 annual (note 39, p.59), "to enhance comparability": SAR 3.65m
+  moved from cost of revenue and SAR 0.40m from G&A to selling and marketing expenses. Cost of revenue SAR 706.4m to SAR 702.7m; gross profit
+  SAR 416.0m to SAR 419.7m (gross margin 37.1% to 37.4%). Operating profit unchanged (SAR 291.8m).'
+- 'The FY2024 annual (note 38, p.56) re-presented FY2023: the SAR 1.48m loss on disposal of equipment moved out of other operating income onto
+  its own line (other operating income SAR 29.4m to SAR 30.9m), and SAR 10.0m of loans and SAR 0.6m of leases moved between current and non-current.
+  Operating profit and totals unchanged.'
+- Al Hammadi files financial statements only, with no directors' report, so the filings give no management explanation for revenue or margin changes.
+  The statements are images in the FY2022 annual (p.3-14), FY2023 annual (p.3-14), FY2024 annual (p.3-8) and FY2025 annual (p.3-14), read by OCR
+  and checked against printed totals.
+- 'DEBT is the Ministry of Finance interest-free loans at present value (plus a SAR 31.3m bank loan in FY2022): SAR 174.7m at end-2025 and SAR
+  162.8m at 30 September 2026, against SAR 245.7m and SAR 227.0m undiscounted. The discount is a deferred government grant (SAR 98.0m and SAR
+  93.1m) released to other income: SAR 17.4m (FY2022), SAR 9.1m (FY2023, FY2024), SAR 7.9m (FY2025), SAR 6.2m (9M2025), SAR 4.9m (9M2026) (FY2025
+  annual p.43, p.45; 2026 Q3 p.19-20). Short-term bank loans of SAR 50m (2023) and SAR 90m (9M2026) were drawn and repaid within the period.'
+- 'The Wareed contingent consideration (present value SAR 81.2m at 30 September 2026: SAR 20.0m current, SAR 61.2m non-current; SAR 93.8m undiscounted)
+  is not in DEBT or net debt. Including it, net debt at 30 September 2026 would be SAR 329m (we calculate) (2026 Q3 p.21).'
+- 'FIN_COST includes non-cash items: unwinding of the Ministry of Finance loans (SAR 11.7m FY2022, SAR 10.4m FY2023, SAR 10.0m FY2024, SAR 9.6m
+  FY2025) and interest on employee benefit obligations (SAR 4.7m FY2025), besides lease interest (SAR 7.7m) and bank charges (SAR 2.1m) (FY2025
+  annual p.34). Finance income is interest on time deposits (FY2024, FY2025, 9M2025); it is nil in FY2022, FY2023 and 9M2026.'
+- 'Lease payments (principal and interest, in financing): SAR 8.2m (FY2022), SAR 11.7m (FY2023), SAR 16.1m (FY2024), SAR 16.3m (FY2025), SAR 9.3m
+  (9M2025), SAR 9.7m (9M2026), or 3.2%, 3.3%, 3.5%, 7.6%, 6.7% and 6.2% of operating cash flow. Free cash flow after leases: SAR 133m, SAR 285m,
+  SAR 234m, SAR 99.6m, SAR 63.4m and SAR 40.8m (we calculate). Rent of SAR 12.9m a year is paid to major shareholders (FY2025 annual p.50).'
+- 'CAPEX includes land bought for hospitals: the SAR 95.8m Al Narjis advance in FY2022 (without it CAPEX SAR 16.8m and free cash flow SAR 237m,
+  we calculate) and the SAR 171.4m Al Munsiyah land in FY2024. The SAR 124.6m Al Rayyan sale proceeds (FY2024) are outside free cash flow (FY2022
+  annual p.40; FY2025 annual p.13, p.36).'
+- 'Expected credit losses stay in operating income: SAR 54.3m (FY2022), SAR 19.0m (FY2023), SAR 9.1m (FY2024), SAR 21.1m (FY2025), SAR 19.1m (9M2025),
+  SAR 12.4m (9M2026). Without them we calculate EBITDA of SAR 447m, SAR 465m (+4.1%), SAR 472m (+1.5%), SAR 369m (-21.8%), SAR 283m and SAR 243m
+  (-14.3%). Trade receivables of SAR 129m (FY2022) and SAR 108m (FY2023) were written off; 97-99% of trade receivables are due from government
+  and insurance entities (FY2023 annual p.45; FY2025 annual p.41, p.51).'
+- 'Alternative view (not applied): "retention from others against written-off debts" in other income (SAR 6.5m FY2023, SAR 0.3m FY2024 and FY2025)
+  recovers amounts linked to debts written off earlier. Excluding the FY2023 amount, we calculate FY2023 EBITDA of SAR 439m (+12.0%) (FY2023 annual
+  p.37; FY2025 annual p.34).'
+- Human Resources Development Fund support (SAR 5.1m FY2022, SAR 7.3m FY2023, SAR 9.4m FY2024 and FY2025) is recurring government support in other
+  income and is not a one-off. Goodwill (SAR 4.3m, FY2025) and knowledge-rights (SAR 3.1m, FY2023) impairments are excluded from EBITDA through
+  IMPAIR_CF.
+- All subsidiaries are wholly owned, so attributable profit equals profit and there are no minorities. Zakat assessments to 2024 are finalised
+  (FY2025 annual p.48); no prior-year zakat item appears. The company has been listed on Tadawul since 15 July 2014 (2026 Q3 p.10).
+- 9M2026 values come from the 2026 Q3 interim PDF (no 2026 Q3 XBRL in the archive). The 9M2025 comparatives in the 2026 Q3 interim equal the 2025
+  Q3 interim.

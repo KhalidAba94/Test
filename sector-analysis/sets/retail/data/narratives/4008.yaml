@@ -1,0 +1,369 @@
+ticker: '4008'
+headline: >-
+  SACO's revenue fell 18.2% in FY2023 to SAR 930m and recovered only to SAR 1,067m in FY2025, still below FY2022 (SAR 1,137m), while the gross
+  margin rose from 5.9% to 15.2% as inventory charges and store impairments fell and the margin on goods sold improved. The return to a SAR 45.6m
+  profit in FY2025 rests on a SAR 42.2m gain on selling the Al-Mashael warehouse; excluding one-offs we calculate EBITDA rose 17.8% to SAR 138m.
+  In 9M 2026 revenue fell 11.3% to SAR 688m and SACO lost SAR 15.5m, with no reason given in the interim.
+lfl_basis:
+  definition_used: >-
+    Standard bridge on IFRS revenue as reported. Perimeter, FX, hyperinflation and accounting steps are none identified: SACO and its 100% logistics
+    subsidiary Medscan Terminal are consolidated in every period, both segments operate inside Saudi Arabia, and no revenue figure was restated
+    (the FY2023 re-presentation moved cash flows and other income only). New capacity is not determinable: the filings give only the year-end
+    count of leased stores (33 at end-2022, 32 from end-2023 to 30 September 2026, plus one franchise store in Tabuk), no revenue from new or
+    closed stores and no like-for-like sales. Organic growth therefore equals reported growth (-18.2%, +6.8%, +7.4% and -11.3% in 9M 2026); with
+    one store closed in February 2023 and none opened since, almost all of the change is in the existing network, but like-for-like growth cannot
+    be measured.
+  perimeter_changes:
+  - event: >-
+      No acquisition, disposal of a business or discontinued operation; Medscan Terminal (logistics) is 100% owned throughout
+    date: FY2022-9M2026
+    effect: none
+    source: 4008_SACO/2025_Annual_filed2026-03-10.pdf p.12; 4008_SACO/2026_Q3_filed2026-11-12.pdf p.9
+  - event: >-
+      2.3% FVOCI stake in ACE International Hardware Holdings handed back in a settlement (SAR 8.7m set against payables)
+    date: '2026-01-13'
+    effect: equity investment, no revenue; result through other comprehensive income
+    source: 4008_SACO/2026_Q3_filed2026-11-12.pdf p.19
+  capacity_changes:
+  - event: Al-Aziziyah (Riyadh) store closed; leased stores 33 to 32
+    date: '2023-02-15'
+    effect: revenue of the closed store not disclosed (not determinable)
+    source: 4008_SACO/2022_Annual_filed2023-03-26.pdf p.56; 4008_SACO/2023_Annual_filed2024-03-12.pdf p.13
+  - event: Leased stores unchanged at 32 from end-2023 to 30 September 2026; one franchise store in Tabuk
+    date: FY2023-9M2026
+    effect: no new-store revenue
+    source: 4008_SACO/2025_Annual_filed2026-03-10.pdf p.12; 4008_SACO/2026_Q3_filed2026-11-12.pdf p.9
+  - event: >-
+      Jeddah land lease (land partly owned by a related party) terminated; renewal options on some other leases dropped
+    date: '2022-05-15'
+    effect: no revenue effect; ROU assets and lease liabilities of SAR 136m and SAR 102m removed
+    source: 4008_SACO/2022_Annual_filed2023-03-26.pdf p.32
+  fx_exposure: 'None: both segments operate inside Saudi Arabia and revenue is earned in riyals (segment note).'
+  price_volume_support: >-
+    Not determinable. SACO prints no volumes, tickets, average prices, selling space or like-for-like sales. The filings give revenue by type
+    (retail and wholesale sales of goods, services, logistics), the two segments and the year-end store count, from which we calculate retail
+    sales per leased store.
+  confidence: >-
+    High for the perimeter, FX, hyperinflation and accounting steps (none identified); new capacity and the price/volume split are not determinable.
+  uncertain: How much of each year's change came from prices, volumes or product mix; the cause of the 9M 2026 decline.
+price_volume:
+- period: FY2023 vs FY2022
+  text: >-
+    Retail sales fell 18.2% (SAR 1,082m to SAR 885m) while leased stores fell from 33 to 32; we calculate retail sales per year-end store of SAR
+    27.7m against SAR 32.8m. Wholesale fell to SAR 21.5m (SAR 22.9m) and Medscan's external logistics revenue to SAR 20.9m (SAR 28.2m). No volumes
+    or prices are given.
+  basis: disclosed (revenue by type, store count); per-store figures calculated; price/volume split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 4008_SACO/2023_Annual_filed2024-03-12.pdf p.13, p.45
+  refs:
+  - 4008-FY2023-REV
+  - 4008-FY2022-REV
+- period: FY2024 vs FY2023
+  text: >-
+    Retail sales rose 4.8% to SAR 928m on an unchanged 32 stores (we calculate SAR 29.0m per store). Wholesale rose to SAR 22.7m and logistics
+    revenue doubled to SAR 42.4m (SAR 20.9m).
+  basis: disclosed; per-store figures calculated
+  confidence: High for the amounts; the split is not determinable
+  source: 4008_SACO/2024_Annual_filed2025-03-12.pdf p.12, p.43
+  refs:
+  - 4008-FY2024-REV
+  - 4008-FY2023-REV
+- period: FY2025 vs FY2024
+  text: >-
+    Retail sales rose 7.9% to SAR 1,001m on 32 stores (we calculate SAR 31.3m per store against SAR 29.0m). Wholesale rose to SAR 25.0m (SAR 22.7m);
+    logistics revenue fell to SAR 40.1m (SAR 42.4m).
+  basis: disclosed; per-store figures calculated
+  confidence: High for the amounts; the split is not determinable
+  source: 4008_SACO/2025_Annual_filed2026-03-10.pdf p.12, p.43
+  refs:
+  - 4008-FY2025-REV
+  - 4008-FY2024-REV
+- period: 9M2026 vs 9M2025
+  text: >-
+    Sales and services segment revenue fell 10.0% (SAR 744m to SAR 670m) on 32 stores in both periods, and logistics external revenue fell 41.6%
+    (SAR 32.0m to SAR 18.7m). The interim does not split retail and wholesale and gives no reason for the decline; third-quarter revenue alone
+    fell 17.9%.
+  basis: disclosed (segments, store count); split not determinable
+  confidence: High for the amounts; the split is not determinable
+  source: 4008_SACO/2026_Q3_filed2026-11-12.pdf p.6, p.9, p.20-21
+  refs:
+  - 4008-9M2026-REV
+  - 4008-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: >-
+      Revenue fell 18.2% to SAR 930m: retail sales fell to SAR 885m with one store fewer, and logistics revenue to SAR 20.9m. Gross profit still
+      rose 54.0% to SAR 104m and the gross margin rose to 11.2% (5.9%), because the inventory line in cost of revenue swung from a SAR 43.9m charge
+      to a SAR 10.6m net credit (a SAR 45.0m release of the slow-moving allowance against SAR 34.4m of shrinkage written off), the store impairment
+      printed above gross profit fell to SAR 8.2m (SAR 29.7m), and short-term rent in cost of revenue fell to SAR 6.4m (SAR 14.3m) Advertising
+      was halved to SAR 18.3m. EBITDA rose 43.6% to SAR 75.4m; EBITDA margin 8.1%. One-offs were a SAR 14.0m lease modification gain and a SAR
+      6.0m loss on disposals (FY2022: a SAR 6.2m gain and a SAR 3.0m loss); excluding them we calculate EBITDA rose 36.8% to SAR 67.5m. The net
+      loss narrowed to SAR 69.0m (SAR 143m, after SAR 13.0m of zakat); net margin -7.4%; ROE -18.2%. Debt fell to SAR 65.0m.
+    source: >-
+      4008_SACO/2023_Annual_filed2024-03-12.pdf p.9, p.11, p.32, p.38, p.45-48; 4008_SACO/2024_Annual_filed2025-03-12.pdf p.9, p.11
+    refs:
+    - 4008-FY2023-REV
+    - 4008-FY2022-REV
+    - 4008-FY2023-GP
+    - 4008-FY2023-IMPAIR_CF
+    - 4008-FY2023-OPINC
+    - 4008-FY2023-EBITDA_C
+    - 4008-FY2023-FIN_COST
+    - 4008-FY2022-ZAKAT_TAX
+    - 4008-FY2023-NI_ATTR
+    - 4008-FY2023-DEBT
+  - period: FY2024
+    driver: >-
+      Revenue rose 6.8% to SAR 994m: retail sales +4.8% on 32 stores and logistics revenue doubled to SAR 42.4m. Gross profit rose 35.9% to SAR
+      141m; gross margin 14.2%: there was no store impairment, the inventory allowance released a further SAR 5.6m, and we calculate that sales
+      of goods less the cost of goods sold rose to 39.4% of sales of goods (36.4%). G&A fell to SAR 115m (SAR 130m) while selling expenses rose
+      to SAR 28.9m (SAR 20.5m) and other income to SAR 22.4m (SAR 8.4m). Our operating income turned positive at SAR 17.9m (a SAR 40.1m loss)
+      and EBITDA rose 55.6% to SAR 117m; EBITDA margin 11.8%. The only one-off was a SAR 0.2m disposal loss; excluding one-offs we calculate EBITDA
+      rose 74.2%. Inventories rose by SAR 137m, so operating cash flow was -SAR 17.7m and debt rose to SAR 148m. Net loss SAR 14.1m; net margin
+      -1.4%; ROE -4.2%.
+    source: 4008_SACO/2024_Annual_filed2025-03-12.pdf p.9, p.11, p.43; 4008_SACO/2025_Annual_filed2026-03-10.pdf p.45
+    refs:
+    - 4008-FY2024-REV
+    - 4008-FY2024-GP
+    - 4008-FY2024-OPINC
+    - 4008-FY2024-EBITDA_C
+    - 4008-FY2024-EBITDA_U
+    - 4008-FY2024-CFO
+    - 4008-FY2024-DEBT
+    - 4008-FY2024-NI_ATTR
+  - period: FY2025
+    driver: >-
+      Revenue rose 7.4% to SAR 1,067m: retail sales +7.9% to SAR 1,001m on 32 stores and wholesale to SAR 25.0m. Gross profit rose 14.3% to SAR
+      162m; gross margin 15.2%: we calculate sales of goods less the cost of goods sold at 42.0% of sales of goods (39.4%), partly offset by a
+      SAR 7.7m inventory provision (a SAR 5.6m release in FY2024) and higher depreciation in cost of revenue (SAR 44.6m against SAR 32.6m). Selling
+      expenses rose to SAR 34.3m and G&A to SAR 121m. EBITDA rose 54.5% to SAR 181m (EBITDA margin 17.0%) and our operating income to SAR 69.7m,
+      but both include the SAR 42.2m gain on selling the Al-Mashael warehouse (a line below the company's own operating income of SAR 27.5m),
+      a SAR 0.8m gain on disposals and a SAR 0.2m lease derecognition loss. Excluding them we calculate EBITDA rose 17.8% to SAR 138m. Finance
+      cost fell to SAR 23.7m and all bank debt was repaid from the SAR 140m sale proceeds and operating cash flow of SAR 90.8m. Profit was SAR
+      45.6m (a SAR 14.1m loss); net margin 4.3%; ROE 13.1%. Without the gain we calculate profit before zakat of SAR 3.8m.
+    source: 4008_SACO/2025_Annual_filed2026-03-10.pdf p.9, p.11, p.32, p.43-46
+    refs:
+    - 4008-FY2025-REV
+    - 4008-FY2025-GP
+    - 4008-FY2025-OPINC
+    - 4008-FY2025-EBITDA_C
+    - 4008-FY2025-EBITDA_U
+    - 4008-FY2025-FIN_COST
+    - 4008-FY2025-CFO
+    - 4008-FY2025-DEBT
+    - 4008-FY2025-NI_ATTR
+  - period: 9M2026
+    driver: >-
+      Revenue fell 11.3% to SAR 688m (third quarter -17.9%) with 32 stores in both periods; the interim gives no reason. Gross profit fell 21.2%
+      to SAR 95.6m; gross margin 13.9% (15.6%). Selling expenses fell to SAR 22.6m (SAR 24.4m) and G&A to SAR 80.6m (SAR 86.5m), but other income
+      fell to SAR 9.0m (SAR 16.4m) and credit losses were SAR 3.6m (a SAR 0.3m release). Our operating income was -SAR 2.3m against SAR 69.3m,
+      which held the SAR 42.2m warehouse gain; EBITDA fell 53.9% to SAR 69.0m; EBITDA margin 10.0% (19.3%). Excluding one-offs we calculate EBITDA
+      fell 35.6% from SAR 107m. Segment operating profit was SAR 3.2m in sales and services (SAR 21.0m) and -SAR 5.4m in logistics (SAR 6.1m).
+      Net loss SAR 15.5m (a SAR 49.5m profit); net margin -2.3%; ROE -5.8% (annualised). There is still no bank debt; SACO paid a SAR 8.9m dividend
+      and SAR 4.6m for its own shares.
+    source: 4008_SACO/2026_Q3_filed2026-11-12.pdf p.6, p.8-9, p.20-21
+    refs:
+    - 4008-9M2026-REV
+    - 4008-9M2025-REV
+    - 4008-9M2026-GP
+    - 4008-9M2026-OPINC
+    - 4008-9M2025-OPINC
+    - 4008-9M2026-EBITDA_C
+    - 4008-9M2025-EBITDA_U
+    - 4008-9M2026-NI_ATTR
+    - 4008-9M2026-DEBT
+  one_offs:
+  - item: Gain on lease modification (leases reassessed, terminated or modified)
+    period: FY2022
+    amount_sar_m: 6.185277
+    line: Operating loss (line not named; cash-flow adjustment)
+    source: 4008_SACO/2022_Annual_filed2023-03-26.pdf p.11
+    tax_nci: >-
+      No minority interests (Medscan is 100% owned) and the zakat effect is not disclosed: not determinable, profit kept as reported
+  - item: Loss on disposal of property and equipment (loss)
+    period: FY2022
+    amount_sar_m: 2.974567
+    line: Operating loss (cash-flow adjustment)
+    source: 4008_SACO/2022_Annual_filed2023-03-26.pdf p.11
+    tax_nci: >-
+      No minority interests (Medscan is 100% owned) and the zakat effect is not disclosed: not determinable, profit kept as reported
+  - item: Gain on lease modification / lease disposal (leases terminated or changed to variable payments)
+    period: FY2023
+    amount_sar_m: 13.950823
+    line: Operating loss (cash-flow adjustment "gain on lease modification")
+    source: 4008_SACO/2023_Annual_filed2024-03-12.pdf p.11, p.32
+    tax_nci: >-
+      No minority interests (Medscan is 100% owned) and the zakat effect is not disclosed: not determinable, profit kept as reported
+  - item: Loss on disposal of property and equipment (loss)
+    period: FY2023
+    amount_sar_m: 6.004496
+    line: Operating loss (cash-flow adjustment)
+    source: 4008_SACO/2023_Annual_filed2024-03-12.pdf p.11
+    tax_nci: >-
+      No minority interests (Medscan is 100% owned) and the zakat effect is not disclosed: not determinable, profit kept as reported
+  - item: Loss on disposal of property and equipment and intangible assets (loss)
+    period: FY2024
+    amount_sar_m: 0.153453
+    line: Operating income (cash-flow adjustment)
+    source: 4008_SACO/2024_Annual_filed2025-03-12.pdf p.11
+    tax_nci: >-
+      No minority interests (Medscan is 100% owned) and the zakat effect is not disclosed: not determinable, profit kept as reported
+  - item: Gain on sale of investment property (Al-Mashael warehouse, Riyadh), net
+    period: FY2025
+    amount_sar_m: 42.220856
+    line: Separate line below the company's operating income (inside ours)
+    source: 4008_SACO/2025_Annual_filed2026-03-10.pdf p.9, p.32
+    tax_nci: >-
+      No minority interests (Medscan is 100% owned) and the zakat effect is not disclosed: not determinable, profit kept as reported
+  - item: Gain on disposal of property and equipment and intangible assets
+    period: FY2025
+    amount_sar_m: 0.770153
+    line: Operating income (cash-flow adjustment)
+    source: 4008_SACO/2025_Annual_filed2026-03-10.pdf p.11
+    tax_nci: >-
+      No minority interests (Medscan is 100% owned) and the zakat effect is not disclosed: not determinable, profit kept as reported
+  - item: Loss on lease de-recognition (loss)
+    period: FY2025
+    amount_sar_m: 0.165473
+    line: Operating income (cash-flow adjustment)
+    source: 4008_SACO/2025_Annual_filed2026-03-10.pdf p.11
+    tax_nci: >-
+      No minority interests (Medscan is 100% owned) and the zakat effect is not disclosed: not determinable, profit kept as reported
+  - item: Gain on sale of investment property (Al-Mashael warehouse), net
+    period: 9M2025
+    amount_sar_m: 42.220856
+    line: Separate line below the company's operating profit (inside ours)
+    source: 4008_SACO/2026_Q3_filed2026-11-12.pdf p.6, p.8
+    tax_nci: >-
+      No minority interests (Medscan is 100% owned) and the zakat effect is not disclosed: not determinable, profit kept as reported
+  - item: Gain on disposal of property and equipment
+    period: 9M2025
+    amount_sar_m: 0.599524
+    line: Operating profit (cash-flow adjustment)
+    source: 4008_SACO/2026_Q3_filed2026-11-12.pdf p.8
+    tax_nci: >-
+      No minority interests (Medscan is 100% owned) and the zakat effect is not disclosed: not determinable, profit kept as reported
+  - item: Loss on lease de-recognition (loss)
+    period: 9M2025
+    amount_sar_m: 0.165473
+    line: Operating profit (cash-flow adjustment)
+    source: 4008_SACO/2026_Q3_filed2026-11-12.pdf p.8
+    tax_nci: >-
+      No minority interests (Medscan is 100% owned) and the zakat effect is not disclosed: not determinable, profit kept as reported
+  - item: Gain on disposal of property and equipment
+    period: 9M2026
+    amount_sar_m: 0.001299
+    line: Operating loss (cash-flow adjustment)
+    source: 4008_SACO/2026_Q3_filed2026-11-12.pdf p.8
+    tax_nci: >-
+      No minority interests (Medscan is 100% owned) and the zakat effect is not disclosed: not determinable, profit kept as reported
+developments:
+- date: '2022-05-15'
+  category: operations
+  text: >-
+    Terminated the lease of a Jeddah land plot partly owned by a related party (right-of-use asset and liability of SAR 136m each removed; SAR
+    6.4m of costs recoverable from the lessor, received in full by 2024). In April 2022 it also dropped renewal options on some leases, cutting
+    assets and liabilities by SAR 102m.
+  source: 4008_SACO/2022_Annual_filed2023-03-26.pdf p.32; 4008_SACO/2026_Q3_filed2026-11-12.pdf p.18
+- date: '2022'
+  category: operations
+  text: >-
+    Impaired loss-making stores: SAR 29.7m in FY2022 and SAR 8.2m in FY2023, printed above gross profit; no impairment in FY2024 or FY2025.
+  source: >-
+    4008_SACO/2022_Annual_filed2023-03-26.pdf p.9, p.33; 4008_SACO/2023_Annual_filed2024-03-12.pdf p.33; 4008_SACO/2025_Annual_filed2026-03-10.pdf
+    p.31
+- date: '2023-02-15'
+  category: operations
+  text: >-
+    Closed the Al-Aziziyah store in Riyadh; leased stores fell from 33 to 32 and have stayed at 32 since. In 2023 several leases were ended or
+    changed to variable payments (gain SAR 14.0m).
+  source: 4008_SACO/2022_Annual_filed2023-03-26.pdf p.56; 4008_SACO/2023_Annual_filed2024-03-12.pdf p.13, p.32
+- date: '2024-05-16'
+  category: financing
+  text: >-
+    The EGM transferred the SAR 24.5m statutory reserve to accumulated losses. SACO bought treasury shares for SAR 0.5m in 2023 and SAR 4.1m in
+    2024.
+  source: 4008_SACO/2025_Annual_filed2026-03-10.pdf p.12, p.43
+- date: '2025-07-14'
+  category: event
+  text: >-
+    Sold its Al-Mashael warehouse in Riyadh (an investment property moved from property and equipment in 2024) to a third party for SAR 140m,
+    for a SAR 42.2m gain, and repaid all bank borrowings (SAR 148m at end-2024) during 2025.
+  source: 4008_SACO/2025_Annual_filed2026-03-10.pdf p.9, p.11, p.32
+- date: '2026-01-13'
+  category: event
+  text: >-
+    Handed its 2.3% stake in ACE International Hardware Holdings back to AIH, setting the SAR 8.7m value against amounts owed to it.
+  source: 4008_SACO/2026_Q3_filed2026-11-12.pdf p.19
+- date: '2026-03-03'
+  category: financing
+  text: >-
+    The board approved a cash dividend of SAR 0.25 per share (SAR 9.0m), and on 5 March 2026 the EGM approved buying back 224,448 shares; 192,596
+    were bought in 9M 2026 for SAR 4.6m, bringing treasury shares to 318,148.
+  source: 4008_SACO/2026_Q3_filed2026-11-12.pdf p.8-9, p.21
+what_it_means:
+  improved: >-
+    Margins and the balance sheet. The gross margin rose from 5.9% in FY2022 to 15.2% in FY2025, EBITDA excluding one-offs rose from SAR 49.3m
+    to SAR 138m (we calculate), and bank debt was repaid in 2025, so net debt / EBITDA fell from 10.4x to 1.2x.
+  weakened: >-
+    Sales. FY2025 revenue (SAR 1,067m) is still 6.1% below FY2022 on one store fewer, and 9M 2026 revenue fell 11.3%, taking EBITDA down 53.9%
+    and the company back to a loss of SAR 15.5m.
+  why: >-
+    FY2022-FY2023 losses came from store impairments, large inventory provisions and shrinkage, and high lease costs. Impairments and inventory
+    charges then fell, lease interest fell from SAR 26.4m (FY2022) to SAR 16.8m (FY2025) after leases were ended or shortened, and we calculate
+    that the margin on goods sold rose from 37.1% to 42.0% of sales of goods. The FY2025 profit depended on the SAR 42.2m warehouse gain.
+  uncertain: >-
+    Why 9M 2026 sales fell is not explained; SACO gives no like-for-like sales, volumes or prices, so the split of growth between existing stores,
+    prices and mix is not determinable.
+confidence_overall: Medium
+data_notes:
+- >-
+  Gross profit is as printed: after the store impairment shown above gross profit (SAR 29.7m in FY2022, SAR 8.2m in FY2023), which we keep in
+  IMPAIR_CF outside EBITDA, and after depreciation of right-of-use assets and other assets inside cost of revenue (SAR 98.1m in FY2025). Before
+  the impairment we calculate a gross margin of 8.6% in FY2022 and 12.1% in FY2023 (5.9% and 11.2% as printed).
+- >-
+  Cash flow basis: FY2022 operating cash flow (SAR 206m) is on the old basis, with lease interest paid inside the SAR 75.4m payment of lease liabilities
+  in financing; lease interest expense was SAR 26.4m, and on the later basis we calculate operating cash flow of about SAR 180m. FY2023 operating
+  cash flow was restated from SAR 134m to SAR 115m in the FY2024 annual (note 36), which moved SAR 19.6m of lease interest paid to operating activities;
+  FY2024 and FY2025 include SAR 19.4m and SAR 16.8m.
+- >-
+  FY2025 total assets are kept as in the FY2025 annual (SAR 1,076m). The 2026 Q3 interim shows SAR 1,075m at 31 December 2025 because it nets
+  the fully provided SAR 0.97m due from Telal Jeddah (a related party) against its allowance; there is no profit effect.
+- >-
+  FY2023 re-presentation: the FY2024 annual moved other income (SAR 8.4m) above the operating line, so the company's FY2023 operating loss became
+  SAR 40.1m (SAR 48.5m first reported). Our operating income is built from profit before zakat and is unaffected. The 2026 Q3 interim also reclassified
+  some 9M 2025 comparatives (note 20) without changing revenue or profit.
+- >-
+  EBITDA excluding one-offs (we calculate): FY2022 SAR 49.3m (4.3% of revenue), FY2023 SAR 67.5m (7.3%), FY2024 SAR 117m (11.8%), FY2025 SAR 138m
+  (13.0%), 9M 2025 SAR 107m (13.8%), 9M 2026 SAR 69.0m (10.0%). Removed: lease modification and derecognition results, disposal results on property
+  and equipment, and the FY2025 warehouse gain. Excluding one-offs our operating income was SAR 26.9m in FY2025 (reported SAR 69.7m). Net profit
+  is not adjusted because the zakat effect is not disclosed.
+- >-
+  Warehouse gain: the income statement and note 7 show a net gain of SAR 42.2m; the cash flow adds back SAR 47.4m, which equals the SAR 140m proceeds
+  less the SAR 93.0m carrying amount. The SAR 5.2m difference is not explained (probably selling costs netted in the income-statement figure);
+  the one-off uses SAR 42.2m.
+- >-
+  Inventory charges are kept in EBITDA (not one-offs): net charge in cost of revenue SAR 43.9m in FY2022 (allowance SAR 38.5m, shrinkage SAR 5.4m),
+  net credit SAR 10.6m in FY2023 (allowance release SAR 45.0m against SAR 34.4m of shrinkage written off), release SAR 5.6m in FY2024, charge
+  SAR 7.7m in FY2025, SAR 5.2m in 9M 2026 (SAR 5.9m). Without them we calculate EBITDA of SAR 96.4m in FY2022 and SAR 64.8m in FY2023. The FY2022
+  rent concession (SAR 2.3m) is kept as normal operations.
+- >-
+  Rent outside IFRS 16 is material (above 5% of EBITDA): short-term and variable lease costs in cost of revenue were SAR 14.3m (FY2022), SAR 6.4m
+  (FY2023), SAR 23.4m (FY2024) and SAR 19.6m (FY2025; FY2024-FY2025 include utilities), plus rent in G&A of SAR 7.1m, SAR 2.2m, SAR 1.8m and SAR
+  2.6m. Several leases were moved to variable payments in 2023, so SACO's EBITDA is after this rent and not like-for-like with peers whose leases
+  are all capitalised.
+- >-
+  Expected credit losses stay in operating income: a SAR 3.2m release in FY2022, charges of SAR 2.0m in FY2023 and FY2024, a SAR 0.6m release
+  in FY2025, and a SAR 3.6m charge in 9M 2026 (a SAR 0.3m release in 9M 2025).
+- >-
+  FIN_INC is blank: SACO prints no interest income line. Other income (SAR 8.4m-22.4m a year) is not analysed in the notes and is kept in operating
+  income. Finance cost includes bank charges (SAR 1.8m in FY2025).
+- >-
+  Medscan goodwill of SAR 22.4m is tested each year (a key audit matter); there was no impairment in FY2024 or FY2025. KPMG's opinions for FY2022-FY2025
+  and its 2025 and 2026 interim review conclusions are unmodified, with no emphasis of matter; the FY2022 report notes that FY2021 was audited
+  by another auditor.
+- >-
+  The primary statements are scanned pages in every SACO filing (FY2022-FY2024 annuals: balance sheet, income statement, equity and cash flow;
+  FY2025 annual: balance sheet and cash flow; 2025 and 2026 Q3 interims: all statements); figures were read from the OCR text and checked against
+  printed totals and the text-layer notes.

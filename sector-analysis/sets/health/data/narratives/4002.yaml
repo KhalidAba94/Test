@@ -1,0 +1,385 @@
+ticker: '4002'
+headline: Mouwasat's revenue rose from SAR 2,334m in FY2022 to SAR 3,223m in FY2025 (11.4% a year) and by 9.8% to SAR 2,567m in 9M 2026, all earned
+  in Saudi Arabia and 85% from medical services (we calculate). Calculated EBITDA rose from SAR 861m to SAR 1,125m, but the EBITDA margin slipped
+  from 36.9% to 34.9%, and to 33.1% in 9M 2026, while large expected credit losses (a SAR 117m charge in FY2023, a SAR 9.8m release in FY2025)
+  moved profit between years. New hospitals took capital spending, including advances to contractors, to SAR 805m in 9M 2026, so free cash flow
+  was SAR -151m and net debt rose to SAR 861m.
+lfl_basis:
+  definition_used: 'Standard bridge on reported IFRS revenue, each year taken from the latest filing that presents it. No bridge step changes
+    revenue. The only acquisition, Jeddah Doctors Company (JDC: 51%, SR 102m, consolidated from 1 October 2022), had no revenue in FY2022-FY2025
+    because its hospital is under construction, so the FY2023/FY2022 perimeter step is zero (disclosed). Modawaa and Rieaya (2024) was set up
+    with Al Dawaa, not acquired, and earned SR 0.03m in FY2025; the 50% associate AMPC, sold in 2024, was equity-accounted. All revenue is generated
+    in Saudi Arabia, so there is no FX or hyperinflation step. The re-presentations of FY2022, FY2024 and 9M2025 moved costs, not revenue. New
+    capacity is not determinable: the Madinah hospital (from 1 July 2022) and the Yanbu hospital (from 1 February 2026) opened in the period,
+    but revenue by hospital, beds and visits are not printed.'
+  perimeter_changes:
+  - event: Jeddah Doctors Company (51%) acquired for SR 102m; hospital under construction
+    date: '2022-10-01'
+    effect: perimeter step 0 for FY2023/FY2022 (JDC revenue nil, disclosed)
+    source: 4002_MOUWASAT/2023_Annual_filed2024-03-28.pdf p.43, p.59
+  - event: Modawaa and Rieaya Medical Company set up with Al Dawaa Medical Services (51/49), capital SR 1m; operations had not started by end-2024
+    date: '2024-06-06'
+    effect: new subsidiary, not acquired; revenue SR 0.03m in FY2025
+    source: 4002_MOUWASAT/2024_Annual_filed2025-03-11.pdf p.13; 4002_MOUWASAT/2025_Annual_filed2026-03-26.pdf p.12, p.42
+  - event: Exit from the 50% associate AMPC (held for sale from 31 December 2023; settled for SR 8.3m in 2024)
+    date: '2024'
+    effect: equity-accounted, no revenue effect
+    source: 4002_MOUWASAT/2025_Annual_filed2026-03-26.pdf p.39
+  capacity_changes:
+  - event: Madinah hospital started actual operation after Ministry of Health approval
+    date: '2022-07-01'
+    effect: full year in FY2023 against six months in FY2022; revenue not given
+    source: 4002_MOUWASAT/2022_Annual_filed2023-03-28.pdf p.35
+  - event: Yanbu hospital started operations; SR 407.9m moved from construction work in progress
+    date: '2026-02-01'
+    effect: in 9M2026 for eight months; revenue not given
+    source: 4002_MOUWASAT/2026_Q3_filed2026-11-05.pdf p.15
+  - event: Leases of land in Jubail for a hospital (a polyclinic in the 2026 Q3 interim) and of a building in Khobar for a clinic; Jubail staff
+      accommodation (SR 49.0m) completed in 2024
+    date: 2024-2025
+    effect: indicator only; revenue effect not disclosed
+    source: 4002_MOUWASAT/2025_Annual_filed2026-03-26.pdf p.37; 4002_MOUWASAT/2024_Annual_filed2025-03-11.pdf p.37
+  - event: JDC hospital in Jeddah under construction (JDC non-current assets SR 508m at end-2025)
+    date: FY2022-9M2026
+    effect: no revenue yet
+    source: 4002_MOUWASAT/2025_Annual_filed2026-03-26.pdf p.42
+  fx_exposure: None. All revenue is generated in Saudi Arabia and all subsidiaries (EMS, JDC, Modawaa) are Saudi companies reporting in riyals.
+  price_volume_support: 'Partial. Revenue is split into medical services and pharmaceuticals, and the medical services transferred over time are
+    given; there are no beds, admissions, visits, occupancy, tariffs or revenue per patient. Retrospective volume discounts accrued for insurers
+    and other payers, which reduce revenue, are given: SAR 74.1m (FY2022), SAR 103m (FY2023), SAR 156m (FY2024) and SAR 251m (FY2025).'
+  confidence: 'Medium-High: no perimeter, FX or accounting step changes revenue; the revenue of the new hospitals cannot be separated.'
+  uncertain: The revenue of the Madinah and Yanbu hospitals, and how much of the growth is price, mix or volume.
+price_volume:
+- period: FY2023 vs FY2022
+  text: Revenue rose SAR 371m (+15.9%) to SAR 2,706m. The company reports medical services revenue of SAR 2,313m (SAR 2,014m, +14.8%) and pharmaceutical
+    sales of SAR 393m (SAR 320m, +22.9%). Medical services transferred over time rose to SAR 1,066m (SAR 987m). FY2023 holds a full year of the
+    Madinah hospital, which started operating on 1 July 2022. Volume discounts accrued for insurers, which reduce revenue, rose to SAR 103m (SAR
+    74.1m). No volumes or prices are given.
+  basis: disclosed (revenue split); price/volume split not determinable
+  confidence: High for the amounts
+  source: 4002_MOUWASAT/2023_Annual_filed2024-03-28.pdf p.9, p.35, p.49-50; 4002_MOUWASAT/2022_Annual_filed2023-03-28.pdf p.35
+  refs:
+  - 4002-FY2023-REV
+  - 4002-FY2022-REV
+- period: FY2024 vs FY2023
+  text: Revenue rose SAR 174m (+6.4%) to SAR 2,879m. Medical services rose 5.0% to SAR 2,428m and pharmaceutical sales 14.8% to SAR 451m. Medical
+    services transferred over time rose to SAR 1,151m (SAR 1,066m) and volume discounts accrued, which reduce revenue, to SAR 156m (SAR 103m).
+    The filings report no hospital opening in 2024, and no volumes or prices are given.
+  basis: disclosed (revenue split)
+  confidence: High for the amounts
+  source: 4002_MOUWASAT/2025_Annual_filed2026-03-26.pdf p.34, p.48; 4002_MOUWASAT/2023_Annual_filed2024-03-28.pdf p.35
+  refs:
+  - 4002-FY2024-REV
+  - 4002-FY2023-REV
+- period: FY2025 vs FY2024
+  text: Revenue rose SAR 343m (+11.9%) to SAR 3,223m. Medical services rose 12.7% to SAR 2,736m and pharmaceutical sales 7.9% to SAR 487m. Medical
+    services transferred over time rose 20.2% to SAR 1,383m (SAR 1,151m). Volume discounts accrued, which reduce revenue, rose to SAR 251m (SAR
+    156m). The filings report no hospital opening in 2025, and no volumes or prices are given.
+  basis: disclosed (revenue split)
+  confidence: High for the amounts
+  source: 4002_MOUWASAT/2025_Annual_filed2026-03-26.pdf p.34, p.48
+  refs:
+  - 4002-FY2025-REV
+  - 4002-FY2024-REV
+- period: 9M2026 vs 9M2025
+  text: Revenue rose SAR 229m (+9.8%) to SAR 2,567m. Medical services rose 10.9% to SAR 2,204m and pharmaceutical sales 3.7% to SAR 363m. Medical
+    services transferred over time rose 14.4% to SAR 1,143m (SAR 999m). The Yanbu hospital started operations on 1 February 2026; its revenue
+    is not given.
+  basis: disclosed (revenue split)
+  confidence: High for the amounts
+  source: 4002_MOUWASAT/2026_Q3_filed2026-11-05.pdf p.15, p.19, p.22
+  refs:
+  - 4002-9M2026-REV
+  - 4002-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: 'Revenue rose 15.9% and gross profit 19.2% to SAR 1,313m; gross margin 48.5% (47.2%). The medical services segment''s gross profit
+      was 52.0% of its revenue (50.4%) and pharmaceuticals 28.1% (27.2%), we calculate. The expected credit loss charge rose to SAR 117m (SAR
+      18.3m), with write-offs of SAR 26.3m, while 95% of receivables were due from government and insurance entities; the filing gives no reason
+      for the higher charge. General and administrative expenses rose to SAR 337m (SAR 319m). We calculate operating income rose 12.5% to SAR
+      757m, operating margin 28.0%, and calculated EBITDA rose 13.8% to SAR 980m, EBITDA margin 36.2%; without the credit-loss charges we calculate
+      EBITDA rose 24.8% to SAR 1,098m. One-offs were small (SAR 0.7m of disposal and lease-modification gains). Finance cost doubled to SAR 46.5m
+      (SAR 22.9m): interest on Islamic loans was SAR 45.0m (SAR 21.4m), and borrowing costs capitalised fell to SAR 4.5m (SAR 9.5m) after the
+      Madinah hospital opened in July 2022. Attributable profit rose 9.7% to SAR 658m; net margin 24.3%; ROE 21.2%. Operating cash flow rose 15.1%
+      to SAR 814m although receivables absorbed SAR 233m; capital spending was SAR 502m, including SAR 216m of advances to contractors, so free
+      cash flow fell 8.6% to SAR 312m.'
+    source: 4002_MOUWASAT/2023_Annual_filed2024-03-28.pdf p.9 (income statement), p.11-12 (cash flow), p.35 (segments), p.37, p.40-41, p.51; 4002_MOUWASAT/2024_Annual_filed2025-03-11.pdf
+      p.11
+    refs:
+    - 4002-FY2023-REV
+    - 4002-FY2023-GP
+    - 4002-FY2022-GP
+    - 4002-FY2023-OPINC
+    - 4002-FY2023-EBITDA_C
+    - 4002-FY2023-EBITDA_U
+    - 4002-FY2023-FIN_COST
+    - 4002-FY2022-FIN_COST
+    - 4002-FY2023-NI_ATTR
+    - 4002-FY2023-CFO
+    - 4002-FY2023-CAPEX
+    - 4002-FY2023-FCF
+  - period: FY2024
+    driver: 'Revenue rose 6.4% but gross profit fell 5.8% to SAR 1,237m; gross margin 42.9% (48.5%). Part of the fall is presentation: the FY2025
+      annual moved SAR 52.3m of FY2024 employee costs from G&A into cost of operations but did not re-present FY2023; on the basis first reported,
+      FY2024 gross profit was SAR 1,289m, down 1.8% (we calculate). The medical services segment''s gross profit was 45.1% of its revenue (52.0%)
+      and pharmaceuticals 31.4% (28.1%). The credit-loss charge was SAR 78.4m (SAR 117m), with write-offs of SAR 149m; the filing gives no reason.
+      Other income was SAR 18.9m (SAR 8.7m), including a SAR 10.2m dividend from the associate AMPC before its sale, matched by a SAR 10.2m impairment
+      (excluded from EBITDA) and a SAR 0.5m loss on the sale. We calculate operating income fell 4.3% to SAR 724m, operating margin 25.2%, and
+      calculated EBITDA fell 0.8% to SAR 972m, EBITDA margin 33.8%; without the credit-loss charges we calculate EBITDA fell 4.3% to SAR 1,051m.
+      Finance cost fell to SAR 30.5m (SAR 46.5m), with SAR 20.4m of borrowing costs capitalised. Attributable profit fell 1.8% to SAR 646m; net
+      margin 22.4%; ROE 18.9%. Operating cash flow rose 54.4% to SAR 1,256m as receivables fell by SAR 149m (they absorbed SAR 233m in FY2023);
+      capital spending was SAR 514m (advances SAR 78.9m), so free cash flow rose to SAR 742m and net debt fell to SAR 250m.'
+    source: 4002_MOUWASAT/2025_Annual_filed2026-03-26.pdf p.8 (income statement), p.10-11 (cash flow), p.34, p.36, p.39-40, p.49, p.57; 4002_MOUWASAT/2024_Annual_filed2025-03-11.pdf
+      p.9, p.11
+    refs:
+    - 4002-FY2024-REV
+    - 4002-FY2024-GP
+    - 4002-FY2024-COGS
+    - 4002-FY2024-OPINC
+    - 4002-FY2024-EBITDA_C
+    - 4002-FY2024-EBITDA_U
+    - 4002-FY2024-IMPAIR_CF
+    - 4002-FY2024-FIN_COST
+    - 4002-FY2024-NI_ATTR
+    - 4002-FY2024-CFO
+    - 4002-FY2024-CAPEX
+    - 4002-FY2024-FCF
+    - 4002-FY2024-NET_DEBT
+  - period: FY2025
+    driver: Revenue rose 11.9% and gross profit 10.1% to SAR 1,361m; gross margin 42.2% (42.9%), both years on the re-presented basis. The medical
+      services segment's gross profit was 44.2% of its revenue (45.1%) and pharmaceuticals 31.5% (31.4%). Employee costs in cost of operations
+      rose to SAR 742m (SAR 658m). Expected credit losses were a release of SAR 9.8m against a SAR 78.4m charge, after SAR 32.8m of write-offs;
+      the filing gives no reason. General and administrative expenses rose to SAR 446m (SAR 393m), including a NPHIES portal fee accrual of SAR
+      29.6m (SAR 8.9m) and management bonus of SAR 40.4m (SAR 27.7m). We calculate operating income rose 21.5% to SAR 880m, operating margin 27.3%,
+      and calculated EBITDA rose 15.7% to SAR 1,125m, EBITDA margin 34.9%; without the credit-loss release and charge we calculate EBITDA rose
+      6.1% to SAR 1,115m. One-offs were SAR 2.3m of gains (disposals and a sub-lease). Finance cost fell to SAR 19.6m (SAR 30.5m), with SAR 35.3m
+      of borrowing costs capitalised, and interest on term deposits rose to SAR 22.4m (SAR 12.0m). Zakat fell to SAR 31.1m (SAR 36.2m), including
+      a SAR 3.9m credit for prior years. Attributable profit rose 27.3% to SAR 822m; net margin 25.5%; ROE 22.4%. Operating cash flow fell 6.3%
+      to SAR 1,178m; capital spending rose 53.8% to SAR 791m, including SAR 364m of advances to contractors, so free cash flow fell 47.9% to SAR
+      387m. Net debt rose to SAR 492m after SAR 600m of dividends.
+    source: 4002_MOUWASAT/2025_Annual_filed2026-03-26.pdf p.8 (income statement), p.10-11 (cash flow), p.34, p.36, p.40, p.47-49
+    refs:
+    - 4002-FY2025-REV
+    - 4002-FY2025-GP
+    - 4002-FY2025-COGS
+    - 4002-FY2025-OPINC
+    - 4002-FY2025-EBITDA_C
+    - 4002-FY2025-EBITDA_U
+    - 4002-FY2024-EBITDA_U
+    - 4002-FY2025-FIN_COST
+    - 4002-FY2025-FIN_INC
+    - 4002-FY2025-ZAKAT_TAX
+    - 4002-FY2025-NI_ATTR
+    - 4002-FY2025-CFO
+    - 4002-FY2025-CAPEX
+    - 4002-FY2025-FCF
+    - 4002-FY2025-NET_DEBT
+  - period: 9M2026
+    driver: Revenue rose 9.8% and gross profit 6.1% to SAR 1,043m; gross margin 40.6% (42.1%), against 9M2025 as re-presented in the 2026 Q3 interim
+      (SAR 43.8m of employee costs moved into cost of operations). The medical services segment's gross profit was 42.0% of its revenue (43.9%)
+      and pharmaceuticals 32.3% (31.5%). The Yanbu hospital opened on 1 February 2026. Expected credit losses were a charge of SAR 17.0m against
+      a release of SAR 15.7m; the filing gives no reason. Other income included a SAR 20.6m gain on disposal of property and equipment (one-off;
+      the assets are not described). We calculate operating income rose 1.6% to SAR 639m, operating margin 24.9%, and calculated EBITDA rose 4.4%
+      to SAR 850m, EBITDA margin 33.1%; excluding one-offs we calculate EBITDA rose 2.1% to SAR 830m, and without the credit-loss charge and release
+      it rose 8.6% to SAR 867m. Finance cost was SAR 16.6m (SAR 15.7m) after SAR 30.6m of borrowing costs capitalised (SAR 24.1m); interest on
+      term deposits fell to SAR 9.5m (SAR 17.0m). Zakat fell to SAR 9.5m (SAR 23.6m) after a SAR 8.1m reversal of prior-year provisions. Attributable
+      profit rose 2.9% to SAR 600m; net margin 23.4%. Operating cash flow fell 19.7% to SAR 654m as receivables absorbed SAR 147m (an inflow of
+      SAR 102m in 9M2025); capital spending rose 27.3% to SAR 805m, including SAR 353m of advances to contractors, so free cash flow was SAR -151m
+      (SAR 182m). Debt rose to SAR 1,187m and net debt to SAR 861m.
+    source: 4002_MOUWASAT/2026_Q3_filed2026-11-05.pdf p.6 (income statement), p.9-10 (cash flow), p.14-16, p.18, p.22, p.24
+    refs:
+    - 4002-9M2026-REV
+    - 4002-9M2026-GP
+    - 4002-9M2025-GP
+    - 4002-9M2026-OPINC
+    - 4002-9M2026-EBITDA_C
+    - 4002-9M2026-EBITDA_U
+    - 4002-9M2026-FIN_COST
+    - 4002-9M2026-FIN_INC
+    - 4002-9M2026-ZAKAT_TAX
+    - 4002-9M2026-NI_ATTR
+    - 4002-9M2026-CFO
+    - 4002-9M2026-CAPEX
+    - 4002-9M2026-FCF
+    - 4002-9M2026-DEBT
+    - 4002-9M2026-NET_DEBT
+  one_offs:
+  - item: Gain on disposal of property and equipment
+    period: FY2022
+    amount_sar_m: 0.238
+    line: Other income
+    source: 4002_MOUWASAT/2022_Annual_filed2023-03-28.pdf p.10
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported.'
+  - item: Gain on disposal of property and equipment
+    period: FY2023
+    amount_sar_m: 0.293
+    line: Other income
+    source: 4002_MOUWASAT/2023_Annual_filed2024-03-28.pdf p.11
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported.'
+  - item: Gain on modification of leases
+    period: FY2023
+    amount_sar_m: 0.394
+    line: Other income
+    source: 4002_MOUWASAT/2023_Annual_filed2024-03-28.pdf p.11
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported.'
+  - item: Gain on disposal of property and equipment
+    period: FY2024
+    amount_sar_m: 1.183
+    line: Other income (note 31)
+    source: 4002_MOUWASAT/2025_Annual_filed2026-03-26.pdf p.10, p.49
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported.'
+  - item: Loss on sale of the investment in AMPC (associate held for sale)
+    period: FY2024
+    amount_sar_m: -0.481
+    line: Other expenses
+    source: 4002_MOUWASAT/2025_Annual_filed2026-03-26.pdf p.8, p.10, p.39
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported.'
+  - item: Gain on disposal of property and equipment
+    period: FY2025
+    amount_sar_m: 1.528
+    line: Other income (note 31)
+    source: 4002_MOUWASAT/2025_Annual_filed2026-03-26.pdf p.10, p.49
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported.'
+  - item: Gain on derecognition of the right-of-use asset for the sub-lease of the Madinah building
+    period: FY2025
+    amount_sar_m: 0.78
+    line: Other income
+    source: 4002_MOUWASAT/2025_Annual_filed2026-03-26.pdf p.10, p.38
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported.'
+  - item: Gain on disposal of property and equipment
+    period: 9M2025
+    amount_sar_m: 1.314
+    line: Other income
+    source: 4002_MOUWASAT/2026_Q3_filed2026-11-05.pdf p.9
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported.'
+  - item: Gain on derecognition of the right-of-use asset for sub-lease
+    period: 9M2025
+    amount_sar_m: 0.78
+    line: Other income
+    source: 4002_MOUWASAT/2026_Q3_filed2026-11-05.pdf p.9
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported.'
+  - item: Gain on disposal of property and equipment (assets not described; proceeds SAR 51.3m)
+    period: 9M2026
+    amount_sar_m: 20.601
+    line: Other income
+    source: 4002_MOUWASAT/2026_Q3_filed2026-11-05.pdf p.9, p.14
+    tax_nci: 'Zakat effect and minority share not disclosed: not determinable, profit kept as reported.'
+developments:
+- date: '2022-07-01'
+  category: capacity
+  text: The new Madinah hospital started actual operation after final Ministry of Health approval on 15 June 2022.
+  source: 4002_MOUWASAT/2022_Annual_filed2023-03-28.pdf p.35
+- date: '2022-10-01'
+  category: M&A
+  text: Mouwasat took control of 51% of Jeddah Doctors Company for SR 102m; JDC's hospital in Jeddah is under construction. The excess over net
+    assets (SR 43.1m) was first booked as goodwill and moved to property and equipment in the FY2023 annual. JDC had no revenue to FY2025.
+  source: 4002_MOUWASAT/2023_Annual_filed2024-03-28.pdf p.43, p.59
+- date: '2023-08-07'
+  category: financing
+  text: A 1-for-1 bonus issue capitalised SR 1bn of retained earnings, doubling share capital to SR 2bn.
+  source: 4002_MOUWASAT/2023_Annual_filed2024-03-28.pdf p.42
+- date: '2024'
+  category: M&A
+  text: Mouwasat exited its 50% associate AMPC (eye and ENT clinics) for SR 8.3m, after a SR 10.2m dividend; its Dammam hospital took over the
+    services through the Mouwasat Eye Centre from 1 February 2024.
+  source: 4002_MOUWASAT/2025_Annual_filed2026-03-26.pdf p.39
+- date: '2024-06-06'
+  category: strategy
+  text: Modawaa and Rieaya Medical Company, for medical clinics, is held 51% by Mouwasat and 49% by Al Dawaa Medical Services (listed in the Consumer
+    Staples sector). Mouwasat controls and consolidates it as a subsidiary with a 49% non-controlling interest; capital SR 1m plus SR 10m added
+    in 2025; operations had not started by end-2024. It recorded revenue of SR 0.03m and a loss of SR 3.5m in FY2025.
+  source: 4002_MOUWASAT/2024_Annual_filed2025-03-11.pdf p.13; 4002_MOUWASAT/2025_Annual_filed2026-03-26.pdf p.12, p.42
+- date: '2025'
+  category: capacity
+  text: New leases of land in Jubail for a hospital (20-30 years) and of a building in Khobar for a clinic (10 years); the Madinah hospital building
+    lease was extended by five years to 2035.
+  source: 4002_MOUWASAT/2025_Annual_filed2026-03-26.pdf p.37
+- date: '2026-02-01'
+  category: capacity
+  text: The Yanbu hospital started operations; SR 407.9m was transferred from construction work in progress.
+  source: 4002_MOUWASAT/2026_Q3_filed2026-11-05.pdf p.15
+- date: '2026'
+  category: event
+  text: 'After 30 September 2026, a JDC shareholder filed a lawsuit asking the court to order Mouwasat to take over its 32.42% stake in JDC for
+    SR 335.4m. No provision is made: management and external counsel do not consider it probable that the claim succeeds.'
+  source: 4002_MOUWASAT/2026_Q3_filed2026-11-05.pdf p.24
+- date: '2026-10-05'
+  category: financing
+  text: The board declared SR 200m (SR 1 per share) for the first half of 2026. Dividends paid were SAR 275m (FY2022), SAR 300m (FY2023), SAR
+    350m (FY2024), SAR 600m (FY2025) and SAR 225m (9M 2026).
+  source: 4002_MOUWASAT/2026_Q3_filed2026-11-05.pdf p.10, p.21; 4002_MOUWASAT/2025_Annual_filed2026-03-26.pdf p.11; 4002_MOUWASAT/2023_Annual_filed2024-03-28.pdf
+    p.12
+what_it_means:
+  improved: Revenue grew every year (11.4% a year from FY2022 to FY2025; +9.8% in 9M 2026) and calculated EBITDA reached SAR 1,125m in FY2025
+    (+15.7%), helped by a SAR 9.8m credit-loss release after charges of SAR 117m and SAR 78.4m in FY2023-FY2024. Operating cash flow was above
+    SAR 1.1bn in both FY2024 and FY2025.
+  weakened: The gross margin fell from 48.5% in FY2023 to 42.2% in FY2025 and 40.6% in 9M 2026 (part of the FY2024 step is the re-presentation
+    of employee costs), and the EBITDA margin from 36.9% (FY2022) to 33.1% (9M 2026). Capital spending on new hospitals, including advances to
+    contractors, rose to SAR 805m in 9M 2026, free cash flow turned negative (SAR -151m) and net debt rose to SAR 861m.
+  why: The filings give no reasons for the margin trend or for the size of the credit-loss charges and release. They show employee costs in cost
+    of operations of SAR 742m in FY2025 (SAR 658m), volume discounts accrued for insurers, which reduce revenue, rising from SAR 74.1m (FY2022)
+    to SAR 251m (FY2025), 96.3% of receivables due from government and insurance entities, and a new hospital (Yanbu) opened in February 2026
+    while SAR 30.6m of borrowing costs were still capitalised in 9M 2026.
+  uncertain: The revenue and margins of the new hospitals (Yanbu opened; Jeddah under construction); the outcome of the lawsuit over 32.42% of
+    JDC (SR 335.4m); and how credit losses on government and insurer receivables develop.
+confidence_overall: Medium-High
+data_notes:
+- Mouwasat XBRL files hold the year before their label; every FY2025, 9M2025 and 9M2026 figure was read from the PDFs and cited to them
+  to the PDF that presents each period.
+- 'Corrections from the PDFs: DEBT FY2021-FY2024 (the XBRL held only the current portion, e.g. FY2024 SAR 173.6m to SAR 738.4m, FY2025
+  annual p.7, p.44); DA_CF FY2022-FY2024 (right-of-use depreciation added); CAPEX FY2022-FY2024 (intangibles added; FY2022 also merges the PP&E
+  and work-in-progress lines); attributable profit FY2023 (SAR 688.4m to SAR 657.7m) and FY2024 (SAR 669.6m to SAR 645.8m), where the XBRL had
+  tagged profit including minorities (FY2024 annual p.9; FY2025 annual p.8).'
+- 'FY2022 is taken as re-presented in the FY2023 annual (note 40, p.60; first reported in the FY2022 annual p.8): cost of revenue SAR 1,235.2m
+  to SAR 1,232.5m and gross profit SAR 1,098.9m to SAR 1,101.6m (gross margin 47.1% to 47.2%); other income fell from SAR 10.2m to SAR 7.0m as
+  SAR 0.6m of deposit interest moved to finance income and, we calculate, SAR 2.6m was netted in cost of operations; the SAR 18.3m credit-loss
+  charge moved from selling expenses to its own line; operating profit is now after other income (SAR 672.7m; SAR 663.1m before other income as
+  first reported). Profit unchanged.'
+- The JDC purchase price allocation in the FY2023 annual (note 38, p.59) moved the SR 43.05m excess consideration from goodwill to property and
+  equipment; FY2022 total assets unchanged.
+- 'Basis break in gross profit: the FY2025 annual (note 38, p.57) moved SAR 52.3m of FY2024 employee costs from G&A to cost of operations (and
+  SAR 69.2m from selling to G&A), so FY2024 gross profit is SAR 1,236.7m (SAR 1,289.0m first reported, FY2024 annual p.9) and the gross margin
+  42.9% (44.8%). FY2023 was not re-presented, so FY2024/FY2023 gross profit compares different bases: on the first-reported basis the gross margin
+  went from 48.5% to 44.8% (we calculate). Operating profit and profit unchanged.'
+- '9M2025 is taken as re-presented in the 2026 Q3 interim (note 18, p.24): SAR 43.8m of employee costs moved from G&A to cost of operations, so
+  9M2025 gross profit is SAR 983.4m (SAR 1,027.2m in the 2025 Q3 interim, p.6) and the gross margin 42.1% (43.9%); 9M2026 growth is against the
+  re-presented figure. Profit unchanged. No restated figure needed a reason file (no restated_4002 list).'
+- 'CAPEX includes advances to contractors and suppliers for hospital projects and medical equipment, printed on their own investing line: SAR
+  67.8m (FY2022), SAR 216m (FY2023), SAR 78.9m (FY2024), SAR 364m (FY2025), SAR 215m (9M2025), SAR 353m (9M2026). Without them we calculate CAPEX
+  of SAR 299m, SAR 287m, SAR 436m, SAR 427m, SAR 418m and SAR 452m, and free cash flow of SAR 409m, SAR 527m, SAR 821m, SAR 750m, SAR 397m and
+  SAR 202m (9M2026 against SAR -151m with them). Transfers from advances into PP&E (non-cash, not counted) were SAR 110m, SAR 172m, SAR 243m and
+  SAR 251m in FY2022-FY2025.'
+- 'Hospitals and construction: the Madinah hospital opened on 1 July 2022 (FY2022 annual p.35) and the Yanbu hospital on 1 February 2026 (SAR
+  407.9m moved from construction work in progress; 2026 Q3 p.15); the JDC hospital in Jeddah is under construction (JDC non-current assets SAR
+  508m at end-2025; JDC investing outflows SAR 192m in FY2025). Construction work in progress: SAR 148.5m (2022), SAR 312m (2023), SAR 571m (2024),
+  SAR 989m (2025), SAR 759m (30 September 2026). Beds and expected opening dates are not printed. Borrowing costs capitalised (they reduce the
+  printed finance cost; FIN_COST is as printed): SAR 9.5m (FY2022), SAR 4.5m (FY2023), SAR 20.4m (FY2024), SAR 35.3m (FY2025), SAR 24.1m (9M2025),
+  SAR 30.6m (9M2026) (FY2023 annual p.37; FY2025 annual p.36; 2026 Q3 p.14). Capital commitments: SAR 364m (2022), SAR 484m (2023), SAR 343m (2024),
+  SAR 239m (2025), SAR 371m (30 September 2026); letters of credit SAR 94.4m (2025) and SAR 51.4m (30 September 2026) (FY2023 annual p.52; FY2025
+  annual p.51; 2026 Q3 p.21).'
+- 'Expected credit losses on receivables (96.3% due from government and insurance entities at end-2025) stay in operating income: charge SAR 18.3m
+  (FY2022), SAR 117m (FY2023), SAR 78.4m (FY2024), release SAR 9.8m (FY2025), release SAR 15.7m (9M2025), charge SAR 17.0m (9M2026); write-offs
+  SAR 3.3m, SAR 26.3m, SAR 149m, SAR 32.8m, SAR 32.8m and SAR 0.4m. Without them we calculate EBITDA of SAR 880m (FY2022), SAR 1,098m (FY2023,
+  +24.8% against +13.8% calculated), SAR 1,051m (FY2024, -4.3% against -0.8%), SAR 1,115m (FY2025, +6.1% against +15.7%), SAR 799m (9M2025) and
+  SAR 867m (9M2026, +8.6% against +4.4%).'
+- 'Alternative view on AMPC (FY2024): the SAR 10.2m dividend from the associate held for sale is in other income and so in calculated EBITDA (dividends
+  are not one-offs), while the matching SAR 10.2m impairment on remeasurement is excluded through impairments. Excluding the dividend we calculate
+  FY2024 EBITDA of SAR 962m (-1.8% against FY2023, instead of -0.8%), and FY2025 growth of +16.9% instead of +15.7% (FY2025 annual p.10, p.39,
+  p.49).'
+- Operating cash flow is after finance cost paid (SAR 28.0m FY2022, SAR 50.9m FY2023, SAR 48.9m FY2024, SAR 51.7m FY2025, SAR 37.4m 9M2025, SAR
+  44.2m 9M2026), the same basis in every period. Finance cost is interest on Islamic loans plus lease interest; finance income is interest on
+  term deposits only.
+- 'Lease payments (principal and interest, in financing): SAR 4.3m (FY2022), SAR 3.2m (FY2023), SAR 4.3m (FY2024), SAR 4.1m (FY2025), SAR 4.1m
+  (9M2025) and SAR 14.5m (9M2026), all below 5% of operating cash flow, so free cash flow after leases is not shown separately. Lease liabilities
+  rose to SAR 68.6m at 30 September 2026 (SAR 41.4m at end-2025) with the new Jubail, Khobar and staff-accommodation leases.'
+- DEBT includes the interest-free Ministry of Finance loans (facility SR 147.3m; SAR 63.6m at end-2025, SAR 58.3m at 30 September 2026). Unused
+  bank facilities were SR 820m of SR 2,490m at end-2025 and SR 332m of SR 2,206m at 30 September 2026 (FY2025 annual p.44; 2026 Q3 p.17). There
+  were no term deposits over three months at end-2025 or 30 September 2026.
+- 'Prior-year zakat items are inside the zakat charge (below PBT, drivers only): +SAR 2.1m (FY2024), -SAR 3.9m (FY2025), -SAR 0.7m (9M2025) and
+  a SAR 8.1m reversal in 9M2026 after the 2024 assessment was finalised (FY2025 annual p.47; 2026 Q3 p.18).'
+- Non-controlling interests (49%) are in Eastern Medical Services, JDC and Modawaa; minorities took SAR 30.0m of FY2025 profit. A SAR 13.3m inventory
+  obsolescence provision in 2025 stays in operating income (1.2% of calculated EBITDA). No government grants or HRDF support are shown separately
+  in the other income note.
+- 'The statements in the FY2022 annual (p.7-11), FY2024 annual (p.8-12), FY2025 annual (p.7-11), 2025 Q3 and 2026 Q3 interims (p.5-10) are images
+  read by OCR and checked against printed totals; the FY2023 auditor pages (p.3-6) have a garbled text layer (p.3 read by OCR: KPMG, unmodified).'

@@ -1,0 +1,45 @@
+sheet: FinServ_Sector
+heading: 'Financial Services: the ten companies together, on lines that mean the same for all'
+sub: 'SAR million. Sums of the companies'' reported figures, not consolidated. Revenue and operating profit are not added up here, because they do not mean the same thing for an exchange, a lender and an
+  investment company: see the three group sheets.'
+main_points:
+- The ten companies earned attributable profit of SAR 8,386.0m in FY2022, SAR 2,257m in FY2023, SAR 3,065m in FY2024 and SAR 3,048m in FY2025, and SAR 1,677m in 9M 2026 (SAR 2,482m, -32.4%). FY2022 holds
+  Kingdom Holding's gain of SAR 5,874m on half of its Four Seasons stake; without Kingdom Holding the other nine earned SAR 1,428m in FY2022 and SAR 1,244m in FY2023 (-12.9%). Kingdom Holding alone was
+  SAR 2,143m of the FY2025 total. Without it the other nine fell 50.5% to SAR 904m in FY2025 and 9.4% to SAR 770m in 9M 2026.
+- 'Three different causes are behind the fall. Capital markets (SAR 796m in FY2025, -25.3%): less trading on the exchange. Finance companies (SAR 264m, -42.5%): credit losses of SAR 542m, more than three
+  times the year before. Investment holdings (SAR 1,988m, +29.0%): gains on sale and reversals at Kingdom Holding, partly offset by share price losses at Saudi Advanced Industries.'
+- 'In 9M 2026 profit fell in all three groups: capital markets -18.3% to SAR 499m, finance companies -24.2% to SAR 260m, investment holdings -39.9% to SAR 917m. Five of the ten companies earned more than
+  a year earlier: SAIC, Saudi Darb, Amlak, SHL and Nayifat.'
+- Shareholders' equity rose from SAR 41.2bn at end-2022 to SAR 76.8bn at 30 September 2026. Nearly all of the increase, SAR 33.7bn, is Kingdom Holding's, mainly its stake in xAI, now SpaceX, whose gains
+  go to equity and never to profit. The other nine companies together have equity of SAR 12.4bn, 1.4% more than at end-2024.
+- Interest rates and the stock market reach the groups in different ways. Lower rates since late 2024 help the lenders' funding cost, but the exchange and the broker earn less on cash deposits. Weak share
+  trading hits the exchange first, then Saudi Advanced Industries through its portfolios.
+basis:
+- 'Only lines that mean the same at every company are added up: attributable profit, shareholders'' equity, total assets and borrowings. Growth compares the same companies in both periods. Every full year
+  covers all ten. Derayah''s FY2022 comes from its audited FY2022 statements, published on its own website and not in the archive, and is confirmed by the comparatives in its audited FY2023 statements;
+  it includes a one-time fee of SAR 163.8m for setting up D360 Bank.'
+- 'These are sums of reported figures, not a consolidation. Links between the ten are small: Derayah keeps a margin deposit with Saudi Tadawul Group''s clearing house (SAR 86.5m at 30 September 2026).'
+- 'Do not add these totals to other workbooks: eXtra (Consumer Discretionary Distribution & Retail) consolidates Tas''heel, and Kingdom Holding counts its share of the profit of Banque Saudi Fransi (Banks)
+  and Flynas (Transportation).'
+- Total assets include money that belongs to clearing participants at Saudi Tadawul Group. Derayah's lending fund is in them from end-2023 (SAR 1,259m) but not at end-2022, because no filing gives that
+  date with it. At 30 September 2025 they leave out Derayah, because no filing prints its total for that date on the present basis.
+- Figures for the whole industry (credit by finance companies, interest rates, daily value traded) are on the Market_context sheet with their sources.
+without: '4280'
+without_label: '  Sector without Kingdom Holding'
+metrics:
+- code: NI_ATTR
+  label: Net profit attributable to shareholders
+- code: EQ_ATTR
+  label: Equity attributable to shareholders
+  stock: true
+- code: TA
+  label: Total assets
+  stock: true
+- code: DEBT
+  label: Borrowings
+  stock: true
+charts:
+- - NI_ATTR
+  - Net profit attributable by group, FY2022–FY2025 (SAR m)
+- - EQ_ATTR
+  - Equity attributable by group, year-end 2022–2025 (SAR m)

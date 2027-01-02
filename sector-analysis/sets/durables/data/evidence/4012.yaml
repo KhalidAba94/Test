@@ -1,0 +1,691 @@
+# Evidence from Thob Al Aseel Company filings. Facts only; page = physical PDF page; amounts in SAR m (the filings print Saudi riyals) unless a unit says otherwise.
+# Text PDFs, except the 2026 Q3 statement pages (p3-8), which are scanned and were read by OCR.
+ticker: '4012'
+company: Thob Al Aseel Company
+perimeter_changes:
+- event: >-
+    No acquisition, disposal, deconsolidation or discontinued operation found in FY2022-9M2026; Al Jedaie Fabrics (100%, since 2017)
+    consolidated throughout
+  type: null
+  date: null
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2022-9M2026
+  unit: SAR m
+  source: 4012_ALASEEL/2025_Annual_filed2026-02-27.pdf
+  page: 13
+  quote: null
+  status: not found
+- event: >-
+    Qiwa Al Aseel Contracting Company set up as a wholly owned subsidiary (construction, renovation and cleaning of buildings)
+  type: new_subsidiary
+  date: '2023-08-08'
+  consideration: 0.005
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2023
+  unit: SAR m
+  source: 4012_ALASEEL/2024_Annual_filed2025-03-09.pdf
+  page: 12
+  quote: Qiwa Al Aseel Contracting Company (the “Subsidiary”) was incorporated as a limited liability company in Riyadh
+  note: Capital SAR 5,000. No revenue shown separately.
+- event: >-
+    Aseelah Trade Company set up as a wholly owned subsidiary (retail of clothing, shoes and leather goods in specialised stores); capital
+    raised to SAR 500,000 on 2 September 2024
+  type: new_subsidiary
+  date: '2023-10-17'
+  consideration: 0.005
+  revenue_contribution: 15.277
+  profit_contribution: -9.94
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 4012_ALASEEL/2024_Annual_filed2025-03-09.pdf
+  page: 12
+  quote: The Subsidiary's main activity is the retail sale of clothing, shoes, and leather goods in specialized stores.
+  note: >-
+    Start-up, not an acquisition. Its stores form the Fashions segment: revenue 15.277 and loss 9.940 in FY2025 (FY2025 annual p34),
+    nil revenue shown for FY2024. Stores: 8 (end-2024), 11 (end-2025), 19 (30 September 2026).
+- event: >-
+    Jadeh Al Hareer Trading Company (45%, with the Turkish retailer Ipekyol 55%) set up by Aseelah Trade; equity-accounted associate
+  type: acquisition
+  date: '2024-10-30'
+  consideration: 16.364
+  revenue_contribution: 0.0
+  profit_contribution: -5.251
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 4012_ALASEEL/2025_Annual_filed2026-02-27.pdf
+  page: 30
+  quote: >-
+    Aseelah Trade Company, a wholly-owned subsidiary of Thobe Al Aseel Company, established Jadeh Al Hareer Trading Company with a share
+    capital of SAR 36,363,636
+  note: >-
+    Capital reduced to 11.25m in 2025 (11.301 returned to the group); share of loss 5.251; carrying amount nil at end-2025 (0.188 moved
+    to provisions); 0.625 at 30 September 2026 after a share of profit of 0.813 (2026 Q3 p4-5). Associate revenue 46.7m and net loss
+    11.7m in 2025 (p30).
+segments:
+- period: FY2022
+  segment: Thobs
+  basis: operating
+  revenue: 407.292
+  profit: 64.312
+  unit: SAR m
+  source: 4012_ALASEEL/2023_Annual_filed2024-02-28.pdf
+  page: 30
+  note: Profit = adjusted EBITDA (the FY2023 annual reports segment adjusted EBITDA).
+- period: FY2022
+  segment: Fabrics
+  basis: operating
+  revenue: 101.51
+  profit: 25.967
+  unit: SAR m
+  source: 4012_ALASEEL/2023_Annual_filed2024-02-28.pdf
+  page: 30
+- period: FY2023
+  segment: Thobs
+  basis: operating
+  revenue: 414.676
+  profit: 52.162
+  unit: SAR m
+  source: 4012_ALASEEL/2024_Annual_filed2025-03-09.pdf
+  page: 33
+  note: Profit = segment profit for the year after zakat (FY2024 annual).
+- period: FY2023
+  segment: Fabrics
+  basis: operating
+  revenue: 117.546
+  profit: 24.754
+  unit: SAR m
+  source: 4012_ALASEEL/2024_Annual_filed2025-03-09.pdf
+  page: 33
+- period: FY2024
+  segment: Thobs
+  basis: operating
+  revenue: 398.766
+  profit: 58.705
+  unit: SAR m
+  source: 4012_ALASEEL/2025_Annual_filed2026-02-27.pdf
+  page: 34
+  note: Profit = segment profit for the year after zakat.
+- period: FY2024
+  segment: Fabrics
+  basis: operating
+  revenue: 123.698
+  profit: 25.199
+  unit: SAR m
+  source: 4012_ALASEEL/2025_Annual_filed2026-02-27.pdf
+  page: 34
+- period: FY2024
+  segment: Fashions
+  basis: operating
+  revenue: 0.0
+  profit: 0.0
+  unit: SAR m
+  source: 4012_ALASEEL/2025_Annual_filed2026-02-27.pdf
+  page: 34
+  note: Shown as nil in the FY2025 annual comparatives.
+- period: FY2025
+  segment: Thobs
+  basis: operating
+  revenue: 380.982
+  profit: 82.484
+  unit: SAR m
+  source: 4012_ALASEEL/2025_Annual_filed2026-02-27.pdf
+  page: 34
+- period: FY2025
+  segment: Fabrics
+  basis: operating
+  revenue: 131.92
+  profit: 27.568
+  unit: SAR m
+  source: 4012_ALASEEL/2025_Annual_filed2026-02-27.pdf
+  page: 34
+- period: FY2025
+  segment: Fashions
+  basis: operating
+  revenue: 15.277
+  profit: -9.94
+  unit: SAR m
+  source: 4012_ALASEEL/2025_Annual_filed2026-02-27.pdf
+  page: 34
+  note: Includes the share of loss of the associate (5.251).
+- period: 9M2025
+  segment: Thobs
+  basis: operating
+  revenue: 284.903
+  profit: 64.733
+  unit: SAR m
+  source: 4012_ALASEEL/2026_Q3_filed2026-10-27.pdf
+  page: 15
+- period: 9M2025
+  segment: Fabrics
+  basis: operating
+  revenue: 97.572
+  profit: 19.651
+  unit: SAR m
+  source: 4012_ALASEEL/2026_Q3_filed2026-10-27.pdf
+  page: 15
+- period: 9M2025
+  segment: Fashions
+  basis: operating
+  revenue: 11.36
+  profit: -6.144
+  unit: SAR m
+  source: 4012_ALASEEL/2026_Q3_filed2026-10-27.pdf
+  page: 15
+- period: 9M2026
+  segment: Thobs
+  basis: operating
+  revenue: 323.787
+  profit: 78.464
+  unit: SAR m
+  source: 4012_ALASEEL/2026_Q3_filed2026-10-27.pdf
+  page: 15
+  note: Includes the 9.969 unrealised gain on the Qimah fund units.
+- period: 9M2026
+  segment: Fabrics
+  basis: operating
+  revenue: 97.369
+  profit: 15.4
+  unit: SAR m
+  source: 4012_ALASEEL/2026_Q3_filed2026-10-27.pdf
+  page: 15
+- period: 9M2026
+  segment: Fashions
+  basis: operating
+  revenue: 15.092
+  profit: -5.352
+  unit: SAR m
+  source: 4012_ALASEEL/2026_Q3_filed2026-10-27.pdf
+  page: 15
+  note: 'Q3 2026: Thobs 50.431 (53.124), Fabrics 24.450 (24.775), Fashions 4.612 (3.102).'
+- period: FY2022
+  segment: Wholesale
+  basis: product
+  revenue: 450.489
+  profit: null
+  unit: SAR m
+  source: 4012_ALASEEL/2022_Annual_filed2023-03-06.pdf
+  page: 30
+  note: Channel split (revenue note); retail = Al-Jedaie fabric shops.
+- period: FY2022
+  segment: Retail sales
+  basis: product
+  revenue: 58.313
+  profit: null
+  unit: SAR m
+  source: 4012_ALASEEL/2022_Annual_filed2023-03-06.pdf
+  page: 30
+- period: FY2023
+  segment: Wholesale
+  basis: product
+  revenue: 465.761
+  profit: null
+  unit: SAR m
+  source: 4012_ALASEEL/2023_Annual_filed2024-02-28.pdf
+  page: 30
+- period: FY2023
+  segment: Retail sales
+  basis: product
+  revenue: 66.462
+  profit: null
+  unit: SAR m
+  source: 4012_ALASEEL/2023_Annual_filed2024-02-28.pdf
+  page: 30
+- period: FY2024
+  segment: Wholesale
+  basis: product
+  revenue: 434.523
+  profit: null
+  unit: SAR m
+  source: 4012_ALASEEL/2025_Annual_filed2026-02-27.pdf
+  page: 35
+- period: FY2024
+  segment: Retail
+  basis: product
+  revenue: 87.94
+  profit: null
+  unit: SAR m
+  source: 4012_ALASEEL/2025_Annual_filed2026-02-27.pdf
+  page: 35
+- period: FY2025
+  segment: Wholesale
+  basis: product
+  revenue: 421.388
+  profit: null
+  unit: SAR m
+  source: 4012_ALASEEL/2025_Annual_filed2026-02-27.pdf
+  page: 35
+- period: FY2025
+  segment: Retail
+  basis: product
+  revenue: 106.792
+  profit: null
+  unit: SAR m
+  source: 4012_ALASEEL/2025_Annual_filed2026-02-27.pdf
+  page: 35
+  note: Includes the Aseelah fashion stores. The interims give no channel split.
+revenue_drivers:
+- period: FY2025
+  driver: Retail revenue (Al-Jedaie fabric shops and, from 2025, Aseelah fashion stores)
+  value: 106.792
+  unit: SAR m
+  source: 4012_ALASEEL/2025_Annual_filed2026-02-27.pdf
+  page: 35
+  quote: Retail 106,791,552 87,940,476
+  prior_year_value: 87.94
+  note: >-
+    Retail share of revenue 11.5% (FY2022), 12.5% (FY2023), 16.8% (FY2024), 20.2% (FY2025) (we calculate). FY2022 58.313, FY2023 66.462
+    (FY2023 annual p30).
+- period: FY2025
+  driver: Wholesale revenue (thobs and fabrics sold to other retailers on 30 to 180 days credit)
+  value: 421.388
+  unit: SAR m
+  source: 4012_ALASEEL/2025_Annual_filed2026-02-27.pdf
+  page: 35
+  quote: Wholesale 421,387,860 434,523,481
+  prior_year_value: 434.523
+  note: 'FY2023 465.761, FY2022 450.489. Credit terms: FY2025 annual p23.'
+- period: FY2025
+  driver: Wholesale customer definition
+  value: null
+  unit: null
+  source: 4012_ALASEEL/2025_Annual_filed2026-02-27.pdf
+  page: 23
+  quote: The Group sells men's clothing and fabrics to other retailers.
+  note: 'Retail outlets: "a chain of retail outlets under the "Al-Jedaie" brand, which sell men''s fabrics" (p23).'
+- period: FY2025
+  driver: 'Expected credit losses: net reversal (operating profit), of which 5.7 from a VAT settlement'
+  value: -11.552
+  unit: SAR m
+  source: 4012_ALASEEL/2025_Annual_filed2026-02-27.pdf
+  page: 28
+  quote: The Group have settled Value Added Tax amounted to SR 5.7 million. Therefore, the related provision has been
+  note: >-
+    ECL charge 44.129 (FY2022), 24.620 (FY2023), 14.541 (FY2024); reversal 11.552 (FY2025) and 9.533 (9M2025); charge 6.946 (9M2026).
+    Allowance 70.292 at end-2025 (76.121), 77.123 at 30 September 2026. Not one-offs.
+- period: FY2023
+  driver: Trade receivables written off against the allowance (non-cash)
+  value: 57.207
+  unit: SAR m
+  source: 4012_ALASEEL/2023_Annual_filed2024-02-28.pdf
+  page: 11
+  quote: Write off of trade receivables 9 (57,206,520) -
+  note: Allowance 94.167 at end-2022, 61.581 at end-2023 (p25).
+- period: FY2025
+  driver: 'Selling and distribution expenses: salaries, right-of-use depreciation, marketing'
+  value: 34.254
+  unit: SAR m
+  source: 4012_ALASEEL/2025_Annual_filed2026-02-27.pdf
+  page: 36
+  quote: Employees’ salaries and benefits 34,254,189 28,153,145
+  prior_year_value: 28.153
+  note: >-
+    Right-of-use depreciation 13.908 (10.642); marketing and advertising 8.016 (5.717). Total selling and distribution 80.372 (62.361).
+- period: FY2025
+  driver: Provision for legal obligations (general and administrative), not a one-off (below 5% of profit)
+  value: 1.991
+  unit: SAR m
+  source: 4012_ALASEEL/2025_Annual_filed2026-02-27.pdf
+  page: 35
+  quote: Provision for legal liabilities expense 1,991,080 -
+- period: 9M2026
+  driver: Reversal of provision for obsolete inventory
+  value: -8.344
+  unit: SAR m
+  source: 4012_ALASEEL/2026_Q3_filed2026-10-27.pdf
+  page: 8
+  quote: Provision for obsolescence inventory (8,343,603) (3,308,083)
+  prior_year_value: -3.308
+  note: >-
+    Charges 4.330 (FY2022), 10.453 (FY2023), 4.687 (FY2025); reversal 1.719 (FY2024). Provision 25.245 at 30 September 2026 (33.588).
+    Not one-offs.
+- period: 9M2026
+  driver: 'Working capital: trade receivables rose (cash outflow)'
+  value: 136.143
+  unit: SAR m
+  source: 4012_ALASEEL/2026_Q3_filed2026-10-27.pdf
+  page: 8
+  quote: Trade receivables (136,143,494) (17,245,657)
+  prior_year_value: 17.246
+  note: >-
+    Inventories fell 56.088; accrued expenses rose 40.632 (contract liabilities 79.012 against 38.157); trade receivables 235.589 at
+    30 September 2026 (106.392).
+- period: 9M2026
+  driver: Q3 2026 sales
+  value: 79.493
+  unit: SAR m
+  source: 4012_ALASEEL/2026_Q3_filed2026-10-27.pdf
+  page: 15
+  quote: Total sales to external customers 50,430,953 24,449,915 4,611,782 79,492,650
+  prior_year_value: 81.0
+  note: >-
+    Q3 sales fell 1.9% (we calculate); the 9M2026 rise came in the first half. The group reports seasonal purchasing patterns (note
+    14, p16).
+- period: FY2025
+  driver: Finance income on Murabaha deposits (other income)
+  value: 9.456
+  unit: SAR m
+  source: 4012_ALASEEL/2025_Annual_filed2026-02-27.pdf
+  page: 36
+  quote: Finance income 9,455,788 1,957,697
+  prior_year_value: 1.958
+  note: >-
+    Shown as "Miscellaneous income 1,957,697" in the FY2024 annual (p35). FY2022 and FY2023 other income holds miscellaneous income
+    of 0.275 and 0.712.
+one_offs:
+- period: FY2022
+  item: Realised and unrealised loss on financial assets at fair value through profit or loss [O-4012-01]
+  amount: -1.607
+  unit: SAR m
+  pnl_line: Own line in operating profit
+  recurring: false
+  source: 4012_ALASEEL/2023_Annual_filed2024-02-28.pdf
+  page: 8
+  quote: >-
+    Realized and unrealized gain (loss) from remeasurement of financial assets at fair value through profit or loss 1,751,316 (1,607,291)
+- period: FY2022
+  item: Gain on disposal of property and equipment [O-4012-02]
+  amount: 0.185
+  unit: SAR m
+  pnl_line: Other income (note 25)
+  recurring: false
+  source: 4012_ALASEEL/2023_Annual_filed2024-02-28.pdf
+  page: 31
+  quote: Gains on disposal of property and equipment 420,988 185,400
+- period: FY2023
+  item: Realised and unrealised gain on financial assets at fair value through profit or loss [O-4012-03]
+  amount: 1.751
+  unit: SAR m
+  pnl_line: Own line in operating profit
+  recurring: false
+  source: 4012_ALASEEL/2023_Annual_filed2024-02-28.pdf
+  page: 8
+  quote: >-
+    Realized and unrealized gain (loss) from remeasurement of financial assets at fair value through profit or loss 1,751,316 (1,607,291)
+- period: FY2023
+  item: Gain on disposal of property and equipment [O-4012-04]
+  amount: 0.421
+  unit: SAR m
+  pnl_line: Other income (note 25)
+  recurring: false
+  source: 4012_ALASEEL/2023_Annual_filed2024-02-28.pdf
+  page: 31
+  quote: Gains on disposal of property and equipment 420,988 185,400
+- period: FY2024
+  item: Realised gain on financial assets at fair value through profit or loss [O-4012-05]
+  amount: 2.238
+  unit: SAR m
+  pnl_line: Own line in operating profit
+  recurring: false
+  source: 4012_ALASEEL/2025_Annual_filed2026-02-27.pdf
+  page: 29
+  quote: Realized profits 93,653 2,238,373
+- period: FY2024
+  item: Gain on disposal of property and equipment, including a plot of land [O-4012-06]
+  amount: 2.168
+  unit: SAR m
+  pnl_line: Other income (note 26)
+  recurring: false
+  source: 4012_ALASEEL/2025_Annual_filed2026-02-27.pdf
+  page: 36
+  quote: Profits on disposal of property and equipment 224,872 2,167,622
+  note: Land at cost 977,473 among the FY2024 disposals (FY2025 annual p25); proceeds 3.286 (p12).
+- period: FY2025
+  item: Realised gain on financial assets at fair value through profit or loss [O-4012-07]
+  amount: 0.094
+  unit: SAR m
+  pnl_line: Own line in operating profit
+  recurring: false
+  source: 4012_ALASEEL/2025_Annual_filed2026-02-27.pdf
+  page: 29
+  quote: Realized profits 93,653 2,238,373
+- period: FY2025
+  item: Gain on disposal of property and equipment [O-4012-08]
+  amount: 0.225
+  unit: SAR m
+  pnl_line: Other income (note 26)
+  recurring: false
+  source: 4012_ALASEEL/2025_Annual_filed2026-02-27.pdf
+  page: 36
+  quote: Profits on disposal of property and equipment 224,872 2,167,622
+- period: 9M2025
+  item: Unrealised gain on financial assets at fair value through profit or loss [O-4012-09]
+  amount: 0.094
+  unit: SAR m
+  pnl_line: Own line in operating profit
+  recurring: false
+  source: 4012_ALASEEL/2026_Q3_filed2026-10-27.pdf
+  page: 15
+  quote: Unrealized profits from remeasurement of financial assets at fair value through profit or loss, net
+  note: 'Segment table p15: 93,653 in the Fabrics segment for 9M2025; income statement p5 (OCR).'
+- period: 9M2025
+  item: Gain on disposal of property and equipment [O-4012-10]
+  amount: 0.066
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 4012_ALASEEL/2026_Q3_filed2026-10-27.pdf
+  page: 8
+  quote: null
+  note: >-
+    Cash-flow add-back (gains on disposal 145,902 in 9M2026 and 65,989 in 9M2025), 2026 Q3 p8 (OCR); inside other income 4.702.
+- period: 9M2026
+  item: Unrealised gain on Qimah Industrial Fund units (fair value through profit or loss) [O-4012-11]
+  amount: 9.984
+  unit: SAR m
+  pnl_line: Own line in operating profit
+  recurring: false
+  source: 4012_ALASEEL/2026_Q3_filed2026-10-27.pdf
+  page: 12
+  quote: During 2026, the Group invested an additional SR 9.77 million in the same fund
+  note: >-
+    Unrealised gain 9,983,624 on the face of the income statement (p5, OCR) and cash flow (p8); fund units 29.908 at 30 September 2026,
+    Level 3.
+- period: 9M2026
+  item: Gain on disposal of property and equipment [O-4012-12]
+  amount: 0.146
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 4012_ALASEEL/2026_Q3_filed2026-10-27.pdf
+  page: 8
+  quote: null
+  note: Cash-flow add-back 145,902 (p8, OCR); inside other income 5.013.
+restatements:
+- period_restated: FY2024
+  item: 'Other income line relabelled: miscellaneous income shown as finance income (no change in amount)'
+  from: 1.958
+  to: 1.958
+  unit: SAR m
+  reason: Re-presentation in the FY2025 annual (note 26); amounts unchanged, so not a restatement.
+  source: 4012_ALASEEL/2025_Annual_filed2026-02-27.pdf
+  page: 36
+  quote: Finance income 9,455,788 1,957,697
+  note: 'FY2024 annual p35: "Miscellaneous income 1,957,697 712,282". FY2023 misc income 0.712 was not relabelled.'
+significant_events:
+- date: '2019-11-10'
+  event: Shares moved from the Nomu parallel market to the Main Market (Tadawul) (before the analysis window)
+  financial_effect: null
+  source: 4012_ALASEEL/2025_Annual_filed2026-02-27.pdf
+  page: 13
+  quote: The Company’s shares were listed and traded in Tadawul starting from 10 November 2019.
+- date: '2023-06-20'
+  event: 'Share split: nominal value from SAR 10 to SAR 1 (40 million to 400 million shares)'
+  financial_effect: null
+  source: 4012_ALASEEL/2023_Annual_filed2024-02-28.pdf
+  page: 29
+  quote: divide the nominal value of the share from Saudi Riyals 10 per share to Saudi Riyal 1 per share
+- date: '2024-06-27'
+  event: Statutory reserve of SAR 77.3m transferred to retained earnings
+  financial_effect: null
+  source: 4012_ALASEEL/2024_Annual_filed2025-03-09.pdf
+  page: 32
+  quote: >-
+    it was voted to transfer the entire statutory reserve in the amount of SAR 77,317,791 to the retained earnings account
+- date: '2024'
+  event: Fund units sold for 12.4m (realised gain 2.2m); a plot of land sold (cost 0.98m)
+  financial_effect: 4.406
+  source: 4012_ALASEEL/2025_Annual_filed2026-02-27.pdf
+  page: 29
+  quote: Disposal during the year - (12,392,015)
+- date: '2025'
+  event: SAR 9.77m invested in the Qimah Industrial Fund (an industrial city south of Riyadh), a further 9.77m in 2026
+  financial_effect: -19.54
+  source: 4012_ALASEEL/2026_Q3_filed2026-10-27.pdf
+  page: 12
+  quote: >-
+    the Group invested SR 9.77 million in Qimah Industrial Fund for the purpose of establishing an industrial city in the south of Riyadh
+- date: '2025'
+  event: >-
+    Auditor change: Ernst & Young audits FY2025 (PricewaterhouseCoopers audited FY2022-FY2024 and reviewed to Q1 2025)
+  financial_effect: null
+  source: 4012_ALASEEL/2025_Annual_filed2026-02-27.pdf
+  page: 5
+  quote: audited by another auditor who expressed an unmodified opinion on those consolidated financial statements
+- date: '2025'
+  event: 'VAT settlement with customers: SAR 5.7m of the receivables allowance reversed through profit or loss'
+  financial_effect: 5.722
+  source: 4012_ALASEEL/2025_Annual_filed2026-02-27.pdf
+  page: 28
+  quote: The Group have settled Value Added Tax amounted to SR 5.7 million. Therefore, the related provision has been
+- date: 2022-2026
+  event: 'Cash dividends paid: 60m (2022), 65m (2023), 76m (2024), 80m (2025), 84m (9M2026)'
+  financial_effect: -84.0
+  source: 4012_ALASEEL/2026_Q3_filed2026-10-27.pdf
+  page: 8
+  quote: null
+  note: >-
+    Cash-flow statements: FY2023 annual p11 (65m; 60m), FY2025 annual p12 (80m; 76m), 2026 Q3 p8 (84m; 9M2025 80m). 2026: 40m for H2
+    2025 and 44m (11 halalas a share) for H1 2026 (p13).
+audit_opinion:
+- period: FY2022
+  opinion: Unmodified (PricewaterhouseCoopers)
+  emphasis_of_matter: none
+  source: 4012_ALASEEL/2022_Annual_filed2023-03-06.pdf
+  page: 3
+- period: FY2023
+  opinion: Unmodified (PricewaterhouseCoopers)
+  emphasis_of_matter: none
+  source: 4012_ALASEEL/2023_Annual_filed2024-02-28.pdf
+  page: 3
+- period: FY2024
+  opinion: Unmodified (PricewaterhouseCoopers)
+  emphasis_of_matter: none
+  source: 4012_ALASEEL/2024_Annual_filed2025-03-09.pdf
+  page: 3
+- period: FY2025
+  opinion: Unmodified (Ernst & Young); other-matter paragraph on the predecessor auditor
+  emphasis_of_matter: none
+  source: 4012_ALASEEL/2025_Annual_filed2026-02-27.pdf
+  page: 3-5
+- period: 9M2025
+  opinion: Review conclusion unmodified (Ernst & Young)
+  emphasis_of_matter: none
+  source: 4012_ALASEEL/2025_Q3_filed2025-10-26.pdf
+  page: 3
+- period: 9M2026
+  opinion: Review conclusion unmodified (Ernst & Young)
+  emphasis_of_matter: none
+  source: 4012_ALASEEL/2026_Q3_filed2026-10-27.pdf
+  page: 3
+kpis_in_filings:
+- period: FY2022
+  kpi: 'Branches: Thob Al Aseel (company)'
+  value: 27
+  unit: count
+  source: 4012_ALASEEL/2022_Annual_filed2023-03-06.pdf
+  page: 12
+  quote: 'The Company practices its activities through 27 branches (2021: 29 branches).'
+  note: 'Al Jedaie 50 (2021: 49): 77 in total (78).'
+- period: FY2023
+  kpi: 'Branches: Thob Al Aseel (company)'
+  value: 26
+  unit: count
+  source: 4012_ALASEEL/2023_Annual_filed2024-02-28.pdf
+  page: 12
+  quote: 'The Company practices its activities through 26 branches (2022: 27 branches).'
+  note: 'Al Jedaie 51 (50): 77 in total.'
+- period: FY2024
+  kpi: 'Branches: Aseelah Trade'
+  value: 8
+  unit: count
+  source: 4012_ALASEEL/2024_Annual_filed2025-03-09.pdf
+  page: 12
+  quote: 'The Subsidiary practices its activities through 8 branches (31 December 2023: None).'
+  note: 'Company 27 (26), Al Jedaie 51 (51): 86 in total.'
+- period: FY2025
+  kpi: 'Branches: Al Jedaie'
+  value: 54
+  unit: count
+  source: 4012_ALASEEL/2025_Annual_filed2026-02-27.pdf
+  page: 13
+  quote: 'The Subsidiary practices its activities through 54 branches (2024: 51 branches).'
+  note: 'Company 26 (27), Aseelah 11 (8): 91 in total; also 91 at 30 September 2025 (2025 Q3 p9).'
+- period: 9M2026
+  kpi: 'Branches: Aseelah Trade'
+  value: 19
+  unit: count
+  source: 4012_ALASEEL/2026_Q3_filed2026-10-27.pdf
+  page: 9
+  quote: 'The Subsidiary practices its activities through 19 branches (31 December 2025: 11 branches).'
+  note: 'Company 27 (26), Al Jedaie 51 (54): 97 in total.'
+- period: FY2025
+  kpi: Short-term Murabaha deposits (inside cash)
+  value: 170.3
+  unit: SAR m
+  source: 4012_ALASEEL/2025_Annual_filed2026-02-27.pdf
+  page: 29
+  quote: Bank balances – short-term Murabaha deposits 170,300,000 21,200,000
+  note: End-2024 21.2.
+- period: FY2025
+  kpi: Letters of credit outstanding (off balance sheet)
+  value: 21.785
+  unit: SAR m
+  source: 4012_ALASEEL/2025_Annual_filed2026-02-27.pdf
+  page: 36
+  quote: Letters of credit 21,784,625 11,682,931
+  note: End-2024 11.683.
+special_extractions:
+- item: >-
+    No borrowings: financial liabilities at amortised cost are trade payables and lease liabilities only (DEBT nil)
+  period: FY2025
+  amount: 0.0
+  unit: SAR m
+  source: 4012_ALASEEL/2025_Annual_filed2026-02-27.pdf
+  page: 28
+  quote: null
+  note: Lease liabilities 33.215 at end-2025 (2.56 due to shareholders), 40.987 at 30 September 2026.
+- item: Currency risk
+  period: FY2025
+  amount: null
+  unit: null
+  source: 4012_ALASEEL/2025_Annual_filed2026-02-27.pdf
+  page: 39
+  quote: As Saudi Riyal is pegged to US Dollar, the Group is not exposed to significant currency risk.
+open_questions:
+- question: >-
+    9M other income (4.702 in 9M2025, 5.013 in 9M2026) very likely holds most of the Murabaha income, but the interims give no split,
+    so 9M FIN_INC is blank and 9M operating income includes it, unlike FY2024-FY2025.
+  source: 4012_ALASEEL/2026_Q3_filed2026-10-27.pdf
+  page: 5
+- question: >-
+    Aseelah had 8 stores at end-2024 but the Fashions segment shows no FY2024 revenue; any 2024 sales of those stores, if any, sit in
+    the other segments.
+  source: 4012_ALASEEL/2025_Annual_filed2026-02-27.pdf
+  page: 34
+- question: >-
+    The 9M2026 rise in trade receivables (136.1) and contract liabilities (79.0 against 38.2) is not explained in the interim; the wholesale/retail
+    split is not given for 9M periods.
+  source: 4012_ALASEEL/2026_Q3_filed2026-10-27.pdf
+  page: 8, 14
+- question: >-
+    The Qimah fund units (29.9, Level 3) produced an unrealised gain of 10.0 in 9M2026 within nine months of the second subscription;
+    the valuation basis is not described.
+  source: 4012_ALASEEL/2026_Q3_filed2026-10-27.pdf
+  page: 12

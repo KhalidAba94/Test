@@ -1,0 +1,110 @@
+{
+ "Utilities": {
+  "name": "Utilities",
+  "slug": "utilities",
+  "template": "corporate",
+  "archive": "Utilities",
+  "top_line": "REV",
+  "top_line_name": "Revenue",
+  "profit": "NI_ATTR",
+  "constituents": {
+   "5110": {
+    "name": "Saudi Electricity Co.",
+    "sub_industry": "Electric utility (generation, transmission, distribution)",
+    "short": "SEC",
+    "legal_name": "Saudi Energy Company (formerly Saudi Electricity Company; renamed in the FY2025 annual report)"
+   },
+   "2082": {
+    "name": "ACWA Power",
+    "sub_industry": "Power and water developer (IPP/IWP)",
+    "short": "ACWA Power"
+   },
+   "2083": {
+    "name": "Marafiq (Power & Water Utility Co. for Jubail and Yanbu)",
+    "sub_industry": "Power and water utility (industrial cities)",
+    "short": "Marafiq"
+   },
+   "2080": {
+    "name": "GASCO (National Gas & Industrialization)",
+    "sub_industry": "Gas distribution",
+    "short": "GASCO",
+    "legal_name": "National Gas and Industrialization Company"
+   },
+   "2081": {
+    "name": "Alkhorayef Water & Power Technologies",
+    "sub_industry": "Water and wastewater services",
+    "short": "AWPT"
+   },
+   "2084": {
+    "name": "Miahona",
+    "sub_industry": "Water and wastewater (public-private partnerships)",
+    "short": "Miahona"
+   }
+  },
+  "table_metrics": [
+   "REV",
+   "GP",
+   "OPINC",
+   "EBITDA_C",
+   "EBITDA_U",
+   "NI_ATTR",
+   "CFO",
+   "CAPEX",
+   "FCF",
+   "DEBT",
+   "LEASE_LIAB",
+   "CASH",
+   "NET_DEBT",
+   "TA",
+   "EQ_ATTR"
+  ],
+  "ratios": {
+   "GP_M": [
+    "GP",
+    "REV_M",
+    "Gross margin"
+   ],
+   "EBITDA_M": [
+    "EBITDA_C",
+    "REV_M",
+    "EBITDA margin (calculated)"
+   ],
+   "EBITDA_M_U": [
+    "EBITDA_U",
+    "REV_M",
+    "EBITDA margin excl. identified one-offs"
+   ],
+   "OP_M": [
+    "OPINC",
+    "REV_M",
+    "Operating margin"
+   ],
+   "NET_M": [
+    "NI_ATTR",
+    "REV_M",
+    "Net margin (attributable)"
+   ],
+   "ROE": [
+    "NI_ATTR",
+    "avg:EQ_ATTR",
+    "Return on equity (attributable; YTD annualised)"
+   ],
+   "CAPEX_INT": [
+    "CAPEX",
+    "REV_M",
+    "Capex / revenue"
+   ],
+   "ND_EBITDA": [
+    "NET_DEBT",
+    "ann:EBITDA_C",
+    "Net debt / EBITDA (x; 9M EBITDA annualised)"
+   ]
+  },
+  "classification_note": "Constituents = the six companies the Saudi Exchange classifies in Utilities at the analysis date, which matches the archive's folder and coverage index.",
+  "code": "UTL",
+  "fy2021_balance_only": true,
+  "totals_notes": [
+   "9M 2025 and 9M 2026 lease liabilities and net debt exclude ACWA Power's leases: its interim statements do not print lease liabilities (SAR 173.6m at end-2025, 2% of the other five companies' lease liabilities). In block 2 below (excluding SEC), the companies with 9M lease figures are less than 75% of the block's revenue, so its 9M lease liabilities show n.a.; its 9M net debt includes ACWA Power before leases."
+  ]
+ }
+}

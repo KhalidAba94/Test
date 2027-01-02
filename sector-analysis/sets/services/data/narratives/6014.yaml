@@ -1,0 +1,338 @@
+ticker: '6014'
+headline: 'Alamar, the Domino''s Pizza franchisee for Saudi Arabia and other Middle East and North African markets, listed in August 2022; its revenue fell from SAR 1,076m in FY2022 to SAR 892m in FY2024
+  as sales per Domino''s restaurant fell and the Egyptian pound was devalued, then grew 6.1% to SAR 946m in FY2025 and 18.3% to SAR 809m in 9M 2026, helped by two Saudi acquisitions: 29 Domino''s branches
+  in Makkah and Taif (October 2025) and Five Guys Saudi Arabia (April 2026, SAR 46.9m of revenue). We calculate EBITDA fell from SAR 253m in FY2022 to SAR 162m in FY2024 and recovered to SAR 180m in FY2025
+  and SAR 146m in 9M 2026 (+16.3%), but the EBITDA margin (18.0% in 9M 2026) stays well below FY2022''s 23.5%. The acquisitions, financed partly with an SAR 85m loan, raised net debt including leases to
+  SAR 225m at 30 September 2026.'
+lfl_basis:
+  definition_used: Standard bridge on reported revenue (restaurant and supply-centre sales), each period from the latest filing that presents it. There was no acquisition or disposal until the 29 Makkah
+    and Taif branches (1 October 2025) and Five Guys Saudi Arabia (29 April 2026). Five Guys revenue in 9M 2026 is disclosed (SAR 46.9m), so we record a perimeter step of +46.9 for 9M2026/9M2025; the revenue
+    of the Makkah and Taif branches is not disclosed, so the FY2025 perimeter step is not determinable and the 9M 2026 step is partial. About a third of revenue comes from other currencies (Egypt, Morocco,
+    Jordan, Lebanon and the Gulf), but no constant-currency figures are given, so the FX step is not determinable; no market is treated as hyperinflationary. Prior-period revenue is unchanged in later filings.
+    Excluding Five Guys, 9M 2026 revenue rose 11.4% (we calculate), which still includes the acquired branches.
+  perimeter_changes:
+  - event: '29 Domino''s branches in Makkah and Taif bought from a sub-franchisee (IFRS 3 business): consideration SAR 39.5m, goodwill SAR 33.5m'
+    date: '2025-10-01'
+    effect: not determinable (revenue not disclosed; consideration 4.4% of FY2024 revenue)
+    source: 6014_ALAMAR/2025_Annual_filed2026-04-01.pdf p.32-33
+  - event: 'Al Shaghaf Arabia (Five Guys Saudi Arabia, 13 restaurants) acquired: consideration SAR 84.8m, provisional goodwill SAR 63.6m'
+    date: '2026-04-29'
+    effect: +46.9 (disclosed 9M2026 revenue)
+    source: 6014_ALAMAR/2026_Q3_filed2026-11-08.pdf p.11-12, p.17-18
+  - event: Subsidiaries in the UAE, Jordan, Egypt, Qatar, Bahrain, Lebanon and Morocco (HEA, 49%, controlled) unchanged since 2020; no disposals
+    date: FY2022-9M2026
+    effect: none identified
+    source: 6014_ALAMAR/2025_Annual_filed2026-04-01.pdf p.14
+  capacity_changes:
+  - event: Domino's 383 to 439 and Dunkin' 44 to 56 in 2022
+    date: '2022'
+    effect: not determinable
+    source: 6014_ALAMAR/2022_Annual_filed2023-03-30.pdf p.12
+  - event: Domino's 460 and Dunkin' 61 at end-2023
+    date: '2023'
+    effect: not determinable
+    source: 6014_ALAMAR/2023_Annual_filed2024-03-31.pdf p.12
+  - event: Domino's 472 and Dunkin' 65 at end-2024
+    date: '2024'
+    effect: not determinable
+    source: 6014_ALAMAR/2024_Annual_filed2025-03-27.pdf p.12
+  - event: Domino's 523 (including 29 acquired) and Dunkin' 72 at end-2025
+    date: '2025'
+    effect: not determinable
+    source: 6014_ALAMAR/2025_Annual_filed2026-04-01.pdf p.14
+  - event: Domino's 535, Dunkin' 74 and Five Guys 13 at 30 September 2026
+    date: '2026'
+    effect: Five Guys in the perimeter step; others not determinable
+    source: 6014_ALAMAR/2026_Q3_filed2026-11-08.pdf p.8
+  fx_exposure: Other GCC and Levant and North Africa were 33.6% of revenue in FY2022, 33.1% in FY2023, 32.1% in FY2024, 34.6% in FY2025 and 34.2% in 9M 2026 (we calculate from the segment note). The company
+    reports devaluations of the Egyptian pound in 2023 and March 2024 that affected the translation of the Egyptian subsidiary; year-end rates were SAR 0.2390 per pound (2021), 0.1514, 0.12, 0.07 and 0.08
+    (2025), and SAR 0.4125, 0.3594, 0.38, 0.37 and 0.40 per Moroccan dirham. Translation differences go to OCI (SAR -15.0m in FY2022, -5.4m, -14.5m, +0.35m in FY2025, -2.3m in 9M 2026). No constant-currency
+    revenue is given. No filing applies IAS 29; for Lebanon the filings mention only an impairment of restricted US-dollar bank balances recorded before 2022.
+  price_volume_support: Partial. The filings give restaurant numbers by brand at each period end, revenue by brand (Domino's, Dunkin', Five Guys, other) and by market, but no orders, average ticket or menu
+    prices, so a price/volume split is not determinable. We calculate Domino's revenue per average restaurant as a proxy; it mixes markets and, in FY2025, the acquired branches.
+  confidence: Medium (perimeter partly disclosed; FX not determinable)
+  uncertain: Revenue of the Makkah and Taif branches, currency effects in Egypt and Morocco, and revenue from new restaurants.
+price_volume:
+- period: FY2023 vs FY2022
+  text: Revenue fell 7.8% to SAR 992m. Domino's revenue fell 6.7% to SAR 911m although restaurants rose from 439 to 460, so we calculate revenue per average Domino's restaurant fell 14.7% to SAR 2.03m.
+    Dunkin' revenue fell 21.4% to SAR 64.7m with 61 restaurants (56). By market, Saudi Arabia fell 7.1% to SAR 663m, Other GCC and Levant 4.8% to SAR 214m and North Africa 16.5% to SAR 114m, in a year when
+    the company reports the Egyptian pound was devalued.
+  basis: disclosed (brand and market revenue, restaurant counts); calculated revenue per restaurant; price/volume and FX not determinable
+  confidence: Medium
+  source: 6014_ALAMAR/2024_Annual_filed2025-03-27.pdf p.42, p.53; 6014_ALAMAR/2023_Annual_filed2024-03-31.pdf p.12, p.42, p.45
+  refs:
+  - 6014-FY2023-REV
+  - 6014-FY2022-REV
+- period: FY2024 vs FY2023
+  text: Revenue fell 10.1% to SAR 892m. Domino's fell 8.6% to SAR 833m while restaurants rose from 460 to 472; we calculate revenue per average restaurant fell 11.8% to SAR 1.79m. Dunkin' fell 32.1% to
+    SAR 44.0m (65 restaurants). Saudi Arabia fell 8.7% to SAR 606m, Other GCC and Levant 8.4% to SAR 196m and North Africa 21.3% to SAR 89.6m after the March 2024 devaluation of the Egyptian pound (SAR
+    0.07 per pound at end-2024 against 0.12).
+  basis: disclosed (brand and market revenue, restaurant counts, exchange rates); calculated revenue per restaurant; price/volume and FX not determinable
+  confidence: Medium
+  source: 6014_ALAMAR/2025_Annual_filed2026-04-01.pdf p.43, p.46; 6014_ALAMAR/2024_Annual_filed2025-03-27.pdf p.12, p.45, p.47
+  refs:
+  - 6014-FY2024-REV
+  - 6014-FY2023-REV
+- period: FY2025 vs FY2024
+  text: Revenue rose 6.1% to SAR 946m. Domino's rose 4.3% to SAR 868m; restaurants rose from 472 to 523, of which 29 were acquired in Makkah and Taif on 1 October 2025, and we calculate revenue per average
+    restaurant fell 2.3% to SAR 1.75m. Dunkin' rose 28.0% to SAR 56.3m (72 restaurants). Saudi Arabia rose 2.2% to SAR 619m, Other GCC and Levant 12.3% to SAR 220m and North Africa 19.0% to SAR 107m. The
+    revenue of the acquired branches is not disclosed.
+  basis: disclosed (brand and market revenue, restaurant counts); calculated revenue per restaurant; perimeter, price/volume and FX not determinable
+  confidence: Medium
+  source: 6014_ALAMAR/2025_Annual_filed2026-04-01.pdf p.14, p.32, p.43, p.45
+  refs:
+  - 6014-FY2025-REV
+  - 6014-FY2024-REV
+- period: 9M2026 vs 9M2025
+  text: Revenue rose 18.3% to SAR 809m. Five Guys added SAR 46.9m; without it revenue rose 11.4% (we calculate), which still includes the Makkah and Taif branches. Domino's rose 11.2% to SAR 698m with 535
+    restaurants (488 a year earlier, including the 29 acquired), and we calculate revenue per average restaurant rose 0.9%. Dunkin' rose 30.4% to SAR 52.7m (74 restaurants). Saudi Arabia rose 17.3% to SAR
+    532m (7.0% excluding Five Guys), Other GCC and Levant 17.9% to SAR 181m and North Africa 24.4% to SAR 96.1m.
+  basis: disclosed (brand and market revenue, Five Guys revenue, restaurant counts); calculated; price/volume and FX not determinable
+  confidence: Medium
+  source: 6014_ALAMAR/2026_Q3_filed2026-11-08.pdf p.8, p.17-19; 6014_ALAMAR/2025_Q3_filed2025-11-10.pdf p.8
+  refs:
+  - 6014-9M2026-REV
+  - 6014-9M2025-REV
+profit_and_margin:
+  drivers:
+  - period: FY2023
+    driver: Gross profit fell 19.1% to SAR 293m; gross margin 29.5% (33.7%), as revenue fell 7.8% while salaries in cost of revenue rose 3.7% to SAR 174m and direct materials fell only 4.8% to SAR 292m.
+      Selling and distribution expenses rose 11.0% to SAR 125m (advertising SAR 53.3m, aggregator costs SAR 43.4m); administrative expenses fell to SAR 95.0m (SAR 115m) as administrative salaries fell to
+      SAR 58.0m (SAR 76.5m), and the share-plan expense fell to SAR 6.8m (SAR 16.0m). Royalty and advertising income from sub-franchisees fell to SAR 12.4m (SAR 17.8m). We calculate EBITDA fell 22.7% to
+      SAR 195m, EBITDA margin 19.7% (23.5%); operating margin 8.2% (13.1%). Finance costs and bank charges were SAR 15.5m and finance income SAR 5.3m; zakat and tax rose to SAR 13.5m, so profit attributable
+      to shareholders fell 49.8% to SAR 58.0m; net margin 5.8%; ROE 17.6%. Operating cash flow fell 18.9% to SAR 186m (as re-presented); net debt / EBITDA 0.3x.
+    source: 6014_ALAMAR/2023_Annual_filed2024-03-31.pdf p.9 (income statement), p.43-44 (notes 22-26); 6014_ALAMAR/2024_Annual_filed2025-03-27.pdf p.11 (cash flow)
+    refs:
+    - 6014-FY2023-REV
+    - 6014-FY2023-GP
+    - 6014-FY2023-COGS
+    - 6014-FY2023-EBITDA_C
+    - 6014-FY2023-OPINC
+    - 6014-FY2023-FIN_COST
+    - 6014-FY2023-FIN_INC
+    - 6014-FY2023-ZAKAT_TAX
+    - 6014-FY2023-NI_ATTR
+    - 6014-FY2023-CFO
+    - 6014-FY2023-NET_DEBT
+    - 6014-FY2022-GP
+    - 6014-FY2022-EBITDA_C
+    - 6014-FY2022-OPINC
+  - period: FY2024
+    driver: 'Gross profit fell 12.0% to SAR 258m; gross margin 28.9% (29.5%): revenue fell 10.1% and cost of revenue 9.3%, with direct materials down 14.3% to SAR 250m and salaries down 9.9% to SAR 156m,
+      while other cost-of-revenue items rose to SAR 34.8m (SAR 27.7m). Selling and distribution expenses rose 7.5% to SAR 134m as advertising rose to SAR 64.0m (SAR 53.3m); administrative expenses fell
+      to SAR 90.6m, with legal and professional fees up to SAR 15.3m (SAR 11.3m). Credit losses reversed by SAR 3.4m and the share-plan expense fell to SAR 0.7m. We calculate EBITDA fell 16.9% to SAR 162m,
+      EBITDA margin 18.2%, including a one-off gain of SAR 5.8m on lease modifications; operating margin 5.8%. The share of losses of associates and joint ventures was SAR 3.9m (mainly the Oman associate,
+      SAR 4.3m). Profit attributable to shareholders fell 33.9% to SAR 38.3m; net margin 4.3%; ROE 12.3%. Operating cash flow fell 47.9% to SAR 96.7m (cash generated from operations SAR 110m against SAR
+      196m); cash fell to SAR 96.3m after dividends of SAR 48.2m; net debt / EBITDA 0.5x.'
+    source: 6014_ALAMAR/2024_Annual_filed2025-03-27.pdf p.9 (income statement), p.11 (cash flow), p.43-44 (notes 22-26); 6014_ALAMAR/2025_Annual_filed2026-04-01.pdf p.13, p.36, p.44
+    refs:
+    - 6014-FY2024-REV
+    - 6014-FY2024-GP
+    - 6014-FY2024-COGS
+    - 6014-FY2024-EBITDA_C
+    - 6014-FY2024-OPINC
+    - 6014-FY2024-SHARE_JV
+    - 6014-FY2024-NI_ATTR
+    - 6014-FY2024-CFO
+    - 6014-FY2024-CASH
+    - 6014-FY2024-NET_DEBT
+    - 6014-FY2023-GP
+    - 6014-FY2023-EBITDA_C
+  - period: FY2025
+    driver: 'Gross profit rose 7.6% to SAR 278m; gross margin 29.3% (28.9%). Direct materials rose 7.6% to SAR 269m, in line with revenue (+6.1%), salaries fell to SAR 150m and other cost-of-revenue items
+      rose to SAR 47.9m (SAR 34.8m). Selling and distribution expenses fell 3.2% to SAR 130m, as advertising fell to SAR 45.6m (SAR 64.0m) while aggregator costs rose to SAR 59.6m (SAR 43.6m); administrative
+      expenses rose 12.1% to SAR 102m, with administrative salaries of SAR 61.1m (SAR 52.0m). Other income rose to SAR 19.0m: royalty and advertising income fell to SAR 6.6m (SAR 10.7m), while ''Others'',
+      which the notes do not explain, rose to SAR 12.2m (SAR 5.3m). We calculate EBITDA rose 11.2% to SAR 180m, EBITDA margin 19.1% (18.2%), after a one-off loss of SAR 3.5m on lease modifications; operating
+      margin 6.9%. Finance costs and bank charges were SAR 15.7m (of which bank charges and loan costs SAR 4.7m) and finance income fell to SAR 3.5m; profit attributable to shareholders rose 24.1% to SAR
+      47.6m; net margin 5.0%; ROE 15.9%. Operating cash flow rose 34.5% to SAR 130m. Capex of SAR 38.7m, the Makkah and Taif purchase and dividends of SAR 54.4m cut cash to SAR 38.9m; net debt / EBITDA
+      0.7x.'
+    source: 6014_ALAMAR/2025_Annual_filed2026-04-01.pdf p.11 (income statement), p.13 (cash flow), p.33, p.44 (notes 24-28)
+    refs:
+    - 6014-FY2025-REV
+    - 6014-FY2025-GP
+    - 6014-FY2025-COGS
+    - 6014-FY2025-EBITDA_C
+    - 6014-FY2025-OPINC
+    - 6014-FY2025-FIN_COST
+    - 6014-FY2025-FIN_INC
+    - 6014-FY2025-NI_ATTR
+    - 6014-FY2025-CFO
+    - 6014-FY2025-CAPEX
+    - 6014-FY2025-CASH
+    - 6014-FY2025-NET_DEBT
+    - 6014-FY2024-GP
+    - 6014-FY2024-EBITDA_C
+  - period: 9M2026
+    driver: 'Gross profit rose 23.2% to SAR 240m; gross margin 29.7% (28.5%). Selling and distribution expenses rose 31.8% to SAR 119m and administrative expenses 16.1% to SAR 86.0m, in a period that included
+      Five Guys from 29 April and the Makkah and Taif branches; other income rose to SAR 21.7m (SAR 11.5m), which the company describes as mainly royalties from sub-franchisees, supplier volume rebates
+      and miscellaneous income. We calculate EBITDA rose 16.3% to SAR 146m, EBITDA margin 18.0% (18.3%), after a one-off loss of SAR 2.3m on disposals of property and equipment; operating margin 7.0% (6.3%).
+      Finance costs and bank charges rose to SAR 14.9m (SAR 11.3m) with the new acquisition loan, and finance income fell to SAR 1.6m (SAR 3.0m). Profit attributable to shareholders rose 28.9% to SAR 38.8m;
+      net margin 4.8% (4.4%); annualised ROE 17.5% (13.5%). Operating cash flow rose 38.7% to SAR 124m. The Five Guys purchase (net cash SAR 76.5m) and the SAR 21.1m deferred payment for Makkah and Taif
+      were paid from an SAR 85m loan and cash: debt rose to SAR 103m and net debt including leases to SAR 225m; net debt / EBITDA 1.2x (0.7x).'
+    source: 6014_ALAMAR/2026_Q3_filed2026-11-08.pdf p.5 (income statement), p.7 (cash flow), p.11-12, p.15, p.17
+    refs:
+    - 6014-9M2026-REV
+    - 6014-9M2026-GP
+    - 6014-9M2026-EBITDA_C
+    - 6014-9M2026-OPINC
+    - 6014-9M2026-FIN_COST
+    - 6014-9M2026-FIN_INC
+    - 6014-9M2026-NI_ATTR
+    - 6014-9M2026-CFO
+    - 6014-9M2026-DEBT
+    - 6014-9M2026-NET_DEBT
+    - 6014-9M2025-GP
+    - 6014-9M2025-EBITDA_C
+    - 6014-9M2025-NI_ATTR
+    - 6014-9M2025-NET_DEBT
+  one_offs:
+  - item: Gain on modification of lease liability
+    period: FY2022
+    amount_sar_m: 0.619
+    line: Not named in the income statement (cash-flow adjustment; inside operating profit)
+    source: 6014_ALAMAR/2023_Annual_filed2024-03-31.pdf p.11
+    tax_nci: 'Minorities exist (Jordan 25%, HEA Morocco 51%, Lebanon 5%), but neither the zakat/tax effect nor the minority share of this item is disclosed: not determinable, profit kept as reported'
+  - item: Loss on disposal of property and equipment
+    period: FY2022
+    amount_sar_m: 0.376
+    line: Other income
+    source: 6014_ALAMAR/2023_Annual_filed2024-03-31.pdf p.44
+    tax_nci: 'Minorities exist (Jordan 25%, HEA Morocco 51%, Lebanon 5%), but neither the zakat/tax effect nor the minority share of this item is disclosed: not determinable, profit kept as reported'
+  - item: Loss on modification of lease liability
+    period: FY2023
+    amount_sar_m: 0.076
+    line: Not named in the income statement (cash-flow adjustment; inside operating profit)
+    source: 6014_ALAMAR/2024_Annual_filed2025-03-27.pdf p.11
+    tax_nci: 'Minorities exist (Jordan 25%, HEA Morocco 51%, Lebanon 5%), but neither the zakat/tax effect nor the minority share of this item is disclosed: not determinable, profit kept as reported'
+  - item: Loss on disposal of property and equipment
+    period: FY2023
+    amount_sar_m: 0.014
+    line: Other income
+    source: 6014_ALAMAR/2024_Annual_filed2025-03-27.pdf p.44
+    tax_nci: 'Minorities exist (Jordan 25%, HEA Morocco 51%, Lebanon 5%), but neither the zakat/tax effect nor the minority share of this item is disclosed: not determinable, profit kept as reported'
+  - item: Gain on modification of lease liability
+    period: FY2024
+    amount_sar_m: 5.828
+    line: Not named in the income statement (cash-flow adjustment; inside operating profit)
+    source: 6014_ALAMAR/2025_Annual_filed2026-04-01.pdf p.13
+    tax_nci: 'Minorities exist (Jordan 25%, HEA Morocco 51%, Lebanon 5%), but neither the zakat/tax effect nor the minority share of this item is disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of property and equipment
+    period: FY2024
+    amount_sar_m: 0.317
+    line: Other income
+    source: 6014_ALAMAR/2025_Annual_filed2026-04-01.pdf p.44
+    tax_nci: 'Minorities exist (Jordan 25%, HEA Morocco 51%, Lebanon 5%), but neither the zakat/tax effect nor the minority share of this item is disclosed: not determinable, profit kept as reported'
+  - item: Loss on lease contract modification
+    period: FY2025
+    amount_sar_m: 3.466
+    line: Not named in the income statement (cash-flow adjustment; inside operating profit)
+    source: 6014_ALAMAR/2025_Annual_filed2026-04-01.pdf p.13
+    tax_nci: 'Minorities exist (Jordan 25%, HEA Morocco 51%, Lebanon 5%), but neither the zakat/tax effect nor the minority share of this item is disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of property and equipment
+    period: FY2025
+    amount_sar_m: 0.099
+    line: Other income
+    source: 6014_ALAMAR/2025_Annual_filed2026-04-01.pdf p.44
+    tax_nci: 'Minorities exist (Jordan 25%, HEA Morocco 51%, Lebanon 5%), but neither the zakat/tax effect nor the minority share of this item is disclosed: not determinable, profit kept as reported'
+  - item: Gain on lease modification / terminations
+    period: 9M2025
+    amount_sar_m: 0.274
+    line: Not named in the income statement (cash-flow adjustment; inside operating profit)
+    source: 6014_ALAMAR/2026_Q3_filed2026-11-08.pdf p.7
+    tax_nci: 'Minorities exist (Jordan 25%, HEA Morocco 51%, Lebanon 5%), but neither the zakat/tax effect nor the minority share of this item is disclosed: not determinable, profit kept as reported'
+  - item: Gain on disposal of property and equipment
+    period: 9M2025
+    amount_sar_m: 0.287
+    line: Not named in the income statement (cash-flow adjustment; inside operating profit)
+    source: 6014_ALAMAR/2026_Q3_filed2026-11-08.pdf p.7
+    tax_nci: 'Minorities exist (Jordan 25%, HEA Morocco 51%, Lebanon 5%), but neither the zakat/tax effect nor the minority share of this item is disclosed: not determinable, profit kept as reported'
+  - item: Loss on disposal of property and equipment
+    period: 9M2026
+    amount_sar_m: 2.273
+    line: Not named in the income statement (cash-flow adjustment; inside operating profit)
+    source: 6014_ALAMAR/2026_Q3_filed2026-11-08.pdf p.7
+    tax_nci: 'Minorities exist (Jordan 25%, HEA Morocco 51%, Lebanon 5%), but neither the zakat/tax effect nor the minority share of this item is disclosed: not determinable, profit kept as reported'
+  - item: Gain on lease modification / terminations
+    period: 9M2026
+    amount_sar_m: 0.513
+    line: Not named in the income statement (cash-flow adjustment; inside operating profit)
+    source: 6014_ALAMAR/2026_Q3_filed2026-11-08.pdf p.7
+    tax_nci: 'Minorities exist (Jordan 25%, HEA Morocco 51%, Lebanon 5%), but neither the zakat/tax effect nor the minority share of this item is disclosed: not determinable, profit kept as reported'
+developments:
+- date: '2022-08-09'
+  category: financing
+  text: Alamar listed on Tadawul after the Capital Market Authority approved the offer of 10.6 million shares (42.2% of the company) on 7 June 2022.
+  source: 6014_ALAMAR/2022_Annual_filed2023-03-30.pdf p.12
+- date: '2022'
+  category: operations
+  text: The employee share plan vested 25% on listing, 35% a year later and 40% after two years; its expense fell from SAR 16.0m in FY2022 to SAR 6.8m in FY2023 and SAR 0.7m in FY2024, with a SAR 0.5m reversal
+    in FY2025.
+  source: 6014_ALAMAR/2022_Annual_filed2023-03-30.pdf p.45; 6014_ALAMAR/2025_Annual_filed2026-04-01.pdf p.11
+- date: 2024-03
+  category: event
+  text: The company reports further devaluation of the Egyptian pound in March 2024, after a devaluation in 2023; the translation loss in OCI was SAR 14.5m in FY2024.
+  source: 6014_ALAMAR/2024_Annual_filed2025-03-27.pdf p.45; 6014_ALAMAR/2025_Annual_filed2026-04-01.pdf p.11
+- date: '2024'
+  category: operations
+  text: Advances of SAR 5.5m made in 2023 to start-up ventures in the food sector were reclassified as notes receivable under agreements signed in 2024.
+  source: 6014_ALAMAR/2025_Annual_filed2026-04-01.pdf p.14
+- date: '2025'
+  category: regulation
+  text: BDO Dr. Mohamed Al-Amri & Co. replaced KPMG as auditor for FY2025; all opinions and review conclusions are unmodified.
+  source: 6014_ALAMAR/2025_Annual_filed2026-04-01.pdf p.3; 6014_ALAMAR/2024_Annual_filed2025-03-27.pdf p.3
+- date: '2025-10-01'
+  category: M&A
+  text: Alamar took control of 29 Domino's branches in Makkah and Taif from a sub-franchisee for SAR 39.5m (goodwill SAR 33.5m); the SAR 21.1m deferred part was paid in 2026.
+  source: 6014_ALAMAR/2025_Annual_filed2026-04-01.pdf p.14, p.32-33; 6014_ALAMAR/2026_Q3_filed2026-11-08.pdf p.11
+- date: '2026-04-29'
+  category: M&A
+  text: Alamar completed the purchase of Al Shaghaf Arabia, the Five Guys franchise operator in Saudi Arabia with 13 restaurants, for SAR 84.8m (provisional goodwill SAR 63.6m), financed by an SAR 85m seven-year
+    loan.
+  source: 6014_ALAMAR/2026_Q3_filed2026-11-08.pdf p.9, p.11-12, p.15
+- date: '2026'
+  category: financing
+  text: 'Dividends paid: SAR 68.2m (2023), SAR 48.2m (2024), SAR 54.4m (2025) and SAR 40.5m (9M 2026).'
+  source: 6014_ALAMAR/2024_Annual_filed2025-03-27.pdf p.11; 6014_ALAMAR/2025_Annual_filed2026-04-01.pdf p.13; 6014_ALAMAR/2026_Q3_filed2026-11-08.pdf p.7
+what_it_means:
+  improved: Revenue grew again in FY2025 (+6.1%) and faster in 9M 2026 (+18.3%, or 11.4% without Five Guys, we calculate), with growth in all three markets. We calculate EBITDA rose 11.2% in FY2025 and
+    16.3% in 9M 2026, and ROE recovered to 15.9% in FY2025 from 12.3%.
+  weakened: 'Profitability is well below FY2022: the EBITDA margin was 18.0% in 9M 2026 against 23.5% in FY2022, and Domino''s revenue per restaurant fell each year to FY2025 (we calculate). Acquisitions
+    and dividends moved the balance sheet from net cash of SAR 186m excluding leases at end-2021 to net debt of SAR 73.3m excluding leases at 30 September 2026 (we calculate).'
+  why: Revenue fell in FY2023 and FY2024 in every market while the Domino's network kept growing, so sales per restaurant fell; the Egyptian devaluations cut North African revenue in riyals. From FY2025
+    growth came from more restaurants, the two Saudi acquisitions and higher sales outside Saudi Arabia, while advertising was cut and aggregator costs rose.
+  uncertain: The revenue and profit of the Makkah and Taif branches and of Five Guys (provisional goodwill of SAR 63.6m), the unexplained rise in other income, and currency effects in Egypt and Morocco,
+    which the filings do not quantify.
+confidence_overall: Medium
+data_notes:
+- 'Listing history: Alamar''s shares started trading on Tadawul on 9 August 2022. The FY2021 balance sheet comes from the comparative in the audited FY2022 annual (KPMG), the first annual report after listing;
+  no period from FY2021 to 9M2026 is missing. Annuals are audited (KPMG for FY2022-FY2024, BDO Dr. Mohamed Al-Amri & Co. for FY2025) and interims reviewed. FY2025, 9M2025 and 9M2026 have no XBRL and were
+  read from the PDFs; the FY2023 annual balance sheet (p.8) and the 2026 Q3 balance sheet (p.4) are scanned. 9M2025 revenue (SAR 684.5m) is the same in the 2025 Q3 and 2026 Q3 interims.'
+- 'CAPEX includes capital advances paid to suppliers for fit-outs, shown on their own investing line (note 6.1): FY2022 SAR 76.5m (PP&E 63.3 + intangibles 5.8 + advances 7.4), FY2025 SAR 38.7m (33.9 + 1.4
+  + 3.5), 9M2025 SAR 29.0m (advances 4.7) and 9M2026 SAR 32.5m (advances 6.7). The FY2024 annual nets the FY2023 refund of advances (SAR 3.47m, a separate line in the FY2023 annual) into PP&E purchases,
+  so FY2023 CAPEX is SAR 51.5m on both bases. FY2024 has no capital-advance line: the SAR 1.36m inflow was a refund of advances for investments, not capex (CAPEX SAR 23.6m).'
+- 'CFO basis: the annuals from the FY2024 report on deduct finance income from operating cash flow and show finance income received in financing (SAR 5.16m in FY2023, SAR 7.10m in FY2024, SAR 3.46m in FY2025);
+  FY2022 and the 9M interims keep finance income inside operating cash flow (finance income SAR 2.97m in 9M2025 and SAR 1.57m in 9M2026). FY2023 CFO was SAR 190.4m as first reported and SAR 185.7m as re-presented
+  (loan interest of SAR 0.48m also moved to financing); FY2024 CFO was SAR 97.0m in the FY2024 annual and SAR 96.7m in the FY2025 annual, which keeps loan interest (SAR 0.34m) in operating. On the interim
+  basis (finance income received in operating) we calculate FY2023 CFO of SAR 190.9m, FY2024 SAR 103.8m and FY2025 SAR 133.5m. Lease payments are in financing in all periods.'
+- 'FIN_COST is ''finance costs and bank charges'': bank charges and loan finance cost of SAR 5.71m (FY2022), 5.29m (FY2023), 4.79m (FY2024) and 4.67m (FY2025), plus lease interest of SAR 12.92m, 10.19m,
+  9.82m and 11.00m. Loan interest is small before 2026 (SAR 0.48m in FY2023, 0.34m in FY2024), so most of the first part is bank charges; treating all of it as an operating cost would lower FY2025 EBITDA
+  to SAR 175.6m (we calculate).'
+- 'Rent outside IFRS 16 (short-term and variable rent in cost of revenue, selling and administrative expenses) is inside EBITDA: SAR 17.1m (FY2022, 6.8% of EBITDA), SAR 16.9m (FY2023, 8.7%), SAR 11.5m (FY2024,
+  7.1%) and SAR 13.5m (FY2025, 7.5%). Alamar''s EBITDA is after this rent, so it is not fully like-for-like with peers whose leases are all on the balance sheet.'
+- 'EBITDA excluding one-offs (we calculate): SAR 252.3m (FY2022), SAR 195.3m (FY2023), SAR 156.0m (FY2024), SAR 183.6m (FY2025), SAR 124.6m (9M2025) and SAR 147.3m (9M2026); margins 23.4%, 19.7%, 17.5%,
+  19.4%, 18.2% and 18.2%; growth -22.6% (FY2023), -20.1% (FY2024), +17.7% (FY2025) and +18.2% (9M2026). The one-offs are lease modification and termination results (gain SAR 5.83m in FY2024, loss SAR 3.47m
+  in FY2025) and disposal results on property and equipment (loss SAR 2.27m in 9M2026); the income-statement line holding the lease results is not named.'
+- 'The employee share plan stays in EBITDA (not called non-recurring): SAR 16.04m in FY2022 (equity-settled 7.46, cash-settled 8.58), SAR 6.77m in FY2023, SAR 0.71m in FY2024 and a reversal of SAR 0.48m
+  in FY2025 and 9M2025. EBITDA before the plan was SAR 268.6m in FY2022 (25.0% of revenue) and SAR 202.0m in FY2023 (20.4%) (we calculate).'
+- 'Expected credit losses stay in EBITDA: reversals of SAR 0.81m (FY2022), 0.53m (FY2023) and 3.45m (FY2024), charges of SAR 0.98m in FY2025 and 9M2026. FY2024 EBITDA without the reversal was SAR 158.7m
+  (we calculate). IMPAIR_CF holds impairments of property and equipment: SAR 1.03m (FY2023), 0.80m (FY2024) and a reversal of SAR 0.85m (FY2025).'
+- 'Minorities: HEA Trade and Services Morocco is 49% owned and consolidated (51% minority), Jordan 75%, Lebanon 95%, Qatar, UAE and Bahrain 99%; the minority share of profit was negative every period (SAR
+  -0.30m in FY2022 to SAR -3.32m in FY2024, SAR -1.41m in 9M2026). SHARE_JV is mainly the 30% Oman associate (share of loss SAR 4.29m in FY2024 and SAR 1.32m in FY2025, the latter taken to payables because
+  the investment is nil); Kasual+ is carried at nil and the Kuwait joint venture is not operational.'
+- 'FX and hyperinflation: no filing applies IAS 29, including for Lebanon, where the filings mention only an impairment of restricted US-dollar bank balances recorded in prior years; the Lebanese pound
+  is translated at SAR 0.00009 (end-2022) and 0.000042 (end-2024 and end-2025). Translation differences of foreign subsidiaries go to OCI.'
+- The 2026 Q3 interim reclassified SAR 2.85m of security deposits at 31 December 2025 from current to non-current receivables (non-current SAR 6.89m to SAR 9.73m); totals are unchanged and FY2025 is kept
+  as in the annual.
+- 'Items not explained by the filings: a ''Contribution from shareholders'' of SAR 16.15m credited to equity in FY2022 (SAR 4.58m from the parent and SAR 11.57m from other shareholders); FY2025 other income
+  ''Others'' of SAR 12.2m (SAR 5.3m); and differences between notes in the market split (FY2025 revenue note: Saudi Arabia SAR 620.2m, Other GCC and Levant 218.5m, North Africa 107.1m; segment note 618.7m,
+  220.5m and 106.7m) and in FY2024 segment profit between the FY2024 and FY2025 annuals. We use the segment note for markets.'

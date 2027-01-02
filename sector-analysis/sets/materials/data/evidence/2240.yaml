@@ -1,0 +1,648 @@
+# Evidence from Advanced Building Industries Company (formerly Zamil Industrial Investment Company) filings. Facts only; page = physical PDF page;
+# amounts in SAR m. The FY2025 annual and 2026 interims print the riyal symbol, transcribed in quotes as SAR.
+ticker: '2240'
+company: Advanced Building Industries Company (formerly Zamil Industrial Investment Company)
+perimeter_changes:
+- event: Discontinued operations (branch closed before 2022) with no revenue; result shown below continuing profit
+  type: discontinued
+  date: '2023'
+  consideration: null
+  revenue_contribution: 0
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2023
+  unit: SAR m
+  source: 2240_SENAAT/2024_Annual_filed2025-04-08.pdf
+  page: 13
+  quote: Profit before zakat and income tax from discontinued operations 111 39,329
+  note: The FY2023 discontinued profit (39.3) includes a 22.1 reversal of impairment on an asset held for sale; outside continuing PBT and IMPAIR_CF.
+- event: Gulf Insulation Group (51%) buys Building Component Solutions from Zamil Steel Holding for 120; partial loss of control, excess 39.36 taken to
+    equity
+  type: new_subsidiary
+  date: '2024-12-31'
+  consideration: 120.0
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2024
+  unit: SAR m
+  source: 2240_SENAAT/2024_Annual_filed2025-04-08.pdf
+  page: 16
+  quote: Gulf Insulation Group, has acquired 100% ownership of Building Component Solutions Company Limited, one of the subsidiaries under Zamil Steel Holding
+    Company Limited
+  note: Intra-group transfer; no change in consolidated revenue, but the outside 49% of GIG now shares in Building Component Solutions.
+- event: Zamil Steel Industries Abu Dhabi (LLC) closed
+  type: deconsolidation
+  date: '2024'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2024
+  unit: SAR m
+  source: 2240_SENAAT/2024_Annual_filed2025-04-08.pdf
+  page: 16
+  quote: Zamil Steel Industries Abu Dhabi (LLC), a subsidiary, managagement decided to close the Company. Legal formalities has been completed.
+  note: Revenue of the closed company not disclosed; the FY2024 perimeter step is not determinable.
+- event: GIG agrees to buy the remaining 49% of Arabian Fiberglass Insulation (AFICO) for 123.75; recorded as a liability at 31 December 2024 on restatement
+  type: acquisition
+  date: '2024-12-19'
+  consideration: 123.75
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2024
+  unit: SAR m
+  source: 2240_SENAAT/2025_Annual_filed2026-04-07.pdf
+  page: 71
+  quote: signed a share purchase agreement (SPA) with the foreign shareholder of Arabian Fiberglass Insulation Company Limited ("AFICO") to acquire the
+    remaining 49%
+  note: 'Purchase of a minority stake in a consolidated subsidiary: no revenue change; NCI falls.'
+- event: Control of Middle East Air Conditioners (MEAC) obtained, 51% to 100%; bargain purchase gain 0.152
+  type: acquisition
+  date: '2025-02-25'
+  consideration: 3.591
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2025
+  unit: SAR m
+  source: 2240_SENAAT/2025_Annual_filed2026-04-07.pdf
+  page: 38
+  quote: the Company acquired the control of MEAC and all legal formalities have been completed.
+  note: MEAC net assets 7.6 (no inventories or receivables from customers); revenue not disclosed.
+- event: MRO Supply Company, new 100% subsidiary
+  type: new_subsidiary
+  date: '2026'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: 9M2026
+  unit: SAR m
+  source: 2240_SENAAT/2026_Q3_filed2026-11-17.pdf
+  page: 12
+  quote: MRO Supply Company Saudi Arabia 100% -
+  note: Revenue not disclosed.
+segments:
+- period: FY2022
+  segment: Air conditioners / Steel / Insulation (old basis)
+  basis: operating
+  revenue: 3926.186
+  profit: null
+  unit: SAR m
+  source: 2240_SENAAT/2023_Annual_filed2024-04-04.pdf
+  page: 56
+  note: AC 1,464.1, steel 2,265.8, insulation 222.0 (external revenue, FY2023 annual).
+- period: FY2023
+  segment: Air conditioners / Steel / Insulation (old basis)
+  basis: operating
+  revenue: 4684.427
+  profit: null
+  unit: SAR m
+  source: 2240_SENAAT/2024_Annual_filed2025-04-08.pdf
+  page: 57
+  note: AC 1,508.4 (operating loss 366.8), steel 2,891.9 (profit 37.7), insulation 327.7 (profit 30.7).
+- period: FY2024
+  segment: Air conditioners / Steel / Insulation (old basis)
+  basis: operating
+  revenue: 6090.496
+  profit: null
+  unit: SAR m
+  source: 2240_SENAAT/2024_Annual_filed2025-04-08.pdf
+  page: 56
+  note: AC 2,503.7 (operating loss 44.9), steel 3,290.7 (profit 191.2), insulation 325.0 (profit 64.3).
+- period: FY2024
+  segment: Air conditioners / Steel / Construction / Insulation (new basis)
+  basis: operating
+  revenue: 6090.496
+  profit: 174.449
+  unit: SAR m
+  source: 2240_SENAAT/2025_Annual_filed2026-04-07.pdf
+  page: 64
+  note: AC 1,522.6 (operating loss 38.4), steel 2,774.8 (151.0), construction 1,550.8 (33.7), insulation 325.0 (64.3); total segment revenue before eliminations.
+- period: FY2025
+  segment: Air conditioners / Steel / Construction / Insulation (new basis)
+  basis: operating
+  revenue: 6200.549
+  profit: 260.701
+  unit: SAR m
+  source: 2240_SENAAT/2025_Annual_filed2026-04-07.pdf
+  page: 63
+  note: AC 1,621.7 (operating profit 71.5), steel 3,042.4 (220.5), construction 1,053.8 (loss 133.2), insulation 603.0 (137.8).
+- period: 9M2025
+  segment: Air conditioners / Steel / Construction / Insulation
+  basis: operating
+  revenue: 4556.293
+  profit: 247.613
+  unit: SAR m
+  source: 2240_SENAAT/2026_Q3_filed2026-11-17.pdf
+  page: 25
+  note: 'Restated: AC 1,132.6 (operating profit 104.6), steel 2,247.1 (140.2), construction 835.0 (loss 58.6), insulation 441.1 (104.2).'
+- period: 9M2026
+  segment: Air conditioners / Steel / Construction / Insulation
+  basis: operating
+  revenue: 4200.846
+  profit: null
+  unit: SAR m
+  source: 2240_SENAAT/2026_Q3_filed2026-11-17.pdf
+  page: 24
+  note: AC 1,194.7 (operating loss 88.2, after the 21 shortage), steel 2,257.1 (261.8), construction 357.9 (loss 72.4), insulation 465.7 (104.3).
+- period: FY2025
+  segment: Geography
+  basis: geographic
+  revenue: 6200.549
+  profit: null
+  unit: SAR m
+  source: 2240_SENAAT/2025_Annual_filed2026-04-07.pdf
+  page: 65
+  note: Saudi Arabia 4,979.1 (4,958.4), India 503.6 (404.8), Egypt 460.5 (467.0), Vietnam 249.0 (250.6).
+- period: 9M2026
+  segment: Geography
+  basis: geographic
+  revenue: 4200.846
+  profit: null
+  unit: SAR m
+  source: 2240_SENAAT/2026_Q3_filed2026-11-17.pdf
+  page: 26
+  note: Saudi Arabia 3,241.1 (3,644.3), other Asian countries 570.7 (552.1), Egypt 389.1 (359.8).
+revenue_drivers:
+- period: FY2023
+  driver: Revenue by geography (FY2022 in brackets); the FY2024 annual swaps the Egypt and other-Asian labels for FY2023
+  value: 719.59
+  unit: SAR m
+  source: 2240_SENAAT/2023_Annual_filed2024-04-04.pdf
+  page: 59
+  quote: Egypt 719,590 491,003
+  note: Other Asian countries 538.901 (647.971); FY2024 annual p.32 shows Egypt 538,901 and other Asian 719,590 for FY2023.
+- period: FY2023
+  driver: 'Fire at the air-conditioner factory on 3 March 2023: inventory written off 162.8, PP&E impairment 8.25, insurance income 183.2'
+  value: 162.788
+  unit: SAR m
+  source: 2240_SENAAT/2023_Annual_filed2024-04-04.pdf
+  page: 38
+  quote: inventories damaged by fire amounting to SR 162.8 million was written off.
+- period: FY2024
+  driver: Expected credit losses on receivables and contract assets (FY2023 in brackets)
+  value: 250.806
+  unit: SAR m
+  source: 2240_SENAAT/2025_Annual_filed2026-04-07.pdf
+  page: 10
+  quote: Allowance for expected credit losses 12 & 13 (95,070) (250,806)
+  note: FY2023 157.1 (FY2024 annual p.9).
+- period: FY2025
+  driver: Expected credit losses fell to 95.1 (250.8)
+  value: 95.07
+  unit: SAR m
+  source: 2240_SENAAT/2025_Annual_filed2026-04-07.pdf
+  page: 10
+  quote: Allowance for expected credit losses 12 & 13 (95,070) (250,806)
+- period: FY2025
+  driver: Receivable from a construction contractor fully provided after the contract was terminated in 2023
+  value: 87.1
+  unit: SAR m
+  source: 2240_SENAAT/2025_Annual_filed2026-04-07.pdf
+  page: 46
+  quote: 'the total due from customer amounted to SAR 87.1 million (31 December 2024: SAR 115.1'
+  note: Court penalty of 29 offset against the receivable in 2025 (p.47).
+- period: FY2025
+  driver: Selling and distribution and G&A expenses (FY2024 in brackets)
+  value: 556.546
+  unit: SAR m
+  source: 2240_SENAAT/2025_Annual_filed2026-04-07.pdf
+  page: 10
+  quote: General and administration expenses 30 (556,546) (434,642)
+  note: Selling and distribution 198.8 (175.1).
+- period: FY2025
+  driver: Inventory write-down to net realisable value in the cash flow
+  value: 46.95
+  unit: SAR m
+  source: 2240_SENAAT/2025_Annual_filed2026-04-07.pdf
+  page: 13
+  quote: Net realizable value adjustment 11 46,951 35,932
+  note: Recurring operating charge (not a one-off).
+- period: 9M2026
+  driver: Net inventory shortage found in April 2026 counts, charged to cost of revenue in Q2 2026 (Air Conditioners segment)
+  value: 21.0
+  unit: SAR m
+  source: 2240_SENAAT/2026_Q3_filed2026-11-17.pdf
+  page: 18
+  quote: a net inventory shortage of SAR 21 million which was recognized in cost of revenue for the three-month period ended 30 June 2026
+  note: 'Not treated as a one-off: the auditor cannot tell which period it belongs to.'
+- period: 9M2026
+  driver: Expected credit losses and selling expenses (9M2025 in brackets)
+  value: 80.105
+  unit: SAR m
+  source: 2240_SENAAT/2026_Q3_filed2026-11-17.pdf
+  page: 7
+  quote: Allowance for expected credit losses (51,468) (51,071) (80,105) (96,262)
+  note: Selling and distribution 164.9 (147.5); G&A 424.7 (364.0); NRV charge 19.3 (11.3).
+- period: 9M2026
+  driver: Revenue by segment, 9M2026 (Construction segment revenue fell 57%)
+  value: 357.904
+  unit: SAR m
+  source: 2240_SENAAT/2026_Q3_filed2026-11-17.pdf
+  page: 24
+  quote: Total revenue 1,194,669 2,257,067 357,904 465,693 4,275,333 1,692 (76,179) 4,200,846
+one_offs:
+- period: FY2022
+  item: Gain on sale of investment in an associate
+  amount: 1.072
+  unit: SAR m
+  pnl_line: Other income, net (note 11)
+  recurring: false
+  source: 2240_SENAAT/2022_Annual_filed2023-04-05.pdf
+  page: 36
+  quote: Gain of sale in investment in associate 1,072 -
+- period: FY2022
+  item: Gain on disposal of property, plant and equipment
+  amount: 0.059
+  unit: SAR m
+  pnl_line: Other income, net (note 11)
+  recurring: false
+  source: 2240_SENAAT/2022_Annual_filed2023-04-05.pdf
+  page: 36
+  quote: Gain (loss) on disposal of property, plant and equipment 59 (1,570)
+- period: FY2022
+  item: Gain on derecognition of leases
+  amount: 0.249
+  unit: SAR m
+  pnl_line: Cash-flow add-back (other income)
+  recurring: false
+  source: 2240_SENAAT/2023_Annual_filed2024-04-04.pdf
+  page: 14
+  quote: Gain on derecognition of leases (3,170) (249)
+- period: FY2023
+  item: Write-off of inventories damaged in the fire of 3 March 2023 (air-conditioner factory)
+  amount: 162.788
+  unit: SAR m
+  pnl_line: Separate line above operating loss
+  recurring: false
+  source: 2240_SENAAT/2023_Annual_filed2024-04-04.pdf
+  page: 10
+  quote: Write-off of inventory 16 (162,788) -
+- period: FY2023
+  item: Income from insurance claim for the fire of 3 March 2023, net
+  amount: 183.24
+  unit: SAR m
+  pnl_line: Below operating loss, above profit before zakat
+  recurring: false
+  source: 2240_SENAAT/2023_Annual_filed2024-04-04.pdf
+  page: 10
+  quote: Income from insurance claim, net 16 183,240 -
+- period: FY2023
+  item: Gain on disposal of property, plant and equipment (continuing; includes the Zamil Higher Institute building, gain 11.3)
+  amount: 10.67
+  unit: SAR m
+  pnl_line: Other income, net (note 11)
+  recurring: false
+  source: 2240_SENAAT/2024_Annual_filed2025-04-08.pdf
+  page: 34
+  quote: (Loss)/gain on disposal of property, plant and equipment (11,556) 10,670
+  note: The cash-flow total also includes 15.7 in discontinued operations.
+- period: FY2023
+  item: Gain on derecognition of leases (continuing part)
+  amount: 0.009
+  unit: SAR m
+  pnl_line: Other income, net
+  recurring: false
+  source: 2240_SENAAT/2024_Annual_filed2025-04-08.pdf
+  page: 13
+  quote: Gain on derecognition of leases - (3,170)
+  note: 'We calculate: cash-flow add-back 3.170 less 3.161 in discontinued operations (note 13 p.35).'
+- period: FY2024
+  item: Scrap sales from the fire incident
+  amount: 33.027
+  unit: SAR m
+  pnl_line: Other income (note 32)
+  recurring: false
+  source: 2240_SENAAT/2025_Annual_filed2026-04-07.pdf
+  page: 59
+  quote: Scrap sales from fire incident - 33,027
+- period: FY2024
+  item: Loss on disposal of property, plant and equipment (includes the Jeddah land, loss 4.8)
+  amount: 11.556
+  unit: SAR m
+  pnl_line: Other operating expenses (note 31)
+  recurring: false
+  source: 2240_SENAAT/2025_Annual_filed2026-04-07.pdf
+  page: 59
+  quote: Loss on disposal of property, plant and equipment - 11,556
+  note: Jeddah land sold for 17.2 (FY2024 annual note 15.2 p.38).
+- period: FY2025
+  item: Gain on disposal of property, plant and equipment
+  amount: 1.198
+  unit: SAR m
+  pnl_line: Other operating income
+  recurring: false
+  source: 2240_SENAAT/2025_Annual_filed2026-04-07.pdf
+  page: 10
+  quote: Other operating income 1,198 12,199
+- period: FY2025
+  item: Gain on derecognition of leases
+  amount: 0.303
+  unit: SAR m
+  pnl_line: Cash-flow add-back (other income)
+  recurring: false
+  source: 2240_SENAAT/2025_Annual_filed2026-04-07.pdf
+  page: 13
+  quote: Gain on derecognition of leases (303) -
+- period: FY2025
+  item: Bargain purchase gain on Middle East Air Conditioners (MEAC)
+  amount: 0.152
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 2240_SENAAT/2025_Annual_filed2026-04-07.pdf
+  page: 39
+  quote: Gain arising on bargain purchase (152)
+- period: 9M2025
+  item: Gain on disposal of property, plant and equipment
+  amount: 1.102
+  unit: SAR m
+  pnl_line: Other operating income (note 3)
+  recurring: false
+  source: 2240_SENAAT/2026_Q3_filed2026-11-17.pdf
+  page: 16
+  quote: 'gain on disposal amounting to SAR 448 thousand (nine-month period ended 30 September 2025: gain of SAR 1,102 thousand)'
+- period: 9M2025
+  item: Bargain purchase gain on Middle East Air Conditioners (MEAC)
+  amount: 0.152
+  unit: SAR m
+  pnl_line: Other income
+  recurring: false
+  source: 2240_SENAAT/2026_Q3_filed2026-11-17.pdf
+  page: 10
+  quote: Bargain purchase gain - (152)
+- period: 9M2026
+  item: Gain on disposal of property, plant and equipment
+  amount: 0.448
+  unit: SAR m
+  pnl_line: Other operating income (note 3)
+  recurring: false
+  source: 2240_SENAAT/2026_Q3_filed2026-11-17.pdf
+  page: 16
+  quote: 'gain on disposal amounting to SAR 448 thousand (nine-month period ended 30 September 2025: gain of SAR 1,102 thousand)'
+restatements:
+- period_restated: 9M2025
+  item: Profit attributable to shareholders
+  from: 77.222
+  to: 111.101
+  unit: SAR m
+  reason: 'Inventory correction in the Air Conditioners segment: cost of revenue lower by 33.9 (opening inventory -66.3, 30 September 2025 -32.4)'
+  source: 2240_SENAAT/2026_Q3_filed2026-11-17.pdf
+  page: 30
+  quote: Shareholders of the Company 77,222 33,879 - 111,101
+- period_restated: 9M2025
+  item: Gross profit
+  from: 852.5
+  to: 867.695
+  unit: SAR m
+  reason: Inventory correction +33.9 and reclassification of expenses from selling and G&A into cost of revenue -18.7
+  source: 2240_SENAAT/2026_Q3_filed2026-11-17.pdf
+  page: 30
+  quote: Cost of revenue (3,703,793) 33,879 (18,684) (3,688,598)
+- period_restated: FY2025
+  item: Inventories at 31 December 2025 (balance sheet only; FY2025 profit not restated)
+  from: 1521.201
+  to: 1421.441
+  unit: SAR m
+  reason: 'Inventory correction 99.8; restated total assets 5,818.8, total equity 594.0, equity attributable to shareholders 448.0 (FY2025 annual: 5,918.6
+    / 693.8 / 547.8)'
+  source: 2240_SENAAT/2026_Q3_filed2026-11-17.pdf
+  page: 29
+  quote: Inventories 1,521,201 (99,760) 1,421,441
+- period_restated: FY2024
+  item: Inventories at 1 January 2025 (re-restated)
+  from: 1438.895
+  to: 1372.585
+  unit: SAR m
+  reason: Inventory correction 66.3; restated total equity 479.1, equity attributable 384.1, total assets 5,966.8
+  source: 2240_SENAAT/2026_Q3_filed2026-11-17.pdf
+  page: 30
+  quote: Inventories 1,438,895 (66,310) 1,372,585
+- period_restated: FY2024
+  item: Non-controlling interests and accruals at 31 December 2024
+  from: 190.669
+  to: 95.008
+  unit: SAR m
+  reason: AFICO 49% purchase agreement (19 December 2024) recognised as a liability of 123.75 at the agreement date; NCI -95.7, retained earnings -28.1
+  source: 2240_SENAAT/2025_Annual_filed2026-04-07.pdf
+  page: 72
+  quote: Non-controlling interests at 31 December 2024 decreased by SAR 95.7 million rather than the decrease of SAR 97.6 million
+- period_restated: FY2022
+  item: Total assets (receivables and contract liabilities grossed up)
+  from: 5903.47
+  to: 6007.03
+  unit: SAR m
+  reason: Receivables and contract liabilities each increased by 103.6 in the FY2023 annual comparative (note 42); total assets 5,903.5 to 6,007.0
+  source: 2240_SENAAT/2023_Annual_filed2024-04-04.pdf
+  page: 65
+  quote: Certain of the prior year numbers have been reclassified to conform with the presentation in the current period.
+- period_restated: FY2022
+  item: Net cash from operating activities (dataset correction, not a company restatement)
+  from: -317.93
+  to: -294.026
+  unit: SAR m
+  reason: The XBRL value included the FX effect on cash (-23.9); the dataset uses the printed total
+  source: 2240_SENAAT/2023_Annual_filed2024-04-04.pdf
+  page: 14
+  quote: Net cash from (used in) operating activities 856,013 (294,026)
+- period_restated: FY2023
+  item: Net cash from operating activities (dataset correction)
+  from: 847.831
+  to: 856.013
+  unit: SAR m
+  reason: The XBRL value included the FX effect on cash (-8.2); printed total used
+  source: 2240_SENAAT/2024_Annual_filed2025-04-08.pdf
+  page: 13
+  quote: Net cash flows from operating activities 278,208 856,013
+- period_restated: FY2024
+  item: Net cash from operating activities (dataset correction; re-presented in the FY2025 annual)
+  from: 251.931
+  to: 276.445
+  unit: SAR m
+  reason: The XBRL value included the FX effect on cash (-24.5); printed total used, as re-presented in the FY2025 annual (lease interest 1.8 moved into
+    operating; originally 278.2)
+  source: 2240_SENAAT/2025_Annual_filed2026-04-07.pdf
+  page: 13
+  quote: Effect of exchange rate fluctuations on cash and cash equivalents 3,736 (24,514
+- period_restated: FY2025
+  item: Net cash from operating activities (dataset correction)
+  from: 128.76
+  to: 125.024
+  unit: SAR m
+  reason: The XBRL value included the FX effect on cash (+3.7); printed total used
+  source: 2240_SENAAT/2025_Annual_filed2026-04-07.pdf
+  page: 13
+  quote: Net cash generated from operating activities 125,024 276,445
+significant_events:
+- date: '2023-03-03'
+  event: Fire at the Zamil Air Conditioners and Home Appliances factory; inventory 162.8 written off, PP&E impairment 8.25, insurance claim 183 accepted
+    (121.1 received in 2024)
+  financial_effect: 20.452
+  source: 2240_SENAAT/2024_Annual_filed2025-04-08.pdf
+  page: 38
+  quote: the total claim amount, that was accepted and acknowledged by the insurance company amounted to SR 183 million (net of insurance expenses)
+- date: '2023-09-28'
+  event: EGM approves using the statutory reserve to absorb accumulated losses of 169.25
+  financial_effect: null
+  source: 2240_SENAAT/2023_Annual_filed2024-04-04.pdf
+  page: 45
+  quote: use a portion of the statutory reserve to absorb the Parent Company's accumulated losses of SR 169.25 million.
+- date: '2024-12-31'
+  event: Building Component Solutions moved under Gulf Insulation Group (51%) for 120; Zamil Steel Construction renamed Advanced Building Solutions for
+    Projects
+  financial_effect: 39.361
+  source: 2240_SENAAT/2024_Annual_filed2025-04-08.pdf
+  page: 16
+  quote: the excess of consideration received over book value of net assets of the partial disposal of ownership in the subsidiary amounted to SR 39.36
+    million
+- date: '2025-09-21'
+  event: Name changed from Zamil Industrial Investment Company to Advanced Building Industries Company
+  financial_effect: null
+  source: 2240_SENAAT/2025_Annual_filed2026-04-07.pdf
+  page: 14
+  quote: On 21 September 2025, following the approval of the Extraordinary General Assembly, Zamil Industrial Investment Company's name was changed to Advanced
+    Building Industries Company.
+- date: '2025-09-30'
+  event: Zakat assessments for 2015-2018 reduced from 185.5 to 61 and fully paid by September 2025
+  financial_effect: -61.0
+  source: 2240_SENAAT/2025_Annual_filed2026-04-07.pdf
+  page: 53
+  quote: reduced the additional zakat liability for the years 2015 to 2018 from SAR 185.5 million to SAR 61 million.
+- date: '2025'
+  event: Court penalty of 29 on the air-conditioning services subsidiary in the contractor dispute; 7.1 paid after offsetting 21.9 of receivables
+  financial_effect: -29.0
+  source: 2240_SENAAT/2025_Annual_filed2026-04-07.pdf
+  page: 47
+  quote: the court issued ruling in the said case by imposing a penalty of SAR 29 million
+- date: '2026-05-31'
+  event: Gulf Insulation Group applies to the CMA and Tadawul to list on the Main Market; not classified as held for sale
+  financial_effect: null
+  source: 2240_SENAAT/2026_Q3_filed2026-11-17.pdf
+  page: 12
+  quote: Gulf Insulation Group, one of the subsidiaries of the Company has submitted an application to the Capital Market Authority ("CMA") to register
+    its shares
+- date: '2026-06-30'
+  event: 'Inventory investigation in the Air Conditioners segment: prior balances restated (66 at 31 December 2024, 100 at 31 December 2025) and a 21 shortage
+    charged in Q2 2026; investigation still in progress'
+  financial_effect: -21.0
+  source: 2240_SENAAT/2026_Q3_filed2026-11-17.pdf
+  page: 4
+  quote: management's investigation into the nature and completeness of the identified inventory shortages and discrepancies is still in progress.
+- date: 2026-11
+  event: Appeal court rejects the contractor's claim of 376 (plus 37.6 of fees) against the group
+  financial_effect: null
+  source: 2240_SENAAT/2026_Q3_filed2026-11-17.pdf
+  page: 19
+  quote: issued a final judgment in favor of the Group, upholding the initial ruling and rejecting the customer's claim.
+audit_opinion:
+- period: FY2022
+  opinion: unmodified (Ernst & Young)
+  emphasis_of_matter: none
+  source: 2240_SENAAT/2022_Annual_filed2023-04-05.pdf
+  page: 3
+- period: FY2023
+  opinion: unmodified (Ernst & Young)
+  emphasis_of_matter: none
+  source: 2240_SENAAT/2023_Annual_filed2024-04-04.pdf
+  page: 3
+- period: FY2024
+  opinion: unmodified (Ernst & Young)
+  emphasis_of_matter: none
+  source: 2240_SENAAT/2024_Annual_filed2025-04-08.pdf
+  page: 3
+- period: FY2025
+  opinion: unmodified (KPMG); key audit matters on expected credit losses and long-term contracts
+  emphasis_of_matter: restated comparative information at 31 December 2024 (note 42)
+  source: 2240_SENAAT/2025_Annual_filed2026-04-07.pdf
+  page: 6
+- period: 2026 Q1
+  opinion: unmodified review conclusion (KPMG)
+  emphasis_of_matter: restated comparatives
+  source: 2240_SENAAT/2026_Q1_filed2026-05-13.pdf
+  page: 4
+- period: 2026 Q2
+  opinion: 'qualified review conclusion (KPMG): inventory investigation in the Air Conditioners segment'
+  emphasis_of_matter: none
+  source: 2240_SENAAT/2026_Q2_filed2026-08-19.pdf
+  page: 4
+- period: 9M2026
+  opinion: 'qualified review conclusion (KPMG): inventory adjustments, allocation of the 21 shortage, goods in transit and accruals'
+  emphasis_of_matter: none
+  source: 2240_SENAAT/2026_Q3_filed2026-11-17.pdf
+  page: 4
+kpis_in_filings:
+- period: FY2022-9M2026
+  kpi: Tonnes shipped, units sold, backlog, capacity or utilisation
+  value: null
+  unit: count
+  source: 2240_SENAAT/2025_Annual_filed2026-04-07.pdf
+  page: 63
+  status: not found
+special_extractions:
+- item: 'Balance sheet at 31 December 2025: FY2025 annual (kept in the dataset) against the 2026 Q3 restatement'
+  values:
+    TA:
+    - 5918.589
+    - 5818.8
+    TE:
+    - 693.8
+    - 594.0
+    EQ_ATTR:
+    - 547.8
+    - 448.0
+  unit: SAR m
+  source: 2240_SENAAT/2025_Annual_filed2026-04-07.pdf p.9; 2240_SENAAT/2026_Q3_filed2026-11-17.pdf p.29
+- item: Balance sheet at 1 January 2025 after the 2026 Q3 re-restatement
+  values:
+    TA: 5966.8
+    TE: 479.1
+    EQ_ATTR: 384.1
+    inventory_adjustment: -66.3
+  unit: SAR m
+  source: 2240_SENAAT/2026_Q3_filed2026-11-17.pdf p.30
+- item: Implied Q4 2025 profit attributable to shareholders (we calculate)
+  values:
+    FY2025_reported: 101.027
+    9M2025_restated: 111.101
+    Q4_mixed_basis: -10.074
+    Q4_original_basis: 23.805
+    FY2025_profit_overstatement_implied: 33.45
+  unit: SAR m
+  source: 2240_SENAAT/2025_Annual_filed2026-04-07.pdf p.10; 2240_SENAAT/2026_Q3_filed2026-11-17.pdf p.30
+- item: Inventory adjustments from the investigation (auditor totals)
+  values:
+    31Dec2024: 66
+    31Dec2025: 100
+    30Sep2026: 105
+    shortage_2026: 21
+    total_30Sep2026: 126
+  unit: SAR m
+  source: 2240_SENAAT/2026_Q3_filed2026-11-17.pdf p.4
+- item: Finance income not printed separately (FIN_INC blank)
+  values:
+    FY2022: null
+    9M2025: null
+    9M2026: null
+  unit: SAR m
+  source: 2240_SENAAT/2022_Annual_filed2023-04-05.pdf p.36; 2240_SENAAT/2026_Q3_filed2026-11-17.pdf p.7
+- item: Revenue outside Saudi Arabia (we calculate)
+  values:
+    FY2022: 1139.0
+    FY2023: 1258.5
+    FY2024: 1122.5
+    FY2025: 1213.1
+    9M2025: 912.0
+    9M2026: 959.8
+  unit: SAR m
+  source: 2240_SENAAT/2023_Annual_filed2024-04-04.pdf p.59; 2240_SENAAT/2025_Annual_filed2026-04-07.pdf p.65; 2240_SENAAT/2026_Q3_filed2026-11-17.pdf p.26
+open_questions:
+- The FY2023 annual gives Egypt 719.6 and other Asian countries 538.9 for FY2023; the FY2024 annual comparative swaps them (Egypt 538.9, other Asian 719.6).
+- Revenue of the closed Abu Dhabi company (2024), MEAC (from February 2025) and MRO Supply (2026) is not disclosed, so the perimeter step is not determinable
+  from FY2024.
+- FY2025 profit has not been restated for the inventory correction although the 31 December 2025 balance sheet was (implied overstatement about 33.5); the
+  outcome of the investigation, and which periods the 21 shortage belongs to, are open.
+- The FY2023 impairment (8.25, continuing) sits next to a 22.1 reversal on an asset held for sale inside the discontinued result; IMPAIR_CF was corrected
+  to 8.252.

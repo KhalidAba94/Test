@@ -1,0 +1,946 @@
+# Evidence from Avalon Pharma (Middle East Pharmaceutical Industries Company) filings. Facts only; page = physical PDF page; amounts in SAR m
+# (the filings print SAR). Scanned pages read from the OCR cache: FY2023 annual p.7 and p.9, FY2025 annual p.9-11, 2026 Q3 interim p.4, p.6, p.7;
+# the interim review reports (2025 Q3 and 2026 Q3, p.3) are images read from renderings. FY2022 has no XBRL file: read from the PDFs.
+ticker: '4016'
+company: Middle East Pharmaceutical Industries Company (Avalon Pharma)
+perimeter_changes:
+- event: 15% FVOCI stakes in Nuha Consultancy and Emulsion Cosmetics Limited sold (equity investments, never consolidated)
+  type: disposal
+  date: '2023-10-24'
+  consideration: 0.004802
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2023
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2023_Annual_filed2024-04-02.pdf
+  page: 31
+  quote: for the latter to purchase at a nominal amount of SAR 4,802, the shareholdings of Avalon Cosmetics.
+  note: 'Carrying amount 1.398 at 1 January 2023; the loss of 1.393 went through OCI to retained earnings (FY2024 annual p.29), not profit or loss. No revenue: not a perimeter change
+    for the bridge.'
+- event: Remaining FVOCI shares in Cannabist Company Holdings (formerly Columbia Care) sold
+  type: disposal
+  date: '2024-08-20'
+  consideration: 0.769114
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: FY2024
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2024_Annual_filed2025-03-27.pdf
+  page: 28
+  quote: On 20 August 2024, the Company sold 783,805 shares of CCI for CAD 0.35 per share (equivalent to SAR 769,114)
+  note: Equity investment at FVOCI, never consolidated; cumulative realised losses of 17.96 transferred from OCI to retained earnings.
+- event: Avalon Pharma UK Holdings and its three UK subsidiaries (GBP 1 of capital each) dissolved
+  type: deconsolidation
+  date: '2026-06-23'
+  consideration: null
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: 9M2026
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2026_Q3_filed2026-11-10.pdf
+  page: 8
+  quote: On 23 June 2026 (corresponding to 8 Muharram 1448H) the Avalon Pharma UK Holdings Limited and its subsidiaries (the “UK Company”) were legally dissolved.
+  note: Board resolution of 27 January 2026. The UK companies had GBP 1 of share capital each (FY2025 annual p.14); no revenue is shown for them.
+- event: Middle East Pharmaceutical Import & Export (Egypt), 100%, incorporated
+  type: new_subsidiary
+  date: '2026-05-19'
+  consideration: 0.151
+  revenue_contribution: null
+  profit_contribution: null
+  pro_forma_revenue: null
+  period: 9M2026
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2026_Q3_filed2026-11-10.pdf
+  page: 8
+  quote: Middle East Pharmaceutical Import & Export, Egypt was legally incorporated and registered and became a wholly owned subsidiary of the Group
+  note: Share capital SR 151 thousand. Set up, not acquired; its revenue and functional currency are not given, and the geographic revenue note has no Egypt line.
+segments:
+- period: FY2022
+  segment: Medicines
+  basis: product
+  revenue: 180.511091
+  profit: null
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2022_Annual_filed2024-10-10.pdf
+  page: 45
+  note: 'FY2022 annual segments: Medicines and Cosmetics, revenue only (FY2021: 157.705 and 129.518).'
+- period: FY2022
+  segment: Cosmetics
+  basis: product
+  revenue: 122.151127
+  profit: null
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2022_Annual_filed2024-10-10.pdf
+  page: 45
+- period: FY2022
+  segment: Retail (private) customers
+  basis: operating
+  revenue: 207.967773
+  profit: null
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2023_Annual_filed2024-04-02.pdf
+  page: 42
+  note: FY2022 comparative in the FY2023 annual, which moved to channel segments (revenue only).
+- period: FY2022
+  segment: Public customers (includes Wasfaty)
+  basis: operating
+  revenue: 68.583501
+  profit: null
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2023_Annual_filed2024-04-02.pdf
+  page: 42
+- period: FY2022
+  segment: Export customers
+  basis: operating
+  revenue: 26.110944
+  profit: null
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2023_Annual_filed2024-04-02.pdf
+  page: 42
+- period: FY2023
+  segment: Retail (private) customers, as first reported
+  basis: operating
+  revenue: 228.835825
+  profit: null
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2023_Annual_filed2024-04-02.pdf
+  page: 42
+- period: FY2023
+  segment: Public customers (includes Wasfaty), as first reported
+  basis: operating
+  revenue: 72.38646
+  profit: null
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2023_Annual_filed2024-04-02.pdf
+  page: 42
+- period: FY2023
+  segment: Export customers
+  basis: operating
+  revenue: 37.217419
+  profit: null
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2023_Annual_filed2024-04-02.pdf
+  page: 42
+- period: FY2023
+  segment: Private customers, re-presented
+  basis: operating
+  revenue: 245.316212
+  profit: 170.830216
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2024_Annual_filed2025-03-27.pdf
+  page: 41
+  note: FY2024 annual re-split FY2023 private/public by 16.48 without a note. Profit = segment gross profit (the measure the CODM uses).
+- period: FY2023
+  segment: Public customers, re-presented
+  basis: operating
+  revenue: 55.906073
+  profit: 15.988523
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2024_Annual_filed2025-03-27.pdf
+  page: 41
+- period: FY2023
+  segment: Export customers
+  basis: operating
+  revenue: 37.217419
+  profit: 17.205307
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2024_Annual_filed2025-03-27.pdf
+  page: 41
+- period: FY2024
+  segment: Private customers
+  basis: operating
+  revenue: 268.291609
+  profit: 191.981009
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2024_Annual_filed2025-03-27.pdf
+  page: 40
+  note: Profit = segment gross profit (the measure the CODM uses).
+- period: FY2024
+  segment: Public customers
+  basis: operating
+  revenue: 75.682135
+  profit: 26.633648
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2024_Annual_filed2025-03-27.pdf
+  page: 40
+- period: FY2024
+  segment: Export customers
+  basis: operating
+  revenue: 50.026823
+  profit: 24.747666
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2024_Annual_filed2025-03-27.pdf
+  page: 40
+- period: FY2025
+  segment: Private customers
+  basis: operating
+  revenue: 310.037377
+  profit: 218.852285
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2025_Annual_filed2026-03-06.pdf
+  page: 44
+  note: Profit = segment gross profit (the measure the CODM uses).
+- period: FY2025
+  segment: Public customers
+  basis: operating
+  revenue: 93.426484
+  profit: 37.0959
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2025_Annual_filed2026-03-06.pdf
+  page: 44
+- period: FY2025
+  segment: Export customers
+  basis: operating
+  revenue: 57.020962
+  profit: 30.89008
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2025_Annual_filed2026-03-06.pdf
+  page: 44
+- period: 9M2025
+  segment: Private customers
+  basis: operating
+  revenue: 211.949809
+  profit: 148.567533
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2026_Q3_filed2026-11-10.pdf
+  page: 24
+  note: Restated comparative (letter-of-credit charges moved into cost of revenue); first reported gross profit 148.81 / 30.26 / 17.30 (2025 Q3 interim p.21).
+- period: 9M2025
+  segment: Public customers
+  basis: operating
+  revenue: 76.218112
+  profit: 30.085727
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2026_Q3_filed2026-11-10.pdf
+  page: 24
+- period: 9M2025
+  segment: Export customers
+  basis: operating
+  revenue: 34.799357
+  profit: 17.238366
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2026_Q3_filed2026-11-10.pdf
+  page: 24
+- period: 9M2026
+  segment: Private customers
+  basis: operating
+  revenue: 278.075409
+  profit: 189.122566
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2026_Q3_filed2026-11-10.pdf
+  page: 24
+- period: 9M2026
+  segment: Public customers
+  basis: operating
+  revenue: 71.964694
+  profit: 29.73703
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2026_Q3_filed2026-11-10.pdf
+  page: 24
+- period: 9M2026
+  segment: Export customers
+  basis: operating
+  revenue: 40.928126
+  profit: 19.46523
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2026_Q3_filed2026-11-10.pdf
+  page: 24
+revenue_drivers:
+- period: FY2022
+  driver: 'Revenue by channel: retail (private), public (incl. Wasfaty), export'
+  value: 302.662218
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2023_Annual_filed2024-04-02.pdf
+  page: 42
+  quote: Revenue 207,967,773 68,583,501 26,110,944 302,662,218
+- period: FY2023
+  driver: 'Revenue by channel as first reported: retail, public, export'
+  value: 338.439704
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2023_Annual_filed2024-04-02.pdf
+  page: 42
+  quote: Revenue 228,835,825 72,386,460 37,217,419 338,439,704
+- period: FY2023
+  driver: Public customers revenue includes the Wasfaty programme
+  value: null
+  unit: count
+  source: 4016_AVALON_PHARMA/2023_Annual_filed2024-04-02.pdf
+  page: 36
+  quote: '* Public customers revenue includes revenue under Wasfaty Program.'
+- period: FY2023
+  driver: 'Revenue by channel, re-presented in the FY2024 annual: private, public, export'
+  value: 338.439704
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2024_Annual_filed2025-03-27.pdf
+  page: 41
+  quote: Revenue 245,316,212 55,906,073 37,217,419 338,439,704
+- period: FY2024
+  driver: 'Revenue by channel: private, public, export'
+  value: 394.000567
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2024_Annual_filed2025-03-27.pdf
+  page: 40
+  quote: Revenue 268,291,609 75,682,135 50,026,823 394,000,567
+- period: FY2025
+  driver: Private customers revenue (FY2024 268.29)
+  value: 310.037377
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2025_Annual_filed2026-03-06.pdf
+  page: 37
+  quote: Private customers 310,037,377 268,291,609
+- period: FY2025
+  driver: Public customers revenue (FY2024 75.68)
+  value: 93.426484
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2025_Annual_filed2026-03-06.pdf
+  page: 37
+  quote: Public customers 93,426,484 75,682,135
+- period: FY2025
+  driver: Export customers revenue (FY2024 50.03)
+  value: 57.020962
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2025_Annual_filed2026-03-06.pdf
+  page: 37
+  quote: Export customers 57,020,962 50,026,823
+- period: FY2025
+  driver: Revenue in Saudi Arabia (FY2024 343.97); Kuwait 13.66 (10.94), UAE 12.38 (18.06), Iraq 9.00 (4.39), Libya 5.57 (3.41), Yemen 3.81, Bahrain 2.83, Jordan 2.49, Oman 2.43 (1.56),
+    other 4.85
+  value: 403.463861
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2025_Annual_filed2026-03-06.pdf
+  page: 38
+  quote: Kingdom of Saudi Arabia 403,463,861 343,973,744
+- period: FY2024
+  driver: 'Revenue by geography: Saudi Arabia 343.97 (FY2023 301.22), UAE 18.06 (12.93), Kuwait 10.94 (9.35), other 21.03 (14.94)'
+  value: 343.973744
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2024_Annual_filed2025-03-27.pdf
+  page: 41
+  quote: Revenue 343,973,744 18,057,811 10,936,935 21,032,077 394,000,567
+- period: FY2025
+  driver: Revenue from one public-segment customer (FY2024 about 72; FY2023 about 45)
+  value: 93.0
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2025_Annual_filed2026-03-06.pdf
+  page: 45
+  quote: 'Revenue from one customer of the Group’s public customers segment represents approximately SR 93 million (2024: SR 72 million)'
+  note: FY2023 figure from the FY2024 annual p.41. The customer is not named.
+- period: 9M2026
+  driver: 'Private customers revenue: Q3 86.39 (67.44); 9M 278.08 (211.95)'
+  value: 278.075409
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2026_Q3_filed2026-11-10.pdf
+  page: 21
+  quote: Private customers 86,388,685 67,440,352 278,075,409 211,949,809
+- period: 9M2026
+  driver: 'Public customers revenue: Q3 19.63 (26.72); 9M 71.96 (76.22)'
+  value: 71.964694
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2026_Q3_filed2026-11-10.pdf
+  page: 21
+  quote: Public customers 19,633,301 26,717,969 71,964,694 76,218,112
+- period: 9M2026
+  driver: 'Export customers revenue: Q3 18.34 (13.79); 9M 40.93 (34.80)'
+  value: 40.928126
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2026_Q3_filed2026-11-10.pdf
+  page: 21
+  quote: Export customers 18,335,070 13,792,056 40,928,126 34,799,357
+- period: 9M2026
+  driver: Revenue in Saudi Arabia (9M2025 288.17); UAE 11.34 (7.18), Kuwait 11.18 (8.46), Iraq 7.73 (4.69), Oman 3.78 (2.15), Bahrain 1.28 (1.59), Libya 0.69 (4.22), other 4.93 (6.51)
+  value: 350.040103
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2026_Q3_filed2026-11-10.pdf
+  page: 21
+  quote: Kingdom of Saudi Arabia 106,021,986 94,158,321 350,040,103 288,167,921
+- period: FY2025
+  driver: 'Cost of revenue: raw materials (FY2024 45.10); packing materials 53.12 (45.99)'
+  value: 50.0674
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2025_Annual_filed2026-03-06.pdf
+  page: 38
+  quote: Raw materials cost 50,067,400 45,097
+- period: 9M2026
+  driver: 'Cost of revenue: raw materials (9M2025 38.16); packing materials 44.89 (38.59)'
+  value: 42.677145
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2026_Q3_filed2026-11-10.pdf
+  page: 22
+  quote: Raw materials cost 15,623,780 13,261,621 42,677,145 38,159,290
+- period: FY2025
+  driver: 'Selling and distribution: marketing and advertising (FY2024 23.35)'
+  value: 30.316951
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2025_Annual_filed2026-03-06.pdf
+  page: 39
+  quote: Marketing and advertising expenses 30,316,951 23,349,008
+- period: FY2025
+  driver: 'Selling and distribution: salaries and related benefits (FY2024 37.84); G&A salaries 23.01 (20.75)'
+  value: 44.551469
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2025_Annual_filed2026-03-06.pdf
+  page: 39
+  quote: Salaries and other related benefits 44,551,469 37,838,635
+- period: 9M2026
+  driver: 'Selling and distribution: marketing and advertising (9M2025 22.86)'
+  value: 20.384995
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2026_Q3_filed2026-11-10.pdf
+  page: 22
+  quote: Marketing and advertising expenses 7,364,405 11,452,635 20,384,995 22,863,383
+- period: 9M2026
+  driver: 'Selling and distribution: salaries and related benefits (9M2025 35.02); G&A salaries 22.56 (17.80, p.23)'
+  value: 41.660202
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2026_Q3_filed2026-11-10.pdf
+  page: 22
+  quote: Salaries and other related benefits 12,613,665 11,503,506 41,660,202 35,018,151
+- period: 9M2026
+  driver: Long-term incentive plan liability recognised (cash-based LTIP approved in 2026), in employee costs
+  value: 0.77882
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2026_Q3_filed2026-11-10.pdf
+  page: 19
+  quote: the Group recognised an LTIP liability amounting to SR 778,820.
+- period: FY2025
+  driver: Employees at year end (FY2024 632)
+  value: 731
+  unit: count
+  source: 4016_AVALON_PHARMA/2025_Annual_filed2026-03-06.pdf
+  page: 35
+  quote: Number of employees 731 632
+- period: FY2022
+  driver: 'Expected credit loss on trade receivables: charge (FY2023 release 1.51)'
+  value: 0.13
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2023_Annual_filed2024-04-02.pdf
+  page: 26
+  quote: (Reversal) /charge for the year (1,505,907) 130,000
+- period: FY2024
+  driver: 'Expected credit loss on trade receivables: charge (FY2023 release 1.51)'
+  value: 3.537108
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2024_Annual_filed2025-03-27.pdf
+  page: 24
+  quote: Charge/(reversal) for the year 3,537,108 (1,505,907)
+- period: FY2025
+  driver: 'Expected credit loss on trade receivables: charge (write-off 0.147); allowance 11.38 at year end'
+  value: 1.465747
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2025_Annual_filed2026-03-06.pdf
+  page: 27
+  quote: Charge for the year 1,465,747 3,537,108
+- period: 9M2026
+  driver: 'Expected credit loss on trade receivables: charge (9M2025 0.85, cash flow p.7); allowance 15.24'
+  value: 3.860058
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2026_Q3_filed2026-11-10.pdf
+  page: 13
+  quote: Charge for the period/year 3,860,058 1,465,747
+- period: FY2022
+  driver: Inventory provision (slow-moving) charged; written off 7.91
+  value: 9.520608
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2022_Annual_filed2024-10-10.pdf
+  page: 28
+  quote: 'Add: provision for slow-moving inventory 9,520,608 4,725,805'
+- period: FY2023
+  driver: Inventory NRV provision charged; written off 9.90
+  value: 10.498085
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2023_Annual_filed2024-04-02.pdf
+  page: 26
+  quote: 'Add: provision for NRV loss 10,498,085 9,520,608'
+- period: FY2024
+  driver: Inventory NRV provision charged; written off 8.76
+  value: 14.031175
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2024_Annual_filed2025-03-27.pdf
+  page: 24
+  quote: 'Add: Provision for NRV loss 14,031,175 10,498,085'
+- period: FY2025
+  driver: Inventory NRV provision charged; written off 9.89 (net release of 2.71 in the cash flow)
+  value: 7.175093
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2025_Annual_filed2026-03-06.pdf
+  page: 27
+  quote: 'Add: Provision for NRV loss 7,175,093 14,031,175'
+- period: 9M2026
+  driver: Inventory NRV provision charged (9M2025 6.34, 2025 Q3 interim p.11); destroyed 4.23
+  value: 5.593397
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2026_Q3_filed2026-11-10.pdf
+  page: 14
+  quote: 'Add: Provision for NRV loss during the period/year 5,593,397 7,175,093'
+- period: FY2025
+  driver: 'Policy: NRV provision recognised within cost of sales'
+  value: null
+  unit: count
+  source: 4016_AVALON_PHARMA/2025_Annual_filed2026-03-06.pdf
+  page: 23
+  quote: are recognized in the consolidated statement of profit or loss and other comprehensive income within the cost of sales.
+- period: FY2025
+  driver: 'Development: additions to formulations in progress (capitalised; intangible additions 19.62 in total, FY2024 9.78)'
+  value: 17.510053
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2025_Annual_filed2026-03-06.pdf
+  page: 30
+  quote: Additions 1,186,551 928,105 17,510,053 19,624,709
+- period: 9M2026
+  driver: 'Development: additions to formulations in progress (intangible additions 24.89 in total)'
+  value: 22.627795
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2026_Q3_filed2026-11-10.pdf
+  page: 17
+  quote: Additions 722,849 1,540,829 22,627,795 24,891,473
+- period: FY2025
+  driver: 'Policy: research expensed until the IAS 38 criteria are met (amount expensed not given)'
+  value: null
+  unit: count
+  source: 4016_AVALON_PHARMA/2025_Annual_filed2026-03-06.pdf
+  page: 23
+  quote: Expenditure incurred before meeting these criteria is expensed as research cost.
+- period: FY2023
+  driver: 'Change in estimate: opening sales-return provision re-assessed and recorded in profit or loss (direction not stated)'
+  value: 1.126432
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2023_Annual_filed2024-04-02.pdf
+  page: 36
+  quote: The Management has re-assessed the opening balance of sales return provision and recorded SAR 1,126,432
+- period: FY2025
+  driver: Rent on short-term leases expensed (FY2024 2.41)
+  value: 2.224661
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2025_Annual_filed2026-03-06.pdf
+  page: 32
+  quote: Rent expense related to short-term leases 2,224,661 2,411,158
+- period: FY2025
+  driver: 'Finance costs: Murabaha 3.25 (3.67), employee-benefit interest 1.42 (1.01), lease interest 0.001'
+  value: 4.673004
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2025_Annual_filed2026-03-06.pdf
+  page: 39
+  quote: Total 4,673,004 4,684,744
+- period: 9M2026
+  driver: Finance cost on borrowings (9M2025 2.69); lease interest 0.03
+  value: 5.820479
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2026_Q3_filed2026-11-10.pdf
+  page: 23
+  quote: Finance cost related to borrowings 1,797,813 844,491 5,820,479 2,690,821
+one_offs:
+- period: FY2022
+  item: Gain on disposal of property, plant and equipment
+  amount: 0.077161
+  unit: SAR m
+  pnl_line: Other income (FY2023 annual note 24)
+  recurring: false
+  source: 4016_AVALON_PHARMA/2023_Annual_filed2024-04-02.pdf
+  page: 36
+  quote: Gain on disposal of property, plant and equipment 126,025 77,161
+  note: Also the FY2022 cash-flow add-back (FY2022 annual p.10).
+- period: FY2023
+  item: Gain on disposal of property, plant and equipment
+  amount: 0.126025
+  unit: SAR m
+  pnl_line: Other expenses, net (note 24)
+  recurring: false
+  source: 4016_AVALON_PHARMA/2023_Annual_filed2024-04-02.pdf
+  page: 36
+  quote: Gain on disposal of property, plant and equipment 126,025 77,161
+- period: FY2024
+  item: Gain on disposal of property, plant and equipment
+  amount: 0.120767
+  unit: SAR m
+  pnl_line: Other income (note 24)
+  recurring: false
+  source: 4016_AVALON_PHARMA/2024_Annual_filed2025-03-27.pdf
+  page: 35
+  quote: Gain on disposal of property, plant and equipment 120,767 126,025
+- period: FY2024
+  item: Insurance claim
+  amount: 0.652173
+  unit: SAR m
+  pnl_line: Other income (note 24)
+  recurring: false
+  source: 4016_AVALON_PHARMA/2024_Annual_filed2025-03-27.pdf
+  page: 35
+  quote: Insurance claim 652,173 -
+  note: The note does not say what the claim covered.
+- period: FY2025
+  item: Gain on disposal of property, plant and equipment
+  amount: 0.04087
+  unit: SAR m
+  pnl_line: Other income, net (note 26)
+  recurring: false
+  source: 4016_AVALON_PHARMA/2025_Annual_filed2026-03-06.pdf
+  page: 38
+  quote: Gain on disposal of property, plant and equipment 40,870 120,767
+- period: 9M2025
+  item: Gain on disposal of property, plant and equipment
+  amount: 0.04087
+  unit: SAR m
+  pnl_line: Other income / expenses (cash-flow add-back)
+  recurring: false
+  source: 4016_AVALON_PHARMA/2026_Q3_filed2026-11-10.pdf
+  page: 7
+  quote: Gain on disposal of property, plant and equipment - (40,870)
+  note: Scanned page (OCR cache).
+- period: 9M2026
+  item: Realised gain on redemption of Murabaha Fund units (FVTPL)
+  amount: 0.348707
+  unit: SAR m
+  pnl_line: Other income (note 6)
+  recurring: false
+  source: 4016_AVALON_PHARMA/2026_Q3_filed2026-11-10.pdf
+  page: 12
+  quote: Realized gain on redemption amounted to SR 348,707 is recognised under other income.
+- period: 9M2026
+  item: Unrealised gain on investment in Murabaha Fund at FVTPL
+  amount: 0.184656
+  unit: SAR m
+  pnl_line: Profit or loss; line not named (note 6, cash-flow add-back)
+  recurring: false
+  source: 4016_AVALON_PHARMA/2026_Q3_filed2026-11-10.pdf
+  page: 7
+  quote: Unrealized gain on investment in Murabaha Fund at FVTPL 6 (184,656) -
+  note: Scanned page (OCR cache). Units of a quoted mutual fund, 10.77 at 30 September 2026 (note 6, p.12).
+restatements:
+- period_restated: FY2022
+  item: Net cash from operating activities
+  from: 68.236676
+  to: 68.565257
+  unit: SAR m
+  reason: Re-presented in the FY2023 annual without a note (+0.48%); PP&E purchases 9.358 to 9.577 (+0.219) and prepayments moved to PP&E (FY2023 annual p.7).
+  source: 4016_AVALON_PHARMA/2023_Annual_filed2024-04-02.pdf
+  page: 10
+  quote: Net cash generated from operating activities 92,659,345
+- period_restated: FY2022
+  item: Total assets
+  from: 443.251313
+  to: 442.452871
+  unit: SAR m
+  reason: 'Re-presented in the FY2023 annual without a note (-0.18%): PP&E 105.64 to 105.86, prepayments 16.14 to 13.42.'
+  source: 4016_AVALON_PHARMA/2023_Annual_filed2024-04-02.pdf
+  page: 7
+  quote: Total assets 444,898,750 442,452,871
+- period_restated: FY2023
+  item: Cost of revenue / gross profit
+  from: 131.070058
+  to: 134.415658
+  unit: SAR m
+  reason: FY2024 annual moved amortisation of registered developed products (3.346) from G&A to cost of revenue; gross profit 207.37 to 204.02; operating profit unchanged.
+  source: 4016_AVALON_PHARMA/2024_Annual_filed2025-03-27.pdf
+  page: 27
+  quote: Cost of revenue (Note 23) 5,083,211 3,358,601
+- period_restated: FY2023
+  item: Total assets
+  from: 444.89875
+  to: 452.744621
+  unit: SAR m
+  reason: FY2024 annual shows the sales-return provision (7.846) in accruals instead of netting it in trade receivables (gross receivables 162.05 to 169.89).
+  source: 4016_AVALON_PHARMA/2024_Annual_filed2025-03-27.pdf
+  page: 30
+  quote: Provision for sales return 8,172,473 7,845,871
+- period_restated: FY2023
+  item: Borrowings (short-term loans)
+  from: 59.77955
+  to: 62.003895
+  unit: SAR m
+  reason: FY2024 annual includes accrued Murabaha finance cost (2.224) in short-term loans; the FY2023 annual had it in accruals (note 16, p.32).
+  source: 4016_AVALON_PHARMA/2024_Annual_filed2025-03-27.pdf
+  page: 29
+  quote: Finance cost relating to Murabaha 2,219,291 2,224,345
+- period_restated: FY2023
+  item: Private / public customer revenue
+  from: 228.835825
+  to: 245.316212
+  unit: SAR m
+  reason: 'FY2024 annual re-split FY2023 revenue: private 228.84 to 245.32, public 72.39 to 55.91; total unchanged; no note.'
+  source: 4016_AVALON_PHARMA/2024_Annual_filed2025-03-27.pdf
+  page: 41
+  quote: Revenue 245,316,212 55,906,073 37,217,419 338,439,704
+- period_restated: FY2024
+  item: Net cash from operating activities
+  from: 35.295332
+  to: 33.076041
+  unit: SAR m
+  reason: 'FY2025 annual moved accrued interest (2.219) from short-term loans to accruals: accruals movement 5.337 to 3.118, finance costs paid 3.678 to 1.459.'
+  source: 4016_AVALON_PHARMA/2025_Annual_filed2026-03-06.pdf
+  page: 13
+  quote: Net cash generated from operating activities 88,536,505 33,076,041
+- period_restated: FY2024
+  item: Borrowings (short-term loans)
+  from: 65.477092
+  to: 63.257801
+  unit: SAR m
+  reason: FY2025 annual shows accrued interest (2.219) in accruals (note 17) instead of short-term loans.
+  source: 4016_AVALON_PHARMA/2025_Annual_filed2026-03-06.pdf
+  page: 33
+  quote: Interest accrued 1,071,931 2,219,291
+- period_restated: 9M2025
+  item: Cost of revenue / gross profit
+  from: 126.59406
+  to: 127.075652
+  unit: SAR m
+  reason: '2026 Q3 interim note 30(b): letter-of-credit charges on raw and packing material purchases moved from G&A to cost of revenue; gross profit 196.37 to 195.89; profit unchanged.'
+  source: 4016_AVALON_PHARMA/2026_Q3_filed2026-11-10.pdf
+  page: 26
+  quote: Cost of revenue (126,594,060) (481,592) (127,075,652)
+- period_restated: FY2025
+  item: Cash in transit reclassified to trade receivables (comparative)
+  from: 7.795533
+  to: 0.0
+  unit: SAR m
+  reason: '2026 Q3 interim note 30(a): cash in transit at 31 December 2025 shown in trade receivables; no effect on profit, total assets or cash flows.'
+  source: 4016_AVALON_PHARMA/2026_Q3_filed2026-11-10.pdf
+  page: 26
+  quote: Cash in transit and Trade receivables have been reclassified, and reclassifications have no impact on net profit, total
+significant_events:
+- date: '2022-02-21'
+  event: Share capital raised from SAR 60m to SAR 200m out of retained earnings (bonus)
+  financial_effect: 140.0
+  source: 4016_AVALON_PHARMA/2022_Annual_filed2024-10-10.pdf
+  page: 37
+  quote: The increase in share capital amounting to SAR 140,000,000 has been done out of retained earnings.
+- date: '2022'
+  event: New raw-material and finished-goods warehouse operational; 37.4 transferred from construction in progress
+  financial_effect: 37.363762
+  source: 4016_AVALON_PHARMA/2022_Annual_filed2024-10-10.pdf
+  page: 30
+  quote: During the current year, the new warehouse has become operational and a total of SAR 37,363,762 assets under construction were completed and transferred.
+- date: '2023-05-01'
+  event: The chairman’s 60.25% stake transferred to Tabbaa National Holding Company
+  financial_effect: null
+  source: 4016_AVALON_PHARMA/2023_Annual_filed2024-04-02.pdf
+  page: 35
+  quote: who owns 60.25% of the Company’s shares, transferred his ownership to Tabbaa National Holding Company.
+- date: '2023'
+  event: Factory expansion under construction, expected to be completed in 2024
+  financial_effect: null
+  source: 4016_AVALON_PHARMA/2023_Annual_filed2024-04-02.pdf
+  page: 28
+  quote: The expansion of the existing factory is expected to be completed by the next financial year ending 31 December 2024.
+- date: '2024-01-02'
+  event: SIDF approved a SAR 30m facility for Plants No. 2 and 3 and the central warehouse
+  financial_effect: 30.0
+  source: 4016_AVALON_PHARMA/2025_Annual_filed2026-03-06.pdf
+  page: 31
+  quote: SIDF approved a post financing facility amounting to SR 30,000,000 in relation to the company’s Manufacturing Plants No. 2 & 3, and its Central Warehouse.
+- date: '2024-02-27'
+  event: 'Listed on the Saudi Exchange: 6 million shares (30%) offered by existing shareholders, no new money'
+  financial_effect: null
+  source: 4016_AVALON_PHARMA/2024_Annual_filed2025-03-27.pdf
+  page: 34
+  quote: On 27 February 2024, the Company offered six million (6,000,000) ordinary shares, representing 30% of the Company’s capital
+  note: 'The FY2023 annual (p.35): the shares "were allocated from existing shareholders in their proportionate ownership". IPO costs (1.27 in 2022, 6.15 in 2023, 2.67 in 2024) were
+    paid on behalf of shareholders and settled by them in February 2024 (FY2024 annual p.33); none was charged to profit or loss.'
+- date: '2024'
+  event: 21.4 of construction in progress completed and transferred (buildings 6.5, machinery 13.4)
+  financial_effect: 21.391143
+  source: 4016_AVALON_PHARMA/2024_Annual_filed2025-03-27.pdf
+  page: 25
+  quote: Transfers - 6,455,598 13,395,052 621,160 8,058 17 911,258 (21,391,143)
+- date: '2025'
+  event: 'SIDF loan drawn: SAR 24m of the SAR 30m facility (upfront fees 1.68)'
+  financial_effect: 24.0
+  source: 4016_AVALON_PHARMA/2025_Annual_filed2026-03-06.pdf
+  page: 32
+  quote: out of the SR 30,000,000 approved loans, the company has received SR 24,000,000, equivalent to 80% of the approved loan.
+  note: Effective rate 5.50% (2026 Q3 interim p.18). No deferred grant is recognised.
+- date: '2025'
+  event: First IFRS 16 lease (a showroom)
+  financial_effect: null
+  source: 4016_AVALON_PHARMA/2025_Annual_filed2026-03-06.pdf
+  page: 32
+  quote: The Company entered into a lease agreement with during the year for the rental of a showroom space.
+- date: '2025'
+  event: Expansion of the existing factory and machinery to increase capacity, expected to be completed in 2026
+  financial_effect: 9.74
+  source: 4016_AVALON_PHARMA/2025_Annual_filed2026-03-06.pdf
+  page: 29
+  quote: machineries under commissioning process to increase the production capacity, which are expected to be completed in 2026.
+  note: Construction in progress at end-2025.
+- date: '2026'
+  event: Expansion due by Q4 2026; new factory due in 2027; construction in progress 25.27
+  financial_effect: 25.268941
+  source: 4016_AVALON_PHARMA/2026_Q3_filed2026-11-10.pdf
+  page: 16
+  quote: expected to be completed by Q4 2026 and construction of new factory is expected to be completed in 2027.
+- date: '2026'
+  event: Land of 2,500 sqm bought for a warehouse and the Avalon 1 expansion
+  financial_effect: 5.25
+  source: 4016_AVALON_PHARMA/2026_Q3_filed2026-11-10.pdf
+  page: 16
+  quote: During the period the Group acquired land of 2,500 Sq mt for SR 5.25m for construction of warehouse and expansion of Avalon 1 facilities.
+- date: '2026-09-30'
+  event: 'Capital commitments for the new manufacturing facility (31 December 2025: 1.32)'
+  financial_effect: 30.318805
+  source: 4016_AVALON_PHARMA/2026_Q3_filed2026-11-10.pdf
+  page: 23
+  quote: Capital commitments primarily relate to ongoing construction and development activities associated with the Company’s new manufacturing facility
+- date: '2026-05-11'
+  event: 'Extraordinary General Assembly approved a bonus issue: capital from SAR 200m to SAR 350m (3 for 4)'
+  financial_effect: 150.0
+  source: 4016_AVALON_PHARMA/2026_Q3_filed2026-11-10.pdf
+  page: 20
+  quote: the Company completed the capitalization of SR 150 million from retained earnings through the issuance of 15 million bonus shares
+- date: '2026'
+  event: 'Murabaha short-term financing raised for working capital: 141.46 at 30 September 2026 (37.39)'
+  financial_effect: 141.457666
+  source: 4016_AVALON_PHARMA/2026_Q3_filed2026-11-10.pdf
+  page: 18
+  quote: the Group obtained additional Murabaha financing from commercial banks in the normal course of business to meet the working capital requirements.
+- date: '2026'
+  event: Non-recourse sale of trade receivables (factoring), derecognised; cost in profit or loss, amount not given
+  financial_effect: null
+  source: 4016_AVALON_PHARMA/2026_Q3_filed2026-11-10.pdf
+  page: 13
+  quote: the related factoring costs were recognized in the interim condensed statement of profit or loss (note 3).
+- date: '2026'
+  event: Investment in a quoted Murabaha fund at FVTPL (net purchase 10.59)
+  financial_effect: 10.773012
+  source: 4016_AVALON_PHARMA/2026_Q3_filed2026-11-10.pdf
+  page: 12
+  quote: The investment comprises units held in a quoted mutual fund and is classified as a financial asset at fair value through
+- date: '2026'
+  event: 'Dividends: SR 28m for H1 2026 (SR 0.80 per share) and SR 26.4m for H2 2025'
+  financial_effect: 54.4
+  source: 4016_AVALON_PHARMA/2026_Q3_filed2026-11-10.pdf
+  page: 20
+  quote: interim cash dividends for the first half of 2026 amounting to SR 28 million (SR 0.80 per share)
+- date: '2026'
+  event: 'Regional geopolitical developments: no material impact on the 9M 2026 statements'
+  financial_effect: null
+  source: 4016_AVALON_PHARMA/2026_Q3_filed2026-11-10.pdf
+  page: 26
+  quote: These developments have not had a material impact on Group's interim condensed consolidated financial statements
+audit_opinion:
+- period: FY2022
+  opinion: Unmodified (KPMG Professional Services, report dated 27 March 2023); key audit matter on revenue recognition
+  emphasis_of_matter: none
+  source: 4016_AVALON_PHARMA/2022_Annual_filed2024-10-10.pdf
+  page: 2
+- period: FY2023
+  opinion: Unmodified (KPMG Professional Services, report dated 28 March 2024); key audit matter on revenue
+  emphasis_of_matter: none
+  source: 4016_AVALON_PHARMA/2023_Annual_filed2024-04-02.pdf
+  page: 2
+- period: FY2024
+  opinion: Unmodified (KPMG Professional Services, report dated 25 March 2025); key audit matter on revenue
+  emphasis_of_matter: none
+  source: 4016_AVALON_PHARMA/2024_Annual_filed2025-03-27.pdf
+  page: 2
+- period: FY2025
+  opinion: 'Unmodified (Ernst & Young, report dated 5 March 2026); key audit matter on provisions for deductions from revenue (returns and rebates); other matter: FY2024 audited by another
+    auditor'
+  emphasis_of_matter: none
+  source: 4016_AVALON_PHARMA/2025_Annual_filed2026-03-06.pdf
+  page: 3
+- period: 9M2025
+  opinion: Unmodified review conclusion (Ernst & Young, 11 November 2025); other matter on the prior-year auditor; image page
+  emphasis_of_matter: none
+  source: 4016_AVALON_PHARMA/2025_Q3_filed2025-11-12.pdf
+  page: 3
+- period: 9M2026
+  opinion: Unmodified review conclusion (Ernst & Young, 8 November 2026); image page read from a rendering
+  emphasis_of_matter: none
+  source: 4016_AVALON_PHARMA/2026_Q3_filed2026-11-10.pdf
+  page: 3
+kpis_in_filings:
+- period: FY2022-9M2026
+  kpi: Units produced or sold, production capacity, utilisation, product launches, therapeutic-area sales
+  value: null
+  unit: count
+  source: 4016_AVALON_PHARMA/2025_Annual_filed2026-03-06.pdf
+  page: 37
+  status: not found
+  note: The financial statements print revenue by channel and country only. The FY2025 and 9M 2026 results announcements and the CEO interview (4 November 2026) give therapeutic-area
+    growth and added capacity in units (narrative).
+- period: FY2022-9M2026
+  kpi: Human Resources Development Fund support, government grants or deferred grants on the SIDF loan
+  value: null
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2025_Annual_filed2026-03-06.pdf
+  page: 31
+  status: not found
+- period: FY2022-9M2026
+  kpi: Research expensed in profit or loss
+  value: null
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2025_Annual_filed2026-03-06.pdf
+  page: 23
+  status: not found
+  note: Policy only; capitalised development is in intangible additions.
+special_extractions:
+- item: Borrowing costs capitalised into construction in progress
+  period: FY2022-FY2024
+  amount: 0.351819
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2023_Annual_filed2024-04-02.pdf
+  page: 28
+  quote: 'Additions for the assets under construction include capitalized borrowing cost of SAR 177,018 (2022: SAR 351,819).'
+  note: FY2022 0.352, FY2023 0.177, FY2024 0.013 (FY2024 annual p.26).
+- item: Borrowing costs capitalised into formulations in progress (cumulative)
+  period: 9M2026
+  amount: 0.71764
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2026_Q3_filed2026-11-10.pdf
+  page: 17
+  quote: 'borrowing costs amounting to SR 717,640 (31 December 2025: SR 387,182) were capitalised in respect of the products under formulation in progress.'
+- item: Cash in transit inside the FY2025 balance-sheet cash line (cash and cash equivalents 26.57)
+  period: FY2025
+  amount: 7.795533
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2025_Annual_filed2026-03-06.pdf
+  page: 26
+  quote: Cash in transit 7,795,533 -
+- item: Lease payments in financing
+  period: FY2025
+  amount: 0.114964
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2025_Annual_filed2026-03-06.pdf
+  page: 13
+  quote: Payments oflease liabilities 15 (114,964)
+  note: '9M2026: 0.196 (2026 Q3 interim p.7).'
+- item: Trade payables under a supplier finance arrangement
+  period: FY2024
+  amount: 9.3
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2024_Annual_filed2025-03-27.pdf
+  page: 30
+  quote: SAR 9.3 million included in above balance have the supplier finance arrangement.
+- item: '9M2026 working capital in operating cash flow: trade receivables (9M2025 -14.12), inventories -31.30 (-19.83), payables +21.64 (+24.21)'
+  period: 9M2026
+  amount: -94.910171
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2026_Q3_filed2026-11-10.pdf
+  page: 7
+  quote: Trade receivables (94,910,171) (14,124,839)
+  note: Scanned page (OCR cache). Net cash from operating activities 1.56 (78.04).
+- item: Currency exposures at end-2025 (US dollar 4.17, euro -1.63, sterling -0.10, dirham 0.26, Swiss franc -0.01)
+  period: FY2025
+  amount: null
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2025_Annual_filed2026-03-06.pdf
+  page: 42
+  quote: Group does not have significant exposure to fluctuations in foreign currencies.
+- item: Prior-year zakat over-provision released in the zakat charge (below PBT)
+  period: FY2025
+  amount: -0.730691
+  unit: SAR m
+  source: 4016_AVALON_PHARMA/2025_Annual_filed2026-03-06.pdf
+  page: 34
+  quote: Excess provision from previous year (730,691) (239,104)
+  note: FY2024 -0.239. Drivers only.
+open_questions:
+- FY2023 annual note 22 (p.36) records SAR 1,126,432 from re-assessing the opening sales-return provision but does not say whether it raised or lowered FY2023 revenue.
+- The FY2024 annual re-split FY2023 revenue between private (228.8 to 245.3) and public (72.4 to 55.9) customers without a note; the reason is not given.
+- 'The Egyptian subsidiary set up in May 2026: revenue, functional currency and activity are not given in the 2026 Q3 interim.'
+- The cost of the 2026 non-recourse receivables sales (factoring) and the amount of receivables sold are not given (2026 Q3 interim p.13).
+- The FY2024 insurance claim (0.652, other income) is not described.
+- The filings give no reason for the rise in trade receivables in 9M 2026 (cash outflow 94.9) beyond Murabaha financing "to meet the working capital requirements".
+- No filing quantifies revenue from new lines or capacity; the CEO interview gives units of capacity only.
